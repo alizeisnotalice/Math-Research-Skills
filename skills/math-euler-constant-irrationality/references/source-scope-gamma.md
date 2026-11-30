@@ -334,10 +334,12 @@
 
 ### 18 · Expansions of generalized Euler's constants into the series of polynomials in π^{-2} and into the formal enveloping series with rational coefficients only
 
-- 版本与身份。Published primary: Iaroslav V. Blagouchine, J. Number Theory 158 (2016), 365–396, doi:10.1016/j.jnt.2015.06.012; local arXiv v4 (2016-12-16) says it copies the journal content with minor corrections. SHA-256 为 `2eba6bd7e4fb5ce422d6dee568e7add1a2197c172340c5ab57f080e8614380f1`。
+- 版本与身份。Published primary: Iaroslav V. Blagouchine, J. Number Theory 158 (2016), 365–396, doi:10.1016/j.jnt.2015.06.012; local arXiv v4 (2016-12-16) says it copies the journal content with minor corrections. The 2017 [corrigendum](https://doi.org/10.1016/j.jnt.2016.11.002) points §3.4 to (46) and corrects the order of the endpoints in (49). SHA-256 为 `2eba6bd7e4fb5ce422d6dee568e7add1a2197c172340c5ab57f080e8614380f1`。
 - 本机原文定位。local arXiv:1501.00740v4 pp. 7–8, equations (19)–(20) (convergent Stieltjes-constant series); pp. 16–17, equations (45)–(47) (formal/semi-convergent enveloping expansion and finite-N remainder parameter)
 - 核对范围。Provides a convergent π^{-2}/Stirling-number series for γ_m, including γ=γ_0, and separately a finite-order alternating enveloping expansion. The latter is explicitly not an equality to an infinite convergent rational series.
-- 依赖与状态。The derivation of (19) uses Jensen–Franel's integral/formal series manipulations; the convergence bound is developed in local pp. 9–12. / The rational-coefficient expansion follows by a formal interchange of non-absolutely-convergent sums (p. 16), then is retained only as finite-N formula (46)–(47) with 0&lt;θ&lt;1 (p. 17). candidate: numerical/asymptotic expansion component, provided the convergent and finite-order enveloping regimes are kept separate.
+- 依赖与状态。The derivation of (19) uses Jensen–Franel's integral/formal series manipulations; the convergence bound is developed in local pp. 9–12. / The rational-coefficient expansion follows by a formal interchange of non-absolutely-convergent sums (p. 16), then is retained only as finite-N formula (46)–(47) with 0&lt;θ&lt;1 (p. 17). adopted-local — the m=0 finite Bernoulli endpoint pair only; its divergent formal series is never used as an infinite identity or an irrationality argument.
+- 复核记录。2026-11-30T19:47:57+08:00。adopted-local。component。
+- 已采用构件。物理页 16--17 的 \(m=0\) 有限包络：以 \(\theta_N=0,1\) 产生严格有理端点，精确回放见 [Bernoulli 包络区间](blagouchine-bernoulli-enveloping-interval.md)。
 
 ### 28 · On finite analogues of Dobiński's formula and of Euler's constant via Gregory polynomials
 

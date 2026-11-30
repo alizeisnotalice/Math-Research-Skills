@@ -1,0 +1,7 @@
+{
+  "mode": "planar-two-point-normalization",
+  "dimension": 2,
+  "atoms": [
+    {"weight": "1", "norm_squared": "0"}
+  ]
+}

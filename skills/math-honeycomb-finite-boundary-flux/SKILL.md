@@ -23,3 +23,5 @@ The source is a preprint. This skill rederives the finite cancellation only; it 
 - [Scoped honeycomb chord interfaces](references/openai-held-chord-interfaces.md)
 
 [Family 237 finite tile and port bookkeeping](references/openai-family237-finite-tile-flux.md) records the finite boundary and phase identities and their exact fixtures.
+
+[Six-tile slit flux](references/openai-slit-flux-six-tile.md) adds one separately scoped finite marked-edge identity.  Run `python3 scripts/check_honeycomb_slit_hexagon.py examples/hexagon-marked-internal-cut.json`; it applies only to that six-tile cycle audit, not to an arbitrary polygon-nest domain.

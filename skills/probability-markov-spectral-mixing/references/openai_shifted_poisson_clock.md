@@ -26,6 +26,43 @@ Pinned official PDF:
 The original source attributes the clock comparison to Chen--Saloff-Coste,
 but the bounded-array uniform formulation and its proof are present in this PDF.
 
+## Finite supplied-mixture certificate
+
+For one finite calculation, a user may instead provide a finite signed witness
+\(c_1,\ldots,c_L\), nonnegative Poisson means
+\(\lambda_1,\ldots,\lambda_L\), and certified bounds
+
+\[
+ |\mathbb E a_{N_{\lambda_\ell}}|\leq\delta_\ell,
+ \qquad |a_j|\leq B.
+\]
+
+For \(B_M\sim\operatorname{Binomial}(M,q)\), direct subtraction gives the
+finite inequality
+
+\[
+ |\mathbb E a_{B_M}|
+ \leq B\left\|\operatorname{Law}(B_M)-
+       \sum_{\ell=1}^L c_\ell\operatorname{Law}(N_{\lambda_\ell})\right\|_1
+     +\sum_{\ell=1}^L|c_\ell|\delta_\ell. \tag{F.1}
+\]
+
+`scripts/certify_shifted_poisson_clock.py` checks a supplied instance of
+(F.1).  It encloses each Poisson mass by rational bounds for \(e^{-\lambda}\)
+(range reduction plus alternating Taylor sums), sums a finite prefix, and
+adds a rigorously bounded unsigned Poisson tail.  Thus the reported residual
+is an upper certificate even with signed coefficients.  It neither searches
+for a mixture nor asserts that its coefficients are the Gaussian-translate
+approximation constructed in the source.
+
+The positive fixture uses a five-term witness at \(M=12,q=1/3\) and bounds
+each listed Poisson average by \(10^{-3}\); the rejection fixture uses the
+same valid data but an unattainable requested target.  In a source-lemma
+application, the supplied finite means must be associated with the fixed
+shifted clocks actually controlled there.  Do not replace the Lemma 2.3
+premise (every fixed real shift and the local limits as \(M\to\infty\)) by a
+single finite witness.
+
 ## Transfer proof
 
 For an integer-valued \(Z\), put its histogram density equal to

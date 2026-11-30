@@ -1,0 +1,8 @@
+{
+  "elements": ["1", "g"],
+  "identity": "1",
+  "products": [["1", "1", "1"], ["1", "g", "g"], ["g", "1", "g"], ["g", "g", "1"]],
+  "matrix": [[{"1": ["1/2", "0"], "g": ["1/2", "0"]}]],
+  "class_representative": "g",
+  "expected_class_coefficient": ["0", "0"]
+}

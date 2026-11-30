@@ -1,0 +1,10 @@
+{
+  "ambient_coordinate_count": 6,
+  "complete_intersection_dimension": 2,
+  "root_order": 5,
+  "character": [1, 4, 0, 0, 0, 0],
+  "expected_support_size": 2,
+  "expected_character_rank": 0,
+  "expected_projected_gale_dimension": -2,
+  "expect_full_support_pairing": false
+}

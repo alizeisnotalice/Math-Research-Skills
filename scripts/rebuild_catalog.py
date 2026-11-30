@@ -212,6 +212,7 @@ SPECIALTY_FIELDS = {
         'math-edge-deck-reconstruction-audit',
         'math-finite-graph-family-witnesses',
         'math-edge-disjoint-routing-certificates',
+        'math-polytope-incidence-chambers',
         'math-honeycomb-finite-boundary-flux',
         'math-clique-free-random-multiplier',
         'math-grid-piecewise-translation-embedding',

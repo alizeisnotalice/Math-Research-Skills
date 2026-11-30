@@ -5,6 +5,17 @@ description: 对已给定的精确除子、公共解消与交叉数表核验局�
 
 # 有限除子—交叉数账本
 
+## 相对主化的整倍数账本
+
+当一个 log Calabi--Yau 纤维化的实际拉回恒等式和基底上的主除子见证已经逐素除子列出时，使用下列检查器复放 Corollary 7.2 的最后一步：若 \(p_0\mid r\)、\(\ell\mid r\)，且 \(L+\operatorname{Div}(\psi)/p_0=f^*D_Z\) 与 \(\ell f^*D_Z=\operatorname{Div}(v\circ f)\)，它核对 \(rL=\operatorname{Div}((v\circ f)^{r/\ell}\psi^{-r/p_0})\) 的全部已列素除子系数。
+
+```bash
+python3 scripts/check_relative_principal_multiple.py examples/relative-principal-multiple-positive.json
+python3 scripts/check_relative_principal_multiple.py examples/relative-principal-multiple-rejected.json
+```
+
+反例因所谓的基底主除子并非 \(\ell f^*D_Z\) 而被拒绝。调用者仍须提供收缩、实际拉回恒等式、基底主化和定理其余几何假设；此检查器不求得统一 \(p_0,\ell,r\)，也不构造函数、模部分、b-Cartier 模型或截面空间。详见[相对主化整倍数契约](references/relative-principal-multiple-wave23.md)。
+
 这个构件是 L19 的坐标环消元以外的互补接口：当调用者已经给出公共光滑解消上的除子系数、全体素除子支持或有限交叉数表时，运行 `scripts/ag_divisor_intersection_ledger.py` 进行有理数精确核验。
 
 它可审计八类窄结论：

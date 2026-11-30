@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify an exact finite active-gradient projection certificate."""
+"""Verify an exact finite active-gradient convex-hull projection certificate."""
 import argparse
 import json
 from fractions import Fraction
@@ -12,6 +12,8 @@ def q(value):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("certificate", help="JSON with gradients and weights")
+    ap.add_argument("--require-strict-separation", action="store_true",
+                    help="reject a zero projection instead of reporting non-separation")
     args = ap.parse_args()
     with open(args.certificate, encoding="utf-8") as handle:
         data = json.load(handle)
@@ -29,9 +31,18 @@ def main():
     dots = [sum(row[j] * point[j] for j in range(dim)) for row in gradients]
     if any(dot < norm2 for dot in dots):
         raise SystemExit("certificate fails the projection inequality")
-    print(json.dumps({"projection": [str(x) for x in point], "norm_squared": str(norm2),
-                      "projection_inequality": "verified", "separating_direction":
-                      "-p/||p|| when norm_squared is positive"}, sort_keys=True))
+    result = {"projection": [str(x) for x in point], "norm_squared": str(norm2),
+              "projection_inequality": "verified"}
+    if norm2 == 0:
+        result["outcome"] = "no_strict_separation"
+        result["separating_direction"] = None
+        print(json.dumps(result, sort_keys=True))
+        if args.require_strict_separation:
+            raise SystemExit("zero projection: strict active-gradient separation is unavailable")
+        return
+    result["outcome"] = "strict_separation"
+    result["separating_direction"] = "-p/||p||"
+    print(json.dumps(result, sort_keys=True))
 
 
 if __name__ == "__main__":

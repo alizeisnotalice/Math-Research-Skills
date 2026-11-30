@@ -84,6 +84,16 @@ python3 scripts/check_finite_instances.py
 
 给定变量组、双次数及可选有理系数时，用[Foulkes–Howe 降算证书](references/foulkes-howe-lowering.md)构造稀疏算子矩阵并核对精确秩。
 
+## 表示论中的有限门槛
+
+两个只作输入审计的构件分别对应已引用的 OpenAI 原稿。对于六次 Foulkes 的六维
+gap vector，用 `scripts/check_foulkes_gap_closure.py` 检查非负性、`6 | w` 和调用方
+已经提供的正 seed，再输出 Lemma 2.2 的条件性平移结论；它不计算 plethysm multiplicity。
+对于特征二三角代数中的有限 `delta^a` 矩阵前缀，用
+`scripts/check_ar_triangular_profile_f2.py` 检查 `delta^0` 满射且核非零，以及每个
+**已提供**正次数的可逆性。后者绝不替代 Proposition 3.1 所需的所有正次数、稳定范畴
+构造或双边投射性，因此不能从有限前缀宣布 Ext 消失。
+
 ## OpenAI 原稿中的方法
 
 - [Finite rational-grid polarization](references/finite-rational-grid-polarization-wave5.md)

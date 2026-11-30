@@ -54,6 +54,15 @@ PSD和归一化不自动推出rank-one；丢弃秩约束通常只给界。变量
 
 给定有理秩一可行点与非负乘子时，用[齐次化 QCQP 证书](references/arima-kim-kojima-finite-qcqp-certificate.md)检查锚点、目标同值和精确 PSD 松弛。
 
+## 有理 SOC 支撑切的有限外逼近
+
+对于二维 SOC \(L_3=\{(x,s):\|x\|_2\le s\}\) 的有限 polyhedral OA，先要求每个
+方向是**精确有理单位向量**，并逐条写出 \(u^Tx\le s\)。使用
+[有限 SOC 支撑切比较](references/dai-2026-misocp-outer-approximation.md)中的
+`verify_soc_outer_approximation.py` 枚举单位切片的全部两线交点：它独立确认有界性、
+外半径平方、面积，以及加入候选切后的非冗余性和面积削减。只在此有限二维切集内使用
+输出；不把切片半径、一次面积削减或“候选切切掉旧顶点”说成一般 MISOCP 收敛或全局最优。
+
 ## OpenAI 原稿中的方法
 
 - [Coulomb Gram and IMS finite-mode contracts](references/openai-coulomb-gram-ims-2026.md)

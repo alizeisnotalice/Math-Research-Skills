@@ -1,6 +1,6 @@
 ---
 name: math-f2-group-ring-cancellation
-description: Verify finite group-ring certificates, including characteristic-two labelled cancellation and exact cyclic trace identities for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture.
+description: Verify finite group-ring certificates, including characteristic-two labelled cancellation, cyclic trace identities, and Hattori--Stallings class coefficients for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture.
 ---
 
 # Finite group-ring certificates
@@ -15,7 +15,12 @@ Read [the certificate contract](references/group-ring-parity-certificate.md) bef
 
 For a finite group table and an exact rational complex idempotent matrix, run `scripts/check_cyclic_trace.py certificate.json`. It checks the full group law, the idempotent equality, and the three finite analogues of the tuple identities in the cited ℓ¹-Bass manuscript: total class weight, twisted rotation, and every insertion/deletion sum through the requested dimension. The input is a finite, exact subcase of the source's absolutely convergent setting. Read [the cyclic-trace contract](references/cyclic-trace-certificate.md) before preparing it.
 
+## Hattori--Stallings class coefficient
+
+For one explicit finite group-ring idempotent and one conjugacy class, run `scripts/check_hattori_stallings_coefficient.py certificate.json`. It recomputes the complete finite group law and exact idempotence, constructs the stated conjugacy class, and verifies its exact rational-complex diagonal class coefficient. This makes the coefficient preserved by the tuple identities inspectable. Read [the coefficient-certificate contract](references/hattori-stallings-coefficient-certificate.md); it is neither a general trace-vanishing proof nor a torsion-free test.
+
 ## OpenAI 原稿中的方法
 
 - [OpenAI finite representation interfaces](references/openai-representation-200-206.md)
 - [Scoped Bass trace interfaces](references/wave4-pa2-bass-trace.md)
+- [Integral Donovan scope disposition](references/wave23-integral-donovan-scope.md)

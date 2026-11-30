@@ -1,0 +1,24 @@
+{
+  "certified_source_gates": {
+    "assumption_1_3_s_fullness": true,
+    "assumption_1_9_dual_attainment": true,
+    "assumption_2_1_archimedean": true,
+    "proposition_1_8_strong_duality": true,
+    "effective_positivstellensatz_constants": true
+  },
+  "ell": 16,
+  "support_degrees": [1],
+  "components": [
+    {
+      "ell_i0": 1,
+      "theta_i": 2,
+      "gamma_i": "1",
+      "f_i_max": "1",
+      "hstar_i_max": "1",
+      "h_w_min": "1",
+      "h_w_max": "1"
+    }
+  ],
+  "t_dot_w": "1",
+  "vstar_l1": "1"
+}

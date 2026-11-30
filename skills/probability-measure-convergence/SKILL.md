@@ -12,6 +12,7 @@ Fix the state space, topology, source and target laws, test class, and conclusio
 | Weak-law transfer for an expectation or a probability | Use [weak convergence and varying integrands](references/source-specific-limits.md#weak-convergence-and-varying-integrands). For moving tests use the joint lower envelope and check negative tails. For set probabilities check zero boundary mass. |
 | Compare two finitely supported real laws | Use the [exact scalar Wasserstein certificate](references/finite-scalar-wasserstein.md). It produces a monotone coupling, an optimal 1-Lipschitz potential, and the exact cost. |
 | Transfer a finite metric-measure approximation | Use the [finite sampling and common-parameter certificate](references/finite-sampling-and-common-parameter-transfer.md). It checks a labeled common-parameter GHP bound or a realized center-and-empirical-measure budget. |
+| Canonically normalize a finite planar relative two-point measure | Use the [finite planar two-point normalization certificate](references/finite-planar-two-point-normalization.md). It verifies the exact susceptibility and second-moment normalization factors in dimension two; it neither supplies a limiting field nor proves positivity for an infinite measure. |
 | Conditional laws or kernels | Use the [disintegration and conditional LDP conditions](references/source-specific-limits.md#conditional-laws-disintegration-and-conditional-ldp). Specify a version, distinguish support from almost-everywhere assertions, and match topologies. |
 | Process limits | Use the [tightness, path and representation conditions](references/source-specific-limits.md#tightness-paths-and-representations). Fix the path topology and justify the continuity of evaluation or of the relevant functional. |
 | Martingale-problem or adapted-law limits | Use the [adapted-law conditions](references/source-specific-limits.md#martingale-problem-and-adapted-law-limits). Preserve the filtration, determining family and integrability needed to pass the conditional identities. |
@@ -24,6 +25,7 @@ For stochastic optimization objectives with changing decision sets and laws, use
 - [Wave 4 PA3: canonical normalization with varying tests](references/openai-wave4-pa3.md)
 - [Scoped FK metric and conformal convergence interfaces](references/wave4-pa2-fk-metric-convergence.md)
 - [Finite sampling and common-parameter transfer certificates](references/finite-sampling-and-common-parameter-transfer.md)
+- [Finite planar two-point normalization certificate](references/finite-planar-two-point-normalization.md)
 
 - [Critical-SK conditional-law references](references/openai-critical-sk-conditioning.md)
 

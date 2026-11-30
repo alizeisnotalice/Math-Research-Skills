@@ -55,3 +55,5 @@ description: 用广义矩问题组织概率或解析界，核对矩约束、对�
 ## 文献复核采用的构件
 
 - [Effective countable GMP relaxation rate](references/effective-countable-gmp-rate.md)
+
+可数GMP且已逐项认证全部源前提时，使用该说明中的精确有理算术检查器；它只核验给定常数的率推导，不认证无限约束、Positivstellensatz、强对偶或优化测度收敛。

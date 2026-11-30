@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 293 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 294 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -169,7 +169,7 @@
 | [math-exponential-algebraic-methods](../skills/math-exponential-algebraic-methods/SKILL.md) | 根据指数方程的模型选择复环面或阿贝尔簇上的存在定理，或明确承担 Schanuel、EAC 等前提后的指数多项式与幂映射结论。 |
 | [math-exponential-logarithm-algebraic-independence](../skills/math-exponential-logarithm-algebraic-independence/SKILL.md) | 核对 Mahler 1931/32 指数与对数代数独立性及多项式非消失下界的精确适用条件。 |
 | [math-exponential-order-reduction](../skills/math-exponential-order-reduction/SKILL.md) | Compute and verify the finite extended-order reduction used for pairwise-coprime equations a^x+b^y=c^z before any logarithmic or gap-principle argument. |
-| [math-f2-group-ring-cancellation](../skills/math-f2-group-ring-cancellation/SKILL.md) | Verify finite group-ring certificates, including characteristic-two labelled cancellation and exact cyclic trace identities for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture. |
+| [math-f2-group-ring-cancellation](../skills/math-f2-group-ring-cancellation/SKILL.md) | Verify finite group-ring certificates, including characteristic-two labelled cancellation, cyclic trace identities, and Hattori--Stallings class coefficients for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture. |
 | [math-fermat-hodge-lattice-quotients](../skills/math-fermat-hodge-lattice-quotients/SKILL.md) | Reduce a certified Fermat middle-Hodge lattice quotient to an explicit group-ring quotient, while preserving the geometric and arithmetic premises needed for the reduction. |
 | [math-fibonacci-valuation-reductions](../skills/math-fibonacci-valuation-reductions/SKILL.md) | 对给定 Fibonacci 指数的精确整除前提，检查 F_l 的精确幂整除并应用三分支的指数约化；不宣称解完原始指数丢番图方程。 |
 | [math-finite-cyclic-difference-pv](../skills/math-finite-cyclic-difference-pv/SKILL.md) | Certify the finite cyclic Picard–Vessiot-ring construction for a caller-supplied finite-order diagonal representation; do not use it to solve general inverse difference-Galois problems. |
@@ -230,6 +230,7 @@
 | [math-parameterized-norm-form-certificates](../skills/math-parameterized-norm-form-certificates/SKILL.md) | Verify the published solution families of the Bajpai--Bennett cubic norm-form equation and the Bennett--Ghadermazi extremal cubic Thue equation at supplied integer parameters. |
 | [math-permanent-inequality-contracts](../skills/math-permanent-inequality-contracts/SKILL.md) | Audit finite permanent inequalities for stochastic matrices and symmetrizable inverse M-matrices, retaining each source theorem's hypotheses and equality scope. |
 | [math-petal-join-domination-polynomial](../skills/math-petal-join-domination-polynomial/SKILL.md) | Exhaustively verify the finite domination-polynomial identity for a clique joined to repeated copies of a small petal graph. |
+| [math-polytope-incidence-chambers](../skills/math-polytope-incidence-chambers/SKILL.md) | 对给定有理半空间多面体精确核验右端项扰动、顶点紧约束与面关联。支持一般化得到简单多面体，以及给定面维数下的最短步行。 |
 | [math-prevost-hurwitz-pade-remainder](../skills/math-prevost-hurwitz-pade-remainder/SKILL.md) | Construct and audit Prévost's finite [n/m] exp(-t) Padé coefficients and its signed Euler-constant/Hurwitz-zeta remainder; preserve all auxiliary zeta and logarithm terms. |
 | [math-primary-pseudopolynomial-certificates](../skills/math-primary-pseudopolynomial-certificates/SKILL.md) | 精确核对主伪多项式的有限 binomial 变换、素数乘积整除条件和已给出的全指标前提。 |
 | [math-projective-induction-cocycle-certificates](../skills/math-projective-induction-cocycle-certificates/SKILL.md) | 用有限 Cayley 表和有理相位精确核验图子群上的射影诱导校正、乘子、代表元变换和有限指标维数。 |

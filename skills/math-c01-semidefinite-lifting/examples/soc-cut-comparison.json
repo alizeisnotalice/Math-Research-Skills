@@ -1,0 +1,7 @@
+{
+  "existing_normals": [["1", "0"], ["0", "1"], ["-1", "0"], ["0", "-1"]],
+  "candidate_normal": ["3/5", "4/5"],
+  "require_candidate_cut": true,
+  "claimed_outer_radius_squared": "2",
+  "claimed_area_reduction": "1/6"
+}

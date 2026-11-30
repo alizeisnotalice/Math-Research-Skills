@@ -1,0 +1,8 @@
+{
+  "attestations": {"contraction_and_function_field_inclusion": true, "actual_relative_pullback_identity": true, "base_principalization_is_supplied": true, "complete_common_prime_support": true},
+  "p0": 6, "ell": 10, "r": 30,
+  "adjoint_divisor": {"E": "1/6", "F": "9/10", "G": "-1/5"},
+  "psi_divisor": {"E": "2", "F": "-3"},
+  "base_divisor_pullback": {"E": "1/2", "F": "2/5", "G": "-1/5"},
+  "base_principal_pullback": {"E": "5", "F": "3", "G": "-2"}
+}

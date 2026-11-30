@@ -19,6 +19,7 @@ description: 从有限 Boolean 通信矩阵的单色矩形出发，精确核验�
 Google Research `cogentic_research_papers/logrank_conjecture/paper.pdf`，固定提交
 `4a7bc8ab0bc7`，本机原件 SHA-256
 `9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9`。
+本批重新定位到固定提交 `3f540f420bfa`，其 PDF 与归档原件 SHA-256 一致。
 物理 PDF pp. 35--36 的 Proposition A.3 证明该秩分裂，并在假设每个秩至多 \(k\) 的 Boolean 矩阵含密度至少
 \(2^{-C_0 k^{1/2-\varepsilon_0}}\) 的单色矩形时，给出
 \(D_{cc}(M)\le 750C_0r^{1/2-\varepsilon_0}\) 的归约。p. 2 的 Theorem 1.1 是该稿的全局主张。
@@ -62,3 +63,4 @@ python3 scripts/check_rank_halving_tree.py examples/nonmonochromatic-leaf.json
 ## Google Cogentic 有限构件
 
 - [全二叉协议树的叶数平衡证书](references/protocol-tree-balancing.md)
+- [Boolean 矩阵的重复类型合并](references/boolean-matrix-deduplication.md)

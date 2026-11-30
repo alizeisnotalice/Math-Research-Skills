@@ -1,0 +1,7 @@
+{
+  "field": "F2",
+  "profiles": [
+    {"degree": 0, "h_dimension": 1, "matrix": [[1, 0]]},
+    {"degree": 1, "h_dimension": 1, "matrix": [[1, 0], [0, 0]]}
+  ]
+}

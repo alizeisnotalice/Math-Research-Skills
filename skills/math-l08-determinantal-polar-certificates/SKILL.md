@@ -9,6 +9,4 @@ description: 用固定仿射切片上的简单极方程零点核验复数域的�
 
 切片与方向由待研究多项式给定，与选取某个行列式近似的顺序分开。始终先作环境方向微分，再限制到切片。多齐次界采用复数和简单零点；若同一计数使用重根、正维分量或实数扰动，需另证对应的持续性和计数公式。
 
-## OpenAI 原稿中的方法
-
-- [Rational RHS perturbation to a simple polytope](references/openai-rational-rhs-simple-perturbation.md)
+需要处理半空间右端项扰动、简单多面体关联或面步行时，使用 [多面体关联室](../math-polytope-incidence-chambers/SKILL.md)。

@@ -112,3 +112,7 @@
 ## 第 22 批构件复核
 
 - Cogentic 双矩阵博弈固定修订 3f540f420bfa，物理页 13–14。复核初稿 SHA-256 ed65664e8817e323a1613f95f4fc98689719c86fb2708974bb69cc1edc139485 与固定修订的物理页 13–14 提取文本一致。给定 0<αh<1、此前 L1 误差界、格点更新及舍入证书，核对一步误差上界 (1−αh/2)E+(αh)²+d/D。全程归纳和近似率由其他依赖承担。 [math-bimatrix-kite-mixing](../../math-bimatrix-kite-mixing/references/filter-discretization-bridge.md) · [固定原稿](https://github.com/google-research/google-research/blob/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf)
+
+## 第 23 批构件复核
+
+- Google Research master retrieved 2026-11-30; 37-page SHA-256 match to the archived 2026-11-25 original; fixed release commit 3f540f420bfae7e6ce48365a68d0ae003feb2f87，物理页 35--36。Proposition A.3 duplicate-row/column quotient: exact real-rank invariant and at-most-2^k retained Boolean row/column types, a finite-L*(k) dependency. Finite Boolean matrices only: emit a canonical duplicate-type quotient, exact rational ranks, representative maps, and independent basis witnesses; no Dcc, chi, protocol tree, rectangle search, uniform density theorem, or global Log-Rank claim.。 [math-logrank-rectangle-rank-halving](../../math-logrank-rectangle-rank-halving/references/boolean-matrix-deduplication.md) · [固定原稿](https://github.com/google-research/google-research/blob/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers/logrank_conjecture/paper.pdf)

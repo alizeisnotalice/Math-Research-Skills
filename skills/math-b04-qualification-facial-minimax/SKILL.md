@@ -38,6 +38,16 @@ description: 检查约束资格、面约化及极小极大交换，定位强对�
 
 用 [适用案例](examples/positive.md) 与 [条件缺失案例](examples/negative.md) 检查适用边界。
 
+## 有限活跃梯度分离诊断
+
+对于给出有限活跃梯度及有理凸组合权重的局部 USC 诊断，运行：
+
+```sh
+python3 scripts/check_active_gradient_separation.py examples/two-gradient-projection.json --require-strict-separation
+```
+
+该命令只核验一个精确的有限凸包投影证书。若投影为零，则 `--require-strict-separation` 必须拒绝它；这说明该有限活跃集没有严格分离方向，**不**证明邻域 USC 失败或成功。要从 MFCQ/LICQ 推出邻域结论，仍须单独给出连续性、活跃集稳定性和邻域量词的证明。详见 [有限诊断的来源和边界](references/usc-active-gradient-separation.md)。
+
 ## 文献复核采用的构件
 
 - [Active-gradient separation without a sphere minimax swap](references/usc-active-gradient-separation.md)

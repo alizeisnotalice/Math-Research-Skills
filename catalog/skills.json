@@ -59,7 +59,7 @@
       "key": "discrete-combinatorics-games",
       "label": "图论、组合、离散几何与博弈",
       "route": "有限图、计数、加法结构、permanent、半群、概率组合或有限博弈证书。",
-      "count": 25
+      "count": 26
     },
     {
       "key": "complexity-tensor-transfer",
@@ -72,7 +72,7 @@
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 125,
+    "research-specialists": 126,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
@@ -777,7 +777,7 @@
     {
       "name": "math-f2-group-ring-cancellation",
       "title": "Finite group-ring certificates",
-      "description": "Verify finite group-ring certificates, including characteristic-two labelled cancellation and exact cyclic trace identities for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture.",
+      "description": "Verify finite group-ring certificates, including characteristic-two labelled cancellation, cyclic trace identities, and Hattori--Stallings class coefficients for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture.",
       "category": "research-specialists",
       "path": "skills/math-f2-group-ring-cancellation/SKILL.md",
       "specialty": "algebra-representation-operator-cohomology",
@@ -1905,6 +1905,15 @@
       "description": "Exhaustively verify the finite domination-polynomial identity for a clique joined to repeated copies of a small petal graph.",
       "category": "research-specialists",
       "path": "skills/math-petal-join-domination-polynomial/SKILL.md",
+      "specialty": "discrete-combinatorics-games",
+      "specialty_label": "图论、组合、离散几何与博弈"
+    },
+    {
+      "name": "math-polytope-incidence-chambers",
+      "title": "多面体右端项与面关联",
+      "description": "对给定有理半空间多面体精确核验右端项扰动、顶点紧约束与面关联。支持一般化得到简单多面体，以及给定面维数下的最短步行。",
+      "category": "research-specialists",
+      "path": "skills/math-polytope-incidence-chambers/SKILL.md",
       "specialty": "discrete-combinatorics-games",
       "specialty_label": "图论、组合、离散几何与博弈"
     },
