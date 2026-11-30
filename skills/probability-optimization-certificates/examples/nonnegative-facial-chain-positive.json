@@ -1,0 +1,10 @@
+{
+  "matrix": [["1", "0", "0"], ["0", "1", "0"], ["0", "0", "1"]],
+  "rhs": ["1", "0", "0"],
+  "feasible_witness": ["1", "0", "0"],
+  "directions": [
+    {"multiplier": ["0", "1", "0"]},
+    {"multiplier": ["0", "0", "1"]}
+  ],
+  "claimed_zero_coordinates": [1, 2]
+}

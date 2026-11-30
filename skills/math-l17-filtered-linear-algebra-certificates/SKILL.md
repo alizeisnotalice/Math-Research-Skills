@@ -94,6 +94,15 @@ gap vector，用 `scripts/check_foulkes_gap_closure.py` 检查非负性、`6 | w
 **已提供**正次数的可逆性。后者绝不替代 Proposition 3.1 所需的所有正次数、稳定范畴
 构造或双边投射性，因此不能从有限前缀宣布 Ext 消失。
 
+## 有限平凡扩张的对称性
+
+给定有限维有理代数的结构常数时，用
+`scripts/check_trivial_extension_symmetry.py` 构造 \(R\ltimes DR\)，并精确检查
+单位、结合律和 Frobenius 配对。输入需要给出完整的单位代数乘法表，输出只认证这
+一有限代数层。它不构造 Proposition 3.2 所需的 totally acyclic complex，也不推出
+Ext 消失或 Tachikawa 反例。来源和 JSON 格式见
+[有限平凡扩张对称性](references/finite-trivial-extension-symmetry-wave27.md)。
+
 ## OpenAI 原稿中的方法
 
 - [Finite rational-grid polarization](references/finite-rational-grid-polarization-wave5.md)

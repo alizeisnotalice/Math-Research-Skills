@@ -1,0 +1,7 @@
+# Finite p-group cyclic subnormal chains
+
+Source: OpenAI, *Cyclic length and chromatic fixed-point loss*, 24 September 2026, [pinned PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026/Cyclic-Length-and-Chromatic-Fixed-Point-Loss-September-24-2026.pdf), SHA-256 `1bf9f0b94473b85cecfc6746269e22509d11c918e866a31b67d3329dd3acd857`.
+
+For a finite `p`-group `G` and an embedded subgroup `H`, Theorem 1.1 identifies the optimal chromatic fixed-point loss with the least number of normal-in-the-next-group inclusions from `H` to `G` whose successive quotients are cyclic. Proposition 2.1 gives the chain-direction implication. This component works directly with a supplied finite multiplication table. It exhaustively lists its subgroups, tests normality and cyclic quotients, and returns a shortest chain only when the group order is at most its explicit `enumeration_limit`. Source locus: physical pp. 1, 4--5, and 29.
+
+Run `scripts/check_finite_pgroup_cyclic_chain.py <input.json>`. The input declares a prime, identity, group multiplication table, and embedded subgroup. A claimed length is checked against the exhaustive result. The tool does not construct genuine spectra, compute Morava K-homology, prove a statement for infinite or non-`p` groups, or accept a group table without complete group-law verification.

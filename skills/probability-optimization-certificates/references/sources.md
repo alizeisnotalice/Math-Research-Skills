@@ -168,6 +168,8 @@ For every original row, the canonical source ID and local alias are bound to exa
 **Limits:** PPS on one side does not automatically give attainment on that same side or both sides. Facial-reduction directions are not number of black-box solver calls; feasible phase1 needs one final auxiliary solve to detect stopping. Strong convexity or arbitrary conic feasibility cannot replace PPS. Imported Rockafellar/Goldman-Tucker and face-lattice results are explicit dependencies; no implementation rerun. DNN is exactly PSD intersect entrywise-nonnegative symmetric matrices.
 **Current proof record:** R04 source review（本机附件：`evidence/R04/old_W19_high_batch03/source_reviews/S015.json`）; exact proof receipt（本机附件：`evidence/R04/old_W19_high_batch03/proof_receipts/S015.json`）; exact scoped card（本机附件：`evidence/R04/old_W19_high_batch03/inputs/usage_cards/S015.txt`）
 
+**Wave 27 finite component:** [the nonnegative facial-chain checker](nonnegative-facial-chain.md) directly verifies a supplied sequence of polyhedral reducing directions. It is deliberately narrower than FRA-Poly and has no strong-duality or minimal-face output.
+
 ### PR-7a3df25ab4f2 — S016: A Slightly Lifted Convex Relaxation for Nonconvex Quadratic Programming with Ball Constraints
 **Citation:** Samuel Burer (2023). **Version:** arXiv:2303.01624v2; PDF margin stamp 28 Oct 2023; title page: February 28, 2023, Revised: October 31, 2023 (both artifacts recorded separately).. **PDF SHA-256:** `783dff58d54a2ee6872a6ce2c663428037d10d7f9f61cec6336ae903f4945048`. Exact PDF（本机附件：`evidence/fulltexts/S016.pdf`）.
 **Reading:** Complete paper read and reused from the frozen W19 coverage; no new full-text credit.

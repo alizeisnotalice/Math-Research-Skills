@@ -187,3 +187,20 @@ python3 scripts/check_mori_termination_ledger.py examples/mori-termination-ledge
 正例给出两位见证者及 `3,2,1,0` 的有限尾部；反例因同一见证的目标值没有严格
 增加而失败。有限见证覆盖、模型的翻转假设和 `c_2` 的几何计算均须单独提供，
 而不是由此脚本导出。见 [Mori 尾部有限账本](references/mori-termination-finite-ledger-wave22.md)。
+
+## 终端四维单标签曲面中心的有限回声列表
+
+当调用者已证明终端四维对、完整边界支持，以及一个曲面中心处只有一个光滑标签
+时，运行下列命令枚举其全部严格低于 \(2\) 的局部单项式 exceptional valuations：
+
+```bash
+python3 scripts/check_terminal_surface_echoes.py examples/terminal-surface-echoes-positive.json
+python3 scripts/check_terminal_surface_echoes.py examples/terminal-surface-echoes-rejected.json
+```
+
+输入中的 \(b\) 是该标签的边界系数。检查器精确要求所有且仅有
+\(j\ge1\) 满足 \(1+j(1-b)<2\) 的 `(j,1)` 阶，并逐项核对 log discrepancy。
+它与已有的 Mori 尾部见证账本互补，后者检查已给见证随翻转尾部的离散增长，
+本接口生成一个固定一标签曲面中心的完整局部候选表。它不构造终端模型、
+SNC 图表或全局 exceptional valuations。详见
+[终端单标签曲面回声](references/terminal-surface-echo-enumeration-wave27.md)。

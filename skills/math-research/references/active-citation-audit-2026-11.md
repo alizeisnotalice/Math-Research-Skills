@@ -500,6 +500,9 @@
 - 原文位置。第1页摘要与式(1.1)；第2页稳定化区域限制。
 - 当前用法。区域稳定 score 之和的 Wasserstein/Kolmogorov 高斯逼近方法来源。
 - 限域采用。原文允许特定 region-stabilizing score，并在给定矩与稳定化条件下给出速率；它特别强调区域可非球形、可有非 diffuse 强度及无界 score。结论仍依赖所列结构与条件，不能作为一般 Poisson 泛函 CLT。依据。文中 region-stabilization 假设下的主逼近定理。
+- 复核记录。2026-11-30T21:42:14+08:00。adopted-local。component。
+- 已采用构件。Exact finite bounded counting-measure table checker for decreasing stabilization regions, score locality after restriction, one-point outside-region persistence available in the table, and interval consistency. It does not assert measurability, Poisson tails, A2 moments, positive variance, or Gaussian approximation.。 [probability-stochastic-geometry-localization](../../probability-stochastic-geometry-localization/references/finite-region-stabilization.md)
+- 采用范围。Bhattacharjee--Molchanov, Electronic Journal of Probability 27 (2022), article 111, DOI 10.1214/22-EJP832; local PDF is the published article。物理页 physical pp. 1, 4--6: setup (1.1), (2.1), (A1.2), (A1.4), and the separate A2/Theorem 2.1 gates。 [主来源](https://doi.org/10.1214/22-EJP832)
 
 ## 165c81816712 · Fast perfect sampling from linear extensions
 
@@ -843,6 +846,9 @@
 - 原文位置。pp.6–7 Theorem 2.6/Corollary 2.7; p.10 Corollary 3.6; p.21 Theorem 4.11。
 - 当前用法。技能使用 blocking-ideal expansion 计数 alpha 在 beta 前的线性扩张，并把两行 cell poset 化为显式形状族。
 - 引用与范围相符。匹配。Theorem 2.6 与 Corollary 2.7 给有限 poset 的 blocking-ideal 展开；Corollary 3.6 专用于 partition poset，后续第4节给两行显式公式。该工具只应适用于有限 partition/cell poset 和不可比较元素，不能推广为任意 poset 的一参数公式。依据。Theorem 2.6、Corollary 2.7、Corollary 3.6（两行细化由第4节结果）。
+- 复核记录。2026-11-30T21:42:14+08:00。adopted-local。component。
+- 已采用构件。For a supplied finite two-row partition and one of the two specified incomparable cross-row orientations, evaluates the blocking-ideal sum and independently recounts the restricted linear extensions. It excludes higher-row shapes, arbitrary incomparable pairs, asymptotic limits, and sampling claims.。 [probability-poset-counting-sampling](../../probability-poset-counting-sampling/references/two-row-pair-order.md)
+- 采用范围。Albin Jaldevik and Jan Snellman, Poset Probability in Two-Row Partition Posets, arXiv:2501.11073v5。物理页 physical PDF pp. 14--15, Theorem 4.2。 [主来源](https://arxiv.org/abs/2501.11073)
 
 ## 2ebc46987d4f · On the Positivity of Fourier Transform of the Stretched Gaussian Function
 
@@ -1205,6 +1211,9 @@
 - 原文位置。abstract p.1; definitions/initial results pp.3–6; FRA-Poly and bounds pp.7–11; product lift pp.15–17; appendix pp.19–20。
 - 当前用法。Facial-reduction and partial-polyhedrality references used by the optimization-certificate skill.。
 - 引用与范围相符。The local v4 source matches the cited authors, title, and facial-reduction/FRA-Poly program. Its statements are conic-linear-program results with their cone/feasibility assumptions, not general probabilistic certificates.。依据。arXiv v4 is the reviewed object; no publisher-version equivalence was needed for the present citation.。
+- 复核记录。2026-11-30T21:42:14+08:00。adopted-local。component。
+- 已采用构件。Exact finite nonnegative coordinate-face reduction from supplied row multipliers. Each step checks annihilation of the affine right side, dual nonnegativity on the current face, strict reduction, and a feasible slack witness. It does not identify a general-cone minimal face or establish strong duality.。 [probability-optimization-certificates](../../probability-optimization-certificates/references/nonnegative-facial-chain.md)
+- 采用范围。SIAM Journal on Optimization 28(3) (2018), DOI 10.1137/15M1051634; checked local arXiv:1512.02549v4。物理页 physical PDF pp. 7--11 (21 pages)。 [主来源](https://doi.org/10.1137/15M1051634)
 
 ## 554d3dedd465 · Nonlinear Markov Chains with Finite State Space: Invariant Distributions and Long-Term Behaviour
 

@@ -128,3 +128,8 @@
 ## 第 26 批构件复核
 
 - local original = Google fixed release 4a7bc8ab0bc770e71a259b7966c500496b99010a; current master d726dacd9a94e2aef5554e51f5e5de0ae5d97149, PDF SHA-256 32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337，物理页 physical p. 18 of 41。Lemma 3.3 finite rational multiscale exponential-kernel weight/residual accounting; excludes Fourier/Plancherel, Volterra feasibility, stopping, and global 1/5-NE claims.。 [math-bimatrix-kite-mixing](../../math-bimatrix-kite-mixing/references/multiscale-exponential-kernel.md) · [固定原稿](https://github.com/google-research/google-research/blob/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf)
+
+## 第 27 批构件复核
+
+- 本轮构件复核。Lemma 2.2(3) degree-truncated child sum, restricted to an integer D2 dividing 2mD1 so exponentiation produces an exact integer product certificate. It excludes deck equality, non-reconstructibility, the entropy obstruction, and the linear-density reconstruction theorem.。 [math-edge-deck-reconstruction-audit](../../math-edge-deck-reconstruction-audit/references/degree-truncated-child-sum.md)
+- 采用范围。local original = Google fixed release 4a7bc8ab0bc770e71a259b7966c500496b99010a; current master d726dacd9a94e2aef5554e51f5e5de0ae5d97149 has identical 47-page PDF SHA-256 170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196。物理页 physical pp. 8--10 of 47。 [主来源](https://github.com/google-research/google-research/blob/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/edge_reconstruction/paper.pdf)

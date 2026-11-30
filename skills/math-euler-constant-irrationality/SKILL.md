@@ -12,6 +12,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 - **Sondow 分数部分或对数线性形式：** 用 [Sondow 证书](../math-sondow-log-fractional-certificate/SKILL.md)；有限 \(n\) 只排除列明的有理分母，门槛必须在无穷子列上证明。
 - **Hessami Pilehrood 收敛子和非简单连分数：** 用 [欧拉常数连分数递推](../math-gamma-continued-fraction-recurrence/SKILL.md) 生成精确有限对象；它不自行给出无理性。
 - **有限 \([n/m]\) 指数 Padé 与 Hurwitz 余项：** 用 [Prévost–Hurwitz](../math-prevost-hurwitz-pade-remainder/SKILL.md) 核对接触阶及有符号余项，保留 \(H_s\)、对数和 Hurwitz 值。
+- **广义 Eta 的纯有理交错区间：** 用 [Gumbel Eta 区间](references/gumbel-eta-alternating-interval.md) 对 \(\eta(r)=\gamma(r)+\delta(r)/e\) 作有限候选排除。\(r=1\) 仍含 \(\delta/e\)，不产生 \(\gamma\) 单独的结论。
 - **多重 Laguerre、Hankel、Meijer G 或行列式候选：** 分别用 [多重 Laguerre 逼近](../math-gamma-multiple-laguerre-approximants/SKILL.md)、[Hankel 正矩工具](../math-hankel-pade-certificates/SKILL.md)、[Meijer G 保守矩阵场](../math-gamma-meijer-cmf/SKILL.md) 或 [OpenAI 算术行列式构造](../math-openai-arithmetic-determinants/SKILL.md)。先分开记录原始系数、共同约分、余项和高度。
 - **给定指标的严格有限证据：** 用 [Brent–McMillan 有理区间](references/brent-mcmillan-enclosure.md)、[Poisson 调和区间](references/poisson-harmonic-enclosures.md)、[Elsner 变换](references/elsner-transform.md)、[混合形式和高度](references/mixed-log-height-audit.md)、[有限有理级数](references/finite-rational-series.md) 或下列 Gregory 系数区间。
 - **Mortici 二次有理对数加速：** 用 [Mortici 二次种子](references/mortici-quadratic-asymptotic-seed.md) 得到高阶数值起点，再用独立严格区间验收。它只有渐近结论，不能产生有限余项、分母排除或无理性结论。

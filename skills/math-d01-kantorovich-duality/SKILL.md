@@ -44,6 +44,10 @@ description: 核验 Kantorovich 输运对偶及势函数，检查代价、可积
 
 输入本身为加权树时，按 [树度量证书](references/tree-metric-transport.md) 构造精确耦合并核对子树切割失衡和对偶势。一般图的距离和最优生成树条件须另证。
 
+## 有限实轴概率律的 Wasserstein–1
+
+给定两个有限支撑的实轴概率律时，按[一维 Wasserstein–1 证书](references/finite-scalar-wasserstein.md)构造单调耦合和匹配的 1-Lipschitz 势。它只处理精确有理原子和质量为一的输入。弱收敛本身不控制 W1，涉及极限时另列一阶矩尾部条件。
+
 ## 带附加线性等式的有限输运
 
 给定有理多边缘耦合、逐格代价和附加期望等式时，用 [有限原始对偶证书](references/finite-constrained-transport.md)核验势函数、自由符号乘子、松弛与最优值。

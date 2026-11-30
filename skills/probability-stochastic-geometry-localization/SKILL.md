@@ -29,6 +29,10 @@ The scoped source interfaces and their hypotheses are in
 4. **Maxima.** A one-route marginal and a finite pair expectation do not bound
    the supremum over countably many endpoints in one network.  Preserve the
    maximum as open until a maximal or tail estimate is proved.
+5. **Finite region table.** For an explicitly bounded counting-measure table,
+   use [the region-stabilization ledger](references/finite-region-stabilization.md)
+   to check decreasing regions, score locality, and interval consistency.  It
+   certifies the supplied finite table, not a Poisson CLT.
 
 This skill excludes recursive-tree two-leaf limits.  Route that problem to
 `probability-random-recursive-trees-asymptotics`.  Use

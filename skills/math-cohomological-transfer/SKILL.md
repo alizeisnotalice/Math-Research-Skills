@@ -18,6 +18,7 @@ description: 核验链复形权截断、Mayer–Vietoris 条件、图状神经�
 - [CM 四因子与行列式的全共轭平衡](references/openai-cm-balance-switch-wave24.md)。对给定 CM 嵌入、复共轭和符号函数，运行 `scripts/check_cm_balance_switch.py` 核验四因子切换或每个标量共轭处的行列式平衡。它保留 CM 供给、pair tensor、表示论和代数对应为调用方前提。
 - [Coordinate-root character support and Gale ranks](references/gale-character-support-ranks.md)。给定根阶、有限角色、完全交维数和环境坐标数，精确核验角色支撑、\(\binom{s-2}{d}\) 秩、投影后的 Gale 对偶维数；仅在满支撑时记录来源给出的完美配对秩。
 - [有限链转移证书](references/wave19-finite-chain-certificates.md)。对已给的有限基链/上链数据，精确核验有理 Mayer--Vietoris 覆盖、\(\mathbb F_2\) cocycle--coboundary 消失或标记边界基的链映射；不从有限证书推出稳定、无限或几何结论。
+- [有限 \(p\)-群的最短循环商链](references/cyclic-pgroup-subnormal-chain-wave27.md)。对显式乘法表和嵌入子群，运行 `scripts/check_finite_pgroup_cyclic_chain.py`，穷举有限子群、逐段核验正规性与循环商，给出最短链及对应有限群输入上的色性损失数。它推广旧的加法阿贝尔群算例，不构造谱或计算 Morava K-同调。
 
 ## OpenAI 原稿中的方法
 

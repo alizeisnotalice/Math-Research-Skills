@@ -9,6 +9,8 @@ Use this skill for a specified finite poset, graph-labeling peak family, or exac
 
 For a fixed poset, count linear extensions with the ideal or maximal-element recurrence and weight exact-sampling branches by completion counts. For graph peaks, use the descending-order recurrence only after proving its state retains every future constraint. The direct strict-local-maximum predicate differs from source conventions that exclude vertices of degree zero or one.
 
+For a two-row partition poset and an incomparable pair in different rows, use `scripts/certify_two_row_pair_order.py` when the pair has either Theorem 4.2 orientation. It checks the source's one-parameter blocking expansion against an independent finite ideal recurrence and returns the exact numerator and denominator of the pair-order probability. Read [the two-row certificate](references/two-row-pair-order.md) for its input conditions and exclusions.
+
 A conjunction of comparisons can form one poset event. Peak constraints often contain disjunctions over neighbors, so they need not be linear extensions of one poset. An encoding by a union needs a disjointness proof or correct overlap weights. Keep exact counting, approximate counting, approximate sampling, and exact sampling distinct.
 
 The free-boundary-square calculation covers only sizes 2, 3, and 4, with independent permutation enumeration through size 3 and one finite sampler trace. It does not yield a growing-square, torus, cycle, Eden-growth, regular-tree, or fixed-metric-subdivision theorem.

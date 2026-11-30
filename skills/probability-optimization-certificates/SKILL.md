@@ -21,7 +21,25 @@ Read [the proof-type taxonomy](references/proof-type-taxonomy.md), then delegate
 - fully enumerated Boolean/count/marginal moment laws with pointwise polynomial duals to [finite moment duality](../probability-moment-polynomial-duality/SKILL.md); and
 - polynomial SOS/moment hierarchies to [moment-SOS certificates](../math-c03-moment-sos-certificates/SKILL.md).
 
+The generalized-moment primal-dual framework recorded as source `75068ca1…` belongs to [B03](../math-b03-generalized-moments/SKILL.md). This skill may record the finite optimization ledger around a B03 call, while B03 owns its measure-level hypotheses, duality, and attainment conditions.
+
 For a finite cover, MIP, branch tree, SAT/SMT, Sturm, Krawczyk, or source-specific probability encoding, retain this skill's [method guide](references/method.md). Check exact feasibility, signs, branch coverage, certificate identity, and objective direction; solver output is only a candidate. Treat strong duality, attainment, complementary slackness, relaxation exactness, and limiting transfer as separate claims.
+
+## Exact polyhedral facial chains
+
+For a supplied feasible nonnegative slack system and explicit reducing
+multipliers, run:
+
+```sh
+python3 scripts/check_nonnegative_facial_chain.py \
+  --input examples/nonnegative-facial-chain-positive.json
+```
+
+The checker verifies the exact row-space, nonnegativity, annihilation, and
+strict-reduction conditions for each coordinate-face step.  It certifies the
+finite face that must contain every feasible slack.  It does not infer minimal
+face, strong duality, or a stochastic-model conclusion.  Read [the finite
+facial-chain scope](references/nonnegative-facial-chain.md) before use.
 
 ## Evidence and source scope
 

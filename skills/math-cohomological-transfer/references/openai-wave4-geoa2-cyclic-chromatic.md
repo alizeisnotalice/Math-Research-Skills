@@ -6,4 +6,4 @@ Source: OpenAI, *Cyclic length and chromatic fixed-point loss*, 24 September 202
 \[
  r_n(G,H)=\ell(G,H).
 \]
-The operation is to verify the embedded subgroup and an actual subnormal cyclic-quotient chain before using the upper-bound transfer. The included exact checker only computes this combinatorial chain length for explicit finite additive abelian p-groups. It does not construct spectra, prove the lower bound, or cover nonabelian inputs. Locus: physical pp. 1, 4--5, 20, and 29--30.
+The operation is to verify the embedded subgroup and an actual subnormal cyclic-quotient chain before using the upper-bound transfer. The legacy additive checker computes this length for explicit finite abelian p-groups. The newer multiplication-table checker exhaustively computes it for finite p-groups within its declared enumeration bound, so Theorem 1.1 supplies the stated finite-input equality. Neither checker constructs spectra or computes Morava K-homology. Locus: physical pp. 1, 4--5, 20, and 29--30.

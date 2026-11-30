@@ -1,0 +1,15 @@
+{
+  "attestations": {
+    "projective_q_factorial_terminal_fourfold": true,
+    "effective_q_cartier_boundary": true,
+    "single_smooth_label_at_generic_surface_center": true,
+    "label_support_is_complete": true
+  },
+  "boundary_coefficient": "3/4",
+  "claimed_echoes": [
+    {"order_label": 1, "order_transverse": 1, "log_discrepancy": "5/4"},
+    {"order_label": 2, "order_transverse": 1, "log_discrepancy": "3/2"},
+    {"order_label": 3, "order_transverse": 1, "log_discrepancy": "7/4"},
+    {"order_label": 4, "order_transverse": 1, "log_discrepancy": "2"}
+  ]
+}

@@ -34,3 +34,4 @@ python3 scripts/edge_deck_audit.py G.json --pattern F.json
 
 - [度有序 Kruskal 非桥分量证书](references/degree-ordered-kruskal-nonbridge.md)
 - [根树像的度乘积上界](references/spanning-tree-degree-product.md)。给定一棵根生成树时，精确核对 Lemma 2.2(2) 的置换像计数和度乘积上界。
+- [截断子数度数和](references/degree-truncated-child-sum.md)。给定根树、置换和子数受限的顶点集时，将 Lemma 2.2(3) 的对数估计化为可精确核对的整数乘积不等式。

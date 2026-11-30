@@ -242,6 +242,9 @@
 - 第五批定向筛选。no-adopt。The arXiv:2511.01849v7 source gives useful Gumbel-moment identities, but its gamma-derivative Bell-polynomial content is already represented by the installed gamma recurrence tooling. Its transcendence claims depend on Shidlovskii applications and do not establish irrationality of gamma. 定位。physical pp. 1-2, 5; 15-page PDF 后续条件。A distinct adoption would need a new, fully specified generalized-constant computation not reducible to the existing Bell/gamma-zeta interface.
 - 复核记录。2026-11-26T18:35:59+08:00。scoped-reference。statement。
 - 本次依据。Physical pp. 2 and 5--6 give Gumbel-moment identities and derivative/transcendence statements, but the finite gamma/Bell recurrence interface already covers the computable derivative content. Its arithmetic conclusions do not decide irrationality of Euler's constant.。定位。Definitions and identities (5)--(10), physical p. 2; Theorem 1 and proof, pp. 5--6。全卷 15 页。后续条件。A new admission needs a fully specified generalized-constant computation that is not reducible to the installed gamma/Bell interface; preserve any Shidlovskii hypotheses for arithmetic claims.。
+- 复核记录。2026-11-30T21:42:14+08:00。adopted-local。component。
+- 已采用构件。Exact finite alternating-series enclosure for generalized Eta constants eta(r)=gamma(r)+delta(r)/e. For r=1 it retains delta/e and does not enclose gamma alone or imply gamma irrationality.。 [math-euler-constant-irrationality](../../../math-euler-constant-irrationality/references/gumbel-eta-alternating-interval.md)
+- 采用范围。Michael R. Powers, arXiv:2511.01849v7, 13 Apr 2026; no published version located。物理页 physical pp. 1--2: equations (5), (7)--(9)。 [主来源](https://arxiv.org/abs/2511.01849)
 
 ## G57 · Special values of derivatives of L-series and generalized Stieltjes constants
 

@@ -511,3 +511,12 @@
 - 本机原文定位。Local arXiv PDF pp.1-4: introduction, purity and duality theorems. Formal article: Annals of Mathematics 151 (2000), 705-740; arXiv:math/0003238v1.
 - 核对范围。Part I defines arithmetic and Nilsson-Gevrey series and proves purity/duality for a minimal polynomial-coefficient differential operator. For s not equal to 0 it controls nontrivial singularities and exchanges order s at 0 with -s at infinity; for s=0 it is the G-function/Fuchsian regime. These are conditional-on-hypotheses structural tools, not a gamma irrationality theorem.
 - 依赖与状态。Application requires a verified holonomic arithmetic (Nilsson-)Gevrey representation, minimal annihilator, correct sign/order s, and the specified sector/Stokes qualification in the duality statement. The use of p-adic analysis for the s=0/G-operator portion cannot be silently replaced by an archimedean statement. foundational-framework
+
+### 59 · Generalized Eta constants from Gumbel moments
+
+- 版本与身份。Michael R. Powers, arXiv:2511.01849v7, dated 13 Apr 2026; no published version was located in this review. SHA-256 为 `d21affc210dfe9ba7d57c6233052be25f165b6ea305ad83f6c4e4cafea49d40b`。
+- 本机原文定位。08:G52; local physical pp. 1--2, equations (5)--(9).
+- 核对范围。The displayed identity defines \(\eta(r)=-r!\sum_{k\ge1}(-1)^k/(k^r k!)\) and gives \(\eta(r)=\gamma(r)+\delta(r)/e\), hence \(\eta(1)=\gamma+\delta/e\).  For every supplied finite order and truncation, the terms have decreasing positive magnitudes, so an alternating-series enclosure is independently checkable with rational arithmetic.
+- 依赖与状态。The interval component uses only equations (5), (7)--(9) and the elementary alternating-series remainder theorem. It does not rely on the preprint's subsequent claims about algebraic independence or transcendence, and it cannot isolate \(\gamma\) from \(\eta(1)\). adopted-local — finite generalized-Eta enclosure and rational candidate exclusion only.
+- 复核记录。2026-11-30T21:40:00+08:00。adopted-local。component。
+- 已采用构件。For \(r\ge0\), compute two consecutive exact partial sums as strict endpoints for \(\eta(r)\). [方法说明](gumbel-eta-alternating-interval.md)。

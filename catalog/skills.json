@@ -2391,7 +2391,10 @@
       "title": "Probability measures and convergence",
       "description": "Analyze weak convergence, tightness, conditional laws, changing integrands, and martingale-problem limits. Use when a proof passes from stochastic models to limits of probability measures or needs a precise convergence mode.",
       "category": "probability",
-      "path": "skills/probability-measure-convergence/SKILL.md"
+      "path": "skills/probability-measure-convergence/SKILL.md",
+      "requires": [
+        "math-d01-kantorovich-duality"
+      ]
     },
     {
       "name": "probability-moment-polynomial-duality",
