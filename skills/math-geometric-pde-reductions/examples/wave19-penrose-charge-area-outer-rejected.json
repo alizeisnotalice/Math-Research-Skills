@@ -1,0 +1,6 @@
+{
+  "m": "10/3",
+  "q": "3",
+  "x": "5",
+  "purpose": "Outer-branch failure: 2*m*x < x^2+q^2."
+}

@@ -1,7 +1,7 @@
-# 固定本机来源
+# 固定来源
 
-下列页码均指本机保存 PDF 的页码；页级文本提取位于
-`/Volumes/data/CodexTemp/Math-Research-Skills/openai-corpus.gruR7ANo/pages/`。
+下列页码均指固定 PDF 的物理页；页级文本提取和本地 SHA-256 核对属于私有
+验收记录，不构成公开 skill 的路径依赖。
 
 | 用途 | 本机文献 | SHA-256 | 页码与核对内容 |
 |---|---|---|---|

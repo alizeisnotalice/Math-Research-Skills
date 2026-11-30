@@ -1,0 +1,6 @@
+{
+  "n": 91,
+  "base": 2,
+  "prime_powers": ["7^1", "13^1"],
+  "expected_order": 12
+}

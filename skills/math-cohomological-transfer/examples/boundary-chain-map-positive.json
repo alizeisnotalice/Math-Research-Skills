@@ -1,0 +1,7 @@
+{
+  "mode": "boundary-preserving-chain-map-q",
+  "source": {"chain_dimensions": [2, 1], "differentials": {"1": [[-1], [1]]}},
+  "target": {"chain_dimensions": [2, 1], "differentials": {"1": [[-1], [1]]}},
+  "maps": {"0": [[1, 0], [0, 1]], "1": [[1]]},
+  "fixed_boundary_pairs": [{"degree": 0, "source": 0, "target": 0}]
+}

@@ -12,6 +12,17 @@ description: 核对已给定的余留映射、整系数转移、链提升、格�
 - 在升 HNN 扩展中先给有限表示和统一有界链填充或等价链提升。逐层检查使用的有限性级别。
 - 在有限对称张量范畴中列出刚性、精确性、对称性与单位对象的数据，再检查纤维函子所需的每条兼容关系。
 
+## 有限转移见证
+
+当所需步骤已归结为有限代数图式时，先运行
+`scripts/finite_transfer_witness.py`，再调用原稿定理。它只做三个窄检验：
+
+- `--envelope` 在有限群代数模型中核对幂等包络恒等式；它不构造万能群，也不证明 `F∞`。
+- `--coefficient FILE` 核对给定有限素域系数短正合列；它不建立某个 scheme 的 K 理论系数列。
+- `--norm FILE` 核对范数检测器的剩余度/赋值同余门槛；它不构造转移、局部化类或 Gersten 反例。
+
+输入格式和精确结论见[有限转移见证](references/openai-wave19-finite-transport-witnesses.md)。正输出时另行保留输入 JSON、原样 stdout、系数素数和原稿特有假设；负输出是该有限图式的停止条件。正输出只认证该有限计算。
+
 输出原输入、用到的关系、可直接推出的局部条件，以及仍须提供的独立同调、几何或范畴假设。
 
 ## OpenAI 原稿中的方法
@@ -25,3 +36,4 @@ description: 核对已给定的余留映射、整系数转移、链提升、格�
 - [Degree-three ramified Gersten construction](references/openai-wave5-gersten-degree-three.md)
 - [Integral coefficient K-theory transfer obstruction](references/openai-wave5-gersten-integral-transfer.md)
 - [Finite symmetric tensor fiber-functor proposal](references/wave5-openai-residual03-fiber-functors.md)
+- [Exact finite transport witnesses](references/openai-wave19-finite-transport-witnesses.md)

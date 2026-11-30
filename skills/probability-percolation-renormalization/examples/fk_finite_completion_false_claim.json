@@ -1,0 +1,9 @@
+{
+  "vertices": 4,
+  "q": "1",
+  "boundary_wiring": [[0, 3]],
+  "edges": [[0, 1, "1"], [1, 2, "1"], [2, 3, "1"], [0, 3, "1"]],
+  "revealed": {"0": "open"},
+  "completion": {"1": "open", "2": "closed"},
+  "claimed_lower_bound": "1/2"
+}

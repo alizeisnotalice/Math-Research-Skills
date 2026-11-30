@@ -130,3 +130,7 @@ for the path algebra of `1 -> 2`; it checks the sole nontrivial mediant witness
 in that example.  It does **not** decide presilting membership for a general
 presentation: those witnesses must be supplied and checked by exact Hom-complex
 linear algebra.
+
+## 有限精确构件
+
+- [有限截断理想的首项与 Hilbert 剖面](references/finite-truncated-monomial-extraction-wave19.md)

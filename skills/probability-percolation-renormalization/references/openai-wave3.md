@@ -8,8 +8,8 @@ Scoped reference. For each source retain its finite graph, boundary wiring, inde
 - `b14b09c2088272ae1f3b135cf349f6dbf05aa81e9cb66fc629396a8ac518d10b`, FK interface: finite Euler loop law gives `ell=2k_xi(A)+|A|+c_xi`, hence `d^ell=d^c_xi q^{k_xi(A)}d^{|A|}` for `d=sqrt(q)`; use only the fixed planar cap completion and retain its boundary constant `c_xi`.
 - `d5167e3fe5fb85f402954437c9474fb3ccfa518f8a5e8be92d8d572475410947`, physical pp. 1, 5--7: finite arbitrary-pin Ising/FK conditional-ratio factor and external critical-collar route.  `scripts/ising_fk_buffer_certificate.py` exactly checks a supplied finite rational instance; it does not create the crossing/collar input or stopping-band limit.
 - `d0fd0c30ada6a1f0d1548054d84aa89cda9cfab54672020e2675302ba548c376`, physical pp. 40--47: occupation comparison retains the full-bulk-collar, conditional-redraw, and source limit order.  The finite checker is only a compatible local comparison gate.
-- `c054f7856b32267e12bd228b3a510739f9d8c7a00eb1bd7e549093745866c45d`, held: Scoped reference. Boundary Pfaffian and screening are required.
-- `d2ffa94ece599e88cd64e2dddab2ec80ca09f8ecba01a5933ccc6c3796875766`, held: Scoped reference. Loop surgery requires source positive completion and separated wall data.
+- `c054f7856b32267e12bd228b3a510739f9d8c7a00eb1bd7e549093745866c45d`, physical p. 22: the finite two-pairing cap-change identity is admitted in [the Wave 19 certificate](openai-wave19-fk-cap-change.md).  Boundary Pfaffian, screening, and all limiting claims remain held.
+- `d2ffa94ece599e88cd64e2dddab2ec80ca09f8ecba01a5933ccc6c3796875766`, physical pp. 9--12: the positive-cap induced-partition conditional law and bounded finite completion are admitted in [the Wave 19 certificate](openai-wave19-fk-finite-completion.md).  Collar screening, loop surgery beyond its local finite step, and all scale-limit claims remain held.
 
 ## 固定来源
 

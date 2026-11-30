@@ -1,0 +1,8 @@
+{
+  "q": 12,
+  "rank": 2,
+  "components": {
+    "2": {"exponent": 2, "generators": [[1, 0]]},
+    "3": {"exponent": 1, "generators": [[0, 1]]}
+  }
+}

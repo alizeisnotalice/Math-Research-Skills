@@ -1,0 +1,6 @@
+{
+  "m": "17/5",
+  "q": "3",
+  "x": "5",
+  "purpose": "Outer-branch equality: 2*m*x=x^2+q^2. x is r_A in dimension 3 or X_A=r_A^(n-2) in the high-dimensional paper."
+}

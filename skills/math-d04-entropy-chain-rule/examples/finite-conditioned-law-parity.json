@@ -1,0 +1,21 @@
+{
+  "coordinates": ["selector", "a", "b", "c"],
+  "atoms": [
+    {"values": ["0", "0", "0", "0"], "p": "1/8"},
+    {"values": ["1", "0", "0", "1"], "p": "1/8"},
+    {"values": ["1", "0", "1", "0"], "p": "1/8"},
+    {"values": ["0", "0", "1", "1"], "p": "1/8"},
+    {"values": ["1", "1", "0", "0"], "p": "1/8"},
+    {"values": ["0", "1", "0", "1"], "p": "1/8"},
+    {"values": ["0", "1", "1", "0"], "p": "1/8"},
+    {"values": ["1", "1", "1", "1"], "p": "1/8"}
+  ],
+  "condition": {"coordinate": "selector", "accepted_values": ["0"]},
+  "preserve_marginals": [["a"], ["b"], ["c"], ["a", "b"], ["a", "c"], ["b", "c"], ["a", "b", "c"]],
+  "product_marginals": [["a", "b"], ["a", "c"], ["b", "c"], ["a", "b", "c"]],
+  "entropy_budget": {
+    "word_coordinates": ["a", "b", "c"],
+    "likely_probability_at_least": "1/8",
+    "per_likely_word_bad_event_upper": "1/128"
+  }
+}

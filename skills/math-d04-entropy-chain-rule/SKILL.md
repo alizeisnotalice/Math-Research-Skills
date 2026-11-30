@@ -52,6 +52,7 @@ description: 使用熵链式分解分析联合与条件分布，核对可测性�
 - [Entropy cancellation on dissociated labels](references/wave4-combinatorics-1-rokhlin-entropy-cancellation.md)
 - [Averaged grid entropy calculus](references/wave4-combinatorics-1-self-similar-entropy.md)
 - [Finite averaged-grid entropy checker](references/wave16-averaged-grid-entropy-tool.md)
+- [Finite entropy and protected-conditioning ledger](references/wave19-finite-entropy-conditioning.md)
 
 ## 有限原子平均网格熵检查器
 
@@ -69,3 +70,15 @@ description: 使用熵链式分解分析联合与条件分布，核对可测性�
 一般紧支撑律、无原子律、熵率极限、exact-dimensional 性或维数公式的证明。
 具体来源、页码、SHA 与反例边界见
 [有限平均网格熵检查器](references/wave16-averaged-grid-entropy-tool.md)。
+
+## 有限词熵与条件律账本
+
+对于有限、显式、概率为有理数的联合律，运行
+`python3 tools/finite_entropy_conditioning.py INPUT.json --interval-terms 80`。输入必须单列选择器事件、
+要保持的边缘律和需要检验为乘积的坐标组。输出对条件概率、边缘相等和乘积分解均作精确有理核对；
+词熵端点用 L03 的有理对数区间给出。若一个有限词预算还使用“每个典型词的坏事件上界”，该上界
+必须是外部解析论证或独立证书给出的有理上界，不能由浮点指数替代。
+
+该工具只认证给定有限表及给定事件的结果。特别地，受保护的两两/真子组边缘不推出全联合律不变，
+一次有限验收也不推出 (H(W_n)=o(n))、选择律极限、混合、熵率或任何渐近结论。方法依据、四篇来源的
+精确范围和两个夹具命令见[有限词熵与条件律账本](references/wave19-finite-entropy-conditioning.md)。

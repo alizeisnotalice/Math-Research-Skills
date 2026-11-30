@@ -1,0 +1,11 @@
+{
+  "tasks": [
+    {
+      "kind": "cyclic_slice_character_counts",
+      "modulus": 6,
+      "character_weights": [2, 4, 0],
+      "cutoff": 5,
+      "character": 1
+    }
+  ]
+}

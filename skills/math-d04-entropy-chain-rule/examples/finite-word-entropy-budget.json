@@ -1,0 +1,16 @@
+{
+  "coordinates": ["selector", "word"],
+  "atoms": [
+    {"values": ["keep", "00"], "p": "1/2"},
+    {"values": ["keep", "01"], "p": "1/4"},
+    {"values": ["keep", "10"], "p": "1/8"},
+    {"values": ["keep", "11"], "p": "1/8"}
+  ],
+  "condition": {"coordinate": "selector", "accepted_values": ["keep"]},
+  "preserve_marginals": [["word"]],
+  "entropy_budget": {
+    "word_coordinates": ["word"],
+    "likely_probability_at_least": "1/4",
+    "per_likely_word_bad_event_upper": "1/100"
+  }
+}

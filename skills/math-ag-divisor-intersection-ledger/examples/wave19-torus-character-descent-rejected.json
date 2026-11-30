@@ -1,0 +1,12 @@
+{
+  "attestations": {
+    "character_lattice_fixed": true,
+    "section_weight_table_exact": true,
+    "factor_characters_exact": true
+  },
+  "character_lattice_rank": 1,
+  "degree": 3,
+  "linearization_shift_per_degree": [2],
+  "section_characters": [[-3], [-2], [-1], [0], [1], [2], [3]],
+  "product_factor_characters": [[0], [3], [-2]]
+}

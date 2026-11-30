@@ -27,7 +27,9 @@ Hilbert 基或谱分解、参数矩阵/核 A(λ)、输入输出测度、所声�
 5. P-3da1b59567d35c36第3节的两侧行列和给√(RC)界；第4节的正PSD逐项乘子是另一命题。有限正半定 H 可作 Gram 分解 H=LL*；由 (H∘A)_{ij}=H_{ij}A_{ij} 的因子化可独立得 ||H∘A||_{2→2}≤(max_i h_ii)||A||_{2→2}。这不是行列和检验，也不提供参数族的一致界。
 6. 对有限同尺寸矩阵，若 `H=LM*`、`h_ij=Σ_r l_ir conjugate(m_jr)`，且 `D_L=sup_iΣ_r|l_ir|²<∞`、`D_M=sup_jΣ_r|m_jr|²<∞`，则 **F05-LMSTAR-005** 的独立有限支撑证明给出 `||H∘A||_(2→2)≤√(D_LD_M)||A||_(2→2)`：对有限支撑测试向量展开乘积，按因子指标 `r` 求和，以 `||A||` 控制每项，再对 `r` 用 Cauchy–Schwarz 和两个行 `ℓ²` 上界。此界不要求 `H⪰0`，也不等于两侧行列和 Schur 检验。来源 §4 (4.6)–(4.10) 的正向版本及可选积分/非方阵扩展另作来源定位；当前原子证明只认证有限矩阵。**F05-BENNETT-006** 单独登记 Bennett 逆向：作者在 (4.11) 转述其定理，有限/无限矩阵上若 Schur 乘子对所有同尺寸 `A` 一致有界为 `D`，其中 `D_L=sup_p Σ_r|l_pr|²`、`D_M=sup_q Σ_r|m_qr|²`，则每个 `ε>0` 存在 `H=LM*` 因子化且 `√(D_LD_M)<D+ε`。它保持 `citation_only`，不得据此认证 Bennett/Peller 的外部证明。
 7. survey 的 Stieltjes 双算子积分模型要求 Λ、M 为可测空间，E(dλ)、F(dμ) 是同一可分 Hilbert 空间 H 上的完备正交谱测度（E(Λ)=F(M)=I）；双算子积分按文中所述意义存在。若可测核有因子化 h(μ,λ)=∫_X m(μ,x)l(λ,x)dx，其中 X 带非负 σ 有限测度 dx，且 C_m=esssup_μ∫|m(μ,x)|²dx、C_l=esssup_λ∫|l(λ,x)|²dx 均有限，则 survey 转述的估计分别为 ‖T_h‖_{B(H)→B(H)}≤√(C_mC_l) 与 ‖T_h‖_{S₁(H)→S₁(H)}≤√(C_mC_l)。这是作者转述 Birman–Solomyak 结果，未独立证明；Peller 的反向因子化刻画也只是转述。有界 h、矩阵行列界或 PSD Schur 界均不能替代上述谱测度和因子证书。
-8. 参数端点、极点、零权及正交谱块分别检查；常数1的有限Weyl谱/奇异值幂和比较也不提供具体A(λ)一致界。范数统一界不证明核逐点收敛、Hilbert矩阵最优权或任何私人谱接口。
+8. **F05-PORT-AVG-007（有限端口闭合）**：只有在已给出有限被动端口系统、可逆块及其散射矩阵后，才可写单端口闭合 `S_z=A+gamma uu^T`，其中 `z=(w+i)/(w-i)`、`gamma=z/(1-zb)`；中心化实数据的能量差按来源物理页7的恒等式展开，再以条件均值 `E[gamma|F]` 得比较。`check_passive_port_averaging.py` 只严格重放实对称二端口、零条件均值的有理数特例；它不构造被动矩阵、不处理非零均值，也不推出谱局域化。见[被动端口闭合来源卡](references/openai-passive-port-2026.md)。
+9. **F05-WEIGHT-SCHUR-008（双侧质量账本）**：对于 `Tf(i)=sum_j K(i,j)f(j)nu(j)`，分别以实际源/靶质量核对 `sum_j|K(i,j)|nu(j)<=R` 和 `sum_i|K(i,j)|mu(i)<=C`，才可得 `||T||^2<=RC`。同一联合归一化若确实在两个方向成立可生成这两个账本，但单向计数不能。`check_symmetric_weighted_schur.py` 以有理算术检查有限证书；它不认证理想--物理转移、其对数指数或数论模式假设。见[图转移来源卡](references/ideal-to-physical-graph-transfer-arithmetic-1.md)。
+10. 参数端点、极点、零权及正交谱块分别检查；常数1的有限Weyl谱/奇异值幂和比较也不提供具体A(λ)一致界。范数统一界不证明核逐点收敛、Hilbert矩阵最优权或任何私人谱接口。
 
 ## 证据与失败处理
 
@@ -42,9 +44,9 @@ Hilbert 基或谱分解、参数矩阵/核 A(λ)、输入输出测度、所声�
 
 ## OpenAI 原稿中的方法
 
-- [Ideal-to-physical graph transfer](references/ideal-to-physical-graph-transfer-arithmetic-1.md)
-
 - [Passive port Schur interface](references/openai-passive-port-2026.md)
+
+- [Ideal-to-physical graph transfer](references/ideal-to-physical-graph-transfer-arithmetic-1.md)
 - [Self-adjoint edge resolvent transfer](references/self-adjoint-edge-resolvent-transfer.md)
 
 - [Ward-Laplacian deletion interface](references/openai-ward-laplacian-2026.md)

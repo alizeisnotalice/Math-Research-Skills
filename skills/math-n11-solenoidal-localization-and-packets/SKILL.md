@@ -24,6 +24,7 @@ description: 将局部轴对称不可压缩模型嵌入受迫 Navier--Stokes 场
 - 时间重参数 (u(t,x)=g'(t)W(g(t),x)) 只保留所有有限逻辑时间当且仅当 (g) 单调且满射到 ([0,\infty))。仅有 (g'>0) 不足以排除有限总时钟。
 - 环面 Helmholtz 投影能把均值零体力投影到无散度部分，却改变压力。它没有全空间紧支撑结论。
 - 有限盒输运要求源盒彼此不交、目标盒彼此不交和每个线性部分的正对角行列式为 (1)。源与目标两个族之间允许相交，需要用停车和障碍绕行论证实际过程的分离。
+- 对有限个有理矩形的输入，先运行 `scripts/check_affine_instruction_gate.py`：`reciprocal_planar` 模式严格检查每个二维正对角比例之积为 (1) 以及源/目标两族各自的正间隙；`sheet_normal` 模式严格检查法向比例为二维面积比例的倒数。它只认证端点仿射数据和体积账本，不能替代中间脉冲、截断或 PDE 残差的证明。分别读取[互易矩形门槛](references/openai-reciprocal-affine-gate.md)和[正对角补偿路径](references/openai-positive-diagonal-compensation.md)。
 
 ## 模式 C：无外力 Euler 的 WKB 波包账本
 

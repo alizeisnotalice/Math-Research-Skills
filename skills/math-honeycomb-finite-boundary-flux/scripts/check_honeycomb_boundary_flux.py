@@ -130,29 +130,80 @@ def coefficient_sum(terms):
     return tuple(result)
 
 
-def verify(payload):
-    faces, incidences, entry, convex = read_domain(payload)
-    exits, collisions = defaultdict(int), defaultdict(int)
-    stack = [(entry, frozenset((entry[0],)), 0)]
+def walk_terms(faces, incidences, entry, marked_edge=None, stop_at_cut=False):
+    exits, collisions, marked = defaultdict(int), defaultdict(int), defaultdict(int)
+    stack = [(entry, frozenset((entry[0],)), 0, False)]
     while stack:
-        (face, arrival), seen, turn = stack.pop()
+        (face, arrival), seen, turn, crossed = stack.pop()
         for step in (-1, 1):
             side = (arrival+step) % 3
             a, b = faces[face][side], faces[face][(side+1) % 3]
-            mates = incidences[edge_key(a, b)]
+            edge = edge_key(a, b)
+            mates = incidences[edge]
             winding = turn-step
+            weight = len(seen), winding
             if len(mates) == 1:
-                exits[(len(seen), winding)] += 1
+                exits[weight] += 1
+                if crossed:
+                    marked[weight] += 1
+                continue
+            if stop_at_cut and edge == marked_edge:
+                marked[weight] += 1
                 continue
             other = next(mate for mate in mates if mate[0] != face)
             if other[0] in seen:
-                collisions[(len(seen), winding)] += 1
+                collisions[weight] += 1
             else:
-                stack.append((other, seen | {other[0]}, winding))
+                stack.append((other, seen | {other[0]}, winding, crossed or edge == marked_edge))
+    return exits, collisions, marked
 
+
+def check_cut(faces, incidences, edge):
+    count = 0
+    total_visits = [Fraction(0)] * 8
+    total_stops = [Fraction(0)] * 8
+    comparisons = []
+    for boundary, mates in sorted(incidences.items()):
+        if len(mates) != 1:
+            continue
+        entry = mates[0]
+        exits, collisions, visiting = walk_terms(faces, incidences, entry, edge)
+        exterior, cut_collisions, stopping = walk_terms(faces, incidences, entry, edge, stop_at_cut=True)
+        visiting_flux = coefficient_sum(visiting)
+        stopping_flux = coefficient_sum(stopping)
+        exterior_flux = coefficient_sum(exterior)
+        conserved = (
+            coefficient_sum(exits) == ONE
+            and not any(coefficient_sum(collisions))
+            and not any(coefficient_sum(cut_collisions))
+            and tuple(a+b for a,b in zip(exterior_flux, stopping_flux)) == ONE
+        )
+        count += 1
+        for i in range(8):
+            total_visits[i] += visiting_flux[i]
+            total_stops[i] += stopping_flux[i]
+        comparisons.append({
+            "entry_edge": [list(vertex) for vertex in boundary],
+            "visit_flux_matches_cut_flux": visiting_flux == stopping_flux,
+            "uncut_and_cut_conserve_signed_flux": conserved,
+        })
+    return {
+        "marked_internal_edge": [list(vertex) for vertex in edge],
+        "boundary_sources": count,
+        "visit_flux_from_all_sources": list(map(str, total_visits)),
+        "cut_flux_from_all_sources": list(map(str, total_stops)),
+        "per_source_checks": comparisons,
+        "cut_identity_verified": all(row["visit_flux_matches_cut_flux"]
+                                     and row["uncut_and_cut_conserve_signed_flux"] for row in comparisons),
+    }
+
+
+def verify(payload):
+    faces, incidences, entry, convex = read_domain(payload)
+    exits, collisions, _ = walk_terms(faces, incidences, entry)
     flux = coefficient_sum(exits)
     collision_flux = coefficient_sum(collisions)
-    return {
+    result = {
         "triangles": len(faces),
         "convex_boundary": convex,
         "exiting_paths": sum(exits.values()),
@@ -163,7 +214,17 @@ def verify(payload):
         "signed_identity_verified": flux == ONE and not any(collision_flux),
         "all_exit_turns_at_most_pi": all(abs(turn) <= 3 for _, turn in exits),
     }
-
+    if "marked_internal_edge" in payload:
+        marked = payload["marked_internal_edge"]
+        if not isinstance(marked, list) or len(marked) != 2:
+            raise ValueError("marked_internal_edge must list two vertices")
+        edge = edge_key(*map(vertex, marked))
+        if len(incidences.get(edge, ())) != 2:
+            raise ValueError("marked_internal_edge must be shared by two domain faces")
+        if not convex:
+            raise ValueError("the internal cut comparison requires a convex tile domain")
+        result["cut_comparison"] = check_cut(faces, incidences, edge)
+    return result
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -174,7 +235,8 @@ def main():
     except (ValueError, OSError) as error:
         parser.error(str(error))
     print(json.dumps(result, indent=2))
-    return 0 if result["signed_identity_verified"] else 1
+    cut_valid = result.get("cut_comparison", {}).get("cut_identity_verified", True)
+    return 0 if result["signed_identity_verified"] and cut_valid else 1
 
 
 if __name__ == "__main__":

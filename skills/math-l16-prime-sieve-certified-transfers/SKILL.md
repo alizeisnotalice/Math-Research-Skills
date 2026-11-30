@@ -109,6 +109,8 @@ reservoir 的正下界以及 uniform complete-splitting bound 均为外部/重�
 
 - [Finite-field tree comparison](references/finite-field-tree-comparison.md)
 - [Exact dyadic order-trial bookkeeping](references/openai-exact-dyadic-order-trials-2026.md)
+- [Certified order from a supplied factor tree](references/openai-certified-order-from-factor-tree.md)
+- [Auxiliary quadratic-discriminant local conditions](references/openai-auxiliary-quadratic-discriminants.md)
 - [Twist and Kummer local interfaces](references/twist-kummer-local-interfaces.md)
 
 - [Rough-cell Buchstab proxies](references/rough-cell-buchstab-proxies.md)
@@ -127,3 +129,13 @@ reservoir 的正下界以及 uniform complete-splitting bound 均为外部/重�
 - [等差类欧拉积的对数截断](references/euler-products-ap-explicit-tail-ext0045.md)
 
 - [端点费用的有限移位探测](references/allahyar-endpoint-cost-detection.md)
+
+## 已给出因子树的精确阶与二次域局部条件
+
+当输入已经包含正整数的完整素数幂分解时，使用
+`scripts/certified_order_from_factor_tree.py` 逐项重建 \(\varphi(m)\)，再以整除
+测试从 \(\varphi(m)\) 消去多余素因子，得到指定单位的精确乘法阶；它不寻找
+或认证输入分解。对固定 \(N,p,D,D'\)，使用
+`scripts/audit_auxiliary_quadratic_discriminants.py` 精确核对负奇基本判别式、
+\(2Np\) 上的分裂符号、互素性以及来源给出的一个 CRT 充分同余模式。二者只
+认证有限整数输入；不推出正密度、解析秩、Selmer 维数或 Heegner 点性质。

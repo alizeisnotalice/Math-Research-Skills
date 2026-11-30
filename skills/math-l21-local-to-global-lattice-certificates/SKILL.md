@@ -49,6 +49,20 @@ description: 用有限商模的主分解拼接指定局部整格，并核对乘�
 \]
 这里的均匀性是给定 Haar 输入后得到的结论，不能在局部选择并非单位陪集时照搬。
 
+## 有限主分解接口
+
+当有限商已经是 \((\mathbb Z/q\mathbb Z)^r\)，且每个 \(p\)-primary
+分量的子模由显式生成元给出时，运行
+`scripts/check_primary_gluing.py INPUT.json`。它穷尽有限商，核对 CRT 映射和
+拼接子模的基数，并给出其在 \(\mathbb Z^r\) 中逆像的指数。正、反例见
+`examples/primary_gluing_positive.json` 与
+`examples/primary_gluing_reject_missing_prime.json`。完整输入契约、状态上限和
+不能越过的局部单位/饱和门槛见
+[有限主分解接口](references/finite-primary-gluing-interface.md)。
+
+这个检查器只是有限商层：它不能从生成元推出 \(L_p=\xi_pt_pO_p\)，不能验证
+\(t_p\in R_p^\times\)、\(RL=I\)，也不能由有限一致性推出全局强逼近。
+
 ## 反例门槛
 
 以 \(R=\mathbb Z[i]\)、\(O=\mathbb Z+2\mathbb Zi\)、\(I=R\)、\(q=2\) 为例。两个单位平移得到
@@ -73,6 +87,12 @@ description: 用有限商模的主分解拼接指定局部整格，并核对乘�
 - [Low-Selmer BSD exact finite-factor ledger](references/low-selmer-bsd-exact-ledger.md)。在已经认证的全 p-幂 Selmer corank 不超过一时，运行 `scripts/check_low_selmer_bsd_ledger.py` 精确核对 BSD 商、torsion 平方及指定 p-adic valuation。它不计算 Selmer 群或 L 值。
 
 - [Local and rational lattice stage for hypersurface germs](references/hypersurface-lattice-approximation.md)
+
+- [Finite primary gluing interface](references/finite-primary-gluing-interface.md)
 - [Two-adic determinant polynomial law](references/two-adic-determinant-polynomial-law.md)
+
+  对有限整数乘法表，`scripts/check_two_dimensional_determinant.py INPUT.json`
+  以符号整数算术展开 Lemma 2.2 的二次式并核对乘法性；它不是 two-adic
+  连续性、稠密经典点或 Galois 表示存在性的认证。
 
 - [Dyadic representation normalization](references/dyadic-representation-normalization.md)

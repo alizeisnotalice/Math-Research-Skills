@@ -1,0 +1,8 @@
+{
+  "conductor": 11,
+  "selected_prime": 3,
+  "D": -95,
+  "D_prime": -4751,
+  "expected_all_support_primes_split": true,
+  "expected_jacobi_D_over_abs_D_prime": 1
+}

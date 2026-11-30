@@ -1,0 +1,7 @@
+{
+  "elements": ["1", "s"],
+  "unit": 0,
+  "multiplication": [[0, 1], [1, 0]],
+  "trace": [2, 0],
+  "determinant": [1, -1]
+}

@@ -1,0 +1,5 @@
+{
+  "mode": "mayer-vietoris-q",
+  "complex": {"chain_dimensions": [2, 1], "differentials": {"1": [[-1], [1]]}},
+  "cover": {"a": {"0": [0], "1": [0]}, "b": {"0": [1], "1": []}}
+}

@@ -24,9 +24,11 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 
 - [Block-barrier weighted inverse](references/openai-block-barrier-weighted-inverse.md)
 - [Hard-sphere delta-plane slice bounds](references/openai-hard-sphere-delta-plane-slices.md)
+- [硬球碰撞的精确平面与能量](references/openai-collision-plane-wave19.md)。给定有理入射向量及反射法向或指定出射点，检查碰撞球、共轭出射点及能量。
 - [Isolated crossing cleaning](references/openai-isolated-crossing-cleaning.md)
 - [Mumford–Shah collar localization](references/openai-mumford-shah-collar-localization.md)
 - [Penrose deformation and mass interfaces](references/openai-penrose-interfaces-wave4-spectral2.md)
+- [带电 Penrose 的面积幂门槛](references/openai-wave19-penrose-charge-area-interface.md)。用有理数按面积幂与电荷阈值核对条件质量下界。
 - [Full-frontier Penrose power gate (Family 260)](references/openai-full-frontier-penrose-power-gate-wave17.md)。在调用者已分别给出完整前沿、外极小性、局部周长极小性、非负可积标量曲率和渐近平坦端的前提下，以精确有理数核对 Penrose 数值端点，或核对带明确面积保留和加性质量损失的变形数据是否通过必要数值门槛；它不验证这些几何前提，亦不从通过门槛推出时空 Penrose 不等式。
 - [Small-mass gain bound](references/openai-small-mass-gain-bound.md)
 - [Sobolev homeomorphism regular points](references/openai-sobolev-homeomorphism-regular-points.md)
@@ -46,10 +48,11 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 - [OpenAI geometry wave 3b: source-bound analytic interfaces](references/openai-geometry-wave-3b.md)
 - [Harmonic-frame raising/lowering form](references/openai-harmonic-frame-raising-lowering.md)
 - [Infinity-harmonic linear lift](references/openai-infinity-harmonic-linear-lift.md)
+- [无穷拉普拉斯的接触抬升](references/openai-infty-lift-contact-wave19.md)。复算给定接触梯度和 Hessian 的二次收缩与符号。
 - [Localized virial interval pairs](references/openai-localized-virial-interval-pairs.md)
 - [Product-Hessian extension test](references/openai-product-hessian-extension.md)
 - [Family-365 planar product-Hessian strict-margin gate](references/openai-family365-planar-product-hessian-gate.md)。对两个二维因子的调用者给定正交适配标架，以有理数精确核对局部条件 (3.7)；它只是一项前提门槛，不构造延拓或逆问题结论。
-- [Retarded-characteristic Jacobian](references/openai-retarded-characteristic-jacobian.md)
+- [Retarded-characteristic Jacobian](references/openai-retarded-characteristic-jacobian.md)。给定光锥点和两条亚光速速度，核对源速度因子、移动接收者导数和固定源时空间 Jacobian。
 
 - [OpenAI geometry wave 2: scoped analytic transfers](references/openai-geometry-wave-2.md)
 

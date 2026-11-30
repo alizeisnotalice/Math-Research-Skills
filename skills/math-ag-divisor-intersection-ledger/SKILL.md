@@ -91,3 +91,8 @@ flatness、normalized length、Koszul 高同调消失、generic separability、L
 - [Nef lines, monomial orders, and birational descent](references/nef-threshold-and-descent.md)
 
 - [Crepant principal-relation transfer](references/crepant-principal-relation-transfer.md)
+
+## 有限精确构件
+
+- [有限环面权与角色移位](references/wave19-torus-character-descent.md)
+- [循环赋值切片与 Gauss 长度卷积](references/openai-finite-valuation-slices-wave19.md)
