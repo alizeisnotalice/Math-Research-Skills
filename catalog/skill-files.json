@@ -170,6 +170,30 @@
       "mode": 420
     },
     {
+      "path": "skills/lean-formal-proof/SKILL.md",
+      "sha256": "5877b091b6bef44b228abcfa4188ddb011fb8446bec6016e97d576a3bb95dfa8",
+      "bytes": 3183,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-formal-proof/examples/LeanProofSmoke.lean",
+      "sha256": "f18449e9a96249af20fbb9629b28396be7528e33b639749c97cbfd8296074164",
+      "bytes": 372,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-formal-proof/references/interactive.md",
+      "sha256": "885a4b9d5605ccd8c5902ac17eb63f49d56a1a7572aedc7e9bccc005d428af83",
+      "bytes": 1728,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-formal-proof/references/replay.md",
+      "sha256": "f273835f2b140922795d899dd862ab8e8172e00b2873629517188355c48f07d5",
+      "bytes": 3105,
+      "mode": 420
+    },
+    {
       "path": "skills/literature-download/SKILL.md",
       "sha256": "ba265adada6debc0ee50f33066028443b746b4efa456694f560200bdbfcbf4e8",
       "bytes": 630,
@@ -16029,8 +16053,8 @@
     },
     {
       "path": "skills/math-tool-router/SKILL.md",
-      "sha256": "5a1c2529fa0a8a6f6da7249702f1f1bbe07d4d4f2a0022da1cb62e7b0bb8fcc0",
-      "bytes": 10741,
+      "sha256": "4021a201d16b2e094eb16c4f417f64e960f42610001a1e48e737a76bb8fd21cf",
+      "bytes": 10977,
       "mode": 420
     },
     {
