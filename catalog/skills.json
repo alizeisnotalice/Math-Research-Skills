@@ -148,7 +148,7 @@
     {
       "name": "lean-theorem-audit",
       "title": "Lean 4 定理审计",
-      "description": "核对 Lean 4 已构建的定理声明与独立转写的目标命题，并按公理名单验收传递依赖。适用于论文 Lean 附件、补证后的交付验收和 CI 回归。",
+      "description": "核对 Lean 4 已构建的定理声明与独立转写的目标命题，可用显式等价桥接命题，并按公理名单验收传递依赖。适用于论文 Lean 附件、补证后的交付验收和 CI 回归。",
       "category": "tools",
       "path": "skills/lean-theorem-audit/SKILL.md"
     },

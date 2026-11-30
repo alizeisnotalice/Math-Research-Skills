@@ -31,6 +31,7 @@ For porosity of a nested M-adic limit set, match the retention model, survival e
 - [Exact finite Ising--FK buffer certificate](references/openai-wave17-ising-fk-collar.md)
 - [Exact finite FK cap completion and finite-energy certificate](references/openai-wave19-fk-finite-completion.md)
 - [Exact FK two-pairing cap change](references/openai-wave19-fk-cap-change.md)
+- [Finite two-through-band occupation gate](references/openai-wave25-fk-occupation-two-through.md)
 - [Exact Voronoi merging-forest ledger](references/openai-voronoi-merging-forest-ledger.md)
 - [Exact four-wall cap identity certificate](references/openai-voronoi-four-wall-cap.md)
 - [O(n) annular multiscale frequency ledger](references/openai-on-multiscale-frequency-ledger.md)

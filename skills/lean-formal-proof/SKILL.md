@@ -30,4 +30,10 @@ lake build +MyProject.Topic:olean
 - 核对编译通过的声明与原数学目标是否一致。需要额外的内核重放时，在匹配工具链下对已经构建的模块运行实际可用的检查器。分别报告构建、传递公理、重放与论文对应的结果。正式附件的执行和报告细节见 [构建与重放](references/replay.md)。
 - 保存版本、模块、声明、关键命令、退出状态与输出。用 [Lean 样例](examples/LeanProofSmoke.lean) 测试本机 toolchain 和公理输出。样例证明一个任意自然数列表的恒等式和一个具体有限比较。
 
+## 固定上游 Comparator 工件
+
+对外部项目宣称以 Comparator 把 challenge 与 solution 对照时，先把它当作独立的验收层，而不是 Lean 的构建同义词。先固定仓库提交、`lean-toolchain`、Lake manifest 和 challenge 的 JSON 配置；再分别报告：源码锁定、模块构建、声明配对、Comparator、公理清单及内核重放。缺少任一层就只报告已完成层，不能由源码文本或本机不同版本的 Lean smoke 推出上游证明已经接受。
+
+OpenAI Math 中 CM Abelian Hodge 工件的已核定位和无下载锁定检查，见 [固定上游重放](references/openai-cm-hodge-upstream.md)。在已有该固定仓库的本地副本时，运行 [锁定检查脚本](scripts/check_pinned_openai_cm.sh)；它不会 clone、更新依赖或安装 Comparator。
+
 逐步诊断参考 [Lean 官方证明技能](https://github.com/leanprover/skills/blob/main/skills/lean-proof/SKILL.md)。

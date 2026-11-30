@@ -111,6 +111,11 @@ description: 审查矩阵乘法张量提取中的直接和形状、辅助张量�
 
 - [Even-spin tensor saturation](references/openai-spin-204.md)
 
+  对 type-D 的已给定极值权重链，运行
+  `scripts/check_even_spin_fixed_flag_chain.py`；它只核验固定旗标下
+  Lemmas 2.3--2.4 的有限前提和 root-lattice 一致性，不从通过结果外推
+  饱和定理或一般张量秩界。
+
 - [Equal-or-far finite-field filter](references/openai-equal-or-far-filter.md)
 
 ## 补充来源中的方法

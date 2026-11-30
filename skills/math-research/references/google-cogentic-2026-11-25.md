@@ -120,3 +120,7 @@
 ## 第 24 批构件复核
 
 - Google Research Cogentic fixed publication commit 4a7bc8ab0bc770e71a259b7966c500496b99010a, 2026-11-25; master listing checked 2026-11-30，物理页 8--10 (47 physical pages)。Finite connected graph and supplied rooted spanning tree. Exactly enumerate tree-edge-preserving bijections and independently recurse over injective tree images, then certify the Lemma 2.2(2) degree-product upper bound. This does not assume or prove an edge-deck collision, the Möbius lower bound, the density obstruction, or the linear-density reconstruction theorem.。 [math-edge-deck-reconstruction-audit](../../math-edge-deck-reconstruction-audit/references/spanning-tree-degree-product.md) · [固定原稿](https://github.com/google-research/google-research/blob/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/edge_reconstruction/paper.pdf)
+
+## 第 25 批构件复核
+
+- fixed 4a7bc8ab0bc770e71a259b7966c500496b99010a; current master checked 2026-11-30，物理页 physical p. 5; PDF 37 pages。finite product conditioning and KL additivity; depends on a supplied full-support rational product law and supplied zero rectangle. Exact dyadic KL-budget certificate only. It does not establish KL stability, Gaussian rounding, Lemma 3.2, or Theorem 1.1.。 [math-logrank-rectangle-rank-halving](../../math-logrank-rectangle-rank-halving/references/product-conditioning-kl-budget.md) · [固定原稿](https://github.com/google-research/google-research/blob/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/logrank_conjecture/paper.pdf)

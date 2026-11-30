@@ -33,5 +33,11 @@ mixing conclusion.  For a supplied regular graph with a claimed Ramanujan-type
 bound, use [rational inertia](references/regular-graph-rational-inertia.md).
 It checks one adjacency matrix and does not construct a family.
 
+For one finite reversible chain on a fixed state space, [the
+Diaconis--Stroock path certificate](references/diaconis-stroock-path-bound.md)
+gives a direct lower bound on its Poincare gap from explicitly selected paths.
+It is not the two-chain comparison route, and it requires the path load and
+reversibility to be checked exactly.
+
 Historical evidence outside the installed package is located through
 [the evidence guide](../math-research/references/evidence.md).

@@ -47,9 +47,20 @@ description: 推导 Gibbs 变分与熵对偶，检查参考测度、归一化、
 
 给定同边长立方体中的固定标签占据律及已认证的硬核形式域时，用[硬核立方体占据账本](references/hardcore-cube-occupancy-energy.md)精确汇总碰撞对数，生成 Lemma 3.1 所要求的带 \(\sqrt3\) 系数下界。该工具只核验右端的有限占据账本，形式域、零延拓和每个立方体的切片能量条件由调用方提供。
 
+## 有限 pair-effect 消除账本
+
+若一个**已给定**的有限 contraction gate 已写为 \(G=\sum_\xi c_\xi M_\xi\)，每个 monomial 至多有 \(r\) 个 normalized pair effects，且所有分支能附加同一个 normalized garbage vector，则可用[有限 pair-effect 消除账本](references/openai-peps-pair-effect-elimination-2026.md)选择平方样本数 \(m\)，精确检查
+\[
+ \lVert\widetilde G_m-G\otimes|\Gamma_m\rangle\rVert
+ \leq r\sum_\xi|c_\xi|/\sqrt m.
+\]
+运行 `scripts/pair_effect_elimination_ledger.py --input examples/pair-effect-elimination-positive.json`。程序只认证此数值账本及 \(K m^r\) 的展开项数上界；它不验证 contraction、pair-state、公共 garbage、门的实际实现或任何 PEPS/面积律结论。
+
 ## OpenAI 原稿中的方法
 
 - [Finite conditional-entropy and fidelity components](references/openai-network-entropy-2026.md)
+
+- [Finite pair-effect elimination ledger](references/openai-peps-pair-effect-elimination-2026.md)
 
 - [Finite-mode Fock energy and Gibbs regularization](references/openai-fock-entropy-2026.md)
 

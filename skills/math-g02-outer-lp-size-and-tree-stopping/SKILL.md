@@ -47,3 +47,4 @@ description: 使用外测度 Lp、大小函数和树停止方法，核对外测�
 ## OpenAI 原稿中的方法
 
 - [Selected-sequence and labelled-lift references](references/openai-direct-wave-3.md)
+- 给定有限的点、带斜率的标签和关联图时，用 `scripts/check_weighted_projection_hypotheses.py` 核对非负质量、积测度与投影覆盖。默认检查网格格子。加 `--all-balls` 穷举覆盖任意圆心和区间端点的候选；此模式下才可加 `--assume-rho-in-regime` 记录带原稿小尺度条件的结论。 [加权投影归约](references/openai-direct-wave-25-bochner-projection.md)

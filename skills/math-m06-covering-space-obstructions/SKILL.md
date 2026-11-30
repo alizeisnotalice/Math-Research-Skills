@@ -52,4 +52,10 @@ H_2(Y;L)=0.
 - [Hyperbolic one-relator hierarchy interfaces](references/openai-one-relator-hierarchy-wave4-spectral2.md)
 - [Triangle-link and Salvetti-coset interfaces](references/openai-triangle-salvetti-wave4-spectral-1.md)
 
+对于自由群中有限生成的候选边群，Stallings 核图可以精确反驳一个
+强惰性前提：运行 `python3 scripts/check_strong_inertia_witness.py`。它把给定
+`E,S` 的纤维积双陪集账本与 `rbar(S)` 相比；失败即排除源文的 (3.1)，
+但通过只覆盖这个指定的 `S`，并不证明对所有 `S` 的强惰性。输入格式、
+正反例和 HNN/渐近前提的边界见[有限强惰性障碍](references/strong-inertia-stallings-obstruction.md)。
+
 若有限欧氏三角复形的每个角链接已列为精确有理角度，读[三角链接度量证书](references/triangle-link-metric-certificates.md)，并运行其检查器。它认证链接闭路下界和指定转角距离，几何复形及其全局结论仍须逐项给出。

@@ -1,0 +1,19 @@
+{
+  "alphabet": ["a", "b"],
+  "E": {
+    "vertices": ["e"],
+    "base": "e",
+    "edges": [
+      {"u": "e", "v": "e", "label": "a"},
+      {"u": "e", "v": "e", "label": "b"}
+    ]
+  },
+  "S": {
+    "vertices": ["s"],
+    "base": "s",
+    "edges": [
+      {"u": "s", "v": "s", "label": "a"},
+      {"u": "s", "v": "s", "label": "b"}
+    ]
+  }
+}

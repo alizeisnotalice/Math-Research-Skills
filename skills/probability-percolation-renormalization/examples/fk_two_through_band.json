@@ -1,0 +1,16 @@
+{
+  "inner_ports": ["i_primal", "i_dual", "i_a", "i_b"],
+  "outer_ports": ["o_primal", "o_dual", "o_a", "o_b"],
+  "band_pairs": [
+    ["i_primal", "o_primal"],
+    ["i_dual", "o_dual"],
+    ["i_a", "i_b"],
+    ["o_a", "o_b"]
+  ],
+  "inner_completions": [
+    [["i_primal", "i_dual"], ["i_a", "i_b"]],
+    [["i_primal", "i_a"], ["i_dual", "i_b"]]
+  ],
+  "segment_start": {"primal_port": "i_primal", "dual_port": "i_dual"},
+  "disk_start": {"primal_port": "i_primal", "dual_port": "i_dual"}
+}

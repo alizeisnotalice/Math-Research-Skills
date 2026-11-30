@@ -10,7 +10,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 工作 | 执行路线 |
 | --- | --- |
 | Lean 4 形式化、证明修复或模块重放 | 用 [Lean 4 形式化证明](../lean-formal-proof/SKILL.md) 核对工具链、构建目标和证明。 |
-| 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立编写的目标命题及公理名单。 |
+| 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立目标命题、显式等价桥接及各自的公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
 | 欧拉常数的有理区间、连分数和对数线性形式 | 按所给输入选择 [欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)，运行相应的精确 Python 脚本。 |
 | 有理安全值、单色矩形分割树、边卡组反演、静态价格 LP、有限群关系与平方根见证 | 按 [Google Cogentic 构件索引](../math-research/references/google-cogentic-2026-11-25.md) 选择精确算术或枚举脚本。 |
@@ -49,6 +49,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 无向简单图的分组路径与商图部件覆盖 | 用 [路由和提升证书](../math-edge-disjoint-routing-certificates/SKILL.md) 做有限搜索或按边精确核验。 |
 | 给定二元拟阵的自对偶表示及混合装填/覆盖 | 用 [二元拟阵证书](../math-binary-matroid-certificates/SKILL.md) 核验限制张成、收缩独立性，并返回两组独立覆盖。 |
 | 鞅的时间一致穿越、有限 Lotka–Nagaev、Milstein 或两样本 U 统计量 | 选 [鞅穿越账本](../probability-martingale-stopping/references/time-uniform-crossing.md)、[Galton–Watson 条件证书](../math-h01-uniform-cramer-moderate-deviations/references/lotka-nagaev-gw-moderate-deviation.md)、[Milstein 离散化](../probability-sde-discretization-deviations/SKILL.md) 或 [两样本 U 统计量](../probability-two-sample-u-statistics/SKILL.md)。 |
+| 有限点及标签的投影覆盖、有限可逆链的谱隙 | 用 [加权投影](../math-g02-outer-lp-size-and-tree-stopping/references/openai-direct-wave-25-bochner-projection.md) 精确核对球、区间和积质量，或用 [路径拥塞](../probability-spectral-perturbation-certificates/references/diaconis-stroock-path-bound.md) 核验给定路由及谱隙下界。 |
 | 有理半空间多面体的右端项扰动、面维数和最短步行 | 用 [多面体关联室](../math-polytope-incidence-chambers/SKILL.md) 做完整独立基的精确比较。 |
 | 数值线性代数、ODE、优化、MAT 数据 | 按工具箱、已有代码和精度在当前 MATLAB MCP、MATLAB CLI 或 Python 数值栈之间选择。MATLAB 执行细节见 [MATLAB 工具说明](../math-research/references/tools.md#matlab)。 |
 | MATLAB 绘图和 FIG | `matlab-plotting`。保存可复现源码及实际导出文件。 |

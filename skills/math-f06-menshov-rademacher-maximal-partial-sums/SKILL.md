@@ -62,4 +62,19 @@ L² 空间中的有限正交系 (fₙ)、可选系数、固定次序及前缀个
 
 - [OpenAI: `L log L` Fourier-layer assembly](references/openai-wave4-algebra3-llogl-assembly.md)
 
+### 有界密度选择下的有限高度层账本
+
+当对象确为单位圆上一个带符号非负分量的高度层
+`q_j`，且已经由原稿 Theorem 10.1 为每个归一化密度给出同一常数的
+`G_rho` 选择时，运行
+`scripts/check_llogl_height_layer_ledger.py`。它核对
+`m_j`、`d_j=2j+1+log^-(m_j)`、归一化密度上界和有限的
+`sum m_j d_j` 账本，并把好集补集及极大积分的逐层代价显式列出。
+
+它**不**构造 `G_rho`，不证明 Theorem 10.1，也不从有限层推出几乎处处
+Fourier 收敛或弱型界。无限层的点态结论还须分别给出可和性、
+Borel--Cantelli、Tonelli、每个有界层的 Proposition 10.2 与固定 `N` 的
+逐项 Fourier 恒等式。完整输入格式、数值证据边界及正/拒绝案例见
+[高度层账本](references/openai-wave25-height-layer-ledger.md)。
+
 - [Finite block oscillation and Hilbert van der Corput](references/openai-direct-wave-2.md)

@@ -24,6 +24,7 @@ description: 检验 Carleson 测度的盒、帐篷与嵌入条件，核对几何
 
 1. 先定义实际T(Q)/S(Q)、底测度、尺度及边界，验证正Borel测度局部有限；写sup_Q μ(T(Q))/σ(Q)，不能只验根盒。
 2. 有限过滤树的系数packing检每个J的Σ_{I⊆J}α_I≤Cσ(J)；有互不交子分割与统一mass流时可用已检查4C嵌入构件，树外多参数盒条件须另证。
+   对来自 dyadic `A_2` 权重的 Slavin 系数，先单列权重、dyadic lattice、`A_2` 窗口、`Φ` 和差分归一化。只有 `c_{Φ,J}(w)=|J|Φ(<w>_J<w^{-1}>_J)R_J(w)` 与来源定义逐项相符时，才可计算其有限子树 Carleson 比值；这不是任意盒测度或一般嵌入的替代。对 `Φ=1` 的四叶严格见证可运行 `scripts/slavin_dyadic_window_witness.py --case balanced-9-over-8`；它以有理数核对每个 dyadic 窗口，并只证该指定见证满足严格的 `C<8 log Q`，不声称来源的全体权重结论。来源版本、范围及未采用的 sharp-constant 分支见 [Slavin weighted-window source card](references/slavin-weighted-window.md)。
 3. 解析/调和空间的嵌入与反向kernel测试按指定空间定理，先明确核范数归一化；普通盒packing不自动证明所有reproducing-kernel thesis。
 4. 邻近 P-e9e9211495f0b20e 限 domain Ω⊂R^{d+1}, d≥1。性质 (a) 是：对每个有界调和 u、x∈∂Ω、0<r<diam(Ω)，r^{-d}∫_{B(x,r)∩Ω}|∇u(y)|² dist(y,∂Ω)dy≤C||u||∞²。不是任意度量 Carleson 测试。
 5. 同源性质 (b) 是：对每个有界调和 u 与 0<ε<1，存在 g∈W^{1,1}_{loc}(Ω)，||u−g||∞<ε，且存在 C=C(ε,Ω)，对所有 x∈∂Ω、r>0，r^{-d}∫_{B(x,r)∩Ω}|∇g(y)|dy≤C。Theorem 1.1 A 向只需存在 Ω̃⊂Ω、∂Ω⊂∂Ω̃ 且 ∂Ω̃ UR，即推出 (a),(b)；B 向还需 Ω 满足 corkscrew (1.4)+CDC (1.7)，并有 (a) 或 (b) 任一项，才推出这样的 UR 超域。Theorem 1.2 两向均要求 Ω 满足 (1.4),(1.7)，ε₀依赖两几何常数。A 向：若 (a) 或 (b) 成立，则对每个 0<ε<ε₀ 存在 C(ε)，对任意 x∈∂Ω、R>0、p_j∈Ω∩B(x,R) 及两两不交 E_j⊂∂Ω，只要 ω(p_j,E_j,Ω)≥1−ε，就有 Σ_j dist(p_j,∂Ω)^d≤C(ε)R^d。B 向：若对某个固定 0<ε<ε₀，存在有限常数 C 使上述 (1.10),(1.11)⇒(1.12) 对所有可行情形成立，则 (a),(b) 成立。不得简写成纯几何 packing 或一般盒测试。

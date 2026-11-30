@@ -59,6 +59,7 @@ python3 scripts/check_rank_halving_tree.py examples/nonmonochromatic-leaf.json
 ## Google Cogentic 的有限证书
 
 - [低密度乘积测度下的零单色矩形](references/cogentic-low-density-zero-rectangle.md)
+- [零矩形条件化的精确 KL 预算](references/product-conditioning-kl-budget.md)
 
 ## Google Cogentic 有限构件
 

@@ -14,6 +14,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 - **有限 \([n/m]\) 指数 Padé 与 Hurwitz 余项：** 用 [Prévost–Hurwitz](../math-prevost-hurwitz-pade-remainder/SKILL.md) 核对接触阶及有符号余项，保留 \(H_s\)、对数和 Hurwitz 值。
 - **多重 Laguerre、Hankel、Meijer G 或行列式候选：** 分别用 [多重 Laguerre 逼近](../math-gamma-multiple-laguerre-approximants/SKILL.md)、[Hankel 正矩工具](../math-hankel-pade-certificates/SKILL.md)、[Meijer G 保守矩阵场](../math-gamma-meijer-cmf/SKILL.md) 或 [OpenAI 算术行列式构造](../math-openai-arithmetic-determinants/SKILL.md)。先分开记录原始系数、共同约分、余项和高度。
 - **给定指标的严格有限证据：** 用 [Brent–McMillan 有理区间](references/brent-mcmillan-enclosure.md)、[Poisson 调和区间](references/poisson-harmonic-enclosures.md)、[Elsner 变换](references/elsner-transform.md)、[混合形式和高度](references/mixed-log-height-audit.md)、[有限有理级数](references/finite-rational-series.md) 或下列 Gregory 系数区间。
+- **二进制位数 Vacca 截断：** 用 [Vacca 有理级数](references/finite-rational-series.md) 的精确部分和和分块正尾界。它适于有限有理候选排除；其 LCM 并未给出缩小的整线性形式。
 - **无对数的有限 Bernoulli 包络：** 用 [Bernoulli 包络区间](references/blagouchine-bernoulli-enveloping-interval.md)。它给出相邻两项之间的严格有理端点；级数本身发散，故只能在指定有限阶使用。
 - **阶乘截断的分数部分：** 用 [Hančl–Kristensen 精确残数](references/hancl-kristensen-factorial-fractional-criterion.md) 生成 \(A_N\) 的有限有理分数部分。沿此判据推出 γ 无理性，需要另证整条序列具有无理聚点或无穷多个聚点。
 - **加速的调和数与对数线性形式：** 用 [变换调和区间](references/transformed-harmonic-gamma-interval.md) 保留有限 \(S_j=H_j-\log(j+1)\) 线性形式，并合并出版版的几何余项与有理对数区间。
@@ -48,6 +49,20 @@ python3 -B scripts/gregory_series_interval.py --terms 5
 可用 [五项输入](examples/gregory-series-n5.json) 复跑。输出端点和系数都
 是精确有理数，可用于排除给定有理候选或核对 Gregory 系数。它不提供整性、
 非零性或分母增长，因而不单独给出无理性结论。
+
+### 二进制 Vacca 有理区间
+
+对整数 \(K\ge1\)，精确累加到 \(2^K-1\)，再用各二进制长度块的正尾界
+给出 \(\gamma\) 的开区间。该路线来自 Sondow 的 Vacca 位数恒等式，独立于
+Addison 的基数块核和 Gregory 系数路线。
+
+~~~sh
+python3 -B scripts/vacca_binary_interval.py --blocks 5 --candidate 1/2 --self-test
+~~~
+
+结果只认证该输入下的有限区间和有理候选排除；即使将部分和清分母，尾项也
+没有随该分母缩小，不能由此推出 \(\gamma\) 无理。细节、版本和尾界证明见
+[Vacca 有理级数说明](references/finite-rational-series.md)。
 
 ### Bernoulli 有理包络（有限阶）
 

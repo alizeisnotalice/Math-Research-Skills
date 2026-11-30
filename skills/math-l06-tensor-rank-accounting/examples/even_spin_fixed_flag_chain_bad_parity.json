@@ -1,0 +1,10 @@
+{
+  "rank": 4,
+  "h0": [6, 4, 2, 0],
+  "target_xi": [8, 6, 2, 0],
+  "segments": [
+    {"theta": [1, 0, 0, 0], "weyl_word": [1]},
+    {"theta": [2, 0, 0, 0], "weyl_word": []}
+  ],
+  "bruhat_extensions": [[1]]
+}

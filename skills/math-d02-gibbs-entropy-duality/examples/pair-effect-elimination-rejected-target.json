@@ -1,0 +1,7 @@
+{
+  "coefficients": ["1/2", "-1/3", "7/6"],
+  "pair_effects_per_monomial": 3,
+  "sample_count": 144,
+  "original_monomial_count": 2,
+  "target_error": "1/4"
+}

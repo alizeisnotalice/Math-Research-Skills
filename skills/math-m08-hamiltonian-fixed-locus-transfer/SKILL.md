@@ -77,6 +77,23 @@ description: 用有限阶或 involution Hamiltonian 映射上的不变小扰动�
 
 若已有相邻把手的有限整数边界矩阵，可运行 [单位枢轴消元复算](scripts/check_handle_pivot_cancellation.py)。它精确检查原文的区块 \(\partial_2=\begin{psmallmatrix}1&a\\v&B\end{psmallmatrix}\)、\(\partial_1=(0\ d)\) 满足 \(dv=dB=0\)，并给出消元后的 \(B-va\)。它明确拒绝“非零但不等于 1”的枢轴和非链复形输入；它不验证把手滑动、Whitney 圆盘、领口控制或 Hamiltonian 实现。输入格式及来源定位见[单位枢轴说明](references/openai-wave4-geob2-augmentation-row-handle.md)。
 
+## 固定端点驻链的有限 twist/pass-map 账本
+
+若离散生成函数 \(S\) 已给出一条有限链 \(\theta_0,\ldots,\theta_q\)，先单独核对
+\[
+0<\theta_{j+1}-\theta_j<\kappa,\qquad
+\theta_q=\theta_0+2\pi\ell,
+\]
+以及每个内点的驻定式
+\[
+S_2(\theta_{j-1},\theta_j)+S_1(\theta_j,\theta_{j+1})=0.
+\]
+定义 \(p_j=-S_1(\theta_j,\theta_{j+1})\)（\(j<q\)）和
+\(p_q=S_2(\theta_{q-1},\theta_q)\)。这些等式逐段给出有限的 pass-map
+\(\widetilde T(\theta_j,p_j)=(\theta_{j+1},p_{j+1})\)。仅在**已由其他论证**确认初态位于各自不变、且对应有理转数唯一的图时，才能从端点角度推出 \(p_q=p_0\)。
+
+运行 [驻链精确账本](scripts/check_stationary_twist_chain.py)；`--case positive` 以有理数复算正例，三个 `bad-*` 例分别拒绝非严格小步长、内点非驻定及端点动量未闭合。输入角度按 \(2\pi\) 归一化，故端点写成 `turns[q]=turns[0]+winding`。该程序只核对有限导数/动量记录，不能建立不变图、图的唯一性、rotation plateau 排除、caustic 正则性或任何渐近结论。详见[驻链构件说明](references/wave25-caustic-stationary-chain-ledger.md)。
+
 ## 固定来源和范围
 
 - OpenAI, *Three fixed points on the symplectic quadric threefold*, PDF pp. 3–5, Proposition 2.1 和 Lemma 2.2，SHA-256 `bebf04613245ab3cd52f29724c9fe43e2943c07dfabd96fb21fd5394f175c474`。原文的 quadric 与三临界点构造不在本技能的默认结论内。[固定原文](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/paper.pdf)
@@ -92,3 +109,4 @@ description: 用有限阶或 involution Hamiltonian 映射上的不变小扰动�
 - [Lorentz-model geodesic and flat interface](references/wave4-combinatorics-1-lorentz-flat-metric.md)
 - [Standard-map four-point comparison](references/wave4-combinatorics-1-standard-map-four-point.md)
 - [Transverse rigidity for triangular billiards](references/wave4-combinatorics-1-triangular-billiard-rigidity.md)
+- [Fixed-endpoint stationary twist-chain ledger](references/wave25-caustic-stationary-chain-ledger.md)

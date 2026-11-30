@@ -60,6 +60,25 @@ python3 scripts/ag_divisor_intersection_ledger.py examples/wave17-coefficient-tr
 
 使用[光滑一维因子的赋值扩张](references/smooth-factor-valuation.md)。给定有限正 log-discrepancy 的除子赋值，核对 Gauss 扩张后长度主项和归一化。
 
+## 有理凸除子分解的截面转移
+
+当同一模型上的精确关系
+\(D=\lambda E_1+(1-\lambda)E_2\) 已经给定，且一份非零
+\(n\lambda E_1\)-截面和若干 \(n(1-\lambda)E_2\)-截面已列出时，使用
+scripts/check_convex_divisor_section_transfer.py 逐素除子重放乘法
+\(u\mapsto su\in H^0(nD)\)。它要求 \(n\lambda\) 与
+\(n(1-\lambda)\) 都是整数，拒绝浮点数和任何输入/输出极点不等式失败。
+
+~~~
+python3 scripts/check_convex_divisor_section_transfer.py examples/convex-divisor-section-transfer-positive.json
+python3 scripts/check_convex_divisor_section_transfer.py examples/convex-divisor-section-transfer-rejected.json
+~~~
+
+它不同于同一除子取整系统内的 rounded_section_multiplier：这里核验的是两个
+不同 \(\mathbb Q\)-除子经**精确凸关系**汇入目标除子的有限截面族。只有已给出的
+关系、共同函数域、非零乘子及完整素除子支持可用；不构造 Hodge line、弱正性、
+大除子或完整线性系。来源与边界见[有理凸除子截面转移](references/convex-divisor-section-transfer-wave25.md)。
+
 ## OpenAI 原稿中的方法
 
 - [Stable torus quotient: bounded metric and natural-invariant section return](references/openai-last-b-wave6.md)

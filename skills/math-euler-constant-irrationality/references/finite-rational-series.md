@@ -89,6 +89,27 @@ non-rigorous decimal sanity check: for \(K=5\), the observed errors were
 \(\log(4/\pi)-S_K^-\).  Those decimals are evidence of an implementation
 check; (T), not the decimals, is the certificate.
 
+### Executable exact replay
+
+Run the checked implementation with no floating-point arithmetic:
+
+```sh
+python3 -B scripts/vacca_binary_interval.py --blocks 5 --candidate 1/2 --self-test
+```
+
+It computes the digit lengths two ways: the recurrence (R), used in the
+partial sum, and the independent binary-length operation in its self-test.
+For `blocks=5`, the output has exactly
+\[
+ S_5=\frac{5415006898610558271900391}{10370762141252826907994400},
+ \qquad \gamma-S_5<\frac7{64}.
+\]
+Thus the certified interval excludes \(1/2\).  The rejection case
+`--blocks 0` must exit with an input error.  The interval is open at both
+ends because every omitted summand is positive and the displayed tail bound
+is strict.  The program records both scaled endpoints \(qS_K-p\) and
+\(q(S_K+B_K)-p\) before declaring an optional candidate excluded.
+
 ### Irrationality boundary
 
 Do not promote (V) to an irrationality criterion.  For example,

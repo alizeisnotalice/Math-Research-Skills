@@ -15,6 +15,7 @@ Fix the state space, topology, source and target laws, test class, and conclusio
 | Turn supplied finite branch sets and disjoint connectors into a cubic graph subdivision | Use the [finite cubic-skeleton lifting certificate](references/finite-cubic-skeleton-lifting.md). It checks the combinatorial pruning step in a supplied finite lifting witness and does not infer the source's local joining hypotheses. |
 | Canonically normalize a finite planar relative two-point measure | Use the [finite planar two-point normalization certificate](references/finite-planar-two-point-normalization.md). It verifies the exact susceptibility and second-moment normalization factors in dimension two; it neither supplies a limiting field nor proves positivity for an infinite measure. |
 | Conditional laws or kernels | Use the [disintegration and conditional LDP conditions](references/source-specific-limits.md#conditional-laws-disintegration-and-conditional-ldp). Specify a version, distinguish support from almost-everywhere assertions, and match topologies. |
+| Check a supplied finite stationary-SK tail-conditioned angular slice | Run `scripts/check_sk_conditional_angular_constraint.py` on exact rational data, then read [the critical-SK conditional-law scope](references/openai-critical-sk-conditioning.md#finite-tail-conditioned-angular-slice). It checks only the quadratic constraint left after the tail is fixed. |
 | Process limits | Use the [tightness, path and representation conditions](references/source-specific-limits.md#tightness-paths-and-representations). Fix the path topology and justify the continuity of evaluation or of the relevant functional. |
 | Martingale-problem or adapted-law limits | Use the [adapted-law conditions](references/source-specific-limits.md#martingale-problem-and-adapted-law-limits). Preserve the filtration, determining family and integrability needed to pass the conditional identities. |
 | A standardized law under a supplied joint perturbation | Use the [finite standardization certificate](references/standardization-perturbation.md). Pass to an asymptotic statement only after proving the required relative perturbation tends to zero. |
@@ -29,7 +30,7 @@ For stochastic optimization objectives with changing decision sets and laws, use
 - [Finite cubic-skeleton lifting certificate](references/finite-cubic-skeleton-lifting.md)
 - [Finite planar two-point normalization certificate](references/finite-planar-two-point-normalization.md)
 
-- [Critical-SK conditional-law references](references/openai-critical-sk-conditioning.md)
+- [Critical-SK conditional-law references and finite angular-slice certificate](references/openai-critical-sk-conditioning.md)
 
 ## 补充来源中的方法
 

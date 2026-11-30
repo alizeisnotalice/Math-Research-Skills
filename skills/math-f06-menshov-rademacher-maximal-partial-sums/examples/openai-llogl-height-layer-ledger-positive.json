@@ -1,0 +1,15 @@
+{
+  "source_sha256": "9a77d41e5b9b9bebd18d958c58bbbd02facb910ede62e549b8887c877b3d6492",
+  "model": "one signed nonnegative component on the unit circle",
+  "bounded_density_selection": {
+    "theorem": "Theorem 10.1",
+    "good_set": "G_rho",
+    "constant": "7",
+    "d_star": "10"
+  },
+  "layers": [
+    {"j": 3, "mass": "1/1024"},
+    {"j": 4, "mass": "1/10000"},
+    {"j": 5, "mass": "1/2"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "source_sha256": "9a77d41e5b9b9bebd18d958c58bbbd02facb910ede62e549b8887c877b3d6492",
+  "model": "one signed nonnegative component on the unit circle",
+  "layers": [
+    {"j": 2, "mass": "1/8"}
+  ]
+}
