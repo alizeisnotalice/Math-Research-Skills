@@ -56,6 +56,12 @@ description: 将有限数学条件编码为 CSP、SAT 或 SMT，核对量词、�
 
 局部填充和擦除定义有限状态图时，读[分阶段互反的局部证书](references/reciprocal-transcript-transitions.md)。
 
+## 可运行的有限证书
+
+- 给定格的布尔偏序矩阵与候选颜色矩阵时，用 [有限同余格图见证](references/wave4-pa2-congruence-graph.md#有限图见证检查) 检查单边轨道和二元并。
+- 给定平衡合并比较时，用 [有限误差预算](references/wave4-probability-b-sat-diophantine.md#平衡树的有限误差预算) 计算最大路径损失并核对指定的序列值。
+- 给定非零整数和互素因子时，用 [整除证书](references/finite-product-divisibility-transfer.md#可重放的整除证书) 核对各个幂及其乘积模数。
+
 ## OpenAI 原稿中的方法
 
 - [Conditional finite selection for sums and products](references/wave4-combinatorics-1-finite-sums-products-selection.md)

@@ -2,7 +2,7 @@
 
 Source 1. OpenAI, *Computation under Rapidly Vanishing Navier–Stokes Forcing*, physical pp.7–8 and 13–18, SHA-256 `931c07840228968ba5c7531964bb51266bdfc50915baa7f20b8ce15a57a6c551`.
 
-For a supplied scale-separated list of compact curl packets with the stated amplitude, displacement, collar, and support bounds, determine the finitely many packets meeting a given compact time window. Sum only those packets and apply the source's derivative bounds termwise to retain local finiteness and smoothness.
+For a supplied scale-separated list of compact curl packets with the stated amplitude, displacement, collar, and support bounds, determine the finitely many packets meeting a given compact time window. The finite arithmetic interface uses `s_n=C 2^((n+2)^2)`, `delta_n=2^(-s_n)`, `D_n=2^(s_n)`, and `b_n=delta_(n+1) M_(n+1)`: it checks the old-scale divisibility, `b_n<delta_n/8`, the resulting adjacent-strip gap, and the displayed derivative exponents for specified finite orders. `scripts/check_packet_budget_gate.py` performs that exponent ledger without expanding enormous rationals.
 
 This is packet bookkeeping, not a computational-realization or Navier–Stokes claim.
 

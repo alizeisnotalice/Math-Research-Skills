@@ -1,11 +1,13 @@
 # Triangle-link and Salvetti-coset interfaces
 
-Scoped reference. *A torsion-free hyperbolic group that is not residually
+Adopted finite component. *A torsion-free hyperbolic group that is not residually
 finite* (OpenAI, 23 Sep 2026), SHA-256
 `8c67817e29f63b66daf5697bb4bab7913ee7d65c5f656e6be54a6a2e856705f9`,
 physical pp. 4–6, Theorem 2.1, gives the finite Euclidean triangle-complex
 criterion in terms of cyclically reduced vertex-link lengths and cyclic-turn
-distances. [Pinned PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/paper.pdf).
+distances. The exact finite metric checker is documented in
+[triangle-link-metric-certificates.md](triangle-link-metric-certificates.md).
+[Pinned PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/a-torsion-free-hyperbolic-group-that-is-not-residually-finite-September-23-2026/paper.pdf).
 
 Scoped reference. *Harmonic heights and the Artin K(pi,1) conjecture*
 (OpenAI, 23 Sep 2026), SHA-256

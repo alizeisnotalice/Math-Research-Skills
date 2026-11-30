@@ -1,0 +1,8 @@
+{
+  "field": "Q",
+  "variables": 2,
+  "points": [["2", "3"]],
+  "jet_order": 1,
+  "monomials": [[0, 0], [1, 0], [0, 1]],
+  "expected_rank": 3
+}

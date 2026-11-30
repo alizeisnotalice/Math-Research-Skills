@@ -1,0 +1,27 @@
+{
+  "links": [
+    {
+      "vertex": "O",
+      "germs": ["l0", "l1", "r0", "r1"],
+      "edges": [
+        {"id": "o00", "u": "l0", "v": "r0", "angle": "3/5"},
+        {"id": "o01", "u": "l0", "v": "r1", "angle": "3/5"},
+        {"id": "o10", "u": "l1", "v": "r0", "angle": "3/5"},
+        {"id": "o11", "u": "l1", "v": "r1", "angle": "3/5"}
+      ]
+    },
+    {
+      "vertex": "V",
+      "germs": ["a", "b", "c", "d", "e", "f"],
+      "edges": [
+        {"u": "a", "v": "b", "angle": "1/2"},
+        {"u": "b", "v": "c", "angle": "1/2"},
+        {"u": "c", "v": "d", "angle": "1/2"},
+        {"u": "d", "v": "e", "angle": "1/2"},
+        {"u": "e", "v": "f", "angle": "1/2"},
+        {"u": "f", "v": "a", "angle": "1/2"}
+      ]
+    }
+  ],
+  "turns": [{"vertex": "V", "incoming": "a", "outgoing": "c"}]
+}

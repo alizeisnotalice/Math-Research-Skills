@@ -40,6 +40,9 @@ For finite data in the progression-compatible intersective normalization, use `s
 
 - [Collision-history partition and rooted-forest stopping](references/openai-collision-history-forest-stopping.md)
 - [Contact components and Boolean inversion](references/openai-contact-component-boolean-inversion.md)
+- For a supplied finite contact graph and initial-block subset table, use
+  `scripts/check_finite_collision_history.py`; its exact scope and source
+  boundary are in [finite collision-history checker](references/finite-collision-history-checker.md).
 - [Periodic hitting sets from finite routing tables](references/openai-direct-wave-3.md)
 
 - [Four-slope integer reconstruction and quadratic cancellation](references/openai-direct-wave-2.md)

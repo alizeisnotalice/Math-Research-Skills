@@ -134,3 +134,12 @@ linear algebra.
 ## 有限精确构件
 
 - [有限截断理想的首项与 Hilbert 剖面](references/finite-truncated-monomial-extraction-wave19.md)
+
+- [有限 Hasse jet 矩阵的精确秩](references/finite-hasse-jet-matrices-wave20.md)
+
+对给定有限单项式表、点和 jet 阶数，`scripts/check_jet_rank.py` 保留原有的有理矩阵
+输入，并新增 `Q`/`F_p` Hasse jet 输入：逐点把 `f(P+delta)` 在
+`|alpha| <= jet_order` 截断，精确计算系数矩阵的秩。它在正特征中不以普通导数或
+阶乘分母替代 Hasse 系数。交付时必须声明所给点、坐标、有限支持、截断阶数和域；
+不要从一组有限点的秩推出 rank-openness、一般点、退化、principal-parts 或 Seshadri/Nagata
+结论。具体 schema、来源页和可运行正/负例见该参考。

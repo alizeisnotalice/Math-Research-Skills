@@ -1,0 +1,9 @@
+{
+  "mode": "addressed_packets",
+  "r_a": 1,
+  "r_q": 1,
+  "input_length": 0,
+  "C": 1,
+  "n": 1,
+  "spatial_orders": [0]
+}

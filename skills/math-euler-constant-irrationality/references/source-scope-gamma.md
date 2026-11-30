@@ -213,8 +213,9 @@
 - 版本与身份。Local source is arXiv:0808.0410v1 (2008-08-04); primary version verified: Kh. Hessami Pilehrood and T. Hessami Pilehrood, Journal of Integer Sequences 13 (2010), Article 10.7.3 (received 2009-10-19; revised 2010-06-27). SHA-256 为 `998c9e2d85231a69dc229337a837cd4ab0bf2d69237f9548792d00c2508c344f`。
 - 本机原文定位。07:EXT-0018 / 08:G25; local PDF pp. 4–10, Theorems 1–5; pp. 12–15, Corollaries 9–15
 - 核对范围。Gives base-B Vacca/Ramanujan/Addison series and analytic continuation for γ_{a,b}(z) and derivatives; specializes to exact series for log(4/π), log Somos constants, log Glaisher–Kinkelin A, G/π and ζ'(2)/π². These are representation/acceleration identities, not integer-form irrationality criteria for γ.
-- 依赖与状态。Proofs expand Catalan-type integrals through a base-B generating-function identity, use uniform convergence for termwise integration, and invoke Lerch-transcendent analytic continuation and prior Sondow–Hadjicostas γ_{a,b} identities. candidate — base-B digit-series identity/acceleration component only; no conversion of convergence into an irrationality conclusion.
-
+- 依赖与状态。Proofs expand Catalan-type integrals through a base-B generating-function identity, use uniform convergence for termwise integration, and invoke Lerch-transcendent analytic continuation and prior Sondow–Hadjicostas γ_{a,b} identities. Published JIS equation (10), specialised to γ, was independently rewritten as a positive base-B rational finite sum with a blockwise rational tail certificate in `base-b-addison-gamma-enclosure.md`; the (B=2) specialisation was checked to be Addison rather than the already-installed Vacca summand. adopted-local — finite enclosure only; no conversion of convergence into an irrationality conclusion.
+- 复核记录。2026-11-30T18:50:21+08:00。adopted-local。component。
+- 已采用构件。正式出版版式 (10) 的 base-B Addison 级数及严格有理尾界，见 [有限区间](base-b-addison-gamma-enclosure.md)。
 
 ## Padé、多重正交与算术高度
 

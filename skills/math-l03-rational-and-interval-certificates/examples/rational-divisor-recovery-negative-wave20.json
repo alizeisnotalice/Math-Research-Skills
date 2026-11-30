@@ -1,0 +1,5 @@
+{
+  "base_coefficients": ["-1/6", "1/3", "0"],
+  "principal_columns": [["1", "-1", "0"], ["0", "1", "1"]],
+  "coefficients": ["0", "0"]
+}

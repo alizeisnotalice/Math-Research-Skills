@@ -29,7 +29,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 有理多项式在有理区间上的严格定号 | 用[精确 Bernstein 系数](../math-l03-rational-and-interval-certificates/references/rational-polynomial-sign.md)核对显式分割及开闭端点。 |
 | 有限边连通概率、符号约束的区间及算术幂级数 | 给定独立边和接线规则用[精确连通概率](../probability-percolation-renormalization/references/openai-wave3.md)。核验严格上界记录用[有理区间](../math-l03-rational-and-interval-certificates/references/openai-semidecidable-bracketing.md)。核验有限 Taylor 前缀用[Mahler 的有限 Hankel 阶](../math-hankel-pade-certificates/references/mahler-function-transcendence-admission.md)。 |
 | 两个实轴有限概率律的 Wasserstein–1 | 用[单调耦合与 1-Lipschitz 势函数证书](../probability-measure-convergence/references/finite-scalar-wasserstein.md)精确比较有理原子律。 |
-| 用有理级数核对欧拉常数区间 | [欧拉常数的 Gregory 系数区间](../math-euler-constant-irrationality/SKILL.md#gregory-系数的严格有理区间)对给定正整数计算精确系数及严格尾界。 |
+| 用有理级数核对欧拉常数区间 | [欧拉常数的 Gregory 系数区间](../math-euler-constant-irrationality/SKILL.md#gregory-系数的严格有理区间)计算指定项数的精确系数及尾界。 [任意整数底的 Addison 区间](../math-euler-constant-irrationality/references/base-b-addison-gamma-enclosure.md)按底数和截断块数计算严格有理区间。 |
 | 条件层匹配或有限路径因果输运 | 用[信息约束输运](../math-d01-kantorovich-duality/references/finite-information-transport.md)编译等式并核验有理原始和对偶见证。 |
 | Hardy 算子在有理阶梯函数上的二次亏损 | 用 [亏损证书](../math-m03-near-extremizer-stability/references/hardy-quadratic-deficit.md) 逐段积分，计入无穷尾段并返回精确对数式。 |
 | 有端点消失条件的 Euler–Maclaurin 求积 | 用 [求积误差证书](../math-euler-maclaurin-quadrature-certificates/SKILL.md) 检查多项式、网格及误差的有理包围。 |
@@ -41,6 +41,10 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 已知扩张 Markov 模型的矩阵区间 | 用 [共形维数的 Perron 检查](../math-conformal-dimension-perron-brackets/SKILL.md)给出有理谱半径区间和严格单位比较。 |
 | 给定小图的三直径或装饰树独立多项式、自由群表示的给定变换轨迹 | 运行[有限图族见证](../math-finite-graph-family-witnesses/SKILL.md)或[自由群表示轨迹回放](../math-free-group-presentation-traces/SKILL.md)。 |
 | 首一多项式在无穷远的形式 Böttcher 共轭 | 用[精确 Laurent 递推](../math-local-bottcher-formal-conjugacy/SKILL.md)计算有理系数并代回截断方程。 |
+| 给定有限格与边颜色、平衡合并比较或互素整除条件 | 用 [有限约束证书](../math-l05-csp-sat-smt-encoding/SKILL.md#可运行的有限证书)核对给定候选、误差预算或整除商。 |
+| 给定多项式单项式、点及截断阶的秩 | 用 [Hasse 喷射矩阵](../math-l17-filtered-linear-algebra-certificates/references/finite-hasse-jet-matrices-wave20.md)在有理数或素域上精确核对。 |
+| 给定有限转移的正谱、迹尾或对易反射 | 用 [正转移算子有限证书](../probability-markov-spectral-mixing/references/openai-positive-transfer-spectral.md)核对迹尾量、平方亏损和奇偶探测量。 |
+| 给定有限三角复形链接的有理角度或有限测度共同参数 | 用 [角链接证书](../math-m06-covering-space-obstructions/references/triangle-link-metric-certificates.md)核对闭路与转角，用 [有限测度转移](../probability-measure-convergence/references/finite-sampling-and-common-parameter-transfer.md)核对 GHP 和中心覆盖预算。 |
 | 数值线性代数、ODE、优化、MAT 数据 | 按工具箱、已有代码和精度在当前 MATLAB MCP、MATLAB CLI 或 Python 数值栈之间选择。MATLAB 执行细节见 [MATLAB 工具说明](../math-research/references/tools.md#matlab)。 |
 | MATLAB 绘图和 FIG | `matlab-plotting`。保存可复现源码及实际导出文件。 |
 | 已成为瓶颈的批量数组、矩阵或 FFT | 使用 `local-hybrid-math` 实测 CPU 和可用 GPU 的端到端性能，在满足精度与内存预算的后端中选择。 |

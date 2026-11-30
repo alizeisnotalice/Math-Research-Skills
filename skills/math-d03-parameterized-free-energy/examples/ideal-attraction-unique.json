@@ -1,0 +1,11 @@
+{
+  "beta": "1",
+  "h": "0",
+  "a": "1",
+  "branches": [
+    {"label": "ground", "energy": "1", "density": "0", "offset": "0"},
+    {"label": "particle", "energy": "0", "density": "1", "offset": "0"}
+  ],
+  "test_r": ["-2", "0", "2"],
+  "candidate_subgradient": {"inverse_temperature": "0", "density": "1"}
+}

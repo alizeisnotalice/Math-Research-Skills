@@ -80,6 +80,10 @@ description: 构造或核验区间算术、有理对偶与证明型数值证书�
 
 - [Rational recovery from a real effective divisor](references/openai-residual-02-wave5.md)
 
+- [Finite rational recovery certificate (Wave 20)](references/openai-rational-recovery-certificate-wave20.md)
+
+- [Pseudoindex-five VMRT genus--degree filter (Wave 20)](references/openai-vmrt-genus-degree-wave20.md)
+
 - [Bounded two-increment recurrence](references/wave4-probability-b-turing-recurrence.md)
 
 - [Strict-witness bracketing](references/openai-semidecidable-bracketing.md)

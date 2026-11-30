@@ -1,0 +1,5 @@
+{
+  "base": 3,
+  "blocks": 4,
+  "description": "Exact base-3 Addison enclosure; run the base_b_addison_gamma_interval.py script."
+}

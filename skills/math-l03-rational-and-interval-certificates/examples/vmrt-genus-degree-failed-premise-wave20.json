@@ -1,0 +1,6 @@
+{
+  "top_degree": 3,
+  "tangent_map_degree": 3,
+  "image_degree": 1,
+  "image_degree_lower_bound": 3
+}

@@ -95,6 +95,13 @@ reservoir 的正下界以及 uniform complete-splitting bound 均为外部/重�
 
 小素数回放只核对定义、符号和有限算术。它不产生 Theorem 1.1 的绝对常数、有限异常集或曲线异常集，更不认证 Hypothesis A4。物理页 2--5 的来源与边界继续见[端点费用探测来源卡](references/allahyar-endpoint-cost-detection.md)。
 
+## 有限域仿射作用的重数证书
+
+对奇素数域中的给定有理函数 \(G\)，若需要复核由 \(T^*T\) 得到的仿射作用
+系数，使用[仿射作用重数证书](references/affine-action-multiplicity-certificate.md)。它
+精确检验非恒等仿射作用至多有两个 \((r,s)\) 表示，以及相应的有限维
+Hilbert--Schmidt 界。它不提供 Fourier--Mellin 偏差、树比较或素数的可加不可分解性。
+
 ## 平方根见证与给定指数的有限分裂
 
 已提供奇整数的完整素数幂分解、参考根和固定掩码时，用 [Dixon 平方根概率](references/cogentic-dixon-transcript.md) 核验平方同余，按 CRT 和二元秩计算条件分裂概率。

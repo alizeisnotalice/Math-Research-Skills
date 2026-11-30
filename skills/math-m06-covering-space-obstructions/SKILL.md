@@ -51,3 +51,5 @@ H_2(Y;L)=0.
 
 - [Hyperbolic one-relator hierarchy interfaces](references/openai-one-relator-hierarchy-wave4-spectral2.md)
 - [Triangle-link and Salvetti-coset interfaces](references/openai-triangle-salvetti-wave4-spectral-1.md)
+
+若有限欧氏三角复形的每个角链接已列为精确有理角度，读[三角链接度量证书](references/triangle-link-metric-certificates.md)，并运行其检查器。它认证链接闭路下界和指定转角距离，几何复形及其全局结论仍须逐项给出。

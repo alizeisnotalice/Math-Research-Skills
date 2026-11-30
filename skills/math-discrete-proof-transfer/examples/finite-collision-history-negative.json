@@ -1,0 +1,11 @@
+{
+  "component_partition": {
+    "labels": ["r", "a", "b", "c", "d"],
+    "contact_edges": [["r", "a"], ["a", "b"], ["c", "d"]],
+    "expected_components": [["r", "a"], ["b"], ["c", "d"]]
+  },
+  "boolean_inversion": {
+    "blocks": ["u", "v"],
+    "values": {"": 0, "u": 1, "v": 1, "u,v": 2}
+  }
+}

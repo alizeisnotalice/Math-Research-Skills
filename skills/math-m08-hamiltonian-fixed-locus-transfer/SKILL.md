@@ -61,7 +61,19 @@ description: 用有限阶或 involution Hamiltonian 映射上的不变小扰动�
 - 对所选 \(\varepsilon\) 同时检查短周期门槛和所有临界点的块行列式。
 - 若需要把复合映射表为一周期 Hamiltonian 时间一映射，拼接两个有端点平坦的 Hamiltonian 路径。一个映射是 Hamiltonian 并不自动给出所需固定点轨迹的收缩性质。
 
-运行 [线性化复算](scripts/check_linearized_involution.py) 检查二维切向 Morse 块和二维法向反射块。该例只复核局部块行列式，不替代流形上的短周期论证。
+## 有限共振除法的零模门
+
+当归一化方程已给出一个**有限** Fourier 模式 \(n\ne0\)、一组彼此不同的非零除子根
+\(t_j=2\pi j/n\)，以及该模式在这些根上的精确值时，可用
+\[
+ R_n(t)=\sum_j c_j\,\frac{\sin(n(t-t_j)/2)}{n(t-t_j)/2}
+\]
+消去这些根。各核在自己的中心取值为 \(1\)，在其他所列中心取值为 \(0\)；故若
+\(F_n=d_nH+R_n\)，其中 \(d_n=2i\sin(nt/2)/t\)，则 \((F_n-R_n)/d_n=H\)，商在所列根可去。
+
+先单独验证零模为零；本操作拒绝 \(n=0\)，也拒绝重复根。缓冲域、所有未列根、解析延拓、strip 范数、截断尾项和固定导数损失仍须按原问题另证。它不推出任何 billiard、熵或全局刚性结论。
+
+运行 [有限插值复算](scripts/check_buffered_fourier_division.py) 以整数根上的精确 cardinal 恒等式验证一个三根正例、商恒等式，以及非零零模、mode-zero 与重复根的三个拒绝例。也可运行 [线性化复算](scripts/check_linearized_involution.py) 检查二维切向 Morse 块和二维法向反射块；后者只复核局部块行列式，不替代流形上的短周期论证。
 
 ## 固定来源和范围
 

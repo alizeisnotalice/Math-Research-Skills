@@ -25,6 +25,7 @@ description: 将局部轴对称不可压缩模型嵌入受迫 Navier--Stokes 场
 - 环面 Helmholtz 投影能把均值零体力投影到无散度部分，却改变压力。它没有全空间紧支撑结论。
 - 有限盒输运要求源盒彼此不交、目标盒彼此不交和每个线性部分的正对角行列式为 (1)。源与目标两个族之间允许相交，需要用停车和障碍绕行论证实际过程的分离。
 - 对有限个有理矩形的输入，先运行 `scripts/check_affine_instruction_gate.py`：`reciprocal_planar` 模式严格检查每个二维正对角比例之积为 (1) 以及源/目标两族各自的正间隙；`sheet_normal` 模式严格检查法向比例为二维面积比例的倒数。它只认证端点仿射数据和体积账本，不能替代中间脉冲、截断或 PDE 残差的证明。分别读取[互易矩形门槛](references/openai-reciprocal-affine-gate.md)和[正对角补偿路径](references/openai-positive-diagonal-compensation.md)。
+- 对有限的阶段参数或寻址尺度，运行 `scripts/check_packet_budget_gate.py`。`bump_diffusion` 用有理数核对窄 bump 的导数/输运 Hessian 预算、周期支撑宽度和 `2 delta D<1/16`；`addressed_packets` 以二进制指数核对尺度整除、相邻条带间隙及给定有限导数阶的尾项指数。它不构造 curl、不从局部有限数据推出无穷和光滑性，也不建立粒子或 PDE 结论。
 
 ## 模式 C：无外力 Euler 的 WKB 波包账本
 
@@ -34,7 +35,7 @@ description: 将局部轴对称不可压缩模型嵌入受迫 Navier--Stokes 场
 - 对有限频率 `k` 的平滑截断波包，频率升高可令速度幅度取 `k^(-1)`，使微分时出现尺度不变的主导项 `alpha chi v tensor m f'_delta`。这只是主导项账本，不是精确的 Euler 解构造。
 - 仍须独立完成散度校正、压强耦合、截断交换项、误差范数以及母流全时间区间的光滑性检查。不能从这一输运恒等式推出有限时间爆破、BKM 发散或任意解类的结论。
 
-两份来源均为官方 CDN 上的 OpenAI 预印本。本技能提供已定位的局部恒等式和模型迁移范围，引用整体结论时使用原稿的方程、假设和表述。
+所列来源均为官方 CDN 上的 OpenAI 预印本。本技能提供已定位的局部恒等式和模型迁移范围，引用整体结论时使用原稿的方程、假设和表述。
 
 ## OpenAI 原稿中的方法
 

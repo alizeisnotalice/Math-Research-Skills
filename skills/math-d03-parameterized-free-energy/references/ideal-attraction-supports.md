@@ -87,3 +87,43 @@ to the convex hull of the field slopes `{0,1}`, namely `[0,1]`. At active
 This calculation checks the algebra and the nonsmooth branch behavior only.
 It is not a continuum-gas pressure or a verification of the source's
 stability, thermodynamic-limit, or phase-transition hypotheses.
+
+## Exact finite-oracle checker
+
+For a finite diagnostic oracle
+
+\[
+ Q(\beta,h)=\max_i\{e_i\beta+d_i h+c_i\},\qquad d_i\geq0,
+\]
+
+the source's square completion becomes a fully exact calculation: `T_a Q` is
+the maximum of the affine branches
+
+\[
+ (e_i+a d_i^2/2)\beta+d_i h+c_i.
+\]
+
+Thus the active shifts are precisely the `d_i` of maximizing transformed
+branches, including every tied endpoint branch.  The corresponding finite
+version of (4.7) is the convex hull of
+`(e_i+a*d_i^2/2, d_i)` over those branches.  This is a diagnostic model of
+the supplied pressure data, rather than a replacement for the attainment and
+coercivity checks above.
+
+Run the exact-rational checker as follows:
+
+```bash
+python3 scripts/check_finite_ideal_attraction.py \
+  --input examples/ideal-attraction-nonsmooth-endpoint.json
+python3 scripts/check_finite_ideal_attraction.py \
+  --input examples/ideal-attraction-unique.json
+```
+
+The JSON input accepts exact integers or `p/q` strings, requires `beta>0`,
+`a>0`, and nonnegative finite branch densities.  It reports all tied active
+shifts, verifies at requested rational field increments the parabolic bound
+(4.6), checks that all maximizing branches at each shifted field have the
+active density, and can give an exact Caratheodory witness for a proposed
+subgradient in the finite convex hull.  In particular, no claim is made at
+`a=0`, where the source deliberately does not use an active-shift compactness
+assertion.

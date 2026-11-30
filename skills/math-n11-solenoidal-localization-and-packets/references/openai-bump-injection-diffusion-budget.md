@@ -2,7 +2,7 @@
 
 Source 1. OpenAI, *Velocity-Field Detection of Computation in Forced Navier–Stokes Flows*, physical pp.5–10 and 16, SHA-256 `a69fca6b458f542aefe5d21cd36fef355f37d7b22dc517474304888b847f00bc`.
 
-For a supplied compact smooth bump and each finite block, record `b_n`, its derivative bound, `D_n`, and duration `delta_n`. Check periodic support separation, `2 delta_n D_n<1/16`, and the source's finite-window local evaluation/collar convention.
+For a supplied compact smooth bump and each finite block, record `b_n`, its derivative bound, `D_n`, and duration `delta_n`. In the displayed construction, `b_n=10^-6(2R)^(-n)`, `D_n=2 C b_n^(-2)(1+nL)R^(3n)`, and `delta_n=[100(1+D_n)]^(-1)`. Check periodic support separation, the transported finite Hessian budget bounded by `D_n`, and `2 delta_n D_n<1/16`. `scripts/check_packet_budget_gate.py` performs exactly these rational checks for supplied finite parameters.
 
 This is finite bump/diffusion bookkeeping only, with no computation or detection application.
 
