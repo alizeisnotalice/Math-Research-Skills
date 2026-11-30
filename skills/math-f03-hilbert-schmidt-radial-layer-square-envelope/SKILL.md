@@ -29,6 +29,7 @@ description: 审查 Hilbert–Schmidt 径向层叠与平方包络，检查层间
 7. 对已明确的 `U(H)` 最高权 `ν`、随机 `r`-平面和槽位预算 `N≥|ν|`，可运行 `tools/random_plane_weyl_retention.py`。它以有理数计算第9页随机平面论证中出现的 Weyl 相对迹因子
    `dim U(H-r)[ν_{r+1},…,ν_H] / dim U(H)[ν]`，并核验该具体数据是否不少于 `(N+H)^(−rH)`。这是一个局部的有限维证书；它不构造论文的张量 test `T_A`，不推出 Lemma 4.2 的算子不等式，也不推出 regular-trace smoothing。
 8. 项目HS平方包络仍缺具体核、层、size及逐点支配；此径向Strichartz定理不能替代中心立方体全尺度上确界。
+9. 对坐标 sweep 的有限交替放置核，只有在**每个**真子集项（而非每种 \(|A|\) 只核对一个）已经另行核实可经其 “|A| 放置” 表示分解时，才可调用 [交替放置投影门](references/openai-alternating-placement-projection-gate.md)。若自由槽位为 \(M\)、追踪数为 \(k\)、投影分拆满足 \(\lambda_1=M-k\)，则每个 \(|A|<k\) 项的放置支撑阈值 \(M-|A|\) 严格高于 \(\lambda_1\)，因而被该中心正交投影消去；列情形仅在符号扭转后以 \(\lambda'_1=M-k\) 使用。脚本 \`tools/alternating_placement_projection_gate.py\` 只认证这些整数阈值和真子集完备性，且要求显式声明已经逐项核实该分解前提；它不认证分解本身、可行轨迹、Schatten 矩估计或解析转移。
 
 ## 证据与失败处理
 
@@ -49,5 +50,7 @@ HS、Schatten_(2d+1)、平方函数与径向最大值为不同对象；源常数
 
 - [Four-row permanent tensor interface](references/openai-four-row-permanent.md)
 - [Coordinate-sweep finite interfaces](references/openai-sweep-representation-interfaces.md)
+
+- [Exact alternating-placement projection gate](references/openai-alternating-placement-projection-gate.md)
 
 - [Safe Hilbert--Schmidt power bound for a nonnormal sweep](references/openai-nonnormal-sweep-power.md)

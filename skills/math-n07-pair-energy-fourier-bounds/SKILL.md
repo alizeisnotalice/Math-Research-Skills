@@ -16,6 +16,27 @@ The density hypothesis concerns the centered disks used in the energy definition
 
 The lattice-specific constructions in the cited OpenAI preprints are evidence for particular Gaussian minorants. Their interval certificates, atomic columns, and full interpolation systems require their own source data and are outside this generic entry.
 
-## OpenAI 原稿中的方法
+## Finite torus Voronoi-incidence ledger (OpenAI source)
 
-- [Finite-field affine-line second moment](references/openai-direct-wave-2.md)
+Before using a sector lower bound in a periodic Coulomb comparison, separately certify
+the finite combinatorial input.  For a periodic Voronoi cell decomposition with (F=n)
+faces, (V) vertices, and (E) maximal positive-length edges, Lemma 4.1 of the cited
+preprint uses
+\[
+ V-E+n=0,\qquad 3V\leq 2E,\qquad M_0=2E,
+\]
+to obtain (M_0\leq6n).  `scripts/check_voronoi_torus_count.py` checks this integer
+ledger, including an optional supplied list of vertex degrees and a supplied face--edge
+incidence total.  It is useful after the quotient geometry has already been constructed:
+
+```sh
+python3 scripts/check_voronoi_torus_count.py examples/torus-count-positive.json
+```
+
+The program does **not** construct a Voronoi diagram, prove that its edges have positive
+length, establish separation, verify any scalar sector inequality, build the glued dual
+potential, or compare renormalized Coulomb energies.  In particular, a passing finite
+ledger is not evidence by itself for planar triangular minimality.
+
+Read [the source record and hypothesis boundary](references/openai-coulomb-voronoi-count.md)
+before using this substep.

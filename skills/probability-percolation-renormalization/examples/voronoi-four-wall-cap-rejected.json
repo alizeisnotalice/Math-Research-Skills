@@ -1,0 +1,4 @@
+{
+  "transmitted_walls": [[0, 1], [2, 3]],
+  "cap_connection_indicators": {"black": 1, "white": 0}
+}

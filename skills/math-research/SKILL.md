@@ -27,6 +27,7 @@ description: "统筹数学研究、证明核验与计算实验：按问题选择
 | 代数几何、模空间、特殊点、p-adic 或非阿基米德几何 | 从 [代数几何、模空间、p-adic 与非阿基米德几何](references/research-specialists.md#algebraic-arithmetic-geometry) 选入口。 |
 | 群、表示、算子代数、同调或代数转移 | 从 [代数、表示论、算子代数与上同调](references/research-specialists.md#algebra-representation-operator-cohomology) 选入口。 |
 | 图论、组合计数、离散几何或有限博弈 | 从 [图论、组合、离散几何与博弈](references/research-specialists.md#discrete-combinatorics-games) 选入口。 |
+| 带组标签的边不相交路由、配对商图环提升 | 用 [路由和提升证书](../math-edge-disjoint-routing-certificates/SKILL.md) 复跑给定路径、端点规则和完整边账本。 |
 | 通信复杂性、张量复杂性或已命名旧课题的离散迁移 | 从 [复杂性、张量与离散证明迁移](references/research-specialists.md#complexity-tensor-transfer) 选入口。 |
 | 跨批次查原件或查某技能引用的论文 | 用 [来源检索](references/literature-source-lookup.md) 按题名、SHA-256 或技能名定位。 |
 | 已有 OpenAI 论文的题名、编号或 PDF | 在 [OpenAI 逐篇索引](references/openai-sources/README.md) 查版本、SHA-256 和构件。按物理页提取原文陈述和适用条件，按构件链接调用已有工具。 |

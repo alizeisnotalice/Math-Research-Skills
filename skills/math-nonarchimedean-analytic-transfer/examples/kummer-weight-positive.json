@@ -1,0 +1,11 @@
+{
+  "p": 3,
+  "outer_theta_exponent": "1",
+  "inner_theta_exponent": "1",
+  "terms": [
+    {"numerator": 1, "p_denominator_power": 1},
+    {"numerator": 4, "p_denominator_power": 2},
+    {"numerator": -2, "p_denominator_power": 1},
+    {"numerator": -5, "p_denominator_power": 3}
+  ]
+}

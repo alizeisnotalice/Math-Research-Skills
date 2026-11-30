@@ -32,6 +32,7 @@ For a sum, martingale, saddlepoint, moderate-deviation, or process-supremum ques
 - For a fixed finite family of labelled Poisson witnesses, with a finite nonatomic intensity space and injective slot assignments, read [Poisson witness lower tail](references/poisson-witness-lower-tail.md). Keep repeated labels and all partial-matching diagrams.
 - For an all-cut expansion hypothesis on a finite graph, read [edge-splitting](references/edge-splitting.md). Its sufficient union-bound condition certifies existence only; failure of that condition is not nonexistence.
 - For an arbitrary correlated finite binary law and a fixed-coordinate upper-tail witness, read [upper-tail conditional sampling](references/upper-tail-sampling.md). It neither assumes independence nor proves a repetition theorem.
+- For a stationary spin-flip-symmetric path with a reference selected independently of future updates, use [delayed-mixing sign passage](references/delayed-mixing-sign-passage.md). Its exact arithmetic helper only combines a supplied mixing-and-selection lower bound with a clock-overrun upper bound; it is not a general slow-mixing result.
 
 ## Non-negotiable distinctions
 

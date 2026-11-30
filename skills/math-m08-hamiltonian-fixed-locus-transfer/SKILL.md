@@ -75,6 +75,8 @@ description: 用有限阶或 involution Hamiltonian 映射上的不变小扰动�
 
 运行 [有限插值复算](scripts/check_buffered_fourier_division.py) 以整数根上的精确 cardinal 恒等式验证一个三根正例、商恒等式，以及非零零模、mode-zero 与重复根的三个拒绝例。也可运行 [线性化复算](scripts/check_linearized_involution.py) 检查二维切向 Morse 块和二维法向反射块；后者只复核局部块行列式，不替代流形上的短周期论证。
 
+若已有相邻把手的有限整数边界矩阵，可运行 [单位枢轴消元复算](scripts/check_handle_pivot_cancellation.py)。它精确检查原文的区块 \(\partial_2=\begin{psmallmatrix}1&a\\v&B\end{psmallmatrix}\)、\(\partial_1=(0\ d)\) 满足 \(dv=dB=0\)，并给出消元后的 \(B-va\)。它明确拒绝“非零但不等于 1”的枢轴和非链复形输入；它不验证把手滑动、Whitney 圆盘、领口控制或 Hamiltonian 实现。输入格式及来源定位见[单位枢轴说明](references/openai-wave4-geob2-augmentation-row-handle.md)。
+
 ## 固定来源和范围
 
 - OpenAI, *Three fixed points on the symplectic quadric threefold*, PDF pp. 3–5, Proposition 2.1 和 Lemma 2.2，SHA-256 `bebf04613245ab3cd52f29724c9fe43e2943c07dfabd96fb21fd5394f175c474`。原文的 quadric 与三临界点构造不在本技能的默认结论内。[固定原文](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-degenerate-counterexample-to-the-critical-number-Arnold-bound-September-23-2026/paper.pdf)

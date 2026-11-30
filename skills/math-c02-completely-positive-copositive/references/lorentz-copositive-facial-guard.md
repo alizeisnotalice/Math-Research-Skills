@@ -1,6 +1,6 @@
 # Lorentz-cone copositive facial cases
 
-Source: A. Nishijima and coauthors, *Facial structure of copositive and
+Source: M. Nishijima and B. F. Lourenço, *Facial structure of copositive and
 completely positive cones over a second-order cone*, arXiv:2502.04006v2,
 Lemmas 2.2--2.8, Theorems 3.1 and 3.9, and Proposition 3.10 (physical
 pp. 5--16).  This is a preprint source statement.

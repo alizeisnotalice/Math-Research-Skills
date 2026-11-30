@@ -31,3 +31,5 @@
 [历史来源补充路由](reconciled-legacy-routes.md)更新旧技能映射中的 32 个空项，每条保留当前适用范围、来源及实际调用入口。
 
 [第 21 批已核验构件](verified-components-wave21.md)登记 7 份历史原件实际采用的工具和条件。
+
+[第 22 批已核验构件](verified-components-wave22.md)登记 4 份历史原件实际采用的工具和条件。

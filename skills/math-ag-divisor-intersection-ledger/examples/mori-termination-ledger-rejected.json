@@ -1,0 +1,14 @@
+{
+  "attestations": {
+    "fixed_finite_witness_set": true,
+    "witness_targets_are_exact": true,
+    "source_hypotheses_for_witness_coverage": true,
+    "surface_class_ranks_are_exact": true
+  },
+  "denominator": 4,
+  "events": [
+    {"kind": "witness", "witness": "E_1", "target_discrepancy": "5/4"},
+    {"kind": "witness", "witness": "E_1", "target_discrepancy": "5/4"},
+    {"kind": "cycle", "c2_before": 2, "c2_after": 3}
+  ]
+}

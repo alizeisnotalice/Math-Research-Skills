@@ -39,3 +39,22 @@ particular, this reference does not transfer its counterexample claim to a
 new manifold or group without rebuilding the handle data.
 
 Locators: physical pp. 5--7, 12, 15, and 19; Lemmas 2.2, 2.3, and 5.2.
+
+## Exact finite block check
+
+Physical p. 12 writes the selected adjacent-handle portion as
+\[
+ \partial_2=\begin{pmatrix}1&a\\v&B\end{pmatrix},\qquad
+ \partial_1=(0\ d),\qquad dv=0.
+\]
+The chain condition additionally gives \(dB=0\).  Removing the displayed
+unit pivot leaves the integral block \(B-va\), and direct multiplication gives
+\(d(B-va)=0\).  This is the finite algebraic portion only: the unit coefficient
+must first arise from the source's group-ring row operations, and the later
+Whitney/collar argument is still separate.
+
+`scripts/check_handle_pivot_cancellation.py --fixture positive` checks one
+integer instance exactly. `--fixture nonunit-pivot` rejects a coefficient of
+two, and `--fixture nonchain` rejects a failed chain condition. For a supplied
+finite matrix certificate, pass `--input path.json` with integer keys `pivot`,
+`a`, `v`, `B`, and `d` in the displayed block dimensions.

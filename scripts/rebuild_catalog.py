@@ -36,6 +36,7 @@ RUNTIME_SKILLS = {
     'math-sondow-log-fractional-certificate': ['math-l03-rational-and-interval-certificates'],
     'math-d04-entropy-chain-rule': ['math-l03-rational-and-interval-certificates'],
     'math-l03-rational-and-interval-certificates': ['python-math'],
+    'math-l21-local-to-global-lattice-certificates': ['math-l03-rational-and-interval-certificates'],
     'math-l19-coordinate-ring-certificates': ['python-math'],
     'math-tool-router': [
         'python-math', 'mathematica-math', 'matlab-plotting',
@@ -210,6 +211,7 @@ SPECIALTY_FIELDS = {
         'math-bimatrix-kite-mixing',
         'math-edge-deck-reconstruction-audit',
         'math-finite-graph-family-witnesses',
+        'math-edge-disjoint-routing-certificates',
         'math-honeycomb-finite-boundary-flux',
         'math-clique-free-random-multiplier',
         'math-grid-piecewise-translation-embedding',

@@ -45,3 +45,4 @@ Bimatrix Games*，本机原件 SHA-256
 ## Google Cogentic 有限构件
 
 - [玩家角色归一化的精确后悔值传递](references/player-role-normalization.md)
+- [离散滤波器与连续指数轨迹的一步误差账本](references/filter-discretization-bridge.md)

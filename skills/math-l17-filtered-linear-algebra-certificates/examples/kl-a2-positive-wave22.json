@@ -1,0 +1,18 @@
+{
+  "lengths": {"e": 0, "s": 1, "t": 1, "st": 2, "ts": 2, "w0": 3},
+  "label_order": {"s": 0, "w0": 1, "t": 2},
+  "edges": [
+    {"from": "e", "to": "s", "label": "s"},
+    {"from": "e", "to": "t", "label": "t"},
+    {"from": "e", "to": "w0", "label": "w0"},
+    {"from": "s", "to": "ts", "label": "t"},
+    {"from": "s", "to": "st", "label": "w0"},
+    {"from": "t", "to": "st", "label": "s"},
+    {"from": "t", "to": "ts", "label": "w0"},
+    {"from": "st", "to": "w0", "label": "t"},
+    {"from": "ts", "to": "w0", "label": "s"}
+  ],
+  "source": "e",
+  "target": "w0",
+  "expected_r": {"0": -1, "1": 2, "2": -2, "3": 1}
+}

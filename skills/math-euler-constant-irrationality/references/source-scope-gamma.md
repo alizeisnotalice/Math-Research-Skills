@@ -128,6 +128,15 @@
 - 依赖与状态。Thomae transformation and the hypergeometric-to-series identity / partial-fraction linear forms in 1,gamma,logarithms / double-integral equality / Sondow's 2003 Beukers-integral criterion published-scoped-conditional
 - 调用入口。[有理核的线性形式](../../math-sondow-log-fractional-certificate/references/rational-kernel-linear-form.md)
 
+### 04 · Metrical irrationality results related to values of the Riemann zeta-function
+
+- 版本与身份。Jaroslav Hančl and Simon Kristensen, arXiv:1802.03946v1, 12 Feb 2018, 19 pp. The local file is a preprint and no formal publication is asserted here. SHA-256 为 `6f0ff21275b0c347c0b6dc9665860b13906b12ca766a3f12587301aac70b36d9`。
+- 本机原文定位。07:EXT-0003; physical PDF pp. 11--15, factorial-truncation proof chain, Corollary 4.2, and its immediately following numerical-warning paragraph; https://arxiv.org/abs/1802.03946
+- 核对范围。For the factorial-truncated sequence \(A_N\) in Corollary 4.2, the source proves only the conditional implication that an irrational accumulation point or infinitely many accumulation points imply irrationality of γ. Its own next paragraph says finite numerical experimentation has the same defect as experimenting directly on γ.
+- 依赖与状态。The preceding factorial-truncation proof and the fractional-part contradiction in physical PDF pp. 11--14, together with the stated Corollary 4.2 condition. adopted-local — exact finite rational residue generation only. It supplies neither the requisite global accumulation property nor an unconditional γ irrationality proof.
+- 已采用构件。有限阶乘截断以分治有理数加法求值。 [阶乘截断条件残数](hancl-kristensen-factorial-fractional-criterion.md)
+- 复核记录。2026-11-30T19:28:33+08:00。adopted-local。component。
+
 ### 06 · An Infinite Product for e^gamma via Hypergeometric Formulas for Euler's Constant, gamma
 
 - 版本与身份。local undated 5-pp manuscript matching Jonathan Sondow's arXiv:math/0306008 e-print; no formal journal publication located in the checked author/arXiv records. Local proofs (pp.2-4) were read. SHA-256 为 `fdd39a1c718c1fa5f3a2f7999951afc495c815d4a1cf972df61f6d70ddf0e4a9`。

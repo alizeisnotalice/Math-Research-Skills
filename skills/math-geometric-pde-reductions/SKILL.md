@@ -56,6 +56,7 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 
 - [OpenAI geometry wave 2: scoped analytic transfers](references/openai-geometry-wave-2.md)
 - [图度量的二次储备账本](references/openai-graph-quadratic-reserve-wave21.md)。在调用者给出图水平的精确局部数据时，复核 Proposition 3.2 中的平方完成和 \(100n+203\) 储备常数。
+- [Penrose 归一化端点门槛（Wave 22）](references/openai-wave22-penrose-normalized-gates.md)。对调用者已经证明满足各原稿几何假设的数据，以精确有理数核对 Schwarzschild--AdS 局部端点、Kerr--Newman 带角动量端点，或边界图变形中的已声明面积缩放；程序不验证 DEC、渐近性、陷获边界、外面积最小性或任何刚性结论。
 
 ## 文献复核采用的构件
 

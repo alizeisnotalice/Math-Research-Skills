@@ -24,3 +24,5 @@ These are finite witness checks. They do not establish HKO minimality/uniqueness
 
 - [Source note: decorated-tree polynomial signs](references/decorated-tree-sign-witnesses.md)
 - [Source note: HKO finite witnesses](references/hko-explicit-witnesses.md)
+
+给定分组端点需求或配对商图时，可用 [边不相交路由和商图环提升](../math-edge-disjoint-routing-certificates/SKILL.md) 核对路径和边分割。

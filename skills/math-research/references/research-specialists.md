@@ -174,6 +174,7 @@
 - [math-bimatrix-kite-mixing](../../math-bimatrix-kite-mixing/SKILL.md) · 核验双矩阵博弈的后悔值、s-kite 条件与精确最佳回应混合。适用于已有候选策略的局部改进与有限证书，不把尚未独立复核的全局近似 Nash 声明当作可用定理。
 - [math-edge-deck-reconstruction-audit](../../math-edge-deck-reconstruction-audit/SKILL.md) · 审计有限简单图的无标号单边删除卡组，精确比较候选反例并核对边重构定理的图类和密度门槛。适用于小图枚举、边卡组断言和来源结论的适用范围检查。
 - [math-finite-graph-family-witnesses](../../math-finite-graph-family-witnesses/SKILL.md) · 核验显式有限图族的三直径、装饰树独立多项式、后继色路径与 Mycielski 张量图的奇窗口着色见证。
+- [math-edge-disjoint-routing-certificates](../../math-edge-disjoint-routing-certificates/SKILL.md) · 给定无向简单图、分组端点需求和禁用内部顶点，核对或搜索有限的边不相交路径。也用于用保留边和供给路径将配对商图的环及单边提升回原图。
 - [math-honeycomb-finite-boundary-flux](../../math-honeycomb-finite-boundary-flux/SKILL.md) · 在有限、单连通蜂窝三角形域中认证零环权重的带相位边界通量恒等式及凸域正性界；不用于条带渐近、桥质量或一般自避游走。
 - [math-clique-free-random-multiplier](../../math-clique-free-random-multiplier/SKILL.md) · Construct and exactly check the finite-support random multiplier from the clique-free neighborhood recursion for a supplied finite weighted K_r-free graph.
 - [math-grid-piecewise-translation-embedding](../../math-grid-piecewise-translation-embedding/SKILL.md) · Certify a finite cellwise translation embedding between two strict-size subsets of a specified square cell grid. Use after a geometric argument has supplied an allowable common grid; it does not polygonize sets or prove a general equidecomposition theorem.

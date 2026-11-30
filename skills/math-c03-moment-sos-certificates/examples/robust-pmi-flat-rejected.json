@@ -1,0 +1,16 @@
+{
+  "relaxation_order": 1,
+  "kx": 2,
+  "flat_order": 1,
+  "d_g": 1,
+  "moment_matrix_t": [[1, 0], [0, 1]],
+  "moment_matrix_t_minus_d_g": [[1]],
+  "primal_value": "0",
+  "dual_value": "0",
+  "attestations": {
+    "common_truncated_moment_sequence": true,
+    "assumption_1_sos_convexity": true,
+    "assumption_2_archimedean_matrix_module": true,
+    "assumption_3_robust_slater": true
+  }
+}

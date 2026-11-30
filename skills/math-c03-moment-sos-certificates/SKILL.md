@@ -49,6 +49,8 @@ description: 构建或核验矩与 SOS 层级，检查正多项式证书、截�
 
 - [Exact SDP for piecewise SOS-convex moment optimization](references/piecewise-sos-convex-moment-sdp.md)
 
+- [Robust-PMI flat-extension gate](references/robust-pmi-flat-extension.md)：仅在已解的鲁棒 PMI 松弛上，用有理矩阵精确核对 Theorem 4.11 的 FEC、阶数和已证明假设；不能由秩相等代替 SDP、局部化约束或原子提取。
+
 - [Split full-cross Gram certificate](references/split-full-cross-biquadratic.md)
 
 - [Boolean SOS mixed-derivative gate for submodularity](references/historical-03-boolean-sos-submodularity.md)

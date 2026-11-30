@@ -50,4 +50,4 @@ description: 分析完全正锥和共正锥表述，核对锥对偶、有限近�
 - [Jordan-frame restriction to an orthant copositive cone](references/symmetric-cone-jordan-frame-restriction.md)
 
 - [Lorentz-cone copositive facial cases](references/lorentz-copositive-facial-guard.md)
-- [Ordered off-diagonal copositive matrices](references/ordered-offdiagonal-copositive-spn.md)
+- [Ordered off-diagonal copositive matrices](references/ordered-offdiagonal-copositive-spn.md)。先用 `scripts/check_ordered_offdiagonal.py` 对给定有理矩阵逐项核验 `M_n` 的排序前提；此脚本只给出排序守卫，调用者仍须单独提供共正性证书，才可调用 Theorem 3.5 的 `COP ∩ M_n = SPN ∩ M_n` 推论。

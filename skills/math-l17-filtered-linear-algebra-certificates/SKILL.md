@@ -97,6 +97,7 @@ python3 scripts/check_finite_instances.py
 - [Scoped reference. Quintic Gepner numerical lattice](references/wave4-algebra-2-gepner-numerical-lattice.md)
 - [Stable-action triangular conversion](references/wave4-combinatorics2-ar-triangular-conversion.md)
 - [Finite-rank moment-graph comparison boundary](references/wave4-combinatorics2-kl-moment-graph.md)
+- [Reflection-order R-polynomial path ledger](references/kl-reflection-order-path-ledger-wave22.md)
 - [Totally-acyclic trivial-extension transfer](references/wave4-combinatorics2-tachikawa-trivial-extension.md)
 - [Sixth-power Foulkes monotonicity](references/wave4-pa2-foulkes-monotonicity.md)
 

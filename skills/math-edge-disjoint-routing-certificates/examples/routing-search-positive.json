@@ -1,0 +1,51 @@
+{
+  "mode": "routing",
+  "vertices": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "x"
+  ],
+  "edges": [
+    [
+      "a",
+      "x"
+    ],
+    [
+      "x",
+      "b"
+    ],
+    [
+      "c",
+      "x"
+    ],
+    [
+      "x",
+      "d"
+    ]
+  ],
+  "max_length": 2,
+  "demands": [
+    {
+      "id": "p",
+      "team": "first",
+      "endpoints": [
+        "a",
+        "b"
+      ],
+      "forbidden": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "q",
+      "team": "second",
+      "endpoints": [
+        "c",
+        "d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "moment_convention": "bilinear",
+  "coefficient_moduli": ["1"],
+  "absolute_hermitian_moments": [["0"]]
+}

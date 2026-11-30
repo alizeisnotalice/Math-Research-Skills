@@ -2,6 +2,8 @@
 
 Current source inventory for `probability-concentration-chaining`, cross-bound to the exact scoped-use rows and PDF bytes listed below.
 
+- **OPENAI-7BC4D5A6.** OpenAI (2026). *Stretched-exponential barriers for typical SK initial states*. Pinned current manuscript, 63 pages, SHA-256 `7bc4d5a64b6465feb0a32de1a322204f0c8f1a1def6e5e4830ba71608b5ebfda`; [official PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Stretched-exponential-barriers-for-typical-SK-initial-states-September-24-2026/paper.pdf). The admitted interface is only the conditional sign-passage reduction (8.3), PDF p. 44. It excludes the SK pressure, overlap, coverage, reference-bank, locking, and disorder arguments used to make its terms effective.
+
 - **P002.** Sjoerd Dirksen (2013). *Tail Bounds via Generic Chaining*. v2. Version `v2`; PDF SHA-256 `9ecc39a3d40ae7fe18fca07a7ab9b891bb200bf446fb71ca497a409d65e25795`; 27 pages. Bundled PDF（本机附件：`evidence/sources/P002.pdf`）. Scoped-use card: `P002`（本机附件：`evidence/reader_cards/P002_reader_card.md`）.
 - **P016.** S. R. S. Varadhan (2008). *Large Deviations*. 10.1214/07-AOP348. Version `v1`; PDF SHA-256 `5b985803a88a065414bf7cdf7e042cf01f3c13046081f73aa30539451ca09b3b`; 24 pages. Bundled PDF（本机附件：`evidence/sources/P016.pdf`）. Scoped-use card: `P016`（本机附件：`evidence/reader_cards/P016_reviewer_scope_view.md`）.
 - **P023.** Stephen Tu, Ross Boczar (2023). *An Elementary Proof of Anti-Concentration for Degree Two Non-Negative Gaussian Polynomials*. v1. Version `v1`; PDF SHA-256 `6d836a3f30fbd5fbc4bdc37e5ae5e8b0ddd8ddf1cb4af2062b3cec5276e69d56`; 6 pages. Bundled PDF（本机附件：`evidence/sources/P023.pdf`）. Scoped-use card: `P023`（本机附件：`evidence/reader_cards/P023_reviewer_scope_view.md`）.

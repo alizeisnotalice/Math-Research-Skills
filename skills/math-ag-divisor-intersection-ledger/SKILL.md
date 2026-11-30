@@ -125,3 +125,18 @@ python3 scripts/check_toroidal_volume_correction.py examples/toroidal-volume-cor
 ```
 
 这个检查只处理现成的有限系数表。模型构造、Jacobian 阶、direct-image 秩和度量结论仍由调用者的几何数据承担。参见[校正系数](references/toroidal-volume-correction-wave21.md)。
+
+## Mori 翻转尾部的有限见证—曲面类账本
+
+对已有的四维翻转尾部，如果来源几何已经给出一个固定有限见证集、离散的目标
+log discrepancy 与精确的曲面类秩，运行下列检查器。它将每个见证的严格增长值
+限制在 `(1,2]∩m^{-1}Z`，并在见证阶段后检查 `c_2` 的连续严格下降。
+
+```bash
+python3 scripts/check_mori_termination_ledger.py examples/mori-termination-ledger-positive.json
+python3 scripts/check_mori_termination_ledger.py examples/mori-termination-ledger-rejected.json
+```
+
+正例给出两位见证者及 `3,2,1,0` 的有限尾部；反例因同一见证的目标值没有严格
+增加而失败。有限见证覆盖、模型的翻转假设和 `c_2` 的几何计算均须单独提供，
+而不是由此脚本导出。见 [Mori 尾部有限账本](references/mori-termination-finite-ledger-wave22.md)。

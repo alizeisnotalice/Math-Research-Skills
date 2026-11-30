@@ -1,0 +1,35 @@
+# 已核验的历史文献构件 · 第 22 批
+
+每条记录关联实际采用的论文版本、原件物理页与可运行构件。相同原件的历史记录继续保留。
+
+## Copositive Matrices with Ordered Off-Diagonal Entries
+
+- 原件 SHA-256 `05990838c18871a47d433307d452dcc18e9c528011a686a602b1f3e30c08218e`。物理页 1, 3–6。
+- 版本与范围。arXiv:2605.15970v1, submitted 2026-05-15; no journal version asserted。
+- 复核记录。2026-11-30T19:25:33+08:00。adopted-local。component。
+- 已采用构件。Exact rational M_n-order guard only. With a separately supplied copositivity certificate, Theorem 3.5 gives SPN membership; the guard does not decide COP or construct an SPN decomposition.。 [math-c02-completely-positive-copositive](../../../math-c02-completely-positive-copositive/references/ordered-offdiagonal-copositive-spn.md)
+- [主来源](https://arxiv.org/abs/2605.15970)
+
+## Some applications of the Menshov–Rademacher theorem
+
+- 原件 SHA-256 `5ed5e46e2f4a6cd3150d3ca8d6915c2f6fd2363b6eae40b01fe2240878cdcde4`。物理页 local preprint 1–10; official download cover + article pp. 861–870。
+- 版本与范围。Comptes Rendus Mathématique 359(7) (2021), 861–870, DOI 10.5802/crmath.225; assigned local preprint arXiv:2103.09594v1 (2021-03-17)。
+- 复核记录。2026-11-30T19:25:33+08:00。adopted-local。component。
+- 已采用构件。Finite ordered dyadic intrablock maxima only: calculate exact Q_k from absolute Hermitian moments and certify the published (k+2)^2 and independently sharpened (k+1)^2 block sums. Excludes the printed complex bilinear formulation, 8L constant, covariance/Fourier corollaries, and infinite convergence.。 [math-f06-menshov-rademacher-maximal-partial-sums](../../../math-f06-menshov-rademacher-maximal-partial-sums/references/mukeru-hermitian-block-budget.md)
+- [主来源](https://doi.org/10.5802/crmath.225)
+
+## Uniform Estimates for Oscillatory Integrals with Parameter-Dependent Phases
+
+- 原件 SHA-256 `34015312e4b564e013dfc5f2a4ffc6df46f2777a5d9b44a9e53b9322aa7fe167`。物理页 1, 3–5, 9–12。
+- 版本与范围。arXiv:2402.08391v1 (2024-02-13; primary current record has only v1)。
+- 复核记录。2026-11-30T19:25:33+08:00。adopted-local。dependency。
+- 已采用构件。For an already-given local map gamma with phi(gamma(y))=y^T A y and A=H phi(0) invertible, D=Dgamma(0) obeys D^T A D=2A and hence (det D)^2=2^d. The certificate checks finite rational A,D exactly; it does not prove existence of gamma, a quantitative Morse lemma, a stationary-phase remainder, or Bessel/Fourier inputs.。 [math-n03-oscillation-and-geometric-remainder](../../../math-n03-oscillation-and-geometric-remainder/references/morse-rescaling-jacobian-wave22.md)
+- [主来源](https://arxiv.org/abs/2402.08391)
+
+## A Moment-SOS Hierarchy for Robust Polynomial Matrix Inequality Optimization with SOS-Convexity
+
+- 原件 SHA-256 `c5f8382a8abdf2fd9f3860040cb8e2fd24c0997ecda894bf90475a72c4718a98`。物理页 19–21。
+- 版本与范围。published: Mathematics of Operations Research 50(3) (2025), 1734-1761; DOI 10.1287/moor.2023.0361; local original arXiv:2304.12628v5 (2024-10-08)。
+- 复核记录。2026-11-30T19:25:33+08:00。adopted-local。component。
+- 已采用构件。Exact finite FEC gate for an already solved robust-PMI moment-SOS relaxation: verifies k >= ceil(kx/2), d_G <= t <= k, exact PSD/rank equality rank(M_t)=rank(M_{t-d_G}), and source-hypothesis attestations; equal primal/dual values then invokes only Theorem 4.11's conditional optimality conclusion.。 [math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/references/robust-pmi-flat-extension.md)
+- [主来源](https://doi.org/10.1287/moor.2023.0361)

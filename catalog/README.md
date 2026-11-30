@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 292 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 293 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -104,7 +104,7 @@
 | [math-l18-multiplicative-kernel-tensorization](../skills/math-l18-multiplicative-kernel-tensorization/SKILL.md) | 用素数指数分解核验整数族的乘法 GCD 核估计；检查局部集中、Euler 乘积与临界指数。适用于含 LCM、GCD 或约化乘积的非负双序列估计。 |
 | [math-l19-coordinate-ring-certificates](../skills/math-l19-coordinate-ring-certificates/SKILL.md) | 验证坐标环构造中的 cusp 关系、非单位除法消元和环境临界点证书。适用于需要从显式关系证明商环为多项式环的局部代数步骤。 包含线性多项式结式与专门化最大公因数的有限检查。 |
 | [math-l20-binary-character-congruences](../skills/math-l20-binary-character-congruences/SKILL.md) | 在有限初等二群角色族中寻找与零顶点同余的非零顶点。适用于 2-adic 群环求值和有限个指定系数的精确匹配，要求核验二进制维数、精度和测试数。 |
-| [math-l21-local-to-global-lattice-certificates](../skills/math-l21-local-to-global-lattice-certificates/SKILL.md) | 用有限商模的主分解拼接指定局部整格，并核对乘子阶、最大阶饱和与局部单位陪集。适用于数域中的 order-ideal 或局部格计数。 |
+| [math-l21-local-to-global-lattice-certificates](../skills/math-l21-local-to-global-lattice-certificates/SKILL.md) | 用有限商模的主分解拼接指定局部整格，并核对乘子阶、最大阶饱和与局部单位陪集。适用于数域中的 order-ideal、局部格计数和六次理想格包的尖点积分权重。 |
 | [math-l22-arithmetic-progression-certificates](../skills/math-l22-arithmetic-progression-certificates/SKILL.md) | 用二进尺度求和把有限无等差数列密度界转为加权界，或用已验证的循环着色构造长区间无单色等差数列的证书。 |
 | [math-l23-packed-nonnegative-recurrences](../skills/math-l23-packed-nonnegative-recurrences/SKILL.md) | 核验用单个自然数的定宽数位计算非负整数递推。用于移位叠加、模截断、分拆表及逐字段进位检查。 |
 | [math-m01-convex-hull-extreme-points](../skills/math-m01-convex-hull-extreme-points/SKILL.md) | 用仿射相关消元压缩有限凸组合，用 Krein–Milman 定位紧凸集的极点闭凸包；核对拓扑、紧性与表示类型。 |
@@ -160,6 +160,7 @@
 | [math-discrete-proof-transfer](../skills/math-discrete-proof-transfer/SKILL.md) | 为固定二叉 Derrida–Retaux/H3、连续 Cantelli、自由边界方格双峰 A022、非负因子 A30/A175、布尔 Fourier 谱维数 A28/A165 审核可迁移引理并制作可独立核验的证书。另用于周期图的有限连通分支与例外顶点预算。不要因同名 Fourier、稳定性或张量术语就迁移结论。 |
 | [math-double-elliptic-orbit-confinement](../skills/math-double-elliptic-orbit-confinement/SKILL.md) | Apply the source-scoped confinement theorem for finite translation orbits on a surface with two elliptic fibrations and non-torsion sections. |
 | [math-edge-deck-reconstruction-audit](../skills/math-edge-deck-reconstruction-audit/SKILL.md) | 审计有限简单图的无标号单边删除卡组，精确比较候选反例并核对边重构定理的图类和密度门槛。适用于小图枚举、边卡组断言和来源结论的适用范围检查。 |
+| [math-edge-disjoint-routing-certificates](../skills/math-edge-disjoint-routing-certificates/SKILL.md) | 给定无向简单图、分组端点需求和禁用内部顶点，核对或搜索有限的边不相交路径。也用于用保留边和供给路径将配对商图的环及单边提升回原图。 |
 | [math-elliptic-quasielliptic-function-independence](../skills/math-elliptic-quasielliptic-function-independence/SKILL.md) | 对已给定椭圆格、指数参数和 Serre 函数参数，依据经认证的线性无关条件调用函数层面的代数独立性；不从数值特殊值或“几乎处处”结论推断特定点独立性。 |
 | [math-euler-constant-irrationality](../skills/math-euler-constant-irrationality/SKILL.md) | 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计 γ 的 Padé、多重正交、超几何、递推、整数线性形式、分母消去与 Sondow 型判据，也用于核对 E/G 函数、算术 Gevrey 与 Stokes 常数方法能否转移到 γ。 |
 | [math-euler-maclaurin-quadrature-certificates](../skills/math-euler-maclaurin-quadrature-certificates/SKILL.md) | 为满足端点消失条件的多项式 Euler--Maclaurin 求积构造精确余项与可复核误差包围；不用于未经认证的一般浮点积分。 |

@@ -21,7 +21,7 @@ description: 分析 van der Corput、半密度与振荡抵消的几何余项，�
 
 1. 先明确I(λ)=∫e^(iλφ)ψ、支撑、λ>0、导数阶数及全支撑下界；经典一维vdC k≥2可用非零k阶导数，k=1还需φ′单调等具体源条件。
 2. 在驻点或退化Hessian区域分片，将非退化区估计、局部体积/切向消振与端点项分别列出，再按参数平衡；不能在零导数点套全局下界。
-3. 每次换元写真实Jacobian与支撑。Guo Th2.6限d≥2，DγᵀADγ=2A给因子2^(d/2)；完整printed主项与由其定义的低阶R一并隔离。Th2.2的√(2π)及c_k归一化也禁止按printed精确主项调用；正确Th2.1及其明示p域独立保留。
+3. 每次换元写真实Jacobian与支撑。Guo Th2.6限d≥2，DγᵀADγ=2A给因子2^(d/2)；可用[有限 Morse 重标度证书](references/morse-rescaling-jacobian-wave22.md)核验已给出的有限矩阵数据，不能以它替代定量 Morse 引理。完整printed主项与由其定义的低阶R一并隔离。Th2.2的√(2π)及c_k归一化也禁止按printed精确主项调用；正确Th2.1及其明示p域独立保留。
 4. 算术指数和使用Wu–Xi的squarefree/squarefull、模数、指数三元组与parent范围条件；addendum补证明不等于勘误，B1区间标签矛盾仍隔离，欧氏积分与算术和不混用。
 5. 给定种子和严格线性约束时，使用 [指数对轨道搜索](../math-exponent-pair-search/SKILL.md) 复核正分母、可行点与保留分支下界。凸包上的优化须另给覆盖。
 6. 半密度/Kaufman/GP-BRANCH私有名需原始定义、变量映射及连接证明。缺任一项时仅记gap，不将消振机制改称该私有接口公开定理。

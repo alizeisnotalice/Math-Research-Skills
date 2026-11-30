@@ -108,3 +108,7 @@
 | 版本 | 页数 | SHA-256 | 论文 | 相关技能 | 处理状态 |
 | --- | ---: | --- | --- | --- | --- |
 | Google Research 修订稿（独立论文） | 36 | `f49ea5630c1aaead322a0b7f87ac145181af4e86c574df5965cf9e30ba7b31aa` | Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions | [probability-prophet-online-selection](../../probability-prophet-online-selection/SKILL.md) | 已采用构件 |
+
+## 第 22 批构件复核
+
+- Cogentic 双矩阵博弈固定修订 3f540f420bfa，物理页 13–14。复核初稿 SHA-256 ed65664e8817e323a1613f95f4fc98689719c86fb2708974bb69cc1edc139485 与固定修订的物理页 13–14 提取文本一致。给定 0<αh<1、此前 L1 误差界、格点更新及舍入证书，核对一步误差上界 (1−αh/2)E+(αh)²+d/D。全程归纳和近似率由其他依赖承担。 [math-bimatrix-kite-mixing](../../math-bimatrix-kite-mixing/references/filter-discretization-bridge.md) · [固定原稿](https://github.com/google-research/google-research/blob/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf)

@@ -1,0 +1,9 @@
+{
+  "radius": "1/2",
+  "absolute_product": "1/128",
+  "weighted_ideal_sum": {
+    "scale": 2,
+    "normalization": 6,
+    "rows": [[1, 1], [2, 2]]
+  }
+}

@@ -42,6 +42,16 @@ L² 空间中的有限正交系 (fₙ)、可选系数、固定次序及前缀个
 
 已分别证明非负算子的弱 \(1,1\) 界时，用[阈值预算证书](references/weighted-weak-aggregation.md)精确核对加权阈值、并集上界和可数求和的条件。
 
+## Mukeru 的有限 Hermitian 块预算
+
+当输入是有限有序随机变量及其绝对 Hermitian 二阶矩
+\(\lvert\mathbb E[X_i\overline{X_j}]\rvert\) 时，先读
+[有限块预算](references/mukeru-hermitian-block-budget.md)，并运行
+`scripts/check_mukeru_hermitian_blocks.py` 计算 dyadic 块能量和两个精确
+有限上界。不得以复数情形的双线性 \(\mathbb E[X_iX_j]\) 替代 Hermitian
+二阶矩。该证书只覆盖有限块内最大量，不能推出文献的 \(8L\)、协方差推论
+或无限级数收敛。
+
 ## 中四分 Cantor 测度的终端失配权重
 
 当输入是中四分 Cantor 测度的有限数字圆柱、给定末端长度 \(r\) 和源式中的失配权重时，先读[终端失配权重](references/tang-wu-cantor-terminal-mismatch.md)。用 `scripts/check_terminal_mismatch_weights.py` 核对子集权重的二项归一化以及 \(p=(1+b)/4\) 的系数恒等式。示例位于 `examples/cantor-terminal-mismatch-weights.json`。
