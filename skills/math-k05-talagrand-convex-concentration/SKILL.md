@@ -36,4 +36,4 @@ Talagrand 名下有多个不同不等式；凸性、参考测度与距离定义�
 
 ## OpenAI 原稿中的方法
 
-- [Biased product exceptional-family cover](references/wave4-combinatorics2-discrete-cover.md)
+- [Biased product exceptional-family cover](references/wave4-combinatorics2-discrete-cover.md)。给定小型有限均匀边族时，用[精确构造](references/finite-weighted-cover-construction.md)逐个选择有序对，核对生成元覆盖和成本。

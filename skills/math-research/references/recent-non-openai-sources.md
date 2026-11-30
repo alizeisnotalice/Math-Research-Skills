@@ -216,6 +216,8 @@
 - 复核记录。2026-11-26T21:34:47+08:00。adopted-local。component。
 - 本次依据。A self-contained exact sublemma used by the physical-p.50 certificate pipeline was isolated and independently checked: a fixed lower-triangular congruence with nonzero diagonal multiplies each leading principal determinant by a positive square. The direct rational replay covers strict positive/negative and zero leading minors. The adoption is only this conditional sign-transfer gate; it does not validate any v3 zero enclosure, interval calculation, cover, PF order, or RH claim。定位。Local physical p. 50, Appendix C.20 (lower triangular congruence sentence); exact replay in skills/math-xi-theta-finite-certificates/scripts/check_leading_congruence.py; public source head remained cd53b549a7fd5a7a903e4b3147fef8f4d4b4e39e on 2026-11-26。全卷 53 页。后续条件。For the source-specific v3 matrix certificate, publish its fixed dyadic basis/preconditioner, selected zero list, Arb inputs and directed outputs, signed-matrix bounds, and exact interval-cover assembly. Replaying the congruence gate alone cannot resolve the large-order PF assertion。
 - 已采用构件。物理页 50。Exact leading-principal-minor sign transfer under caller-supplied lower-triangular L with nonzero diagonal and caller-certified A. It does not certify L/A for Sra v3, evaluate Xi, or establish any PF or RH claim. [方法说明](../../math-xi-theta-finite-certificates/references/sra-leading-congruence-gate.md)。
+- 复核记录。2026-11-30T17:30:00+08:00。adopted-local。component。
+- 本次依据。v3 和作者公开库固定提交 `cd53b549a7fd5a7a903e4b3147fef8f4d4b4e39e` 已再次核对。物理页 50、53 所述的高阶组件仍缺 270 个选定零点索引、二进尺度预条件、定向 Arb 输出和 683 块覆盖记录。已运行的严格有理数脚本仅验证一般的下三角合同变换如何保持各阶主子式符号，并不重放 v3 的输入。定位。Physical pp. 50, 53；本机 SHA-256 `d3cd19f47a11051eb024ca7f81e9f7c799c1e407ad076a3f3854975873fdcab4`；固定公开目录树。全卷 53 页。后续条件。发布选定索引、预条件、Arb 输入和定向输出以及覆盖组装记录，再逐项重放矩阵和区间不等式。有限 PF 阶数仍不能导出 RH。
 
 ### Sharp order-four sign regularity of a Jacobi theta kernel
 
@@ -362,6 +364,8 @@
 - 已采用构件。固定主模块的形式化回放、标准公理报告和有理归一化核对。 [回放记录](aa-formal-replay.md)
 - 复核记录。2026-11-30T17:13:38+08:00。adopted-local。dependency。
 - 本次依据。固定 Lean 4.33.0 下扩展 `AaronsonAmbainis.AxiomReport` 目标以退出码 0 构建，实际补齐 `DetBij.Bijection`。供应方脚本和检查器以退出码 0 完成，解析 119 条传递公理报告，零错误。新结果覆盖扩展报告的构建和所列声明，主模块的既有 fresh 重放记录另见同一回放卡。 [扩展报告](aa-formal-replay.md)
+- 复核记录。2026-11-30T17:30:00+08:00。adopted-local。dependency。
+- 本次依据。固定 Lean 4.33.0 工作区实际加载四个顶层定理，并以 `PrintedConjecture`、`ExplicitBound`、`ExplicitBoundPM` 与 `FbsDegreeBound → ExplicitBoundImproved` 的精确类型试项通过。普通数学部分另由 Walsh 多线性桥接补齐，精确真值表检查 123 个函数，核对方差、强制翻转影响力和显式常数的有理下界。该接口检查没有重跑完整构建或 fresh 内核检查。后续独立转写 `ExplicitBoundPM` 的定义等价审计在五分钟资源界内未完成而停止，故没有新的语义或内核结论。定位。Physical pp. 1--2, 5--6；固定 `Conjecture.lean`、`Main.lean` 和本机 SHA-256 `7b411d8daf83c29a4a613e8c19f3d82810deff82f413f25b8cd52285ae9ea87d`。全卷 60 页。后续条件。若需额外的独立定理审计，为完整定义等价比较设定资源预算，并继续将其结果与既有 Main 构建、公理报告和 fresh 重放分开记录。 [接口和数学桥接](aa-formal-replay.md)
 
 ### Critical bond percolation on the integer lattice
 

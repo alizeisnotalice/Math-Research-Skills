@@ -1,0 +1,14 @@
+{
+  "points": ["0", "1"],
+  "group": {
+    "e": {"e": "e"}
+  },
+  "identity": "e",
+  "action": {
+    "e": {"0": "0", "1": "1"}
+  },
+  "word": [
+    {"kind": "t", "value": "1"},
+    {"kind": "s", "value": "0"}
+  ]
+}

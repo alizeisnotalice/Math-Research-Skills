@@ -1,0 +1,13 @@
+{
+  "kind": "recursive_scale_gate",
+  "D": 4096,
+  "C0": 2,
+  "H": 4,
+  "L": 64,
+  "F": 2,
+  "Sigma": 128,
+  "H_prime": 4,
+  "X_prime": 4,
+  "F_prime": 4,
+  "induction_cap": 4
+}

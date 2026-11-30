@@ -1,0 +1,7 @@
+{
+  "edges": [[0,1],[1,2],[2,3],[3,0]],
+  "rho": "1/2",
+  "degree_threshold": 1,
+  "min_edges": 3,
+  "pair_probability": "1/4"
+}

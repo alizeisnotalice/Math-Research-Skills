@@ -96,7 +96,7 @@
 - [math-l09-deletion-trace-rank-moments](../../math-l09-deletion-trace-rank-moments/SKILL.md)：对独立删除信道的秩统计、矩生成函数恒等式与局部 TV/Hellinger 比较做精确推导或审计；不用于直接认可一般 trace reconstruction 定理。
 - [math-l10-prefix-code-decompositions](../../math-l10-prefix-code-decompositions/SKILL.md)：用前缀码 episode 的 split identity 与同字 Boolean-affine recovery，构造或审计有限状态/有限向量空间的序列图语言；不用于认可来源的任何整体星高结论或复杂度界。
 - [math-l11-gaussian-projection-density](../../math-l11-gaussian-projection-density/SKILL.md)：在精确 Gaussian 线性观测下建立或审查局部质量到投影密度、共同标签纤维与有限状态选择界。用于有限状态回归下界的局部几何步骤，不把预印本中的完整流式下界当作默认定理。
-- [math-l12-automata-relation-monoids](../../math-l12-automata-relation-monoids/SKILL.md)：对有限自动机的局部计算接口、有限关系幺半群角限制同构与上下文分离做精确推导或审计；不用于直接断言一般状态下界。
+- [math-l12-automata-relation-monoids](../../math-l12-automata-relation-monoids/SKILL.md)：对有限自动机局部接口、关系幺半群角限制、带权词矩阵和有限群作用正规形做精确推导或检查。
 - [math-l13-finite-graph-refinement](../../math-l13-finite-graph-refinement/SKILL.md)：复核显式有限图的 Weisfeiler--Leman 元组颜色与 F2 同态奇偶提升，或以有理坐标精确审计有限距离类、分离多项式、给定半径着色及圆对关联。
 - [math-l14-nonarchimedean-cover-descent](../../math-l14-nonarchimedean-cover-descent/SKILL.md)：在完备代数闭非阿基米德域上，核对有限 étale Galois 覆盖在指定连通域的分支稳定子度数，并在素于残余特征的条件下传递环域单位的根；不用于断言全局覆盖存在。
 - [math-l15-exact-unit-fraction-transforms](../../math-l15-exact-unit-fraction-transforms/SKILL.md)：对严格介于 0 和 1 的有理数，精确去除单位分数重复项，或以有界贪心步骤把剩余分母推进到指定区间；不用于和等于 1 的展开。

@@ -25,3 +25,5 @@ Use the [problem map](references/method.md), [source index](references/sources.m
 ## OpenAI 原稿中的方法
 
 - [OpenAI wave-3 variational interfaces](references/openai-wave3.md)
+
+For a fixed finite normalization check before any asymptotic transfer, route to the [finite Gibbs bridge](../math-d02-gibbs-entropy-duality/references/openai-perceptron-finite-gibbs-2026.md). Its output certifies neither an overlap/cascade hypothesis nor a variational-limit theorem.

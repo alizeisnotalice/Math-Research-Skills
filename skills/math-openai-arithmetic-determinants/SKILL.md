@@ -25,6 +25,7 @@ description: 从 OpenAI 算术预印本提取 Taylor 接触消元、整数多项
 
 - [Compensated Mellin continuation contract](references/compensated-mellin-continuation-arithmetic-1.md)
 - [Mean-square to Mellin zero exclusion](references/mean-square-mellin-zero-exclusion-arithmetic-1.md)
+- [Quasi-Riemann finite local gates](references/quasi-riemann-local-gates.md)。对指定的有限 Euler 因子、近一归一化界或单条递归尺度边，运行 `scripts/check_quasi_riemann_local_gates.py <input.json>`。它只验证显式输入的局部不等式；不得由其输出声称全域解析延拓、归纳闭合或零自由区。
 
 ## 补充来源中的方法
 

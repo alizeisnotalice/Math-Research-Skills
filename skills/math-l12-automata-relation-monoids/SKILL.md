@@ -1,13 +1,13 @@
 ---
 name: math-l12-automata-relation-monoids
-description: 对有限自动机的局部计算接口、有限关系幺半群角限制同构与上下文分离做精确推导或审计；不用于直接断言一般状态下界。
+description: 对有限自动机局部接口、关系幺半群角限制、带权词矩阵和有限群作用正规形做精确推导或检查。
 ---
 
 # 自动机关系幺半群接口
 
 用于把有限状态自动机的局部计算压缩为有限代数对象，或审计由“字词在一切上下文中不可区分”导出的关系幺半群满射。适用对象是明确给出的有限状态集、有限关系字母表、关系积方向和接受约定；先固定这些约定，再开始推导。
 
-本技能只认证两个可独立使用的有限代数核：角限制同构，以及全关系字母表下的上下文分离。它**不**认证任何全局指数状态下界、嵌套幂等元损失链、Brauer/partitioned-diagram 的完整表示，或固定字母表下的结论。固定来源、页码和审计状态见[来源与界限](references/sources.md)。
+关系代数部分给出角限制同构与全关系字母表下的上下文分离。下文另给出固定有限输入的前缀矩阵和群作用正规形工具。固定来源、页码和审计状态见[来源与界限](references/sources.md)。
 
 ## 关系积与角限制
 
@@ -69,6 +69,20 @@ I_{ {i} } A I_{ {j} } = {(i,j)}  当 (i,j)∈A；否则为空关系
 - 输出时分别标注：`已逐行证明的局部引理`、`精确有限核验`、`条件性推论`、`来源声称/待核`。完整下界还需独立审计表示度数、满射的域/单位、幂等角降维、每一步损失预算和递推闭合。
 - 报告来源的固定 PDF SHA-256、页码、关系积方向，以及实际运行的精确测试命令和输出。不要将有限穷举或一条局部同构包装成全局状态下界。
 
+## 有限作用幺半群正规形
+
+若输入是一个**完整有限群表**、其在有限点集上的左置换作用，以及由
+`s_z`、`t_z`、群元素和零组成的一条词，可用
+`scripts/action_monoid_normal_forms.py` 精确检查群表、作用律与正规化。它
+采用 `t_y s_z=\delta_{yz}`、`g s_z=s_{gz}g`、`t_zg=t_{g^{-1}z}`，并输出零或
+`s` 字串、一个中间群标记、`t` 字串；中间恒等元省略。先读
+[有限作用、phase 与词矩阵接口](references/openai-finite-action-normal-forms-wave17.md)。
+
+这是对给定有限模型和给定词的检查器。不得把有限群表的穷举、单词正规化，
+或 phase 不兼容的条件性零积，写成无限呈示群的正规形、剩余有限性、周期性、
+嵌入或 \(F_\infty\) 证明。
+
 ## OpenAI 原稿中的方法
 
 - [Prefix-state words, phases, and normal forms](references/openai-word-matrix-wave4-spectral-1.md)
+- [Finite action, phase, and word-matrix interfaces](references/openai-finite-action-normal-forms-wave17.md)

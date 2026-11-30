@@ -1324,7 +1324,7 @@
     {
       "name": "math-l12-automata-relation-monoids",
       "title": "自动机关系幺半群接口",
-      "description": "对有限自动机的局部计算接口、有限关系幺半群角限制同构与上下文分离做精确推导或审计；不用于直接断言一般状态下界。",
+      "description": "对有限自动机局部接口、关系幺半群角限制、带权词矩阵和有限群作用正规形做精确推导或检查。",
       "category": "methods",
       "path": "skills/math-l12-automata-relation-monoids/SKILL.md",
       "family": "l"
@@ -2484,7 +2484,10 @@
       "title": "Probability variational limits",
       "description": "Audit limits of stochastic optimization values, expectations, minimax problems, and selected optimizer laws; match weak convergence, uniform integrability, Gamma convergence, LDP/Laplace principles, and second-parameter estimates to their exact hypotheses.",
       "category": "probability",
-      "path": "skills/probability-variational-limits/SKILL.md"
+      "path": "skills/probability-variational-limits/SKILL.md",
+      "requires": [
+        "math-d02-gibbs-entropy-duality"
+      ]
     },
     {
       "name": "python-math",

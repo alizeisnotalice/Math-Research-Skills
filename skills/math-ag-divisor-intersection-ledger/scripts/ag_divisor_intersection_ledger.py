@@ -192,12 +192,164 @@ def mixed_intersection_table(task):
                   "of C=(q^*D)^k(q^*A)^(d-k-1).")
 
 
+def integral_divisor(value, label):
+    """Parse a finite integral divisor table, retaining only nonzero entries."""
+    parsed = divisor(value, label)
+    nonintegral = {prime: coeff for prime, coeff in parsed.items() if coeff.denominator != 1}
+    if nonintegral:
+        raise InputError(f"{label} has non-integral coefficients: {show(nonintegral)}")
+    return parsed
+
+
+def coefficient_at(table, prime):
+    return table.get(prime, Fraction(0))
+
+
+def rounded_section_multiplier(task):
+    """Replay the coefficient calculation behind s^(k-1) u in rounded systems."""
+    kind = "rounded_section_multiplier"
+    require_attestations(task, ["normal_projective_contraction",
+                                "q_linear_pullback_to_ample_base",
+                                "listed_prime_support_is_complete",
+                                "sections_are_nonzero_rational_sections"])
+    m, k = task.get("degree"), task.get("multiple")
+    if any(isinstance(x, bool) or not isinstance(x, int) or x <= 0 for x in (m, k)):
+        raise InputError("degree and multiple must be positive integers")
+    d = divisor(task.get("rational_divisor"), "rational_divisor")
+    s = integral_divisor(task.get("fixed_section_divisor"), "fixed_section_divisor")
+    u = integral_divisor(task.get("input_section_divisor"), "input_section_divisor")
+    primes = sorted(set(d) | set(s) | set(u))
+    floor_m = {prime: (m * coefficient_at(d, prime)).numerator //
+                        (m * coefficient_at(d, prime)).denominator for prime in primes}
+    floor_km = {prime: (k * m * coefficient_at(d, prime)).numerator //
+                         (k * m * coefficient_at(d, prime)).denominator for prime in primes}
+    # The first pole inequality is required for both s and u; the conclusion is
+    # the explicit inequality for s^(k-1)u.  Coefficients are all integral here.
+    s_margin = {prime: coefficient_at(s, prime) + floor_m[prime] for prime in primes}
+    u_margin = {prime: coefficient_at(u, prime) + floor_m[prime] for prime in primes}
+    product_margin = {prime: (k - 1) * coefficient_at(s, prime) +
+                              coefficient_at(u, prime) + floor_km[prime]
+                      for prime in primes}
+    gap = {prime: Fraction(floor_km[prime] - k * floor_m[prime]) for prime in primes}
+    errors = []
+    if any(value < 0 for value in s_margin.values()):
+        errors.append("fixed_section_divisor does not satisfy div(s)+floor(mD)>=0")
+    if any(value < 0 for value in u_margin.values()):
+        errors.append("input_section_divisor does not satisfy div(u)+floor(mD)>=0")
+    if any(value < 0 for value in product_margin.values()):
+        errors.append("the supplied product fails div(s^(k-1)u)+floor(kmD)>=0")
+    checks = {"floor_mD": floor_m, "floor_kmD": floor_km,
+              "floor_scaling_gap": gap, "fixed_section_margin": s_margin,
+              "input_section_margin": u_margin, "product_margin": product_margin}
+    if errors:
+        checks["errors"] = errors
+        return result(kind, False, checks)
+    return result(kind, True, checks,
+                  "The supplied sections obey the rounded pole inequalities, and s^(k-1)u is a "
+                  "section in degree km.  This is one explicit finite replay of the multiplication "
+                  "step; it neither constructs the section spaces nor proves their ratio-field claim.")
+
+
+def snc_monomial_retraction(task):
+    """Check the finite dot products in the SNC monomial-order replacement."""
+    kind = "snc_monomial_retraction"
+    require_attestations(task, ["log_resolution_with_snc_support",
+                                "divisor_orders_are_on_the_stated_snc_model",
+                                "valuation_weights_are_from_the_stated_center"])
+    weights = divisor(task.get("weights"), "weights")
+    if not weights or any(value < 0 for value in weights.values()) or not any(weights.values()):
+        raise InputError("weights must be a nonzero finite list of nonnegative exact rationals")
+    discrepancies = divisor(task.get("prime_log_discrepancies"), "prime_log_discrepancies")
+    if set(weights) != set(discrepancies):
+        raise InputError("weights and prime_log_discrepancies must have exactly the same prime ids")
+    rows = task.get("divisors")
+    if not isinstance(rows, list) or not rows:
+        raise InputError("divisors must be a nonempty list")
+    checked_rows, errors, seen = [], [], set()
+    for row in rows:
+        if not isinstance(row, dict):
+            raise InputError("each divisor row must be an object")
+        ident = row.get("id")
+        if not isinstance(ident, str) or not ident or ident in seen:
+            raise InputError("divisor ids must be unique nonempty strings")
+        seen.add(ident)
+        orders = divisor(row.get("snc_orders"), f"snc_orders for {ident}")
+        if set(orders) != set(weights):
+            raise InputError(f"snc_orders for {ident} must have exactly the weight prime ids")
+        if any(value < 0 for value in orders.values()):
+            errors.append(f"{ident}: effective-divisor SNC orders include a negative coefficient")
+        expected = sum(weights[prime] * orders[prime] for prime in weights)
+        supplied = rat(row.get("supplied_valuation_order"))
+        checked_rows.append({"id": ident, "weighted_snc_order": expected,
+                             "supplied_valuation_order": supplied})
+        if supplied != expected:
+            errors.append(f"{ident}: supplied valuation order is not the SNC weighted sum")
+    lower = sum(weights[prime] * discrepancies[prime] for prime in weights)
+    supplied_discrepancy = rat(task.get("supplied_valuation_discrepancy"))
+    if supplied_discrepancy < lower:
+        errors.append("supplied valuation discrepancy is below the SNC weighted lower bound")
+    checks = {"weighted_orders": checked_rows, "weighted_discrepancy_lower_bound": lower,
+              "supplied_valuation_discrepancy": supplied_discrepancy}
+    if errors:
+        checks["errors"] = errors
+        return result(kind, False, checks)
+    return result(kind, True, checks,
+                  "The supplied order table equals its SNC weighted monomial retraction, and the "
+                  "supplied discrepancy meets the stated weighted lower bound.  No log resolution, "
+                  "centre, or valuation is constructed or certified.")
+
+
+def mmp_scaling_exceptional_ledger(task):
+    """Replay F_i(t;u)=sum_{j<i}(1-t/lambda_j) Delta_j(u)."""
+    kind = "mmp_scaling_exceptional_ledger"
+    require_attestations(task, ["mmp_scaling_data_on_common_function_field",
+                                "canonical_pullback_differences_identified",
+                                "listed_scaling_steps_complete"])
+    previous = task.get("previous_scaling_values")
+    deltas = task.get("discrepancy_increments")
+    if not isinstance(previous, list) or not isinstance(deltas, list) or not previous:
+        raise InputError("previous_scaling_values and discrepancy_increments must be nonempty lists")
+    if len(previous) != len(deltas):
+        raise InputError("previous_scaling_values and discrepancy_increments must have equal length")
+    lambdas = [rat(value) for value in previous]
+    increments = [rat(value) for value in deltas]
+    current, t = rat(task.get("current_scaling_value")), rat(task.get("t"))
+    if current <= 0 or t <= 0 or t > current:
+        raise InputError("require 0 < t <= current_scaling_value")
+    errors = []
+    if any(value <= 0 for value in lambdas):
+        errors.append("all previous scaling values must be positive")
+    if any(lambdas[index] < lambdas[index + 1] for index in range(len(lambdas) - 1)):
+        errors.append("previous scaling values are not nonincreasing")
+    if lambdas[-1] < current:
+        errors.append("the last previous scaling value is smaller than current_scaling_value")
+    if any(value < 0 for value in increments):
+        errors.append("discrepancy increments must be nonnegative")
+    terms = [(1 - t / lam) * delta for lam, delta in zip(lambdas, increments)]
+    expected = sum(terms, Fraction(0))
+    supplied = rat(task.get("supplied_exceptional_value"))
+    if supplied != expected:
+        errors.append("supplied exceptional value does not equal the scaling sum")
+    checks = {"term_values": terms, "computed_exceptional_value": expected,
+              "supplied_exceptional_value": supplied}
+    if errors:
+        checks["errors"] = errors
+        return result(kind, False, checks)
+    return result(kind, True, checks,
+                  "The stated finite discrepancy increments give the displayed effective exceptional "
+                  "value at (t,u).  This is not an MMP, a klt check, a semiampleness check, or a "
+                  "termination argument.")
+
+
 CHECKERS = {
     "intersection_zero_sum": intersection_zero_sum,
     "common_resolution_forms": common_resolution_forms,
     "vertical_divisor": vertical_divisor,
     "same_degree_principal_descent": same_degree_principal_descent,
     "mixed_intersection_table": mixed_intersection_table,
+    "rounded_section_multiplier": rounded_section_multiplier,
+    "snc_monomial_retraction": snc_monomial_retraction,
+    "mmp_scaling_exceptional_ledger": mmp_scaling_exceptional_ledger,
 }
 
 

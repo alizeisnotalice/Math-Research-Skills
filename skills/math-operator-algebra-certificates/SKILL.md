@@ -26,6 +26,7 @@ description: 核验算子代数中的幺正压缩修复、平移卷积核、谱�
 
 - [Finite compression and perturbation certificates from OpenAI operator-algebra sources](references/finite-compression-and-stability.md)
 - [Finite spectral block, character, and wedge interfaces](references/openai-finite-spectral-blocks-2026.md)
+- [Order-six cubic Hadamard phase cancellation](references/openai-finite-spectral-blocks-2026.md).  For a supplied dephased 6-by-6 cube-root phase matrix, run `scripts/check_order_six_cubic_hadamard.py`; it exactly checks the row/column difference cancellations for both the matrix and its entrywise square, and reports specified balanced character sums.  It is a finite input certificate, not an equivalence-classification proof.
 - [Ordinary Lie lattice fiber](references/ordinary-lie-lattice-fiber.md)
 - [Projective covariance for a quantized loop-space operator](references/projective-virasoro-covariance.md)
 - [Rank expansion, determinant normalization, and finite paving certificates](references/rank-determinant-and-paving.md)

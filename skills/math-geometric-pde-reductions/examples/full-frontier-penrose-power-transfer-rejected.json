@@ -1,0 +1,9 @@
+{
+  "scope": "family260_full_frontier_penrose_power_gate",
+  "mode": "transfer_necessary",
+  "dimension": 3,
+  "source_area_over_unit_sphere_area": "4",
+  "area_retention": "1",
+  "source_energy": "3/4",
+  "additive_energy_loss": "0"
+}

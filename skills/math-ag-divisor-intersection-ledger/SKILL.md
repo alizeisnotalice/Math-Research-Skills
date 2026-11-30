@@ -7,13 +7,16 @@ description: 对已给定的精确除子、公共解消与交叉数表核验局�
 
 这个构件是 L19 的坐标环消元以外的互补接口：当调用者已经给出公共光滑解消上的除子系数、全体素除子支持或有限交叉数表时，运行 `scripts/ag_divisor_intersection_ledger.py` 进行有理数精确核验。
 
-它可审计五类窄结论：
+它可审计八类窄结论：
 
 1. 有效 nef Cartier 除子的分量权重和为零时的逐分量零度数；
 2. 公共解消上两个有理形式的除子相等，从而其商无除子；
 3. 列全的除子支持中不存在水平分量；
 4. 几何基变换后的整 Weil 除子等于给定的主除子证人；
 5. 已构造 mixed-intersection 曲线类的零/正 pairing 表。
+6. 有理除子的取整截面在正次数倍数下的显式乘法 pole inequality；
+7. SNC 支持上 monomial valuation 的有限加权 order/discrepancy 表；
+8. 已给 MMP scaling 值的有限 exceptional-discrepancy 和。
 
 所有几何前提（normality、properness、解消、nefness、全支持性、pullback 与交叉数的计算）都必须在 JSON 的 `attestations` 明确由调用者提供。脚本仅验证其后可有限复放的系数等式/不等式，且拒绝浮点数。它不计算 Weil pullback、检查一个映射是否 birational/contractive、证明正交性、验证 generic fibre、构造 rational section，或证明 MMP、abundance、uniform index、Iitaka birationality 或 normalized-volume 主结论。
 
@@ -27,6 +30,20 @@ python3 scripts/ag_divisor_intersection_ledger.py examples/negative_form_mismatc
 ## 取整除子截面的比值域
 
 使用[取整除子截面的比值域](references/rounded-section-ratio-field.md)。检查收缩映射与有理拉回线性等价，再转移到正次数倍数。
+
+## Wave 17：精确系数传递
+
+运行下列正反例复放三个互补的局部计算：有理除子取整后的截面乘法、SNC
+monomial retraction 的加权 order/discrepancy，和 MMP scaling 的 exceptional
+差额。它们分别只在调用者给出完整 divisor/valuation/scaling 表与几何 attestations
+后有含义；脚本不构造 log resolution、截面空间或 MMP。
+
+```bash
+python3 scripts/ag_divisor_intersection_ledger.py examples/wave17-coefficient-transport-positive.json
+python3 scripts/ag_divisor_intersection_ledger.py examples/wave17-coefficient-transport-rejected.json
+```
+
+参见[三种系数传递接口](references/wave17-coefficient-transport.md)。
 
 ## 光滑一维因子的赋值扩张
 

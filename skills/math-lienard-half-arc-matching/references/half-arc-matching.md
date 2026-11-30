@@ -32,6 +32,18 @@ For `F=0`, both profiles vanish. The arc through peak width `r` is
 \]
 It obeys `u_y=-y`, has `M_+=M_-=0`, and hence `Delta=0` on `(0,infinity)`. The reconstructed vector field is the harmonic oscillator, so all nonzero energy ellipses are periodic and none is isolated. This is both a direct check of the correspondence and a boundary warning: a continuum of zeros must not be labelled as a family of limit cycles.
 
+## Exact first-variation check
+
+Physical p. 6, Equation (2.9), gives three normalization values at the same zero profile. If `psi(s)=s^n/n!` for `n=1,2,3`, then its fixed-width midpoint variation is
+\[
+ \delta M(0,w)=\frac1{2w}\int_{-w}^{w}\frac{u_w(y)^n}{n!}\,dy
+ =\frac{2^n n!}{(2n+1)!}w^{2n},\qquad
+ u_w(y)=\frac{w^2-y^2}{2}.
+\]
+Its width derivative is `2^(n+1) n n! w^(2n-1)/(2n+1)!`. These specialize respectively to `w^2/3, w^4/15, w^6/105` and `2w/3, 4w^3/15, 6w^5/105`, exactly the table in the source.
+
+Run `scripts/check_zero_profile_variations.py --width 3/2` to recompute every displayed entry by an independent rational binomial integral. The script accepts no float inputs and intentionally accepts only the three degrees in the source table. It verifies a local first-variation identity only: it does not construct a perturbed arc, prove the height-zero extension, or certify a zero of the nonlinear matching function.
+
 ## Exclusions
 
 The result does not construct or validate `M_±` from samples, certify their transverse domains, give a bound on zeros, or imply the paper's two-cycle theorem. The source's later quadratic-fit and sign arguments are not imported. A finite numerical plot or floating-point ODE run is not a verification of the arc hypotheses or of isolation.

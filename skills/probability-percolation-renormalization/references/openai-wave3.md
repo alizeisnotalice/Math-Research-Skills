@@ -6,8 +6,8 @@ Scoped reference. For each source retain its finite graph, boundary wiring, inde
 - `5929ccea200fd7433c5ac519c924316ccdd56fc0208ea0cc65d5a424bb2e425f`, quasi-transitive criticality: Lemma 3.4 adaptive-query entropy inequality; reveal each Bernoulli coordinate once, weight a reveal by its conditional binary entropy `-p log p-(1-p)log(1-p)`, and sum only the transcript-conditioned terms.
 - `46a78d044d2713e48cb3faa9b0b9d22da9480193e2202fe63d8e0daa7d8a3dbb`, nonamenable percolation: edge subdivision changes t-bond connectivity by the stated series event; specify p and subdivision count.
 - `b14b09c2088272ae1f3b135cf349f6dbf05aa81e9cb66fc629396a8ac518d10b`, FK interface: finite Euler loop law gives `ell=2k_xi(A)+|A|+c_xi`, hence `d^ell=d^c_xi q^{k_xi(A)}d^{|A|}` for `d=sqrt(q)`; use only the fixed planar cap completion and retain its boundary constant `c_xi`.
-- `d5167e3fe5fb85f402954437c9474fb3ccfa518f8a5e8be92d8d572475410947`, held: Scoped reference. Its log-supermodular marginalization needs the source covariance comparison.
-- `d0fd0c30ada6a1f0d1548054d84aa89cda9cfab54672020e2675302ba548c376`, held: Scoped reference. Occupation comparison retains epsilon-then-m limit order and conditional collar input.
+- `d5167e3fe5fb85f402954437c9474fb3ccfa518f8a5e8be92d8d572475410947`, physical pp. 1, 5--7: finite arbitrary-pin Ising/FK conditional-ratio factor and external critical-collar route.  `scripts/ising_fk_buffer_certificate.py` exactly checks a supplied finite rational instance; it does not create the crossing/collar input or stopping-band limit.
+- `d0fd0c30ada6a1f0d1548054d84aa89cda9cfab54672020e2675302ba548c376`, physical pp. 40--47: occupation comparison retains the full-bulk-collar, conditional-redraw, and source limit order.  The finite checker is only a compatible local comparison gate.
 - `c054f7856b32267e12bd228b3a510739f9d8c7a00eb1bd7e549093745866c45d`, held: Scoped reference. Boundary Pfaffian and screening are required.
 - `d2ffa94ece599e88cd64e2dddab2ec80ca09f8ecba01a5933ccc6c3796875766`, held: Scoped reference. Loop surgery requires source positive completion and separated wall data.
 

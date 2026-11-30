@@ -14,6 +14,7 @@ description: 核验链复形权截断、Mayer–Vietoris 条件、图状神经�
 - [球谱映射的条件局部化](references/completion-factorization.md)。先验证正高度 Morava-K 局部性，再使用给定的完备化和局部化普遍性质。
 - [连续张量的逐素纤维消失](references/successive-tensor-vanishing.md)。给定 Noetherian 基环、相干性和逐素纤维条件，再核对有限阶段为零的推导。
 - [有限逆系统投影](references/enomoto-inverse-system-projection.md)。对有理矩阵给出的有限向量空间逆链，精确计算逆极限和每个投影的秩。它只核验有限截面，不能把每个有限截面的结果当作无限逆系统的嵌入证书。
+- [Hodge 张量的精确限制](references/hodge-tensor-exact-restriction-wave17.md)。给定有理极化、包含、Hodge 收缩和环境自同态的有限矩阵，精确核验 Kuga--Satake 的张量限制式；不判定输入是否真为 Hodge 映射或代数对应。
 
 ## OpenAI 原稿中的方法
 

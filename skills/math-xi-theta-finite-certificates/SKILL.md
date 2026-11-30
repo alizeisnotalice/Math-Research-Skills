@@ -21,6 +21,8 @@ Read the source contracts before use:
 
 - [Sra v1 的有限 PF_10 回放](references/sra-riem-xi-v1-pf10-replay.md)
 
+- [Sra v2/v3 的版本与可回放范围](references/sra-riem-xi-v2-v3-scope.md)
+
 ## 文献复核采用的构件
 
 - [Leading-principal-minor congruence gate](references/sra-leading-congruence-gate.md)

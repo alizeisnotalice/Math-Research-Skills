@@ -15,3 +15,5 @@ Thus every leading determinant has the same strict sign before and after the con
 ## Required caller evidence
 
 For a source-specific matrix certificate, supply the fixed basis matrix \(L\), prove it is lower triangular with nonzero diagonal, and supply the matrix enclosure \(A\) with a determinant-sign certificate.  This gate transfers those already-certified leading-minor signs only.  It does not evaluate Xi, certify any zero, bound a remainder, establish a PF order, or repair the missing v3 selected-zero/interval/cover payload.
+
+The checked v3 PDF describes this step on physical p. 50, but does not print the concrete \(L\), selected indices, or directed determinant data; its public release directory contains only the PDF and timestamp sidecar.  Therefore `check_leading_congruence.py` is an exact check of the generic algebraic implication on fixed rational examples, **not** a replay of the v3 order-256 component.  Read [the v2/v3 version card](sra-riem-xi-v2-v3-scope.md) before using either source-specific PF claim.

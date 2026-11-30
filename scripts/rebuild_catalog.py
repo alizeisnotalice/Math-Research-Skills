@@ -30,6 +30,7 @@ RUNTIME_SKILLS = {
     'math-research': ['math-tool-router'],
     'math-discrete-proof-transfer': ['probability-nonlinear-law-dynamics'],
     'probability-martingale-stopping': ['probability-measure-convergence'],
+    'probability-variational-limits': ['math-d02-gibbs-entropy-duality'],
     'probability-bernoulli-extremal-orders': ['probability-moment-polynomial-duality'],
     'math-geometric-pde-reductions': ['python-math'],
     'math-sondow-log-fractional-certificate': ['math-l03-rational-and-interval-certificates'],

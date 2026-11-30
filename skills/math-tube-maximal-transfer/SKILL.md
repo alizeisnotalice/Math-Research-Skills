@@ -17,6 +17,10 @@ Use this route only for a positively curved surface packet array with matching c
 
 Read the relevant tube-maximal or diagonal-extension reference before applying a route.  Their three-dimensional normalization and their external geometric inputs must be checked in the target problem.
 
+## Explicit finite transfers
+
+When the inputs are existing positive averaging rows, a supplied logarithmic distribution bound, or mixed-norm exponents, compute the exact certificate with the [finite maximal and level-set transfers](references/exact-positive-maximal-transfer.md). Use the relevant geometric route to justify the data.
+
 ## OpenAI 原稿中的方法
 
 - [fixed-phase curved-Kakeya straightening](references/openai-last-b-wave6.md)

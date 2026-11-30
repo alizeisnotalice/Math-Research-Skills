@@ -1,0 +1,5 @@
+{
+  "kind": "normalization_near_one",
+  "domain": "Re(s) > 7/8",
+  "certified_uniform_error_upper": "1/2"
+}

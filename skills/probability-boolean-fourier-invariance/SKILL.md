@@ -18,6 +18,8 @@ For a finite-cube threshold calculation that needs a weighted Fourier filtration
 
 For the Aaronson–Ambainis influence theorem interface, use the pinned [Main-module replay and normalization record](../math-research/references/aa-formal-replay.md) to match the sign cube, uniform measure, variance, Fourier degree, and one-coordinate influence. Use a separate comparison for another convention or model.
 
+Use the [Walsh multilinear bridge](references/walsh-multilinear-bridge.md) to convert an explicit sign-cube truth table to a degree-minimal multilinear polynomial and verify its variance and forced-flip influences.
+
 ## Source-use boundary
 
 Use the current, versioned source-use cards for any theorem-specific application. For a formally published result, verify the edition and the cited statement. For a claim supported only by a preprint, check the actual claim, relevant proof steps, assumptions and version before relying on it. Unavailable evidence and out-of-scope extensions remain research leads. Review and installation states in historical records refer to their own versions.

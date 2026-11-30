@@ -1,0 +1,6 @@
+{
+  "kind": "finite_euler_factor",
+  "sigma_lower": "1/12",
+  "finite_order_unit_modulus": true,
+  "norms": [4, 7, 13]
+}

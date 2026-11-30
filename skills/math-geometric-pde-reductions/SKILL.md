@@ -27,6 +27,7 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 - [Isolated crossing cleaning](references/openai-isolated-crossing-cleaning.md)
 - [Mumford–Shah collar localization](references/openai-mumford-shah-collar-localization.md)
 - [Penrose deformation and mass interfaces](references/openai-penrose-interfaces-wave4-spectral2.md)
+- [Full-frontier Penrose power gate (Family 260)](references/openai-full-frontier-penrose-power-gate-wave17.md)。在调用者已分别给出完整前沿、外极小性、局部周长极小性、非负可积标量曲率和渐近平坦端的前提下，以精确有理数核对 Penrose 数值端点，或核对带明确面积保留和加性质量损失的变形数据是否通过必要数值门槛；它不验证这些几何前提，亦不从通过门槛推出时空 Penrose 不等式。
 - [Small-mass gain bound](references/openai-small-mass-gain-bound.md)
 - [Sobolev homeomorphism regular points](references/openai-sobolev-homeomorphism-regular-points.md)
 - [Two-Cauchy-pair scalarization](references/openai-two-cauchy-pair-scalarization.md)

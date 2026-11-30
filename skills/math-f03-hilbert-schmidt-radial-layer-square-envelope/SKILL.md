@@ -26,7 +26,9 @@ description: 审查 Hilbert–Schmidt 径向层叠与平方包络，检查层间
 4. 其Lemma2.1通过Schatten对偶将A_V的Sβ′界与系统平方函数L^p_tL^q_x界互换，限1<p,q<∞、1≤β<∞及可定义的二次型；引用的对偶/插值依赖单列。
 5. Theorem4.1限d≥2、径向频率截断P_N及q*=(2d+1)/(2d−1)：||A^rad_{V,N}||S_(2d+1)≲N^{−2(d−1)/(2d+1)}||V||L^((2d+1)/2)，隐常数可依赖d和截断，不是维数一致HS界。
 6. 作者证明骨架为球面平均→Hankel核局部/±振荡拆分→一维Schatten核/循环迹及加权多线性分数积分→尺度恢复；必要β范围和未解决sharpness按卡保留。
-7. 项目HS平方包络仍缺具体核、层、size及逐点支配；此径向Strichartz定理不能替代中心立方体全尺度上确界。
+7. 对已明确的 `U(H)` 最高权 `ν`、随机 `r`-平面和槽位预算 `N≥|ν|`，可运行 `tools/random_plane_weyl_retention.py`。它以有理数计算第9页随机平面论证中出现的 Weyl 相对迹因子
+   `dim U(H-r)[ν_{r+1},…,ν_H] / dim U(H)[ν]`，并核验该具体数据是否不少于 `(N+H)^(−rH)`。这是一个局部的有限维证书；它不构造论文的张量 test `T_A`，不推出 Lemma 4.2 的算子不等式，也不推出 regular-trace smoothing。
+8. 项目HS平方包络仍缺具体核、层、size及逐点支配；此径向Strichartz定理不能替代中心立方体全尺度上确界。
 
 ## 证据与失败处理
 
@@ -42,6 +44,8 @@ HS、Schatten_(2d+1)、平方函数与径向最大值为不同对象；源常数
 ## OpenAI 原稿中的方法
 
 - [Random-subspace trace reference](references/wave4-probability-b-random-subspace.md)
+
+- [Exact random-plane Weyl-retention certificate](references/random-plane-weyl-retention.md)
 
 - [Four-row permanent tensor interface](references/openai-four-row-permanent.md)
 - [Coordinate-sweep finite interfaces](references/openai-sweep-representation-interfaces.md)
