@@ -1,0 +1,18 @@
+{
+  "dimension": 1,
+  "alpha_omega_n": "1",
+  "eta": "1/2",
+  "theta": "1",
+  "delta": "1",
+  "concentration_constant": "1",
+  "strict_capture_slack": "3/5",
+  "atoms": [
+    {"id": "a", "point": ["0"], "mass": "1"}
+  ],
+  "owners": [
+    {"id": "only", "center": ["0"], "owner_radius": "0", "support_radius": "0"}
+  ],
+  "tasks": [
+    {"id": "over-demand", "owner": "only", "center": ["0"], "radius": "1/2"}
+  ]
+}

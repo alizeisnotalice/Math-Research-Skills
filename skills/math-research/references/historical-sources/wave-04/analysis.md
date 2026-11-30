@@ -547,6 +547,9 @@
 - fractional maximal Sobolev regularity。PDF pp. 1-2, abstract and introduction.。
 - 邻近材料。Proves weak differentiability and endpoint Sobolev/BV gradient bounds for centered and uncentered fractional maximal operators when alpha is positive.。
 - 适用范围。The proof explicitly fails at alpha=0 and is not a square-function result.。
+- 复核记录。2026-11-30T23:31:48+08:00。adjacent。context。
+- 复核处置。2026-11-30T23:31:48+08:00。adjacent-reviewed。-。
+- 处置依据。Archive hash and page count were recomputed. local pp. 1-2 define the centered Euclidean-ball fractional operator and state a W^{1,p}/BV gradient result only for 0<alpha<d. The article explicitly says its proof collapses at alpha=0. Thus it supplies neither an L^1-to-L^{1,infinity} estimate nor a weak-(1,1) lower/upper-bound mechanism for the alpha=0 centered ball operator. Its existing G04 route is a scope rejection (sources.json review E0448). no ball-skill component is warranted. The formal publication was checked for citation/version. the actual reviewed text is the listed arXiv v6 preprint.。版本 arXiv:2010.05561v6 (27 Apr 2021). published as J. Weigt, Mathematische Zeitschrift 301(3) (2022), 2317-2337, DOI 10.1007/s00209-022-02969-x。页码或卷页 22。 [主来源](https://arxiv.org/abs/2010.05561)
 
 ## Equivalent Boundedness of Marcinkiewicz Integrals on Non-Homogeneous Metric Measure Spaces
 

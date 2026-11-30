@@ -1,0 +1,7 @@
+{
+  "box": [["-1", "1"]],
+  "sources": [{"position": ["0"], "mass": "1"}],
+  "tau": "1",
+  "cover_radius": "1",
+  "max_boxes": 31
+}

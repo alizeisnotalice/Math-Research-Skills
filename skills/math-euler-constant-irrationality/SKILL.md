@@ -13,6 +13,8 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 
 若输入是有限有理逼近而非整核候选，先区分两类输出。Elsner 的 \(\gamma+\log(a/b)\) 变换给出指定参数的严格误差界。多重 Laguerre 导数变换给出指定有理点的整化混合形式。只有额外对数已精确消去，才能把联合常数的候选交给 \(\gamma\) 证明门槛。 [Elsner 有理逼近](references/elsner-gamma-log-approximants.md)
 
+需要生成候选时，先用[有限精确搜索](../math-sondow-log-fractional-certificate/references/dense-relation-search.md)，再用[有符号 Beta 证书](../math-sondow-log-fractional-certificate/references/signed-beta-certificate.md)比较同一向量的归一化模型与误差。纯数值精度任务可用[Demailly 带方向余项](references/demailly-b3-directed-enclosure.md)核对指定尺度的严格区间。
+
 ## 按输入路由
 
 - **Sondow 分数部分或对数线性形式：** 用 [Sondow 证书](../math-sondow-log-fractional-certificate/SKILL.md)；有限 \(n\) 只排除列明的有理分母，门槛必须在无穷子列上证明。

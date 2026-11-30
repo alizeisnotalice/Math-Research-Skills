@@ -18,6 +18,13 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - **证明集中来源的条件上界。** 用[集中支撑门槛](references/concentrated-support-gate.md)检查正子测度的总质量、支撑半径和同一阈值下的临界半径。先验证完整极大水平集所需的支撑条件，再使用外域反演和二阶积分。
 - **比较不同任务的共享来源。** 保存每个观察任务原来的见证球、实际捕获质量、拟分配的固定来源及其坐标级总负载。扩大后的邻域即使分别来自不交小球，仍可能重复覆盖同一来源。在体积求和前核对[固定来源预算流程](references/source-budget-workflow.md)和[精确原子分配](references/fixed-source-budget.md)。
 
+## 从几何输入到新证书
+
+- [固定归属的分数分配求解](references/finite-fixed-assignment-search.md)接受已给的原子、归属、支撑与松弛，输出供原核验器重放的精确分配。最优性和不可行性各需对应的证书。
+- [自适应全半径体积夹逼](references/adaptive-height-band-volume.md)按有理接收盒细分，把无法判定的体积列为上下界之差。先核对全空间覆盖，再将计算体积用于弱型比。
+- [仿射平面支撑证书](references/affine-plane-support.md)核对精确仿射维数和投影。平面来源定理的常数依赖来源维数，厚层来源另需估计。
+- [球平均的单尺度热核比较](references/ball-heat-domination.md)认证给定尺度或最小尺度处的显式比较系数。热极大函数的端点估计单独处理。
+
 ## 证据范围
 
 一般弱型用 \(\alpha|\{M_B^c\mu>\alpha\}|/\mu(\mathbb R^d)\)。限制弱型只比较特征函数的相应比值。原子证书与小支撑的光滑化余量可转成有限 \(L^1\) 下界，特征函数模型另需构造。强 \(L^p\) 和离散格点球的结论须核对底空间与指数再引用。

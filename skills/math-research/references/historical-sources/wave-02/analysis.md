@@ -141,6 +141,9 @@
 - centered Hardy--Littlewood maximal operators on infinite graphs。p. 1, abstract and definition of M_G。
 - 邻近材料。The paper compares graph-geometric conditions such as doubling, finite dilation, overlap, and degree with weak-type behavior of the centered graph Hardy--Littlewood maximal operator.。
 - 适用范围。The operator averages graph balls with counting measure. Its examples and geometric hypotheses do not transfer directly to Euclidean kernels or the existing F01 route.。
+- 复核记录。2026-11-30T23:31:48+08:00。adjacent。context。
+- 复核处置。2026-11-30T23:31:48+08:00。adjacent-reviewed。-。
+- 处置依据。Archive hash and page count were recomputed. Local pp. 1-2 define M_G on an infinite graph using graph-distance balls and counting measure, and study graph-specific doubling, degree, dilation, overlap, and weak-(1,1) questions. Those hypotheses and the underlying discrete metric-measure space do not yield a result for Lebesgue measure, continuous Euclidean balls, or the current centered-ball endpoint objective. The sole current F01 route retains it as an unadopted pending source, not as a proof dependency. The formal publication was checked for citation/version. the actual reviewed text is the listed arXiv v1 preprint.。版本 arXiv:1602.01029v1 (2 Feb 2016). published as J. Soria and P. Tradacete, Journal d'Analyse Mathematique 137(2) (2019), 913-937, DOI 10.1007/s11854-019-0019-5。页码或卷页 18。 [主来源](https://arxiv.org/abs/1602.01029)
 
 ## Julia sets of hyperbolic rational maps have positive Fourier dimension
 

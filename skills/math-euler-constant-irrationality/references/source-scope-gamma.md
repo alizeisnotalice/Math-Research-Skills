@@ -83,6 +83,9 @@
 - 本机原文定位。local HAL cover leaf (hal-01377144v2); article p. 1, abstract and (0.1)–(0.3)
 - 核对范围。A rigorous error analysis for a numerical algorithm computing γ via I_0, K_0 and an optimally truncated divergent expansion. It supplies no irrationality criterion and no Diophantine-height bound; its role is numerical evaluation only.
 - 依赖与状态。Bessel identities for I_α and K_0 and Γ′(n+1)=(H_n−γ)n! (article p. 1) / Hankel integral for 1/Γ and the paper's asymptotic/error analysis / formal statement/version check only formal-version-citation-checked; numerical-error tool only
+- 复核记录。2026-11-30T23:29:22+08:00。adopted-local。component。
+- 已采用构件。adopted-local; finite directed numerical enclosure only. SHA identity was rehashed against the author-hosted HAL v2 manuscript; preprint dependency is the same text, not a new irrationality criterion.。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/demailly-b3-directed-enclosure.md)
+- 采用范围。HAL hal-01377144v2 (submitted 2016-10-08); Moscow J. Combin. Number Theory 7(4) (2017), 271-306。物理页 article p.4 / PDF physical p.6, equations (0.18)-(0.20); normalization (0.1)-(0.6)。 [主来源](https://hal.science/hal-01377144v2)
 
 ### 36 · Ramanujan and Euler's constant
 
@@ -241,6 +244,9 @@
 - 本机原文定位。\['local PDF p.9, Theorems 1-3; pp.10-13, Proposition 1 and proof of Theorem 2; pp.15-19, Lemma 9 and proof of Theorem 3', 'arXiv:2610.13919v1 (9 Oct 2026)'\]
 - 核对范围。Claims that, for r=3, specified trajectories t in T_3^* and a generic dual vector, a normalized dual-CMF limit equals gamma; the algebraic identity gives p_r^T S_r(0)/q_r^T S_r(0)=gamma. It is an approximation/limit construction only, and the paper itself says its empirical convergence is insufficient for an irrationality proof.
 - 依赖与状态。Meijer-G residue identity (Proposition 1) used for Theorem 2 / CMF state-vector construction / Lemma 2 dual-convergence criterion / Lemma 9 strong recessivity based on its stated asymptotic basis preprint-scoped-approximation-only
+- 复核记录。2026-11-30T23:29:22+08:00。scoped-reference。statement。
+- 本轮构件复核。Local hash, header and Theorem 1 were rechecked. Its proof route depends on the Meijer-G residue identity, CMF state vectors, dual-convergence criterion and asymptotic strong recessivity. The paper labels the broader trajectory family conjectural and gives no cleared-integer-form irrationality step, so no duplicate component was added here.。 [math-gamma-meijer-cmf](../../math-gamma-meijer-cmf/SKILL.md)
+- 采用范围。arXiv:2610.13919v1, 2026-10-09。物理页 32; local pp. 8-20。 [主来源](https://arxiv.org/abs/2610.13919v1)
 
 ### 08 · Application of Padé Approximation to Euler’s constant and Stirling’s formula
 
@@ -266,6 +272,9 @@
 - 核对范围。Actual local abstract constructs rational approximations/linear forms in 1 and gamma and a non-simple continued fraction converging sub-exponentially. Its Apéry discussion explicitly lists the integer-form conditions that prove irrationality for zeta(3), but it does not establish analogous sufficient integrality and decay for gamma.
 - 依赖与状态。Aptekarev et al. rational approximants / Meijer G-functions, hypergeometric series and creative telescoping / continued-fraction conversion of the inhomogeneous recurrence 精确递推和非简单连分数可回放。需要无理性结论时，另证清分母后非零余项趋零。
 - 调用入口。[欧拉常数连分数递推](../../math-gamma-continued-fraction-recurrence/SKILL.md)
+- 复核记录。2026-11-30T23:29:22+08:00。scoped-reference。statement。
+- 本轮构件复核。Local hash and header rechecked. The source uses Aptekarev approximants, Meijer-G/hypergeometric constructions and creative telescoping. It does not establish a denominator-cleared small nonzero form for gamma, so no additional irrationality component was adopted.。 [math-gamma-continued-fraction-recurrence](../../math-gamma-continued-fraction-recurrence/references/source-and-scope.md)
+- 采用范围。arXiv:1010.1420v3, 2013-12-29; J. Number Theory 133(2) (2013)。物理页 16; local pp. 8-15。 [主来源](https://arxiv.org/abs/1010.1420v3)
 
 ### 31 · On linear forms containing the Euler constant
 
@@ -358,6 +367,9 @@
 - 核对范围。Actual local Theorem 1.1 is an identity in the quotient ring A for a finite analogue e_A; the paper extends finite analogues of gamma via Gregory polynomials. It explicitly notes that nonzero/irrationality-type questions in A remain unknown, and it does not concern the real Euler constant’s irrationality.
 - 依赖与状态。finite multiple zeta values in A / Kaneko–Matsusaka–Seki finite gamma analogues / Gregory-polynomial identities and Fermat-quotient finite logarithms candidate — retain only finite-ring identities with their ambient ring; no transfer to real gamma or irrationality is licensed.
 - 调用入口。[Gregory 有限类似物](finite-rational-series.md)
+- 复核记录。2026-11-30T23:29:22+08:00。adopted-local。component。
+- 已采用构件。Local hash, header, Theorem 1.2 and its finite-ring scope were rechecked. The source depends mathematically on finite multiple-zeta/finite-gamma frameworks, Gregory-polynomial identities and Fermat-quotient finite logarithms. The standard-library script adopts only the integer coefficient recurrence, never a real-gamma approximation or irrationality inference.。 [math-gamma-gregory-series-interval](../../math-gamma-gregory-series-interval/references/dobinski-gregory-finite-analogue.md)
+- 采用范围。arXiv:2604.01578v1, 2026-04-02。物理页 14; local pp. 1-3。 [主来源](https://arxiv.org/abs/2604.01578v1)
 
 ### 29 · On finite analogues of Euler's constant
 
@@ -365,6 +377,9 @@
 - 本机原文定位。08:G53; local pp. 1–2; https://arxiv.org/abs/2401.09935; https://doi.org/10.1093/imrn/rnae281
 - 核对范围。Actual local abstract defines several finite analogues in A and proves relations among them modulo the Q-span of 1 and finite logarithms. The introduction expressly says it is unknown whether real gamma is irrational and states that the article instead studies finite analogues.
 - 依赖与状态。finite multiple zeta values and the Kaneko–Zagier correspondence conjecture / Fermat quotients/finite logarithm / Gregory coefficients and finite regularization of zeta(1) candidate — finite-analogue results are admissible with their conjectural dependencies explicit; no real-gamma irrationality consequence.
+- 复核记录。2026-11-30T23:29:22+08:00。scoped-reference。statement。
+- 本轮构件复核。Local hash, header and introduction were rechecked. The source works in the finite-multiple-zeta setting with the Kaneko-Zagier correspondence conjecture, Fermat quotients, finite logarithms, Gregory coefficients and finite zeta(1) regularization. It explicitly studies finite analogues rather than real gamma, so no transferable real-gamma tool is adopted.。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/source-scope-gamma.md)
+- 采用范围。arXiv:2401.09935v2, 2025-01-23; IMRN 2025(2), rnae281。物理页 14; local pp. 1-2。 [主来源](https://doi.org/10.1093/imrn/rnae281)
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 

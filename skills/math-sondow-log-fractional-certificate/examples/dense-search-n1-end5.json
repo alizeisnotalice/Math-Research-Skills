@@ -1,0 +1,10 @@
+{
+  "N": 1,
+  "range": {
+    "start": 1,
+    "end": 5
+  },
+  "coefficient_bound": 3,
+  "max_enumerations": 1000,
+  "abel_mode": "either"
+}

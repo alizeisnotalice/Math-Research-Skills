@@ -1,0 +1,23 @@
+{
+  "dimension": 1,
+  "alpha_omega_n": "1",
+  "eta": "1/2",
+  "theta": "1",
+  "delta": "1",
+  "concentration_constant": "1",
+  "strict_capture_slack": "1/20",
+  "claimed_total_allocation_budget": "8/5",
+  "atoms": [
+    {"id": "a", "point": ["0"], "mass": "1"},
+    {"id": "b", "point": ["-1"], "mass": "1/2"},
+    {"id": "c", "point": ["1"], "mass": "1/2"}
+  ],
+  "owners": [
+    {"id": "left", "center": ["-1"], "owner_radius": "0", "support_radius": "1"},
+    {"id": "right", "center": ["1"], "owner_radius": "0", "support_radius": "1"}
+  ],
+  "tasks": [
+    {"id": "left-task", "owner": "left", "center": ["-1/2"], "radius": "3/4"},
+    {"id": "right-task", "owner": "right", "center": ["1/2"], "radius": "3/4"}
+  ]
+}

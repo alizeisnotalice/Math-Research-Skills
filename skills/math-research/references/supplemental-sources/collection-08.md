@@ -255,6 +255,9 @@
 - 第五批定向筛选。no-adopt。The formal Acta Arithmetica 2018 paper (DOI 10.4064/aa170615-13-3) derives its generalized-Stieltjes transcendence count conditional on the Gun-Ram-Murty-Rath conjecture. It is not a statement about ordinary gamma and creates no new unconditional local tool. 定位。physical pp. 3-4; 11-page PDF 后续条件。Any use must retain Conjecture 1 and verify periodic-function, parity, and nonvanishing hypotheses for the specified L-series.
 - 复核记录。2026-11-26T18:35:59+08:00。citation。citation。
 - 本次依据。The L-derivative/generalized-Stieltjes conclusions are explicitly conditional on the Gun--Ram Murty--Rath conjecture and concern generalized constants rather than ordinary Euler gamma.。定位。Conjecture 1, Theorems 1.1--1.2 and L'(0,f) relation, physical pp. 2--5。全卷 11 页。后续条件。Retain and separately establish Conjecture 1, plus the periodic-function, parity, and nonvanishing hypotheses for any specified L-series before using its count.。
+- 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
+- 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
+- 处置依据。Route is supplied solely by the supplemental citation index (collection-08.md:249-256). the installed skill does not invoke its conditional generalized-Stieltjes result. Archive SHA and 11-page extent were recomputed locally. Published identity/citation rechecked at the primary arXiv record.。版本 arXiv:1809.06921v1 (18 Sep 2018). published as M. R. Murty and S. Pathak, Acta Arith. 184(2) (2018), 69-80, DOI 10.4064/aa170615-13-3。页码或卷页 11。 [主来源](https://arxiv.org/abs/1809.06921)
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 

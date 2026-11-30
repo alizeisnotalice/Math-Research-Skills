@@ -90,18 +90,19 @@ def independent_integer_row(index: int) -> Counter[int]:
     harmonics = [Fraction()]
     for divisor in range(1, index + 1):
         harmonics.append(harmonics[-1] + Fraction(1, divisor))
-    result: Counter[int] = Counter()
-    for k in range(1, index + 1):
-        total = sum(
-            (comb(index, offset) ** 2 * (harmonics[index - offset] - harmonics[offset])
-             for offset in range(min(k - 1, index - k) + 1)),
-            Fraction(),
-        )
+    partial_sums = []
+    total = Fraction()
+    for offset in range((index + 1) // 2):
+        total += comb(index, offset) ** 2 * (harmonics[index - offset] - harmonics[offset])
         weight = 2 * d * total
         if weight.denominator != 1 or weight < 0:
             raise ArithmeticError("Sondow weight was not a nonnegative integer")
+        partial_sums.append(weight.numerator)
+    result: Counter[int] = Counter()
+    for k in range(1, index + 1):
+        weight = partial_sums[min(k - 1, index - k)]
         for prime in factor_multiset(index + k):
-            result[prime] += weight.numerator
+            result[prime] += weight
     return result
 
 
@@ -174,11 +175,12 @@ def check(path: Path) -> dict[str, Any]:
     exact_cancellation = not residual
 
     cumulative = Fraction()
-    abel: list[dict[str, str | int]] = []
+    values = []
     for index in range(start, end + 1):
         cumulative += Fraction(weights[index] * denominator(index), 16 ** (index - n))
-        abel.append({"j": index, "s_j": fraction_text(cumulative)})
-    values = [Fraction(entry["s_j"]) for entry in abel]
+        values.append(cumulative)
+    abel = [{"j": index, "s_j": fraction_text(value)}
+            for index, value in enumerate(values, start)]
     abel_nonnegative = all(value >= 0 for value in values)
     abel_strict = any(value > 0 for value in values)
     if abel_nonnegative and abel_strict:

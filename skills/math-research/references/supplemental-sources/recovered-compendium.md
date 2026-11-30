@@ -93,6 +93,9 @@
 - 本次依据。The re-hashed 179-page Volume VI manuscript displays bounds and limits for H_n-log n and several zeta-derivative identities, but physical pp.1--3 remain abstract/table-of-contents material from a self-described mainly expository series. No finite remainder sign, denominator growth comparison, or proof of a usable irrationality criterion is fixed there.。定位。physical pp.1--3; abstract and contents。全卷 179 页。后续条件。For any claimed asymptotic, audit the corresponding section for an explicit remainder inequality and combine it with a separately certified denominator-growth estimate.。
 - 复核记录。2026-11-26T19:33:26+08:00。citation。citation。
 - 本次依据。The Volume VI manuscript records generalized Euler-constant and Hasse identities, including a gamma series at physical p. 101, but presents them as explanatory formulas. Its finite remainder, integer scaling, and denominator-growth requirements are absent from the inspected identity。定位。physical pp. 101 and 152, generalized Euler constant and Hasse identities。全卷 179 页。后续条件。Use a named primary proof with a one-sided finite remainder and separately establish height or denominator growth before a gamma irrationality route can use it。
+- 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
+- 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
+- 处置依据。The supplemental citation index is the reference in use. The skill calls no formula from Volume VI. The 179-page archive copy matches the author's arXiv v2 PDF byte for byte.。版本 Donal F. Connon, Volume VI, arXiv:0710.4032v2 (17 Feb 2008 UTC. title page dated 18 Feb 2008)。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
 
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 

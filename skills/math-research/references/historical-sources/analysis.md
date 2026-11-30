@@ -240,6 +240,9 @@
 - 邻近材料。This 176-page survey records the high-dimensional theory of maximal functions associated with symmetric convex sets.。
 - 适用范围。It is a survey and the broad convex-body setting does not supply the sharp centered-cube endpoint bounds targeted by the routed specialist.。
 - 相关技能。[math-centered-cube-endpoint-budget](../../../math-centered-cube-endpoint-budget/SKILL.md)。
+- 复核记录。2026-11-30T23:31:48+08:00。adjacent。context。
+- 复核处置。2026-11-30T23:31:48+08:00。adjacent-reviewed。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
+- 处置依据。Archive hash and page count were recomputed. The survey covers dimension-free L^p for p>1 for centered averages on symmetric convex bodies. Its index points to the centered-cube specialist, whose endpoint target needs different hypotheses. The survey remains background for both endpoint projects. The primary publication confirms the version and citation.。版本 arXiv:1602.02015v4 (15 Sep 2016). published as L. Deleaval, O. Guedon, B. Maurey, Ann. Fac. Sci. Toulouse 27(1) (2018), 1-198, DOI 10.5802/afst.1567。页码或卷页 176。 [主来源](https://arxiv.org/abs/1602.02015)
 
 ## Bilinear Bochner-Riesz means for convex domains and Kakeya maximal function
 

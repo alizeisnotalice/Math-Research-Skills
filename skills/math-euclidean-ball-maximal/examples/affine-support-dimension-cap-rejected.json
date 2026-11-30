@@ -1,0 +1,11 @@
+{
+  "ambient_dimension": 4,
+  "affine_dimension_cap": 1,
+  "claimed_affine_dimension": 1,
+  "atoms": [
+    {"mass": "1/3", "point": ["0", "0", "1", "2"]},
+    {"mass": "1/6", "point": ["1", "0", "1", "2"]},
+    {"mass": "1/4", "point": ["0", "1", "1", "2"]},
+    {"mass": "1/4", "point": ["2", "-3", "1", "2"]}
+  ]
+}

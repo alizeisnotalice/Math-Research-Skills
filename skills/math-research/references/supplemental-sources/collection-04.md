@@ -38,6 +38,9 @@
 - 版本与引用。依赖 Mellin 反演、留数计算和变换恒等式；把它用于 γ 还需独立证明条件性集合命题或消去其余级数。 未逐项复核 §§2–5 的轮廓移动与收敛；没有整数线性形式、分母界和趋零矛盾可直接输入无理性流程。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第五批定向筛选。duplicate_citation。SHA and physical pp. 1, 8, 17--18 match collection-04. The local arXiv:1709.00022v3 is superseded by the published Proceedings of the Royal Society of Edinburgh A article (online 2019; 150(2), 2020, 741--769, DOI 10.1017/prm.2018.146). Theorem 1.3 and Corollaries 5.3--5.4 give a conditional/disjunctive gamma route, not an isolated gamma result. 定位。physical pp. 1, 8, 17--18; Theorem 1.3; Corollaries 5.3--5.4 后续条件。No new adoption. Any use must compare the published statement and then prove the extra set condition or eliminate the companion series; it is not an irrationality certificate by itself.
+- 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
+- 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
+- 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:34-40). the installed skill does not invoke Theorem 1.3 or Corollaries 5.3-5.4. Archive SHA and 25-page extent were recomputed locally. Published identity/citation rechecked at the primary arXiv record.。版本 arXiv:1709.00022v3 (14 Feb 2018). published as A. Dixit and B. Maji, Proc. R. Soc. Edinb. A 150 (2020), 741-769, DOI 10.1017/prm.2018.146。页码或卷页 25。 [主来源](https://arxiv.org/abs/1709.00022)
 
 ## P13b · Generalized Lambert series, Raabe's integral and a two-parameter generalization of Ramanujan's formula for $\zeta(2m+1)$
 
@@ -46,6 +49,9 @@
 - 版本与引用。决定步骤是 Mellin/函数方程/留数变换及各无穷级数收敛；任何 γ 结论还取决于不能由恒等式本身给出的其余常数的算术关系。 核对主变换和析取结论的位置，未逐页审查长证明；不能把析取无理性误写为 γ 无理性。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第五批定向筛选。duplicate_citation。SHA and physical pp. 1, 5, 11, 36 match collection-04. The local source is arXiv:1801.09181v1; indexed statements Theorems 1.3 and 1.10 with Corollaries 1.14--1.15 produce a relation/disjunction involving gamma and other quantities, not gamma irrationality. 定位。physical pp. 1, 5, 11, 36; Theorems 1.3, 1.10; Corollaries 1.14--1.15 后续条件。No new adoption. Before any preprint-based method is adopted, audit the Mellin/function-equation/residue proof and provide an independent arithmetic separation of the remaining constants.
+- 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
+- 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
+- 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:42-48). the installed skill does not invoke Theorems 1.3/1.10 or Corollaries 1.14-1.15. Archive SHA and 48-page extent were recomputed locally. version rechecked at the primary arXiv record.。版本 arXiv:1801.09181v1 (28 Jan 2018)。页码或卷页 48。 [主来源](https://arxiv.org/abs/1801.09181)
 
 ## P24a · The linear independence of 1, ζ(2), and L(2,χ₋₃)
 
@@ -54,6 +60,9 @@
 - 版本与引用。依赖构造的 Zagier G 函数、函数线性无关、奇点/映射控制和算术 holonomy 界；这些数据必须与新目标的生成函数、分母型和解析映射逐项重新建立。 仅核对主结论及最终反证接口；不表示 γ 的逼近序列满足该文全部 holonomy 假设。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第五批定向筛选。duplicate_citation。SHA and physical pp. 1, 3, 171, 187 match collection-04. The local file is arXiv:2408.15403v2; its Theorem A and §§13, 14.5 convert a rational relation among 1, zeta(2), and L(2,chi_-3) through specific Zagier G-functions and arithmetic holonomy. The statement is not portable to gamma without recreating every analytic/arithmetic hypothesis. 定位。physical pp. 1, 3, 171, 187; Theorem A; §§13, 14.5 后续条件。No new adoption. Supply a gamma-specific holonomic family, denominator type, linear independence, singularity control, meromorphic map, and quantitative holonomy inequality before considering transfer.
+- 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
+- 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
+- 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:50-56). the installed skill does not invoke Theorem A or §§13/14.5. Archive SHA and 218-page extent were recomputed locally. version/status rechecked at the primary arXiv record.。版本 arXiv:2408.15403v2 (16 Sep 2024. submitted version, comments welcome)。页码或卷页 218。 [主来源](https://arxiv.org/abs/2408.15403)
 
 ## P24b · Arithmetic holonomy bounds and effective Diophantine approximation
 
@@ -73,6 +82,9 @@
 - 本次依据。Several harmonic Dirichlet-series assertions are explicitly left without proofs, and Laurent-coefficient rationality supplies no converse obstruction to gamma rationality.。定位。Theorems 6--8,19 and section 11, physical pp.4,14.。全卷 15 页。后续条件。Complete proofs and an integer-linear-form or nonrational Laurent-coefficient obstruction.。
 - 复核记录。2026-11-26T19:33:26+08:00。citation。citation。
 - 本次依据。The preprint's harmonic-number Dirichlet-series formulas are context only: it explicitly omits proofs for relevant assertions, and the proposed Laurent-coefficient observation supplies no converse arithmetic obstruction to rationality of Euler's constant。定位。Physical pp. 4 and 14 give the stated formulas and the section-11 proposed gamma route。全卷 15 页。后续条件。Supply complete proofs and either a certified integer-linear-form route or a genuine nonrational Laurent-coefficient obstruction before use in an Euler-constant irrationality argument。
+- 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
+- 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
+- 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:65-75). the installed skill does not invoke Theorems 6-8/19 or the proposed section-11 route. Archive SHA and 15-page extent were recomputed locally. version rechecked at the primary arXiv record.。版本 arXiv:2507.03058v1 (3 Jul 2025)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2507.03058)
 
 ## P26 · Three notes on Ser's and Hasse's representations for the zeta-functions
 
@@ -81,6 +93,9 @@
 - 版本与引用。公式依赖有限差分恒等式、Gregory/Cauchy 系数和级数收敛；收敛的有理部分和本身没有分母增长与非零线性形式控制。 正式版身份和相关公式已核对；未把级数表示升级为无理性判据。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第五批定向筛选。duplicate_citation。SHA and physical pp. 1, 3, 9, 28--29 match collection-04. The local v5 copy identifies the published version as Blagouchine, Integers 18A (2018), Article A3 (received 2017-05-09, accepted 2018-03-02, published 2018-03-16). Theorem 1 and equations (93)--(105) supply globally convergent Hasse/Ser-type zeta and rational-term gamma series, but only representation/numerical formulas. 定位。physical pp. 1, 3, 9, 28--29; Theorem 1; equations (93)--(105) 后续条件。No new adoption. A gamma irrationality use needs a separate denominator-growth and nonzero linear-form mechanism; convergence of rational-term series alone is insufficient.
+- 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
+- 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
+- 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:77-84). the installed SKILL.md and its local reference interfaces do not invoke Theorem 1 or equations (93)-(105). Archive SHA and 45-page extent were recomputed locally. Published identity/citation rechecked at the primary arXiv record.。版本 arXiv:1606.02044v5 (20 Mar 2018). published as I. V. Blagouchine, Integers 18A (2018), Art. A3, pp. 1-45。页码或卷页 45。 [主来源](https://arxiv.org/abs/1606.02044)
 
 ## Q03 · An arithmetic criterion for the values of the exponential function
 
