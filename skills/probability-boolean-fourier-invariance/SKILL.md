@@ -33,6 +33,7 @@ For a finite r-uniform Fourier-support hypergraph, use [the hypergraph-support-c
 ## OpenAI 原稿中的方法
 
 - [Product-basis influence identities and multiscale threshold selection](references/openai-direct-wave-2.md)
+- [Hellinger and binary-information contraction on the uniform cube](references/openai-family-119.md).  For a supplied finite truth table, run `scripts/check_binary_noise_contraction.py`; it is a high-precision *numerical* replay of the two stated inequalities, not a replacement for their dimension-induction or exact-arithmetic proofs.
 
 ## 文献复核采用的构件
 

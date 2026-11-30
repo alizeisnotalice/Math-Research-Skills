@@ -122,3 +122,11 @@ python3 scripts/check_finite_instances.py
 - [Exact Krylov certificate for switched main eigenvalues](references/recent-04-switching-krylov.md)
 
 - [E-finite rank-two gate](references/enomoto-e-finite-rank-two.md)
+
+For a rank-two algebra presented by finite-dimensional projective Hom spaces,
+use the Stern--Brocot admission threshold in that reference.  The companion
+script `scripts/check_enomoto_a2_rank_two.py` is an exact rational calculation
+for the path algebra of `1 -> 2`; it checks the sole nontrivial mediant witness
+in that example.  It does **not** decide presilting membership for a general
+presentation: those witnesses must be supplied and checked by exact Hom-complex
+linear algebra.

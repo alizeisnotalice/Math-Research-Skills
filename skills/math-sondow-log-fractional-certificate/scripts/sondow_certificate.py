@@ -3,25 +3,19 @@ import argparse
 from fractions import Fraction
 import json
 from math import comb, lcm
+from pathlib import Path
+from runpy import run_path
 
 
-def log_unit_bounds(value, terms):
-    """Enclose log(value) for 1 <= value <= 2."""
-    t = (value - 1) / (value + 1)
-    square = t * t
-    power = t
-    total = Fraction()
-    for index in range(terms):
-        total += power / (2 * index + 1)
-        power *= square
-    tail = power / ((2 * terms + 1) * (1 - square))
-    return 2 * total, 2 * (total + tail)
-
-
-def integer_log_bounds(value, terms, log_two):
-    exponent = value.bit_length() - 1
-    lower, upper = log_unit_bounds(Fraction(value, 1 << exponent), terms)
-    return lower + exponent * log_two[0], upper + exponent * log_two[1]
+log_tools = (
+    Path(__file__).resolve().parents[2]
+    / "math-l03-rational-and-interval-certificates"
+    / "scripts"
+    / "rational_log_bounds.py"
+)
+_log_tools = run_path(str(log_tools))
+log_unit_bounds = _log_tools["log_unit_bounds"]
+integer_log_bounds = _log_tools["integer_log_bounds"]
 
 
 def certificate(n, terms):

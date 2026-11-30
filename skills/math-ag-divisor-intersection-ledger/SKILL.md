@@ -50,6 +50,25 @@ python3 scripts/ag_divisor_intersection_ledger.py examples/negative_form_mismatc
 - [Normalized-length parameter intersection interface](references/wave4-combinatorics2-normalized-length-intersection.md)
 - [Numerical obstruction for a small Cohen--Macaulay module](references/wave4-combinatorics2-small-cm-obstruction.md)
 
+## 对角参数理想的有限长度—重数账本
+
+在已指定的正规形式幂级数模型
+\(k[[x_1,\ldots,x_h]]\) 中，对角参数理想
+\(Q=(x_1^{a_1},\ldots,x_h^{a_h})\) 可用
+`scripts/parameter_quotient_multiplicity.py` 做纯整数复算：
+
+```bash
+python3 scripts/parameter_quotient_multiplicity.py examples/diagonal-parameter-multiplicity.json
+```
+
+它给出 \(\ell(R/Q)=e(Q,R)=\prod_i a_i\)，以及两条不同的有限公式：
+\(\ell(R/(x_1^{va_1},\ldots,x_h^{va_h}))=v^h e(Q,R)\) 和
+\(\ell(R/Q^n)=e(Q,R)\binom{n+h-1}{h}\)。前者是 Family 193 Theorem 2.5
+和 Family 194 (2.1) 中参数幂长度标度的一个可完全复算的正规模型；后者是其
+Hilbert--Samuel 基准。它不从一般给出的环、映射或复形推导这些前提，不能验证
+flatness、normalized length、Koszul 高同调消失、generic separability、Lech 不等式，
+也不能计算任意（非对角）理想的重数。详见[有限参数长度契约](references/diagonal-parameter-multiplicity.md)。
+
 - [Anticanonical ratio-field and invariant-transfer family](references/anticanonical-transfer-family.md)
 - [Common-resolution negativity transfer](references/common-resolution-negativity-transfer.md)
 - [Nef lines, monomial orders, and birational descent](references/nef-threshold-and-descent.md)

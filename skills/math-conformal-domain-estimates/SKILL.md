@@ -13,7 +13,7 @@ Use this route for a normalized circle-domain coordinate family with identified 
 
 ## Univalent inverse integral-means route
 
-Use this route only for a normalized univalent disk map with the stated dyadic-annulus inverse first-power data.  Keep the inverse-map convention, strictness closure, and Brennan-domain model visible when transferring the strict inverse-first-power input to the inverse-square endpoint or disk-to-domain conclusion.  Do not apply it to an arbitrary holomorphic map, or infer the required integral data from univalence alone.
+For a normalized univalent disk map, fix the integral exponent and the direction of the map. Use the strict inverse-first-power estimate for \(M_{-1}\) and the separate Brennan endpoint argument for \(M_{-2}\). For an explicit normalized factored derivative, use the [fixed-radius rational enclosure](references/inverse-mean-finite-enclosure.md) to evaluate either mean by Taylor coefficients, Parseval and an outer-circle bound.
 
 Read the circle-domain or univalent-integral-means reference that matches the route before use; their hypotheses are not interchangeable.
 

@@ -6,9 +6,9 @@ Sources: SHA `718fcfce4014a878685365edfb8a285a611512dea362dc5a9e1dc93d023cd7b1`
 (p.18). Scoped reference.
 
 For a curve and finite bad-prime set `S`, split a signed squarefree twist `b=b_S b_0`;
-choose the sign of `b_0` to obtain admissible `d==1 mod 4`, and retain the finite
+require `2 in S`, then choose the sign of `b_0` to obtain admissible `d==1 mod 4`, and retain the finite
 `S`-twist `F'`. The source records `F(b)≅F'(d)` and `|d|<=|b|`; track the bounded
-multiplicity rather than treating it as one-to-one.
+multiplicity when summing over the twist family. [Exact normalization and good-prime checks](openai-quadratic-twist-normalization.md)
 
 For declared function fields, completion/norm bookkeeping gives a closed ell-saturated
 subfield image and inclusion-then-norm equal to `[F:E]`. The exceptional-prime bound

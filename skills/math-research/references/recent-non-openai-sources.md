@@ -360,6 +360,8 @@
 - 复核记录。2026-11-30T16:34:00+08:00。adopted-local。dependency。
 - 本次依据。At public commit `2a6ceaef872ae993708950f951989134084b851a`, the manifest-pinned Lean 4.33.0 project with Mathlib `db584cd6d46c92f209a44c0f1c829460d327499d` passed its source audit, then built `+AaronsonAmbainis.Main:olean` with exit 0. The emitted reports cover `aaronson_ambainis`, `aaronson_ambainis_explicit`, `aaronson_ambainis_pm`, and `aaronson_ambainis_of_fbsDegreeBound`, each with only `propext`, `Classical.choice`, and `Quot.sound`; the supplied checker accepted 13 declarations with zero errors. A separate `lake env leanchecker --fresh AaronsonAmbainis.Main` completed with exit 0 after 1075.495 seconds. Exact rational replay also checked the sign-cube/zero-one-cube variance factor, coordinate-influence normalization, and the printed constant comparison. This establishes the recorded formal Main-module artifact under that fixed environment, while statement faithfulness remains limited to the listed normalization and declaration audit. [Formal replay record](aa-formal-replay.md) · [Lean formal-proof workflow](../../lean-formal-proof/SKILL.md)。定位。Physical pp. 1–2, 5–6; fixed `Main.lean` and `Conjecture.lean`; source audit, Main build, axiom extract, normalization replay, and fresh-kernel replay recorded locally.。全卷 60 页。后续条件。The broader `AxiomReport` remains a separate coverage target. The direct wave-14 attempt exited 2 because `DetBij.Bijection.olean` was absent, so this Main replay must not be used to claim a checked report for all auxiliary declarations. A future expansion must build that target in the same pinned source and report its own declaration list and checker result。
 - 已采用构件。固定主模块的形式化回放、标准公理报告和有理归一化核对。 [回放记录](aa-formal-replay.md)
+- 复核记录。2026-11-30T17:13:38+08:00。adopted-local。dependency。
+- 本次依据。固定 Lean 4.33.0 下扩展 `AaronsonAmbainis.AxiomReport` 目标以退出码 0 构建，实际补齐 `DetBij.Bijection`。供应方脚本和检查器以退出码 0 完成，解析 119 条传递公理报告，零错误。新结果覆盖扩展报告的构建和所列声明，主模块的既有 fresh 重放记录另见同一回放卡。 [扩展报告](aa-formal-replay.md)
 
 ### Critical bond percolation on the integer lattice
 
@@ -638,6 +640,8 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。The v2 preprint gives a self-contained proof of the normalized trinomial case. Its coefficient-array recurrence, conjugate reduction, Fourier multiplier and Appendix-A summability estimate yield a narrowly callable theorem for a supplied finite binary product with a monic nonnegative trinomial factor。定位。Physical pp. 1--5, Theorem 1, Lemmas 2--3 and Proposition 4; pp. 6--7, Appendix A proof of the Fourier estimate。全卷 8 页。后续条件。A caller must certify the exact finite polynomial factorization, its normalization, monicity and nonnegative coefficients. Factors with four or more terms require separate results。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6, 7。Apply only to a caller-certified finite normalized binary polynomial product whose monic nonnegative trinomial factor is 1+aX^r+X^m. The conclusion is a=1 and binary factors. [方法说明](../../math-unfair-polynomial-trinomial-factors/references/baravelli-trinomial-source.md)。
+- 复核记录。2026-11-30T17:13:38+08:00。adopted-local。component。
+- 本次依据。固定 v2 原件物理页 5–7 的系数恒等式、导数矩、能量和最后标量论证用 SymPy 精确重放。渲染页面核对末段常数为 3/2。四行阵列、代数共轭及 Fourier／Parseval 从其原稿依赖继续核对。 [精确代数重放](../../math-unfair-polynomial-trinomial-factors/references/baravelli-v2-algebra-replay.md)
 
 ## 代数、半群与对称函数
 
@@ -646,6 +650,9 @@
 - 来源与本机版本。Haruhisa Enomoto。Hexagon 2611.01059v1。43 页。SHA-256 为 `187e8ddcf4835b3c3c4dc01987e661eef0206ee2f6f4b99d1a8c453cbaff3fc3`。 [作者题录](https://haruhisa-enomoto.github.io/papers/e-finite-characterizations/) · [固定版本](https://hexagonmath.org/2611.01059v1)
 - 复核记录。2026-11-30T16:44:00+08:00。scoped-reference。statement。
 - 本次依据。物理页 3–4 区分任意域、无限域和代数闭域的陈述。Theorem B 的等价适用于有限维代数、简单模同构类至多两个。按来源版次和假设登记。证明链及给定代数的 brick-finiteness 证书各自需要核对。 [调用条件](../../math-l17-filtered-linear-algebra-certificates/references/enomoto-e-finite-rank-two.md)
+- 复核记录。2026-11-30T17:13:38+08:00。adopted-local。component。
+- 本次依据。固定 v1 第 8 节的 Lemmas 8.1–8.2、Proposition 8.3 与 Theorem 8.4 说明应核对完整 Stern–Brocot 列表上的 presilting 证书。有限 A2 例重算两个 Hom 维数 1、0，以及唯一中介向量 (1,-1) 的自 Ext 障碍为零。一般 rank-two 结论的其他前提和外部依赖持续列在来源卡。 [调用条件与 A2 样例](../../math-l17-filtered-linear-algebra-certificates/references/enomoto-e-finite-rank-two.md)
+- 已采用构件。A2 例的有理路径代数与局部 presilting 核验。 [A2 样例](../../math-l17-filtered-linear-algebra-certificates/references/enomoto-e-finite-rank-two.md)
 
 ### An extriangulated category with no triangulated embedding
 

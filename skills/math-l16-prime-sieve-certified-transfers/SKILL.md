@@ -103,6 +103,8 @@ reservoir 的正下界以及 uniform complete-splitting bound 均为外部/重�
 
 ## OpenAI 原稿中的方法
 
+- [Signed squarefree twist normalization](references/openai-quadratic-twist-normalization.md) verifies the finite S-part split and specified local Euler factors from exact point counts.
+
 - [Twist selection from congruence and density inputs](references/twist-selection-positive-density-arithmetic-1.md)
 
 - [Finite-field tree comparison](references/finite-field-tree-comparison.md)

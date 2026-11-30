@@ -1,0 +1,7 @@
+{
+  "factors": [["1", -2]],
+  "radius": "1/2",
+  "outer_radius": "3/4",
+  "inverse_power": 1,
+  "degree": 20
+}

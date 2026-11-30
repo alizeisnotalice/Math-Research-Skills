@@ -473,7 +473,10 @@
       "description": "使用熵链式分解分析联合与条件分布，核对可测性、条件核和积分合法性。",
       "category": "methods",
       "path": "skills/math-d04-entropy-chain-rule/SKILL.md",
-      "family": "d"
+      "family": "d",
+      "requires": [
+        "math-l03-rational-and-interval-certificates"
+      ]
     },
     {
       "name": "math-d05-finite-block-matrix-entropy",
@@ -1322,7 +1325,7 @@
     {
       "name": "math-l13-finite-graph-refinement",
       "title": "L13 · 有限图的元组颜色与奇偶提升",
-      "description": "复核两个显式有限简单图的 Weisfeiler–Leman 元组颜色，区分联合替换与分离多重集，或按 F2 线性系统核对有限图同态的奇偶提升。",
+      "description": "复核显式有限图的 Weisfeiler--Leman 元组颜色与 F2 同态奇偶提升，或以有理坐标精确审计有限距离类、分离多项式、给定半径着色及圆对关联。",
       "category": "methods",
       "path": "skills/math-l13-finite-graph-refinement/SKILL.md",
       "family": "l"
@@ -1984,7 +1987,10 @@
       "category": "research-specialists",
       "path": "skills/math-sondow-log-fractional-certificate/SKILL.md",
       "specialty": "euler-gamma-pade",
-      "specialty_label": "欧拉常数、Padé 与整数线性形式"
+      "specialty_label": "欧拉常数、Padé 与整数线性形式",
+      "requires": [
+        "math-l03-rational-and-interval-certificates"
+      ]
     },
     {
       "name": "math-special-point-bound-gates",

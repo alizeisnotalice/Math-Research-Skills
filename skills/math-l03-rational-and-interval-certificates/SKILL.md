@@ -110,3 +110,5 @@ description: 构造或核验区间算术、有理对偶与证明型数值证书�
 
 - [Exact cubic bracket for a cograph distance eigenvalue](references/cograph-distance-cubic-bracket.md)
 - [Exact sawtooth/Hermite phase certificate](references/sawtooth-hermite-phase-certificate.md)
+
+对正有理数的自然对数或二进对数，使用[有理对数区间](references/rational-log-bounds.md)，按权重符号组合上下端点。

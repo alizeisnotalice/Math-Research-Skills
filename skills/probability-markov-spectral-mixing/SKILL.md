@@ -13,6 +13,7 @@ For a differentiable reversible family with Gibbs law \(\pi_\theta\), account fo
 
 - Use [exact residual sampling](references/exact-residual-sampling.md) only after a finite rational kernel has an explicit total-variation or pointwise certificate and denominator. It is an exact-sampling wrapper.
 - Use the [finite Chernoff certificate](references/finite-markov-chernoff.md) for a supplied tilted-operator bound on a stationary rational chain.
+- For a degree-stationary walk on a connected finite multigraph, use the [FK--Ising graph-energy interface](references/openai-fk-ising-graph-energy.md) to fix the stationary measure, accelerated generator, parallel-edge convention, and factor of two before transferring a Dirichlet-form statement.
 - Use the [stationary increment audit](references/openai_critical_slowing_stationary_increment.md) for the stated discrete second moment and Dirichlet form.
 - For bounded lazy clocks, retain the fixed-shift and uniformity requirements in [the shifted-Poisson interface](references/openai_shifted_poisson_clock.md).
 

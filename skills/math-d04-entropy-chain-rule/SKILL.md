@@ -51,3 +51,21 @@ description: 使用熵链式分解分析联合与条件分布，核对可测性�
 - [Selected finite-grid laws for mixing averages](references/wave4-combinatorics-1-mixing-selected-laws.md)
 - [Entropy cancellation on dissociated labels](references/wave4-combinatorics-1-rokhlin-entropy-cancellation.md)
 - [Averaged grid entropy calculus](references/wave4-combinatorics-1-self-similar-entropy.md)
+- [Finite averaged-grid entropy checker](references/wave16-averaged-grid-entropy-tool.md)
+
+## 有限原子平均网格熵检查器
+
+对输入为有理原子位置、概率、正尺度 `s` 与整数比 `N` 的有限分布，运行
+`python3 tools/averaged_grid_entropy.py INPUT.json`。它以精确分数切分平移格点
+参数 `u∈[0,1)`，计算 \(H_s\)、\(H_{Ns}\) 与 \(G_{s,Ns}\)，并检查原文 Lemma 2.1
+的有限实例界 \(0\le G_{s,Ns}\le\log_2N\)。可选独立 `convolution_atoms` 还检查
+\(G_{s,Ns}(X+Y)\ge G_{s,Ns}(X)\)。
+
+这是有限、原子、有理输入的计算构件。分割位置和概率质量为精确有理数，但默认
+熵中的对数是浮点数；输出的 `holds_with_tolerance` 因而是数值验收。若要对这两个
+有限不等式给出严格验收，以 `--interval-terms T` 调用；它使用已登记的
+`math-l03-rational-and-interval-certificates` 对数区间后端，并单列
+`rigorous_interval` 中的闭有理区间与认证状态。两种输出都不能作为
+一般紧支撑律、无原子律、熵率极限、exact-dimensional 性或维数公式的证明。
+具体来源、页码、SHA 与反例边界见
+[有限平均网格熵检查器](references/wave16-averaged-grid-entropy-tool.md)。

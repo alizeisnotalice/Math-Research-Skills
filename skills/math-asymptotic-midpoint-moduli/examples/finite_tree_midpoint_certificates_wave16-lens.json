@@ -1,0 +1,13 @@
+{
+  "mode": "lens",
+  "model": "finite-height-forest-dual",
+  "finite_ancestral_head_certified": true,
+  "center_is_head_supported_certified": true,
+  "endpoint_norms_certified": true,
+  "segment_norm_and_projection_certified": true,
+  "R": "5",
+  "center_norm": "4",
+  "tail_norm": "6",
+  "endpoint_norm_plus": "5",
+  "endpoint_norm_minus": "5"
+}

@@ -36,6 +36,32 @@ python3 scripts/tree_diamond_threshold_wave5.py diamond --k 4 --distortion 2
 
 它仅报告两个数值门槛是否成立。输入必须是精确有理数；负或零参数不适用。
 
+## 有限路径与段镜证书（Wave 16）
+
+当问题确实给出有限根树的坐标、根路径和对偶测试时，优先使用
+`scripts/finite_tree_midpoint_certificates_wave16.py`。它有三个互不替代的模式：
+
+- `path-cost`：在来源的有限高度线性路径代价 `L_n` 中，逐项核对
+  `x=h+B_n\mu`、`||h||_2+||\mu||_1=C`、`p_n(f)<=1` 与 `<f,x>=C`。四项均成立才输出
+  `exact_cost_certified=true`；这是 Proposition 5.1 的原始–对偶夹逼，且只针对输入的有限树。
+- `lens`：以有理数重放 `||Q_Hy||^2 <= 4(R^2-||x||^2)`。输入还必须逐项声称有限祖先
+  head、`x=P_Hx`、来源的两类模型之一、以及两个端点范数已由外部证书给出；脚本不会从坐标
+  重建 segment norm 或投影。
+- `diamond`：只在已认证的 normalized countably-branching diamond 嵌入和上一项 source-lens
+  假设同时给出时，复算 `D^2 >= 1+k/4`。它不从一张有限图、一个样本或一个 `D` 数字推导嵌入。
+
+运行随附的三个通过样例：
+
+```bash
+for f in examples/finite_tree_midpoint_certificates_wave16-*.json; do
+  python3 scripts/finite_tree_midpoint_certificates_wave16.py --input "$f"
+done
+```
+
+样例中出现的 `*_certified` 是调用方的结构性前提，不是脚本验证出的数学事实。若只能证明
+有限坐标等式，则报告该等式，不能报告来源的无限高度反射性、AMUC、无 AUC 重整化或任意深度
+diamond 下界。
+
 ## 停止条件
 
 没有每层弱零分支、等价范数常数、段森林投影/池化估计、Daugavet 紧性证书或来源定义的势预算时，停止在已知的有限计算，不报告中点模量或 diamond 失真结论。不要把来源的特定空间定理迁移到一般反射 Banach 空间。
@@ -47,3 +73,5 @@ python3 scripts/tree_diamond_threshold_wave5.py diamond --k 4 --distortion 2
 - [Midpoint lenses in segment spaces](references/openai-wave5-segment-lenses.md)
 - [Bounded-tree obstruction to asymptotic midpoint uniform convexity](references/openai-wave5-tree-midpoint-obstruction.md)
 - [Midpoint convexity from bounded tree potentials](references/openai-wave5-tree-potentials.md)
+- [Finite path-cost certificate and source bounds](references/openai-wave16-finite-path-cost.md)
+- [Segment-lens to diamond certificate chain](references/openai-wave16-segment-lens-diamond.md)

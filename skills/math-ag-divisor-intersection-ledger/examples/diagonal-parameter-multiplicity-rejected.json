@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    {
+      "kind": "diagonal_parameter_ideal",
+      "attestations": {
+        "formal_power_series_ring_over_a_field": true
+      },
+      "coordinate_powers": [2, 0],
+      "ordinary_ideal_power": 3
+    }
+  ]
+}

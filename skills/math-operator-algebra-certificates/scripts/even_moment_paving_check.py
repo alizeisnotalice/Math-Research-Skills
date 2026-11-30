@@ -25,7 +25,7 @@ def matmul(left, right):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", type=Path, help="JSON with matrix, blocks, diagonal, epsilon, and k")
+    parser.add_argument("input", type=Path, help="JSON with matrix, blocks, diagonal, epsilon, k, and optional rho")
     args = parser.parse_args()
     try:
         data = json.loads(args.input.read_text())
@@ -46,6 +46,9 @@ def main():
         k = data["k"]
         if epsilon <= 0 or not isinstance(k, int) or k < 1:
             raise ValueError("epsilon must be positive and k must be a positive integer")
+        rho = rational(data["rho"]) if "rho" in data else None
+        if rho is not None and not 0 < rho <= 1:
+            raise ValueError("rho must be in (0,1]")
     except (KeyError, TypeError, ValueError, ZeroDivisionError, json.JSONDecodeError) as exc:
         parser.error(str(exc))
 
@@ -66,6 +69,8 @@ def main():
         "markov_bad_spectral_mass_bound": str(bound),
         "certificate": "For the normalized trace, tau(1_{|z|>epsilon}) <= tau(z^(2k))/epsilon^(2k).",
     }
+    if rho is not None:
+        result.update({"target_rho": str(rho), "strict_target_certified": bound < rho})
     print(json.dumps(result, sort_keys=True))
 
 

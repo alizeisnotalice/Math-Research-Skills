@@ -18,10 +18,18 @@ Its Lemmas 3.1–3.2 make the same computational interface explicit: verify the 
 
 The source's finite interface is a mixed determinant identity followed by a rooted spectral-measure construction.  For a finite approximation, retain the chosen rooted measure, determinant identity, approximation tolerance, and the resulting diagonal/paving data rather than retaining only a norm claim.
 
-**Scoped reference.** *Quadratic Strong-Operator Paving over Arbitrary Maximal Abelian Subalgebras*, OpenAI (25 September 2026), physical pp. 8–9, 12–13, and 52–53, [official PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quadratic-Strong-Operator-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/Quadratic-Strong-Operator-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026.pdf), SHA-256 `d0cda0544b3c1b1b0091af621b26c2e66e1ac55e9ecb36c9c824d0c149dc3f1f`.
+**Source.** *Quadratic Strong-Operator Paving over Arbitrary Maximal Abelian Subalgebras*, OpenAI (25 September 2026), physical pp. 8–9, 12–13, and 52–53, [official PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quadratic-Strong-Operator-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026/Quadratic-Strong-Operator-Paving-over-Arbitrary-Maximal-Abelian-Subalgebras-September-25-2026.pdf), SHA-256 `d0cda0544b3c1b1b0091af621b26c2e66e1ac55e9ecb36c9c824d0c149dc3f1f`.
 
 For a self-adjoint finite compression \(z=\sum_i p_i(x-a)p_i\), its final deterministic step uses
 \[
  \varphi(z^{2k})<\rho\varepsilon^{2k},\qquad q=\mathbf1_{[-\varepsilon,\varepsilon]}(z),
 \]
 to conclude \(\varphi(1-q)<\rho\) and \(\|qzq\|\le\varepsilon\).  The accompanying checker computes exactly this finite-dimensional moment/Markov bound for a coordinate projection partition.  The general paving theorem still needs the source's masa, state, approximation and strong-operator hypotheses.
+
+Run the rational checker with a supplied target mass `rho`. The finite Markov test uses a strict comparison with `rho`. Equality reports no strict certificate.
+
+~~~sh
+python3 -B scripts/even_moment_paving_check.py examples/even_moment_paving_mass_target.json
+~~~
+
+This example uses two nonzero compressed blocks with eigenvalue magnitudes \(1/2\) and \(1/4\), normalized trace, and \(k=2\). Its fourth moment is \(17/512\), strictly below \(ho=1/16\) for \(arepsilon=1\).

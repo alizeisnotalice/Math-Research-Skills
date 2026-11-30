@@ -22,6 +22,7 @@ description: 核验算子代数中的幺正压缩修复、平移卷积核、谱�
 - [Rational Satake-orbit decomposition bookkeeping](references/rational-satake-orbit-decomposition-arithmetic-1.md)
 - [Wave 4 algebra-1: two-generator invariant-measure obstruction](references/wave4-algebra-1-invariant-measure.md)
 - [Group-ring idempotent shear determinant ledger](references/wave4-combinatorics2-group-ring-determinant-shear.md)
+- [Exact trivial-group block-shear specialization](references/wave4-combinatorics2-group-ring-determinant-shear.md).  Use `scripts/check_group_ring_shear.py` when a rational orthogonal projection and lifted modular factorization are supplied; it proves only the finite matrix specialization, not the group-ring or Fuglede--Kadison conclusion.
 
 - [Finite compression and perturbation certificates from OpenAI operator-algebra sources](references/finite-compression-and-stability.md)
 - [Finite spectral block, character, and wedge interfaces](references/openai-finite-spectral-blocks-2026.md)

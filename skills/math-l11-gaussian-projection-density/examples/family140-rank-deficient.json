@@ -1,0 +1,5 @@
+{
+  "signal_radius_sq": 1,
+  "observation_matrix": [["1", "0"], ["2", "0"]],
+  "label": ["1", "2"]
+}

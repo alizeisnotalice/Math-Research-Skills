@@ -32,6 +32,8 @@ RUNTIME_SKILLS = {
     'probability-martingale-stopping': ['probability-measure-convergence'],
     'probability-bernoulli-extremal-orders': ['probability-moment-polynomial-duality'],
     'math-geometric-pde-reductions': ['python-math'],
+    'math-sondow-log-fractional-certificate': ['math-l03-rational-and-interval-certificates'],
+    'math-d04-entropy-chain-rule': ['math-l03-rational-and-interval-certificates'],
     'math-l03-rational-and-interval-certificates': ['python-math'],
     'math-l19-coordinate-ring-certificates': ['python-math'],
     'math-tool-router': [

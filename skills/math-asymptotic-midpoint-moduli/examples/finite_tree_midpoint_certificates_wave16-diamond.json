@@ -1,0 +1,7 @@
+{
+  "mode": "diamond",
+  "normalized_countably_branching_diamond_embedding_certified": true,
+  "source_lens_hypothesis_certified": true,
+  "depth_k": "12",
+  "distortion_D": "2"
+}

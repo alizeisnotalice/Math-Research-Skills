@@ -1,6 +1,6 @@
 ---
 name: math-l13-finite-graph-refinement
-description: 复核两个显式有限简单图的 Weisfeiler–Leman 元组颜色，区分联合替换与分离多重集，或按 F2 线性系统核对有限图同态的奇偶提升。
+description: 复核显式有限图的 Weisfeiler--Leman 元组颜色与 F2 同态奇偶提升，或以有理坐标精确审计有限距离类、分离多项式、给定半径着色及圆对关联。
 ---
 
 # L13 · 有限图的元组颜色与奇偶提升
@@ -17,6 +17,7 @@ description: 复核两个显式有限简单图的 Weisfeiler–Leman 元组颜�
 - [Distance-set separator ledger](references/wave4-combinatorics2-distance-separators.md)
 - [Large distance-class fibre preprocessing](references/wave4-combinatorics2-pinned-distance-fibers.md)
 - [Unit-circle cutting and balanced rectangle ledger](references/wave4-combinatorics2-unit-circle-cutting.md)
+- [Exact finite distance-pattern audit](references/openai-finite-distance-pattern-audit.md)
 
 - [Projector metric and support-complex reduction](references/openai-borsuk-projector-obstruction.md)
 - [Finite matching cancellation for chromatic quasisymmetry](references/openai-chromatic-qsf-matching-cancellation.md)
@@ -33,3 +34,10 @@ description: 复核两个显式有限简单图的 Weisfeiler–Leman 元组颜�
 ## 文献复核采用的构件
 
 - [Finite individualization--refinement canonical-form contract](references/active-01-individualization-refinement-canonical.md)
+
+For a supplied finite rational point configuration, use
+`scripts/audit_distance_configuration.py` to calculate squared-distance classes,
+the Lemma 3.1 separator table, a finite unit-distance coloring check, and the
+two pair-incidence counts for supplied circles.  Its output is an exact finite
+certificate only: it neither constructs an algebraic realization nor transfers
+a coloring, cutting, or asymptotic distance estimate to an unrestricted plane.

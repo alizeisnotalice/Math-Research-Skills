@@ -26,8 +26,20 @@ lake env leanchecker --fresh AaronsonAmbainis.Main
 
 对照论文时，另以精确有理数重算了三变量样例的 Walsh 系数、逐坐标影响力、零一立方体到符号立方体的方差四倍关系，以及显式常数的有理下界。这覆盖 `Conjecture.lean` 的相关归一化和常数转换，不能替代对所有定义、量词及论文文字的人工语义审计。
 
+## 扩展 AxiomReport 的补齐
+
+在相同隔离工作区、固定 Lean `4.33.0` 和同一 Mathlib 锁定版本下，补建了最小目标：
+
+```sh
+lake build +AaronsonAmbainis.AxiomReport:olean
+```
+
+该命令以退出码 0 完成；此前缺失的 `AaronsonAmbainis.DetBij.Bijection.olean` 与 `AaronsonAmbainis.AxiomReport.olean` 均已实际生成。总墙钟时间为 99.44 秒，工具报告的最大常驻内存为 5,671,206,912 字节。
+
+随后运行供应方的 `scripts/print_axioms.sh`，并以其 `scripts/check_axioms.py` 检查完整输出。输出脚本和检查器都以退出码 0 完成；检查器解析到 119 个声明、报告 0 个错误，且每个被解析的传递公理集合都只含 `propext`、`Classical.choice`、`Quot.sound` 的子集。这是对该扩展报告所列声明的构建/精化与供应方公理白名单检查结果，不是新的数学语义对照，也不是对该扩展模块的 `leanchecker --fresh` 回放。
+
 ## 覆盖边界
 
-`--fresh AaronsonAmbainis.Main` 的成功覆盖主模块，并不自动成为整个源码树中每个辅助声明的独立公理报告。在同一轮对扩展 `AxiomReport` 执行 `make axioms` 时，因 `AaronsonAmbainis.DetBij.Bijection.olean` 未构建而以退出码 2 终止。因此扩展报告的声明覆盖和重放状态保留为独立任务。
+`--fresh AaronsonAmbainis.Main` 的成功覆盖主模块及其导入声明；本次没有重复该已完成的主模块 fresh replay。扩展 `AxiomReport` 现有独立的成功构建和供应方公理报告检查，但尚未单独运行 `leanchecker --fresh AaronsonAmbainis.AxiomReport`。因此，构建、公理输出和 fresh 内核重放的范围应继续分别理解。
 
 需要复现或扩大此记录时，先复核项目提交、工具链和 manifest，再依照 [Lean 附件的构建与重放](../../lean-formal-proof/references/replay.md) 重新构建目标、收集 `#print axioms` 输出，并对单独的扩展模块运行检查器。该流程核验已形式化声明的构建、公理依赖和内核重放。论文陈述与 Lean 定义的一致性仍须逐项审计。

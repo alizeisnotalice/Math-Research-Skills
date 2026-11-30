@@ -47,6 +47,7 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 - [Infinity-harmonic linear lift](references/openai-infinity-harmonic-linear-lift.md)
 - [Localized virial interval pairs](references/openai-localized-virial-interval-pairs.md)
 - [Product-Hessian extension test](references/openai-product-hessian-extension.md)
+- [Family-365 planar product-Hessian strict-margin gate](references/openai-family365-planar-product-hessian-gate.md)。对两个二维因子的调用者给定正交适配标架，以有理数精确核对局部条件 (3.7)；它只是一项前提门槛，不构造延拓或逆问题结论。
 - [Retarded-characteristic Jacobian](references/openai-retarded-characteristic-jacobian.md)
 
 - [OpenAI geometry wave 2: scoped analytic transfers](references/openai-geometry-wave-2.md)

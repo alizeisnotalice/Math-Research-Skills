@@ -1,0 +1,6 @@
+{
+  "curve": [0, 1],
+  "family_conductor": 36,
+  "parameter": 42,
+  "primes": [5, 7, 11, 13, 17, 19, 31]
+}
