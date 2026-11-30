@@ -13,6 +13,8 @@
 
 本机来源目录名为 `10_Google_Cogentic_2026-11-25/PDF/`。11 月 26 日与仓库主分支比较，五篇 PDF 的字节一致。双矩阵博弈更新版仍为 41 页，SHA-256 为 `32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337`，更新了 Li–Li 的既有结果比较及出处。两版的 kite 定义、Lemma 2.3(a) 与其证明一致。[更新版论文目录](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/bimatrix_nash_equilibrium)
 
+11 月 30 日实算复核了双矩阵博弈和组合拍卖 Prophet 两份修订稿的哈希。共享归档保留原始批次，修订稿字节位于可再生下载缓存。需要重新定位时，通过固定提交获取对应论文并核对表列哈希。 [固定发布目录](https://github.com/google-research/google-research/tree/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers)
+
 
 ## 第三次蒸馏与实际验收
 

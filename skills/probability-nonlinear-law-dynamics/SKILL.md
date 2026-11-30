@@ -19,6 +19,15 @@ Separate existence, uniqueness, local stability, convergence of every orbit, and
 
 For a supplied finite probability vector, [the purity-update certificate](references/finite-purity-squaring.md) checks the defect reduction and maximum-atom tail under squared normalization. Its small-root branch requires current defect strictly below `1/2`.
 
+## Fixed-binary Derrida–Retaux recursions
+
+For a finite nonnegative integer-valued law, use the [fixed-binary Derrida–Retaux certificate](references/fixed-binary-derrida-retaux.md).  It performs exact rational updates for
+\[
+X_{n+1}=(X_n^{(1)}+X_n^{(2)}-1)^+,
+\]
+checks the probability generating-function recurrence, and tracks the criticality quantity
+\(\Delta_n=\mathbb E[(X_n-1)2^{X_n}]\).  With a supplied positive conditional law it also computes the exact zero-mass mixture where \(\Delta_0=0\).  This is a finite-step algebraic tool.  It does not establish a free-energy phase theorem or critical asymptotics.
+
 ## OpenAI components
 
 - [Tree-posterior components](references/openai-tree-posterior-components.md)

@@ -1,0 +1,13 @@
+{
+  "source_mode": "two-primary",
+  "selmer_prime": 5,
+  "selmer_corank": 1,
+  "mordell_weil_rank": 1,
+  "analytic_order": 1,
+  "regulator": "7/3",
+  "torsion_order": 3,
+  "finite_tamagawa_factors": [2, 5],
+  "leading_coefficient_over_period_regulator": "140/9",
+  "sha_order": 7,
+  "audit_primes": [2, 7]
+}

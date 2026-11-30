@@ -165,7 +165,7 @@
 | [math-exponential-algebraic-methods](../skills/math-exponential-algebraic-methods/SKILL.md) | 根据指数方程的模型选择复环面或阿贝尔簇上的存在定理，或明确承担 Schanuel、EAC 等前提后的指数多项式与幂映射结论。 |
 | [math-exponential-logarithm-algebraic-independence](../skills/math-exponential-logarithm-algebraic-independence/SKILL.md) | 核对 Mahler 1931/32 指数与对数代数独立性及多项式非消失下界的精确适用条件。 |
 | [math-exponential-order-reduction](../skills/math-exponential-order-reduction/SKILL.md) | Compute and verify the finite extended-order reduction used for pairwise-coprime equations a^x+b^y=c^z before any logarithmic or gap-principle argument. |
-| [math-f2-group-ring-cancellation](../skills/math-f2-group-ring-cancellation/SKILL.md) | Verify a finite characteristic-two group-ring cancellation certificate from two labelled components and a supplied exact group-label product oracle; it does not establish torsion-freeness or nonzero factors. |
+| [math-f2-group-ring-cancellation](../skills/math-f2-group-ring-cancellation/SKILL.md) | Verify finite group-ring certificates, including characteristic-two labelled cancellation and exact cyclic trace identities for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture. |
 | [math-fermat-hodge-lattice-quotients](../skills/math-fermat-hodge-lattice-quotients/SKILL.md) | Reduce a certified Fermat middle-Hodge lattice quotient to an explicit group-ring quotient, while preserving the geometric and arithmetic premises needed for the reduction. |
 | [math-fibonacci-valuation-reductions](../skills/math-fibonacci-valuation-reductions/SKILL.md) | 对给定 Fibonacci 指数的精确整除前提，检查 F_l 的精确幂整除并应用三分支的指数约化；不宣称解完原始指数丢番图方程。 |
 | [math-finite-cyclic-difference-pv](../skills/math-finite-cyclic-difference-pv/SKILL.md) | Certify the finite cyclic Picard–Vessiot-ring construction for a caller-supplied finite-order diagonal representation; do not use it to solve general inverse difference-Galois problems. |
@@ -178,7 +178,7 @@
 | [math-function-field-period-transcendence](../skills/math-function-field-period-transcendence/SKILL.md) | 在已给定的正特征 Drinfeld 模、t-motive 与解析平凡化数据下，定位周期、准周期、第三类周期和 Carlitz 张量周期的条件性超越/代数独立接口。 |
 | [math-g-function-restricted-approximation](../skills/math-g-function-restricted-approximation/SKILL.md) | 对已认证为有理系数非有理 G-函数的有理值，调用有效的固定基底分母逼近下界；也用于限制其 b 进制展开中的长重复数字块。 |
 | [math-gamma-continued-fraction-recurrence](../skills/math-gamma-continued-fraction-recurrence/SKILL.md) | 用精确递推生成并审查 Hessami Pilehrood 的欧拉常数有理逼近与非简单连分数。适用于有限系数、收敛子和分母高度核对，不用于无理性结论。 |
-| [math-gamma-gregory-series-interval](../skills/math-gamma-gregory-series-interval/SKILL.md) | 用 Gregory 系数的 Fontana–Mascheroni 级数计算欧拉常数 γ 的严格有理区间，核对精确系数、剩余质量和给定有理候选。 |
+| [math-gamma-gregory-series-interval](../skills/math-gamma-gregory-series-interval/SKILL.md)（兼容 → math-euler-constant-irrationality） | 兼容旧调用并转入欧拉常数技能中的 Gregory 系数严格有理区间。适用于已有脚本路径或旧技能名。 |
 | [math-gamma-meijer-cmf](../skills/math-gamma-meijer-cmf/SKILL.md) | 用 Kalisch 等的 Meijer G 保守矩阵场构造欧拉常数 γ 的 Apéry 型候选逼近。复跑已知三阶轨迹，核对对偶矩阵、CVM 换基、收敛判据和约分后的算术质量。 |
 | [math-gamma-multiple-laguerre-approximants](../skills/math-gamma-multiple-laguerre-approximants/SKILL.md) | 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和生成欧拉常数有理逼近，并审计算术整化、约分、余项和渐近障碍。 |
 | [math-geometric-g-function-special-points](../skills/math-geometric-g-function-special-points/SKILL.md) | 对已给出的一参数代数族、退化、周期矩阵与特殊纤维数据，选择 G-函数局部关系、特殊点高度或模曲线非典型交的定理接口。 |

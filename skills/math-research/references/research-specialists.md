@@ -14,7 +14,7 @@
 - [math-euler-series-continued-fraction](../../math-euler-series-continued-fraction/SKILL.md) · Convert a finite nondegenerate rational series segment to Euler generalized continued-fraction data exactly. Use for finite algebraic identity checks, not for convergence or irrationality claims.
 - [math-sondow-log-fractional-certificate](../../math-sondow-log-fractional-certificate/SKILL.md) · 从 Sondow 的双积分与对数线性形式构造可严格计算的欧拉常数分母排除证书。用于生成 S_n 对数权重、认证分数部分阈值、估计余项或寻找使判据在无穷多个指标成立的方法。
 - [math-gamma-continued-fraction-recurrence](../../math-gamma-continued-fraction-recurrence/SKILL.md) · 用精确递推生成并审查 Hessami Pilehrood 的欧拉常数有理逼近与非简单连分数。适用于有限系数、收敛子和分母高度核对，不用于无理性结论。
-- [math-gamma-gregory-series-interval](../../math-gamma-gregory-series-interval/SKILL.md) · 用 Gregory 系数的 Fontana–Mascheroni 级数计算欧拉常数 γ 的严格有理区间，核对精确系数、剩余质量和给定有理候选。
+- [math-gamma-gregory-series-interval](../../math-gamma-gregory-series-interval/SKILL.md)（兼容 → math-euler-constant-irrationality） · 兼容旧调用并转入欧拉常数技能中的 Gregory 系数严格有理区间。适用于已有脚本路径或旧技能名。
 - [math-gamma-meijer-cmf](../../math-gamma-meijer-cmf/SKILL.md) · 用 Kalisch 等的 Meijer G 保守矩阵场构造欧拉常数 γ 的 Apéry 型候选逼近。复跑已知三阶轨迹，核对对偶矩阵、CVM 换基、收敛判据和约分后的算术质量。
 - [math-gamma-multiple-laguerre-approximants](../../math-gamma-multiple-laguerre-approximants/SKILL.md) · 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和生成欧拉常数有理逼近，并审计算术整化、约分、余项和渐近障碍。
 - [math-openai-arithmetic-determinants](../../math-openai-arithmetic-determinants/SKILL.md) · 从 OpenAI 算术预印本提取 Taylor 接触消元、整数多项式行构造、行列式算术下界与解析上界比较。用于设计或审查 Catalan 常数、π 与欧拉常数研究中的行列式候选。
@@ -142,7 +142,7 @@
 - [math-finite-nonassociative-algebra-audits](../../math-finite-nonassociative-algebra-audits/SKILL.md) · 核验指定有理轴代数乘法表、消去后的线性泛函，或素域上的仿射 medial rack 恒等式和见证。
 - [math-algebraic-transfer-certificates](../../math-algebraic-transfer-certificates/SKILL.md) · 核对已给定的余留映射、整系数转移、链提升、格拼接或有限对称张量资料。适用于 Gersten 与 Milnor 障碍、升 HNN 扩张的同调输入和纤维函子条件。
 - [math-cohomological-transfer](../../math-cohomological-transfer/SKILL.md) · 核验链复形权截断、Mayer–Vietoris 条件、图状神经上链延拓以及已给代数或谱数据上的局部化与张量消失。
-- [math-f2-group-ring-cancellation](../../math-f2-group-ring-cancellation/SKILL.md) · Verify a finite characteristic-two group-ring cancellation certificate from two labelled components and a supplied exact group-label product oracle; it does not establish torsion-freeness or nonzero factors.
+- [math-f2-group-ring-cancellation](../../math-f2-group-ring-cancellation/SKILL.md) · Verify finite group-ring certificates, including characteristic-two labelled cancellation and exact cyclic trace identities for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture.
 - [math-free-group-presentation-traces](../../math-free-group-presentation-traces/SKILL.md) · 核验有限 Andrews–Curtis 自由群表示轨迹，以及已给成员关系时的带并自由积正规形见证。
 - [math-operator-algebra-certificates](../../math-operator-algebra-certificates/SKILL.md) · 核验算子代数中的幺正压缩修复、平移卷积核、谱相位迹、自伴谱编码及 C* 截断转运。按已给投影、严格谱隙、迹或比较见证选择。
 - [math-projective-induction-cocycle-certificates](../../math-projective-induction-cocycle-certificates/SKILL.md) · 用有限 Cayley 表和有理相位精确核验图子群上的射影诱导校正、乘子、代表元变换和有限指标维数。

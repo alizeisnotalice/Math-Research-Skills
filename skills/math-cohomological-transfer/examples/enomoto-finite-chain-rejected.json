@@ -1,0 +1,7 @@
+{
+  "dimensions": [2, 1],
+  "maps": [
+    [["1"], ["0"]]
+  ],
+  "require_surjective": true
+}

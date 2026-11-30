@@ -1,0 +1,13 @@
+{
+  "source_mode": "low-selmer-exact",
+  "selmer_prime": 3,
+  "selmer_corank": 0,
+  "mordell_weil_rank": 0,
+  "analytic_order": 0,
+  "regulator": "2",
+  "torsion_order": 1,
+  "finite_tamagawa_factors": [1],
+  "leading_coefficient_over_period_regulator": "1",
+  "sha_order": 1,
+  "audit_primes": [2]
+}

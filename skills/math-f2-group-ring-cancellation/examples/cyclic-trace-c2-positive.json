@@ -1,0 +1,8 @@
+{
+  "elements": ["e", "a"],
+  "identity": "e",
+  "products": [["e", "e", "e"], ["e", "a", "a"], ["a", "e", "a"], ["a", "a", "e"]],
+  "matrix": [[{"e": ["1/2", 0], "a": ["1/2", 0]}]],
+  "twists": ["e", "a"],
+  "max_dimension": 3
+}

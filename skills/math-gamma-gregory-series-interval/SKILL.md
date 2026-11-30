@@ -1,14 +1,18 @@
 ---
 name: math-gamma-gregory-series-interval
-description: 用 Gregory 系数的 Fontana–Mascheroni 级数计算欧拉常数 γ 的严格有理区间，核对精确系数、剩余质量和给定有理候选。
+description: 兼容旧调用并转入欧拉常数技能中的 Gregory 系数严格有理区间。适用于已有脚本路径或旧技能名。
 ---
 
-# 欧拉常数的 Gregory 级数区间
+# Gregory 系数区间兼容入口
 
-给定正整数 \(N\)，由 \(z/\log(1+z)\) 的有理幂级数系数计算 \(S_N\)，并用剩余系数质量 \(R_N\) 得到严格上界 \(S_N+R_N/(N+1)\)。先读[公式、原始来源与误差证明](references/blagouchine-coppo-gregory-series.md)。
+本入口保留旧技能名、脚本路径、样例和来源相对路径。新的规范说明、路由和
+资源位于[欧拉常数无理性技能](../math-euler-constant-irrationality/SKILL.md#gregory-系数的严格有理区间)。
+
+既有命令继续可用：
 
 ~~~sh
 python3 -B scripts/gregory_series_interval.py --terms 5
 ~~~
 
-从输出的分子和分母重建精确端点。用于比较指定有理量或核对 Gregory 系数。若要推断无理性，需另证整性、非零性和分母增长下的有效收缩。
+该命令与规范资源中的 `scripts/gregory_series_interval.py` 使用同一接口。
+输出是有限 Gregory 级数的严格有理区间，不构成无理性结论。

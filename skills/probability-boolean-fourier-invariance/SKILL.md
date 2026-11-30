@@ -16,6 +16,8 @@ For disjoint composition of total Boolean functions, use only the local sensitiv
 
 For a finite-cube threshold calculation that needs a weighted Fourier filtration, an edge-counting anticommutator, or the associated reflected binomial coupling, read [the threshold-anticommutator reference](references/threshold-anticommutator.md). It records checked local identities and an exact small-cube replay only; it does **not** establish or license a general Gotsman--Linial/total-influence bound.
 
+For the Aaronson–Ambainis influence theorem interface, use the pinned [Main-module replay and normalization record](../math-research/references/aa-formal-replay.md) to match the sign cube, uniform measure, variance, Fourier degree, and one-coordinate influence. Use a separate comparison for another convention or model.
+
 ## Source-use boundary
 
 Use the current, versioned source-use cards for any theorem-specific application. For a formally published result, verify the edition and the cited statement. For a claim supported only by a preprint, check the actual claim, relevant proof steps, assumptions and version before relying on it. Unavailable evidence and out-of-scope extensions remain research leads. Review and installation states in historical records refer to their own versions.

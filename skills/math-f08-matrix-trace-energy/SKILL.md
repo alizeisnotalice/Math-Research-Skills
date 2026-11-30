@@ -64,6 +64,23 @@ description: 核验有限维 PSD Gram 矩阵的 \(\operatorname{tr}(P^{3/2})\) H
 
 固定来源和页码、半正定支撑约定及有限 replay 见 [来源与复算](references/sources.md)。运行 [复算脚本](scripts/check_trace_energy.py) 核对二阶差分、Loewner 中点间隙、二叉望远镜和 trace Young 等号。
 
+## 插入 Gram 的有限代数门槛
+
+给定线性映射 \(R:E\to F\) 和 Hermitian \(L:F\to F\)，令
+\(P=R^*R\)、\(K=R^*LR\)。则 \(K\) 消去 \(\ker P\)，并且
+\[
+ b_P(K)\le \frac34\lVert L\rVert_{op}^2\Phi(P).
+\]
+这一步把一个有界的输出侧插入转成 Gram 能量的二次成本。调用者须提供同一内积下的有限矩阵、\(L=L^*\) 和实际算出的谱范数。它不控制连续核、Gaussian 平均、尺度积分或任何三线性算子。
+
+对随机窗口或有限概率权重 \(w_a\)，只有当所有 \(T_a\) 的支撑恰为同一子空间且每个 \(K_a\) 均被 \(T_a\) 支撑时，才可用
+\[
+ b_{\sum_a w_aT_a}\!\left(\sum_a w_aK_a\right)
+ \le \sum_a w_a b_{T_a}(K_a).
+\]
+支撑发生变化时先按各个支撑拆分或另行正则化。该联合凸性不把不同秩的样本自动变成可平均的 Hessian 证书。
+
 ## OpenAI 原稿中的方法
 
 - [Integrated matrix resolvent comparison](references/openai-matrix-lieb-thirring-2026.md)
+- [Inserted Gram costs and common-support averaging](references/openai-annular-variation-2026.md)

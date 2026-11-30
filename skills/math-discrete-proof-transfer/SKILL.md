@@ -47,6 +47,7 @@ For finite data in the progression-compatible intersective normalization, use `s
 ## 补充来源中的方法
 
 - [Geometric-offspring generalized Derrida–Retaux closure](references/geometric-offspring-dr-closure-wave5-supp-attached02.md)
+- [固定二叉 DR 的精确有限律回放](../probability-nonlinear-law-dynamics/references/fixed-binary-derrida-retaux.md)，适用于有限支持的有理初始律与生成函数递推。
 
 ## 文献复核采用的构件
 

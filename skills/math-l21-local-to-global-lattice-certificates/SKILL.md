@@ -70,6 +70,8 @@ description: 用有限商模的主分解拼接指定局部整格，并核对乘�
 
 - [Low-Selmer BSD normalization ledger](references/low-selmer-bsd-normalization-arithmetic-1.md)
 
+- [Low-Selmer BSD exact finite-factor ledger](references/low-selmer-bsd-exact-ledger.md)。在已经认证的全 p-幂 Selmer corank 不超过一时，运行 `scripts/check_low_selmer_bsd_ledger.py` 精确核对 BSD 商、torsion 平方及指定 p-adic valuation。它不计算 Selmer 群或 L 值。
+
 - [Local and rational lattice stage for hypersurface germs](references/hypersurface-lattice-approximation.md)
 - [Two-adic determinant polynomial law](references/two-adic-determinant-polynomial-law.md)
 

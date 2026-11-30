@@ -1,0 +1,6 @@
+{
+  "shifts": [0, 6, 182, 190],
+  "distance_bound": 180,
+  "exceptional_pair": [0, 182],
+  "hits": [0, 6, 182]
+}

@@ -2,6 +2,7 @@
 """High-precision finite checks for the F08 matrix trace-energy formulas."""
 
 from decimal import Decimal, getcontext
+from fractions import Fraction
 
 getcontext().prec = 70
 
@@ -57,7 +58,23 @@ def main():
     nonoptimal_w = (Decimal(2), Decimal(5))
     nonnegative_gap = coefficient * sum(item * item.sqrt() for item in nonoptimal_w) - sum(left * right for left, right in zip(nonoptimal_w, z)) + sum(item ** 3 for item in z)
     assert nonnegative_gap > 0
+    # Lemma 3.3 of the annular-variation source.  R=diag(2,3) and
+    # L=[[0,1],[1,0]] have ||L||op=1.  The singular-value formula makes
+    # this a rational check, including the off-diagonal inserted Gram.
+    singular = (Fraction(2), Fraction(3))
+    inserted_cost = Fraction(3, 2) * sum(
+        singular[i] ** 2 * singular[j] ** 2 /
+        (singular[i] + singular[j])
+        for i, j in ((0, 1), (1, 0))
+    )
+    energy = sum(item ** 3 for item in singular)
+    assert inserted_cost == Fraction(108, 5)
+    assert inserted_cost <= Fraction(3, 4) * energy
+    # The example rules out treating the theorem as if its coefficient
+    # could be replaced by 3/5 without a further argument.
+    assert inserted_cost > Fraction(3, 5) * energy
     print("PASS: Hessian finite difference, midpoint gap, dyadic telescope, and trace Young equality")
+    print("PASS: inserted Gram cost is 108/5, below 3/4 Phi and above the invalid 3/5 bound")
     print(f"second={finite_second}; hessian={hessian}; midpoint={midpoint_gain}; lower={midpoint_bound}")
 
 

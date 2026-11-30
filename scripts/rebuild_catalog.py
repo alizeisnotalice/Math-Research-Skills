@@ -10,7 +10,8 @@ from skill_common import digest, write_json
 ROOT = Path(__file__).resolve().parents[1]
 ALIASES = {'mathematica-research':'mathematica-math',
            'literature-download':'literature-search-download',
-           'pdf-paper-translate':'academic-paper-translator'}
+           'pdf-paper-translate':'academic-paper-translator',
+           'math-gamma-gregory-series-interval':'math-euler-constant-irrationality'}
 RUNTIME_SKILLS = {
     'math-euler-constant-irrationality': [
         'math-openai-arithmetic-determinants',
@@ -22,12 +23,12 @@ RUNTIME_SKILLS = {
         'math-gamma-multiple-laguerre-approximants',
         'math-gamma-meijer-cmf',
         'math-gamma-continued-fraction-recurrence',
-        'math-gamma-gregory-series-interval',
         'math-integer-linear-form-rates',
         'math-hankel-pade-certificates',
         'math-l03-rational-and-interval-certificates',
     ],
     'math-research': ['math-tool-router'],
+    'math-discrete-proof-transfer': ['probability-nonlinear-law-dynamics'],
     'probability-martingale-stopping': ['probability-measure-convergence'],
     'probability-bernoulli-extremal-orders': ['probability-moment-polynomial-duality'],
     'math-geometric-pde-reductions': ['python-math'],
@@ -306,7 +307,8 @@ def main():
         names = field['names']
         for name in names:
             item = by_name[name]
-            specialists.append(f'- [{name}](../../{name}/SKILL.md) · {item["description"]}')
+            alias = f'（兼容 → {item["alias_for"]}）' if "alias_for" in item else ''
+            specialists.append(f'- [{name}](../../{name}/SKILL.md){alias} · {item["description"]}')
     (ROOT / 'skills/math-research/references/research-specialists.md').write_text('\n'.join(specialists) + '\n')
     files = [{'path':str(p.relative_to(ROOT)),'sha256':digest(p),'bytes':p.stat().st_size,
               'mode':0o755 if p.stat().st_mode & 0o111 else 0o644}

@@ -517,7 +517,10 @@
       "category": "research-specialists",
       "path": "skills/math-discrete-proof-transfer/SKILL.md",
       "specialty": "complexity-tensor-transfer",
-      "specialty_label": "复杂性、张量与离散证明迁移"
+      "specialty_label": "复杂性、张量与离散证明迁移",
+      "requires": [
+        "probability-nonlinear-law-dynamics"
+      ]
     },
     {
       "name": "math-double-elliptic-orbit-confinement",
@@ -612,7 +615,6 @@
         "math-gamma-multiple-laguerre-approximants",
         "math-gamma-meijer-cmf",
         "math-gamma-continued-fraction-recurrence",
-        "math-gamma-gregory-series-interval",
         "math-integer-linear-form-rates",
         "math-hankel-pade-certificates",
         "math-l03-rational-and-interval-certificates"
@@ -737,8 +739,8 @@
     },
     {
       "name": "math-f2-group-ring-cancellation",
-      "title": "Finite F2 group-ring cancellation",
-      "description": "Verify a finite characteristic-two group-ring cancellation certificate from two labelled components and a supplied exact group-label product oracle; it does not establish torsion-freeness or nonzero factors.",
+      "title": "Finite group-ring certificates",
+      "description": "Verify finite group-ring certificates, including characteristic-two labelled cancellation and exact cyclic trace identities for a supplied rational idempotent; it does not establish torsion-freeness, nonzero factors, or a general Bass conjecture.",
       "category": "research-specialists",
       "path": "skills/math-f2-group-ring-cancellation/SKILL.md",
       "specialty": "algebra-representation-operator-cohomology",
@@ -894,12 +896,13 @@
     },
     {
       "name": "math-gamma-gregory-series-interval",
-      "title": "欧拉常数的 Gregory 级数区间",
-      "description": "用 Gregory 系数的 Fontana–Mascheroni 级数计算欧拉常数 γ 的严格有理区间，核对精确系数、剩余质量和给定有理候选。",
+      "title": "Gregory 系数区间兼容入口",
+      "description": "兼容旧调用并转入欧拉常数技能中的 Gregory 系数严格有理区间。适用于已有脚本路径或旧技能名。",
       "category": "research-specialists",
       "path": "skills/math-gamma-gregory-series-interval/SKILL.md",
       "specialty": "euler-gamma-pade",
-      "specialty_label": "欧拉常数、Padé 与整数线性形式"
+      "specialty_label": "欧拉常数、Padé 与整数线性形式",
+      "alias_for": "math-euler-constant-irrationality"
     },
     {
       "name": "math-gamma-meijer-cmf",

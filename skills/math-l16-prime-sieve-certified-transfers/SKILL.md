@@ -79,6 +79,22 @@ reservoir 的正下界以及 uniform complete-splitting bound 均为外部/重�
 
 给定互异筛素数、整数区间与非退化等差参数时，用 [CRT 与容斥](references/jacobsthal-progression-coordinate-crt.md)核对排除剩余类、有限幸存数以及周期平均的误差。
 
+## 带端点费用的有限移位探测
+
+给定严格递增的有限移位集 `H`、目标距离 `D` 和一对唯一可能超过 `D` 的端点 `E={a,b}` 时，可把普通的“两次命中”检测改写为带端点费用的形式。令 `S` 为命中的移位，`N=|S|`，并令 `B=1` 当且仅当 `a,b∈S`。先用有限检查确认 `E` 是所有相距超过 `D` 的移位对。若
+
+`N - 1 - B > 0`
+
+则从 `S` 中在 `a∈S` 时去掉 `b`，否则保留 `S`。所得集合至少含两个移位，且任意两点距离至多 `D`。这给出一对距离不超过 `D` 的命中。它是一个有限组合引理，不能单独产生任何素数或渐近结论。
+
+用 `scripts/check_endpoint_cost_detector.py` 审计具体移位、端点和命中集合。它拒绝非唯一的远距离对，并只在上述严格正裕量成立时输出见证。Prime gaps 180 的 39 元组、其唯一坏端点对，以及它依赖的未解决 Fourier 假设和数值账本见[端点费用探测来源卡](references/allahyar-endpoint-cost-detection.md)。
+
+## Rank-three Kloosterman 的有限公式回放
+
+对给定小素数 `p`，非零剩余类参数 `α,m,m',n,n'` 及指定频点，可用 `scripts/replay_rank_three_kloosterman.py` 在精确环 `Q[z]/(1+z+...+z^(p-1))` 中回放 Kloosterman 核、四环及正号二元 Fourier 和。该脚本逐项实施原稿 (1.1)--(1.4)：`Kl3` 的 `1/p` 归一化、`C` 中第二个因子的复共轭、`r1*r2=0` 时的零延拓，以及四环中恰当的两个共轭。默认只需 Python 标准库。已安装 `mpmath` 时加 `--cross-check`，以指定精度的独立复数直接和比对精确环频点值，并报告论文声明的单核上界在该有限输入上的数值比较。
+
+小素数回放只核对定义、符号和有限算术。它不产生 Theorem 1.1 的绝对常数、有限异常集或曲线异常集，更不认证 Hypothesis A4。物理页 2--5 的来源与边界继续见[端点费用探测来源卡](references/allahyar-endpoint-cost-detection.md)。
+
 ## 平方根见证与给定指数的有限分裂
 
 已提供奇整数的完整素数幂分解、参考根和固定掩码时，用 [Dixon 平方根概率](references/cogentic-dixon-transcript.md) 核验平方同余，按 CRT 和二元秩计算条件分裂概率。
@@ -107,3 +123,5 @@ reservoir 的正下界以及 uniform complete-splitting bound 均为外部/重�
 ## 文献复核采用的构件
 
 - [等差类欧拉积的对数截断](references/euler-products-ap-explicit-tail-ext0045.md)
+
+- [端点费用的有限移位探测](references/allahyar-endpoint-cost-detection.md)

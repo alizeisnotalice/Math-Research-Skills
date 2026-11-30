@@ -28,3 +28,5 @@ description: "Audit or extend centered axis-parallel cube Hardy–Littlewood wea
 - [Exact periodic lower certificate for centred squares](references/tomar-square-periodic-lower.md)
 
 - [Square-maximal comparison premise from a nonlocal kernel](references/lin-square-comparison-premise.md)
+
+- [Tomar kernel zero-set C4 reduction](references/tomar-square-zero-set-c4.md)

@@ -120,3 +120,5 @@ python3 scripts/check_finite_instances.py
 - [Finite modular nonzero witness for an integer LRS](references/modular-lrs-nonzero-witness-skolem.md)
 
 - [Exact Krylov certificate for switched main eigenvalues](references/recent-04-switching-krylov.md)
+
+- [E-finite rank-two gate](references/enomoto-e-finite-rank-two.md)

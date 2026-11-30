@@ -1,6 +1,6 @@
 # 本机文献蒸馏与技能复核
 
-按论文及数学方法组织蒸馏。完整材料保存在 Math_Research_Literature。OpenAI 优先处理，以固定的 openai/math 提交 3344da59991ed94f9ba711217b29c1d760badfa6 为归档基线。
+按论文及数学方法组织蒸馏。主要论文原件保存在 Math_Research_Literature。OpenAI 优先处理，以固定的 openai/math 提交 3344da59991ed94f9ba711217b29c1d760badfa6 为归档基线。
 
 ## 覆盖与版本
 
@@ -102,6 +102,8 @@
 
 ## 近期复核
 
+[全库补档与精确构件复核](source-distillation-wave-15-2026-11-30.md)登记四篇新增原稿、OpenAI 工具更新、形式化回放和 Gregory 兼容合并。
+
 [数学文献复核与精确工具整合](source-distillation-wave-14-2026-11-26.md)登记十份文献、形式共轭新技能及安装证据恢复。
 
 [文献依赖复核与技能入口整理](source-distillation-wave-13-2026-11-26.md)登记最后一批 16 份文献的状态变动、重放和 22 个入口修复。
@@ -142,7 +144,7 @@
 
 ## 同期其他公开稿
 
-[95 份逐篇来源核对](../skills/math-research/references/recent-non-openai-sources.md)保留作者公开身份、原文页、方法与依赖，按八类主题可查。编入工具的是定宽整数递推、模素数余秩估值、Löwner 差商的有限 Gram 特例。已分别运行精确字段比较和有理线性代数回放，论文中的全局指数与形式化声称保留其证据边界。
+[99 份逐篇来源核对](../skills/math-research/references/recent-non-openai-sources.md)保留作者公开身份、原文页、方法与依赖，按八类主题可查。编入工具的是定宽整数递推、模素数余秩估值、Löwner 差商的有限 Gram 特例。已分别运行精确字段比较和有理线性代数回放，论文中的全局指数与形式化声称保留其证据边界。
 
 ## 现行引用与补取来源
 

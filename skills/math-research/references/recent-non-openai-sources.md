@@ -1,6 +1,6 @@
 # 近期非 OpenAI 数学文献逐篇核对
 
-本页按八类主题收录实际归档的 95 份 PDF。来源属性分别为 Anthropic 官方 6 份、关联作者 4 份、其他 GitHub 作者 83 份和黎曼假设导读 2 份。每份标出固定的本机 SHA、页码、局部方法及依据。
+本页按八类主题收录实际归档的 99 份 PDF。来源属性分别为 Anthropic 官方 6 份、关联作者 4 份、其他 GitHub 作者 87 份和黎曼假设导读 2 份。每份标出固定的本机 SHA、页码、局部方法及依据。
 
 来源的 Lean 声称、人工复核与本机精确回放分别判定。需要采用一条断言时，从条目的原文定位和依赖出发。正式来源保留版本或题录，外部仓库链接用于定位发布入口。
 
@@ -74,6 +74,20 @@
 - 已采用构件。物理页 4, 5。A finite magma checker for the constancy consequence of an already verified universally quantified identity. It does not prove Lean certificate acceptance or benchmark coverage. [方法说明](../../math-l05-csp-sat-smt-encoding/references/one-occurrence-constancy-rewrite.md)。
 
 ## 数论、特殊函数与丢番图逼近
+
+### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
+
+- 来源与本机版本。Sahibzada Allahyar。Zenodo v1。27 页。SHA-256 为 `293d28a3c6be4c42ace6060d0d43ca1b43d7f3be24525b00a99787ddcae03fa1`。 [登记版本](https://doi.org/10.5281/zenodo.24430590) · [固定源码 PDF](https://github.com/sahibzada-allahyar/math/blob/98dd9c9b95b22913916f6be0934da25e0c1773df/preprint/kloosterman-fourier/finite_exceptional_fourier_bound.pdf)
+- 复核记录。2026-11-30T16:51:00+08:00。adopted-local。component。
+- 本次依据。物理页 2–5 的 (1.1)–(1.4) 固定秩三归一化、复共轭、环面外零延拓及未归一化的正号 Fourier 变换。为小素数的指定参数实现分圆域精确系数回放。Theorem 1.1 的一致常数和异常集控制需要核实 Proposition 5.7 及 Lemmas 6.2、6.4 等证明依赖。
+- 已采用构件。对给定小素数和指定频点核对四环 Fourier 值的精确系数。 [有限分圆域回放](../../math-l16-prime-sieve-certified-transfers/scripts/replay_rank_three_kloosterman.py)
+
+### Infinitely Many Small Prime Gaps of 180 or Less
+
+- 来源与本机版本。Sahibzada Allahyar、Theodoros Yianni。Zenodo v1。34 页。SHA-256 为 `742dca88192aaf7d59506e8e2eb4e314074a14f7febcdeac420e35ae49837f7b`。 [登记版本](https://doi.org/10.5281/zenodo.24430219) · [固定源码 PDF](https://github.com/sahibzada-allahyar/math/blob/98dd9c9b95b22913916f6be0934da25e0c1773df/preprint/prime-gaps-180/prime_gaps_at_most_180.pdf)
+- 复核记录。2026-11-30T16:44:00+08:00。adopted-local。component。
+- 本次依据。物理页 4–5 的 Lemma 2.1 使用 39 个位移，阈值 180 下唯一超距对是两个跨度 182 的端点。逐点核对超距对与费用，并运行正余量、端点等号和额外超距对三个输入。主定理的结论还依赖 A1–A4 及数值条件。
+- 已采用构件。固定有限位移集合的唯一超距对与点态费用检测。 [有限端点费用](../../math-l16-prime-sieve-certified-transfers/references/allahyar-endpoint-cost-detection.md)
 
 ### Riemann Hypothesis and Dirichlet GRH: author’s note
 
@@ -343,6 +357,9 @@
 - 本次依据。The local source audit and Conjecture.lean declaration check passed. The resumed manifest-pinned Lean 4.33.0 build of AaronsonAmbainis.Main compiled 42 additional project modules before the 1500-second bound. The main target, axiom report and fresh kernel replay remain outstanding。定位。Physical pp. 1–2, 5–6; pinned project at 2a6ceaef872ae993708950f951989134084b851a; local source and build logs。全卷 60 页。后续条件。Resume the same pinned build from the retained incremental artifacts. Obtain the terminal main-module result, the final axiom report and a fresh kernel replay。
 - 复核记录。2026-11-26T21:34:47+08:00。candidate。dependency。
 - 本次依据。Pinned Lean 4.33.0 and Mathlib compiled AaronsonAmbainis.Main successfully. The supplied check_axioms.py accepted the build log for all four required top-level theorems (13 reported declarations; zero errors; allowed propext, Classical.choice, Quot.sound). We checked the printed normalization and constants independently. At review freeze a separate fresh kernel replay was active. The extended AxiomReport target still needs DetBij.Bijection.olean。定位。Physical pp. 1–2, 5–6; fixed Main and Conjecture.lean at 2a6ceaef872ae993708950f951989134084b851a; local build, axiom and normalization logs。全卷 60 页。后续条件。Obtain the terminal fresh kernel result for Main. Optionally run the broader source AxiomReport after compiling its additional imports。
+- 复核记录。2026-11-30T16:34:00+08:00。adopted-local。dependency。
+- 本次依据。At public commit `2a6ceaef872ae993708950f951989134084b851a`, the manifest-pinned Lean 4.33.0 project with Mathlib `db584cd6d46c92f209a44c0f1c829460d327499d` passed its source audit, then built `+AaronsonAmbainis.Main:olean` with exit 0. The emitted reports cover `aaronson_ambainis`, `aaronson_ambainis_explicit`, `aaronson_ambainis_pm`, and `aaronson_ambainis_of_fbsDegreeBound`, each with only `propext`, `Classical.choice`, and `Quot.sound`; the supplied checker accepted 13 declarations with zero errors. A separate `lake env leanchecker --fresh AaronsonAmbainis.Main` completed with exit 0 after 1075.495 seconds. Exact rational replay also checked the sign-cube/zero-one-cube variance factor, coordinate-influence normalization, and the printed constant comparison. This establishes the recorded formal Main-module artifact under that fixed environment, while statement faithfulness remains limited to the listed normalization and declaration audit. [Formal replay record](aa-formal-replay.md) · [Lean formal-proof workflow](../../lean-formal-proof/SKILL.md)。定位。Physical pp. 1–2, 5–6; fixed `Main.lean` and `Conjecture.lean`; source audit, Main build, axiom extract, normalization replay, and fresh-kernel replay recorded locally.。全卷 60 页。后续条件。The broader `AxiomReport` remains a separate coverage target. The direct wave-14 attempt exited 2 because `DetBij.Bijection.olean` was absent, so this Main replay must not be used to claim a checked report for all auxiliary declarations. A future expansion must build that target in the same pinned source and report its own declaration list and checker result。
+- 已采用构件。固定主模块的形式化回放、标准公理报告和有理归一化核对。 [回放记录](aa-formal-replay.md)
 
 ### Critical bond percolation on the integer lattice
 
@@ -623,6 +640,19 @@
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6, 7。Apply only to a caller-certified finite normalized binary polynomial product whose monic nonnegative trinomial factor is 1+aX^r+X^m. The conclusion is a=1 and binary factors. [方法说明](../../math-unfair-polynomial-trinomial-factors/references/baravelli-trinomial-source.md)。
 
 ## 代数、半群与对称函数
+
+### Characterizations of E-finite algebras and conjectures on brick-finiteness
+
+- 来源与本机版本。Haruhisa Enomoto。Hexagon 2611.01059v1。43 页。SHA-256 为 `187e8ddcf4835b3c3c4dc01987e661eef0206ee2f6f4b99d1a8c453cbaff3fc3`。 [作者题录](https://haruhisa-enomoto.github.io/papers/e-finite-characterizations/) · [固定版本](https://hexagonmath.org/2611.01059v1)
+- 复核记录。2026-11-30T16:44:00+08:00。scoped-reference。statement。
+- 本次依据。物理页 3–4 区分任意域、无限域和代数闭域的陈述。Theorem B 的等价适用于有限维代数、简单模同构类至多两个。按来源版次和假设登记。证明链及给定代数的 brick-finiteness 证书各自需要核对。 [调用条件](../../math-l17-filtered-linear-algebra-certificates/references/enomoto-e-finite-rank-two.md)
+
+### An extriangulated category with no triangulated embedding
+
+- 来源与本机版本。Haruhisa Enomoto。Hexagon 2611.00805v2。13 页。SHA-256 为 `8ea4a5986f14dd2be2a975c33ba6895149c8d08f85bc0a23ceed834cb437d153`。 [作者题录](https://haruhisa-enomoto.github.io/papers/extriangulated-no-triangulated-embedding/) · [固定版本](https://hexagonmath.org/2611.00805v2)
+- 复核记录。2026-11-30T16:44:00+08:00。adopted-local。component。
+- 本次依据。核对物理页 2–3 的 Theorem B，并对有限逆链投影独立给出逐项提升证明。核验器以有理消元检查给定有限链的转移秩、逆极限维数和投影秩。序数标记的无限系统及外三角嵌入的范畴论结论各有额外依赖。
+- 已采用构件。三项有理链的逆极限维数为 3，投影秩为 1、2、3。强制满射的模式拒绝反例。 [有限逆系统投影](../../math-cohomological-transfer/references/enomoto-inverse-system-projection.md)
 
 ### A Koteljanskii inequality for permanents
 
@@ -1191,6 +1221,8 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。Two pinned integer programs agree on the exact periodic lower ratio. Two Arb implementations both pass C1–C4 under Python 3.12.13 and python-flint 0.9.0. Positivity of A K was checked on 219732 cells and on 443754 leaves in the two replays, respectively, with zero failures。定位。Physical pp. 2–9, Theorem 2.2, Lemma 3.1, kernel (1.4), C1–C4 and Lemmas 6.1–6.2。全卷 12 页。后续条件。Use the stated square-to-diamond and distributional transfer or the strict-radius periodic smoothing argument as appropriate. The replays apply to this planar centered basis。
 - 已采用构件。物理页 2, 3, 4, 5, 6, 7, 8, 9。Replay the specific planar centered-square kernel and periodic atomic certificates under the matching analytic transfer and normalization. [方法说明](../../math-centered-cube-endpoint-budget/references/tomar-square-periodic-lower.md)。
+- 复核记录。2026-11-30T16:48:00+08:00。adopted-local。component。
+- 本次依据。核对物理页 7 及固定源码 `3af09fc` 的 C4。在已给 C1 的非负性下，K=0 时每个对称坐标二阶增量非负。恢复证书系数后用精确有理数核验两个正步长的代表性零域点，并检查负值输入的拒绝。支撑域内的近相消点和 r=R 邻域继续使用原有两套 Arb 全域覆盖记录。 [确定的零域规约](../../math-centered-cube-endpoint-budget/references/tomar-square-zero-set-c4.md)
 
 ### Centred maximal constants for squares: c₂ &lt; 4
 
