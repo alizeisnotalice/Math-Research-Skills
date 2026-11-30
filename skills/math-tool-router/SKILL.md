@@ -1,6 +1,6 @@
 ---
 name: math-tool-router
-description: 按任务、精度和实际可用性调用本机数学工具，执行或核验数学推导、符号计算、数值计算、优化及计算实验。适用于在 Python、MATLAB、Mathematica/Wolfram、本机 CPU/GPU 和已授权设备间选路，也支持直接指定工具，也可选择 Lean 4 形式化证明与附件复跑。
+description: 按任务、精度和实际可用性调用本机数学工具，执行或核验数学推导、符号计算、数值计算、优化及计算实验。适用于在 Python、MATLAB、Mathematica/Wolfram、本机 CPU/GPU 和已授权设备间选路，也支持直接指定工具，也可选择 Lean 4 形式化证明、附件复跑和定理审计。
 ---
 
 # 数学工具引导
@@ -9,7 +9,8 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 
 | 工作 | 执行路线 |
 | --- | --- |
-| Lean 4 形式化、证明修复或论文 Lean 附件复跑 | 用 [Lean 4 形式化证明](../lean-formal-proof/SKILL.md) 核对工具链、构建目标、声明及传递公理。 |
+| Lean 4 形式化、证明修复或模块重放 | 用 [Lean 4 形式化证明](../lean-formal-proof/SKILL.md) 核对工具链、构建目标和证明。 |
+| 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立编写的目标命题及公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
 | 欧拉常数的有理区间、连分数和对数线性形式 | 按所给输入选择 [欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)，运行相应的精确 Python 脚本。 |
 | 有理安全值、单色矩形分割树、边卡组反演、静态价格 LP、有限群关系与平方根见证 | 按 [Google Cogentic 构件索引](../math-research/references/google-cogentic-2026-11-25.md) 选择精确算术或枚举脚本。 |

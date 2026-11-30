@@ -171,8 +171,8 @@
     },
     {
       "path": "skills/lean-formal-proof/SKILL.md",
-      "sha256": "5877b091b6bef44b228abcfa4188ddb011fb8446bec6016e97d576a3bb95dfa8",
-      "bytes": 3183,
+      "sha256": "35eabc8e43bb6f4942dd8da4bfed3421158448f27a6d2ed23747eaf7cc29ce4a",
+      "bytes": 3282,
       "mode": 420
     },
     {
@@ -191,6 +191,42 @@
       "path": "skills/lean-formal-proof/references/replay.md",
       "sha256": "f273835f2b140922795d899dd862ab8e8172e00b2873629517188355c48f07d5",
       "bytes": 3105,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-theorem-audit/SKILL.md",
+      "sha256": "20c0ae994a4fdae79cdcf66a718ab3647642a0f454b2f055df5a192f8ce941c2",
+      "bytes": 2132,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-theorem-audit/examples/AuditPass.lean",
+      "sha256": "a5a7b7a3f40a63b7d92abae187b76000ae4e83badc0cd0f19a896d771cdecd0c",
+      "bytes": 824,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-theorem-audit/examples/AuditReject.lean",
+      "sha256": "a0efff6d4bc0c3facd2eaf1bd3f1a9f6f1fd8868e5a7acb5611c4df062345d46",
+      "bytes": 683,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-theorem-audit/references/paper-statement-audit.md",
+      "sha256": "b778c884b7991336555b3a8a2e163dd0c1016bd1bb5b5cb255f3b299aa4971db",
+      "bytes": 3924,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-theorem-audit/scripts/LeanTheoremAudit.lean",
+      "sha256": "9d66c979fc17e27f4b9700013f3a114956d8419ee5b032bceae75b31252990e4",
+      "bytes": 2422,
+      "mode": 420
+    },
+    {
+      "path": "skills/lean-theorem-audit/scripts/run_theorem_audit.sh",
+      "sha256": "d671e71dbc8fb646c6754dd734a6c759f0293f735eaa36af9af20d7c58fa7dcb",
+      "bytes": 718,
       "mode": 420
     },
     {
@@ -16485,8 +16521,8 @@
     },
     {
       "path": "skills/math-tool-router/SKILL.md",
-      "sha256": "69841b7acf73006740cda93edb6a1c8ae726464f82378b222d133372c055552b",
-      "bytes": 11028,
+      "sha256": "b9cba86713df33037d8407ded509bedf0f956d6bf922cc07523ec4a2c0de0c79",
+      "bytes": 11203,
       "mode": 420
     },
     {

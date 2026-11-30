@@ -11,7 +11,7 @@
 | 类别 | 内容 |
 | --- | --- |
 | 研究总入口 | `math-research` |
-| 计算与绘图工具 | `math-tool-router`、`local-hybrid-math`、 `ipad-math-node`、`remote-math-compute`、`python-math`、`mathematica-math`、Mathematica 旧名兼容入口、`matlab-plotting` |
+| 计算与绘图工具 | `math-tool-router`、`local-hybrid-math`、 `ipad-math-node`、`remote-math-compute`、`python-math`、`mathematica-math`、Mathematica 旧名兼容入口、`matlab-plotting`、[Lean 形式化](skills/lean-formal-proof/SKILL.md)、[Lean 定理审计](skills/lean-theorem-audit/SKILL.md) |
 | 数学方法 | A–N：归一化、对偶、锥规划、熵、Bellman、Fourier、Carleson、概率尾界、跳跃过程、随机场、计算证书、凸几何等 |
 | 专项研究核验 | 中心立方体弱端点、离散证明迁移、欧几里得张量几何、欧拉常数无理性 |
 | 概率研究专题 | 测度收敛、鞅、集中、随机矩阵、Markov 混合、渗流、随机树、SLE、在线选择等 |

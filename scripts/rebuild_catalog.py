@@ -39,7 +39,7 @@ RUNTIME_SKILLS = {
     'math-tool-router': [
         'python-math', 'mathematica-math', 'matlab-plotting',
         'local-hybrid-math', 'remote-math-compute', 'ipad-math-node',
-        'lean-formal-proof',
+        'lean-formal-proof', 'lean-theorem-audit',
     ],
 }
 LABELS = {'orchestration':'研究总入口','tools':'计算与绘图工具','methods':'数学方法（A–N）',
@@ -238,7 +238,7 @@ def category(name):
         return 'research-specialists'
     if name.startswith('probability-'): return 'probability'
     if name.startswith('math-modeling-'): return 'modeling'
-    if name in {'math-tool-router','local-hybrid-math','lean-formal-proof','python-math','mathematica-math','mathematica-research','matlab-plotting','remote-math-compute','ipad-math-node'}: return 'tools'
+    if name in {'math-tool-router','local-hybrid-math','lean-formal-proof','lean-theorem-audit','python-math','mathematica-math','mathematica-research','matlab-plotting','remote-math-compute','ipad-math-node'}: return 'tools'
     if name in {'academic-literature-search','cnki-search','literature-download','literature-search-download'}: return 'literature'
     if name == 'astra-delegate': return 'collaboration'
     return 'writing'

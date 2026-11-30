@@ -1,6 +1,6 @@
 ---
 name: lean-formal-proof
-description: 使用 Lean 4、Lake 和项目已有的 Mathlib 形式化数学定理、补写或修复证明，并对论文的 Lean 附件核对声明、传递公理和构建结果。适用于 Lean 证明、tactic 错误、模块构建和内核重放。
+description: 使用 Lean 4、Lake 和项目已有的 Mathlib 形式化数学定理、补写或修复证明。适用于定理形式化、tactic 错误、模块构建和内核重放。
 ---
 
 # Lean 4 形式化证明
@@ -23,6 +23,8 @@ lake build +MyProject.Topic:olean
 第一条适用于所需导入已经建好的逐文件诊断。第二条构建指定模块及其所需依赖。再按修改的覆盖范围运行项目相关目标。模块路径受 Lake 配置、库根和 `srcDir` 约束。遇到依赖缓存和编译问题，按 [构建与重放](references/replay.md) 定位。
 
 ## 验收证明
+
+需要将一组已构建的定理与独立转写的陈述核对，或以允许的公理集合验收时，使用 [Lean 定理审计](../lean-theorem-audit/SKILL.md)。
 
 - 对交付的每个主声明运行 `#print axioms Namespace.theoremName`，记录实际输出。`sorryAx` 表明存在直接或传递的证明缺口。自定义公理和原生求值产生的证明假设都须明确列出，判断是否满足任务的可信范围。
 - 核对编译通过的声明与原数学目标是否一致。需要额外的内核重放时，在匹配工具链下对已经构建的模块运行实际可用的检查器。分别报告构建、传递公理、重放与论文对应的结果。正式附件的执行和报告细节见 [构建与重放](references/replay.md)。
