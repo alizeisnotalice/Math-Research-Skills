@@ -14,3 +14,10 @@ The corresponding square-exponential claim fails. Take \(S_n\sim\mathrm{Bin}(n,2
 to \(\mathbb E e^{W_n^2}\). Its logarithm tends to infinity. For \(n=16\) this one contribution already exceeds \(2^{64}\), since \(e>2\).
 
 Auld and Neammanee, *Journal of Inequalities and Applications* 2024:10, physical pp. 7–8, Lemmas 3.3–3.4, use a uniform square-exponential bound in their subsequent local-normal argument. The binomial family refutes that auxiliary bound. To use the target local-limit statement, cite an independently established result or provide substitute estimates for every dependent step. The linear-exponential estimate above applies where only a fixed linear exponential is required. [Published source](https://doi.org/10.1186/s13660-024-03087-4)
+
+`scripts/certify_square_exponential_counterexample.py` makes the endpoint calculation a portable certificate. It accepts an even `n` and a proposed positive uniform bound. For `n=16`, the event \(S=16\) gives the strict lower bound \(2^{64}\) using \(e>2\), so a claimed bound at most \(2^{64}\) is rejected.
+
+~~~sh
+python3 -B scripts/certify_square_exponential_counterexample.py examples/square-exponential-binomial-n16.json
+python3 -B scripts/certify_square_exponential_counterexample.py examples/square-exponential-binomial-odd-rejected.json
+~~~

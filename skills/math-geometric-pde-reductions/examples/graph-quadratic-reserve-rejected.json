@@ -1,0 +1,9 @@
+{
+  "dimension": 4,
+  "l": "3/5",
+  "k": "4/5",
+  "p": "2",
+  "K": "1",
+  "principal_curvatures": ["1", "0", "-1"],
+  "claimed_difference_lower_bound": "100"
+}

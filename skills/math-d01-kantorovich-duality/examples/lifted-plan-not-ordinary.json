@@ -1,0 +1,9 @@
+{
+  "source_weights": ["1"],
+  "target_weights": ["1/2", "1/2"],
+  "lifted_atoms": [
+    {"source": 0, "mass": "1/2", "law": ["1", "0"]},
+    {"source": 0, "mass": "1/2", "law": ["0", "1"]}
+  ],
+  "claim_ordinary_reconstruction": true
+}

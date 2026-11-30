@@ -38,3 +38,4 @@ H–I 操作步骤与来源定理的逐项证据、证明状态及未覆盖接�
 ## 文献复核采用的构件
 
 - [Canonical p-variation stability for compensator integrals](references/kennerberg-compensator-pvariation.md)
+- [Finite predictable-atom compensator ledger](references/finite-predictable-atom-compensator-ledger-wave21.md)

@@ -38,6 +38,9 @@
 - 本机原文定位。\['local arXiv PDF pp.3-5, Theorem 1 and Corollaries 2-6', 'published Mathematical Inequalities & Applications 13(4) (2010), 761-773, Theorems 1-2'\]
 - 核对范围。Under explicit integer parameter inequalities, Theorem 1 gives an exact double-integral remainder representation for a transformed linear combination of harmonic/logarithmic approximants to gamma; Theorem 2 gives an explicit geometric error bound. These are convergence-acceleration results, not an irrationality proof.
 - 依赖与状态。hypergeometric/binomial transformation / adjoint differential operators and Fubini / positive integral kernel and maximization lemma for the bounds published-scoped-numeric-only
+- 复核记录。2026-11-30T19:20:00+08:00。adopted-local。component。
+- 本次依据。Published Corollary 3 was reread in the local arXiv copy on physical pp.3--4 and matched to the journal record. It gives the displayed finite transformed \(S_{k+4n}\) form and \(4n(2^4/3^{12})^n\) error. The installed tool retains every logarithm and combines a rational atanh enclosure with that explicit bound.。定位。physical pp.3--4, Theorem 2, Corollaries 2--3; journal pp.763--764。全卷 11 页。后续条件。The tool is a finite logarithmic-linear-form enclosure. An irrationality use needs a common denominator, nonzero scaled form, and a shrinking estimate after that scaling.
+- 已采用构件。物理页 3, 4。Exact transformed harmonic/logarithmic form and explicit geometric remainder, with rational logarithm interval arithmetic. [方法说明](transformed-harmonic-gamma-interval.md)。
 
 ### 11 · Collection of formulae for the Euler constant γ
 

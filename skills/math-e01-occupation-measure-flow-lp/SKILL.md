@@ -18,6 +18,8 @@ description: 建立占用测度、有限时域概率流和流守恒 LP，核对�
 
 若只需把固定边上的部分有符号流延拓到有限图其余边，或在森林上精确解散度方程，使用[部分流延拓与树叶消元](references/tree-flow-extension.md)。
 
+当一维多项式状态约束把连通域上的经典曲线限制为有限个常数值，且另有积分等式或不等式时，使用[有限积分约束缺口见证](references/finite-integral-constraint-gap.md)。它检验源文的有限混合例，给出松弛可行的目标上界和经典有限目录的最小值。
+
 ## 文献复核采用的构件
 
 - [Scalar-codomain no-gap guard for occupation relaxations](references/scalar-codomain-no-gap-occupation.md)

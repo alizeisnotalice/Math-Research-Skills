@@ -56,6 +56,10 @@ description: 核验 Kantorovich 输运对偶及势函数，检查代价、可积
 
 给定层标签或有限时间网格上的路径时，使用[有限信息约束输运](references/finite-information-transport.md)生成层匹配、单向因果或双向因果等式，并核对精确原始与对偶见证。
 
+## 有限提升计划与普通耦合的区分
+
+给定有限的 \(X\times\mathcal P(Y)\) 提升计划时，使用[提升图条件审计](references/finite-lifted-plan-graph-audit.md)核对首边缘、强度和是否确为某个普通耦合的 \(J(\pi)\)。强度正确本身不足以重建普通耦合的条件分布图像。
+
 ## 文献复核采用的构件
 
 - [Finite overflow order implies convex-divergence order](references/finite-overflow-convex-order.md)

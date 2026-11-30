@@ -1,0 +1,9 @@
+{
+  "A": [[1, -1]],
+  "b": [0],
+  "lower": [0, 0],
+  "upper": [1, 1],
+  "objective": [0, 1],
+  "variable": 1,
+  "bound": "lower"
+}

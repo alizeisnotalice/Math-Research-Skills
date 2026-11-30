@@ -45,6 +45,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 给定多项式单项式、点及截断阶的秩 | 用 [Hasse 喷射矩阵](../math-l17-filtered-linear-algebra-certificates/references/finite-hasse-jet-matrices-wave20.md)在有理数或素域上精确核对。 |
 | 给定有限转移的正谱、迹尾或对易反射 | 用 [正转移算子有限证书](../probability-markov-spectral-mixing/references/openai-positive-transfer-spectral.md)核对迹尾量、平方亏损和奇偶探测量。 |
 | 给定有限三角复形链接的有理角度或有限测度共同参数 | 用 [角链接证书](../math-m06-covering-space-obstructions/references/triangle-link-metric-certificates.md)核对闭路与转角，用 [有限测度转移](../probability-measure-convergence/references/finite-sampling-and-common-parameter-transfer.md)核对 GHP 和中心覆盖预算。 |
+| 指数对轨道上有正分母的分式目标 | 用 [指数对轨道搜索](../math-exponent-pair-search/SKILL.md) 核验可行点、射影多边形裁切与分支下界。 |
 | 数值线性代数、ODE、优化、MAT 数据 | 按工具箱、已有代码和精度在当前 MATLAB MCP、MATLAB CLI 或 Python 数值栈之间选择。MATLAB 执行细节见 [MATLAB 工具说明](../math-research/references/tools.md#matlab)。 |
 | MATLAB 绘图和 FIG | `matlab-plotting`。保存可复现源码及实际导出文件。 |
 | 已成为瓶颈的批量数组、矩阵或 FFT | 使用 `local-hybrid-math` 实测 CPU 和可用 GPU 的端到端性能，在满足精度与内存预算的后端中选择。 |

@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 291 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 292 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -164,6 +164,7 @@
 | [math-euler-constant-irrationality](../skills/math-euler-constant-irrationality/SKILL.md) | 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计 γ 的 Padé、多重正交、超几何、递推、整数线性形式、分母消去与 Sondow 型判据，也用于核对 E/G 函数、算术 Gevrey 与 Stokes 常数方法能否转移到 γ。 |
 | [math-euler-maclaurin-quadrature-certificates](../skills/math-euler-maclaurin-quadrature-certificates/SKILL.md) | 为满足端点消失条件的多项式 Euler--Maclaurin 求积构造精确余项与可复核误差包围；不用于未经认证的一般浮点积分。 |
 | [math-euler-series-continued-fraction](../skills/math-euler-series-continued-fraction/SKILL.md) | Convert a finite nondegenerate rational series segment to Euler generalized continued-fraction data exactly. Use for finite algebraic identity checks, not for convergence or irrationality claims. |
+| [math-exponent-pair-search](../skills/math-exponent-pair-search/SKILL.md) | 在给定有理种子的 A/BA 指数对轨道上，按严格或非严格仿射约束最小化有理线性分式的最大值。用于搜索可行指数对、认证全轨道下界和重放分支定界证书。 |
 | [math-exponential-algebraic-methods](../skills/math-exponential-algebraic-methods/SKILL.md) | 根据指数方程的模型选择复环面或阿贝尔簇上的存在定理，或明确承担 Schanuel、EAC 等前提后的指数多项式与幂映射结论。 |
 | [math-exponential-logarithm-algebraic-independence](../skills/math-exponential-logarithm-algebraic-independence/SKILL.md) | 核对 Mahler 1931/32 指数与对数代数独立性及多项式非消失下界的精确适用条件。 |
 | [math-exponential-order-reduction](../skills/math-exponential-order-reduction/SKILL.md) | Compute and verify the finite extended-order reduction used for pairwise-coprime equations a^x+b^y=c^z before any logarithmic or gap-principle argument. |

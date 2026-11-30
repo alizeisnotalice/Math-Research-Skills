@@ -55,6 +55,7 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 - [Retarded-characteristic Jacobian](references/openai-retarded-characteristic-jacobian.md)。给定光锥点和两条亚光速速度，核对源速度因子、移动接收者导数和固定源时空间 Jacobian。
 
 - [OpenAI geometry wave 2: scoped analytic transfers](references/openai-geometry-wave-2.md)
+- [图度量的二次储备账本](references/openai-graph-quadratic-reserve-wave21.md)。在调用者给出图水平的精确局部数据时，复核 Proposition 3.2 中的平方完成和 \(100n+203\) 储备常数。
 
 ## 文献复核采用的构件
 

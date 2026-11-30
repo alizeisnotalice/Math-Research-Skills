@@ -29,7 +29,7 @@
       "key": "analytic-number-theory-special-functions",
       "label": "解析数论、L 函数、模形式与特殊函数",
       "route": "ζ/L 函数、模形式、MZV、特殊函数及其有限恒等式。",
-      "count": 15
+      "count": 16
     },
     {
       "key": "differential-difference-dynamics",
@@ -72,7 +72,7 @@
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 123,
+    "research-specialists": 124,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
@@ -656,6 +656,15 @@
       "path": "skills/math-euler-series-continued-fraction/SKILL.md",
       "specialty": "euler-gamma-pade",
       "specialty_label": "欧拉常数、Padé 与整数线性形式"
+    },
+    {
+      "name": "math-exponent-pair-search",
+      "title": "指数对轨道搜索",
+      "description": "在给定有理种子的 A/BA 指数对轨道上，按严格或非严格仿射约束最小化有理线性分式的最大值。用于搜索可行指数对、认证全轨道下界和重放分支定界证书。",
+      "category": "research-specialists",
+      "path": "skills/math-exponent-pair-search/SKILL.md",
+      "specialty": "analytic-number-theory-special-functions",
+      "specialty_label": "解析数论、L 函数、模形式与特殊函数"
     },
     {
       "name": "math-exponential-algebraic-methods",

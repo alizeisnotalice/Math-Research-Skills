@@ -7,7 +7,7 @@ description: 核验链复形权截断、Mayer–Vietoris 条件、图状神经�
 
 先固定已给数据和目标结论，再读取相应证明及算例。
 
-- [约化 cobar 的权与稀疏屏障](references/normalized-cobar-screen.md)。先核对归一化、内部权支撑和相邻次数的加性比较。
+- [约化 cobar 的权与稀疏屏障](references/normalized-cobar-screen.md)。对给定权数据运行 `scripts/check_normalized_cobar_budget.py`，核对归一化、内部权支撑和相邻次数的加性比较。
 - [Mayer–Vietoris 与同调类存活](references/mayer-vietoris-survival.md)。给定有限覆盖，分别核对包含映射在约化同调上的零条件。
 - [图状神经上的一维上链延拓](references/graph-nerve-extension.md)。给定相对覆盖及图状神经，检查子图包含、重数和零延拓。
 - [特征二的 primitive 平方根](references/polynomial-hopf-square-roots.md)。核对多项式 Hopf 展示和 primitive 的可分解性，再使用平方根转移。

@@ -25,6 +25,10 @@ description: 组织数学规划软件的建模与结果核验，检查求解器�
 
 给定整数核方向与可分离凸目标，用 [Graver 增广证书](references/graver-augmentation.md) 验证可行步长和最优整数线搜索。全局结论需要完整方向基或独立穷举。
 
+## 有界整数规划的边界可达性
+
+对小型有界整数盒，用[边界可达性证书](references/bounded-mip-reachability.md)精确计算每个负系数或正系数行的辅助最大值，验证向下或向上替换是否保持可行。目标系数方向满足时，再核对边界固定保留最优值。
+
 ## 配置 LP 的物品口径
 
 遇到装箱或切割的配置 LP，先按[类型配置与实物配置](references/bin-packing-configuration-lp.md)核对列是否可使用输入中不存在的额外份数。

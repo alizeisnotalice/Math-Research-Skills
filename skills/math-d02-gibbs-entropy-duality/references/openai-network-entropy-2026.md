@@ -12,11 +12,13 @@ states* (OpenAI, 24 Sep 2026), SHA-256
 physical p. 8, uses the displayed finite relative-entropy/fidelity bridge.
 [Pinned PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Polynomial-PEPS-approximation-of-gapped-square-grid-ground-states-September-24-2026/paper.pdf).
 
-Scoped reference. *Bose–Einstein condensation at positive temperature in the
-dilute hard-sphere gas* (OpenAI, 5 Oct 2026), SHA-256
+*Bose–Einstein condensation at positive temperature in the dilute hard-sphere
+gas* (OpenAI, 5 Oct 2026), SHA-256
 `262afaeb37eec4bcdfe82b0db97ed6e3042944565abf8eacffffa892cf8dcefb`,
-physical pp. 8–12, states finite cube energy, entropy/kinetic, and normalized
-insertion interfaces. [Pinned PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026/positive-temperature-hard-spheres.pdf).
+physical p. 8, Lemma 3.1 and equations (3.1)–(3.2), supplies the finite
+cube-energy occupancy ledger in [hard-core cube energy](hardcore-cube-occupancy-energy.md).
+The remaining entropy/kinetic and normalized-insertion interfaces on pp. 9–12
+remain source-scoped. [Pinned PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Bose-Einstein-condensation-at-positive-temperature-in-the-dilute-hard-sphere-gas-October-5-2026/positive-temperature-hard-spheres.pdf).
 
 These are finite stated components only: not an area law, PEPS approximation,
 or condensation theorem.

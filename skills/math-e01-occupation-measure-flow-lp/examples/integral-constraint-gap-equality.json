@@ -1,0 +1,12 @@
+{
+  "connected_domain": true,
+  "constraint_polynomial": ["0", "2", "-3", "1"],
+  "objective_polynomial": ["0", "1"],
+  "integral_constraint_polynomial": ["0", "7/4", "-3/4"],
+  "relation": "equal",
+  "target": "1/2",
+  "constant_values": ["0", "1", "2"],
+  "weights": ["1/2", "1/2", "0"],
+  "claimed_classical_minimum": "2",
+  "claimed_relaxed_feasible_objective": "1/2"
+}

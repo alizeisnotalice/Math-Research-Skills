@@ -1,0 +1,23 @@
+{
+  "p": 3,
+  "shared_filtration_certified": true,
+  "local_finite_variation_certified": true,
+  "lg0_certified": true,
+  "lu_certified": true,
+  "jc_certified": true,
+  "atoms": [
+    {
+      "time": "1",
+      "nu": [],
+      "nu_n": [{"mark": "4", "mass": "1/64"}],
+      "f": {"4": "16"},
+      "f_n": {"4": "16"},
+      "local_radius": "4",
+      "claimed_linear_bound": "8",
+      "claimed_uniform_difference": "0",
+      "tail_threshold": "1",
+      "tail_constant": "1"
+    }
+  ],
+  "claimed_total_p_variation": "1/64"
+}

@@ -1,0 +1,10 @@
+{
+  "cochain_degree": 6,
+  "total_weight": 44,
+  "factor_min_weight": 1,
+  "comparison": {
+    "u_m": 40,
+    "u_m_plus_one": 50,
+    "retained_coproducts_additive": true
+  }
+}

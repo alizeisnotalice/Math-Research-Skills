@@ -1,0 +1,10 @@
+{
+  "cube_side_length": "2",
+  "exclusion_radius": "1",
+  "label_count": 2,
+  "occupancy_law": [
+    {"weight": "1/2", "occupancies": [2, 0]},
+    {"weight": "1/2", "occupancies": [1, 1]}
+  ],
+  "claimed_sqrt3_coefficient": "1/1536"
+}

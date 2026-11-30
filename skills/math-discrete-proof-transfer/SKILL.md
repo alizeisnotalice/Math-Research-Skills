@@ -35,6 +35,10 @@ For finite data in the progression-compatible intersective normalization, use `s
 - [Labelled-copy overlap certificate (Wave 4 geometry-a-1)](references/openai-wave4-geometry-a1-labelled-copies.md)
 - [Scoped reference. Mu-constant surface-family topological right triviality](references/wave4-algebra-2-mu-constant-surfaces.md)
 - [Hypercube patch-law and Hall-obstruction boundary](references/wave4-combinatorics2-hypercube-patch-hall.md)
+- For a supplied finite palette whose rows each retain two distinct endpoints,
+  use `scripts/check_two_endpoint_hall.py` to enumerate Hall subsets and
+  construct distinct representatives. Its source-specific boundary is in
+  [the two-endpoint Hall certificate](references/two-endpoint-hall-certificate.md).
 - [Self-dual infinite-matroid reduction](references/wave4-combinatorics2-infinite-matroid-duality.md)
 - [Directed-diagram and choice reduction references](references/wave4-probability-b-aec-choice.md)
 

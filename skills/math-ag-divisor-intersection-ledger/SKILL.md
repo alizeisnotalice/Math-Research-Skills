@@ -96,3 +96,32 @@ flatness、normalized length、Koszul 高同调消失、generic separability、L
 
 - [有限环面权与角色移位](references/wave19-torus-character-descent.md)
 - [循环赋值切片与 Gauss 长度卷积](references/openai-finite-valuation-slices-wave19.md)
+
+## 轨道权和环面不变乘积
+
+给定源分量上的纤维角色、一个余字符和非零 eigensection 的角色时，运行
+`scripts/check_orbit_character_products.py`。它精确核对轨道阶
+\(\mu-w\)，并在给定有理凸组合满足
+\(\sum_i c_i\alpha_i/r_i=0\) 时清分母，返回角色为零的乘积指数。
+
+```bash
+python3 scripts/check_orbit_character_products.py examples/orbit-character-product-positive.json
+python3 scripts/check_orbit_character_products.py examples/orbit-character-product-rejected.json
+```
+
+此接口需要调用者提供动作、线性化、源分量和各节非零的证明。它不构造
+eigensection 或验证半正性与权多面体。参见[轨道权和不变乘积](references/orbit-character-product-wave21.md)。
+
+## Toroidal 体积度量的校正系数
+
+在已给出的 toroidal 等维模型上，使用
+`scripts/check_toroidal_volume_correction.py` 复算每个基底素除子上的
+\(\max\{0,\min_E((1+a_E)/e_E-1)\}\)。它还要求正系数的供给拉回支持逐项
+标记为源模型上的 exceptional。
+
+```bash
+python3 scripts/check_toroidal_volume_correction.py examples/toroidal-volume-correction-positive.json
+python3 scripts/check_toroidal_volume_correction.py examples/toroidal-volume-correction-rejected.json
+```
+
+这个检查只处理现成的有限系数表。模型构造、Jacobian 阶、direct-image 秩和度量结论仍由调用者的几何数据承担。参见[校正系数](references/toroidal-volume-correction-wave21.md)。

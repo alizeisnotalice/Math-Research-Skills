@@ -38,6 +38,67 @@ Scoped reference. *Uniform Stability of the Spherical Laughlin Gap* (OpenAI,
 physical pp. 47–52, provides its finite wedge-spin high/low block and local
 particle-loss descent contract. [Pinned PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026/uniform-stability-spherical-laughlin-gap.pdf).
 
+## Spin-one coupled purity update
+
+The Haldane source, physical pp. 9--12, Lemmas 4.1--4.2, supplies an exact
+finite scalar interface.  Given bounds `1-S(n,b)<=p` and
+`1-T(2n,b)<=q`, define
+
+\[
+ f(u)=\frac{u^2}{2(1-u)^2}.
+\]
+
+The next defects `p_plus,q_plus` are certified when
+
+\[
+ p_+\ge f\bigl(1-(1-p)^2(1-q)\bigr),\qquad
+ q_+\ge f\bigl(1-(1-q)^2(1-p_+)\bigr).
+\]
+
+Use the exact-rational checker with a supplied update certificate.
+
+```sh
+python3 -B scripts/check_purity_coupled_update.py \
+  examples/haldane-purity-coupled-update-positive.json
+python3 -B scripts/check_purity_coupled_update.py \
+  examples/haldane-purity-coupled-update-rejected.json
+```
+
+The positive example has `p=q=1/100` and accepts `p_plus=q_plus=1/500`.
+The rejection fixture supplies a first next defect below the required rational
+threshold.  This certificate expects the two partition-function purity bounds
+as inputs. It does not establish the partition identities, the initial
+purities, the interpolation step, or a spectral gap.
+
+## One-mode fermionic loss channel
+
+The Laughlin source, physical p. 47, equations (7.6)--(7.7), uses at each
+mode a trace-preserving loss channel with
+
+\[
+ K_0=I-n+t n,\qquad K_1=\sqrt{1-t^2}\,c.
+\]
+
+For a supplied rational pair `(t,s)` satisfying `t^2+s^2=1`, the checker uses
+the two-dimensional CAR representation and verifies
+
+\[
+ \mathcal E^*(I)=I,\quad \mathcal E^*(c)=tc,\quad
+ \mathcal E^*(c^*)=tc^*,\quad \mathcal E^*(n)=t^2n.
+\]
+
+```sh
+python3 -B scripts/check_fermionic_loss_channel.py \
+  examples/fermionic-loss-channel-positive.json
+python3 -B scripts/check_fermionic_loss_channel.py \
+  examples/fermionic-loss-channel-rejected.json
+```
+
+The finite CAR calculation is the local algebraic component of the loss
+channel. A many-mode normal-ordering calculation, pair-energy descent,
+rotation averaging, and the source's uniform-gap result require their stated
+additional data.
+
 Scoped reference. *Positive eigenvalues of the relative SU(2) BFSS
 Hamiltonian* (OpenAI, 5 Oct 2026), SHA-256
 `3501f8a562e65fc545fbc82070b0d5260ee0df6893cf232db3777015be1f7164`,

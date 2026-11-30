@@ -1,0 +1,9 @@
+{
+  "cochain_degree": 2,
+  "total_weight": 2,
+  "factor_min_weight": 1,
+  "sparsity": {
+    "internal_degree_modulus": 3,
+    "differential_length": 2
+  }
+}

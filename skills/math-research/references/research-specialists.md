@@ -75,6 +75,7 @@
 - [math-dirichlet-l-derivative-sine-reduction](../../math-dirichlet-l-derivative-sine-reduction/SKILL.md) · 对给定偶周期有理数据，精确生成 Dirichlet 型级数在零点导数的形式对数权重。核对周期、对称性、零索引和分母。
 - [math-mzv-newton-harmonic-relations](../../math-mzv-newton-harmonic-relations/SKILL.md) · Check finite Newton/binomial duality for positive multiple-harmonic indices exactly. Use to prepare finite inputs for Kawashima-type MZV relations, not to prove MZV independence or Euler-constant claims.
 - [math-zeta-arithmetic-estimates](../../math-zeta-arithmetic-estimates/SKILL.md) · 根据指定的 ζ 函数采样、平滑核和参数区间接入等差级数矩比较与光滑数零点修正。适用于检查扭权、测量模型和误差来源。
+- [math-exponent-pair-search](../../math-exponent-pair-search/SKILL.md) · 在给定有理种子的 A/BA 指数对轨道上，按严格或非严格仿射约束最小化有理线性分式的最大值。用于搜索可行指数对、认证全轨道下界和重放分支定界证书。
 
 <a id="differential-difference-dynamics"></a>
 

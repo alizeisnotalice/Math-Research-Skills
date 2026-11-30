@@ -35,3 +35,39 @@ Take `s=5`, `w=7`, `u_m=8`, and suppose each reduced bar has weight at least one
 The comparison screen passes once the common scalar/retained-coordinate and additive-coproduct hypotheses have been separately proved.  If the internal support is in `3Z`, the length screen rejects `r=2` and permits only lengths congruent to `1 mod 3`, e.g. `4,7,10`.
 
 At `s=5,w=12,u_m=8`, the inequality is instead `12-8=4`, not `<4`; a positive coefficient together with four minimum-weight bars is no longer excluded.  The three-degree conclusion must then be withheld, even if some individual finite cochains happen to agree.
+
+## Executable finite certificate
+
+`scripts/check_normalized_cobar_budget.py` takes exact integer values for the
+cochain degree, its total weight, and the smallest positive reduced-factor
+weight. It returns the normalized-positivity test. An optional sparse
+internal-degree modulus checks the finite condition `r-1` divisible by that
+modulus for a specified positive differential length. When a comparison is
+supplied, it also checks
+
+\\[
+w<u_{m+1},\\qquad w-u_m<s-1,
+\\]
+
+then reports the three degrees `s-1,s,s+1` for which positive coefficients
+and bar coordinates of index at least `m+1` are excluded. The caller supplies
+the statement that the retained coproducts are additive. A true value records
+the exact condition under which the three finite cochain groups identify. The
+script does not establish a cobar presentation, compute a spectral sequence,
+or produce a spectrum.
+
+\`\`\`sh
+python3 -B scripts/check_normalized_cobar_budget.py \\
+  examples/normalized-cobar-comparison-positive.json
+python3 -B scripts/check_normalized_cobar_budget.py \\
+  examples/normalized-cobar-comparison-rejected.json
+python3 -B scripts/check_normalized_cobar_budget.py \\
+  examples/normalized-cobar-positivity-empty.json
+python3 -B scripts/check_normalized_cobar_budget.py \\
+  examples/normalized-cobar-sparsity-positive.json
+\`\`\`
+
+The first certificate checks degrees 5, 6, 7. The second fails at the strict
+coefficient-budget inequality. The last one has weight 4 in degree 5, hence
+the normalized positive-weight screen forces that component to vanish. The
+sparse example accepts length 4 for modulus 3.

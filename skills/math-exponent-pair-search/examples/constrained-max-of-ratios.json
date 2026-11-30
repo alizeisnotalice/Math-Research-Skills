@@ -1,0 +1,12 @@
+{
+  "constraints": [
+    {"form": [0, 1, "-2/3"], "strict": true},
+    {"form": [1, 0, 0], "strict": true}
+  ],
+  "objective": [
+    {"numerator": [1, 0, 0], "denominator": [0, 0, 1]},
+    {"numerator": [0, 1, "-1/2"], "denominator": [1, 0, 1]}
+  ],
+  "tolerance": "1/100000",
+  "node_budget": 1000
+}

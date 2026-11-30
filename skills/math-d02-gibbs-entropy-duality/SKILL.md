@@ -43,6 +43,10 @@ description: 推导 Gibbs 变分与熵对偶，检查参考测度、归一化、
 
 给定倾斜概率和节点导数时，用[有限 log-power-mean Hessian](references/log-power-hessian.md)核对递推梯度和条件协方差。
 
+## 硬核占据的立方体能量下界
+
+给定同边长立方体中的固定标签占据律及已认证的硬核形式域时，用[硬核立方体占据账本](references/hardcore-cube-occupancy-energy.md)精确汇总碰撞对数，生成 Lemma 3.1 所要求的带 \(\sqrt3\) 系数下界。该工具只核验右端的有限占据账本，形式域、零延拓和每个立方体的切片能量条件由调用方提供。
+
 ## OpenAI 原稿中的方法
 
 - [Finite conditional-entropy and fidelity components](references/openai-network-entropy-2026.md)

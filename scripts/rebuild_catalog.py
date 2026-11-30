@@ -121,6 +121,7 @@ SPECIALTY_FIELDS = {
         'math-dirichlet-l-derivative-sine-reduction',
         'math-mzv-newton-harmonic-relations',
         'math-zeta-arithmetic-estimates',
+        'math-exponent-pair-search',
     )},
     'differential-difference-dynamics': {
         'label': '微分差分方程、递推与动力系统',

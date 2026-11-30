@@ -14,6 +14,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 - **有限 \([n/m]\) 指数 Padé 与 Hurwitz 余项：** 用 [Prévost–Hurwitz](../math-prevost-hurwitz-pade-remainder/SKILL.md) 核对接触阶及有符号余项，保留 \(H_s\)、对数和 Hurwitz 值。
 - **多重 Laguerre、Hankel、Meijer G 或行列式候选：** 分别用 [多重 Laguerre 逼近](../math-gamma-multiple-laguerre-approximants/SKILL.md)、[Hankel 正矩工具](../math-hankel-pade-certificates/SKILL.md)、[Meijer G 保守矩阵场](../math-gamma-meijer-cmf/SKILL.md) 或 [OpenAI 算术行列式构造](../math-openai-arithmetic-determinants/SKILL.md)。先分开记录原始系数、共同约分、余项和高度。
 - **给定指标的严格有限证据：** 用 [Brent–McMillan 有理区间](references/brent-mcmillan-enclosure.md)、[Poisson 调和区间](references/poisson-harmonic-enclosures.md)、[Elsner 变换](references/elsner-transform.md)、[混合形式和高度](references/mixed-log-height-audit.md)、[有限有理级数](references/finite-rational-series.md) 或下列 Gregory 系数区间。
+- **加速的调和数与对数线性形式：** 用 [变换调和区间](references/transformed-harmonic-gamma-interval.md) 保留有限 \(S_j=H_j-\log(j+1)\) 线性形式，并合并出版版的几何余项与有理对数区间。
 - **任意整数基数的正项有理截断：** 用 [base-​B Addison 严格区间](references/base-b-addison-gamma-enclosure.md)。它在 $n<B^K$ 时给出精确有理端点和显式正尾界；二进制 Vacca 工具仍是独立且保留的路线。
 - **有限 Euler 级数转广义连分数：** 用 [Euler 级数连分数](../math-euler-series-continued-fraction/SKILL.md)；它只认证选择的有限恒等式。
 - **给定二阶递推和相邻解商：** 用 [Casoratian 精确检查](../math-order-two-casoratian-audit/SKILL.md) 核对 Wronskian 型数量的传播与商增量，再独立确认目标极限。
@@ -56,6 +57,18 @@ python3 -B scripts/base_b_addison_gamma_interval.py --base 3 --blocks 4
 
 可用 [base-3 输入](examples/base-b-addison-b3-k4.json) 复跑。输出上下端点、
 尾界皆为精确有理数；它只认证有限区间，不给出 $\gamma$ 的无理性。
+
+### 变换调和线性形式的严格区间
+
+出版版 Corollary 3 的有限变换把 \(H_j\) 与 \(\log(j+1)\) 保持为同一
+线性形式，误差按显式几何界处理。对数用正有理 atanh 级数包围。
+
+```sh
+python3 -B scripts/transformed_harmonic_gamma_interval.py --n 1 --log-terms 64 --candidate 1/2
+```
+
+该程序输出有限线性形式的严格端点和缩放残数区间。它不建立公共分母、
+非零性或无理性。
 
 按需要读取：[阶乘分数部分判据](references/hancl-kristensen-factorial-fractional-criterion.md)、[有理调和残数](references/rational-harmonic-residue-algorithm-ext0062.md)、[全 \(n\) 多重校正区间](references/c07-multiple-correction-certified-gamma-bound.md)、[微解/有理逆 Laplace](references/microsolution-rational-laplace-admission.md)、[广义常数线性形式](references/supp-c07-05-linear-forms.md)、[Mahler 专化](references/supp-c07-05-mahler.md)、[调和-\(\zeta\)/log-sine 接口](references/supp-c07-09.md)与[非 holonomic 拒绝边界](references/supp-c07-10-nonholonomic-sequences.md)。
 

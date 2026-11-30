@@ -22,3 +22,5 @@ For a pointwise tail objective, check survival at the target threshold. A fixed-
 For an online selection policy and offline benchmark, use [prophet inequalities](../probability-prophet-online-selection/SKILL.md). For source-specific hypotheses, historical decisions, and the excluded Auld–Neammanee square-exponential estimate, consult the [Bernoulli source notes](references/bernoulli-source-notes.md).
 
 For standardized independent sums with variance at least one, use the [linear-exponential moment bound and exact counterexample](references/standardized-bernoulli-exponential-moments.md) before transferring a local-limit argument.
+
+For a stated uniform square-exponential moment bound, run the same card's endpoint certificate on the supplied even binomial member. It returns a strict exact lower bound using only \(e>2\), and its scope is limited to the proposed auxiliary bound.

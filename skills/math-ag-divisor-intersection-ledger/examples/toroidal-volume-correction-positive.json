@@ -1,0 +1,25 @@
+{
+  "attestations": {
+    "normal_integral_equidimensional_toroidal_model": true,
+    "jacobian_orders_exact": true,
+    "pullback_multiplicities_exact": true,
+    "exceptionalness_over_source_exact": true
+  },
+  "base_primes": [
+    {
+      "id": "Q1",
+      "divisors": [
+        {"pullback_multiplicity": 2, "jacobian_order": 3, "exceptional_over_source": true},
+        {"pullback_multiplicity": 3, "jacobian_order": 5, "exceptional_over_source": true}
+      ],
+      "reported_correction": "1"
+    },
+    {
+      "id": "Q2",
+      "divisors": [
+        {"pullback_multiplicity": 2, "jacobian_order": 0, "exceptional_over_source": false}
+      ],
+      "reported_correction": "0"
+    }
+  ]
+}

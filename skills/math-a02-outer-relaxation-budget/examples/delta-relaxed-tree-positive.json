@@ -1,0 +1,18 @@
+{
+  "lower": ["0", "0"],
+  "upper": ["1", "1"],
+  "delta": "1/3",
+  "root": "root",
+  "nodes": [
+    {"id": "root", "point": ["1", "1"]},
+    {"id": "left", "point": ["1/2", "1"]},
+    {"id": "down", "point": ["1", "1/2"]},
+    {"id": "deep", "point": ["1/2", "1/6"]}
+  ],
+  "edges": [
+    {"parent": "root", "child": "left", "projection": ["1/2", "1"]},
+    {"parent": "root", "child": "down", "projection": ["1", "1/2"]},
+    {"parent": "left", "child": "deep", "projection": ["1/2", "1/6"]}
+  ],
+  "claimed_iteration_nodes": ["root", "left", "down", "deep"]
+}

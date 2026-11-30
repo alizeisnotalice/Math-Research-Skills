@@ -9,7 +9,7 @@ description: 分析 van der Corput、半密度与振荡抵消的几何余项，�
 
 > 便携文献定位见 [本 Skill 证据索引](references/handoff-evidence-index.csv)。若需读取包外 PDF，以数据包根目录为 `EVIDENCE_ROOT`，按索引中的相对路径定位。
 
-> **本项边界：** 账本 N03-JAC-01 与 N03-VDC-02 只支持列明的行列式恒等式和简单振荡例。Wu–Xi 的部分逐页记录只覆盖所列补充证明/公式，不解决其范围矛盾；Guo 的适用域、printed 主项、Thm 2.2 归一化及 Thm 2.1 引用链仍 pending。指数对优化/Lelechenko 程序主张也尚未全文和代码核验。
+> **本项边界：** 账本 N03-JAC-01 与 N03-VDC-02 只支持列明的行列式恒等式和简单振荡例。Wu–Xi 的部分逐页记录只覆盖所列补充证明/公式，不解决其范围矛盾；Guo 的适用域、printed 主项、Thm 2.2 归一化及 Thm 2.1 引用链仍 pending。Lelechenko 的原 PARI/GP 数值输出在此保留为旧文献记录。给定种子的轨道范围有独立的精确搜索与证书。
 
 ## 输入与产出
 
@@ -23,7 +23,7 @@ description: 分析 van der Corput、半密度与振荡抵消的几何余项，�
 2. 在驻点或退化Hessian区域分片，将非退化区估计、局部体积/切向消振与端点项分别列出，再按参数平衡；不能在零导数点套全局下界。
 3. 每次换元写真实Jacobian与支撑。Guo Th2.6限d≥2，DγᵀADγ=2A给因子2^(d/2)；完整printed主项与由其定义的低阶R一并隔离。Th2.2的√(2π)及c_k归一化也禁止按printed精确主项调用；正确Th2.1及其明示p域独立保留。
 4. 算术指数和使用Wu–Xi的squarefree/squarefull、模数、指数三元组与parent范围条件；addendum补证明不等于勘误，B1区间标签矛盾仍隔离，欧氏积分与算术和不混用。
-5. 指数对搜索分别记录P与convP、分式分母正性、严格LC、可行incumbent与全部active-node下界；Lelechenko源Step1无可行性过滤的程序隔离。
+5. 给定种子和严格线性约束时，使用 [指数对轨道搜索](../math-exponent-pair-search/SKILL.md) 复核正分母、可行点与保留分支下界。凸包上的优化须另给覆盖。
 6. 半密度/Kaufman/GP-BRANCH私有名需原始定义、变量映射及连接证明。缺任一项时仅记gap，不将消振机制改称该私有接口公开定理。
 
 ## 证据与失败处理
@@ -44,6 +44,7 @@ Guo Th2.6完整printed渐近及低阶R、Th2.2精确主项和Lelechenko约束搜
 - [Finite-cell level comparison](references/openai-finite-cell-level-wave4-spectral-1.md)
 
 - [Cubic Gauss sharp cutoff](references/cubic-gauss-sharp-cutoff.md)
+- [Finite sharp-cutoff endpoint envelope](references/cubic-gauss-sharp-cutoff-envelope-wave21.md)
 - [Coulomb dilation/contact comparison](references/openai-coulomb-dilation-contact-2026.md)
 
 - [Littlewood off-band correction](references/littlewood-offband-correction.md)

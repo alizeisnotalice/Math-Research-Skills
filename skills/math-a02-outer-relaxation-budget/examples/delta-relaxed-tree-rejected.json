@@ -1,0 +1,14 @@
+{
+  "lower": ["0", "0"],
+  "upper": ["1", "1"],
+  "delta": "1/3",
+  "root": "root",
+  "nodes": [
+    {"id": "root", "point": ["1", "1"]},
+    {"id": "bad", "point": ["1", "2/3"]}
+  ],
+  "edges": [
+    {"parent": "root", "child": "bad", "projection": ["1", "2/3"]}
+  ],
+  "claimed_iteration_nodes": ["root", "bad"]
+}

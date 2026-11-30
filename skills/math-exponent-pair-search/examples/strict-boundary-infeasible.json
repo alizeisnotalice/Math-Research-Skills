@@ -1,0 +1,4 @@
+{
+  "constraints": [{"form": [-1, 0, 0], "strict": true}],
+  "objective": [{"numerator": [1, 0, 0], "denominator": [0, 0, 1]}]
+}

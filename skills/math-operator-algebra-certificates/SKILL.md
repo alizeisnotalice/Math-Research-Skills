@@ -28,6 +28,8 @@ description: 核验算子代数中的幺正压缩修复、平移卷积核、谱�
 - [Finite spectral block, character, and wedge interfaces](references/openai-finite-spectral-blocks-2026.md)
 - [Exact finite integer-spectrum Chebyshev/root filters](references/openai-finite-integer-spectral-filters-wave19.md).  Given a declared finite diagonal integer-count spectrum, use `scripts/check_integer_spectral_filter_certificate.py` to check only the rational root/Chebyshev algebra and the resulting diagonal spectral action.
 - [Order-six cubic Hadamard phase cancellation](references/openai-finite-spectral-blocks-2026.md).  For a supplied dephased 6-by-6 cube-root phase matrix, run `scripts/check_order_six_cubic_hadamard.py`; it exactly checks the row/column difference cancellations for both the matrix and its entrywise square, and reports specified balanced character sums.  It is a finite input certificate, not an equivalence-classification proof.
+- [Spin-one coupled purity update](references/openai-finite-spectral-blocks-2026.md#spin-one-coupled-purity-update). Given four rational defects, run `scripts/check_purity_coupled_update.py` to verify the ordered update in Lemma 4.2.
+- [One-mode fermionic loss channel](references/openai-finite-spectral-blocks-2026.md#one-mode-fermionic-loss-channel). Given rational survival and loss amplitudes, run `scripts/check_fermionic_loss_channel.py` to verify trace preservation and the exact dual multipliers of one CAR mode.
 - [Ordinary Lie lattice fiber](references/ordinary-lie-lattice-fiber.md)
 - [Projective covariance for a quantized loop-space operator](references/projective-virasoro-covariance.md)
 - [Rank expansion, determinant normalization, and finite paving certificates](references/rank-determinant-and-paving.md)

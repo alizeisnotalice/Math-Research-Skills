@@ -1,0 +1,13 @@
+{
+  "scale": 12,
+  "height": 3,
+  "order": 2,
+  "coefficient_bound": "2",
+  "terms": [
+    {"n": 10, "coefficient_abs": "2", "error_abs": "1/5"},
+    {"n": 12, "coefficient_abs": "1", "error_abs": "1"},
+    {"n": 16, "coefficient_abs": "2", "error_abs": "1/5"},
+    {"n": 21, "coefficient_abs": "1", "error_abs": "1/50"}
+  ],
+  "claimed_total": "71/50"
+}

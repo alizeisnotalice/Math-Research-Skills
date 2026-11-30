@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "kind": "invariant_product",
+      "attestations": {
+        "torus_action_and_linearization_fixed": true,
+        "eigensections_are_nonzero": true,
+        "characters_and_degrees_are_exact": true
+      },
+      "rank": 1,
+      "sections": [
+        {"degree": 1, "character": [1]},
+        {"degree": 1, "character": [-1]}
+      ],
+      "convex_weights": ["3/4", "1/4"]
+    }
+  ]
+}
