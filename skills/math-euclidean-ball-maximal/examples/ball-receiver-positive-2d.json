@@ -1,0 +1,12 @@
+{
+  "dimension": 2,
+  "tau": "3/2",
+  "atoms": [
+    {"center": ["0", "0"], "mass": "3", "support_radius": "1/10"},
+    {"center": ["3", "0"], "mass": "2", "support_radius": "1/10"}
+  ],
+  "receivers": [
+    {"name": "left-unit-box", "lower": ["-1/2", "-1/2"], "upper": ["1/2", "1/2"], "atom": 0, "radius": "1"},
+    {"name": "right-unit-box", "lower": ["5/2", "-1/2"], "upper": ["7/2", "1/2"], "atom": 1, "radius": "1"}
+  ]
+}

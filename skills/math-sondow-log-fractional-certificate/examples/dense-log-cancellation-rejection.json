@@ -1,0 +1,7 @@
+{
+  "N": 2,
+  "range": {"start": 2, "end": 4},
+  "weights": [1, 0, 0],
+  "l1_budget": 1,
+  "q": [1]
+}

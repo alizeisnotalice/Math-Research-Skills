@@ -38,6 +38,7 @@ For the separate quotient-chart gate in the root-orbifold construction, use `scr
 - [Exact finite trace and sign-chart checks](references/exact-finite-trace-and-sign-chart-wave20.md)
 
 - [Buffered holomorphic-spray gluing](references/buffered-spray-contraction-wave5.md)
+- [Exact buffered-spray budget ledger](references/buffered-spray-exact-budget-wave28.md)
 - [Finite smooth-cover trace descent](references/finite-smooth-cover-trace-descent-wave5.md)
 - [Product-chart monodromy continuation](references/product-chart-monodromy-continuation-wave5.md)
 - [Tangent boxes and rational-curve bracket annihilation](references/tangent-box-bracket-annihilation-wave5.md)

@@ -1,0 +1,12 @@
+{
+  "dimension": 2,
+  "tau": "1",
+  "atoms": [
+    {"center": ["0", "0"], "mass": "3"},
+    {"center": ["1", "0"], "mass": "3"}
+  ],
+  "receivers": [
+    {"name": "left", "lower": ["-1/4", "-1/4"], "upper": ["1/4", "1/4"], "atom": 0, "radius": "1"},
+    {"name": "touching-right", "lower": ["1/4", "-1/4"], "upper": ["3/4", "1/4"], "atom": 1, "radius": "1"}
+  ]
+}

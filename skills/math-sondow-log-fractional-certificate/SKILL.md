@@ -23,6 +23,18 @@ description: 从 Sondow 的双积分与对数线性形式构造可严格计算�
 
 研究用途可先利用素因子归并以合并对数或控制计算宽度。若研究目标是无穷子列，单列要证明的分数部分下界、差分性质或分布结论。Baker 型下界应用前先核对其衰减尺度能否压过本判据的门槛。
 
+## 稠密有限核组合
+
+给定一条明确的整数向量而非搜索一条未证明的无限族时，用 [稠密核有限检查器](scripts/sondow_dense_kernel.py) 重算每个 \(\log S_j\) 的素数指数行、逐素数检查对数消去，并记录
+\(s_k=\sum_{j\le k}v_jd_{2j}16^{N-j}\)、\(\ell^1\) 预算和严格余项上界。输入可为连续范围上的稠密列表，也可为带零项的索引对象；零向量会被接受并明确标成不能给出严格正性。
+
+```sh
+python3 scripts/sondow_dense_kernel.py examples/dense-zero-relation.json
+python3 scripts/sondow_dense_kernel.py examples/dense-log-cancellation-rejection.json --require-exact-cancellation
+```
+
+阅读[有限核说明](references/dense-kernel-finite-verifier.md)以核对输入格式、独立行重算和门槛的逻辑范围。Abel 门槛不通过只表示这一充分判据没有认证符号，不能推断积分为负；任何单个有限证书也不能推出无穷子列或 \(\gamma\) 无理性。
+
 需要从整点极点处的单、二重极点系数提取 \(B\gamma+L-A\) 时，用 [有理核的线性形式](references/rational-kernel-linear-form.md)。需要对 q-对数项或几何指数尾作严格计算时，用 [q-对数路线](references/q-logarithm-path.md)，另核整数缩放与指标范围。
 
 需要扩充正积分核时，读 [高维双积分推广](references/double-integral-extensions.md)，按原文核对支路和参数域，并另证整数系数变形。

@@ -1,0 +1,19 @@
+{
+  "attestations": {
+    "complete_closed_polyhedral_curve_cone": true,
+    "intersection_pairing_table_is_exact": true,
+    "N_nef_on_the_supplied_cone": true,
+    "H_ample_on_the_supplied_cone": true,
+    "K_is_the_source_divisor": true,
+    "kleiman_criterion_applies": true
+  },
+  "intersection_matrix": [["1", "0"], ["0", "1"]],
+  "N": ["1", "-1"],
+  "H": ["1", "1"],
+  "eta": "1/2",
+  "K": ["3/2", "-1/2"],
+  "rays": [
+    {"id": "C1", "coordinates": ["1", "0"]},
+    {"id": "C2", "coordinates": ["0", "1"]}
+  ]
+}

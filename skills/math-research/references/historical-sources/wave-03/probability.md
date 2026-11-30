@@ -1037,6 +1037,9 @@
 - 邻近材料。The paper derives a change-of-measure identity for anticipative Brownian transforms involving exponential functionals.。
 - 适用范围。Anticipative Wiener-measure transformations do not provide the independent-sum saddlepoint prefactor or regularity assumptions required by H02.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。The result is a Girsanov-type identity for anticipative Brownian transforms with exponential functionals. A change-of-measure identity alone does not provide H02's conditional scalar cumulant, unique saddle, curvature, or tail-prefactor hypotheses. Preprint condition: exact local v3 is not a dependency. no reusable H02 component is established.。版本 arXiv:2211.12755v3 (2023-09-04)。页码或卷页 21. source-relevant physical pp. 1--2.。 [主来源](https://arxiv.org/abs/2211.12755)
 
 ## Exponential Family Techniques for the Lognormal Left Tail
 
@@ -1061,6 +1064,9 @@
 - 邻近材料。It develops exponential-tilting representations of max-stable processes, including links to stationarity and generalized Pickands constants.。
 - 适用范围。Process-level tilt representations do not give the scalar saddlepoint inversion or u^{-1} prefactor controlled by H02.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。This is a process-level exponential-tilting representation for max-stable processes, stationarity, and Pickands-type constants. It has no scalar conditional log-mgf saddle equation or tail-ratio/Lugannani--Rice prefactor, so it cannot instantiate H02's explicitly stated scope. Preprint condition: exact local v4 remains adjacent only. no theorem or dependency is claimed.。版本 arXiv:1605.03208v4 (2017-06-10)。页码或卷页 29. source-relevant physical pp. 1--2.。 [主来源](https://arxiv.org/abs/1605.03208)
 
 ## The saddlepoint approximation factors over sample paths of recursively compounded processes
 

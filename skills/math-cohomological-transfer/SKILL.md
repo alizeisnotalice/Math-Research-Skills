@@ -13,6 +13,7 @@ description: 核验链复形权截断、Mayer–Vietoris 条件、图状神经�
 - [特征二的 primitive 平方根](references/polynomial-hopf-square-roots.md)。对有限给定的连通分次多项式 Hopf 展示，运行 `scripts/check_polynomial_hopf_square_root.py`，精确核对生成元余乘法的余单位、分次和余结合性，以及给定可分解 primitive 的平方根仍为 primitive；不核验 Steenrod 作用、空间实现或稳定 Hurewicz 结论。
 - [球谱映射的条件局部化](references/completion-factorization.md)。先验证正高度 Morava-K 局部性，再使用给定的完备化和局部化普遍性质。
 - [连续张量的逐素纤维消失](references/successive-tensor-vanishing.md)。给定 Noetherian 基环、相干性和逐素纤维条件，再核对有限阶段为零的推导。
+- [截断幂级数局部环上的连续张量零化](references/truncated-local-tensor-vanishing.md)。对 \(\mathbb Q[\varepsilon]/(\varepsilon^N)\) 上显式的标量乘法序列，运行 `scripts/certify_truncated_local_tensor_vanishing.py`，精确核对每个因子在唯一剩余域上为零，并找出从指定位置开始的首个零连续乘积。它只是逐素纤维消失转移的一个有限 Artinian 特例。
 - [有限逆系统投影](references/enomoto-inverse-system-projection.md)。对有理矩阵给出的有限向量空间逆链，精确计算逆极限和每个投影的秩。它只核验有限截面，不能把每个有限截面的结果当作无限逆系统的嵌入证书。
 - [Hodge 张量的精确限制](references/hodge-tensor-exact-restriction-wave17.md)。给定有理极化、包含、Hodge 收缩和环境自同态的有限矩阵，精确核验 Kuga--Satake 的张量限制式；不判定输入是否真为 Hodge 映射或代数对应。
 - [CM 四因子与行列式的全共轭平衡](references/openai-cm-balance-switch-wave24.md)。对给定 CM 嵌入、复共轭和符号函数，运行 `scripts/check_cm_balance_switch.py` 核验四因子切换或每个标量共轭处的行列式平衡。它保留 CM 供给、pair tensor、表示论和代数对应为调用方前提。

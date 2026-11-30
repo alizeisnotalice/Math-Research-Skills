@@ -152,6 +152,7 @@ SPECIALTY_FIELDS = {
         'math-conformal-domain-estimates',
         'math-tube-maximal-transfer',
         'math-centered-cube-endpoint-budget',
+        'math-euclidean-ball-maximal',
         'math-hbl-finite-presentation',
         'math-torus-packet-spectral-density',
         'math-cat0-inductive-barycenters',

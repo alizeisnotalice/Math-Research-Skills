@@ -21,15 +21,21 @@ def remainder_majorant(d: int, m: int) -> Fraction:
     return rate**(m - 2) / 144
 
 
-def transform(d: int, m: int) -> tuple[Fraction, dict[int, int]]:
-    n = d*m
-    tau_one = (d - 1)*m - 1
+def integer_transform_weights(d: int, m: int) -> dict[int, int]:
+    n = d * m
+    tau_one = (d - 1) * m - 1
     weights = {
-        n+k: (-1)**(n+k)*comb(n+tau_one+k,n)*comb(n,k)
+        n + k: (-1 if (n+k) % 2 else 1) * comb(n+tau_one+k, n) * comb(n,k)
         for k in range(n + 1)
     }
     if sum(weights.values()) != 1:
         raise ArithmeticError("integer transform did not preserve constants")
+    return weights
+
+
+def transform(d: int, m: int) -> tuple[Fraction, dict[int, int]]:
+    n = d * m
+    weights = integer_transform_weights(d, m)
     harmonic = Fraction()
     rational = Fraction()
     for arg in range(1, 2*n + 1):

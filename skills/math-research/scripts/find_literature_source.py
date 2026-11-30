@@ -34,6 +34,13 @@ SUPPLEMENTAL_CLASSES = {
     "版本与引用": "citation", "归档定位": "adjacent",
 }
 REVIEW_SCOPES = {"component", "statement", "citation", "context", "dependency"}
+REVIEW_OUTCOMES = {
+    "citation-only": ("citation", "citation"),
+    "adjacent-reviewed": ("adjacent", "context"),
+    "dependency-rechecked": ("scoped-reference", "dependency"),
+}
+ROUTE_FINGERPRINT = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*)@([a-f0-9]{64})")
+
 ADOPTION_LABELS = {"已采用方法", "已采用构件", "已验收构件", "可调用工具"}
 ACTIVE_CLASSES = {
     "限域采用": "scoped-reference", "引用与范围相符": "scoped-reference",
@@ -78,6 +85,8 @@ class Occurrence:
     dependency_rechecked: bool = False
     reviewed_at: datetime | None = None
     review_scope: str | None = None
+    review_disposition: str | None = None
+    reviewed_routes: tuple[tuple[str, str], ...] = ()
 
 
 def normalize(value: str) -> str:
@@ -211,6 +220,42 @@ def read_current_review(entries: list[str], location: str) -> tuple[datetime, st
     return latest
 
 
+
+def read_review_disposition(entries, review, location):
+    disposition = None
+    for entry in entries:
+        if not entry.startswith("复核处置。"):
+            continue
+        parts = entry.rstrip("。").split("。")
+        if len(parts) != 4:
+            raise ValueError(f"invalid review disposition at {location}")
+        _, timestamp, outcome, route_tokens = parts
+        try:
+            scoped_at = datetime.fromisoformat(timestamp)
+        except ValueError as error:
+            raise ValueError(f"invalid disposition date at {location}") from error
+        if scoped_at.tzinfo is None or review is None or scoped_at > review[0]:
+            raise ValueError(f"review disposition has no matching review at {location}")
+        if scoped_at < review[0]:
+            continue
+        if REVIEW_OUTCOMES.get(outcome) != review[1:]:
+            raise ValueError(f"review disposition does not match its status and scope at {location}")
+        routes = []
+        if route_tokens != "-":
+            for token in route_tokens.split(","):
+                pair = ROUTE_FINGERPRINT.fullmatch(token)
+                if pair is None:
+                    raise ValueError(f"invalid route fingerprint at {location}")
+                routes.append(pair.groups())
+        if len({name for name, _ in routes}) != len(routes):
+            raise ValueError(f"duplicate reviewed route at {location}")
+        candidate = outcome, tuple(sorted(routes))
+        if disposition is not None and disposition != candidate:
+            raise ValueError(f"conflicting review dispositions at {location}")
+        disposition = candidate
+    return disposition or (None, ())
+
+
 def table_occurrences(path: Path, lines: list[str], collection: str):
     for number, line in enumerate(lines, 1):
         if not line.startswith("| "):
@@ -255,9 +300,11 @@ def section_occurrences(path: Path, lines: list[str], collection: str, identity_
         reviewed_at = review_scope = None
         if review:
             reviewed_at, classification, review_scope = review
+        disposition, routes = read_review_disposition(entries, review, f"{path}:{index + 1}")
+        rechecked = rechecked or disposition == "dependency-rechecked"
         yield Occurrence(identity[0].lower(), title, path, index + 1, collection,
                          "\n".join([title, *body]).strip(), classification, adopted, rechecked,
-                         reviewed_at, review_scope)
+                         reviewed_at, review_scope, disposition, routes)
 
 
 def source_occurrences(selected: list[str]):
@@ -282,8 +329,8 @@ def current_records(occurrences: list[Occurrence]) -> dict[tuple[str, str], Occu
             if previous.reviewed_at is None or item.reviewed_at > previous.reviewed_at:
                 current[key] = item
             elif item.reviewed_at == previous.reviewed_at and (
-                item.classification, item.review_scope
-            ) != (previous.classification, previous.review_scope):
+                item.classification, item.review_scope, item.review_disposition, item.reviewed_routes
+            ) != (previous.classification, previous.review_scope, previous.review_disposition, previous.reviewed_routes):
                 raise ValueError(f"conflicting review records for {item.sha256} in {item.collection}")
         elif previous.reviewed_at is None and (
             item.dependency_rechecked or (
@@ -377,6 +424,8 @@ def location_fields(item: Occurrence, current: Occurrence) -> dict:
         result["current"] = item is current
     if item.reviewed_at is not None:
         result.update(reviewed_at=item.reviewed_at.isoformat(), review_scope=item.review_scope)
+    if item.review_disposition is not None:
+        result.update(review_disposition=item.review_disposition, reviewed_routes=dict(item.reviewed_routes))
     return result
 
 

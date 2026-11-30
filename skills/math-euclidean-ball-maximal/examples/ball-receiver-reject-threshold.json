@@ -1,0 +1,10 @@
+{
+  "dimension": 2,
+  "tau": "2",
+  "atoms": [
+    {"center": ["0", "0"], "mass": "2", "support_radius": "1/10"}
+  ],
+  "receivers": [
+    {"name": "equality-is-not-strict", "lower": ["-1/2", "-1/2"], "upper": ["1/2", "1/2"], "atom": 0, "radius": "1"}
+  ]
+}

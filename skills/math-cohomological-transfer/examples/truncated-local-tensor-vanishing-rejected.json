@@ -1,0 +1,6 @@
+{
+  "nilpotence_order": 5,
+  "map_exponents": [1, 2, 1, 1, 3],
+  "start_index": 2,
+  "claimed_first_zero_index": 4
+}

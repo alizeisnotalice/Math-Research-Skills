@@ -41,7 +41,7 @@
       "key": "analysis-geometry-pde",
       "label": "调和、几何与泛函分析及 PDE",
       "route": "极大算子、Fourier/谱、度量几何、热核、共形或几何 PDE。",
-      "count": 12
+      "count": 13
     },
     {
       "key": "algebraic-arithmetic-geometry",
@@ -72,7 +72,7 @@
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 127,
+    "research-specialists": 128,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
@@ -634,6 +634,15 @@
       "path": "skills/math-elliptic-quasielliptic-function-independence/SKILL.md",
       "specialty": "transcendence-diophantine-g-functions",
       "specialty_label": "超越性、丢番图逼近与 G/Mahler 函数"
+    },
+    {
+      "name": "math-euclidean-ball-maximal",
+      "title": "中心欧式球极大算子",
+      "description": "研究 Lebesgue 测度上的中心欧式球 Hardy–Littlewood 极大算子端点。用精确证书核对接收区域弱型下界、全半径高度带、集中支撑上界及共享来源质量。",
+      "category": "research-specialists",
+      "path": "skills/math-euclidean-ball-maximal/SKILL.md",
+      "specialty": "analysis-geometry-pde",
+      "specialty_label": "调和、几何与泛函分析及 PDE"
     },
     {
       "name": "math-euler-constant-irrationality",

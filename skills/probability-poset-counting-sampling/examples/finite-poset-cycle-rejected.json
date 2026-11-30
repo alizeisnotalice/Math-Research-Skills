@@ -1,0 +1,4 @@
+{
+  "elements": ["a", "b", "c"],
+  "precedence_edges": [["a", "b"], ["b", "c"], ["c", "a"]]
+}

@@ -2969,6 +2969,9 @@
 - 邻近材料。It solves an inverse Dirac-system problem for locally square-summable potentials using an operator-similarity result.。
 - 适用范围。Local square summability of a potential is not summability of an optimization/descent error sequence.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。This is an inverse Dirac-system/Weyl-function result under locally square-summable potentials. Local L2 regularity of a potential is neither an entropy/potential descent recursion nor a summable error sequence, so N04's telescoping conclusion has no input. Preprint condition: exact local v1 is not a claimed dependency and yields no present component.。版本 arXiv:1401.3605v1 (2014-01-14)。页码或卷页 25. source-relevant physical pp. 1--2.。 [主来源](https://arxiv.org/abs/1401.3605)
 
 ## Necessary and Sufficient Tauberian Conditions for the Logarithmic Summability of Functions and Sequences
 
@@ -2977,6 +2980,9 @@
 - 邻近材料。It proves Tauberian conditions relating logarithmic summability to ordinary convergence for functions and sequences.。
 - 适用范围。Tauberian hypotheses are not the bounded-partial-sum error condition needed by the N04 telescope.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。Its Tauberian equivalences concern logarithmic summability versus ordinary convergence of functions/sequences. N04 requires an explicit lower-bounded potential descent inequality H_(k+1) <= H_k - d_k + epsilon_k and a bounded partial-sum/summable-error budget. a Tauberian condition is not that budget. Preprint condition: exact local v1 is adjacent only, with no dependency or component imported.。版本 arXiv:1206.6188v1 (2012-06-27)。页码或卷页 15. source-relevant physical pp. 1--2.。 [主来源](https://arxiv.org/abs/1206.6188)
 
 ## On Sequences Preserving Summability
 
@@ -3049,6 +3055,9 @@
 - 邻近材料。It studies double sequences and power matrices as generalizations of summability constructions.。
 - 适用范围。Its parametric matrix setting does not establish summability of errors in an iterative descent.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The paper studies parametric summability of double sequences and power matrices. That analytic summability notion does not furnish N04's nonnegative decrement, lower-bounded entropy/potential, or an error sequence with bounded partial sums. Preprint condition: exact local v1 is adjacent only and no result is imported.。版本 arXiv:1708.09591v1 (2017-08-31)。页码或卷页 15. source-relevant physical pp. 1--2.。 [主来源](https://arxiv.org/abs/1708.09591)
 
 ## Summability of Formal Solutions of Some Singular Perturbation Problems in Differential and Moment Differential Equations
 

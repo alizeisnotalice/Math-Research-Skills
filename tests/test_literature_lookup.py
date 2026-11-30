@@ -60,6 +60,26 @@ class ReviewRecordsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "conflicting review records"):
             lookup.current_records([old, new])
 
+    def test_review_disposition_present_only_at_its_dated_scope(self):
+        route = f"probability-martingale-stopping@{'e' * 64}"
+        entries = [f"- 复核记录。{FIRST}。citation。citation。",
+                   f"- 复核处置。{FIRST}。citation-only。{route}。"]
+        old = source("old.md", *entries, collection="active")
+        self.assertEqual(old.review_disposition, "citation-only")
+        self.assertEqual(lookup.location_fields(old, old)["reviewed_routes"],
+                         {"probability-martingale-stopping": "e" * 64})
+        refreshed = source("updated.md", *entries, f"- 复核记录。{SECOND}。citation。citation。",
+                           collection="active")
+        self.assertIsNone(refreshed.review_disposition)
+
+    def test_invalid_scope_and_duplicate_reviewed_route_reject(self):
+        route = f"math-research@{'c' * 64}"
+        review = f"- 复核记录。{FIRST}。citation。citation。"
+        with self.assertRaisesRegex(ValueError, "does not match its status and scope"):
+            source("bad-scope.md", review, f"- 复核处置。{FIRST}。dependency-rechecked。{route}。")
+        with self.assertRaisesRegex(ValueError, "duplicate reviewed route"):
+            source("duplicated.md", review, f"- 复核处置。{FIRST}。citation-only。{route},{route}。")
+
     def test_review_requires_time_zone(self):
         with self.assertRaisesRegex(ValueError, "requires a time zone"):
             source("invalid.md", "- 复核记录。2026-11-26T12:00:00。citation。citation。")

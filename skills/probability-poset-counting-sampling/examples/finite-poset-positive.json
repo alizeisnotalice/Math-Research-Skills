@@ -1,0 +1,5 @@
+{
+  "elements": ["a", "b", "c", "d", "e", "f"],
+  "precedence_edges": [["a", "c"], ["b", "c"], ["c", "d"], ["c", "e"], ["d", "f"], ["e", "f"]],
+  "claimed_extensions": 4
+}

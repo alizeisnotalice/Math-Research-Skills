@@ -1,0 +1,12 @@
+{
+  "base_buffer": "1/2",
+  "fiber_radius": "1",
+  "buffer_loss": "1/4",
+  "certified_cousin_constant": "1/64",
+  "loss_exponent": 2,
+  "transition_error": "1/32",
+  "split_budget": "1/64",
+  "correction_budget": "1/1024",
+  "claimed_split_bound": "1/128",
+  "claimed_quadratic_bound": "1/4096"
+}

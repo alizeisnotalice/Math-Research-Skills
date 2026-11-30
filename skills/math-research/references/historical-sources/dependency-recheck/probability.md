@@ -402,6 +402,9 @@
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)
 - 其余依赖。No active H02 claim depends on this source. A separately scoped tilted-sampling skill would need to retain the estimator definition, M_theta/n regime, and empirical-process assumptions。
 - [主来源 1](https://arxiv.org/abs/2512.23979)
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Theorems on fixed/varying tilted weighted empirical approximations use empirical-process concentration and consistency of M_theta,n/n. They do not establish a conditional log-mgf saddlepoint or the final tail-prefactor required by H02. A future importance-sampling/empirical-approximation skill would need its own target, sampling and envelope assumptions. it is not an H02 component. Preprint condition: the exact local v1 was individually rechecked. no result is currently imported as a dependency.。版本 arXiv:2512.23979v1 (2025-12-30)。页码或卷页 84. dependency recheck recorded physical pp. 1, 5, 7, 29, 43.。 [主来源](https://arxiv.org/abs/2512.23979)
 
 ## Generating DDPM-based Samples from Tilted Distributions
 

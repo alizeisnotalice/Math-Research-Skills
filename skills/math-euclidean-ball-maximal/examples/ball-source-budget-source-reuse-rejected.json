@@ -1,0 +1,18 @@
+{
+  "dimension": 1,
+  "alpha_omega_n": "1",
+  "eta": "1/2",
+  "theta": "1/2",
+  "delta": "1",
+  "concentration_constant": "4",
+  "claimed_budget": "1",
+  "atoms": [{"id": "a", "point": ["0"], "mass": "1"}],
+  "owners": [
+    {"id": "one", "center": ["0"], "owner_radius": "0", "support_radius": "0", "allocation": {"a": "1"}},
+    {"id": "two", "center": ["0"], "owner_radius": "0", "support_radius": "0", "allocation": {"a": "1"}}
+  ],
+  "tasks": [
+    {"id": "one-task", "owner": "one", "center": ["0"], "radius": "1/2"},
+    {"id": "two-task", "owner": "two", "center": ["0"], "radius": "1/2"}
+  ]
+}

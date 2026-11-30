@@ -204,3 +204,21 @@ python3 scripts/check_terminal_surface_echoes.py examples/terminal-surface-echoe
 本接口生成一个固定一标签曲面中心的完整局部候选表。它不构造终端模型、
 SNC 图表或全局 exceptional valuations。详见
 [终端单标签曲面回声](references/terminal-surface-echo-enumeration-wave27.md)。
+
+## 多面体曲线锥上的 Kleiman 正性证书
+
+当完整闭曲线锥已经由有限个非零极射线、精确交叉配对矩阵和必要几何
+attestations 给出时，使用
+`scripts/check_polyhedral_kleiman_ampleness.py` 精确复放
+\(K=N+\eta H\)（\(\eta>0\)）在每条射线上的非负/严格正配对：
+
+```bash
+python3 scripts/check_polyhedral_kleiman_ampleness.py examples/polyhedral-kleiman-ampleness-positive.json
+python3 scripts/check_polyhedral_kleiman_ampleness.py examples/polyhedral-kleiman-ampleness-rejected.json
+```
+
+正例返回两条射线上的 `K_pairing` 为 `3/2, 1/2`；反例因 `N` 在 `C2`
+上的配对为负而拒绝。只有调用者明确担保曲线锥完整且闭、多面体射线表完整、
+交叉数正确、`N` nef、`H` ample 和 Kleiman 准则适用时，才可将有限正性读为
+`K` ample。它不建立这些几何前提，也不从 big/no-rational-curves、锥定理或
+Kähler 输入推导它们。详见[多面体 Kleiman 正性证书](references/polyhedral-kleiman-ampleness-wave28.md)。

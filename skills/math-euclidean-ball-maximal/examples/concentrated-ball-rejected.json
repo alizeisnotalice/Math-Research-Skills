@@ -1,0 +1,9 @@
+{
+  "dimension": 2,
+  "cluster_center": ["0", "0"],
+  "alpha_omega_n": "1",
+  "kappa": "1",
+  "atoms": [
+    {"mass": "1", "point": ["1", "0"]}
+  ]
+}

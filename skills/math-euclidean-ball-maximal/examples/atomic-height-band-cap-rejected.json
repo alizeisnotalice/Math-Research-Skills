@@ -1,0 +1,6 @@
+{
+  "box": [[0,0],[0,0]],
+  "sources": [{"position":[-1,0],"mass":1},{"position":[1,0],"mass":1}],
+  "tau":1,
+  "cap":"3/2"
+}

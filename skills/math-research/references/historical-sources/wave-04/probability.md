@@ -605,6 +605,9 @@
 - 邻近材料。The source solves a secretary problem where permutation order is biased by a left-to-right-minimum statistic with parameter q, rather than uniformly random arrival order.。
 - 适用范围。This is a combinatorial permutation tilt and online-selection model, not a general real-valued exponential-family or saddlepoint statement.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。The paper tilts a permutation law to analyze an online secretary rule. H02 instead needs a scalar conditional log-mgf, a unique positive saddle with nondegenerate curvature, and the Lugannani--Rice tail-prefactor conditions. the discrete left-to-right-minimum model supplies none of that saddlepoint interface. Preprint condition: exact local v3 is only an adjacent source, not a dependency, and no component is imported.。版本 arXiv:2112.07930v3 (2023-07-17)。页码或卷页 17. source-relevant physical pp. 1--5.。 [主来源](https://arxiv.org/abs/2112.07930)
 
 ## A Counterexample to the Liu--Lou--Zhu Qp--Carleson Embedding Conjecture
 

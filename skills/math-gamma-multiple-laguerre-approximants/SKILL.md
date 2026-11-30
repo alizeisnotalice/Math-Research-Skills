@@ -18,6 +18,8 @@ description: 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和�
 
 用 [整数对生成脚本](scripts/laguerre_pairs.py) 复现或扫描小指标，例如 python3 laguerre_pairs.py 1 2 3 8。脚本还核对系数整化命题在每个给定 n 的有限多项式上成立。以 (P,Q) 为基线，给出待研究素数及同一 n 下的整除模式。对统一算术增益的猜想，优先从有限和证明各项的分母与跨项消去，再转为可证明的共同因子下界。
 
+当 \(x=a/b\) 为正有理数，且需要把 Proposition 2.2 的原始 Laguerre 型和 Proposition 2.5 的混合型修正逐系数关联时，用[导数与有理点评证书](references/mixed-laguerre-operator-normalization.md)。它输出缩放后的 \(\gamma+\log(a/b)\) 整数线性型，保留共同因子，且不把有限整化误写成误差或无理性结论。
+
 ## 余项和进展判据
 
 Theorem 1.2 在 x=1 给出绝对误差 O(exp(−4n^(3/4)+n^(1/2)+3n^(1/4)/8))。用 D 乘清分母时，log Q 的主阶为 n log n。因而论文给出的误差上界乘 Q 以后不足以认证 Qγ−P 趋零。若提出更好的 gcd、参数选择或余项界，用同一缩放计算 log|Q|+log|γ−P/Q|，并另证非消失。绝对误差上界本身不提供误差下界。

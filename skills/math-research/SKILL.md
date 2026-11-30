@@ -23,6 +23,7 @@ description: "统筹数学研究、证明核验与计算实验：按问题选择
 | ζ/L 函数、模形式、MZV 或特殊函数 | 从 [解析数论、L 函数、模形式与特殊函数](references/research-specialists.md#analytic-number-theory-special-functions) 选入口。 |
 | 指数对的 A/BA 递推和严格约束优化 | 用 [指数对轨道搜索](../math-exponent-pair-search/SKILL.md) 计算可行点和精确分支定界。 |
 | 微分或差分方程、递推、正交多项式或动力系统 | 从 [微分差分方程、递推与动力系统](references/research-specialists.md#differential-difference-dynamics) 选入口。 |
+| Lebesgue 上的中心欧式球极大算子和弱型端点 | 用 [中心欧式球极大算子](../math-euclidean-ball-maximal/SKILL.md)检查接收盒、全半径高度带和固定来源预算。 |
 | 极大算子、调和分析、共形/度量几何或 PDE | 从 [调和、几何与泛函分析及 PDE](references/research-specialists.md#analysis-geometry-pde) 选入口。 |
 | 代数几何、模空间、特殊点、p-adic 或非阿基米德几何 | 从 [代数几何、模空间、p-adic 与非阿基米德几何](references/research-specialists.md#algebraic-arithmetic-geometry) 选入口。 |
 | 群、表示、算子代数、同调或代数转移 | 从 [代数、表示论、算子代数与上同调](references/research-specialists.md#algebra-representation-operator-cohomology) 选入口。 |

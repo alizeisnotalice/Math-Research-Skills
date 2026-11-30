@@ -1,0 +1,11 @@
+{
+  "cutoff": 4,
+  "pieces": [
+    {"height": 1, "mass": "1/2", "reward": "1"},
+    {"height": 2, "mass": "1/2", "reward": "3"}
+  ],
+  "expected": {
+    "bridge_mass": ["1", "1/2", "3/4", "5/8", "11/16"],
+    "additive_reward_mass": ["0", "1/2", "2", "19/8", "29/8"]
+  }
+}

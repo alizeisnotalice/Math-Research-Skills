@@ -1750,3 +1750,6 @@
 - 邻近材料。It proves an incompatibility result for summability with different monomials and applies it to Pfaffian systems; the topic is analytic summability, not the existing entropy-descent error accounting.。
 - 适用范围。No entropy functional or summable-error recursion is supplied by the inspected source.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+- 复核记录。2026-11-30T22:10:50+08:00。adjacent。context。
+- 复核处置。2026-11-30T22:10:50+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。It treats monomial analytic summability and an incompatibility result with different monomials, applied to Pfaffian systems. Neither an entropy functional nor the N04 descent-plus-summable-error recurrence appears, so the same word 'summability' does not give a reusable component. Preprint condition: exact local v2 is not a dependency. no promotion is justified.。版本 arXiv:1603.02840v2 (2016-03-10)。页码或卷页 18. source-relevant physical pp. 1--2.。 [主来源](https://arxiv.org/abs/1603.02840)

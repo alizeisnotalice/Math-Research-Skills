@@ -7,6 +7,12 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 
 用于研究 \(\gamma=\lim_n(H_n-\log n)\) 的逼近、分母排除或无理性路线。先固定本轮结论是有限恒等式/区间、分母排除、无理性，还是无理性指数；候选递推或高精度吻合只是有限证据。[方法和来源选择](references/methods.md) 与 [逐篇来源范围](references/source-scope-gamma.md) 给出按需材料。
 
+## 当前无理性候选的筛选
+
+给定一块相邻 Sondow 指标上的整向量，优先运行[消对数与定号证书](../math-sondow-log-fractional-certificate/references/dense-kernel-finite-verifier.md)。在同一个向量上核对素数指数消去、归一化权重的 Abel 部分和、系数长度和余项上界。只提交失败的具体门槛与最小复现实例。固定有限支撑的成功不能代替无穷多个指标上的次指数长度构造。
+
+若输入是有限有理逼近而非整核候选，先区分两类输出。Elsner 的 \(\gamma+\log(a/b)\) 变换给出指定参数的严格误差界。多重 Laguerre 导数变换给出指定有理点的整化混合形式。只有额外对数已精确消去，才能把联合常数的候选交给 \(\gamma\) 证明门槛。 [Elsner 有理逼近](references/elsner-gamma-log-approximants.md)
+
 ## 按输入路由
 
 - **Sondow 分数部分或对数线性形式：** 用 [Sondow 证书](../math-sondow-log-fractional-certificate/SKILL.md)；有限 \(n\) 只排除列明的有理分母，门槛必须在无穷子列上证明。
@@ -14,7 +20,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 - **有限 \([n/m]\) 指数 Padé 与 Hurwitz 余项：** 用 [Prévost–Hurwitz](../math-prevost-hurwitz-pade-remainder/SKILL.md) 核对接触阶及有符号余项，保留 \(H_s\)、对数和 Hurwitz 值。
 - **广义 Eta 的纯有理交错区间：** 用 [Gumbel Eta 区间](references/gumbel-eta-alternating-interval.md) 对 \(\eta(r)=\gamma(r)+\delta(r)/e\) 作有限候选排除。\(r=1\) 仍含 \(\delta/e\)，不产生 \(\gamma\) 单独的结论。
 - **多重 Laguerre、Hankel、Meijer G 或行列式候选：** 分别用 [多重 Laguerre 逼近](../math-gamma-multiple-laguerre-approximants/SKILL.md)、[Hankel 正矩工具](../math-hankel-pade-certificates/SKILL.md)、[Meijer G 保守矩阵场](../math-gamma-meijer-cmf/SKILL.md) 或 [OpenAI 算术行列式构造](../math-openai-arithmetic-determinants/SKILL.md)。先分开记录原始系数、共同约分、余项和高度。
-- **给定指标的严格有限证据：** 用 [Brent–McMillan 有理区间](references/brent-mcmillan-enclosure.md)、[Poisson 调和区间](references/poisson-harmonic-enclosures.md)、[Elsner 变换](references/elsner-transform.md)、[混合形式和高度](references/mixed-log-height-audit.md)、[有限有理级数](references/finite-rational-series.md) 或下列 Gregory 系数区间。
+- **给定指标的严格有限证据：** 用 [Brent–McMillan 有理区间](references/brent-mcmillan-enclosure.md)、[Poisson 调和区间](references/poisson-harmonic-enclosures.md)、[Elsner 变换](references/elsner-transform.md)、[Elsner 的 \(\gamma+\log(a/b)\) 逼近](references/elsner-gamma-log-approximants.md)、[混合形式和高度](references/mixed-log-height-audit.md)、[有限有理级数](references/finite-rational-series.md) 或下列 Gregory 系数区间。
 - **Mortici 二次有理对数加速：** 用 [Mortici 二次种子](references/mortici-quadratic-asymptotic-seed.md) 得到高阶数值起点，再用独立严格区间验收。它只有渐近结论，不能产生有限余项、分母排除或无理性结论。
 - **二进制位数 Vacca 截断：** 用 [Vacca 有理级数](references/finite-rational-series.md) 的精确部分和和分块正尾界。它适于有限有理候选排除；其 LCM 并未给出缩小的整线性形式。
 - **无对数的有限 Bernoulli 包络：** 用 [Bernoulli 包络区间](references/blagouchine-bernoulli-enveloping-interval.md)。它给出相邻两项之间的严格有理端点；级数本身发散，故只能在指定有限阶使用。

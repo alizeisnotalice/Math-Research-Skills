@@ -1,0 +1,25 @@
+---
+name: math-euclidean-ball-maximal
+description: 研究 Lebesgue 测度上的中心欧式球 Hardy–Littlewood 极大算子端点。用精确证书核对接收区域弱型下界、全半径高度带、集中支撑上界及共享来源质量。
+---
+
+# 中心欧式球极大算子
+
+固定维数 \(d\)，记 \(\omega_d=|B_2^d|\)，用中心开球
+\[
+M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
+\]
+输入为有限正 Radon 测度或非负 \(L^1\) 密度。计算时用 \(\tau=\alpha\omega_d\) 归一化阈值。接收体积用 Lebesgue 测度，来源质量用 \(\mu\)。无维问题要求常数对所有维数、全部允许输入和全部阈值统一。
+
+## 按本次任务选择
+
+- **证实有限弱型下界。** 用[接收盒与平滑化余量](references/finite-receiver-box-certificate.md)证明每个接收盒都在严格水平集内。只对已核对互不相交的观察体积求和。若指定原子以小支撑光滑团块代替，保留余量并复算每个团块的质量。
+- **核对真实高度带。** 用[全半径高度带](references/atomic-height-band.md)同时核对 \(\alpha<M_B^c\mu\le\beta\)。下界使用最远距离，上界使用最近距离，并按同距源全部加入后的质量检查所有半径。单个半径的平均值只能提供下界。非退化盒的界过宽时可对子盒细分。
+- **证明集中来源的条件上界。** 用[集中支撑门槛](references/concentrated-support-gate.md)检查正子测度的总质量、支撑半径和同一阈值下的临界半径。先验证完整极大水平集所需的支撑条件，再使用外域反演和二阶积分。
+- **比较不同任务的共享来源。** 保存每个观察任务原来的见证球、实际捕获质量、拟分配的固定来源及其坐标级总负载。扩大后的邻域即使分别来自不交小球，仍可能重复覆盖同一来源。在体积求和前核对[固定来源预算流程](references/source-budget-workflow.md)和[精确原子分配](references/fixed-source-budget.md)。
+
+## 证据范围
+
+一般弱型用 \(\alpha|\{M_B^c\mu>\alpha\}|/\mu(\mathbb R^d)\)。限制弱型只比较特征函数的相应比值。原子证书与小支撑的光滑化余量可转成有限 \(L^1\) 下界，特征函数模型另需构造。强 \(L^p\) 和离散格点球的结论须核对底空间与指数再引用。
+
+基线文献中，Spector–Stockdale v2 在连续中心欧式球上给出 \(O(\sqrt d\log(1+d))\) 弱型上界。应用其热极大算子路线时单列球核比较与热端点估计。 [Spector–Stockdale v2](https://arxiv.org/abs/2609.05377v2)

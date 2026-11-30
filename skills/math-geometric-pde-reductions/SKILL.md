@@ -36,6 +36,7 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 - [八叶坐标层压证书](references/openai-eight-leaf-coordinate-laminate.md)。对调用者给定的有理数 (M,\alpha_i,d_i) 和开叶区间，逐层复算三次等权坐标连接，把八个标量叶严格归约至目标对角三元组。它只认证该有限连接树，不构造可测场、极限或边界测量等价。
 - [Affine-maximal section balance in dimensions 3--9](references/openai-wave4-geob2-affine-bernstein-balance.md)
 - [Affine-Bernstein finite energy gate](references/openai-affine-bernstein-energy-gate-wave27.md)。对论文固定的 \(\lambda=15/16\) 与 \(3\le n\le9\)、\(2\le k\le n\)，精确认证 Equation (4.16) 的二维配对二次型与质量项给出的有理强制常数。它不验证仿射极大管、截断积分或刚性结论。
+- [Jacobi--Lagrangian graph determinant certificate](references/openai-jacobi-lagrangian-graph-wave28.md)。在调用者已经给出正规 Jacobi 图表、周期性和割轨道前提时，以有理数核对 (3.6) 的行列式平方及 (3.8) 的 Schur 分解；不构造 Jacobi 场，也不推出 metric Blaschke 定理。
 - [Flow lenses for filtered closed-geodesic Morse data](references/openai-wave4-geob2-closed-geodesic-flow-lenses.md)
 - [Triangular logarithmic-Jacobian correction for a Kähler chart](references/openai-wave4-geob2-kahler-uniformization.md)
 - [Entropy equality: formal-to-smooth Anosov interface](references/openai-wave4-geob2-negative-curvature-entropy.md)

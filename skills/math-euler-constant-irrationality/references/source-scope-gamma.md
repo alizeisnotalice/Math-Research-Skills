@@ -282,6 +282,9 @@
 - 核对范围。For positive integers a,b,d,m with d≥42, Theorem 2.4 constructs transformed rationals approximating γ+log(a/b), with an exponential-in-m error estimate. This is an approximation/denominator construction, not an irrationality proof for γ or γ+log(a/b); the a/b normalization and d≥42 restriction are essential.
 - 依赖与状态。Euler summation formula with Bernoulli-polynomial remainder (PDF p. 7, (3.4)–(3.9)) / denominator bookkeeping using lcm values and von Staudt's theorem (PDF p. 12, (4.9)–(4.13)) / formal statement/version check only; no downstream proof dependency accepted without a separate audit formal-version-citation-checked; approximation method only
 - 调用入口。[混合对数高度](mixed-log-height-audit.md)
+- 复核记录。2026-11-30T22:10:29+08:00。adopted-local。component。
+- 已采用构件。Exact Fraction implementation of the Bernoulli-corrected rational transform for gamma+log(a/b), with a deliberately coarse but explicit rational finite error certificate obtained from the published bounds using pi>3. It preserves gamma/log separation and makes no denominator, nonvanishing, or irrationality claim.。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/elsner-gamma-log-approximants.md)
+- 采用范围。Carsten Elsner, International Journal of Mathematics and Mathematical Sciences (2009), Article ID 626489, 22 pp., DOI 10.1155/2009/626489; local formal journal PDF。物理页 physical PDF pp. 2--3 and 6--10: Corollary 1.7, Theorem 2.4, equations (3.10)--(3.15)。 [主来源](https://doi.org/10.1155/2009/626489)
 
 ### 38 · Rational approximation of Euler's constant using multiple orthogonal polynomials
 
@@ -289,6 +292,9 @@
 - 本机原文定位。local arXiv PDF p. 3, Theorem 1.2 and its height/error discussion; p. 4, Theorem 1.3; p. 6, Propositions 2.2–2.3
 - 核对范围。Theorem 1.2 constructs rational functions approximating γ+log x (x&gt;0); at x=1 it gives integral P_n,Q_n but records r(n)=4 n^(1/4)/log n·(1+o(1))→0, hence is explicitly far from proving γ irrational. The dual theorem concerns e^xE_1(x), and at x=1 δ=eE_1(1). Integer normalizations n!lcm(1,…,n)F_{n;1}^{(I)} and n!F_{n;2}^{(I)} must be kept with the claimed error.
 - 依赖与状态。mixed type multiple orthogonal polynomials associated with the exponential integral / Proposition 2.2's explicit γ+log x linear form and Proposition 2.3's integrality (PDF p. 6) / formal statement/version check only; no irrationality conclusion admitted formal-version-citation-checked; conditional approximation/height construction only
+- 复核记录。2026-11-30T22:10:29+08:00。adopted-local。component。
+- 已采用构件。For supplied n>=1 and x=a/b>0, verifies the exact n-th derivative transition from the type-I Laguerre pair to the mixed pair coefficient by coefficient, then supplies the Proposition 2.6 integer normalization for the finite form in gamma+log(a/b). No error, nonvanishing, irrationality, or general asymptotic claim.。 [math-gamma-multiple-laguerre-approximants](../../math-gamma-multiple-laguerre-approximants/references/mixed-laguerre-operator-normalization.md)
+- 采用范围。Walter Van Assche and Thomas Wolfs, arXiv:2404.09799v3, 2025-04-15. Published as Combinatorial and Number Theory 14 (2025), 141–162, DOI 10.2140/cnt.2025.14.141。物理页 physical pp. 6 and 9--10, Propositions 2.2, 2.5, and 2.6。 [主来源](https://arxiv.org/abs/2404.09799v3)
 
 ### 39 · Rational approximation to Euler's constant at a geometric rate of convergence
 
