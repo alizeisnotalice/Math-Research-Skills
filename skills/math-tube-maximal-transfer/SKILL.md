@@ -21,6 +21,10 @@ Read the relevant tube-maximal or diagonal-extension reference before applying a
 
 When the inputs are existing positive averaging rows, a supplied logarithmic distribution bound, or mixed-norm exponents, compute the exact certificate with the [finite maximal and level-set transfers](references/exact-positive-maximal-transfer.md). Use the relevant geometric route to justify the data.
 
+## Schrödinger maximal boundary
+
+For a frequency-localized Schrödinger propagator `e^{itΔ}`, first read the [Schrödinger maximal and fractal-restriction scope card](references/historical-schrodinger-maximal-scope.md).  It records the published Du--Zhang result and the expository Bourbaki source with their phase, dimension, Sobolev, time, and localization conventions.  Do not transfer that parabolic maximal estimate into this skill's positive-curvature extension route, or identify it with a spherical Fourier-extension/restriction estimate.
+
 ## OpenAI 原稿中的方法
 
 - [fixed-phase curved-Kakeya straightening](references/openai-last-b-wave6.md)

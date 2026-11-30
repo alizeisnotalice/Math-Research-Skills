@@ -43,6 +43,10 @@ H_2(Y;L)=0.
 
 三个构件的版本、页码、精确边界和外部依赖见[来源核验](references/sources.md)。
 
+## 相邻的路径消圈材料
+
+路径参数区间的极大消圈可导出弧连接，但它使用连续路径、商拓扑、分离公理和 Zorn 引理。它没有提供覆盖对应子群、局部系或 CW 同调的数据，不能充当本技能中三个障碍接口的前提。其范围和版本见[路径消圈记录](references/historical-arc-cancellation.md)。
+
 ## OpenAI 原稿中的方法
 
 - [Hyperbolic one-relator hierarchy interfaces](references/openai-one-relator-hierarchy-wave4-spectral2.md)

@@ -21,6 +21,8 @@ For independent sharpness, retain the source's finite-set criterion and weighted
 
 For a finite dual-contour Ising interface or a finite tree factor with private centered bits, read [the contour and bit-realization contract](references/finite-ising-contour-realization.md) and preserve its boundary, positivity, tree, and pin-incidence assumptions.
 
+For porosity of a nested M-adic limit set, match the retention model, survival event, and upper or lower porosity in the [Chen–Ojala–Rossi–Suomala citation](references/fractal-percolation-porosity-citation.md).
+
 ## OpenAI components
 
 - [Annular screening and single-bit planar transfer](references/openai-wave4-pa3.md)

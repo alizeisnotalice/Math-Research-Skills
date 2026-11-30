@@ -37,6 +37,8 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 符号求导、恒等式、参数求解、高精度 | `mathematica-math` 或 `python-math` 的已验证符号环境。声明定义域、分支与精确输入。 |
 | 给定整数核方向的可分离凸整数优化 | 用 [Graver 增广](../math-l04-mathematical-programming-workflow/references/graver-augmentation.md) 查可行增广及方向表的最优性条件。 |
 | 正有理数的乘法独立、显式整数递推的有限剩余区间 | 运行[素赋值矩阵秩核验](../math-rational-logarithm-independence-gate/SKILL.md)或[有限递推核验](../math-recurrence-finite-screening/SKILL.md)。 |
+| 有限树的总外连通支配、整数集小倍增与覆盖 | 对树用 [总外连通支配动态规划](../math-tree-outer-connected-domination/SKILL.md)求最小见证。对整数集用 [Ruzsa 覆盖与 GAP](../math-additive-structure-certificates/SKILL.md)返回覆盖关系并核对给定广义算术级数。 |
+| 已知扩张 Markov 模型的矩阵区间 | 用 [共形维数的 Perron 检查](../math-conformal-dimension-perron-brackets/SKILL.md)给出有理谱半径区间和严格单位比较。 |
 | 给定小图的三直径或装饰树独立多项式、自由群表示的给定变换轨迹 | 运行[有限图族见证](../math-finite-graph-family-witnesses/SKILL.md)或[自由群表示轨迹回放](../math-free-group-presentation-traces/SKILL.md)。 |
 | 首一多项式在无穷远的形式 Böttcher 共轭 | 用[精确 Laurent 递推](../math-local-bottcher-formal-conjugacy/SKILL.md)计算有理系数并代回截断方程。 |
 | 数值线性代数、ODE、优化、MAT 数据 | 按工具箱、已有代码和精度在当前 MATLAB MCP、MATLAB CLI 或 Python 数值栈之间选择。MATLAB 执行细节见 [MATLAB 工具说明](../math-research/references/tools.md#matlab)。 |

@@ -11,6 +11,8 @@ Use this skill for weak-versus-strong moment bounds, Lp centroid bodies, concent
 
 This skill has 31 complete source readings independently accepted by R06. The five partial readings and remaining unread catalogue entries are excluded from the completed-source quota. The ledger retains every assigned record M0258–M0344 and its actual version and scope. See [the method note](references/method.md), [the source/status ledger](references/sources.md), and [source cards](evidence/W11/cards).
 
+For seven recovered historical publications whose old reader states remain unchanged, use the concise [centroid-geometry publication routes](references/historical-centroid-publication-routes.md). It separates a uniform-volume geometric centroid body from a probabilistic \(Z_p(\mu)\), a volume ratio from a product/set inclusion, and a local preprint from a published record.
+
 ## Keep the problem's full scope
 
 - Record whether the law is merely log-concave, centered, symmetric, isotropic, unconditional, product, or rotationally invariant. These assumptions are not interchangeable.

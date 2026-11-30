@@ -42,6 +42,12 @@ L² 空间中的有限正交系 (fₙ)、可选系数、固定次序及前缀个
 
 已分别证明非负算子的弱 \(1,1\) 界时，用[阈值预算证书](references/weighted-weak-aggregation.md)精确核对加权阈值、并集上界和可数求和的条件。
 
+## 中四分 Cantor 测度的终端失配权重
+
+当输入是中四分 Cantor 测度的有限数字圆柱、给定末端长度 \(r\) 和源式中的失配权重时，先读[终端失配权重](references/tang-wu-cantor-terminal-mismatch.md)。用 `scripts/check_terminal_mismatch_weights.py` 核对子集权重的二项归一化以及 \(p=(1+b)/4\) 的系数恒等式。示例位于 `examples/cantor-terminal-mismatch-weights.json`。
+
+该计算只适用于有限数字翻转与给定权重表。Dirichlet 核界、终端移位极大引理、弱型 \((1,1)\) 与几乎处处收敛仍需对应的解析和测度论步骤。
+
 ## OpenAI 原稿中的方法
 
 - [OpenAI: `L log L` Fourier-layer assembly](references/openai-wave4-algebra3-llogl-assembly.md)

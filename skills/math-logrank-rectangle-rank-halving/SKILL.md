@@ -25,6 +25,8 @@ Google Research `cogentic_research_papers/logrank_conjecture/paper.pdf`，固定
 
 本技能把 Proposition A.3 的有限秩分裂、单步递归和给定协议分割树作为可调用内容。它不独立认证 Theorem 1.1 的高秩结构定理、Gaussian/KL 论证、论文的全部结论，或尚未发布的 Lean 形式化。
 
+早期已发表的 root-of-rank 路线只作版本与引文定位。它的全局协议界并未并入本技能；需要比较两条路线或引用该结果时，先读 [Lovett 的版本与范围](references/lovett-root-rank-version-scope.md)。
+
 ## 单步检查
 
 用 [精确核验脚本](scripts/check_rectangle_rank_halving.py) 读取 JSON。`rows` 为 0/1 行列表，`a_rows` 与 `b_cols` 为零基下标。

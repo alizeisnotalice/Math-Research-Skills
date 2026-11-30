@@ -39,6 +39,8 @@ description: 处理半无限规划与约束生成，核对分离子问题、交�
 
 给定有理多项式和精确平方和分解时，用 [一元区间非负证书](references/papp-univariate-interval-positivity.md) 核验系数恒等式或严格负值点。原函数经插值近似时，另给统一误差界。
 
+对无限 DC 约束的线性扰动、有限支撑乘子或稳定全对偶，先核对 [Fang–Chen 的对偶定义与约束资格](references/dc-infinite-duality-citation.md)。
+
 ## 证据与失败处理
 
 有限采样、局部分离及浮点SDP值均不构成全约束认证。原文精确收敛是定性结果，无迭代误差率；非紧索引的u₀=0方向与closed-at-infinity不可省略。 普通SIP固定分离比例不能替换为α_k→0；GSIP的strict-boundary、松弛同值及正确分离目标必须逐项核验，已纠错外部算法不得沿用原下界收敛主张。

@@ -187,7 +187,7 @@ SPECIALTY_FIELDS = {
     )},
     'discrete-combinatorics-games': {
         'label': '图论、组合、离散几何与博弈',
-        'route': '有限图、计数、permanent、半群、概率组合或有限博弈证书。',
+        'route': '有限图、计数、加法结构、permanent、半群、概率组合或有限博弈证书。',
         'names': (
         'math-lattice-box-manhattan-ordering',
         'math-rees-zero-complete-mappings',
@@ -196,6 +196,8 @@ SPECIALTY_FIELDS = {
         'math-graph-spectral-moment-certificates',
         'math-permanent-inequality-contracts',
         'math-petal-join-domination-polynomial',
+        'math-tree-outer-connected-domination',
+        'math-additive-structure-certificates',
         'math-regular-graph-low-induced-edge-count',
         'math-unfair-polynomial-trinomial-factors',
         'math-two-generator-graded-semigroup-certificates',

@@ -20,6 +20,8 @@ For the Aaronson–Ambainis influence theorem interface, use the pinned [Main-mo
 
 Use the [Walsh multilinear bridge](references/walsh-multilinear-bridge.md) to convert an explicit sign-cube truth table to a degree-minimal multilinear polynomial and verify its variance and forced-flip influences.
 
+If the actual hypothesis is a Fourier \(\ell_1\) spectral-norm bound for a \(\{0,1\}\)-valued function on \(\mathbb F_2^n\), read [the Green--Sanders version and routing note](references/green-sanders-small-spectral-norm.md) before citing a subgroup decomposition. It is not an influence or invariance transfer.
+
 ## Source-use boundary
 
 Use the current, versioned source-use cards for any theorem-specific application. For a formally published result, verify the edition and the cited statement. For a claim supported only by a preprint, check the actual claim, relevant proof steps, assumptions and version before relying on it. Unavailable evidence and out-of-scope extensions remain research leads. Review and installation states in historical records refer to their own versions.

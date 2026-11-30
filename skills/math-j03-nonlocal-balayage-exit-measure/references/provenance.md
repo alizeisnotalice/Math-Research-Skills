@@ -24,7 +24,7 @@
 |E2901|36_Borovkov_2007_On exit times of Levy-driven Ornstein--Uhlenbeck processes.pdf|P-e346f8f15fb01ffb|adjacent|全文12页已读。特定Lévy驱动OU过程的上穿停时与overshoot变换；Theorem 1需E log(1+|L1|)<∞、非零正跳分量、K>0、φ(K)=∞，K=∞证明引用Novikov (2003)，有限K用截断/UI。只作退出时例，不是一般空间退出测度/非局部balayage。SHA卡：audit_current/shared-reading/revise_jk/e346f8f15fb01ffb88db4c143dd9acbd2ba5b644ca2d97ba838da2bffbaafcf0.json。|
 |E2902|40_Haibo_2020_Nonlocal controllability of fractional measure evolution equ【题录】.txt|R-a3c63167778182a5|pending|尚未人工筛选|
 |E2903|12_Aleksian_2025_Freidlin-Wentzell type exit-time estimates for time-inhomoge.pdf|P-51f9f6bdc81fc499|pending|尚未人工筛选|
-|E2904|39_Maria_2020_Correction to_ On Balayage and B-Balayage Operators【题录】.txt|R-bfe6db123535e8ac|pending|尚未人工筛选|
+|E2904|39_Maria_2020_Correction to_ On Balayage and B-Balayage Operators【题录】.txt|R-bfe6db123535e8ac|citation-only|对应原件 SHA-256 `98505df1c1392212895c2697fc67590c0e0d1139f8cb2ecacf336c3a978719e5` 已核验，CMFT 20 (2020), 353, DOI 10.1007/s40315-020-00307-y，物理页 1。该 notice 只把原文题名的拼写 `Balayaga` 更正为 `Balayage`，不修正定义、定理、证明或算子。不能作为本技能任何 balayage 或退出测度结论的依据。|
 |E2905|15_Zhang_2018_Mean exit time for stochastic dynamical systems driven by te.pdf|P-b052893ac0b93e21|pending|尚未人工筛选|
 |E2906|38_Natalia_2024_Balayage, equilibrium measure, and Deny’s principle of posit.pdf|P-339d6c3fbbd5101d|pending|尚未人工筛选|
 |E2907|03_Kwon_2022_Exit game with private information.pdf|P-252ebe1bb768018f|pending|尚未人工筛选|

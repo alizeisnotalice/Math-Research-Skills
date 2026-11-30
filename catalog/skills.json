@@ -58,8 +58,8 @@
     {
       "key": "discrete-combinatorics-games",
       "label": "图论、组合、离散几何与博弈",
-      "route": "有限图、计数、permanent、半群、概率组合或有限博弈证书。",
-      "count": 22
+      "route": "有限图、计数、加法结构、permanent、半群、概率组合或有限博弈证书。",
+      "count": 24
     },
     {
       "key": "complexity-tensor-transfer",
@@ -72,7 +72,7 @@
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 121,
+    "research-specialists": 123,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
@@ -205,6 +205,15 @@
       "category": "methods",
       "path": "skills/math-a04-shared-nonanticipative-mip/SKILL.md",
       "family": "a"
+    },
+    {
+      "name": "math-additive-structure-certificates",
+      "title": "有限加法结构证书",
+      "description": "对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。适用于加法组合中的有限结构证书。",
+      "category": "research-specialists",
+      "path": "skills/math-additive-structure-certificates/SKILL.md",
+      "specialty": "discrete-combinatorics-games",
+      "specialty_label": "图论、组合、离散几何与博弈"
     },
     {
       "name": "math-ag-divisor-intersection-ledger",
@@ -2078,6 +2087,15 @@
       "path": "skills/math-torus-packet-spectral-density/SKILL.md",
       "specialty": "analysis-geometry-pde",
       "specialty_label": "调和、几何与泛函分析及 PDE"
+    },
+    {
+      "name": "math-tree-outer-connected-domination",
+      "title": "Tree total outer-connected domination",
+      "description": "Compute and certify the total outer-connected domination number of a finite tree, including a minimum witness and the source lower bound.",
+      "category": "research-specialists",
+      "path": "skills/math-tree-outer-connected-domination/SKILL.md",
+      "specialty": "discrete-combinatorics-games",
+      "specialty_label": "图论、组合、离散几何与博弈"
     },
     {
       "name": "math-tube-maximal-transfer",

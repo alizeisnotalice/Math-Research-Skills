@@ -151,7 +151,7 @@
 
 ## 图论、组合、离散几何与博弈
 
-有限图、计数、permanent、半群、概率组合或有限博弈证书。
+有限图、计数、加法结构、permanent、半群、概率组合或有限博弈证书。
 
 - [math-lattice-box-manhattan-ordering](../../math-lattice-box-manhattan-ordering/SKILL.md) · Exhaustively optimize or validate a Manhattan-length ordering of all points in a small integer box.
 - [math-rees-zero-complete-mappings](../../math-rees-zero-complete-mappings/SKILL.md) · Verify the explicit even-index complete mapping of a finite Rees 0-matrix semigroup over Z/2Z with identity diagonal.
@@ -160,6 +160,8 @@
 - [math-graph-spectral-moment-certificates](../../math-graph-spectral-moment-certificates/SKILL.md) · Compute adjacency trace moments and short-cycle counts of finite simple graphs, and exact integral circulant spectra and energy by Ramanujan sums.
 - [math-permanent-inequality-contracts](../../math-permanent-inequality-contracts/SKILL.md) · Audit finite permanent inequalities for stochastic matrices and symmetrizable inverse M-matrices, retaining each source theorem's hypotheses and equality scope.
 - [math-petal-join-domination-polynomial](../../math-petal-join-domination-polynomial/SKILL.md) · Exhaustively verify the finite domination-polynomial identity for a clique joined to repeated copies of a small petal graph.
+- [math-tree-outer-connected-domination](../../math-tree-outer-connected-domination/SKILL.md) · Compute and certify the total outer-connected domination number of a finite tree, including a minimum witness and the source lower bound.
+- [math-additive-structure-certificates](../../math-additive-structure-certificates/SKILL.md) · 对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。适用于加法组合中的有限结构证书。
 - [math-regular-graph-low-induced-edge-count](../../math-regular-graph-low-induced-edge-count/SKILL.md) · Exhaustively count finite vertex subsets whose induced subgraph has at most a given number of edges, while checking regularity.
 - [math-unfair-polynomial-trinomial-factors](../../math-unfair-polynomial-trinomial-factors/SKILL.md) · Apply the trinomial case of the unfair 0–1 polynomial theorem after checking its normalized finite-support and nonnegative-coefficient hypotheses.
 - [math-two-generator-graded-semigroup-certificates](../../math-two-generator-graded-semigroup-certificates/SKILL.md) · 精确计算双生成分层数值半群的 Wilf 型有限不等式，或枚举给定数值半群分解为不可约超半群交集的长度。

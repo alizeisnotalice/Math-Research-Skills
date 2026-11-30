@@ -4,6 +4,8 @@ All 87 assigned catalogue records M0258–M0344 are listed below. Inclusion is n
 
 Current extraction: 44 local PDFs (including 2 incomplete fragments); 43 identities verified from a first page; 31 complete source texts read; 5 partial reads; 41 not yet acquired; 2 retrieval failures/redirects; 1 identity check pending; 51 not read; 36 source cards. M0260 is a fully read conference contribution, not a claim to have read the edited volume; M0290 is the fully read 25-page arXiv paper later published in a proceedings volume. M0284 local and journal versions are distinct; equivalence is unverified. M0261 local 23-page author manuscript and 22-page published chapter, M0272 local seven-page manuscript and four-page journal contribution, and M0340/M0342 local arXiv v1 manuscripts are kept version-distinct; equivalence is not asserted. M0295 physical p. 20 is publisher end/ad matter beyond the 19-page article. The table preserves the reader inventory; additional unimported acquisition candidates may exist in the global download ledger. Reader-side pending fields do not replace the independent audit verdict.
 
+**Wave-18 recovery note.** The table deliberately retains its historical M0289 `not_yet_acquired` / `not_read` state and all headline counts. A locally recovered arXiv v1 and the publication record are routed in [the historical centroid-publication card](historical-centroid-publication-routes.md); its targeted pp. 1–2 extraction is neither a new W11 full-text reading nor an assertion that the preprint and published text are page-equivalent.
+
 | ID | Title | Year | Acquisition | Identity | Reading |
 |---|---|---:|---|---|---|
 | M0258 | Weak and strong moments of random vectors | 2011 | downloaded_pdf | verified_pdf_identity | fulltext_read |

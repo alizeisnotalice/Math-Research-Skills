@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 289 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 291 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -133,6 +133,7 @@
 | 技能 | 用途 |
 | --- | --- |
 | [euclidean-tensor-geometry](../skills/euclidean-tensor-geometry/SKILL.md) | Apply or audit OpenAI family 379 Euclidean tensor prices, Strassen spectral invariants, and common-placement network bounds in arithmetic complexity and combinatorics. 中文触发：欧几里得张量几何、张量价格、渐近谱、跨割下界。Do not use for generic tensor numerics or classical maximal operators without a proved model bridge. |
+| [math-additive-structure-certificates](../skills/math-additive-structure-certificates/SKILL.md) | 对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。适用于加法组合中的有限结构证书。 |
 | [math-ag-divisor-intersection-ledger](../skills/math-ag-divisor-intersection-ledger/SKILL.md) | 对已给定的精确除子、公共解消与交叉数表核验局部代数几何接口；不构造几何对象或采纳丰度/Iitaka 主定理。 支持点吹起中零循环的整系数推拉。 |
 | [math-algebraic-group-logarithm-distance](../skills/math-algebraic-group-logarithm-distance/SKILL.md) | 对给定代数点的对数与代数 Lie 子空间，按交换代数群或仿射代数群模型核对距离下界的各自前提。 |
 | [math-algebraic-transfer-certificates](../skills/math-algebraic-transfer-certificates/SKILL.md) | 核对已给定的余留映射、整系数转移、链提升、格拼接或有限对称张量资料。适用于 Gersten 与 Milnor 障碍、升 HNN 扩张的同调输入和纤维函子条件。 |
@@ -246,6 +247,7 @@
 | [math-syracuse-exact-words](../skills/math-syracuse-exact-words/SKILL.md) | Verify a supplied finite valuation word for the accelerated positive odd 3x−1 Syracuse map, including its exact source and affine identity. Do not use it to infer predecessor density or a Collatz-type conjecture. |
 | [math-three-strip-token-bound](../skills/math-three-strip-token-bound/SKILL.md) | Certify the finite three-strip/token boundary bound for a sequence of equal-cardinality planar threshold cuts with matched exchanges; not a halving-line asymptotic solver. |
 | [math-torus-packet-spectral-density](../skills/math-torus-packet-spectral-density/SKILL.md) | 对给定有理分段仿射扭转与有限角向 Fourier 包，精确计算模一推前的阶梯谱密度、色间正交门槛和可选 L1 密度差。 |
+| [math-tree-outer-connected-domination](../skills/math-tree-outer-connected-domination/SKILL.md) | Compute and certify the total outer-connected domination number of a finite tree, including a minimum witness and the source lower bound. |
 | [math-tube-maximal-transfer](../skills/math-tube-maximal-transfer/SKILL.md) | Transfer a specified three-dimensional tube or curved extension packet estimate through its declared maximal, capacity, and level-set interfaces. Not a generic Kakeya, restriction, or incidence certificate. |
 | [math-two-generator-graded-semigroup-certificates](../skills/math-two-generator-graded-semigroup-certificates/SKILL.md) | 精确计算双生成分层数值半群的 Wilf 型有限不等式，或枚举给定数值半群分解为不可约超半群交集的长度。 |
 | [math-unfair-polynomial-trinomial-factors](../skills/math-unfair-polynomial-trinomial-factors/SKILL.md) | Apply the trinomial case of the unfair 0–1 polynomial theorem after checking its normalized finite-support and nonnegative-coefficient hypotheses. |
