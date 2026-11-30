@@ -46,3 +46,4 @@ Bimatrix Games*，本机原件 SHA-256
 
 - [玩家角色归一化的精确后悔值传递](references/player-role-normalization.md)
 - [离散滤波器与连续指数轨迹的一步误差账本](references/filter-discretization-bridge.md)
+- [多尺度指数核的有限权重与残差证书](references/multiscale-exponential-kernel.md)：当需要组合有限个几何指数滤波器时，精确核对尺度权重、两条残差恒等式的系数以及论文中的 \(L^1\) 残差上界链；它不替代任何连续 Volterra 或全局均衡结论。

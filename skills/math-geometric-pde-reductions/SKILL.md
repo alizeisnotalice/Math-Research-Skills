@@ -33,6 +33,7 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 - [Small-mass gain bound](references/openai-small-mass-gain-bound.md)
 - [Sobolev homeomorphism regular points](references/openai-sobolev-homeomorphism-regular-points.md)
 - [Two-Cauchy-pair scalarization](references/openai-two-cauchy-pair-scalarization.md)
+- [八叶坐标层压证书](references/openai-eight-leaf-coordinate-laminate.md)。对调用者给定的有理数 (M,\alpha_i,d_i) 和开叶区间，逐层复算三次等权坐标连接，把八个标量叶严格归约至目标对角三元组。它只认证该有限连接树，不构造可测场、极限或边界测量等价。
 - [Affine-maximal section balance in dimensions 3--9](references/openai-wave4-geob2-affine-bernstein-balance.md)
 - [Flow lenses for filtered closed-geodesic Morse data](references/openai-wave4-geob2-closed-geodesic-flow-lenses.md)
 - [Triangular logarithmic-Jacobian correction for a Kähler chart](references/openai-wave4-geob2-kahler-uniformization.md)

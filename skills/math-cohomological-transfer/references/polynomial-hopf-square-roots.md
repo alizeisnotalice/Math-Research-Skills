@@ -26,15 +26,18 @@ Finally, Cartan gives
 \]
 If every positive operation kills \(z^2\), Frobenius injectivity forces \(Sq_*^a z=0\) for every \(a>0\).
 
-## Exact finite models
+## Exact finite presentation gate
 
-The replay script verifies the coproduct algebraically in two small connected graded models.
+`scripts/check_polynomial_hopf_square_root.py` accepts a finite JSON presentation of a graded polynomial algebra over \(\mathbb F_2\): positive-degree variables, a coproduct for every variable, and a candidate polynomial. It expands the displayed coproducts exactly in characteristic two and checks:
 
-* In \(\mathbb F_2[x,y]\), with \(|x|=1\), \(|y|=2\), \(x\) primitive and \(\overline\Delta y=x\otimes x\), the class \(x^2\) is a decomposable primitive and its root \(x\) is primitive.
-* In \(\mathbb F_2[x,y]/(x^2)\) with the same formulas, \(y^2\) is a decomposable primitive while \(y\) is not primitive: its reduced coproduct is \(x\otimes x\ne0\), whose square is zero. This is a boundary counterexample showing why polynomiality (equivalently here, Frobenius injectivity) cannot be removed.
+1. the listed generator coproducts satisfy the two counit conditions, homogeneity, and coassociativity;
+2. the candidate is nonzero, positive-degree, decomposable, and primitive; and
+3. every exponent is even, and the exact coefficientwise square root is primitive.
+
+For example, in \(\mathbb F_2[x,y]\), with \(|x|=1\), \(|y|=2\), \(x\) primitive, and \(\overline\Delta y=x\otimes x\), the class \(x^2\) is a decomposable primitive and its root \(x\) is primitive. The rejected companion uses \(y^2\): it is a square but is not primitive, since its coproduct has the nonzero cross-term \(x^2\otimes x^2\).
 
 ## Source and boundary
 
 Distilled from *The Stable Hurewicz Image of the Sphere at Two*, Lemma 2.9, PDF p. 13; pinned local PDF SHA-256 `4234ea3418d229fb128003bf03c65398c2be92bb94878f7969bbfde9f99b2116`, official version [OpenAI/math preprint](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Stable-Hurewicz-Image-of-the-Sphere-at-Two-September-25-2026/paper.pdf).
 
-The source applies its algebra hypothesis to particular infinite-loop-space homology algebras. This note does **not** verify those presentations, any Steenrod action on a new input, or the paper's later mapping-cone and stable-Hurewicz arguments.
+The source applies its algebra hypothesis to particular infinite-loop-space homology algebras. This finite algebraic certificate does **not** verify that a presentation is homology of a space, identify polynomial generators in a new example, verify a Steenrod/Cartan action, or prove the paper's later mapping-cone and stable-Hurewicz arguments.

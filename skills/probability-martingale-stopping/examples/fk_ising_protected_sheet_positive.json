@@ -1,0 +1,10 @@
+{
+  "min_branch_probability": "1/4",
+  "min_base_norm_sq": "1",
+  "max_square_error_sq": "1/4",
+  "base": ["1", "0"],
+  "branches": [
+    {"probability": "1/2", "value": ["6/5", "0"]},
+    {"probability": "1/2", "value": ["4/5", "0"]}
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: math-m05-cut-metric-construction
-description: 在有限树分解上拼接二元 cut law，构造嵌套 cut 坐标图，或把有限 Lp 度量精确离散到有限坐标，核对边缘、零质量、重参数化与距离公式。
+description: 在有限树分解上拼接二元 cut law，构造嵌套 cut 坐标图，把固定 Hilbert slots 精确路由，或把有限 Lp 度量离散到有限坐标，核对边缘、零质量、逆公式与距离公式。
 ---
 
 # M05 · 有限 cut 与 Lp 度量构造
@@ -57,6 +57,18 @@ description: 在有限树分解上拼接二元 cut law，构造嵌套 cut 坐标
 对有限点集的实 (L^p) 距离，若只需把给定的点等距放入某个有限维 ℓ_p，而不要求原嵌入线性延拓，读[Lp 坐标离散化](references/lp-discretization.md)。该模式从所有点对的距离向量构造一个有限的凸组合，维数至多为点对数。
 
 输入有重复点时先合并。此模式只保留所有两点距离，并不提供比 ℓ_p 维数至多 \(\binom n2\) 更强的降维结论。它也不适用于 (p=\infty)、复 (L^p) 或要求保持原函数坐标的任务。
+
+## 有限 Hilbert block 的冻结 slot 路由
+
+当有限个 Euclidean block 各给定一个**固定的单位 slot 向量**，且需要把每块的
+slot 系数与附加标量坐标无损地重排时，读[冻结 slot 路由](references/frozen-slot-routing.md)。
+它把 \(u_n\) 精确分成 \(\langle\xi_n,u_n\rangle\xi_n+u_n^\perp\)，按原稿的
+\(C_{2m-1}=v_m,\ C_{2m}=\langle\xi_m,u_m\rangle\) 顺序输出标量，并以有理算术
+复核逆公式与所有列出点对的距离平方。
+
+这个接口只针对固定 slots 的有限坐标图。若 slots 随输入移动，或要从该有限图推出
+全局双 Lipschitz 极限、满射性、Lipschitz 等价 Banach 空间的线性非同构性，不能使用
+该检查器代替原稿 pp. 16--22 的额外论证。
 
 ## 有限 \(\ell_1\) 平移频谱与字符串列表
 

@@ -49,6 +49,8 @@ description: 分析近极值稳定性与刚性，核对亏损量、对称性、�
 
 - [Scoped reference. Attained radial defect and aligned chords](references/wave4-geoa3-tingley-defect-alignment.md)
 
+- [Finite exact certificate for supplied cube-shell isometries](references/wave26-tingley-finite-radial-extension.md)
+
 ## 文献复核采用的构件
 
 - [Zero-sum \(\ell^1\) extremizers for regular-simplex hyperplane projections](references/simplex-zero-sum-projection-extremizers.md)

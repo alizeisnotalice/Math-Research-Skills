@@ -23,7 +23,7 @@ absolute gap, or total-variation mixing without further hypotheses.
 
 ## Exact finite replay
 
-Run [the certificate](../scripts/check_diaconis_stroock_path_bound.py).  Its
+For arbitrary finite input and rational mixtures, use the [shared path certificate](../../probability-markov-spectral-mixing/references/reversible-path-congestion.md). The existing [three-state command](../scripts/check_diaconis_stroock_path_bound.py) still runs. Its
 three-state reflecting birth--death chain has
 \[
  \pi=(1/4,1/2,1/4),\quad

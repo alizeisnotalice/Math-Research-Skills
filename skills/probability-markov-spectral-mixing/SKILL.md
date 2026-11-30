@@ -20,3 +20,5 @@ For a differentiable reversible family with Gibbs law \(\pi_\theta\), account fo
 - For a positive finite row-transfer operator, use the exact trace-tail gate before treating a small square-box defect as a transfer-gap statement; use the separate parity detector only when its reflection and cone hypotheses are actually present.  The finite contracts and their boundaries are in [positive transfer interfaces](references/openai-positive-transfer-spectral.md).
 
 Further current finite interfaces are listed in [the OpenAI source cards](references/openai-wave4-pa3.md) and [SK interfaces](references/openai-sk-finite-interfaces.md). Historical material is located through [the central evidence guide](../math-research/references/evidence.md).
+
+For a single finite reversible chain, use the [exact directed path-congestion certificate](references/reversible-path-congestion.md) with supplied route mixtures, uniform shortest-path splitting, or deterministic breadth-first routes. Identify whether the target is a right or absolute spectral gap.

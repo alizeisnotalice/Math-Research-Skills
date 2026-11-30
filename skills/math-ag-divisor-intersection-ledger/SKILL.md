@@ -79,6 +79,23 @@ python3 scripts/check_convex_divisor_section_transfer.py examples/convex-divisor
 关系、共同函数域、非零乘子及完整素除子支持可用；不构造 Hodge line、弱正性、
 大除子或完整线性系。来源与边界见[有理凸除子截面转移](references/convex-divisor-section-transfer-wave25.md)。
 
+## Jet 截断与有限提升账本
+
+当一个固定的有理截面空间已给出到连续幂零加厚的限制矩阵，以及相邻商
+\(V/I^{d+1}\to V/I^d\) 的矩阵时，使用
+`scripts/check_jet_truncation_lifting.py` 逐项精确检查交换图、商映射满射和一个
+指定截面的有限阶消失：
+
+```bash
+python3 scripts/check_jet_truncation_lifting.py examples/jet-truncation-lifting-positive.json
+python3 scripts/check_jet_truncation_lifting.py examples/jet-truncation-lifting-rejected.json
+```
+
+第二例应非零退出：最后一个截断映射秩亏，且指定截面不在声明的
+\(I^3\) 中。本工具只检查由调用者给出的有理矩阵；矩阵真是 moving jet 或
+约化支撑加厚的限制、dlt/SNC、残量、混合 Hodge、半充足及环境提升定理全都是
+外部前提。见[Jet 截断有限提升契约](references/jet-truncation-lifting-wave26.md)。
+
 ## OpenAI 原稿中的方法
 
 - [Stable torus quotient: bounded metric and natural-invariant section return](references/openai-last-b-wave6.md)

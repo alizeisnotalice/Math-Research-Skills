@@ -59,6 +59,14 @@ G13 is the proposed core. G14 is a precise handoff to the existing Boolean Fouri
 
 
 
+## Finite-rank even-moment comparison
+
+When the supplied object is a finite real matrix rather than a probability-law LP, use a distinct moment route.  For an exact rational `k x l` matrix `A`, first establish `rank(A)<=n` by fraction-only row reduction.  At an even order `p=2m`, the Latała--Nayar Hadamard-power argument gives
+
+`sum_j max_i |a_ij|^(2m) <= binom(n+m-1,m) max_i sum_j |a_ij|^(2m)`.
+
+The left side is a finite strong-moment power and the largest row sum is its finite weak-moment counterpart.  The supplied checker evaluates both exactly and records pivot columns, but the recorded pivots are computational evidence for that concrete matrix, not a symbolic factorization theorem.  Lemma 5 in the source identifies the finite uniform-support random-vector version with this matrix form.  Retain the uniform-support/finite-functional bridge; weighted atoms and an infinite dual ball are not silently covered by this checker.  A moment comparison is not itself an upper-tail inequality: a separate Markov argument needs a nonnegative target and a chosen threshold.
+
 ## One-block exchangeability and its limits
 
 For the symmetric all-ones objective on a single Bernoulli cube, coordinate averaging is valid because both the k-wise class and objective are permutation invariant. The exchangeable law is represented by `S=Σ_i X_i`; its support is the integer grid `{0,…,n}` and its first k moments match `Bin(n,p)`. The primal is a finite mass LP; its exact dual is degree at most k, nonnegative on the integer sites `0,…,n−1`, and at least 1 at `n`. Complementary slackness supplies the support/zero relation. This reduction and converse lift are specific to one full symmetric block; do not replace a multi-block vector by the total count. See PYY（本机附件：`evidence/localized_markdown/2c8b0f6f4b43fb92_EXSRC-b7060e8a46c8c70d.md`）, physical pp.8–10 and p.29.

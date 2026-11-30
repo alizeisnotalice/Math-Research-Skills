@@ -16,6 +16,8 @@ For an explicitly supplied triangular complex, use [the exact checker](scripts/c
 
 The source is a preprint. This skill rederives the finite cancellation only; it does not certify its paper’s strip-mass theorem or the mutually dependent Family 237 transfer chain.
 
+For the separate, fully occupied disk-matching skeleton behind a two-mark cylinder contraction, use [the marked-pair connectivity checker](scripts/check_honeycomb_marked_pair_connectivity.py).  It enumerates two noncrossing matchings on a supplied even cyclic cut and applies the source's spin selector: the two marked slots must lie in the same component, and every additional (unmarked) component has zero loop value at \(k=e^{3\pi i/4}\).  It does **not** evaluate vacuum weights, vacancies, Yang--Baxter boxes, contour integrals, or a cylinder/plane polygon mass; read [the finite marked-pair scope](references/openai-marked-pair-connectivity.md) before using its output.
+
 ## OpenAI 原稿中的方法
 
 - [Held honeycomb transfer references](references/wave4-probability-b-held-bridges.md)
@@ -25,3 +27,5 @@ The source is a preprint. This skill rederives the finite cancellation only; it 
 [Family 237 finite tile and port bookkeeping](references/openai-family237-finite-tile-flux.md) records the finite boundary and phase identities and their exact fixtures.
 
 [Six-tile slit flux](references/openai-slit-flux-six-tile.md) adds one separately scoped finite marked-edge identity.  Run `python3 scripts/check_honeycomb_slit_hexagon.py examples/hexagon-marked-internal-cut.json`; it applies only to that six-tile cycle audit, not to an arbitrary polygon-nest domain.
+
+[Finite marked-pair connectivity](references/openai-marked-pair-connectivity.md) is a different finite operation: it checks the two marked boundary groupings of a pair of disk matchings and must not be promoted to a bridge renewal or a one-arc bound.

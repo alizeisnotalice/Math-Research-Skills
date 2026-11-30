@@ -38,6 +38,7 @@ description: 核验算子代数中的幺正压缩修复、平移卷积核、谱�
 - [Trace-cone alignment and approximate-intertwining reference](references/trace-cone-intertwining.md)
 - [Trace, rank, and finite partition interfaces from OpenAI operator-algebra sources](references/trace-rank-and-absorption.md)
 - [Finite positive Virasoro coefficient rule](references/virasoro-coefficient-rule.md)
+- [Finite Virasoro loop-mode relations](references/openai-virasoro-finite-mode-relations.md).  Given an exact finite paired state space and selected Laurent modes, run `scripts/check_virasoro_mode_relations.py` to verify the \(\mu,R\) adjoint/commutator assumptions and the finite Witt actions.  This precedes, but does not perform, the sources' quantization or constraint proof.
 
 - [Finite Heisenberg matrix-unit sector](references/openai-direct-wave-2.md)
 - [Finite symmetry, Fock, CP, and loop-trace components](references/openai-finite-symmetry-fock-cp-2026.md)

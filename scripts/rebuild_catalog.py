@@ -31,6 +31,7 @@ RUNTIME_SKILLS = {
     'math-discrete-proof-transfer': ['probability-nonlinear-law-dynamics', 'math-binary-matroid-certificates'],
     'probability-concentration-chaining': ['probability-martingale-stopping'],
     'probability-martingale-stopping': ['probability-measure-convergence'],
+    'probability-spectral-perturbation-certificates': ['probability-markov-spectral-mixing'],
     'probability-variational-limits': ['math-d02-gibbs-entropy-duality'],
     'probability-bernoulli-extremal-orders': ['probability-moment-polynomial-duality'],
     'math-geometric-pde-reductions': ['python-math'],

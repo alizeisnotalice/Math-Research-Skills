@@ -41,3 +41,5 @@ reversibility to be checked exactly.
 
 Historical evidence outside the installed package is located through
 [the evidence guide](../math-research/references/evidence.md).
+
+For the right spectral gap of one finite reversible chain via ordered paths, use the [shared path-congestion certificate](../probability-markov-spectral-mixing/references/reversible-path-congestion.md). The historical single-chain command remains available through its original filename.

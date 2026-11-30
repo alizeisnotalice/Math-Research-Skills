@@ -39,3 +39,5 @@
 [第 24 批已核验构件](verified-components-wave24.md)登记 3 份历史原件实际采用的工具和条件。
 
 [第 25 批已核验构件](verified-components-wave25.md)登记 2 份历史原件实际采用的工具和条件。
+
+[第 26 批已核验构件](verified-components-wave26.md)登记 2 份历史原件实际采用的工具和条件。

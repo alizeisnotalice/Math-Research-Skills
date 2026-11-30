@@ -124,3 +124,7 @@
 ## 第 25 批构件复核
 
 - fixed 4a7bc8ab0bc770e71a259b7966c500496b99010a; current master checked 2026-11-30，物理页 physical p. 5; PDF 37 pages。finite product conditioning and KL additivity; depends on a supplied full-support rational product law and supplied zero rectangle. Exact dyadic KL-budget certificate only. It does not establish KL stability, Gaussian rounding, Lemma 3.2, or Theorem 1.1.。 [math-logrank-rectangle-rank-halving](../../math-logrank-rectangle-rank-halving/references/product-conditioning-kl-budget.md) · [固定原稿](https://github.com/google-research/google-research/blob/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/logrank_conjecture/paper.pdf)
+
+## 第 26 批构件复核
+
+- local original = Google fixed release 4a7bc8ab0bc770e71a259b7966c500496b99010a; current master d726dacd9a94e2aef5554e51f5e5de0ae5d97149, PDF SHA-256 32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337，物理页 physical p. 18 of 41。Lemma 3.3 finite rational multiscale exponential-kernel weight/residual accounting; excludes Fourier/Plancherel, Volterra feasibility, stopping, and global 1/5-NE claims.。 [math-bimatrix-kite-mixing](../../math-bimatrix-kite-mixing/references/multiscale-exponential-kernel.md) · [固定原稿](https://github.com/google-research/google-research/blob/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf)

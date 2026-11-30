@@ -14,6 +14,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 - **有限 \([n/m]\) 指数 Padé 与 Hurwitz 余项：** 用 [Prévost–Hurwitz](../math-prevost-hurwitz-pade-remainder/SKILL.md) 核对接触阶及有符号余项，保留 \(H_s\)、对数和 Hurwitz 值。
 - **多重 Laguerre、Hankel、Meijer G 或行列式候选：** 分别用 [多重 Laguerre 逼近](../math-gamma-multiple-laguerre-approximants/SKILL.md)、[Hankel 正矩工具](../math-hankel-pade-certificates/SKILL.md)、[Meijer G 保守矩阵场](../math-gamma-meijer-cmf/SKILL.md) 或 [OpenAI 算术行列式构造](../math-openai-arithmetic-determinants/SKILL.md)。先分开记录原始系数、共同约分、余项和高度。
 - **给定指标的严格有限证据：** 用 [Brent–McMillan 有理区间](references/brent-mcmillan-enclosure.md)、[Poisson 调和区间](references/poisson-harmonic-enclosures.md)、[Elsner 变换](references/elsner-transform.md)、[混合形式和高度](references/mixed-log-height-audit.md)、[有限有理级数](references/finite-rational-series.md) 或下列 Gregory 系数区间。
+- **Mortici 二次有理对数加速：** 用 [Mortici 二次种子](references/mortici-quadratic-asymptotic-seed.md) 得到高阶数值起点，再用独立严格区间验收。它只有渐近结论，不能产生有限余项、分母排除或无理性结论。
 - **二进制位数 Vacca 截断：** 用 [Vacca 有理级数](references/finite-rational-series.md) 的精确部分和和分块正尾界。它适于有限有理候选排除；其 LCM 并未给出缩小的整线性形式。
 - **无对数的有限 Bernoulli 包络：** 用 [Bernoulli 包络区间](references/blagouchine-bernoulli-enveloping-interval.md)。它给出相邻两项之间的严格有理端点；级数本身发散，故只能在指定有限阶使用。
 - **阶乘截断的分数部分：** 用 [Hančl–Kristensen 精确残数](references/hancl-kristensen-factorial-fractional-criterion.md) 生成 \(A_N\) 的有限有理分数部分。沿此判据推出 γ 无理性，需要另证整条序列具有无理聚点或无穷多个聚点。
@@ -76,6 +77,19 @@ python3 -B scripts/bernoulli_enveloping_gamma_interval.py --terms 2 --self-test
 这给出 \(23/40<\gamma<1459/2520\)。端点和递推均用 `Fraction` 精确计算；
 公式、版本和发散边界见 [Bernoulli 包络说明](references/blagouchine-bernoulli-enveloping-interval.md)。
 它只能提供给定 \(N\) 的有限区间，不能建立整系数形式、非零性或 \(\gamma\) 无理性。
+
+### Mortici 二次有理对数种子（非认证）
+
+Mortici 的二次修正保留一个精确有理数的对数，并有
+\(n^5(\mu_n-\gamma)\to3959/806400\)。它适合在严格核验之前快速取得
+数值种子，但该极限不是有限阶误差界。
+
+```sh
+python3 -B scripts/mortici_quadratic_gamma_seed.py --n 1000 --precision 80
+```
+
+输出的 `mu_decimal` 不能作为已认证的 \(\gamma\) 小数，也不支持任何分母
+下界。需要这些结论时改用 [Brent--McMillan 有理区间](references/brent-mcmillan-enclosure.md)。
 
 ### Base-​B Addison 正项区间
 

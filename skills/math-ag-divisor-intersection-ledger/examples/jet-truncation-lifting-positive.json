@@ -1,0 +1,21 @@
+{
+  "attestations": {
+    "evaluations_are_actual_restrictions_to_the_stated_thickenings": true,
+    "quotient_maps_are_the_stated_consecutive_truncations": true,
+    "one_common_section_space_and_bases_are_fixed": true,
+    "geometric_hypotheses_for_the_source_lifting_argument_are_supplied": true
+  },
+  "source_dimension": 3,
+  "ideal_powers": [1, 2, 3],
+  "evaluations": [
+    [["1", "0", "0"]],
+    [["1", "0", "0"], ["0", "1", "0"]],
+    [["1", "0", "0"], ["0", "1", "0"], ["0", "0", "1"]]
+  ],
+  "truncation_maps": [
+    [["1", "0"]],
+    [["1", "0", "0"], ["0", "1", "0"]]
+  ],
+  "claimed_section": ["0", "0", "1"],
+  "claimed_ideal_power": 2
+}

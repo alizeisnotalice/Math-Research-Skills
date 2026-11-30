@@ -37,6 +37,7 @@ Read the [crossing ledger](references/time-uniform-crossing.md) for maximal-tail
 ## OpenAI 原稿中的方法
 
 - [Wave 4 PA3: massive-interface scalar and martingale interface](references/openai-wave4-pa3.md)
+- [Protected two-branch sheet ledger for the thermal FK--Ising fermion](references/openai-wave26-fk-ising-protected-sheet.md)
 
 ## 文献复核采用的构件
 

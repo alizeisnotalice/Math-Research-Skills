@@ -111,7 +111,7 @@
 | [math-m02-separation-support-certificate](../skills/math-m02-separation-support-certificate/SKILL.md) | 构造 Hahn–Banach 分离或支撑函数证书，检查闭性、拓扑和分离方向。 |
 | [math-m03-near-extremizer-stability](../skills/math-m03-near-extremizer-stability/SKILL.md) | 分析近极值稳定性与刚性，核对亏损量、对称性、距离和紧性缺口。 |
 | [math-m04-measurable-supremum-selection](../skills/math-m04-measurable-supremum-selection/SKILL.md) | 处理可测上确界、解析投影和可测选择，核对参数空间、可测性及选择器范围。 |
-| [math-m05-cut-metric-construction](../skills/math-m05-cut-metric-construction/SKILL.md) | 在有限树分解上拼接二元 cut law，构造嵌套 cut 坐标图，或把有限 Lp 度量精确离散到有限坐标，核对边缘、零质量、重参数化与距离公式。 |
+| [math-m05-cut-metric-construction](../skills/math-m05-cut-metric-construction/SKILL.md) | 在有限树分解上拼接二元 cut law，构造嵌套 cut 坐标图，把固定 Hilbert slots 精确路由，或把有限 Lp 度量离散到有限坐标，核对边缘、零质量、逆公式与距离公式。 |
 | [math-m06-covering-space-obstructions](../skills/math-m06-covering-space-obstructions/SKILL.md) | 核验覆盖空间、秩一局部系与有限复形中的拓扑或全纯凸性障碍，重点检查提升、扭曲同调、周期覆盖与 CW 维数是否真正匹配。 |
 | [math-m07-planar-current-height-duality](../skills/math-m07-planar-current-height-duality/SKILL.md) | 在有限平面 XY 图上把整数 Fourier 电流精确转为 Bessel 高度与积分连接，核对边界、源项、孔洞周期和规范变换。适用于有限图身份，不给出临界指数或尺度极限。 |
 | [math-m08-hamiltonian-fixed-locus-transfer](../skills/math-m08-hamiltonian-fixed-locus-transfer/SKILL.md) | 用有限阶或 involution Hamiltonian 映射上的不变小扰动，将干净固定子流形的固定点问题转为其上的临界点问题，并核验短周期排除与非退化块。 |

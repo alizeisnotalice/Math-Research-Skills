@@ -25,6 +25,12 @@ description: 核对已给定的余留映射、整系数转移、链提升、格�
 
 输出原输入、用到的关系、可直接推出的局部条件，以及仍须提供的独立同调、几何或范畴假设。
 
+## 有限加法求值余代数
+
+纤维函子原稿的 Proposition 3.2 需要把有限加法群的函数代数与一个截断多项式余代数比较时，可对明示的素域有限实例运行 `scripts/finite_additive_coalgebra.py --input FILE`。输入为素数 `prime` 与 `support`；工具精确检查加法闭包、特征幂大小、Vandermonde 求值秩和所有有限二项式余代数恒等式，并输出消失多项式。
+
+这个工具只认证输入支集上的有限求值计算。它不在任意代数闭域中构造嵌入，不产生有理 `U`-模或等变向量丛，也不证明 tilting、强对称幺半性或高 Verlinde 范畴的 fiber functor。超曲面原稿的模四 Milnor 格拼接仍必须保留其完整格、Seifert 形式和强逼近假设，不能以此有限测试替代。见[有限加法求值余代数](references/openai-wave26-finite-additive-coalgebra.md)。
+
 ## OpenAI 原稿中的方法
 
 - [anisotropic-local finite-defect reduction](references/openai-final-wave7.md)
@@ -37,3 +43,4 @@ description: 核对已给定的余留映射、整系数转移、链提升、格�
 - [Integral coefficient K-theory transfer obstruction](references/openai-wave5-gersten-integral-transfer.md)
 - [Finite symmetric tensor fiber-functor proposal](references/wave5-openai-residual03-fiber-functors.md)
 - [Exact finite transport witnesses](references/openai-wave19-finite-transport-witnesses.md)
+- [Finite additive evaluation coalgebra](references/openai-wave26-finite-additive-coalgebra.md)

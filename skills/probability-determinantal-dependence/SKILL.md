@@ -50,3 +50,14 @@ The optional attachments named here are available in the original local installa
 ## OpenAI 原稿中的方法
 
 - [Wave 4 PA3: double-dimer transfer crossing interface](references/openai-wave4-pa3.md)
+
+### Finite double-dimer seam potential
+
+For a finite rectangular square-grid sanity check of the geometric part of the
+half-plane double-dimer argument, run
+`python scripts/double_dimer_seam_potential.py --width 4 --height 4 --seam-x 3/2 --a 1/4 --b 11/4`.
+It exhaustively enumerates ordered pairs of uniform perfect matchings and
+checks the simple-loop interval-intersection and nesting-parity identities
+used in equations (16) and (25) of the scoped source.  It is an exact finite
+configuration audit only: it supplies neither the transfer estimates nor the
+marked-cap positivity/tightness/scaling-limit claims.

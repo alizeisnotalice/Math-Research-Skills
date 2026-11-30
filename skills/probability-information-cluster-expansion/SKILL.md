@@ -37,3 +37,5 @@ Use available local mathematical tools for coefficient checks, finite examples, 
 - [Wave 4 PA3: power-mean tree insertion interface](references/openai-wave4-pa3.md)
 
 - [Finite-cell thermodynamic interface](references/openai-finite-cell-thermodynamics.md)
+
+- [Diluted-spin-glass finite factor-tree interface](references/openai-diluted-spin-glass-factor-tree.md).  For a finite positive rational **tree** factor graph, run `scripts/tree_factor_graph_cavity_certificate.py` to check the local cavity normalizers by an independent exhaustive partition sum.  It rejects cycles and has no loopy-BP or thermodynamic-limit conclusion.

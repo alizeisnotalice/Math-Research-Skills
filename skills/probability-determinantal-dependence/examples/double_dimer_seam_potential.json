@@ -1,0 +1,9 @@
+{
+  "width": 4,
+  "height": 4,
+  "seam_x": "3/2",
+  "a": "1/4",
+  "b": "11/4",
+  "claim_checked": "For every ordered pair of uniform finite-grid dimer covers, each alternating loop has interval intersection in {-1,0,1}; its rank-signed seam potential obeys OpenAI equation (25).",
+  "not_checked": "The transfer-matrix bounds, marked-cap positivity, tightness, and any scaling-limit conclusion."
+}

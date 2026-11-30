@@ -1576,7 +1576,7 @@
     {
       "name": "math-m05-cut-metric-construction",
       "title": "M05 · 有限 cut 与 Lp 度量构造",
-      "description": "在有限树分解上拼接二元 cut law，构造嵌套 cut 坐标图，或把有限 Lp 度量精确离散到有限坐标，核对边缘、零质量、重参数化与距离公式。",
+      "description": "在有限树分解上拼接二元 cut law，构造嵌套 cut 坐标图，把固定 Hilbert slots 精确路由，或把有限 Lp 度量离散到有限坐标，核对边缘、零质量、逆公式与距离公式。",
       "category": "methods",
       "path": "skills/math-m05-cut-metric-construction/SKILL.md",
       "family": "m"
@@ -2517,7 +2517,10 @@
       "title": "Spectral perturbation and strict gap certificates",
       "description": "Audit finite reversible chains and finite-dimensional spectral families for gap, crossing, derivative, response, or rigorously enclosed eigenvalue claims.",
       "category": "probability",
-      "path": "skills/probability-spectral-perturbation-certificates/SKILL.md"
+      "path": "skills/probability-spectral-perturbation-certificates/SKILL.md",
+      "requires": [
+        "probability-markov-spectral-mixing"
+      ]
     },
     {
       "name": "probability-stationary-law-interfaces",

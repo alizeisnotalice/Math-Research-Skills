@@ -10,7 +10,7 @@ description: 核验链复形权截断、Mayer–Vietoris 条件、图状神经�
 - [约化 cobar 的权与稀疏屏障](references/normalized-cobar-screen.md)。对给定权数据运行 `scripts/check_normalized_cobar_budget.py`，核对归一化、内部权支撑和相邻次数的加性比较。
 - [Mayer–Vietoris 与同调类存活](references/mayer-vietoris-survival.md)。给定有限覆盖，分别核对包含映射在约化同调上的零条件。
 - [图状神经上的一维上链延拓](references/graph-nerve-extension.md)。给定相对覆盖及图状神经，检查子图包含、重数和零延拓。
-- [特征二的 primitive 平方根](references/polynomial-hopf-square-roots.md)。核对多项式 Hopf 展示和 primitive 的可分解性，再使用平方根转移。
+- [特征二的 primitive 平方根](references/polynomial-hopf-square-roots.md)。对有限给定的连通分次多项式 Hopf 展示，运行 `scripts/check_polynomial_hopf_square_root.py`，精确核对生成元余乘法的余单位、分次和余结合性，以及给定可分解 primitive 的平方根仍为 primitive；不核验 Steenrod 作用、空间实现或稳定 Hurewicz 结论。
 - [球谱映射的条件局部化](references/completion-factorization.md)。先验证正高度 Morava-K 局部性，再使用给定的完备化和局部化普遍性质。
 - [连续张量的逐素纤维消失](references/successive-tensor-vanishing.md)。给定 Noetherian 基环、相干性和逐素纤维条件，再核对有限阶段为零的推导。
 - [有限逆系统投影](references/enomoto-inverse-system-projection.md)。对有理矩阵给出的有限向量空间逆链，精确计算逆极限和每个投影的秩。它只核验有限截面，不能把每个有限截面的结果当作无限逆系统的嵌入证书。

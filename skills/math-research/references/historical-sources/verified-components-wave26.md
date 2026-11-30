@@ -1,0 +1,19 @@
+# 已核验的历史文献构件 · 第 26 批
+
+每条记录给出所采用局部构件、可执行入口、版本与物理页。
+
+## On the Littlewood-Paley-Rubio de Francia Inequality for the Bounded Vilenkin Systems
+
+- 原件 SHA-256 `f1116e2ed1a8b6dc6415026b90eb9d5060cec7de800519e86eed788e90b2a186`。物理页 1-2,6-7,10-11。
+- 版本与范围。published: Sbornik: Mathematics 212(10) (2021), 1491-1502, DOI 10.1070/SM9482; local locator arXiv:2106.00071v2。
+- 复核记录。2026-11-30T21:04:34+08:00。adopted-local。component。
+- 已采用构件。finite Walsh/Vilenkin-prefix p=2 block-energy gate; normalized Haar measure, finite bounded-Vilenkin prefix, pairwise-disjoint contiguous integer-frequency intervals. Adopted only the independently checked finite p=2 orthogonality component. The script rejects overlap and non-interval input; it does not import the paper's p>2 bound, Hardy extension, arbitrary orders, or a spatial-tree transfer.。 [math-g04-rubio-de-francia-square-function-scope-check](../../../math-g04-rubio-de-francia-square-function-scope-check/references/tselishchev-bounded-vilenkin-2021.md)
+- [主来源](https://doi.org/10.1070/SM9482)
+
+## Hadamard products and moments of random vectors
+
+- 原件 SHA-256 `bfb344c8b93adeb3a9522fdf4bf6fa43e9a1ec5a9d75ee9b10a29c3f93285e3c`。物理页 2-4。
+- 版本与范围。local arXiv:1907.09812v1 (2019-07-23); published Advances in Mathematics 375 (2020), 107414。
+- 复核记录。2026-11-30T21:04:34+08:00。adopted-local。component。
+- 已采用构件。Finite rational rank-matrix even-moment certificate from Theorem 1/Lemma 5/Proposition 6(b); local preprint is the actual proof dependency, while the journal identity is citation-checked only.。 [probability-moment-polynomial-duality](../../../probability-moment-polynomial-duality/references/hadamard-rank-moment-certificate.md)
+- [主来源](https://doi.org/10.1016/j.aim.2020.107414)

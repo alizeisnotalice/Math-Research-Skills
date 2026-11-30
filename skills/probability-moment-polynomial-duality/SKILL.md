@@ -26,6 +26,7 @@ The optional attachments named here are available in the original local installa
 - For partial union summaries, use the source-specific finite LP or inclusion-exclusion certificate that matches the available data. It does not recover missing intersections or general k-wise marginals.
 - For arbitrary dependence with specified discrete marginals, use the full finite atom LP and require pointwise dual inequalities on every atom.
 - For bounded factors under limited independence, use the reviewed product-approximation or tail interface only as an auxiliary error bound. It is not an exact factorization or an LP sandwich.
+- For a finite rational matrix of rank at most `n` and an even moment, use the Hadamard-rank certificate to check the source's exact weak/strong moment inequality. It is neither a Boolean count LP nor a tail theorem.
 - For tensor moments with tree-shaped message recursion or multilevel error propagation, report that this skill has no admitted G13.05/G13.06 method. Do not substitute the Gopalan–Yehudayoff approximation result.
 - For Fourier, influence, invariance, PTF, or coefficient-sparsity claims, hand off to probability-boolean-fourier-invariance. For additive-support and inverse Littlewood–Offord questions, route outside unless a proved finite Boolean model bridge is supplied.
 
@@ -47,3 +48,8 @@ See the positive and negative examples for exact certificates and failure cases.
 ## 偶阶计数矩的成对支持反射
 
 给定内点有理参数及相邻成对支持时，用[偶阶反射](references/even-count-moment-reflection.md)解两侧矩方程，核对精确反射乘子及每个整数计数点上的对偶可行性。
+
+## 有限秩 Hadamard 矩证书
+
+对有理矩阵 `A`、偶阶 `2m` 和已验证秩上界 `n`，运行 `scripts/check_hadamard_rank_moment.py`，得到精确的
+`Σ_j max_i |a_ij|^(2m) ≤ binom(n+m-1,m) max_i Σ_j |a_ij|^(2m)` 证书。见 [Hadamard-rank method](references/hadamard-rank-moment-certificate.md)。该有限矩阵构件只核验 Proposition 6(b) 的范围；从矩比较到任意尾界仍须另行提供 Markov 步骤和适用条件。
