@@ -1,0 +1,12 @@
+{
+  "mode": "determinant_balance",
+  "embeddings": ["id", "c", "sigma", "csigma"],
+  "complex_conjugate": [1, 0, 3, 2],
+  "determinant_imbalances": [
+    [2, -2, 0, 0],
+    [-1, 1, 1, -1]
+  ],
+  "cm_line_imbalances": [
+    [-1, 1, -1, 1]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reference_vertices": ["a", "b", "c", "d"],
+  "reference_edges": [["a", "b"], ["a", "c"], ["a", "d"], ["b", "c"], ["b", "d"], ["c", "d"]],
+  "branches": {
+    "a": {"vertices": ["ja", "ab", "ac", "ad", "discard-a"], "edges": [["ja", "ab"], ["ja", "ac"], ["ja", "ad"], ["ja", "discard-a"]], "ports": {"b": "ab", "c": "ac", "d": "ad"}},
+    "b": {"vertices": ["jb", "ba", "bc", "bd"], "edges": [["jb", "ba"], ["jb", "bc"], ["jb", "bd"]], "ports": {"a": "ba", "c": "bc", "d": "bd"}},
+    "c": {"vertices": ["jc", "ca", "cb", "cd"], "edges": [["jc", "ca"], ["jc", "cb"], ["jc", "cd"]], "ports": {"a": "ca", "b": "cb", "d": "cd"}},
+    "d": {"vertices": ["jd", "da", "db", "dc"], "edges": [["jd", "da"], ["jd", "db"], ["jd", "dc"]], "ports": {"a": "da", "b": "db", "c": "dc"}}
+  },
+  "connectors": [
+    {"edge": ["a", "b"], "path": ["ab", "xab", "ba"]},
+    {"edge": ["a", "c"], "path": ["ac", "xac", "ca"]},
+    {"edge": ["a", "d"], "path": ["ad", "xad", "da"]},
+    {"edge": ["b", "c"], "path": ["bc", "xbc", "cb"]},
+    {"edge": ["b", "d"], "path": ["bd", "xbd", "db"]},
+    {"edge": ["c", "d"], "path": ["cd", "xcd", "dc"]}
+  ]
+}

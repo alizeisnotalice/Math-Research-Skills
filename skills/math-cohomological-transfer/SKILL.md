@@ -15,6 +15,7 @@ description: 核验链复形权截断、Mayer–Vietoris 条件、图状神经�
 - [连续张量的逐素纤维消失](references/successive-tensor-vanishing.md)。给定 Noetherian 基环、相干性和逐素纤维条件，再核对有限阶段为零的推导。
 - [有限逆系统投影](references/enomoto-inverse-system-projection.md)。对有理矩阵给出的有限向量空间逆链，精确计算逆极限和每个投影的秩。它只核验有限截面，不能把每个有限截面的结果当作无限逆系统的嵌入证书。
 - [Hodge 张量的精确限制](references/hodge-tensor-exact-restriction-wave17.md)。给定有理极化、包含、Hodge 收缩和环境自同态的有限矩阵，精确核验 Kuga--Satake 的张量限制式；不判定输入是否真为 Hodge 映射或代数对应。
+- [CM 四因子与行列式的全共轭平衡](references/openai-cm-balance-switch-wave24.md)。对给定 CM 嵌入、复共轭和符号函数，运行 `scripts/check_cm_balance_switch.py` 核验四因子切换或每个标量共轭处的行列式平衡。它保留 CM 供给、pair tensor、表示论和代数对应为调用方前提。
 - [Coordinate-root character support and Gale ranks](references/gale-character-support-ranks.md)。给定根阶、有限角色、完全交维数和环境坐标数，精确核验角色支撑、\(\binom{s-2}{d}\) 秩、投影后的 Gale 对偶维数；仅在满支撑时记录来源给出的完美配对秩。
 - [有限链转移证书](references/wave19-finite-chain-certificates.md)。对已给的有限基链/上链数据，精确核验有理 Mayer--Vietoris 覆盖、\(\mathbb F_2\) cocycle--coboundary 消失或标记边界基的链映射；不从有限证书推出稳定、无限或几何结论。
 

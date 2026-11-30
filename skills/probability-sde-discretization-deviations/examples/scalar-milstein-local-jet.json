@@ -1,0 +1,31 @@
+{
+  "eta": "1/4",
+  "initial_state": "0",
+  "steps": [
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "0"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "-1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "2"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "0"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "-1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "2"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "0"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "-1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "2"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "0"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "-1"},
+    {"drift": "0", "diffusion": "1", "diffusion_derivative": "1", "normal_increment": "2"}
+  ],
+  "gradient_values": ["1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1"],
+  "expect": {
+    "milstein_final_state": "5",
+    "frozen_euler_final_state": "4",
+    "milstein_minus_frozen_euler": "1",
+    "martingale_sum": "-2",
+    "predictable_bracket": "1",
+    "realized_bracket": "3/2"
+  }
+}

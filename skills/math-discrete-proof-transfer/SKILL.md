@@ -39,7 +39,7 @@ For finite data in the progression-compatible intersective normalization, use `s
   use `scripts/check_two_endpoint_hall.py` to enumerate Hall subsets and
   construct distinct representatives. Its source-specific boundary is in
   [the two-endpoint Hall certificate](references/two-endpoint-hall-certificate.md).
-- [Self-dual infinite-matroid reduction](references/wave4-combinatorics2-infinite-matroid-duality.md)
+- [Self-dual infinite-matroid reduction](references/wave4-combinatorics2-infinite-matroid-duality.md) and its [finite binary mixed-partition checker](../math-binary-matroid-certificates/SKILL.md).
 - [Directed-diagram and choice reduction references](references/wave4-probability-b-aec-choice.md)
 
 - [Collision-history partition and rooted-forest stopping](references/openai-collision-history-forest-stopping.md)

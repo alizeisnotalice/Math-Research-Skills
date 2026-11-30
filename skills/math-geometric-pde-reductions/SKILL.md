@@ -58,6 +58,7 @@ description: 核对给定几何模型的高度方程、标量曲率归一化、N
 - [图度量的二次储备账本](references/openai-graph-quadratic-reserve-wave21.md)。在调用者给出图水平的精确局部数据时，复核 Proposition 3.2 中的平方完成和 \(100n+203\) 储备常数。
 - [Penrose 归一化端点门槛（Wave 22）](references/openai-wave22-penrose-normalized-gates.md)。对调用者已经证明满足各原稿几何假设的数据，以精确有理数核对 Schwarzschild--AdS 局部端点、Kerr--Newman 带角动量端点，或边界图变形中的已声明面积缩放；程序不验证 DEC、渐近性、陷获边界、外面积最小性或任何刚性结论。
 - [双扭曲标量曲率恒等式（Wave 23）](references/openai-wave23-warped-scalar-curvature-identity.md)。在调用者已给出正则轨道的 \(\phi/r,z,f,rf_r,rz_r\) 与 \(r^2R\) 时，以精确有理数复算原稿式 (4.6) 及圆锥消去；它不验证数据来自 Ricci flow，也不推出比较原理或奇性结论。
+- [立方平坦三环面的通量面积下界（Wave 24）](references/openai-cubic-torus-flux-floor-wave24.md)。在调用者已经认证平滑 CMC 边界、立方对称、嵌套切片和通量/余面积恒等式时，将 Lemma 6.1 的 \(V=1/\pi\) 后果化为精确有理面积下界；它不认证几何前提或等周极小性。
 
 ## 文献复核采用的构件
 

@@ -47,6 +47,8 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 给定有限三角复形链接的有理角度或有限测度共同参数 | 用 [角链接证书](../math-m06-covering-space-obstructions/references/triangle-link-metric-certificates.md)核对闭路与转角，用 [有限测度转移](../probability-measure-convergence/references/finite-sampling-and-common-parameter-transfer.md)核对 GHP 和中心覆盖预算。 |
 | 指数对轨道上有正分母的分式目标 | 用 [指数对轨道搜索](../math-exponent-pair-search/SKILL.md) 核验可行点、射影多边形裁切与分支下界。 |
 | 无向简单图的分组路径与商图部件覆盖 | 用 [路由和提升证书](../math-edge-disjoint-routing-certificates/SKILL.md) 做有限搜索或按边精确核验。 |
+| 给定二元拟阵的自对偶表示及混合装填/覆盖 | 用 [二元拟阵证书](../math-binary-matroid-certificates/SKILL.md) 核验限制张成、收缩独立性，并返回两组独立覆盖。 |
+| 鞅的时间一致穿越、有限 Lotka–Nagaev、Milstein 或两样本 U 统计量 | 选 [鞅穿越账本](../probability-martingale-stopping/references/time-uniform-crossing.md)、[Galton–Watson 条件证书](../math-h01-uniform-cramer-moderate-deviations/references/lotka-nagaev-gw-moderate-deviation.md)、[Milstein 离散化](../probability-sde-discretization-deviations/SKILL.md) 或 [两样本 U 统计量](../probability-two-sample-u-statistics/SKILL.md)。 |
 | 有理半空间多面体的右端项扰动、面维数和最短步行 | 用 [多面体关联室](../math-polytope-incidence-chambers/SKILL.md) 做完整独立基的精确比较。 |
 | 数值线性代数、ODE、优化、MAT 数据 | 按工具箱、已有代码和精度在当前 MATLAB MCP、MATLAB CLI 或 Python 数值栈之间选择。MATLAB 执行细节见 [MATLAB 工具说明](../math-research/references/tools.md#matlab)。 |
 | MATLAB 绘图和 FIG | `matlab-plotting`。保存可复现源码及实际导出文件。 |

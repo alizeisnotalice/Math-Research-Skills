@@ -429,6 +429,10 @@
 - 核对范围。For q&gt;1, Theorem 1 proves ψ(a/q)+γ transcendental (1≤a&lt;q); Theorem 3 says at most one among γ and ψ(a/q) for reduced residues is algebraic; Theorem 8 gives the analogous at-most-one assertion for Euler–Lehmer γ(a,q). It does not decide γ itself.
 - 依赖与状态。Gauss's rational-argument digamma formula and the Hurwitz zeta functional equation reduce the values to logarithms; Baker linear forms in logarithms and cyclotomic linear-independence/non-vanishing inputs supply the transcendence statements. candidate — classical rational-argument digamma/Euler–Lehmer tool with q&gt;1 and reduced-residue conditions; retain the at-most-one qualifier for γ.
 
+- 复核记录。2026-11-30T20:20:00+08:00。adopted-local。component。
+- 本次依据。已重算本机正式 PDF 的 SHA-256 并实读物理页 1--4。Theorem 1 gives transcendence of \(\psi(a/q)+\gamma\) for \(q>1\), while Theorem 3 only gives an at-most-one-algebraic statement involving \(\gamma\)。定位。physical pp.1--4, abstract, Gauss formula, Theorems 1, 3--4。全卷 21 页。后续条件。Reduce the rational argument, retain the trigonometric-logarithmic Gauss expression, and do not infer anything about \(\gamma\) alone。
+- 已采用构件。物理页 1, 3, 4。Exact finite Gauss decomposition and theorem-admission gate for a reduced rational digamma argument. [方法说明](rational-digamma-gauss-admission.md)。
+
 ### 55 · Transcendental values of the p-adic digamma function
 
 - 版本与身份。Primary version verified: M. Ram Murty and N. Saradha, Acta Arithmetica 133.4 (2008), 349–362, DOI 10.4064/aa133-4-4; local PDF is the journal article. SHA-256 为 `9a1456601d7d6e300be7f937a3f5f73c1b5b0208814a4f9696fdb8302a76da69`。

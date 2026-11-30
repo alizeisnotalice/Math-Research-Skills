@@ -12,7 +12,12 @@ w_T(0)^2w_T(x+y)w_T(x-y)\ge w_T(x)^2w_T(y)^2.
 \]
 It implies covariance at shift `x` dominates the centered covariance, and the centered characteristic function is strictly positive with log-Hessian at least its value at zero.  A positive-semidefinite precision increase decreases centered variances and real moment generating functions; for a centered lattice Gaussian, `\kappa(X,X,Y,Y)\ge0`.  On a free graph these claims apply only to tests annihilating released constants and to characters invariant under released translations.
 
-**Scope.** Scoped reference. It is a finite-dimensional lattice-Gaussian statement with the stated coercivity, quotient/translation and centered-test conditions; it is not a general log-concave or interacting-spin comparison.
+**Scope.** The rank-one rational-tail replay in
+[the theta-ratio certificate](lattice-gaussian-theta-ratio-certificate.md)
+certifies supplied strict numerical instances.  The general
+finite-dimensional statement retains its coercivity, quotient/translation and
+centered-test conditions.  It is not a general log-concave or
+interacting-spin comparison.
 
 ## 固定来源
 

@@ -1,0 +1,11 @@
+{
+  "mode": "four_factor",
+  "embeddings": ["id", "c", "sigma", "csigma", "tau", "ctau"],
+  "complex_conjugate": [1, 0, 3, 2, 5, 4],
+  "sign_functions": [
+    [1, -1, 1, -1, 1, -1],
+    [1, -1, -1, 1, -1, 1],
+    [1, -1, -1, 1, 1, -1],
+    [1, -1, -1, 1, -1, 1]
+  ]
+}

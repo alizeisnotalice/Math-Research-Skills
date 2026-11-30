@@ -33,3 +33,4 @@ python3 scripts/edge_deck_audit.py G.json --pattern F.json
 ## Google Cogentic 有限构件
 
 - [度有序 Kruskal 非桥分量证书](references/degree-ordered-kruskal-nonbridge.md)
+- [根树像的度乘积上界](references/spanning-tree-degree-product.md)。给定一棵根生成树时，精确核对 Lemma 2.2(2) 的置换像计数和度乘积上界。

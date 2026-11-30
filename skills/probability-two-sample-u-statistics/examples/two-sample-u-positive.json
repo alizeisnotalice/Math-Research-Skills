@@ -1,0 +1,8 @@
+{
+  "x_distribution": {"support": ["a", "b"], "weights": ["1/2", "1/2"]},
+  "y_distribution": {"support": ["c", "d"], "weights": ["1/2", "1/2"]},
+  "kernel": [["0", "1"], ["2", "4"]],
+  "condition_2_7": {"c0": "3", "kappa": "0"},
+  "x_sample": ["a", "b", "b"],
+  "y_sample": ["c", "d", "d", "c"]
+}

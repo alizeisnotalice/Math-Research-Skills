@@ -29,6 +29,8 @@ description: "统筹数学研究、证明核验与计算实验：按问题选择
 | 图论、组合计数、离散几何或有限博弈 | 从 [图论、组合、离散几何与博弈](references/research-specialists.md#discrete-combinatorics-games) 选入口。 |
 | 有理多面体的右端项扰动、顶点紧行或面步行 | 用 [多面体关联室](../math-polytope-incidence-chambers/SKILL.md) 核验精确边界和距离。 |
 | 带组标签的边不相交路由、配对商图环提升 | 用 [路由和提升证书](../math-edge-disjoint-routing-certificates/SKILL.md) 复跑给定路径、端点规则和完整边账本。 |
+| 两个同标签有限二元拟阵的装填、覆盖与对偶 | 用 [二元拟阵证书](../math-binary-matroid-certificates/SKILL.md) 核验给定划分并构造独立覆盖。 |
+| 鞅的时间一致穿越、有限 Lotka–Nagaev、Milstein 或两样本 U 统计量 | 选 [鞅穿越账本](../probability-martingale-stopping/references/time-uniform-crossing.md)、[Galton–Watson 条件证书](../math-h01-uniform-cramer-moderate-deviations/references/lotka-nagaev-gw-moderate-deviation.md)、[Milstein 离散化](../probability-sde-discretization-deviations/SKILL.md) 或 [两样本 U 统计量](../probability-two-sample-u-statistics/SKILL.md)。 |
 | 通信复杂性、张量复杂性或已命名旧课题的离散迁移 | 从 [复杂性、张量与离散证明迁移](references/research-specialists.md#complexity-tensor-transfer) 选入口。 |
 | 跨批次查原件或查某技能引用的论文 | 用 [来源检索](references/literature-source-lookup.md) 按题名、SHA-256 或技能名定位。 |
 | 已有 OpenAI 论文的题名、编号或 PDF | 在 [OpenAI 逐篇索引](references/openai-sources/README.md) 查版本、SHA-256 和构件。按物理页提取原文陈述和适用条件，按构件链接调用已有工具。 |

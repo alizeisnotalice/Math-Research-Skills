@@ -1,0 +1,13 @@
+{
+  "source_assumptions": {
+    "smooth_embedded_cmc_boundary": true,
+    "cube_reflection_and_down_set": true,
+    "strict_coordinate_monotonicity": true,
+    "empty_top_slices": true,
+    "slice_flux_coarea_identities": true,
+    "regular_slice_gamma_floor": true
+  },
+  "mean_curvature": "1",
+  "bottom_area": "3/5",
+  "claimed_area_lower_bound": "12/25"
+}

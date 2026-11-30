@@ -33,6 +33,7 @@ For porosity of a nested M-adic limit set, match the retention model, survival e
 - [Exact FK two-pairing cap change](references/openai-wave19-fk-cap-change.md)
 - [Exact Voronoi merging-forest ledger](references/openai-voronoi-merging-forest-ledger.md)
 - [Exact four-wall cap identity certificate](references/openai-voronoi-four-wall-cap.md)
+- [O(n) annular multiscale frequency ledger](references/openai-on-multiscale-frequency-ledger.md)
 
 ## 文献复核采用的构件
 

@@ -13,6 +13,8 @@ description: 核验一致 Cramér 中偏差和三角阵尾估计，检查一致�
 
 本 Skill 处理独立/三角阵的一致 Cramér 窗口及本目录明确列出的模型专项。若鞅分支实际需要 Fan–Grama–Liu 的相对正态尾展开，转 [H03](../math-h03-fan-grama-liu-martingale-expansion/SKILL.md) 并保留其 A1/A2、方差偏差和 \(x\) 范围；非渐近条件 Bernstein 尾界转 [I01](../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。指数矩存在或一个倾斜恒等式本身不产生 Lugannani–Rice 相对误差；该条件独立、缩小阈值路线见 [H02](../math-h02-exponential-tilting-saddlepoint/SKILL.md)。完整选择表在[偏差体制路由](../probability-concentration-chaining/references/deviation-regime-routing.md)。
 
+超临界 Galton--Watson 的 Lotka--Nagaev 估计量属于单独的随机样本量模型。先用[有限 offspring-law 门](scripts/check_lotka_nagaev_model.py)核验 \(p_0=0\)、\(m>1\)、非零方差和有限支撑时的 (2.2) 入口，再读[模型范围](references/lotka-nagaev-gw-moderate-deviation.md)。它只给所列定理的模型假设入口和条件归一化，不把有限数据的核验写成有限样本尾概率界。
+
 ## 输入与产出
 
 三角阵或独立和、中心化与方差标准化、对数矩母函数及目标偏差区间。
@@ -23,6 +25,7 @@ description: 核验一致 Cramér 中偏差和三角阵尾估计，检查一致�
 
 - 独立和或独立三角阵按已知 Cramér 定理逐行核对矩条件与方差。
 - 鞅差阵使用 Fan–Grama–Liu 的条件 Bernstein 与预测二次变差接口。按所引 Theorem 2.1 或 2.2 检查半径与误差参数。在归一化和的相应推论中，比例趋一用 \(x=o(n^{1/6})\) 及该推论的其余条件，较宽的 \(o(\sqrt n)\) 窗只给相应对数尾比控制。
+- 对有限支撑的超临界 Galton--Watson offspring law，先确认 \(p_0=0\)，\(m>1\) 和 \(v^2>0\)。若 \(\lvert X-m\rvert\le B\)，文献的条件 (2.2) 可取 \(c=B\)。这只打开加权 Lotka--Nagaev 标准化 \(H_{n_0,n}\) 的模型入口，定理中的 \(n\to\infty\)、\(x\) 窗和隐含常数仍须逐案保留。
 - 临界 Curie–Weiss 用四次型目标。命中时间按轨迹对数 MDP 使用。BPRE 的一致性只覆盖对应定理规定的历史起点 \(n_0\)。
 
 ## 执行步骤
@@ -46,3 +49,5 @@ description: 核验一致 Cramér 中偏差和三角阵尾估计，检查一致�
 依赖表提供方法路线，不表示所有工具之间存在无条件定理蕴含。
 
 用 [适用案例](examples/positive.md) 与 [条件缺失案例](examples/negative.md) 检查适用边界。
+
+For finite model-specific ledgers, use [the Milstein trajectory and bracket skill](../probability-sde-discretization-deviations/SKILL.md) or [the two-sample Studentized U-statistic skill](../probability-two-sample-u-statistics/SKILL.md). These validate concrete normalization or kernel premises before applying the source deviation theorem.

@@ -1,6 +1,6 @@
 # Source inventory
 
-Current source inventory for `probability-concentration-chaining`, cross-bound to the exact scoped-use rows and PDF bytes listed below.
+Current source inventory for `probability-concentration-chaining`, cross-bound to the exact scoped-use rows and PDF bytes listed below. P004, P034, and FREEDMAN-1975 are retained as historical identity and reading records. Their active finite- and time-uniform-crossing premises are maintained in [martingale stopping's crossing ledger](../../probability-martingale-stopping/references/time-uniform-crossing.md).
 
 - **OPENAI-7BC4D5A6.** OpenAI (2026). *Stretched-exponential barriers for typical SK initial states*. Pinned current manuscript, 63 pages, SHA-256 `7bc4d5a64b6465feb0a32de1a322204f0c8f1a1def6e5e4830ba71608b5ebfda`; [official PDF](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Stretched-exponential-barriers-for-typical-SK-initial-states-September-24-2026/paper.pdf). The admitted interface is only the conditional sign-passage reduction (8.3), PDF p. 44. It excludes the SK pressure, overlap, coverage, reference-bank, locking, and disorder arguments used to make its terms effective.
 

@@ -1,0 +1,10 @@
+{
+  "dimension": 3,
+  "slot_multiplicity": 2,
+  "inverse_temperature": "5",
+  "pin_failure_probability": "1/10",
+  "boundary_sites": 6,
+  "conditional_magnetization_lower": "9/10",
+  "claimed_tail_given_boundary_lower": "4/5",
+  "claimed_unconditional_tail_base2_exponent": 1452
+}

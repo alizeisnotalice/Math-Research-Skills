@@ -1,0 +1,5 @@
+{
+  "numerator": 4,
+  "denominator": 4,
+  "expected_error": "numerator must satisfy 1 <= numerator < denominator"
+}

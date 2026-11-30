@@ -43,7 +43,7 @@
 |E1733|34_Zajkowski_2014_Cramér transform of Rademacher series.pdf|P-5f8081d7cee04454|adjacent|全文确认Legendre共轭/熵约束方法，邻近C01/D03；字面端点断言在有限支撑及t0错误，证据卡提供限定修复；不是一致Cramér尾比定理。|
 |E1734|13_He_2023_Moderate Deviations of Hitting Times for Trajectories of Sum.pdf|P-318df19635ebf8e5|direct|全文读取9页：iid插值和命中时间对数MDP，保留严格假设、固定r,t和a_n尺度；正文例子不满足假设、图前公式符号和端点最大值断言有问题，已隔离。不是normal相对尾。|
 |E1735|24_Fan_2019_Cramér moderate deviation expansion for martingales with one.pdf|P-f0f8ac43c027b3b0|direct|单侧Sakhanenko条件鞅Cramér expansion，2+ρ条件矩与单侧指数矩，half-side MDP及mixing/quantile coupling；直接相关，不可无条件反射得双侧结论。|
-|E1736|04_Doukhan_2021_Cramér moderate deviations for a supercritical Galton-Watson.pdf|P-5ea2e2a11b113ce3|direct|超临界Galton–Watson Lotka–Nagaev均值估计的Cramér中偏差，用鞅方法；直接相关，随机分母/灭绝事件和offspring矩须正文核验。|
+|E1736|04_Doukhan_2021_Cramér moderate deviations for a supercritical Galton-Watson.pdf|P-5ea2e2a11b113ce3|component|已复核物理页 1--4 的模型、(2.1)--(2.4) 与定理入口。有限支撑时 \(p_0=0\)、\(m>1\)、\(v^2>0\) 和 (2.2) 可由精确 pmf 门核验。随机分母的有限卷积恒等式不等同于原文的渐近尾比。|
 |E1737|19_Pafis_2026_Cramér transform, half-space depth and threshold phenomena f.pdf|P-d7ebfe6f5f1d64d1|adjacent|凸体uniform measure的Cramér transform与half-space depth比较，exponential tilting/一维logconcavity/self-concordance；邻近C01/D03/K04。不是Gaussian三角阵中偏差，首页absolute C和log n误差须全文核。|
 |E1738|26_Fan_2018_Cramér type moderate deviations for self-normalized $ψ$-mixi.pdf|P-7f48683bb49c3772|direct|自归一化ψ-mixing块统计Cramér中偏差，允许多项式mixing衰减；直接相关，块下标转换串行可能遗漏间隔，操作必须回看PDF，不能与β-mixing结论混用。|
 |E1739|16_Lu_2020_Central limit theorem and Self-normalized Cramér-type modera.pdf|P-a0c4c167e289b70b|direct|Euler–Maruyama empirical invariant statistic的自归一化Cramér，鞅分解/time-change及指数可忽略remainder，摘要x=o(η^(-1/6))；直接相关，Assumption2.1及π与πη偏差需全文核。|

@@ -35,3 +35,16 @@ description: 用二进尺度求和把有限无等差数列密度界转为加权�
 ## OpenAI 原稿中的方法
 
 - [Square-step Fourier fibre contraction](references/wave4-combinatorics2-square-step-contraction.md)
+
+## 有限反射正核的二元折叠
+
+当平方步长的提升已经给出一个有限反射切割及其精确 Gram 证书时，运行
+[二元反射回放](scripts/check_binary_reflection_fold.py)。它核对两个函数槽之间的
+带符号双线性形式、Cauchy--Schwarz 界和有限列表上的 chessboard 最大值恒等式。
+Gram 证书认证核的半正定性，脚本不从样本、浮点特征值或原论文的组合构造推断它。
+
+此入口对应方形差集原稿的 Proposition 4.1 在一个反射切割、两个槽的有限特例。
+要调用完整的 \(d\)-线性不等式，仍须给出每个切割的反射正性和能将所有槽折叠为
+常量的有限折叠序列。原稿的 \(\mu_p\) 构造、素数阈值、conductor 衰减和密度增量
+结论没有被这项回放认证。见
+[有限反射折叠](references/square-difference-reflection-fold.md)。

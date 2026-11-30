@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 294 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 297 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -144,6 +144,7 @@
 | [math-baker-runge-height-gates](../skills/math-baker-runge-height-gates/SKILL.md) | 在已给出射影模型、除子和 S-整模型时，核对 Baker--Runge 型积分点高度界的交叠条件与例外集；不计算未给出的有效常数。 |
 | [math-bessel-cross-product-recurrence](../skills/math-bessel-cross-product-recurrence/SKILL.md) | 在已给定的 Bessel/modified-Bessel 定义域内，使用离散 Riccati 恒等式与二阶交叉积递推；不把有限递推代数当作圆板谱重数或超越性证明。 |
 | [math-bimatrix-kite-mixing](../skills/math-bimatrix-kite-mixing/SKILL.md) | 核验双矩阵博弈的后悔值、s-kite 条件与精确最佳回应混合。适用于已有候选策略的局部改进与有限证书，不把尚未独立复核的全局近似 Nash 声明当作可用定理。 |
+| [math-binary-matroid-certificates](../skills/math-binary-matroid-certificates/SKILL.md) | Certify labelled self-duality and convert a supplied mixed packing and covering partition of two finite binary matroids into an independent cover. Use exact GF(2) rank for restriction, contraction and the resulting cover. |
 | [math-cat0-inductive-barycenters](../skills/math-cat0-inductive-barycenters/SKILL.md) | Transfer a finite centred distribution in a complete CAT(0) metric cone into an inductive-barycenter energy bound, with exact Euclidean finite-support replay. Use for certified cone geometry, not generic group-action or sampling claims. |
 | [math-centered-cube-endpoint-budget](../skills/math-centered-cube-endpoint-budget/SKILL.md) | Audit or extend centered axis-parallel cube Hardy–Littlewood weak-(1,1) bounds: all-scale source/receiver budgets, joint high-capacity remainders, and finite-dimensional square/cube certificates. Use for centered-cube-upper-bound, the Round 830 remainder, or cubical endpoint constants; not for Euclidean balls, Kakeya tubes, or strong rectangular maxima. |
 | [math-clique-free-random-multiplier](../skills/math-clique-free-random-multiplier/SKILL.md) | Construct and exactly check the finite-support random multiplier from the clique-free neighborhood recursion for a supplied finite weighted K_r-free graph. |
@@ -300,11 +301,13 @@
 | [probability-random-spatial-tree-geometry](../skills/probability-random-spatial-tree-geometry/SKILL.md) | Analyze spatial-network routes, random-tree walks, and boundary measures after fixing the exact model, observable, bias convention, and sampling law. |
 | [probability-reflected-diffusion-coupling](../skills/probability-reflected-diffusion-coupling/SKILL.md) | Model and audit couplings of reflected diffusions when boundary geometry, the coupling class, coalescence, meeting tails, or Neumann spectra affect the proof. |
 | [probability-renewal-palm-coupling](../skills/probability-renewal-palm-coupling/SKILL.md) | Analyze renewal and Palm sampling, queue recurrence and stationary limits, and couplings that establish exact or total-variation convergence. |
+| [probability-sde-discretization-deviations](../skills/probability-sde-discretization-deviations/SKILL.md) | Audit exact finite fixed-step Milstein updates, the Euler increments at the same coefficient jets, and empirical-measure martingale scale. Use for SDE-discretization deviation arguments with a stated numerical scheme, not for generic diffusion well-posedness or a global CLT. |
 | [probability-self-avoiding-walks-and-sle](../skills/probability-self-avoiding-walks-and-sle/SKILL.md) | Analyze rigorous self-avoiding-walk growth and graph methods, and audit proposed links from planar lattice walks to continuum SLE. |
 | [probability-spectral-perturbation-certificates](../skills/probability-spectral-perturbation-certificates/SKILL.md) | Audit finite reversible chains and finite-dimensional spectral families for gap, crossing, derivative, response, or rigorously enclosed eigenvalue claims. |
 | [probability-stationary-law-interfaces](../skills/probability-stationary-law-interfaces/SKILL.md) | Prove or audit stationary laws for Markov environments, tree flows, interacting systems, and drift-jump processes through generator, flux, coupling, Palm, regeneration, or prefix methods. |
 | [probability-stochastic-geometry-localization](../skills/probability-stochastic-geometry-localization/SKILL.md) | Prove or audit Poisson growing-ball coverage and spatial-network localization claims while checking the point-process model, observable, and transfer conditions. |
 | [probability-switch-network-cylinders](../skills/probability-switch-network-cylinders/SKILL.md) | 对有限完美匹配开关网络核验暴露路径、固定开关坐标、自由槽位的条件置换核及精确能量演化。 |
+| [probability-two-sample-u-statistics](../skills/probability-two-sample-u-statistics/SKILL.md) | 核验有限支持两样本 U 统计量的 Hoeffding 投影、核支配条件和 jackknife Studentization。用于在调用 Studentized 两样本 U 统计的中偏差结果前核对模型前提。 |
 | [probability-unimodal-tail-certificates](../skills/probability-unimodal-tail-certificates/SKILL.md) | 用 Ion–Klaassen–van den Heuvel 的结果核验标准化标量单峰分布的尖锐单侧及非对称双侧尾界，精确检查阈值、公式及取等构造。 |
 | [probability-variational-limits](../skills/probability-variational-limits/SKILL.md) | Audit limits of stochastic optimization values, expectations, minimax problems, and selected optimizer laws; match weak convergence, uniform integrability, Gamma convergence, LDP/Laplace principles, and second-parameter estimates to their exact hypotheses. |
 

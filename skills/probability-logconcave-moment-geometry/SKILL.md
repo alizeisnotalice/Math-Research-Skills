@@ -34,3 +34,4 @@ For a log-concave posterior with an explicit positive quadratic curvature term, 
 ## OpenAI 原稿中的方法
 
 - [Wave 4 PA3: finite lattice-Gaussian comparison interface](references/openai-wave4-pa3.md)
+- [一维 lattice-Gaussian theta 比率的有理尾界证书](references/lattice-gaussian-theta-ratio-certificate.md)。用于给定正有理 precision 与有理平移时，严格包住四个 theta 和并核对 Lemma 2.1 的指定实例。它不替代一般格、协方差序或 BKT 极限论证。

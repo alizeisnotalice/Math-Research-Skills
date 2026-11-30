@@ -59,7 +59,7 @@
       "key": "discrete-combinatorics-games",
       "label": "图论、组合、离散几何与博弈",
       "route": "有限图、计数、加法结构、permanent、半群、概率组合或有限博弈证书。",
-      "count": 26
+      "count": 27
     },
     {
       "key": "complexity-tensor-transfer",
@@ -72,12 +72,12 @@
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 126,
+    "research-specialists": 127,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
     "orchestration": 1,
-    "probability": 44
+    "probability": 46
   },
   "skills": [
     {
@@ -338,6 +338,15 @@
       "specialty_label": "图论、组合、离散几何与博弈"
     },
     {
+      "name": "math-binary-matroid-certificates",
+      "title": "Finite binary matroid certificates",
+      "description": "Certify labelled self-duality and convert a supplied mixed packing and covering partition of two finite binary matroids into an independent cover. Use exact GF(2) rank for restriction, contraction and the resulting cover.",
+      "category": "research-specialists",
+      "path": "skills/math-binary-matroid-certificates/SKILL.md",
+      "specialty": "discrete-combinatorics-games",
+      "specialty_label": "图论、组合、离散几何与博弈"
+    },
+    {
       "name": "math-c01-semidefinite-lifting",
       "title": "C01 · 半定提升（SDP lifting）",
       "description": "审查半定提升的建模、秩约束与松弛方向，区分 SDP 界和原问题可行解。",
@@ -538,7 +547,8 @@
       "specialty": "complexity-tensor-transfer",
       "specialty_label": "复杂性、张量与离散证明迁移",
       "requires": [
-        "probability-nonlinear-law-dynamics"
+        "probability-nonlinear-law-dynamics",
+        "math-binary-matroid-certificates"
       ]
     },
     {
@@ -2270,7 +2280,10 @@
       "title": "Concentration, large deviations, and chaining",
       "description": "Select scoped concentration, deviation, chaining, anti-concentration, and certificate methods after matching the probability model, tail regime, and exact parameters.",
       "category": "probability",
-      "path": "skills/probability-concentration-chaining/SKILL.md"
+      "path": "skills/probability-concentration-chaining/SKILL.md",
+      "requires": [
+        "probability-martingale-stopping"
+      ]
     },
     {
       "name": "probability-determinantal-dependence",
@@ -2486,6 +2499,13 @@
       "path": "skills/probability-renewal-palm-coupling/SKILL.md"
     },
     {
+      "name": "probability-sde-discretization-deviations",
+      "title": "SDE discretization deviation ledgers",
+      "description": "Audit exact finite fixed-step Milstein updates, the Euler increments at the same coefficient jets, and empirical-measure martingale scale. Use for SDE-discretization deviation arguments with a stated numerical scheme, not for generic diffusion well-posedness or a global CLT.",
+      "category": "probability",
+      "path": "skills/probability-sde-discretization-deviations/SKILL.md"
+    },
+    {
       "name": "probability-self-avoiding-walks-and-sle",
       "title": "Evidence state",
       "description": "Analyze rigorous self-avoiding-walk growth and graph methods, and audit proposed links from planar lattice walks to continuum SLE.",
@@ -2519,6 +2539,13 @@
       "description": "对有限完美匹配开关网络核验暴露路径、固定开关坐标、自由槽位的条件置换核及精确能量演化。",
       "category": "probability",
       "path": "skills/probability-switch-network-cylinders/SKILL.md"
+    },
+    {
+      "name": "probability-two-sample-u-statistics",
+      "title": "两样本 U 统计量的有限前提与 Studentization",
+      "description": "核验有限支持两样本 U 统计量的 Hoeffding 投影、核支配条件和 jackknife Studentization。用于在调用 Studentized 两样本 U 统计的中偏差结果前核对模型前提。",
+      "category": "probability",
+      "path": "skills/probability-two-sample-u-statistics/SKILL.md"
     },
     {
       "name": "probability-unimodal-tail-certificates",

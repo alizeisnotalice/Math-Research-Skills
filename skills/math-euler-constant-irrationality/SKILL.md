@@ -17,6 +17,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 - **无对数的有限 Bernoulli 包络：** 用 [Bernoulli 包络区间](references/blagouchine-bernoulli-enveloping-interval.md)。它给出相邻两项之间的严格有理端点；级数本身发散，故只能在指定有限阶使用。
 - **阶乘截断的分数部分：** 用 [Hančl–Kristensen 精确残数](references/hancl-kristensen-factorial-fractional-criterion.md) 生成 \(A_N\) 的有限有理分数部分。沿此判据推出 γ 无理性，需要另证整条序列具有无理聚点或无穷多个聚点。
 - **加速的调和数与对数线性形式：** 用 [变换调和区间](references/transformed-harmonic-gamma-interval.md) 保留有限 \(S_j=H_j-\log(j+1)\) 线性形式，并合并出版版的几何余项与有理对数区间。
+- **有理自变量 digamma 与 \(\gamma\) 的联合常数：** 用 [Gauss 分解与准入门](references/rational-digamma-gauss-admission.md) 化简 \(\psi(a/q)+\gamma\)，并记录已发表的超越性结论。它不判定 \(\gamma\) 本身。
 - **任意整数基数的正项有理截断：** 用 [base-​B Addison 严格区间](references/base-b-addison-gamma-enclosure.md)。它在 $n<B^K$ 时给出精确有理端点和显式正尾界；二进制 Vacca 工具仍是独立且保留的路线。
 - **有限 Euler 级数转广义连分数：** 用 [Euler 级数连分数](../math-euler-series-continued-fraction/SKILL.md)；它只认证选择的有限恒等式。
 - **给定二阶递推和相邻解商：** 用 [Casoratian 精确检查](../math-order-two-casoratian-audit/SKILL.md) 核对 Wronskian 型数量的传播与商增量，再独立确认目标极限。
@@ -84,6 +85,19 @@ python3 -B scripts/transformed_harmonic_gamma_interval.py --n 1 --log-terms 64 -
 
 该程序输出有限线性形式的严格端点和缩放残数区间。它不建立公共分母、
 非零性或无理性。
+
+### 有理 digamma 的 Gauss 分解
+
+对 \(0<a<q\)，下面的工具输出 \(\psi(a/q)+\gamma\) 的精确有限
+Gauss 三角对数分解，并确认 Murty--Saradha 定理的输入条件。
+
+~~~sh
+python3 -B scripts/rational_digamma_gauss_gate.py --numerator 1 --denominator 4
+~~~
+
+示例的简化形式是 \(-\pi/2-3\log2\)。有理参数 digamma 加
+\(\gamma\) 的超越性与 \(\gamma\) 的无理性是不同命题，后者仍需要
+整数线性形式的无穷指标证据。
 
 ### 阶乘截断的条件性残数
 
