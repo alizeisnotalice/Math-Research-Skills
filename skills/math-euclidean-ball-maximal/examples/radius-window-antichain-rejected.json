@@ -1,0 +1,15 @@
+{
+  "lipschitz_slope": "1",
+  "window_kind": "closed",
+  "sites": [
+    {
+      "id": "touching",
+      "coordinate": "0",
+      "weight": "1",
+      "windows": [
+        {"id": "first", "lower": "1", "upper": "2"},
+        {"id": "second", "lower": "2", "upper": "3"}
+      ]
+    }
+  ]
+}

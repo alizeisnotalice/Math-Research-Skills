@@ -11,6 +11,7 @@ about an infinite family of centres or the irrationality of gamma.
 from __future__ import annotations
 
 import argparse
+from collections.abc import Iterator
 from fractions import Fraction as Q
 from functools import cache
 import json
@@ -103,12 +104,11 @@ def log_interval(integer: int, bits: int) -> tuple[Q, Q]:
     return exponent * log_two_lower + scaled_lower, exponent * log_two_upper + scaled_upper
 
 
-def bernoulli_evens(count: int) -> list[Q]:
-    """Return B_0, B_2, ..., B_(2*count) by the triangular recurrence.
+def bernoulli_evens(count: int) -> Iterator[Q]:
+    """Yield B_2 through B_(2*count) on demand by the triangular recurrence.
 
-    Odd Bernoulli numbers beyond B_1 vanish.  Computing only this row avoids
-    the cubic recursive recomputation that is needlessly costly at the R93
-    precision target.
+    Odd Bernoulli numbers beyond B_1 vanish. The enclosure only needs terms
+    through the first omitted term smaller than its precision target.
     """
     if count < 0:
         raise ValueError("Bernoulli count must be nonnegative")
@@ -118,7 +118,7 @@ def bernoulli_evens(count: int) -> list[Q]:
         numerator = Q(1) - Q(degree + 1, 2)
         numerator += sum((comb(degree + 1, 2 * j) * values[j] for j in range(1, r)), Q())
         values.append(-numerator / (degree + 1))
-    return values
+        yield values[-1]
 
 
 def gamma_euler_maclaurin_interval(bits: int) -> tuple[Q, Q]:
@@ -128,7 +128,7 @@ def gamma_euler_maclaurin_interval(bits: int) -> tuple[Q, Q]:
     n = 1 << bits.bit_length()
     log_lower, log_upper = log_interval(n, bits + 8)
     center = harmonic(n) - Q(1, 2 * n)
-    for k, bernoulli_value in enumerate(bernoulli_evens(n)[1:], start=1):
+    for k, bernoulli_value in enumerate(bernoulli_evens(n), start=1):
         term = bernoulli_value / (2 * k * n ** (2 * k))
         if abs(term) < Q(1, 1 << bits):
             return outward(center - log_upper + min(term, 0), center - log_lower + max(term, 0), bits)

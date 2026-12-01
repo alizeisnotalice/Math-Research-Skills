@@ -11,7 +11,7 @@
 - Physical p. 5, Lemma 2.4 and (2.2), give the finite system `A a = D_y b`, `A b = D_y b + D_z a` over `F_2`, and associate a nonzero class with an x-coordinate in `d(a) Q^{x2}`.
 - Physical p. 6 supplies the support/normalization argument behind this displayed system.  The checker uses the displayed necessary system only, not the argument as a converse.
 - Physical p. 7 gives the reduced two-star solution and identifies its `a` vector with the characteristic vector of `J`; it also states the separate Redei determinant formula (2.5).
-- Physical p. 8 completes the source's genus-sum argument.  No genus sum or Redei determinant is implemented here: it needs its own audited combinatorial input and is outside this finite checker.
+- Physical p. 8 completes the source's genus-sum argument. Use the separate [two-star Rédei and genus parity certificate](two-star-redei-genus.md) for a supplied prime configuration. The prime-supply and arithmetic point implications retain their own proof obligations.
 
 ## Deliberate scope boundary
 

@@ -1,0 +1,40 @@
+{
+  "start": 7,
+  "end": 9,
+  "rounding_bits": 176,
+  "source": {
+    "construction": "R94 consecutive integer-centre Bessel brackets across the 7, 8, 9 dyadic transition",
+    "local_source_sha256": "fd700dedfbf5c6742db3c72032b78c93d078eb08d21ad1f2be70964c46e8830d"
+  },
+  "expected": {
+    "status": "finite_r94_consecutive_bessel_brackets",
+    "start": 7,
+    "end": 9,
+    "required_rounding_bits": 159,
+    "summary_rows": [
+      {
+        "m": 7,
+        "remote_weights": [[21, 2], [24, 1], [42, -3]],
+        "log_cancellation_ratio": "1",
+        "bracket_width_log2_floor": -86,
+        "least_positive_denominator": "15224921118955"
+      },
+      {
+        "m": 8,
+        "remote_weights": [[24, 3], [48, -3]],
+        "log_cancellation_ratio": "1",
+        "bracket_width_log2_floor": -98,
+        "least_positive_denominator": "1050094381867595"
+      },
+      {
+        "m": 9,
+        "remote_weights": [[27, 3], [32, 1], [36, -1], [54, -3]],
+        "log_cancellation_ratio": "1",
+        "bracket_width_log2_floor": -110,
+        "least_positive_denominator": "5491888775325118"
+      }
+    ],
+    "strict_nesting_pairs": [[7, 8], [8, 9]],
+    "uses_gamma_digits": false
+  }
+}

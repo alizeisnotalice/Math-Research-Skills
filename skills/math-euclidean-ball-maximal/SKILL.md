@@ -26,7 +26,8 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - **比较多尺度小团簇的预算。** 已有合格见证、小团簇及其包含关系时，查[小团簇树预算](references/small-cluster-tree-budgets.md)。共享来源跨尺度重复时，查[跨尺度来源打包](references/cross-scale-source-packing.md)，按每个来源的实际质量核对总费用。
 
 - 在同一仿射支撑上比较有限原子的捕获窗口时，用[质量窗和同心截面](references/affine-mass-window-slices.md)核对真实并集、交集以及新增截面体积。
-- 给定共同半径的连续来源或全维拉普拉斯测度时，用[变差与局部见证费用](references/local-laplacian-maximal-budget.md)验证正则性、阈值归一化和可用的局部半径证据。
+- 给定共同半径的连续来源或全维拉普拉斯测度时，先按[变差与局部见证费用](references/local-laplacian-maximal-budget.md)独立验证正则性和严格见证半径。已有正部测度分区及局部半径上界后，用[有理费用账本](references/local-laplacian-rational-accumulator.md)累计条件费用。
+- 给定多处半径窗并要用同一个 Lipschitz 场选择时，用[半径窗兼容与最大权反链](references/radius-window-lipschitz-antichain.md)核对严格边界和有限覆盖最优值。要将单场预算推及完整水平集，先查[两源透镜损失](references/single-field-lens-obstruction.md)。
 
 ## 从几何输入到新证书
 

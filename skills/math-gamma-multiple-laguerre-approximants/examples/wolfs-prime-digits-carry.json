@@ -1,0 +1,13 @@
+{
+  "n": 42,
+  "p": 7,
+  "expected": {
+    "classification": "top_carry_lower_bound",
+    "h": 1,
+    "top_carry": true,
+    "U_mod_p": 0,
+    "p_to_h_V_mod_p": 1,
+    "reduced_denominator_valuation": 2,
+    "theorem_valuation": 2
+  }
+}

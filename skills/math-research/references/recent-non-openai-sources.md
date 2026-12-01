@@ -81,6 +81,7 @@
 - 原文位置。物理页 12 为 V22 起点，物理页 13–14 给出 Lemma V22.2.1。物理页 20 应用该引理，物理页 32 给出 Theorem V22.9.1。
 - 依赖。整数到有理解方向使用 Bhargava–Burungale Theorem 2.3 的两条曲线点结论。已核对本机稿物理页 13 的假设和显式换元，并保留作者的全局高度、接触和标量输入。 [固定依赖](https://arxiv.org/abs/2611.16130v2)
 - 可核局部方法。采用三条有理方程的单向赋值障碍及给定曲线点的换元。输入 \(d\) 的平方类检查按原文使用 \(\mathbb Q_2\)，每个按原式缩放后的横坐标除以 \(d\) 仍须为有理平方。 [赋值障碍](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-local-valuation-obstruction.md) · [点到极点](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-native-pole-transfer.md)
+- 前向依赖的有限构件。固定 Bhargava–Burungale v2 第 6–8 页的两星输入，精确枚举二元核和 Rédei 子式以核对 genus 和的奇偶。原稿的素数供应、genus 点到曲线秩及有理点供应仍分别核查。 [两星检查](../../math-l21-local-to-global-lattice-certificates/references/two-star-redei-genus.md)
 - 有限式子。对固定提交中 147 条二次残差独立求平方和，逐项核对 3,196 项、175 个坐标及首坐标规范。 独立解析固定 TeX 的 147 个标记行，核对行号、行名和每个系数与机器输入一致。 [稀疏证书](../../math-l21-local-to-global-lattice-certificates/references/sparse-quartic-sum-of-squares.md)
 - 形式化范围。上游固定合同是较早的大多项式条件存在命题。175 变量显式式子需要自己的定理声明和回放对象。 [发布证据与本机 Lean 局部验收](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-release-evidence.md)
 - 已验收构件。147 条二次残差的有限平方和、给定局部输入的点到极点换元、投影接触、共同赋值槽、缩放 Lucas 同余及常数比较。
@@ -93,6 +94,7 @@
 
 - 来源与本机版本。Manjul Bhargava and Ashay Burungale，arXiv:2611.16130v2，2026-11-19，17 个物理页。SHA-256 为 11ab4dc80292a06dffedf5b3afadf5c11b5d56a0d916afb1910d1a04d62cf38f。 [原文](https://arxiv.org/abs/2611.16130v2)
 - 局部工具。[math-l21-local-to-global-lattice-certificates](../../math-l21-local-to-global-lattice-certificates/references/bhargava-burungale-2026-monsky-source-ledger.md) 核对源码约定的有限二元系统和给定有理点。
+- 两星输入。v2 第 6–8 页的固定两星构造可用[精确组合证书](../../math-l21-local-to-global-lattice-certificates/references/two-star-redei-genus.md)验算。式 (2.4) 及 Gross–Zagier–Kolyvagin 的曲线点供应是另外的输入。
 - 复核记录。2026-12-01T12:45:10+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T12:45:10+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@803d599e18e73eecfaf97afbd8b81523d7f70a13d8c757bf41c0cbe26fa76f46。
 - 处置依据。读物理页 5–8 的 Theorem 2.3、Lemma 2.4、双星图及 genus parity 论证，核对 V22 的实际输入和用到的点结论。已复算原文的两个给定有理点与四个有限双星图扭曲。Tian–Yuan–Zhang 的已发表输入保留版本和引用范围。全篇丢番图定义与高度估计另有论证。 [主来源](https://arxiv.org/abs/2611.16130v2)
@@ -136,6 +138,10 @@
 - 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T18:53:03+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@5f5a3351397e66d9c887b30b565a21f20838da43fcb70d1ed78b7cd9415a31d8。
 - 处置依据。复验 V22 原件标识及整套固定稀疏展开，既有局部方法和全局依赖范围一致。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@059db34d72f78269353b1535cb72e9ccc964095d4facaff22f9f435102d7c1e1。
+- 处置依据。补入固定两星输入的 Rédei 组合检查，原有局部方法与全局点供应前提保留。此条沿用该来源既有版本、定位及数学用途。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 

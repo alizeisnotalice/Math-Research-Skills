@@ -1,0 +1,44 @@
+{
+  "start": 100,
+  "end": 100,
+  "rounding_bits": 1232,
+  "verify_gamma": true,
+  "source": {
+    "construction": "R94 exact endpoint and Farey replay at the single integer centre m=100"
+  },
+  "expected": {
+    "status": "finite_r94_consecutive_bessel_brackets",
+    "start": 100,
+    "end": 100,
+    "required_rounding_bits": 1218,
+    "gamma_containment_checked": true,
+    "summary_rows": [
+      {
+        "m": 100,
+        "remote_weights": [
+          [
+            300,
+            6
+          ],
+          [
+            320,
+            1
+          ],
+          [
+            500,
+            -1
+          ],
+          [
+            600,
+            -6
+          ]
+        ],
+        "log_cancellation_ratio": "1",
+        "bracket_width_log2_floor": -1169,
+        "least_positive_denominator": "64385620987828091634276039827114479675703893967010564070285176350825680631530566366432982048561261772752333780487729612352816554287212402364428835685284784487912588808822634074"
+      }
+    ],
+    "strict_nesting_pairs": [],
+    "uses_gamma_digits": false
+  }
+}

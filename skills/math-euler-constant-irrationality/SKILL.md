@@ -39,6 +39,8 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 固定 Bessel 中心并要求排除给定分母上界 | 用[Bessel 尾段极限的取值](references/bessel-tail-limit-special-values.md)比较逐中心 Farey 终止条件和微分伽罗瓦证明依赖。 |
 | 用同一 Bessel 构造严格夹住 \(\gamma\) 或算区间最小分母 | 用[最小项有理双侧区间](references/bessel-minimal-term-brackets.md)，先核对端点方向，再接 Farey 分母证书。 |
 | 固定 Bessel 中心寻找分母增长的量化条件 | 用[固定中心的有理分离](references/bessel-fixed-centre-separation.md)核对八维系统、取值定理和常数的参数依赖。 |
+| 比较相邻整数 Bessel 中心、检查严格嵌套或分母增长 | 用[连续中心区间检查](references/bessel-consecutive-brackets.md)重算端点、远场对数消去及最小分母，再用[分母指数转移](references/least-denominator-exponent-transfer.md)匹配渐近量词。 |
+| 比较 Wolfs–Van Assche 既约分母的素因子 | 用[素数位数与约分赋值](../math-gamma-multiple-laguerre-approximants/references/wolfs-prime-digit-denominators.md)区分非零单位、首位进位和退化留数。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 

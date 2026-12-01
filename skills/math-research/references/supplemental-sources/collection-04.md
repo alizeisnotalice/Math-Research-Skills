@@ -140,6 +140,10 @@
 - 复核处置。2026-12-01T18:53:03+08:00。citation-only。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:25:04+08:00。citation。citation。
+- 复核处置。2026-12-01T19:25:04+08:00。citation-only。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## P13b · Generalized Lambert series, Raabe's integral and a two-parameter generalization of Ramanujan's formula for $\zeta(2m+1)$
 
 - 原件。arXiv:1801.09181v1（2018-01-28），预印本版本。PDF 物理页 1, 5, 11, 36。SHA-256 72100c825556cf08f1416aa3be5a5fe9dcaa1693d307b185469157b9eb18a357。
@@ -244,6 +248,10 @@
 - 复核记录。2026-12-01T18:53:03+08:00。citation。citation。
 - 复核处置。2026-12-01T18:53:03+08:00。citation-only。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:25:04+08:00。citation。citation。
+- 复核处置。2026-12-01T19:25:04+08:00。citation-only。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## P24a · The linear independence of 1, ζ(2), and L(2,χ₋₃)
 
@@ -350,6 +358,10 @@
 - 复核处置。2026-12-01T18:53:03+08:00。citation-only。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:25:04+08:00。citation。citation。
+- 复核处置。2026-12-01T19:25:04+08:00。citation-only。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## P24b · Arithmetic holonomy bounds and effective Diophantine approximation
 
 - 原件。arXiv:2510.04156v1（2025-10-05）；本地件标有 SIAM 2026 版权，正式卷期未核验。PDF 物理页 1, 3, 4, 5。SHA-256 5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1。
@@ -448,6 +460,10 @@
 - 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T18:53:03+08:00。scoped-context-reviewed。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## P25 · On sums involving powers of harmonic numbers
 
@@ -558,6 +574,10 @@
 - 复核处置。2026-12-01T18:53:03+08:00。citation-only。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:25:04+08:00。citation。citation。
+- 复核处置。2026-12-01T19:25:04+08:00。citation-only。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## P26 · Three notes on Ser's and Hasse's representations for the zeta-functions
 
 - 原件。arXiv:1606.02044v5（2018-03-20）；首页说明为 Integers 18A #A3（2018）期刊版副本。PDF 物理页 1, 3, 9, 28, 29。SHA-256 1269393e15b5007d215087145dda1929cd091190480b3094b4e132cd321c797b。
@@ -662,6 +682,10 @@
 - 复核记录。2026-12-01T18:53:03+08:00。citation。citation。
 - 复核处置。2026-12-01T18:53:03+08:00。citation-only。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:25:04+08:00。citation。citation。
+- 复核处置。2026-12-01T19:25:04+08:00。citation-only。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Q03 · An arithmetic criterion for the values of the exponential function
 
@@ -787,6 +811,10 @@
 - 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T18:53:03+08:00。dependency-rechecked。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Q10 · Periods
 

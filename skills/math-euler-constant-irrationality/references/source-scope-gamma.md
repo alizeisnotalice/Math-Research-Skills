@@ -29,6 +29,8 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
 - 处置依据。The two asymptotic error expansions refine Brent–McMillan numerical analysis. They do not introduce a classical gamma irrationality criterion.。版本 Paris, Journal of Mathematics Research 11 (2019), 60–66, DOI 10.5539/jmr.v11n3p60. The archived copy is arXiv:1809.04342v2.。页码或卷页 9。 [主来源](https://doi.org/10.5539/jmr.v11n3p60)
 
+- 对应研究构件。R94 以已发表的最小项渐近为来源背景。公开工具用独立有理区间验证给定中心的端点、严格嵌套和最小分母。 [连续中心 Bessel 区间](bessel-consecutive-brackets.md)
+
 ### 09 · Approximation Of Logarithm, Factorial And Euler Mascheroni Constant Using Odd Harmonic Series
 
 - 版本与身份。local undated 13-pp PDF, author metadata Narinder Kumar Wadhawan and Priyanka Wadhawan; textual identity with arXiv:2511.21102 was verified, but the exact local arXiv revision is not encoded in the PDF. No formal publication located. SHA-256 为 `5da7f8809978b87008046d30dd458e8c0e784b21ae0bcefe1e64d70920b7ffe1`。
@@ -347,6 +349,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
 - 处置依据。The pp.6--12 positive moment, Pade remainder, and stated bounds were reread for the installed finite moment branch. The source itself records that its approximations do not prove irrationality because of logarithms and denominator growth.。版本 Prevost--Rivoal, The Ramanujan Journal 54(1) (2021), 177--195. Local text is HAL hal-02017852v3.。页码或卷页 18。 [主来源](https://doi.org/10.1007/s11139-019-00201-9)
 
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@adc4e3a13a713d061f418cbd08089e71c3357f0def4e77dae74b9f15eda25593。
+- 处置依据。对已发表的有限和补入明确的素数单位、进位与实际约分检验，保留已有归一化。此条沿用该来源既有版本、定位及数学用途。
+
 ### 24 · Legendre modified moments for Euler's constant
 
 - 版本与身份。Local author manuscript dated 25 Jun 2007. Primary publication verified: Marc Prévost, Journal of Computational and Applied Mathematics 219(2) (1 Oct 2008), 484–492, DOI 10.1016/j.cam.2007.09.015. SHA-256 为 `daf112a9a9a8f9e6f25e9e9cb04fce8f2356c10644654b90ce411ca8c864af56`。
@@ -403,6 +409,8 @@
 - 已采用构件。For supplied n>=1 and x=a/b>0, verifies the exact n-th derivative transition from the type-I Laguerre pair to the mixed pair coefficient by coefficient, then supplies the Proposition 2.6 integer normalization for the finite form in gamma+log(a/b). No error, nonvanishing, irrationality, or general asymptotic claim.。 [math-gamma-multiple-laguerre-approximants](../../math-gamma-multiple-laguerre-approximants/references/mixed-laguerre-operator-normalization.md)
 - 采用范围。Walter Van Assche and Thomas Wolfs, arXiv:2404.09799v3, 2025-04-15. Published as Combinatorial and Number Theory 14 (2025), 141–162, DOI 10.2140/cnt.2025.14.141。物理页 physical pp. 6 and 9--10, Propositions 2.2, 2.5, and 2.6。 [主来源](https://arxiv.org/abs/2404.09799v3)
 
+- 对应研究构件。R97 对已发表的有限和独立推导有限的素数位数公式，比较单位、进位和退化时的实际约分。 [本机检查方法](../../math-gamma-multiple-laguerre-approximants/references/wolfs-prime-digit-denominators.md)
+
 ### 39 · Rational approximation to Euler's constant at a geometric rate of convergence
 
 - 版本与身份。José A. Adell and Alberto Lekuona, Mathematics of Computation 89(325) (2020), 2553–2561, DOI:10.1090/MCOM/3528; local source has pre-publication placeholder front matter, hash-verified (287,905 bytes). SHA-256 为 `02e459a234ae8fbd961e4240142cc70886803e7d40f064e9fade148f81656d25`。
@@ -440,6 +448,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
 - 处置依据。Theorem 1 gives subexponential rational approximations to log(x)+gamma and Theorem 2 gives simultaneous approximations. The paper itself records that factorial-height denominators prevent an irrationality consequence, so the existing recurrence route remains scope-bound.。版本 Rivoal, Transactions of the American Mathematical Society 361 (2009), 6115–6149, DOI 10.1090/S0002-9947-09-04905-8.。页码或卷页 37。 [主来源](https://doi.org/10.1090/S0002-9947-09-04905-8)
+
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@adc4e3a13a713d061f418cbd08089e71c3357f0def4e77dae74b9f15eda25593。
+- 处置依据。对已发表的有限和补入明确的素数单位、进位与实际约分检验，保留已有归一化。此条沿用该来源既有版本、定位及数学用途。
 
 ### 42 · Rational approximations for values of the digamma function and a denominators conjecture
 
@@ -583,6 +595,10 @@
 - 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T18:53:03+08:00。scoped-context-reviewed。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
@@ -843,3 +859,7 @@
 - 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T18:53:03+08:00。dependency-rechecked。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。

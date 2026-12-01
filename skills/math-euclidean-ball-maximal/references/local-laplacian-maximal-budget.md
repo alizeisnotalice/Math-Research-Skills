@@ -178,6 +178,9 @@ radii, or arbitrary positive weights.
 
 ## Verification status
 
+The [rational ledger tool](local-laplacian-rational-accumulator.md) checks the arithmetic in the conditional charge once the external premises have been supplied.
+
+
 The source basis was independently audited at pinned R303 revision `510d649`
 and R304 revision `e04ebb4`.  Their two source checkers were replayed.  The
 common-radius checker completed 40 exact projected-ball moment identities and

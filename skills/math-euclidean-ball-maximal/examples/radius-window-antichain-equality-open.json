@@ -1,0 +1,8 @@
+{
+  "lipschitz_slope": "1",
+  "window_kind": "open",
+  "sites": [
+    {"id": "left", "coordinate": "0", "weight": "1", "windows": [{"id": "only", "lower": "1", "upper": "2"}]},
+    {"id": "right", "coordinate": "1", "weight": "1", "windows": [{"id": "only", "lower": "3", "upper": "4"}]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "J": [7],
+  "K": [113],
+  "p0": 11,
+  "inserted": [137],
+  "edges": [[11, 113]],
+  "expected": {
+    "D_n": 10549,
+    "D_nk": 1192037,
+    "genus_sum_mod_2": 1,
+    "kernel_cardinality": 2,
+    "squareclass": 7
+  }
+}

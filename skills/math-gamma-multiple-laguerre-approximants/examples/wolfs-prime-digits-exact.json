@@ -1,0 +1,12 @@
+{
+  "n": 102,
+  "p": 7,
+  "expected": {
+    "classification": "exact_valuation",
+    "h": 2,
+    "U_mod_p": 4,
+    "p_to_h_V_mod_p": 4,
+    "reduced_denominator_valuation": 2,
+    "theorem_valuation": 2
+  }
+}

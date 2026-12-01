@@ -223,6 +223,10 @@
 - 复核处置。2026-12-01T18:53:03+08:00。citation-only。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:25:04+08:00。citation。citation。
+- 复核处置。2026-12-01T19:25:04+08:00。citation-only。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -623,6 +627,10 @@
 - 复核处置。2026-12-01T18:53:03+08:00。scoped-context-reviewed。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
 - 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
+- 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
@@ -664,6 +672,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
 - 处置依据。Physical pp. 6 and 13 give Theorem 1 on commuting weighted Rodrigues operators and the start of the order p+1 differential-equation construction. They are structural multiple-orthogonality background only. the gamma skill operates its separately sourced finite Laguerre formula and does not adopt the paper’s family-wide construction.。版本 Local 28-page prepublication manuscript. Published metadata: Trans. Amer. Math. Soc. 355 (2003), no. 10, 3887–3914, DOI 10.1090/S0002-9947-03-03330-0. no page-by-page identity claim.。页码或卷页 28。 [主来源](https://doi.org/10.1090/S0002-9947-03-03330-0)
+
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@adc4e3a13a713d061f418cbd08089e71c3357f0def4e77dae74b9f15eda25593。
+- 处置依据。对已发表的有限和补入明确的素数单位、进位与实际约分检验，保留已有归一化。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0615 · Quasi-periodic standing wave solutions of gravity-capillary water waves
 

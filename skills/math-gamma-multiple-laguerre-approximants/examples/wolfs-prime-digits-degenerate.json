@@ -1,0 +1,12 @@
+{
+  "n": 65,
+  "p": 5,
+  "expected": {
+    "classification": "degenerate_no_valuation_claim",
+    "h": 2,
+    "U_mod_p": 0,
+    "p_to_h_V_mod_p": 0,
+    "reduced_denominator_valuation": 5,
+    "theorem_valuation": null
+  }
+}

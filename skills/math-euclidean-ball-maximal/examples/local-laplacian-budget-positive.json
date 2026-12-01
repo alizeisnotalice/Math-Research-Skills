@@ -1,0 +1,24 @@
+{
+  "ambient_dimension": 2,
+  "total_mass": "8",
+  "threshold_normalization": "2",
+  "global_radius_upper": "2",
+  "positive_laplacian_mass": "5",
+  "partition": [
+    {
+      "positive_laplacian_mass": "2",
+      "local_radius_upper": "1"
+    },
+    {
+      "positive_laplacian_mass": "3",
+      "local_radius_upper": "2"
+    }
+  ],
+  "external_facts": {
+    "nonnegative_l1_density": "fixture declaration",
+    "finite_signed_laplacian": "fixture declaration",
+    "positive_mass_partition_complete": "fixture declaration",
+    "strict_witness_interval": "fixture declaration",
+    "local_radii_are_upper_bounds": "fixture declaration"
+  }
+}

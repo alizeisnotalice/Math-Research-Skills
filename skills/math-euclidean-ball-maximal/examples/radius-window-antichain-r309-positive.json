@@ -1,0 +1,27 @@
+{
+  "lipschitz_slope": "1/100",
+  "window_kind": "closed",
+  "sites": [
+    {
+      "id": "first",
+      "coordinate": "1/5",
+      "weight": "1/500",
+      "windows": [
+        {"id": "small", "lower": "1/4", "upper": "1"},
+        {"id": "large", "lower": "7/5", "upper": "2"}
+      ]
+    },
+    {
+      "id": "second",
+      "coordinate": "104/5",
+      "weight": "1/250",
+      "windows": [{"id": "only", "lower": "9/10", "upper": "1"}]
+    },
+    {
+      "id": "third",
+      "coordinate": "208/5",
+      "weight": "3/500",
+      "windows": [{"id": "only", "lower": "9/5", "upper": "2"}]
+    }
+  ]
+}

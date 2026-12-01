@@ -159,6 +159,10 @@
 - 复核处置。2026-12-01T18:53:03+08:00。adjacent-reviewed。math-euclidean-ball-maximal@8fc25518b4896c3fe6a247997dc96522c617d46158c9f9ae3e3c21043f844300。
 - 处置依据。补入多质量窗截面和局部拉普拉斯费用，保留旧来源的测度与阈值条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:25:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:25:04+08:00。adjacent-reviewed。math-euclidean-ball-maximal@b5c864703b04b5a1f47a024bf367381e521567d5be4565d6d342f3678eecd4bd。
+- 处置依据。用半径窗兼容性与显式反例区分单场覆盖和完整水平集，局部费用沿用原有测度与阈值条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列

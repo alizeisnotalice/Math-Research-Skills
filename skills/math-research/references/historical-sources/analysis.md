@@ -966,6 +966,10 @@
 - 复核处置。2026-12-01T18:53:03+08:00。dependency-rechecked。math-euclidean-ball-maximal@8fc25518b4896c3fe6a247997dc96522c617d46158c9f9ae3e3c21043f844300。
 - 处置依据。补入多质量窗截面和局部拉普拉斯费用，保留旧来源的测度与阈值条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-euclidean-ball-maximal@b5c864703b04b5a1f47a024bf367381e521567d5be4565d6d342f3678eecd4bd。
+- 处置依据。用半径窗兼容性与显式反例区分单场覆盖和完整水平集，局部费用沿用原有测度与阈值条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。
