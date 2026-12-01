@@ -36,6 +36,11 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [共点线族的谱证书](references/common-line-frame-gate.md)核对原子落在指定直线上，并用精确 Schur 递推认证方向投影之和的谱上界。对等号和不正交方向都沿同一接口核验。
 - [球面边缘的偶次矩](references/spherical-marginal-even-moments.md)给出任意单位方向在指定角度的命中概率上界。将该有理上界和方向谱上界交给[球面多方向命中数](references/spherical-cap-chernoff.md)，检验指定阈值的概率预算。把计数估计用于极大函数还需要证明质量分层、半径和真实捕获之间的关系。
 
+## 有限旋转轨道混合
+
+- [旋转轨道的开球质量](references/axial-orbit-ball-mass.md)把固定平面上的位置差和横向球冠分开。退化半径与两点轨道精确处理边界。一般球冠按横向维数选择有理包围或精确多项式积分。 [球冠概率区间](references/spherical-cap-mass-interval.md)
+- [固定查询的全半径包围](references/axial-orbit-maximal-value.md)输出归一化极大值的平方区间以及见证半径。这个点态量可用于核对给定阈值。水平集体积另需对查询区域做统一分析。
+
 ## 分块支撑与牛顿势
 
 - 在闭支撑球已给定时，用[严格见证的点态牛顿势](references/pointwise-newton-potential-transfer.md)检验开排除球之外的查询。一个固定的分块加权测度处理不同查询和不同见证半径。

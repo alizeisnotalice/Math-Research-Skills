@@ -103,6 +103,8 @@
 
 ## 近期复核
 
+[Guillera–Sondow 正核与欧式球旋转轨道](source-distillation-wave-34-2026-12-01.md)登记两条实算路线及 291 条逐篇复核。
+
 [欧拉常数多尺度消对数与欧式球同半径转移](source-distillation-wave-33-2026-12-01.md)登记两条精确计算路线与 151 条逐篇复核。
 
 [Aptekarev 阶乘归一化与欧式球分块牛顿势](source-distillation-wave-32-2026-12-01.md)登记两条精确工具路线及 138 条逐篇复核。

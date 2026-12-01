@@ -29,6 +29,23 @@ class ReviewQueueTests(unittest.TestCase):
             entry.write_text("Changed use: depends on the theorem.\n")
             self.assertIsNone(recorded_outcome("citation",[item],[route],fingerprint))
 
+    def test_role_ledger_updates_leave_the_gamma_route_fingerprint_stable(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repository = Path(temp)
+            name = "math-euler-constant-irrationality"
+            skill = repository / "skills" / name
+            reference = skill / "references"
+            reference.mkdir(parents=True)
+            entry = skill / "SKILL.md"
+            entry.write_text("Method.\n")
+            ledger = reference / "source-scope-gamma.md"
+            ledger.write_text("Review.\n")
+            before = skill_fingerprint(repository, name)
+            ledger.write_text("Reviewed more papers.\n")
+            self.assertEqual(skill_fingerprint(repository, name), before)
+            entry.write_text("Modified method.\n")
+            self.assertNotEqual(skill_fingerprint(repository, name), before)
+
     def test_existing_review_keeps_existing_status_and_reopens_changed_use(self):
         route = "probability-prophet-online-selection"
         other = "math-e04-snell-envelope-optimal-stopping"

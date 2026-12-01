@@ -118,6 +118,10 @@
 - 既有方法覆盖。与整系数线性形式/γ 判据的实际嵌入未由本文两页核完。 现有 γ 工具已保留 Thomae 变换的条件性接口；本次未审计全文证明或断言新的 γ 无理性结论。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:34:22+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The source proves hypergeometric 3F2 transformation and contiguous-relation families beyond Thomae relations. It does not give a matched gamma integral family, an arithmetic denominator bound, or a nonzero shrinking linear form.。版本 Krattenthaler and Rivoal, arXiv:math/0502276v1 (2005), 26 pages. No final version was used for a dependency.。页码或卷页 26。 [主来源](https://arxiv.org/abs/math/0502276)
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -182,6 +186,10 @@
 - 版本与引用。算术 holonomy 界及其构造/证明未在本次逐项审计；这与现有 γ 技能中另行审计的来源版本不可自动等同。 仅登记陈述与入口；未建立任何 γ 候选满足其全部函数、分母和维数门槛。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。existing。The Apéry-limit holonomy and denominator-array interfaces are already captured by math-euler-constant-irrationality's E-operator/holonomy admission route. This local ICM-style copy does not displace the already checked primary preprint version. 定位。Theorem 1.1 pp.1--2; Apéry-limit setup and Theorem 2.1 formulas (2.1)--(2.3) pp.3--4.。全卷 20 页。 后续条件。Use the existing gate with an actual Apéry pair, meromorphic pullback, denominator array, holonomicity, and strict derivative threshold.
+
+- 复核记录。2026-12-01T09:34:22+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:34:22+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The source gives arithmetic-holonomy methods for Apéry-limit constructions and selected algebraic targets. No gamma generating function, holonomy certificate, denominator control, or remainder estimate meeting its hypotheses is supplied by the current skill.。版本 Calegari, Dimitrov and Tang, arXiv:2510.04156, later ICM 2026 proceedings, 20-page archived ICM-style copy.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -475,6 +483,10 @@
 - 版本与引用。全局结论依赖 Philippon/Nishioka 型专门化结果与 Mahler 函数方程迭代；并不直接给 E-functions/M-functions 的 2025 结果。 输入目录题名混合了另一来源；未核对期刊版、E/M-function 论文或该方法与 γ 的直接接口。
 - 第六批定向筛选。existing。Mahler specialization/relation lifting is already covered by math-euler-constant-irrationality and math-hankel-pade-certificates with a newer published primary route. This French survey/tutorial adds no nonduplicate executable interface. 定位。Abstract p.1; local-to-global transport discussion p.8; Theorem 3.1 relation-lifting statement pp.10--11.。全卷 46 页。 后续条件。Use the existing Mahler admission only after a homogeneous equation, a regular algebraic in-disk point, and full-orbit nonsingularity are proved.
 
+- 复核记录。2026-12-01T09:34:22+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:34:22+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7,math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。Mahler-value specialization needs a homogeneous Mahler equation, regular algebraic evaluation point, and orbit nonsingularity. It is background beside the installed narrower Mahler admission, with no gamma realization supplied.。版本 Adamczewski and Faverjon, arXiv:1508.07158v2 (2016), 46 pages. The archived tutorial preprint was read.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1508.07158)
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -495,6 +507,10 @@
 - 复核处置。2026-12-01T08:58:10+08:00。citation-only。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
 - 处置依据。Checked arXiv v1 and the local pp. 7–10: its period-Galois consequences are explicitly conjectural and give neither an Euler–Mascheroni realization nor an integer linear form. No installed skill passage invokes it as a theorem, so it remains contextual citation only.。版本 Yves André, arXiv:0805.2569v1 (2008), the archived preprint version.。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
 
+- 复核记录。2026-12-01T09:34:22+08:00。citation。citation。
+- 复核处置。2026-12-01T09:34:22+08:00。citation-only。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The local survey explicitly makes its period-Galois consequences conditional on Grothendieck's period conjecture and gives no Euler–Mascheroni realization or integer linear form. It remains contextual status material.。版本 André, arXiv:0805.2569v1 (2008), 13 pages. No refereed replacement was used for a mathematical claim.。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -506,6 +522,10 @@
 - 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
 - 处置依据。The archive SHA and 237-page extent were recomputed. The local v8 abstract, introductory period setup at p. 17, and stated 1-motive framework treat algebraic differential forms on algebraic curves and their paths. No proof realizes Euler's constant as one of those 1-periods, and the book yields no integer linear form for gamma. The book identity and citation were checked, while the actual dependency review used the listed arXiv version.。版本 arXiv:1805.10104v8. published as A. Huber and G. Wüstholz, Transcendence and Linear Relations of 1-Periods, Cambridge Tracts in Mathematics 227, Cambridge University Press, 2022, DOI 10.1017/9781009019729。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The abstract and Chapter 1 concern periods of algebraic differential 1-forms along algebraic paths and their linear relations. This is a period-theoretic comparison context only. No Euler-constant representation as a covered 1-period or integer linear-form construction is supplied.。版本 Archived arXiv:1805.10104v8 (2022), 237 pages. Final draft near the published monograph Huber and Wüstholz, Cambridge Tracts in Mathematics 227 (2022), DOI 10.1017/9781009019729.。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -513,6 +533,10 @@
 - 版本与引用。等价证明依赖快速衰减同调、twisted de Rham 比较和可定义三角剖分；这是对象刻画，不提供 γ 的近似或无理性判据。 仅检查主定理和技术障碍说明，未逐一审计比较定理的所有前提。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。adjacent。Theorem 0.1 classifies several notions of exponential period under k algebraic over k intersect R, and the paper explains its rapid-decay/de Rham comparison dependencies. This is an object-characterisation result; no gamma representation, denominator statement, or small linear form follows from it. 定位。Theorem 0.1, physical p. 2; technical comparison dependencies, physical pp. 6--7; Theorem 12.4, physical p. 69.。全卷 72 页。 后续条件。An explicit exponential-period representation of the target and an independent arithmetic approximation/denominator mechanism.
+
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The local preprint Theorem 0.1 and Theorem 12.4 identify several notions of exponential periods. It supplies an object-characterisation framework only. No verified Euler-constant exponential-period representation, denominator mechanism, or small integer linear form follows for the installed route.。版本 Archived arXiv:2007.08280v4 (2025), 72 pages. The arXiv record states that the article is to appear in Annales de l'Institut Fourier.。页码或卷页 72。 [主来源](https://arxiv.org/abs/2007.08280)
 
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
@@ -623,3 +647,7 @@
 - arithmetic holonomy bounds。Introduction; C.4 Theorem 0.1; C.6; D.1 Proposition 2.3。研讨报告说明 CDT 的 holonomy bound：在整数系数、φ 合成后单位圆内亚纯且 Q(x) 线性无关时，函数数目受边界重排积分/|φ′(0)| 控制；其具体应用是 1、ζ(2)、L(2,χ−3) 线性无关。
 - 既有方法覆盖。报告的核心界和 L 值应用依赖其所引 Calegari–Dimitrov–Tang arXiv:2408.15403v2；把界移植到 γ 仍须另有 Apéry 数据、分母型、延拓、独立性和严格阈值。 核对的是报告的讲义版陈述与其明确预印本依赖，未独立验证 2408.15403v2 或为 γ 建立任一门槛。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:34:22+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The report studies the holonomy-bound proof for 1, zeta(2), and L(2, chi_-3). It has no gamma-specific construction and retains dependencies on the underlying arithmetic-holonomy work.。版本 Oberwolfach Report 14/2026, DOI 10.4171/OWR/2026/14, 70 pages. The archived report is the workshop exposition.。页码或卷页 70。 [主来源](https://doi.org/10.4171/OWR/2026/14)

@@ -2853,6 +2853,10 @@
 - 适用范围。The opening pages do not establish a reusable N03 remainder bound; exact theorem hypotheses and proof were not read.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。citation。citation。
+- 复核处置。2026-12-01T09:34:22+08:00。citation-only。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The title, abstract, Theorem 3.1, and the toric-resolution proof pages were re-read. They concern Newton-polyhedron and toric inputs for higher-dimensional oscillatory integrals. N03 retains only a citation and independently stated elementary phase/Jacobian audits because the toric properness, fan subdivision, and nondegenerate-face inputs are not established by the installed interface.。版本 Archived 14-page manuscript matches arXiv:2511.19922. The cited statement remains a preprint.。页码或卷页 1–2, 8–13。 [主来源](https://arxiv.org/abs/2511.19922)
+
 ## Arithmetic Exponent Pairs for Algebraic Trace Functions and Applications
 
 - 原件 ea7b912680e501ae6e6b867a36ede86a206a85c2255fc511900d5a040ed94249。arXiv:1603.07060v5 (19 Apr 2021)。物理页 1, 2, 8, 9, 10, 11, 12, 13, 14, 15。
@@ -2869,6 +2873,10 @@
 - 适用范围。An exponent lattice is unrelated to analytic-number-theory exponent pairs or oscillatory cancellation.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The paper gives algorithms for trivial exponent lattices of polynomial roots using Galois and Galois-like groups. Its algebraic multiplicative-relation setting is unrelated to N03's analytic exponent pairs and geometric remainders.。版本 Archived 19-page manuscript matches arXiv:2005.01963.。页码或卷页 1–2。 [主来源](https://arxiv.org/abs/2005.01963)
+
 ## New Exponent Pairs, Zero Density Estimates, and Zero Additive Energy Estimates: A Systematic Approach
 
 - 原件 2038f74e7753487760c095f518a6bfa856a929a8a9c01912af49f7e043636c8b。PDF manuscript dated 2025 by filename; 44 pages; no version identifier observed。物理页 1, 2。
@@ -2876,6 +2884,10 @@
 - 邻近材料。It systematizes known exponent relations to optimize exponent pairs and derive new analytic-number-theory bounds.。
 - 适用范围。Exponent-pair database optimization does not itself verify N03 geometric remainders, phase hypotheses, or private half-density interfaces.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The abstract and introduction identify an exponent-pair database optimization for zeta zero-density and additive-energy objectives. It supplies no N03 phase, amplitude, Jacobian, support, or geometric-remainder certificate.。版本 Archived 44-page manuscript matches arXiv:2501.16779.。页码或卷页 1–2。 [主来源](https://arxiv.org/abs/2501.16779)
 
 ## On Schur's Exponent Conjecture and its Relation to Noether's Rationality Problem
 
@@ -2885,6 +2897,10 @@
 - 适用范围。It contains no oscillatory-sum, van der Corput, or geometric-remainder method relevant to N03.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The survey concerns Schur multipliers, group actions, and Noether rationality. It has no oscillatory-integral or geometric-remainder component usable by N03.。版本 Archived 11-page survey matches arXiv:2007.03476v2 dated 2020-08-02.。页码或卷页 1–2。 [主来源](https://arxiv.org/abs/2007.03476)
+
 ## Projection and fibering in groups of bounded exponent
 
 - 原件 25be36e73ce1c6f73d1fc8433a02dfebb11d41c504dd0272e04053ea16a96573。2026 PDF preprint; no arXiv identifier visible on p.1。物理页 1, 2。
@@ -2893,6 +2909,10 @@
 - 适用范围。Combinatorial fiber spillover has no oscillatory phase, derivative lower bound, or geometric-remainder data for N03.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The abstract and introduction give a small-doubling projection and fibering result in bounded-exponent groups. Its discrete fiber-spillover assumptions and conclusions supply no oscillatory phase or derivative lower bound for N03.。版本 Archived 12-page preprint matches arXiv:2609.13021v1.。页码或卷页 1–2。 [主来源](https://arxiv.org/abs/2609.13021)
+
 ## Toward Optimal Exponent Pairs
 
 - 原件 c44e0333f747b349587557955fd2060142d0eb4505ec32e02ee88f3d324b4f4c。arXiv:2306.05599v3 (15 Jul 2024)。物理页 1, 2。
@@ -2900,6 +2920,10 @@
 - 邻近材料。It quantifies known exponent pairs and computes optima for objectives arising in zeta, moment, and divisor problems.。
 - 适用范围。Optimization output does not certify N03 phase derivatives, supports, or a geometric remainder estimate.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The paper computes optimal exponent pairs for number-theoretic objectives. Its optimization output does not verify the phase, support, derivative, or geometric-remainder hypotheses required by N03.。版本 Archived 38-page preprint matches arXiv:2306.05599v3 dated 2024-07-15.。页码或卷页 1–2。 [主来源](https://arxiv.org/abs/2306.05599)
 
 ## A Note on Sonnenschein Summability Matrices
 

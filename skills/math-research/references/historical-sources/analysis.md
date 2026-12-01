@@ -626,6 +626,10 @@
 - 适用范围。These are digit-expansion level-set statements. They provide no van der Corput estimate or geometric-remainder bound for the N03 input model.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The paper studies convergence exponents and level sets of Pierce expansion digits. It provides no phase derivative, Jacobian, or oscillatory-remainder data for N03.。版本 Archived 28-page manuscript matches arXiv:2309.01722v3 dated 2025-07-04. A published version is International Journal of Number Theory 21 (2025), 1967–1993.。页码或卷页 1–2。 [主来源](https://arxiv.org/abs/2309.01722)
+
 ## Van der Corput and metric theorems for geometric progressions for self-similar measures
 
 - 原件 f343c326a21832182971fda90d9ad73f1e3693a91d9af7534d4ec23270dc2dbf。arXiv:2401.01120v1, 2 Jan 2024。物理页 1, 2, 3。

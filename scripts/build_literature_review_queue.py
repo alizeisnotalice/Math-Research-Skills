@@ -110,12 +110,17 @@ def promotion_gate(state: str, group, skills: list[str]) -> dict[str, object]:
 
 
 def skill_fingerprint(repository: Path, name: str) -> str:
-    """Return a digest of the canonical installed resources for one skill."""
+    """Digest installed resources, excluding ledgers used to store reviews."""
     root = repository / "skills" / name
+    review_ledgers = {
+        "math-euler-constant-irrationality": "references/source-scope-gamma.md",
+        "math-research": "references/openai-sources/review-dispositions.md",
+    }
     digest = sha256()
     for path in sorted(root.rglob("*")):
-        if path.is_file() and "__pycache__" not in path.parts:
-            digest.update(path.relative_to(root).as_posix().encode())
+        relative = path.relative_to(root).as_posix()
+        if path.is_file() and "__pycache__" not in path.parts and relative != review_ledgers.get(name):
+            digest.update(relative.encode())
             digest.update(b"\0")
             with path.open("rb") as stream:
                 digest.update(file_digest(stream, "sha256").digest())

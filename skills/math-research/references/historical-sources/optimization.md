@@ -385,6 +385,10 @@
 - 适用范围。Bounds and constructions are specific to regular-polygon symmetry and the prescribed lift model.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v1 preprint and reread pp. 1–5. Its regular-polygon results concern equivariant PSD lifts, a symmetry-restricted SOS hierarchy, and dyadic polygon constructions. C01 contains no polygon-specific lift or equivariant-size claim, so this remains context for the scope boundary.。版本 Archived arXiv:1409.4379v1, dated 15 September 2014, 29-page preprint. Published in Mathematics of Operations Research 42(2) (2017), 472–494, DOI 10.1287/moor.2016.0813.。页码或卷页 29。 [主来源](https://doi.org/10.1287/moor.2016.0813)
+
 ## Equivariant Semidefinite Lifts and Sum-of-Squares Hierarchies
 
 - 原件 83fc85ecba810ce336b3f1638dc2b69ec259de6c7e3355e7339bf7712d760751。local manuscript, 2015-04-15。物理页 6。
@@ -392,6 +396,10 @@
 - 已有技能。An equivariant PSD lift of a group orbitope yields a group-invariant SOS function space with the stated dimension bound.。
 - 适用范围。Conclusion is equivariant and group-action dependent; it does not bound arbitrary non-equivariant SDP lifts.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v3 preprint and reread pp. 1–6. Its structure theorem concerns equivariant PSD lifts of orbitopes and invariant SOS spaces, with symmetry-specific lower bounds. C01 does not invoke the group-action hypothesis or its size bounds, so this source remains contextual.。版本 Archived arXiv:1312.6662v3, dated 15 April 2015, 29-page preprint. Published in SIAM Journal on Optimization 25(4) (2015), 2212–2243, DOI 10.1137/140966265.。页码或卷页 29。 [主来源](https://doi.org/10.1137/140966265)
 
 ## Exactness Conditions for Semidefinite Relaxations of the Quadratic Assignment Problem
 
@@ -409,6 +417,10 @@
 - 适用范围。Reduction needs an actual symmetry group preserving every affine constraint and objective, with the representation decomposition checked. It does not justify adding symmetry to a noninvariant relaxation.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v2 preprint and reread pp. 1–4. It explains block reduction for SDPs invariant under a verified group action. C01 does not manufacture symmetry or implement a representation decomposition, so its generic PSD checks do not depend on this source.。版本 Archived arXiv:1007.2905v2, dated 22 November 2010, 51-page handbook chapter preprint.。页码或卷页 51。 [主来源](https://arxiv.org/abs/1007.2905v2)
+
 ## Low-Rank and Lifted Semidefinite Programming for Mixed-Integer Polynomial Power Grid Optimization
 
 - 原件 b0204c99397d255147bb0e45fdca6a5df2572d655ff6c6e1f26a0a076981eb7e。2026 manuscript, 8 physical pages。物理页 1, 2。
@@ -424,6 +436,10 @@
 - 已有技能。Theorem 3.2 obtains nearby SDP stability and minimizer recovery from a nominal exact point under positive semidefiniteness with corank one and ACQ. The broader theorem requires additional feasible-set and image regularity.。
 - 适用范围。Local stability is not global exactness. Parameter continuity, a nominal exact solution, corank and all named constraint-qualification/smoothness assumptions must be independently checked.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived preprint and reread pp. 1–6. Local SDP exactness stability begins from a nominal exact QCQP point and requires its corank, constraint-qualification, and parameter regularity hypotheses. The present C01 checks fixed finite certificates only and has no perturbation-stability transfer.。版本 Archived arXiv:1710.04287v4, dated 29 August 2021, 23-page manuscript. Published as Mathematical Programming 193 (2022), 629–663.。页码或卷页 23。 [主来源](https://arxiv.org/abs/1710.04287v4)
 
 ## Reduced-Complexity Semidefinite Relaxations of Optimal Power Flow Problems
 
@@ -500,6 +516,10 @@
 - 适用范围。Guarantees depend on listed convexity/properness and sampling/positivity hypotheses; multivariate recovery is qualified.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. Its numerical data-interpolation algorithm has coercivity and strict-convexity conclusions under the univariate Lukacs representation, while multivariate output is approximate after perturbation. C03 has no interpolation-data solver and does not rely on these numerical convergence claims.。版本 Archived arXiv:1812.02444v5 (2020-03-16), 23 physical pages. Published as Despres and Herda, SIAM Journal on Numerical Analysis, doi:10.1137/19M1273955.。页码或卷页 23。 [主来源](https://doi.org/10.1137/19M1273955)
+
 ## Disjunctive Sum of Squares
 
 - 原件 6e6581b0fab0b52347c7ec6e7bc00a2ee8cad7f51cc79a383625bde81ae81c4c。2026 manuscript, 45 physical pages。物理页 1, 8, 14, 25, 26, 29。
@@ -515,6 +535,10 @@
 - 已有技能。For real projective varieties of minimal degree, the source reports a dim(X)+1 rank bound for SOS representations of nonnegative quadratic forms and related matrix-polynomial applications.。
 - 适用范围。It concerns quadratic forms on the designated variety. Generic polynomial nonnegativity, arbitrary varieties and ambient-space SOS rank are outside its scope.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3 and the stated minimal-degree theorem. Its low-rank conclusion assumes a nondegenerate irreducible real projective variety of minimal degree with dense real points. C03 has no projective-variety or minimal-degree route and does not use this theorem.。版本 Archived arXiv:1606.04387v2 (2017-03-04), 16 physical pages. Published as Blekherman, Plaumann, Sinn and Vinzant, International Mathematics Research Notices 2019(1), 33-54, doi:10.1093/imrn/rnx113.。页码或卷页 16。 [主来源](https://doi.org/10.1093/imrn/rnx113)
 
 ## Positive Semidefinite and Sum of Squares Biquadratic Polynomials
 
@@ -825,6 +849,10 @@
 - 已有技能。The source formulates selected sandpile-group configuration calculations through an integer linear program after fixing the graph and sink structure.。
 - 适用范围。Its sandpile Laplacian, integrality and recurrence hypotheses are problem-specific. It is an ILP modeling example, not a correctness certificate for a generic solver output.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The source derives two ILPs for recurrent sandpile configurations and a duality computation for a cone of a regular graph. L04 has no sandpile model, Laplacian construction, or reliance on these formulations.。版本 Archived 8-page preprint is arXiv:2008.13672v1, dated 2020-08-31 on the local PDF.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2008.13672)
 
 ## Enhancing Presolve in Mixed Integer Programming by Combining Probing and Dual Fixing
 

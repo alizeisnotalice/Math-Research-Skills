@@ -1,0 +1,7 @@
+{
+  "dimension": 4,
+  "threshold": "3/5",
+  "bits": 28,
+  "claimed_lower": "1/10",
+  "claimed_upper": "1/5"
+}

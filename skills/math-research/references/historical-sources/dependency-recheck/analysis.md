@@ -146,6 +146,10 @@
 - 其余依赖。If an Euler-brick computational skill is ever desired, download and hash the ancillary release, run the named verification targets with recorded software versions, and separately retain all conjectural claims as conjectural。
 - [主来源 1](https://arxiv.org/abs/2605.00573)
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The indexed sections distinguish finite database checks from conjectural exponent-one blocker statements and a conditional generator. Neither provides an N03 oscillatory or geometric-remainder method.。版本 Archived 20-page preprint matches arXiv:2605.00573v1.。页码或卷页 1–2, 10–13, 18–20。 [主来源](https://arxiv.org/abs/2605.00573)
+
 ## Extremizers and Stability for Fractional Lp Uncertainty Principles
 
 - 原件 c05bae927a4799b1a0a0ac1681382112a0c77ed2b55c9d28ec934f234115bde1。local arXiv:2504.16245v1, dated 22 April 2025 on physical p. 1。物理页 1, 16, 17, 19, 20, 21, 22, 24, 25, 28, 29, 30。
@@ -399,6 +403,10 @@
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)
 - 其余依赖。A future arithmetic-transcendence skill would need a formal checker for the refined-repetition certificate and an audit of the cited Subspace-Theorem inputs; it should remain separate from N03。
 - [主来源 1](https://arxiv.org/abs/2605.30606)
+
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The stated refined-Diophantine-exponent theorems and their Subspace-Theorem proof route were checked at the indexed pages. Their number-field, place, height, repetition, and K-valued-alternative conditions do not instantiate any N03 oscillatory or geometric-remainder input.。版本 Archived 44-page preprint matches arXiv:2605.30606v2.。页码或卷页 4–6, 18–23, 27–33。 [主来源](https://arxiv.org/abs/2605.30606)
 
 ## Two quantitative versions of the Nonlinear Carleson Conjecture
 

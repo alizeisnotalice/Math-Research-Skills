@@ -270,6 +270,10 @@
 - 其余依赖。A new use must exhibit an actual compatible gas/polymer representation and independently verify every activity, stability, integrability, incompatibility, and limiting hypothesis; absent that, retain this only as scoped structural citation。
 - [主来源 1](https://doi.org/10.1063/1.1704186) · [主来源 2](https://pubs.aip.org/aip/jmp/article/5/7/841/509096/Convergence-of-Virial-Expansions)
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-information-cluster-expansion@7fd34edc93032f2b615d841ac14e1329e0704094fd74b6f8bc0d3d426b9b5b21。
+- 处置依据。The active method uses this only as the stable-continuum-gas route from a Penrose cluster-coefficient bound to a finite-volume virial-radius bound. The scan and separately rendered pages were checked for the finite-volume and infinite-volume distinction. It provides no entropy-series or deletion-channel representation.。版本 Archived complete seven-page Journal of Mathematical Physics 5(7) (1964), 841–847 scan. DOI 10.1063/1.1704186.。页码或卷页 7。 [主来源](https://doi.org/10.1063/1.1704186)
+
 ## Convergence Theorems for Martingales
 
 - 原件 40752072e4edad8c2fcc42eec5b837b60fbbf733f8360ce3dcf5443e7a9caf83。Unattributed local 32-page PDF; PDF metadata gives only Ghostscript producer and creation date 17 March 2006。物理页 1, 2。
@@ -326,6 +330,10 @@
 - 其余依赖。Before expanding the route, independently verify the four imported results and prove the target-level Borel separator. No active release claim was found to omit these dependencies; the existing route states them explicitly。
 - [主来源 1](https://arxiv.org/abs/2301.09714) · [主来源 2](https://arxiv.org/pdf/2301.09714)
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-harmonic-measure-coding@f7fa227180fda2590798613eb15265061ddc8c4e1ac1e1ed6f83aba87253c075。
+- 处置依据。The Fuchsian-Schottky dimension-gap interface is retained only for the separated geometry and its distinguished-prefix condition. The method records its imported Gibbs and length-comparison inputs and does not convert a dimension gap into arbitrary coding singularity.。版本 Archived arXiv:2301.09714v3, 24 July 2025. Active preprint version and proof-dependent source scope rechecked.。页码或卷页 1–2,15–16。 [主来源](https://arxiv.org/abs/2301.09714)
+
 ## Dimension formula for harmonic measures in invariant random graphs on Gromov hyperbolic spaces
 
 - 原件 8865497001c7ebf54c1753e91535f7367210ac31ab2696892185793baf1bce2f。local byte-checked arXiv:2403.11406v2, 27 physical pages (revised 20 Oct 2026)。物理页 1, 2, 15, 20, 21。
@@ -337,6 +345,10 @@
 - 相关技能。[probability-harmonic-measure-coding](../../../../probability-harmonic-measure-coding/SKILL.md)
 - 其余依赖。For an application, verify the target random graph satisfies the theorem's model hypotheses and identify the boundary metric normalization (for rho_epsilon comparable to rho^epsilon, rescale the denominator accordingly)。
 - [主来源 1](https://arxiv.org/abs/2403.11406) · [主来源 2](https://www.cambridge.org/core/journals/ergodic-theory-and-dynamical-systems/article/dimension-formula-for-harmonic-measures-in-invariant-random-graphs-on-gromov-hyperbolic-spaces/B236EFBE107BD0625ABEB8E98AD914EC)
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-harmonic-measure-coding@f7fa227180fda2590798613eb15265061ddc8c4e1ac1e1ed6f83aba87253c075。
+- 处置依据。The exact quenched h/l dimension interface is retained for the source invariant random-graph environments with degree bias, ray-cluster ergodicity and the stated quasi-metric to visual-metric conversion.。版本 Archived arXiv:2403.11406v2, revised 20 October 2026. Active preprint version and proof interface rechecked.。页码或卷页 1–2,15,20–21。 [主来源](https://arxiv.org/abs/2403.11406)
 
 ## Equal Subset Sums and Close Divisors
 
@@ -718,6 +730,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。SHA and 35-page arXiv:2405.11845v1 PDF match. Its Corollary 3.10 is a source-scoped regeneration/renewal convergence statement under transience, survival and finite C, not a stationary-kernel invariance theorem; the existing probability-stationary-law-interfaces reference already preserves this boundary.。定位。Physical pp.4--6 definitions; p.18 Theorem 3.9/Corollary 3.10; pp.19--21 renewal proof.。全卷 35 页。后续条件。To make it stationary, define the environment-seen-from-particle kernel and prove its integral invariance equation on a stated state space.。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-stationary-law-interfaces@00107e81e814b0a48a0d8e9f8a82959fb2aa0f2a23ddbce69b2296f51726effd。
+- 处置依据。Held background comparison. The checked Corollary 3.10 is a regeneration and renewal weak-convergence statement for a transient supercritical ERRW or RWDE Galton--Watson model with finite normalizer C. It does not prove an invariance equation for a specified environment kernel, which the active skill continues to require.。版本 Archived 35-page arXiv:2405.11845v1 preprint dated 20 May 2024. No refereed version was identified in this review.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2405.11845)
+
 ## Stability of Compensator Integrals and Nonlinear Operators under Canonical p-th Power Variation Convergence
 
 - 原件 f7f35197558f4bf697497bfac3fd9ba41b2cfabe822183f76266901b082f6a25。Local PDF: arXiv:2605.11783v3, 21 September 2026。物理页 1, 8, 9, 10, 11, 62, 63, 64, 68, 70, 71。
@@ -932,6 +948,10 @@
 - 其余依赖。Expose this as a guarded exact recurrence lemma in probability-integer-polynomial-factorization: require even k>=4, 0<a<1, a finite nonzero Q with nonnegative real coefficients and a Boolean product, and retain the parity/valuation normalization proof.
 - [主来源 1](https://arxiv.org/abs/2608.19173)
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。The local v2 even-exponent recurrence proof was reread. The active route adopts only the exact k even, k at least 4, 0<a<1 obstruction for a nonzero nonnegative cofactor producing a Boolean product. The odd high-degree theorem continues to require its stated analytic, interval, and companion-manuscript dependencies.。版本 arXiv:2608.19173v2, revised 1 Sep 2026, 53-page preprint, current arXiv version checked。页码或卷页 53。 [主来源](https://arxiv.org/abs/2608.19173v2)
+
 ## Tight Asymptotic of Probability of Singularity of n x n Random Matrix with Uniform Distributed ±1 Entries
 
 - 原件 71ea8a10c878f0f571a2bcdb35e7946b19a48b4e232cbfcb96436b11d37f8f9a。Earlier card recorded arXiv:1511.05283v7 (26 Oct 2025); the 9-page local PDF identifies the same version on p. 1。物理页 1, 2, 3, 4。
@@ -955,6 +975,10 @@
 - 相关技能。[probability-harmonic-measure-coding](../../../../probability-harmonic-measure-coding/SKILL.md)
 - 其余依赖。If relying on Corollary 3 rather than only the branching-measure local-dimension route, independently inspect [10, Theorem 1.2] and preserve its stable-tree metric and measure hypotheses。
 - [主来源 1](https://arxiv.org/abs/1603.01200) · [主来源 2](https://arxiv.org/pdf/1603.01200)
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-harmonic-measure-coding@f7fa227180fda2590798613eb15265061ddc8c4e1ac1e1ed6f83aba87253c075。
+- 处置依据。The critical stable Galton–Watson finite-height typical-mass exponent and its continuous stable-tree comparison are retained with the alpha-stable domain condition, conditioned non-extinction and the separately cited harmonic-typical exponent. They are not an infinite-boundary SMB theorem.。版本 Archived arXiv:1603.01200v2, 25 February 2017. Active preprint version and dependent continuous-tree comparison rechecked.。页码或卷页 1–5,17,25–28。 [主来源](https://arxiv.org/abs/1603.01200)
 
 ## Universality and Sharp Matrix Concentration Inequalities
 

@@ -939,6 +939,10 @@
 - 适用范围。This is not a van der Corput or oscillatory-integral remainder source; its random-walk limit statements require their own model-specific review.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The abstract and introductory correlated-random-walk representation concern Takagi–van der Waerden oscillation and a model-specific localization criterion. They do not establish an oscillatory-integral remainder estimate or N03's phase and Jacobian conditions.。版本 Archived manuscript matches arXiv:2505.08285v2. A journal version is listed as Journal of Mathematical Analysis and Applications 556 (2026), 130179.。页码或卷页 1–3。 [主来源](https://arxiv.org/abs/2505.08285)
+
 ## On the dimension and smoothness of radial projections
 
 - 原件 206fa9137eda8fcac9b2fcdb8a7269a650a4beb94d022a1bd805ca4da4225084。arXiv:1710.11053v3 (31 Jul 2018)。物理页 1, 2, 4。

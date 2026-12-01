@@ -1,0 +1,6 @@
+{
+  "basis": "power",
+  "coefficients": [1],
+  "hasse_terms": 9,
+  "require_log_cancellation": true
+}

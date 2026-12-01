@@ -164,7 +164,7 @@
 | [math-edge-disjoint-routing-certificates](../skills/math-edge-disjoint-routing-certificates/SKILL.md) | 给定无向简单图、分组端点需求和禁用内部顶点，核对或搜索有限的边不相交路径。也用于用保留边和供给路径将配对商图的环及单边提升回原图。 |
 | [math-elliptic-quasielliptic-function-independence](../skills/math-elliptic-quasielliptic-function-independence/SKILL.md) | 对已给定椭圆格、指数参数和 Serre 函数参数，依据经认证的线性无关条件调用函数层面的代数独立性；不从数值特殊值或“几乎处处”结论推断特定点独立性。 |
 | [math-euclidean-ball-maximal](../skills/math-euclidean-ball-maximal/SKILL.md) | 研究 Lebesgue 测度上的中心欧式球 Hardy–Littlewood 极大算子端点。用精确证书核对接收区域弱型下界、全半径高度带、集中支撑上界及共享来源质量。 |
-| [math-euler-constant-irrationality](../skills/math-euler-constant-irrationality/SKILL.md) | 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计 γ 的 Padé、多重正交、超几何、递推、整数线性形式、分母消去与 Sondow 型判据，也用于核对 E/G 函数、算术 Gevrey 与 Stokes 常数方法能否转移到 γ。 |
+| [math-euler-constant-irrationality](../skills/math-euler-constant-irrationality/SKILL.md) | 研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区间。按输入选择对数消去、正积分核、Padé 与递推逼近、整系数余项和分母分析，或审核 E/G 函数与算术 Gevrey 的取值转移。 |
 | [math-euler-maclaurin-quadrature-certificates](../skills/math-euler-maclaurin-quadrature-certificates/SKILL.md) | 为满足端点消失条件的多项式 Euler--Maclaurin 求积构造精确余项与可复核误差包围；不用于未经认证的一般浮点积分。 |
 | [math-euler-series-continued-fraction](../skills/math-euler-series-continued-fraction/SKILL.md) | Convert a finite nondegenerate rational series segment to Euler generalized continued-fraction data exactly. Use for finite algebraic identity checks, not for convergence or irrationality claims. |
 | [math-exponent-pair-search](../skills/math-exponent-pair-search/SKILL.md) | 在给定有理种子的 A/BA 指数对轨道上，按严格或非严格仿射约束最小化有理线性分式的最大值。用于搜索可行指数对、认证全轨道下界和重放分支定界证书。 |

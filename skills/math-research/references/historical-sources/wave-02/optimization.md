@@ -690,6 +690,10 @@
 - 适用范围。Its certificates concern conic LP and cone classes treated in the paper; they do not automatically certify arbitrary nonlinear programs or replace a solver's numerical status.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The source distinguishes infeasibility from weak infeasibility and discusses exact duals for conic linear programming, which supplies context for B04's facial-reduction terminology. Its certificate constructions and cone-class assumptions are not used by the current PPS and FRA checks.。版本 Archived 39-page manuscript dated 2022-03-26. No arXiv identifier is visible in the archived source card.。页码或卷页 39。 [主来源](https://arxiv.org/search/?query=Exact+duals+and+short+certificates+of+infeasibility+and+weak+infeasibility+in+conic+linear+programming&searchtype=all)
+
 ## Second-order optimality conditions and Lagrange multiplier characterizations of the solution set in quasiconvex programming
 
 - 原件 d1fb51f06be29b1c2fe60573eeb27bbadc784f717a6bc66bcde81a2f1eff0a08。arXiv:1311.2845v2 (24 Sep 2018)。物理页 1, 2, 5。
@@ -738,6 +742,10 @@
 - 适用范围。The factor is tied to the weighted cut-covering/Max-Cut duality and random-hyperplane rounding; it is not a generic SDP rounding theorem.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived preprint and reread pp. 1–6. The SDP and random-hyperplane rounding guarantee belong to weighted fractional cut covering and its Max-Cut antiblocker duality. C01 provides no cut-covering rounding interface and does not treat the stated approximation factor as generic SDP behavior.。版本 Archived arXiv:2311.15346 preprint, 38 pages.。页码或卷页 38。 [主来源](https://arxiv.org/abs/2311.15346)
+
 ## Affine Facial Reduction for Semidefinite Relaxations of Binary and Mixed-Binary Optimization Problems
 
 - 原件 d689fd295109b74a6b0fa6d71e28ee5f3ddaec8347cd8a30fa217109b820348e。Hu and Yang (2024) source manuscript PDF。物理页 1, 2, 7, 12。
@@ -753,6 +761,10 @@
 - 已有技能。The paper augments an SDP relaxation of a nonconvex QCQP by quadratic-linear constraints. Theorem 2.1 gives the baseline relaxation inequality, while Proposition 2.1 supplies its stated PSD condition, P0 plus rho A^T A PSD, for a key trace-versus-quadratic inequality.。
 - 适用范围。The result does not itself prove equality of the original and enhanced relaxation optima; the required feasibility, equality constraints and PSD certificate must hold in the target QCQP.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v3 preprint and reread pp. 1–3. Its enhanced relaxation adds quadratic-linear conditions for a stated anisotropy optimization model and gives source-specific sufficient coincidence conditions. C01 does not instantiate that model or those conditions and keeps its generic rank-one and relaxation-direction gates.。版本 Archived arXiv:1405.4382v3, dated 18 April 2015, 8-page preprint. Published in IAENG International Journal of Applied Mathematics 45(3) (2015), 227–234.。页码或卷页 8。 [主来源](https://arxiv.org/abs/1405.4382v3)
 
 ## Biconvex Relaxation for Semidefinite Programming in Computer Vision
 
@@ -786,6 +798,10 @@
 - 适用范围。The guarantee is for A⪰0 and this particular relaxation/rounding. An SDP bound, a sampled rounded point and feasibility after polar projection must be recorded separately.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v4 manuscript and reread pp. 1–4. Its SDP relaxation, randomized rounding, and one-third approximation analysis are specific to orthogonally constrained quadratic optimization. The installed C01 has no orthogonality-rounding implementation or dependency on this approximation ratio.。版本 Archived arXiv:2501.02942v4, dated 16 March 2026, 33-page manuscript.。页码或卷页 33。 [主来源](https://arxiv.org/abs/2501.02942v4)
+
 ## Inexactness of the Hydro-Thermal Coordination Semidefinite Relaxation
 
 - 原件 b30716d325a37d73b7393dfca8b992e0355f1369558d435149cbaeeea7569818。arXiv:1711.03823v1 (10 Nov 2017)。物理页 1, 2。
@@ -804,6 +820,10 @@
 - 已采用构件。给定有理原可行点及秩一切组合时，认证当前 SDP 与 LP 同值。[使用说明](../../../../math-c01-semidefinite-lifting/references/roux-carr-ravi-rank-one-cut-certificates.md)
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current math-c01-semidefinite-lifting reference `roux-carr-ravi-rank-one-cut-certificates.md` already contains the strictly narrower, independently checkable finite certificate: a supplied nonnegative rank-one slack decomposition and primal witness prove equality of one specified LP and SDP. The local arXiv v3 states Observation 1 under primal/dual strict feasibility and an optimal dual slack, and Appendix A gives the spectral decomposition proof. The live reference records the 2025 Mathematical Programming Computation publication and distinguishes its certificate from an a-priori SDP-to-LP reduction.。定位。Observation 1, physical p. 4; proof in Appendix A, physical p. 44; live route math-c01-semidefinite-lifting/references/roux-carr-ravi-rank-one-cut-certificates.md.。全卷 54 页。后续条件。For a new instance, supply exact primal affine feasibility, PSD witness, nonnegative rank-one slack decomposition, and common objective value to the existing finite checker.。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v3 PDF and reread pp. 1–5 and Appendix A p. 44. Observation 1 writes an optimal dual slack as nonnegative rank-one cuts under strict feasibility and strong duality. The installed C01 verifier checks the stronger submitted finite identity, affine witness, and exact PSD witness directly, without asserting that it derives an optimal dual solution or a general SDP-to-LP conversion.。版本 Archived arXiv:2302.08118v3, dated 20 February 2024, 54-page manuscript. Published as Mathematical Programming Computation 17 (2025), 385–435, DOI 10.1007/s12532-025-00275-1.。页码或卷页 54。 [主来源](https://doi.org/10.1007/s12532-025-00275-1)
 
 ## Lower Bounds on the Size of Semidefinite Programming Relaxations
 
@@ -853,6 +873,10 @@
 - 适用范围。The computational comparisons are empirical and model-specific; a low-rank factor iteration does not itself prove the original MAP optimum or rank-one tightness.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v1 proceedings PDF and reread pp. 1–4. It gives an MRF-MAP-specific SDP relaxation with low-rank ADMM and empirical scalability comparisons. C01 has no MAP-inference formulation or ADMM method and does not transfer empirical low-rank behavior into rank-one recovery.。版本 Archived arXiv:1405.4807v1, dated 19 May 2014, ICML 2014 proceedings PDF.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1405.4807v1)
+
 ## Semidefinite Programming in Matrix Unknowns Which Are Dimension Free
 
 - 原件 5d6dc4f622d558cb055e441064c2c6351e66338f2d1430fd09902006cc6780d9。arXiv:1112.6251v1 (29 Dec 2011)。物理页 1, 2。
@@ -892,6 +916,10 @@
 - 已有技能。Theorem 1 states feasibility of its non-strict matrix inequality in X iff the kernel tests (5) and the additional coupling condition (10) hold; pp. 3–4 stress that this condition is not itself an LMI and give restricted applications.。
 - 适用范围。Use only with the paper's Hermitian Q and its U,V,X dimensions and exact kernel condition. The theorem does not turn an arbitrary non-strict SDP into a strict projection-lemma instance.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v2 preprint and reread pp. 1–4, including the non-strict projection theorem and its extra coupling condition. The current C01 uses direct finite PSD and Schur-complement checks and contains no projection-lemma elimination procedure. Any future use must retain the Hermitian dimensions, kernel tests, and condition (10).。版本 Archived arXiv:2305.08735v2, dated 15 March 2024, 8-page IEEE personal-use manuscript marked to appear.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2305.08735v2)
 
 ## A random copositive matrix is completely positive with positive probability
 
@@ -974,6 +1002,10 @@
 - 适用范围。These are cone-approximation results, not an SOS equivalence or a general outer-approximation algorithm; degree, dimension, and ratio regimes must remain explicit.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The work gives lower and upper facet-count regimes for constant-ratio polyhedral approximations to cones of nonnegative forms, with fixed section dimension and normalization hypotheses. C03 does not implement a polyhedral cone approximation or use its bounds as an SOS certificate.。版本 Archived arXiv:1612.06245v5 (2017-12-25), 23 physical pages. Published in SIAM Journal on Optimization 29 (2019), doi:10.1137/17M1121743.。页码或卷页 23。 [主来源](https://doi.org/10.1137/17M1121743)
+
 ## Converging outer approximations to global attractors using semidefinite programming
 
 - 原件 6b26fbd168b3aff091ff344da20a7881f3c036333e11c43d4cd57ffbd05d78a0。author manuscript, 2020 (no identifier on reviewed cover)。物理页 1, 4, 8, 11, 15。
@@ -1001,6 +1033,10 @@
 - 适用范围。Rank-one moment matrices are a sufficient tightness condition in this construction; when rank exceeds one the recovered vector is only an approximation unless an additional applicable extraction theorem is checked.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3 and the rank-one extraction discussion. Its SOS moment SDP is specialized to homogeneous optimization on one or several unit spheres for best rank-one tensor approximation. C03 has no tensor or sphere input schema and does not invoke its recovery result.。版本 Archived arXiv:1308.6562v2 (2014-05-28), 25 physical pages. Published as Nie and Wang, SIAM Journal on Matrix Analysis and Applications 35(3) (2014), 1155-1179, doi:10.1137/130935112.。页码或卷页 25。 [主来源](https://doi.org/10.1137/130935112)
+
 ## A Unified Successive Pseudo-Convex Approximation Framework
 
 - 原件 29a3edddfaab886b74dea1538655f5770570ef1f3944c6f46457602fc0483812。author manuscript, 2015 (no identifier on reviewed cover)。物理页 1, 4, 6, 7, 9。
@@ -1008,6 +1044,10 @@
 - 已有技能。The framework solves pseudo-convex surrogate problems, uses a descent-direction characterization and an exact or successive line search to obtain stationary points of the stated nonconvex composite models.。
 - 适用范围。It establishes stationarity under its surrogate and line-search hypotheses, not global optimality. Parallel block updates require the product-constraint structure used in the paper.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The pseudo-convex surrogate framework targets stationary points under its convex feasible-set, differentiability, surrogate, and line-search assumptions. L04 does not call its algorithm or use stationarity as an optimality certificate.。版本 Archived 17-page author manuscript matches arXiv:1506.04972v2, dated 2016-04-07 on the arXiv PDF.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1506.04972)
 
 ## Accelerated First-Order Methods for Hyperbolic Programming
 
@@ -1017,6 +1057,10 @@
 - 适用范围。The O(1/ε) statement depends on the hyperbolicity structure, feasible base point, gradient computation and the paper's accuracy conversion. It is not a generic first-order guarantee.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The paper transforms a hyperbolic program with a known strictly feasible point into an equality-constrained smooth convex problem. L04 contains no hyperbolicity transformation, spectral calculation, or complexity bound from this source.。版本 Archived 27-page preprint is arXiv:1512.07569v3, dated 2017-05-26 on the local PDF.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1512.07569)
+
 ## Convex mixed integer nonlinear programming problems and an outer approximation algorithm
 
 - 原件 6fae7d4cfddc3abfe7b0cd2a4582eaf7e2d6d013e0df308c6b46d8f6d47bb08c。arXiv:1502.06315v1 (23 Feb 2015)。物理页 1, 4, 8, 10, 12。
@@ -1024,6 +1068,10 @@
 - 已有技能。For the stated convex MINLP class, KKT-derived subgradients replace gradients and form an equivalent MILP master; the algorithm alternates integer assignments, convex subproblems and feasibility cuts.。
 - 适用范围。Equivalence and finite algorithm claims require the paper's convexity, KKT/subgradient existence and discrete-domain assumptions. Nondifferentiability alone does not ensure valid KKT cuts.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3 and the stated outer-approximation setup. KKT subgradients produce the paper's MILP master only under its convexity, discrete-domain, and KKT hypotheses. L04 does not implement these cuts or depend on its finite-convergence claim.。版本 Archived 17-page preprint is arXiv:1502.06315v1, dated 2015-02-23 on the local PDF.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1502.06315)
 
 ## Global Optimization of Mixed-Integer Nonlinear Programs with SCIP 8
 
@@ -1033,6 +1081,10 @@
 - 适用范围。A solver capability or benchmark does not certify a user model's global optimum; the actual relaxations, bounds, termination status, tolerances, and returned witness still require the L04 workflow.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. This is a solver-feature and benchmarking overview for convex and nonconvex MINLP. L04 neither invokes SCIP nor treats reported global-solver behavior as a certificate for a user model.。版本 Archived 62-page manuscript dated 2023-01-03 matches arXiv:2301.00587 on title, authors, and SCIP 8 scope.。页码或卷页 62。 [主来源](https://arxiv.org/abs/2301.00587)
+
 ## LCQPow – A Solver for Linear Complementarity Quadratic Programs
 
 - 原件 26133e7baeb4e290d8b58d88238060ba7f26fd00d904e6d13f71027c0dda162d。arXiv:2211.16341v1 (29 Nov 2022)。物理页 1, 2, 7, 14, 16。
@@ -1040,6 +1092,10 @@
 - 已有技能。The LCQP model combines a positive-definite quadratic objective with linear inequalities and pairwise nonnegative complementarity, then solves a penalty reformulation with sequential convex programming.。
 - 适用范围。The reported one-step local behavior requires the stated stationarity and matching active-set hypotheses. Solver benchmarks do not certify a global solution of a nonconvex LCQP.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3 and rechecked the local complementarity-QP statement. LCQPow uses penalty sequential convex programming for a nonconvex nonsmooth LCQP class. L04 has no LCQPow route and does not adopt its local-convergence or benchmark claims.。版本 Archived 26-page manuscript dated 2022-11-30 matches arXiv:2211.16341v1 on title, authors, and abstract.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2211.16341)
 
 ## Maximum Independent Set (Stable Set) Problem: Computational Testing with Binary Search and Convex Programming Using a Bin Packing Approach
 
@@ -1056,6 +1112,10 @@
 - 已有技能。It is relevant as a specialized LP relaxation trajectory method and as a caution that its geometry differs from standard central paths.。
 - 适用范围。It does not supply a general-purpose outer-approximation or LP complexity guarantee; it analyzes Renegar-style hyperbolic relaxations under its stated LP setup.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The source studies the geometry of hyperbolic-relaxation Shrink-Wrapping trajectories for LP. L04 has no trajectory construction or convergence claim from this paper.。版本 Archived 47-page preprint is arXiv:1005.5522v1, dated 2010-05-30 in the arXiv header and 2021-11-14 in the manuscript body.。页码或卷页 47。 [主来源](https://arxiv.org/abs/1005.5522)
 
 ## Warm-starting outer approximation for parameterized convex MINLP
 

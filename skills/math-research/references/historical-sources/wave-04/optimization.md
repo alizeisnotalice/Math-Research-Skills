@@ -1111,6 +1111,10 @@
 - 适用范围。The result is tied to the paper's optimal-control dynamics and mixed constraints and is not a general NLP qualification.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. Its mixed-constrained optimal-control qualification and weak maximum-principle setting are application-specific background. B04 has no control dynamics or costate construction and does not use a conclusion from this manuscript.。版本 Archived 25-page manuscript dated 2026. No verified archival identifier is recorded for the supplied manuscript.。页码或卷页 25。 [主来源](https://arxiv.org/search/?query=A+New+Constraint+Qualification+for+Mixed+Constrained+Optimal+Control&searchtype=all)
+
 ## A new problem qualification based on approximate KKT conditions for Lipschitzian optimization with application to bilevel programming
 
 - 原件 bf66ef20db9f3f83475fdf896400ee55d31e738eb7c70f2a6c0af03db4a3087d。arXiv:2407.16422v2 (26 Feb 2025)。物理页 1, 2。
@@ -1119,6 +1123,10 @@
 - 适用范围。The approximate-KKT definition, Lipschitz setting, and bilevel assumptions must be checked before use; it is not a classical CQ replacement by name alone.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The Lipschitz and bilevel approximate-KKT qualification provides context for B04's requirement to state model and convergence assumptions. B04 has no bilevel reduction and does not apply the paper's approximate-KKT theorem.。版本 Archived arXiv:2407.16422v2, dated 2025-02-26. Its approximate-KKT result is not an active dependency of B04.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2407.16422v2)
+
 ## Bilateral Facial Reduction: Qualification-Free Subdifferential Calculus and Exact Duality
 
 - 原件 54e55ea1dac55a6c7ff31c4ea19ce38cae4ad161ab4e19111aa6ea744bc1e722。dated manuscript (11 Feb 2026)。物理页 1, 2。
@@ -1126,6 +1134,10 @@
 - 已有技能。The stated contribution generalizes facial reduction to f(x)+g(Ax) and advertises exact Fenchel–Rockafellar duality and KKT conditions without qualifications.。
 - 适用范围。The precise domain and closure assumptions of the claimed generalization were not verified from theorem pages.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The bilateral facial-reduction manuscript motivates qualification-free convex-duality context. B04 does not use its claimed subdifferential calculus or exact-duality theorem because their theorem-level closure and domain assumptions have not been incorporated into the current finite-dimensional PPS and FRA workflow.。版本 Archived 29-page manuscript dated 2026-02-11. No public archival identifier was established from the archived source card.。页码或卷页 29。 [主来源](https://arxiv.org/search/?query=Bilateral+Facial+Reduction+Qualification-Free+Subdifferential+Calculus+and+Exact+Duality&searchtype=all)
 
 ## Constraint Qualification for Generic Parameter Families of Constraints in Optimization
 
@@ -1143,6 +1155,10 @@
 - 适用范围。Its manuscript identity and the exact flow hypotheses require theorem-page review before citing a new theorem.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The block-vanishing constraint and gradient-flow discussion provides context only. B04 does not formulate MP-BVC dynamics or use the manuscript's qualification or flow results as a conic-duality certificate.。版本 Archived 38-page manuscript dated 2026-09-18. No verified archival identifier is recorded for the supplied manuscript.。页码或卷页 38。 [主来源](https://arxiv.org/search/?query=Constraint+Qualifications+and+Gradient+Flows+for+Block+Vanishing+Constraint+Problems&searchtype=all)
+
 ## Constraint Qualifications and Optimality Conditions for Nonconvex Semi-Infinite and Infinite Programs
 
 - 原件 87abf351b97093dc381ef6e1a772eb272efb47836b0efd4d18acc8eeb191bbd9。arXiv:1103.3862v2 (22 Mar 2011)。物理页 1, 2。
@@ -1150,6 +1166,10 @@
 - 已有技能。The paper studies new constraint qualifications and optimality conditions for nonlinear nonconvex infinite programs on infinite-dimensional decision spaces.。
 - 适用范围。It is an attribution only until the particular qualification, topology, normal-cone construction, and constraint index setting are checked at its theorem.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The paper is background for the distinct topology, normal-cone and index-set requirements of nonconvex semi-infinite and infinite programs. B04 does not infer its optimality conditions or constraint qualifications from finite-dimensional cone data.。版本 Archived arXiv:1103.3862v2, dated 2011-03-22. The current B04 finite-dimensional route has no dependency on this infinite-programming preprint.。页码或卷页 28。 [主来源](https://arxiv.org/abs/1103.3862v2)
 
 ## Constraint Qualifications and Optimality Conditions in Bilevel Optimization
 
@@ -1203,6 +1223,10 @@
 - 适用范围。Exactness is specific to the MPVC penalty and its stated qualification; no general nonlinear-programming transfer was checked.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The MPVC exact-penalty result and its tailored weak qualification are background for B04's model-specificity warnings. The current conic LP workflow neither represents vanishing constraints nor applies this penalty theorem.。版本 Archived arXiv:1806.00632v2, dated 2018-06-08, with archived PDF dated 2021-11-04. Its MPVC theorem is not used by the B04 implementation.。页码或卷页 14。 [主来源](https://arxiv.org/abs/1806.00632v2)
+
 ## On Constraint Qualifications for MPECs with Applications to Bilevel Hyperparameter Optimization for Machine Learning
 
 - 原件 e6636a44d4216fa1e40c05418bb5bd52796f19640e1beab2cc8f08b410d42372。PDF pp. 1--2 show a 2025 manuscript; publication identity not independently verified.。物理页 1, 2。
@@ -1227,6 +1251,10 @@
 - 适用范围。The abstract does not certify the exact second-order cone or all regularity assumptions.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The relaxed constant-rank second-order conditions are background for distinguishing first-order facial reduction from nonlinear second-order analysis. B04 does not invoke the manuscript's second-order result or its exact regularity assumptions.。版本 Archived 11-page manuscript dated 2022-04-28. No verified archival identifier is recorded in the source card.。页码或卷页 11。 [主来源](https://arxiv.org/search/?query=On+Strong+Second-Order+Optimality+Conditions+under+Relaxed+Constant+Rank+Constraint+Qualification&searchtype=all)
+
 ## On the linear independence constraint qualification in disjunctive programming
 
 - 原件 6436ecf619ed5b763e5b067f8cc11b020ef6b4a1f26570296af909ab201b322d。arXiv:1902.01614v2 (28 Jun 2019)。物理页 1, 2。
@@ -1235,6 +1263,10 @@
 - 适用范围。The disjunctive representation and its tangent/normal geometry are part of the assertion and cannot be replaced by arbitrary nonlinear constraints.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The abstract linear-independence qualification for disjunctive constraints is background for separating model-specific CQ geometry from conic facial reduction. B04 does not construct its disjunctive tangent or normal objects and therefore retains no result from this paper as an executable gate.。版本 Archived arXiv:1902.01614v2, dated 2019-06-28. The routed skill does not depend on a disjunctive-programming theorem from this preprint.。页码或卷页 35。 [主来源](https://arxiv.org/abs/1902.01614v2)
+
 ## R-regularity of set-valued mappings under the relaxed constant positive linear dependence constraint qualification with applications to parametric and bilevel optimization
 
 - 原件 c068c093fce7acbe98049a438fa836941d2faca9826c626b6e55f06464064865。arXiv:2005.06768v2 (16 Dec 2020)。物理页 1, 2。
@@ -1242,6 +1274,10 @@
 - 已有技能。It studies Lipschitzian solution-map regularity under relaxed CPLD and applies it to parametric and bilevel optimization.。
 - 适用范围。R-regularity depends on the set-valued map and the relaxed-CPLD assumptions; it is not a universal Lipschitz conclusion.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. Relaxed-CPLD R-regularity for parametric and bilevel optimization is background for keeping solution-map structure explicit. B04 does not use its Lipschitzian regularity conclusion as a generic facial-reduction or minimax rule.。版本 Archived arXiv:2005.06768v2, dated 2020-12-16. B04 does not depend on the preprint's set-valued-map regularity theorem.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2005.06768v2)
 
 ## Regularity lost: the fundamental limitations and constraint qualifications in the problems of elastoplasticity
 
@@ -1270,6 +1306,10 @@
 - 适用范围。This specialized union-of-polyhedra setting must remain explicit.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. RCPLD for a finite union of polyhedral convex disjunctive sets supplies context on specialized qualification geometry. B04 does not encode a disjunctive union or transfer the source's regularity conclusions.。版本 Archived arXiv:2204.09869v4, dated 2023-03-05. No RCPLD theorem from this preprint is used as a B04 gate.。页码或卷页 36。 [主来源](https://arxiv.org/abs/2204.09869v4)
+
 ## Revisiting the Constant-Rank Constraint Qualification for Second-Order Cone Programs
 
 - 原件 fa917f015b567bbf654e6c76bf9090034b6a4f8683f0d62f7bc4478f55e53096。PDF pp. 1--2 show a 2026 manuscript; no verified archival identity.。物理页 1, 2。
@@ -1285,6 +1325,10 @@
 - 已有技能。It establishes tight error bounds for the log-determinant cone without requiring constraint qualifications, using a one-dimensional framework.。
 - 适用范围。This removes CQs only for the stated log-determinant cone; it does not license removal of CQs in other cone, facial, or nonlinear settings.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. This source supplies context that a qualification-free error bound can be cone-specific. B04 does not apply the paper's one-dimensional log-determinant analysis outside that cone and keeps its own closed-cone and partial-polyhedral conditions explicit.。版本 Archived arXiv:2403.07295v2, dated 2024-04-11. The log-determinant-cone result is not a dependency of the current B04 workflow.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2403.07295v2)
 
 ## An Alternative Perspective on Copositive and Convex Relaxations of Nonconvex Quadratic Programs
 
@@ -1391,6 +1435,10 @@
 - 适用范围。This is a high-dimensional counterexample; it does not say that convexity and SOS fail to coincide in every degree/dimension.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The source constructs a degree-four convex form in 272 variables that is not SOS and gives a counterexample boundary for SOS-based optimization. C03 retains the general nonnegative-versus-SOS distinction and contains no octonionic construction or claimed convex-to-SOS implication.。版本 Archived arXiv:2105.08432v2 (2021-06-11), 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2105.08432v2)
+
 ## Best ℓ1-Approximation of Nonnegative Polynomials by Sums of Squares
 
 - 原件 916bf62c1502285e52c80d07e9e8d59faa7b23167a7da4bf0abc1965ab856040。arXiv:1012.3271v1 (15 Dec 2010)。物理页 1, 2。
@@ -1398,6 +1446,10 @@
 - 已有技能。The paper states an explicit best ℓ1-norm approximation of a nonnegative polynomial by degree-bounded SOS polynomials.。
 - 适用范围。Degree bounds and the chosen coefficient norm are essential to the stated conclusion.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read Theorem 2.1 and its proof on physical pp. 3-4. For f in R[x] and 2d at least deg f, the best coefficient-l1 approximation by an SOS polynomial of degree at most 2d has the stated nonnegative constant and pure-power correction. The proof uses the finite-degree SDP, compact dual feasible set and strict Gaussian moment sequence to establish Slater duality. C03 invokes exactly this theorem only as a boundary on coefficient-l1 approximation and retains its degree and norm conditions.。版本 Archived arXiv:1012.3271v1 (2010-12-15), 4 physical pages.。页码或卷页 4。 [主来源](https://arxiv.org/abs/1012.3271v1)
 
 ## Second Order Conditions to Decompose Smooth Functions as Sum of Squares
 
@@ -1407,6 +1459,10 @@
 - 适用范围。It is not automatically a polynomial/moment-SOS result, and the regularity conditions were not checked beyond the abstract.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The theorem gives differentiable square decompositions for regular nonnegative functions under local quadratic growth transverse to the zero set, including manifolds. C03 handles polynomial Gram and truncated moment certificates and does not apply this smooth-function result.。版本 Archived arXiv:2202.13729v1 (2022-02-28), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2202.13729v1)
+
 ## Simplification Methods for Sum-of-Squares Programs
 
 - 原件 74199b6aa25ecff5de556a30b3f0ad7fc0dae7fc2cb0152ab8925c0f4355e013。arXiv:1303.0714v2 (6 Mar 2013)。物理页 1, 2。
@@ -1414,6 +1470,10 @@
 - 已有技能。Uses positive-semidefinite Gram-matrix structure to prune SOS monomials, giving a simplification set no larger than the Newton-polytope method and extending it to SOS programs.。
 - 适用范围。The method simplifies a chosen SOS formulation; it is not a certificate that a non-SOS polynomial has become SOS.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The source prunes monomials from a selected SOS formulation with Newton-polytope and zero-diagonal tests. C03 neither runs this preprocessing algorithm nor treats a smaller formulation as a proof that a polynomial is SOS.。版本 Archived arXiv:1303.0714v2 (2013-03-06), 7 physical pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1303.0714v2)
 
 ## Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups
 
@@ -1433,6 +1493,10 @@
 - 已有技能。It introduces strong nonnegativity, relates it to ordinary nonnegativity on nonsingular real varieties, and gives singular-variety obstructions to SOS convergence.。
 - 适用范围。Scheme-theoretic definitions and singularity assumptions are indispensable.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. Strong nonnegativity is a scheme-theoretic condition that agrees locally with nonnegativity on nonsingular real varieties and yields obstructions for singular theta-body hierarchies. C03 has no real-variety or theta-body interface and does not invoke this result.。版本 Archived arXiv:1101.0826v2 (2011-10-16), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1101.0826v2)
 
 ## Sums of Hermitian Squares and the BMV Conjecture
 
@@ -1580,6 +1644,10 @@
 - 已有技能。The source gives a simplex-type algorithm for continuous linear programs over a finite time horizon, searching in measures or bounded-variation functions with constant coefficient matrix and linear data.。
 - 适用范围。Continuous-time LP has function/measure decision spaces; it cannot be treated as a finite LP without a justified discretization and independent feasibility/bound check.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The claimed finite simplex analogue has measure or bounded-variation decision variables on a continuous time horizon. L04 includes no continuous-LP algorithm and correctly requires a separately justified discretization for finite-solver use.。版本 Archived 40-page manuscript dated 2018-11-15. The arXiv record 1705.04959 identifies the same Shindin-Weiss title and continuous-LP model.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1705.04959)
 
 ## Binary Optimization via Mathematical Programming with Equilibrium Constraints
 

@@ -89,6 +89,10 @@
 - 既有方法覆盖。应用必须实际给出 A,B、B-ηA 的更大收敛半径、全部函数的 holonomic/线性无关性、分母型、φ 的亚纯延拓和严格数值门槛；这些不能由候选递推或有限项检验替代。 本地技能已把该定理作为准入门槛记录；未接受任何 γ 构造通过这些门槛。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:34:22+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The copy is byte-distinct from the ICM bundle but has the same arithmetic-holonomy context. No current gamma construction supplies the holonomy, arithmetic, or asymptotic certificates required for an application.。版本 Duplicate archived copy of Calegari, Dimitrov and Tang, arXiv:2510.04156, 20 pages.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
+
 ## P25 · On sums involving powers of harmonic numbers
 
 - 原件。arXiv:2507.03058v1（2025-07-03），预印本。PDF 物理页 1, 4, 14。SHA-256 3ede1a29e0576b33c0bc3053c8c041be6e72b01329433b7a020b80db98e5859a。
@@ -151,6 +155,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T08:58:10+08:00。dependency-rechecked。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
 - 处置依据。Actual installed dependency rechecked: e-value-normalization-gate.md invokes the refined Siegel–Shidlovskii specialization only as an E-function admission boundary. Local physical pp. 3–5 provide Corollary 1.4 and Theorem 2.1 used for the non-singular/singularity gate. The skill explicitly stops before applying this to gamma unless gamma is independently proved to be an E-value. no gamma irrationality claim is transferred.。版本 Frits Beukers, Annals of Mathematics 163(1) (2006), 369–379, DOI 10.4007/annals.2006.163.369. published version matches the archived PDF.。页码或卷页 11。 [主来源](https://annals.math.princeton.edu/2006/163-1/p08)
+
+- 复核记录。2026-12-01T09:34:22+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。dependency-rechecked。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The installed e-value normalization gate uses the refined Siegel–Shidlovskii specialization only after E-function status, a rational differential system, denominator data and a permitted nonzero algebraic point are independently supplied. The archived Theorems 1.3–1.5 and singularity discussion support this boundary. No gamma value is asserted to meet it.。版本 Beukers, Annals of Mathematics 163(1) (2006), 369–379, DOI 10.4007/annals.2006.163.369. The published 11-page PDF matches the archive.。页码或卷页 11。 [主来源](https://annals.math.princeton.edu/2006/163-1/p08)
 
 ## Q10 · Periods
 

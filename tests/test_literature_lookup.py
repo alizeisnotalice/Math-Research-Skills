@@ -1,7 +1,9 @@
 import importlib.util
 from pathlib import Path
 import sys
+import tempfile
 import unittest
+from unittest.mock import patch
 
 
 path = Path(__file__).resolve().parents[1] / "skills/math-research/scripts/find_literature_source.py"
@@ -109,6 +111,33 @@ class ReviewRecordsTests(unittest.TestCase):
         self.assertEqual(entry.review_disposition, "scoped-context-reviewed")
         self.assertFalse(entry.dependency_rechecked)
         self.assertFalse(entry.adoption_recorded)
+
+    def test_openai_role_is_bound_to_the_current_table_classification(self):
+        route = f"math-n03-oscillation-and-geometric-remainder@{'8' * 64}"
+        with tempfile.TemporaryDirectory() as temp:
+            skills = Path(temp)
+            directory = skills / "math-research/references/openai-sources"
+            directory.mkdir(parents=True)
+            rows = f"| 1 | Example | {SHA} | math-n03-oscillation-and-geometric-remainder |\n"
+            table = directory / "scoped-reference.md"
+            table.write_text(rows)
+            companion = directory / "review-dispositions.md"
+            companion.write_text(
+                f"## Example\n- 原件。SHA-256 {SHA}。\n"
+                f"- 复核记录。{FIRST}。scoped-reference。context。\n"
+                f"- 复核处置。{FIRST}。scoped-context-reviewed。{route}。\n"
+            )
+            with patch.object(lookup, "SKILLS", skills):
+                result = lookup.search(["openai"], SHA, [], None)[SHA]
+                self.assertEqual(len(result), 2)
+                self.assertEqual(result[0].path, companion)
+                self.assertIn("math-n03-oscillation-and-geometric-remainder |", result[0].evidence)
+                self.assertEqual(result[0].review_disposition, "scoped-context-reviewed")
+                table.rename(directory / "installed.md")
+                result = lookup.search(["openai"], SHA, [], None)[SHA]
+                self.assertEqual(len(result), 1)
+                self.assertEqual(result[0].classification, "installed")
+                self.assertTrue(result[0].adoption_recorded)
 
     def test_review_requires_time_zone(self):
         with self.assertRaisesRegex(ValueError, "requires a time zone"):

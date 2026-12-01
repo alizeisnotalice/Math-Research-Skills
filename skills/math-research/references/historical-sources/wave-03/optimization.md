@@ -703,6 +703,10 @@
 - 适用范围。The claims require its Banach-space differentiability, closed-convex constraint setting, and specified weak/strong convergence choices; they do not transfer unaltered to finite-dimensional conic duality.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The sequential Banach-space asymptotic KKT qualifications supply background for the skill's warning that topology and convergence mode must be stated. The current B04 procedure neither instantiates its Banach-space framework nor uses its augmented-Lagrangian conclusions.。版本 Archived arXiv:1912.06531v2, dated 2020-04-29. No theorem from its Banach-space AKKT framework is invoked by the current finite-dimensional B04 gates.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1912.06531v2)
+
 ## On the Directional Asymptotic Approach in Optimization Theory, Part B: Constraint Qualifications
 
 - 原件 e283e559e99bfa5342508310ad251f7ce6542eedd6443a85a33a4bd102baef8e。arXiv:2205.00775v2 (2023-02-09)。物理页 1, 2。
@@ -718,6 +722,10 @@
 - 已有技能。Introduces second-order constraint qualifications/quasi-normality for switching constraints and derives stated necessary, error-bound, and local exact-penalty consequences.。
 - 适用范围。The results require its MPSC qualification and error-bound hypotheses, not arbitrary nonlinear constraints.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The switching-constraint second-order and exact-penalty material is model-specific background. B04 neither represents switching constraints nor transports its error-bound or penalty conclusions.。版本 Archived arXiv:2407.17285v2, dated 2024-07-26. The B04 conic LP procedure does not depend on its MPSC theorem.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2407.17285v2)
 
 ## Sequential constant rank constraint qualifications for nonlinear semidefinite programming with applications
 
@@ -746,6 +754,10 @@
 - 适用范围。The scope is complex tensor entanglement eigenvalues; the first two pages do not establish general SDP-lifting exactness or rank recovery.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v1 preprint and reread pp. 1–4. It reduces the largest unitary tensor eigenvalue to an equality-constrained polynomial problem and applies a Jacobian SDP relaxation. C01 contains neither this tensor reduction nor a Jacobian hierarchy and does not use its numerical examples as a generic exactness claim.。版本 Archived arXiv:1901.00693v1, dated 3 January 2019, 12-page preprint.。页码或卷页 12。 [主来源](https://arxiv.org/abs/1901.00693v1)
+
 ## Compact Lifted Relaxations for Low-Rank Optimization
 
 - 原件 d6da1bb3a2238f8d0a1493fd6817b23ac8063288e79dbd6728df11d25dcf1a73。author manuscript; 2026 indicated by source filename, no version label on inspected first page。物理页 1, 2。
@@ -762,6 +774,10 @@
 - 适用范围。The formulation is stated for rational exponents and positive-definite inputs; it must not be used as an unrestricted SDP representation for arbitrary functional-calculus expressions.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v3 preprint and reread pp. 1–4. It gives SDP representations for Lieb trace functions at rational exponents with positive-definite matrix inputs. C01 does not accept arbitrary matrix functional calculus as an LMI and has no dependency on this rational-exponent construction.。版本 Archived arXiv:1512.03401v3, dated 13 April 2020, 21-page preprint. Published in Mathematical Programming, DOI 10.1007/s10107-018-1233-0.。页码或卷页 21。 [主来源](https://doi.org/10.1007/s10107-018-1233-0)
+
 ## On Connections Between Association Schemes and Analyses of Polyhedral and Positive Semidefinite Lift-and-Project Relaxations
 
 - 原件 e3411dc0f93e9a882fe71787b85ab8bb63c5ea64391fb0a4bd2cb7459b5b8fe8。author manuscript; version label not visible on inspected first page。物理页 1, 2。
@@ -777,6 +793,10 @@
 - 已有技能。The inverse Wulff problem is reduced to a nonconvex quadratic optimization problem with LMIs, then approached by an SDP relaxation augmented with quadratic-linear constraints; finite-dimensional approximations are claimed to converge for the stated ratio.。
 - 适用范围。The result is specialized to the planar anisoperimetric construction and its relaxation; an SDP relaxation value must not be identified with an original nonconvex feasible solution absent recovery verification.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v2 preprint and reread pp. 1–4. Enhanced SDP relaxation with quadratic-linear constraints is used for the planar inverse Wulff problem and a convergence claim for its finite approximations. C01 has no anisoperimetric discretization or recovery theorem and retains the general warning that an SDP value alone is not an original feasible solution.。版本 Archived arXiv:1402.5668v2, dated 17 March 2014, journal-formatted 34-page preprint. Published in Journal of Inverse and Ill-Posed Problems 23(3) (2015), DOI 10.1515/jiip-2013-0069.。页码或卷页 34。 [主来源](https://doi.org/10.1515/jiip-2013-0069)
 
 ## A Finite-Termination Algorithm for Testing Copositivity over the Semidefinite Cone
 
@@ -937,6 +957,10 @@
 - 适用范围。The stated certificates and scaling conclusion need exact appendix/proof-page inspection before being adopted as a standalone implementation.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The paper supplies explicit rational separators for consecutive Parrilo hierarchy levels inside the copositive cone. C03 does not encode copositive-cone membership, the K_n^(r) hierarchy, or these witness matrices.。版本 Archived arXiv:2608.27743v1 (2026-08-27), 42 physical pages.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2608.27743v1)
+
 ## Facial reduction for exact polynomial sum of squares decompositions
 
 - 原件 16abe5892e4a956822689a45d60bd821b7d2f91a17521c12542ea2ac9ab2e5ac。arXiv:1810.04215v1 (2018-10-09)。物理页 1, 2, 4, 6。
@@ -1023,6 +1047,10 @@
 - 适用范围。It is software documentation; a floating SDP result remains non-certifying when rational recovery fails, and no general finite-degree SOS theorem is supplied.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The paper documents a Macaulay2 package, SDP-backed Gram matrices and a rationalization workflow. C03 requires an exact rational or interval check after any numerical Gram candidate but has no Macaulay2 dependency or package-specific procedure.。版本 Archived arXiv:1812.05475v2 (2020-01-12), 8 physical pages. Published as Cifuentes, Kahle and Parrilo, Journal of Software for Algebra and Geometry 10 (2020), 17-24, doi:10.2140/jsag.2020.10.17.。页码或卷页 8。 [主来源](https://doi.org/10.2140/jsag.2020.10.17)
+
 ## Sums of Squares in Polynomial Time
 
 - 原件 3ed63c5366958e6869a801012d374988572684ce6ab14dc3ffe94d8ef0602348。arXiv:2606.25118v1 (23 Jun 2026)。物理页 1, 2, 10, 11, 12。
@@ -1031,6 +1059,10 @@
 - 适用范围。It covers weak membership/relaxed approximation in the stated rational bit model, not exact arbitrary-real SOS membership.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3 and Theorem 1.1. Its polynomial-time result concerns weak membership and epsilon-relaxed nearest-SOS in a rational bit model. C03 supplies exact Gram and moment certificate checks and invokes no weak-membership algorithm or complexity bound.。版本 Archived arXiv:2606.25118v1 (2026-06-23), 15 physical pages. The checked preprint is the current cited version.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2606.25118v1)
+
 ## Sums of Squares on the Hypercube
 
 - 原件 7b5756c9b44b0a95636cbb8a28430f5f78052179fb01ac04dec80687922727be。arXiv:1402.4199v1 (18 Feb 2014)。物理页 1, 2。
@@ -1038,6 +1070,10 @@
 - 已有技能。The paper bounds degrees needed for rational sum-of-squares representations modulo vanishing ideals of finite sets, proves tightness for quadratic functions on {0,1}^n, and draws a Hilbert’s seventeenth-problem consequence.。
 - 适用范围。Exact degree statements depend on the Hilbert-function hypotheses and later proofs; no generic SOS degree bound is asserted here.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The degree bounds and lower bounds are for rational SOS modulo the vanishing ideal of finite sets, especially the hypercube. C03 does not supply a finite-set quotient-ring input or use these degree bounds for its generic moment-SOS workflow.。版本 Archived arXiv:1402.4199v1 (2014-02-18), 13 physical pages.。页码或卷页 13。 [主来源](https://arxiv.org/abs/1402.4199v1)
 
 ## Sums of Squares: A Real Projective Story
 
@@ -1054,6 +1090,10 @@
 - 已有技能。It studies structured PSD Gram certificates when an SOS polynomial lies in selected SO(2)-invariant subspaces, using a correspondence with SL(2) representations.。
 - 适用范围。The restriction is representation/harmonic-support specific; it is not a generic sparsity reduction for every SOS Gram matrix.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3. The claimed Gram structure is tied to selected SO(2)-invariant harmonic-support subspaces and the SL(2) correspondence. C03 has no representation-theoretic support input or symmetry reduction route.。版本 Archived arXiv:2407.20200v1 (2024-07-29), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2407.20200v1)
 
 ## Adapting Branching and Queuing for Multi-objective Branch and Bound
 
@@ -1375,6 +1415,10 @@
 - 适用范围。It treats solver configuration rather than solution of the underlying mathematical program, and reported performance claims were not independently reproduced.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The two-phase method learns solver-performance relations and optimizes a configuration with consistency constraints. L04 does not use learned configuration performance to prove model feasibility or optimality.。版本 Archived 10-page manuscript dated 2024-01-08 matches arXiv:2401.05041v1. Its bibliographic record identifies the 2020 LION proceedings DOI 10.1007/978-3-030-53552-0_34.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2401.05041)
+
 ## Linear Programming using Limited-Precision Oracles
 
 - 原件 0af5d66d0492bded6b084b47beb059fda53e46ea0241c73c7531aa618e49c154。ZIB Report 19-57; arXiv:1912.12820v1 (30 Dec 2019); title page cites Mathematical Programming DOI 10.1007/s10107-019-01444-6。物理页 1, 2。
@@ -1407,6 +1451,10 @@
 - 适用范围。The results apply to polynomial objectives and the source's regularity or pseudoconvexity hypotheses; they do not resolve existence or stability for arbitrary nonlinear optimization.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The asymptotic regularity condition supports existence and stability results only for the stated polynomial optimization settings. L04 provides no polynomial-regularity implementation or use of the source's Frank-Wolfe or Eaves-type theorems.。版本 Archived 16-page preprint is arXiv:1808.06100v6, dated 2021-08-09 on the local PDF.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1808.06100)
+
 ## Optimal Binning: Mathematical Programming Formulation
 
 - 原件 0b915405d5306c64af4900ba0fe201992d8c051ae0d1f557f40163f0f80e55bf。2022-12-12 manuscript。物理页 1, 2。
@@ -1415,6 +1463,10 @@
 - 适用范围。The formulation is for the source's discretization objectives and encoded constraints; it is not evidence that arbitrary feature engineering admits a convex MIP model.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. It gives convex MIP formulations for a particular supervised-binning family. L04 has no formulation, script, reference link, or correctness step derived from this paper, so its role is background only.。版本 Archived 22-page manuscript dated 2022-12-12. The arXiv record 2001.08025 identifies the same title and author.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2001.08025)
+
 ## Polynomial Mathematical Programs with Equilibrium Constraints and Semidefinite Programming Relaxations
 
 - 原件 93273d62a2b8d04fc710b04be41d67b13c7f2b3bd6a06da1c829ade4c61033d6。arXiv:1903.09534v1 (22 Mar 2019)。物理页 1, 2。
@@ -1422,6 +1474,10 @@
 - 已有技能。For MPECs whose objective and constraints are polynomial, the paper proposes a hierarchy of semidefinite relaxations for global minimizers and states a convergence result with numerical experiments.。
 - 适用范围。The method is restricted to the paper's polynomial equilibrium-constraint formulation; opening pages alone do not verify finite convergence or numerical performance.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. The source proposes SDP relaxations for polynomial MPEC global minimizers and states convergence for its polynomial equilibrium formulation. L04 contains no MPEC relaxation or adopted convergence theorem.。版本 Archived 22-page preprint is arXiv:1903.09534v1, dated 2019-03-22 on the local PDF.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1903.09534)
 
 ## Relaxation Schemes for Mathematical Programs with Switching Constraints
 
@@ -1439,6 +1495,10 @@
 - 适用范围。A solver description is not an independently checked optimality certificate; any run still needs model, tolerance, primal/dual residual, and status verification.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. This source documents an ALM, semismooth Newton-CG, and ADMM implementation for bound-constrained SDP. L04 cites no SDPNAL+ stopping rule and its generic demand for model, residual, tolerance, and witness verification remains independent.。版本 Archived 31-page SDPNAL+ version 1.0 manual dated 2018-12-28. The arXiv record 1710.10604 identifies the same solver manual.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1710.10604)
+
 ## Software for cut-generating functions in the Gomory--Johnson model and beyond
 
 - 原件 b217c75f12a1659f44aaa8add2330a775b82f81fc204dc74ee2a2e696ac356be。conference-style software paper; no date visible on consulted pp. 1--2。物理页 1, 2。
@@ -1454,6 +1514,10 @@
 - 已有技能。Describes an open-source C++ toolkit for reciprocally bilinear games, including modeling interfaces and equilibrium algorithms.。
 - 适用范围。A software framework, so correctness of a concrete model still needs its own formulation and solver verification.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Read pp. 1-3. ZERO is a C++ toolkit for reciprocally bilinear games, including equilibrium algorithms and integer extensions. L04 supplies general model and solver-result checks without invoking ZERO or an RBG theorem.。版本 Archived 12-page paper matches arXiv:2111.07932, whose title and authors agree with the local copy.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2111.07932)
 
 ## A SAT Encoding to Compute Aperiodic Tiling Rhythmic Canons
 

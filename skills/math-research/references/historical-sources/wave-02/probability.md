@@ -903,6 +903,10 @@
 - 适用范围。The headline theorem is for Polish spaces, continuous Z-actions, lower-semicontinuous bounded-below cost, and the paper's good linear restrictions. It is not a general decomposition principle for arbitrary constraint sets.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Theorem 1.1 and the later decomposition results concern invariant transport and ergodically decomposable simplexes with additional linear restrictions. They require the stated Polish, action, cost, and decomposability framework. D01 does not promote this to a decomposition theorem for arbitrary finite equality constraints.。版本 Archived arXiv:1505.03721v2, dated 4 November 2015. The reviewed dependency is this preprint.。页码或卷页 23。 [主来源](https://arxiv.org/abs/1505.03721v2)
+
 ## Energy Bounds for Kantorovich Transport Distances with Convex Cost Functions
 
 - 原件 f9fd3efd352466d0ae2f292bc09de91f22d37708c0d3f8cb0658bdae615003e1。local 25-page PDF; cover has no arXiv/version identifier。物理页 1, 2。
@@ -919,6 +923,10 @@
 - 适用范围。The statement is tied to the displayed entropic objective, its product-reference entropy, and continuity/integrability of c. Potential convergence is not asserted when the limiting Kantorovich potential is nonunique.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。For Polish probability spaces, a continuous integrable nonnegative cost, and normalized entropic potentials, this source studies L1 compactness as epsilon tends to zero. Cluster points become Kantorovich potentials and convergence needs uniqueness. D01 does not reuse this as a generic potential-convergence claim.。版本 Archived arXiv:2104.11720v2, dated 30 October 2021. The reviewed dependency is the displayed preprint.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2104.11720v2)
+
 ## Entropy Martingale Optimal Transport and Nonlinear Pricing-Hedging Duality
 
 - 原件 2dcbc72d3e17a682d5c8e889502b250a89e655dd286f34d167f4ee3d8609c62a。arXiv:2005.12572v3 (29 Sep 2021)。物理页 1, 2。
@@ -926,6 +934,10 @@
 - 已有技能。It formulates an entropy-penalized MOT infimum over martingale probability measures and a Fenchel-associated nonlinear subhedging dual. The opening setup is discrete time, zero interest, with an adapted price process and explicitly chosen admissible integrands.。
 - 适用范围。This is not ordinary positive-coupling Kantorovich duality: the martingale constraint, nonlinear utility/penalty and admissible-integrand hypotheses remain essential. The source proof has not been independently replayed.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。This is an entropy martingale transport and nonlinear pricing--hedging duality with a martingale constraint and possibly non-divergence penalties. It supports D01's separation of static positive OT from martingale and entropy models. No D01 certificate uses its nonlinear Fenchel dual.。版本 Archived arXiv:2005.12572v3. The reviewed source is the preprint named on its title page.。页码或卷页 57。 [主来源](https://arxiv.org/abs/2005.12572v3)
 
 ## Geometry of Vectorial Martingale Optimal Transportations and Duality
 
@@ -935,6 +947,10 @@
 - 适用范围。The claims concern the paper's vectorial marginal and cost setup; they do not automatically give a positive scalar OT coupling, general semimartingale transport, or a solver certificate.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The source concerns vectorial martingale optimal transport, dual optimizer existence, and extremal conditional correlations under its vector-marginal martingale model. D01 retains it as a warning that these constrained vectorial conclusions do not yield an ordinary positive scalar coupling or its finite certificate.。版本 Archived arXiv:1611.01496v4. The reviewed source is the preprint version displayed in the PDF.。页码或卷页 38。 [主来源](https://arxiv.org/abs/1611.01496v4)
+
 ## Kantorovich Duality for General Transport Costs and Applications
 
 - 原件 7b644aed10834abc8e3449db2e67a3af8094d97c2bb86bfeee8c8a61f276b35c。arXiv:1412.7480v4。物理页 1, 2。
@@ -942,6 +958,10 @@
 - 已有技能。The source introduces a class of transport costs encompassing classical and weak costs and advertises a Kantorovich-type duality, with applications to Strassen feasibility and transport-entropy/log-Sobolev inequalities restricted to convex or concave functions.。
 - 适用范围。The abstract alone does not state the admissibility, measurability, or integrability hypotheses of its general-cost duality. Any use must recover these from the theorem, rather than importing classical-cost conditions.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The source proves a Kantorovich-type duality for its defined class of general transport costs, including weak costs, and gives Strassen and transport-entropy applications. The exact cost, convexity, measurability, and integrability gates differ from the finite positive-measure APIs, so the paper remains a model-selection reference.。版本 Archived arXiv:1412.7480v4. The reviewed source is the local preprint version.。页码或卷页 49。 [主来源](https://arxiv.org/abs/1412.7480v4)
 
 ## Monge Solutions and Uniqueness in Multi-Marginal Optimal Transport with Hierarchical Jumps
 
@@ -967,6 +987,10 @@
 - 适用范围。It is an accompanying/didactic paper and attributes general assertions to BLS09. This card does not replace checking BLS09 hypotheses or license an integrable-potential conclusion for a general measurable cost.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The paper supplies examples and an elementary account of duality gaps, relaxed primal problems, and singular bidual optimizers for measurable costs. It supports D01's warning that ordinary potential attainment and strong duality require matching hypotheses, while no current finite checker imports its general theorem.。版本 Archived arXiv:1010.5403v1, dated 26 October 2010. The local dependency is this preprint version.。页码或卷页 39。 [主来源](https://arxiv.org/abs/1010.5403v1)
+
 ## On the Monge-Kantorovich Problem with Additional Linear Constraints
 
 - 原件 335316951595dde0686a29e2d5a482d11054c4d8e448dff06b9c40ed663df864。arXiv:1404.4962v1 (19 Apr 2014; source PDF)。物理页 1, 2, 5, 6, 8。
@@ -990,6 +1014,10 @@
 - 已有技能。The paper gives sufficient conditions for uniqueness of Kantorovich potentials even with disconnected supports, using uniqueness on connected components and an induced-regularity extension of the Gangbo–McCann framework to broader costs in Euclidean and geodesic spaces.。
 - 适用范围。The source explicitly challenges a simple support-connectedness rule; its conclusions rest on its induced-regularity and cost-space assumptions, which must be checked before invoking uniqueness in numerical or asymptotic work.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Theorem 1 gives sufficient uniqueness conditions for Kantorovich potentials with finitely many connected support components. It requires a continuous cost, finite transport value, potential continuity, non-degeneracy of component masses, and uniqueness for the induced component problems. D01 uses it only to reject an unconditional uniqueness inference.。版本 Archived arXiv:2201.08316v2, dated 11 December 2024. No published version was required by the current D01 implementation.。页码或卷页 36。 [主来源](https://arxiv.org/abs/2201.08316v2)
 
 ## On Uniqueness of an Optimal Solution to the Kantorovich Problem with Density Constraints
 
@@ -1031,6 +1059,10 @@
 - 适用范围。The reservoir is part of a metric-pair construction and the representation claim is for stated finiteness/Radon hypotheses. It is not a general unequal-mass OT reduction without checking those definitions.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Relative transport is formulated for a metric pair with a distinguished reservoir that absorbs mass, with relative KR and Monge--Kantorovich representations under its boundedly compact Polish and Radon conditions. D01 does not identify that reservoir model with ordinary fixed-marginal transport.。版本 Archived arXiv:2411.05678v3. The reviewed dependency is the displayed preprint.。页码或卷页 39。 [主来源](https://arxiv.org/abs/2411.05678v3)
+
 ## Simultaneous Optimal Transport
 
 - 原件 8c3b80db5767c687b8328ec5166645978b0791130658f2d52b9413c28db3abe9。arXiv:2201.03483v3 (2024-12-20)。物理页 1, 2, 3。
@@ -1046,6 +1078,10 @@
 - 已有技能。The manuscript treats a stochastic Monge–Kantorovich problem over Polish spaces with lower-semicontinuous cost, using measurable selection to obtain a stochastic optimal transference plan, stochastic duality, and a discussion of Wasserstein distances between kernels.。
 - 适用范围。The claimed selection and duality are for the paper's stochastic-kernel formulation. One must verify measurability of the parameterized laws/cost and not substitute a deterministic optimizer without such a selection result.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The stochastic formulation proves measurable selection of optimal plans and a stochastic duality for parameterized Polish-space transport with lower-semicontinuous cost. D01 uses this only to require a measurable-selection argument before replacing a random kernel problem by deterministic plans.。版本 Archived arXiv:1001.0094v3, dated 12 February 2010. The reviewed source is the local preprint.。页码或卷页 12。 [主来源](https://arxiv.org/abs/1001.0094v3)
 
 ## Stratified Monge-Kantorovich optimal transport problems
 
@@ -2009,6 +2045,10 @@
 - 适用范围。The checked pages only set up the martingale tree and announce Theorem 2.4; applicability still requires the operator's weak-L1 maximal-truncation hypothesis.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../../probability-analytic-endpoint-methods/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。Re-read the complete preprint. The current route uses its martingale-tree and Dini Calderón–Zygmund sparse-domination scheme only after checking the imported maximal-truncation weak-L1 input and exact kernel hypotheses, leaving the printed weighted exponent quarantined.。版本 arXiv:1501.05818v7, 12 October 2015, corresponding to Israel Journal of Mathematics 217(1) (2017), 181–195.。页码或卷页 12。 [主来源](https://doi.org/10.1007/s11856-017-1442-x)
+
 ## Bellman Function and Linear Dimension-Free Estimates in a Theorem of Bakry
 
 - 原件 1f34a7c875e5baa75c847f7aa696c251cc30ffa751f930ee82419cc425577cf4。arXiv:1105.6330v3 (15 Jun 2013)。物理页 1, 3, 4。
@@ -2016,6 +2056,10 @@
 - 已有技能。It develops an explicit Bellman-function bilinear embedding on a weighted complete Riemannian manifold and derives dimension-free linear-in-p bounds for shifted Riesz transforms under a Bakry–Émery curvature lower bound.。
 - 适用范围。The claim is for the specified weighted manifold, differential-form operators, and curvature/shift assumptions; it is not a generic Euclidean endpoint or weak-type transfer.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../../probability-analytic-endpoint-methods/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。Re-read the complete preprint. The current route uses its Bellman and Bochner bilinear embedding for the stated weighted complete-manifold and Bakry–Émery assumptions, retaining that its dimension-free strong-Lp upper bound supplies neither an optimal constant nor weak-(1,1).。版本 arXiv:1105.6330v3, 15 June 2013, corresponding to Journal of Functional Analysis 265(7) (2013), 1085–1104.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1105.6330)
 
 ## Calderón-Zygmund Decomposition, Hardy Spaces Associated with Operators and Weak Type Estimates
 
@@ -2041,6 +2085,10 @@
 - 适用范围。It is a survey source rather than a stand-alone certificate for any claimed sharp constant; only its scope and locator structure were checked.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../../probability-analytic-endpoint-methods/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。Re-read the complete survey preprint. The current route uses its explicitly delimited martingale-subordination, Bellman, and projected-Riesz method map, including the source’s warning that conditional expectation blocks a direct weak endpoint transfer.。版本 arXiv:1012.4850v2 complete author preprint, corresponding to Illinois Journal of Mathematics 54(3) (2010), 789–868.。页码或卷页 99。 [主来源](https://arxiv.org/abs/1012.4850v2)
+
 ## The Sharp Weighted Bound for General Calderón–Zygmund Operators
 
 - 原件 c102a825d89448c74aaa8adc64a0f488120524aa3587258d5f378816725a06ba。Annals of Mathematics 175 (2012), 1473–1506; DOI 10.4007/annals.2012.175.3.9。物理页 1, 4。
@@ -2056,6 +2104,10 @@
 - 已有技能。For nested translation-invariant RKHS/Sobolev regularities on [0,1], the paper proves a cumulative-regret adaptation lower bound and analyzes model-selection upper bounds under its stated radius-feasibility conditions.。
 - 适用范围。Its proof writes an exact quadratic trajectory-KL step under a sub-Gaussian formulation; that cannot be transferred to direct Bernoulli feedback from sub-Gaussianity alone. It is neither finite-action BAI nor logistic-bandit theory.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published RKHS regularity-adaptation comparator. The full article's lower-bound route uses an exact quadratic trajectory KL step under a sub-Gaussian formulation. That identity requires an additional noise-law justification for direct Bernoulli feedback, so it remains contextual rather than an adopted Bernoulli-RKHS method.。版本 AISTATS 2023, PMLR 206:4963-4985, published proceedings version。页码或卷页 23。 [主来源](https://proceedings.mlr.press/v206/liu23c.html)
 
 ## An Asymptotically Optimal Bandit Algorithm for Bounded Support Models
 
@@ -2089,6 +2141,10 @@
 - 适用范围。The stated guarantee depends on linear realizability, the arm geometry, gaps, and the specified confidence regime; it is not a generic multi-armed-bandit result.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published finite linear BAI comparison. Its randomized estimator and convex G-allocation relaxation require linear realizability, independent additive sub-Gaussian noise, a unique best arm and fixed-confidence pure exploration. The current direct Bernoulli RKHS regret skill only cites this model distinction.。版本 ICML 2018, PMLR 80:4877-4886, locally archived 14-page complete paper copy。页码或卷页 14。 [主来源](https://proceedings.mlr.press/v80/tao18a.html)
+
 ## Best Arm Identification in Linear Bandits with Linear Dimension Dependency
 
 - 原件 20f803be77ffac4fa1a5e009b9e1e6f96dc0aad48a4c72a38dda3489dcca1742。10-page conference manuscript (supplied PDF; venue/version not displayed on checked pages)。物理页 1, 2, 3。
@@ -2108,6 +2164,10 @@
 - 适用范围。The model is finite-arm linear rewards with independent centered sub-Gaussian additive noise; this appendix does not establish a Bernoulli-KL or fixed-budget result.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published-paper supplement reread. Its Appendix F verifies the printed ALBA sum over ordered gaps for finite linear additive-sub-Gaussian BAI. It remains a G-allocation analogy and does not establish a Bernoulli-KL or cumulative-regret theorem.。版本 Official ICML 2018, PMLR 80 supplementary PDF for pp.4877-4886。页码或卷页 4。 [主来源](https://proceedings.mlr.press/v80/tao18a.html)
+
 ## Best-Arm Identification in Linear Bandits
 
 - 原件 7a07f9bc9468fc4a480ef7a3ed3c7bf951fab9aa5169450d689abf1b82c06347。arXiv:1409.6110v2, 4 Nov 2014。物理页 1, 2。
@@ -2115,6 +2175,10 @@
 - 已有技能。For linearly parameterized arm rewards, the paper studies fixed-confidence best-arm identification, characterizes complexity, and proposes allocation strategies exploiting global linear structure and G-optimal-design connections.。
 - 适用范围。This source is a 2014 arXiv preprint in the supplied version; its claims concern the stated linear reward/noise model and pure exploration, not arbitrary contextual or cumulative-regret bandits.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Preprint reread in full. Its G, XY and XY-Adaptive allocation theorems are fixed-confidence linear BAI with additive bounded noise. The source's printed H_LB Lemma 2 lower bound fails its saved d=1 witness, and the remaining sampling-design ideas stay outside direct Bernoulli KL cumulative regret.。版本 arXiv:1409.6110v2, 4 November 2014。页码或卷页 17。 [主来源](https://arxiv.org/abs/1409.6110)
 
 ## Finite-Time Analysis of Kernelised Contextual Bandits
 
@@ -2140,6 +2204,10 @@
 - 适用范围。The asymptotic result assumes a unique best arm and an open, unconstrained mean domain. It does not automatically embed into a finite-action RKHS or yield finite-time regret bounds.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Preprint reread in full. Its change-of-measure/static-oracle impossibility is asymptotic for K at least 3 unconstrained regular one-parameter NEF arms with a unique best arm. The direct Bernoulli RKHS evaluation image is constrained, and no finite-time regret transfer is established.。版本 arXiv:2607.11635v1, 13 July 2026。页码或卷页 17。 [主来源](https://arxiv.org/abs/2607.11635)
+
 ## Gaussian Process Optimization in the Bandit Setting: No Regret and Experimental Design
 
 - 原件 981a17a4d356ac79c19864440fa2d56bbece59057dbeddfa20609b470b741c29。Longer version of ICML 2010 paper (as stated in PDF)。物理页 1, 2。
@@ -2164,6 +2232,10 @@
 - 适用范围。The overview itself notes replacements and constant-factor qualifications for the unknown parameter; exact finite-sample conditions and proof were not reviewed.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published logistic fixed-design confidence reference. The stated 2.4 Fisher-width bound is conditional on fixed design, variance comparison and burn-in conditions. Reward-adaptive direct-mean RKHS sampling does not meet those premises automatically.。版本 ICML 2021, PMLR 139:8057-8067, published proceedings body。页码或卷页 10。 [主来源](https://proceedings.mlr.press/v139/jun21a.html)
+
 ## Improved Confidence Bounds for the Linear Logistic Model and Applications to Bandits
 
 - 原件 f70981268b2d173809d84ff1bf86c7d88f4ab34551a5cc06786ab252134ca8ea。supplementary appendix (31 pages; core-paper statement and bibliographic version absent)。物理页 1, 2, 3。
@@ -2179,6 +2251,10 @@
 - 已有技能。For logistic bandits it states a Bernstein-like self-normalized martingale inequality and optimistic algorithms with displayed regret forms improving the κ dependence under the paper's logistic model.。
 - 适用范围。The tilde-O comparisons suppress logs and require the bounded logistic contextual-bandit assumptions; κ cannot be discarded outside the stated second-order formulation.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published-paper supplement reread. It supplies the logistic self-normalized and regret proofs for a finite-dimensional sigmoid-link model. Those proofs retain logistic curvature and feature assumptions, so the supplement is an adjacent comparator rather than a direct-mean Bernoulli RKHS dependency.。版本 Official ICML 2020, PMLR 119 supplementary PDF for pp.3052-3060。页码或卷页 26。 [主来源](https://proceedings.mlr.press/v119/faury20a.html)
 
 ## Improved Optimistic Algorithms for Logistic Bandits
 
@@ -2198,6 +2274,10 @@
 - 已有技能。For Bernoulli stochastic arms and selecting a best subset of fixed size, the paper gives PAC/fixed-budget bounds using KL confidence intervals and Chernoff information, and compares uniform with adaptive sampling.。
 - 适用范围。The stated setup orders independent Bernoulli arms; the information quantity and guarantees do not automatically cover dependent rewards, arbitrary distributions, or regret minimization.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published Bernoulli top-subset pure-exploration source. Its KL confidence intervals and Chernoff-information bounds concern PAC or fixed-budget terminal subset selection. The current direct-mean RKHS regret skill keeps it only as an objective and information-geometry comparator.。版本 COLT 2013, PMLR 30:1-24, published proceedings version。页码或卷页 24。 [主来源](https://proceedings.mlr.press/v30/Kaufmann13.html)
 
 ## Instance-dependent Regret Analysis of Kernelized Bandits
 
@@ -2225,6 +2305,10 @@
 - 已有技能。For its logistic linear-bandit model, the paper presents OFULog with permanent/transitory regret regimes and a matching instance-dependent lower-bound claim, with the permanent scale governed by d sqrt(T)/kappa-star.。
 - 适用范围。The conclusion depends on the logistic link, action set, and its curvature/detrimental-arm definitions; it is not a generic Bernoulli or RKHS bandit transfer.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published logistic-bandit comparison. Its OFULog permanent/transient regret and local minimax argument use a finite-dimensional sigmoid link and its detrimental-arm geometry. The direct-mean RKHS model does not inherit this result.。版本 AISTATS 2021, PMLR 130:3691-3699, published proceedings body。页码或卷页 9。 [主来源](https://proceedings.mlr.press/v130/abeille21a.html)
 
 ## Jointly Efficient and Optimal Algorithms for Logistic Bandits
 
@@ -2272,6 +2356,10 @@
 - 适用范围。Use only with the stated RKHS norm/noise and information-gain hypotheses; it does not make a direct Bernoulli observation model a Gaussian-process regression model.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published RKHS concentration and IGP-UCB/GP-TS source. Its infinite-dimensional self-normalized inequality assumes an additive conditionally sub-Gaussian observation model. The installed direct Bernoulli route retains it for model separation and does not adopt Gaussian-process regression conclusions.。版本 ICML 2017, PMLR 70:1124-1132, published proceedings version。页码或卷页 10。 [主来源](https://proceedings.mlr.press/v70/chowdhury17a.html)
+
 ## On Lower Bounds for Standard and Robust Gaussian Process Bandit Optimization
 
 - 原件 12dea552a4e9f6f1c65fcb95056cf04b91d88ca6bbb92a05189b331cb01cb741。PMLR 139 / ICML 2021。物理页 1, 2。
@@ -2307,6 +2395,10 @@
 - 适用范围。The impossibility is asymptotic and tied to its consistent/stable class and Bernoulli A/B model; it does not claim finite-horizon or multi-arm universal optimality.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published two-arm Bernoulli fixed-budget A/B-testing impossibility reference. Its stable and consistent algorithm class and asymptotic error exponent establish an objective boundary only. It supplies no finite-horizon multi-arm or direct-RKHS guarantee.。版本 ICML 2024, PMLR 235:50065-50091, published proceedings version。页码或卷页 27。 [主来源](https://proceedings.mlr.press/v235/wang24c.html)
+
 ## Open Problem: Optimal Best Arm Identification with Fixed Budget
 
 - 原件 b4ac2abc47775aec175486f9fb450102f3eaea7946ea2a927df1f86893965135。arXiv:2303.00950v1 (2 Mar 2023), 5 pages。物理页 1, 2。
@@ -2322,6 +2414,10 @@
 - 已有技能。For one-parameter bandit models, the paper states a tight sample-complexity lower bound and presents Track-and-Stop, combining sampling proportions from the lower bound with a Chernoff stopping rule.。
 - 适用范围。Its asymptotic optimality is for fixed-confidence best-arm identification in the stated one-parameter model, not a finite-time universal regret or top-m guarantee.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published fixed-confidence exponential-family BAI reference. Its characteristic-time allocation, tracking and Chernoff stopping require independent arms and a stopping objective. The installed direct-mean RKHS cumulative-regret route does not adopt its unconstrained alternative set or stopping theorem.。版本 COLT 2016, PMLR 49:998-1027, published proceedings version。页码或卷页 30。 [主来源](https://proceedings.mlr.press/v49/garivier16a.html)
 
 ## Optimal Best-arm Identification in Linear Bandits
 
@@ -2339,6 +2435,10 @@
 - 适用范围。Its recommendation protocol and exploration budget must be retained; simple-regret claims do not imply fixed-confidence identification or standard cumulative-regret bounds.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Preprint reread in full. Its finite and continuous stochastic-arm results concern simple regret under an exploration/recommendation budget. This remains a terminology and objective boundary for the skill, with no conversion to fixed-confidence stopping or cumulative regret.。版本 arXiv:0802.2655v6, 9 June 2010。页码或卷页 35。 [主来源](https://arxiv.org/abs/0802.2655)
+
 ## Regret Analysis of Stochastic and Nonstochastic Multi-armed Bandit Problems
 
 - 原件 52e871fa30c9aaa2eb8292df169a681b89976e22db899563879225d5755e16a2。arXiv:1204.5721v2 (3 Nov 2012), 130-page survey。物理页 1。
@@ -2354,6 +2454,10 @@
 - 已有技能。It presents finite-time KL-UCB bounds for bounded rewards and says the Bernoulli specialization reaches the Lai–Robbins lower bound, with extensions to selected exponential-family classes.。
 - 适用范围。The asymptotic-optimal Bernoulli statement is not a universal finite-time equality; index/domain and reward-model conditions remain material.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Published unstructured KL-UCB baseline. It gives armwise bounded-reward and Bernoulli finite-time/asymptotic regret control, without a cross-arm RKHS parameter constraint or structured alternative allocation. It remains a baseline comparator in the current skill.。版本 COLT 2011, PMLR 19:359-376, published proceedings version。页码或卷页 18。 [主来源](https://proceedings.mlr.press/v19/garivier11a.html)
 
 ## The Sample Complexity of Exploration in the Multi-Armed Bandit Problem
 
@@ -3040,6 +3144,10 @@
 - 适用范围。It is not an infinite-geodesic or higher-dimensional theorem; use requires the exact weight-law, planarity, and stated side-count hypotheses.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。Direct planar finite-geodesic scope gate. The current skill retains iid absolutely continuous Z^2 edge weights, an exponential moment and the stated limit-shape side counts when using the norm-gap and bounded-slope comparisons. It excludes an infinite-geodesic or higher-dimensional transfer.。版本 arXiv:2204.02332v5, 30 January 2024, 54 pages.。页码或卷页 54。 [主来源](https://arxiv.org/abs/2204.02332)
+
 ## Construction of a Short Path in High Dimensional First Passage Percolation
 
 - 原件 81fcf21128b77f7eb2bd39b8d3c34cad235891b509f6703233634fbc9a77cfce。arXiv:1008.5069v2 (2011-02-23), manuscript dated 2018-11-20。物理页 1, 2。
@@ -3048,6 +3156,10 @@
 - 适用范围。The claim is specific to exponential weights, high dimension, and the paper's path construction. It is not a general time-constant bound for arbitrary FPP laws.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。Direct high-dimensional exponential edge-FPP interface. The current skill uses its recursive short-path upper bound and independent-slab extension with the correct edge-clock convention, retaining the paper's high-dimensional and exponential-law conditions.。版本 arXiv:1008.5069v2, 23 February 2011, 7 pages. Published in Electronic Communications in Probability 16 (2011), 22-28, DOI 10.1214/ECP.v16-1595.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1008.5069)
+
 ## Differentiability at the edge of the percolation cone and related results in first-passage percolation
 
 - 原件 aa0b2cd695d1f46f4982307bf25fab80ea147ffb2938509a1477fc2d45964735。arXiv:1105.4172v2 (28 Feb 2012); Probability Theory and Related Fields 156 (2013), 193–227, DOI 10.1007/s00440-012-0425-4。物理页 1, 2。
@@ -3055,6 +3167,10 @@
 - 已有技能。The admitted source concerns i.i.d. planar edge FPP whose law has an atom at its minimum at or above the oriented-percolation threshold, including differentiability at a percolation-cone endpoint and qualified fluctuation consequences.。
 - 适用范围。The percolation-cone atom, dimension, moment, and directional assumptions are essential; it does not determine general fluctuation exponents or translate to a vertex-clock growth rule.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。Direct planar percolation-cone scope gate. The skill uses Theorem 2.1 and Corollary 2.1 for endpoint differentiability and accumulating extreme points under the minimum-atom hypothesis, and records that broader coexistence and infinite-end results remain outside this direct proof-use scope.。版本 arXiv:1105.4172v2, 28 February 2012, 32 pages. Published in Probability Theory and Related Fields 156 (2013), 193-227, DOI 10.1007/s00440-012-0425-4.。页码或卷页 32。 [主来源](https://arxiv.org/abs/1105.4172)
 
 ## Exit Probabilities and Balayage of Constrained Random Walks
 
@@ -3095,6 +3211,10 @@
 - 已有技能。For the stated general initial-data class, the paper gives finite-time KPZ one-point upper/lower-tail bounds with shallow/deep lower-tail exponents 3 and 5/2 and upper-tail exponent 3/2.。
 - 适用范围。This is Cole–Hopf KPZ/SHE with its initial-data hypotheses and time/threshold regimes; it is not an undirected FPP, Eden, or generic growth-model theorem.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。context。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。KPZ/SHE comparison boundary. The current skill keeps its Cole-Hopf initial-data class and finite-time one-point tail regimes separate from undirected FPP, Eden and generic growth claims.。版本 arXiv:1810.07129, 2018 preprint, 40 pages. Published in Electronic Journal of Probability 25 (2020), article 66, DOI 10.1214/20-EJP467.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1810.07129)
 
 ## Negative Correlation of Adjacent Busemann Increments
 
@@ -3208,6 +3328,10 @@
 - 适用范围。The result concerns anonymous nonadaptive order-oblivious static pricing and social-welfare benchmark under known independent priors; price calibration does not itself make arbitrary allocation models order-independent.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The current M0067 gate retains only the balanced Bernoulli-capacity calibration with its atom/tie treatment, fixed delta equal to the balanced optimum, and its separate fixed-delta subproblem. It does not transfer the static price to another allocation model.。版本 Archived arXiv:2007.07990v4, 20 Jun 2023. Published as Chawla, Devanur, Lykouris, Operations Research 72(4), 1388-1399, 2024, DOI 10.1287/opre.2023.0031.。页码或卷页 20。 [主来源](https://doi.org/10.1287/opre.2023.0031)
+
 ## Exact Asymptotics of the Stationary Tail Probabilities in an Arbitrary Direction in a Two-Dimensional Discrete-Time QBD Process
 
 - 原件 53b8218ba42f238e7665293567bb16355dd98a80abb6747d8a162aff27e3883b。source PDF labelled 2023; no arXiv, DOI, or journal-version marker on inspected pp. 1–2。物理页 1, 2, 5, 6。
@@ -3247,6 +3371,10 @@
 - 已有技能。The stated result preserves the oriented wired uniform spanning-forest law after an escaping rotor walk on a transient graph, assuming each wired-forest tree has one end almost surely.。
 - 适用范围。This is deterministic rotor dynamics with OWUSF initialization and the one-endedness condition; it does not establish stationarity for arbitrary tree walks, arbitrary rotor orders, or multi-ended forests.。
 - 相关技能。[probability-random-spatial-tree-geometry](../../../../probability-random-spatial-tree-geometry/SKILL.md)。
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-random-spatial-tree-geometry@6e501dfba1832ba42b17ce02039ff3408046796afa10651207e1443e4e25d876。
+- 处置依据。The archived preprint was reread. Theorem 1.2 preserves the OWUSF law after the escaping rotor walk on a locally finite transient graph when every wired-forest tree is one-ended almost surely. This stays separate from arbitrary tree-walk stationarity.。版本 Archived arXiv:1909.13195v2, 14 pages, revised 5 January 2021.。页码或卷页 1–14. Theorem 1.2 and assumptions on pp. 1–2.。 [主来源](https://arxiv.org/abs/1909.13195v2)
 
 ## Large Time Asymptotic of Heavy Tailed Renewal Processes
 

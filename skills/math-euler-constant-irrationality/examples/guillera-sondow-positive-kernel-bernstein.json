@@ -1,0 +1,5 @@
+{
+  "basis": "bernstein",
+  "coefficients": [0, 3, 1],
+  "hasse_terms": 10
+}

@@ -101,6 +101,10 @@
 - 其余依赖。For infinite-dimensional use, retain the source topology, disintegrations and cost hypotheses.
 - [主来源 1](https://arxiv.org/abs/2311.05672) · [主来源 2](https://doi.org/10.1137/23M1618922)
 
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The source's conditional transport setup fixes the conditioning coordinate and uses a constrained Kantorovich relaxation. D01's finite-information checker uses only the finite equal-conditioning-mass expansion with rational primal and LP-dual checks. It leaves the paper's separable-Hilbert, regular conditional law, finite-moment, and Monge-uniqueness hypotheses outside the certificate.。版本 Archived arXiv:2311.05672v3, dated 6 February 2024. Published as SIAM/ASA Journal on Uncertainty Quantification 13(1) (2025), 304--338, DOI 10.1137/23M1618922. The archived preprint supplies the reviewed conditional-coordinate construction.。页码或卷页 33。 [主来源](https://arxiv.org/abs/2311.05672v3)
+
 ## Converging Outer Approximations to Global Attractors Using Semidefinite Programming
 
 - 原件 6b26fbd168b3aff091ff344da20a7881f3c036333e11c43d4cd57ffbd05d78a0。arXiv:2005.03346v3 (4 October 2023), local 22-page PDF。物理页 8, 9, 15, 16。
@@ -216,6 +220,10 @@
 - 其余依赖。Implement only after specifying computable certificates for F and condition (B), and separately verify that the user QCQP has the paper's homogeneous conic reformulation and finite optimal value。
 - 已采用构件。对给定的有限约束、秩一可行点和有理非负乘子，认证 QCQP 与 Shor 松弛同值。原文半无限 ROG 条件另核。[使用说明](../../../../math-c01-semidefinite-lifting/references/arima-kim-kojima-finite-qcqp-certificate.md)
 - [主来源 1](https://arxiv.org/abs/2409.07213) · [主来源 2](https://doi.org/10.1137/24M1692745)
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the archived v3 PDF and reread pp. 1–6 and 14. It supplies the finite and semi-infinite QCQP exactness conditions. The installed C01 finite certificate deliberately uses a stronger directly checkable rank-one witness and nonnegative multiplier identity, retaining the source’s ROG, facial, condition (B), and infinite-family gates outside its interface.。版本 Archived arXiv:2409.07213v3, dated 10 June 2026, matches the cited SIAM Journal on Optimization 36(4) (2026), 1973–1996, DOI 10.1137/24M1692745.。页码或卷页 28。 [主来源](https://doi.org/10.1137/24M1692745)
 
 ## Examples of inconsistency in optimization by expected improvement
 
@@ -410,6 +418,10 @@
 - 已采用构件。限定接口已写入 [math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/references/finite-constrained-transport.md)。
 - 其余依赖。Before integration, implement and test the finite LP primal/dual certificate; for the Polish extension independently verify the CL(mu) closure/minimax hypotheses and the exact restriction condition on W in Theorem 3.6.
 - [主来源 1](https://arxiv.org/abs/1404.4962)
+
+- 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Theorem 2.1 on physical pp. 5--7 gives duality for Polish marginals, c in CL(mu), and a constraint subspace W in CL(mu). D01's finite constrained-transport checker independently implements the finite LP analogue, retaining free signed equality multipliers in every cell inequality and refusing to infer the infinite-space theorem.。版本 Archived arXiv:1404.4962v1, 19 April 2014. Published as Mathematical Notes 98(5) (2015), 725--741. The local v1 is the proof dependency used for the finite interface.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1404.4962v1)
 
 ## Outer Approximations of Core Points for Integer Programming
 

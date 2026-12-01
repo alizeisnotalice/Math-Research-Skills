@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter, defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime
 import hashlib
 import json
@@ -316,7 +316,26 @@ def section_occurrences(path: Path, lines: list[str], collection: str, identity_
 def source_occurrences(selected: list[str]):
     for collection in selected:
         pattern, prefix = COLLECTIONS[collection]
-        for path in sorted(SKILLS.glob(pattern)):
+        paths = sorted(SKILLS.glob(pattern))
+        if collection == "openai":
+            table_evidence = defaultdict(list)
+            review_path = None
+            for path in paths:
+                if path.name == "review-dispositions.md":
+                    review_path = path
+                    continue
+                lines = path.read_text(encoding="utf-8").splitlines()
+                for item in table_occurrences(path, lines, collection):
+                    table_evidence[item.sha256, item.classification].append(item.evidence)
+                    yield item
+            if review_path is not None:
+                lines = review_path.read_text(encoding="utf-8").splitlines()
+                for item in section_occurrences(review_path, lines, collection, "- 原件"):
+                    current_table = table_evidence.get((item.sha256, item.classification))
+                    if item.review_disposition and current_table:
+                        yield replace(item, evidence="\n".join([item.evidence, *current_table]))
+            continue
+        for path in paths:
             lines = path.read_text(encoding="utf-8").splitlines()
             if prefix is None:
                 yield from table_occurrences(path, lines, collection)

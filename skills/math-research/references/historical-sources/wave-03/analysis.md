@@ -1738,6 +1738,10 @@
 - 适用范围。The conditional hypothesis and the distinct correlation object prevent reuse as an oscillation certificate.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T09:34:22+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:34:22+08:00。adjacent-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。Under RH this study treats pair correlation of sums of zeta-zero ordinates by an extension of Montgomery's method. Its conditional correlation statement has no N03 oscillatory-integral or geometric-remainder interface.。版本 Archived 16-page PDF matches arXiv:2502.20569v2.。页码或卷页 1–2。 [主来源](https://arxiv.org/abs/2502.20569)
+
 ## Summability in a Monomial for Some Classes of Singularly Perturbed Partial Differential Equations
 
 - 原件 db3bd0295324a16f8a31d59fe5c8d0aa4d07a6f8ed95f6b41cbddbd937e98da4。arXiv:1803.06719v2 (24 Jun 2019)。物理页 1, 2。

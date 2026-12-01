@@ -1,0 +1,9 @@
+{
+  "axial_dimension": 0,
+  "transverse_dimension": 1,
+  "query_axial": [],
+  "query_transverse_radius": "1",
+  "ball_squared_radius": "3",
+  "atoms": [{"axial": [], "transverse_radius": "1", "mass": "1"}],
+  "claimed_mass_lower": "1/2"
+}

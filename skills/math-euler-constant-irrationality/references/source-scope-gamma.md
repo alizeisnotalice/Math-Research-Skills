@@ -392,6 +392,10 @@
 - 本轮构件复核。Local hash, header and introduction were rechecked. The source works in the finite-multiple-zeta setting with the Kaneko-Zagier correspondence conjecture, Fermat quotients, finite logarithms, Gregory coefficients and finite zeta(1) regularization. It explicitly studies finite analogues rather than real gamma, so no transferable real-gamma tool is adopted.。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/source-scope-gamma.md)
 - 采用范围。arXiv:2401.09935v2, 2025-01-23; IMRN 2025(2), rnae281。物理页 14; local pp. 1-2。 [主来源](https://doi.org/10.1093/imrn/rnae281)
 
+- 复核记录。2026-12-01T09:34:22+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:34:22+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b7bbf7febb378391b54684331dc0881a9e726d26c7bf633302062e10c3a6cc7。
+- 处置依据。The article explicitly studies finite analogues of Euler's constant in the finite-multiple-zeta setting and says real gamma irrationality remains unknown. Its finite logarithms, Fermat quotients and correspondence conjecture do not yield a real-gamma route.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025), published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281. Both archived copies identify the same 14-page preprint.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。

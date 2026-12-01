@@ -26,6 +26,8 @@ OpenAI Math 采用现行、未撤回原稿的陈述和显式假设作为默认�
 
 在仓库根目录用 `python3 scripts/build_literature_review_queue.py . OUTPUT --inventory INVENTORY` 生成本机队列。清单和输出留在本机，生成的已复核角色仍保留在来源查找结果中。可执行构件的采用状态独立登记。
 
+OpenAI 的生成表记录归档分类与版本。[逐篇复核记录](../skills/math-research/references/openai-sources/review-dispositions.md)补充实际用途。来源查找只把与当前表格分类一致的记录作为现行复核。路由哈希覆盖可调用资源。复核记录所在的欧拉常数来源台账和 OpenAI 逐篇台账不进入该哈希，避免登记结果使其自身失效。
+
 ## 安装与恢复
 
 `python3 scripts/install_skills.py` 只预览。加 `--apply` 后更新清单内文件，相同字节不重写；未在清单中的本地全文、证据和其他文件保留。部分安装也包含总入口和工具引导的依赖及兼容入口对应的主技能。根目录中已有的 CODEX_HOME 符号链接按真实位置解析；技能内部被替换路径出现符号链接时拒绝写入，避免误改其他目录。
