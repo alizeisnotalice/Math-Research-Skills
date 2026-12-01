@@ -15,3 +15,5 @@
 [早期数学项目版本复核](older-project-versions-wave40.md)收录 58 份已核对来源。
 
 [早期项目的第 41 批来源](older-project-versions-wave41.md)补充五个原件的身份、引用或有限工具用途。
+
+[早期概率项目的补充来源](probability-local-downloads-2026-12-01.md)按原件区分论文、版本与附材，共 100 个 SHA-256 身份。

@@ -22419,8 +22419,8 @@
     },
     {
       "path": "skills/math-research/references/source-review.md",
-      "sha256": "4c7881e175e231586efc7313fbb4fe606c4a56c2c6d074c58aaa1edf78a85193",
-      "bytes": 10030,
+      "sha256": "e1949c0d6887a5f73c89cf3ec6f8d7d44eed6a89a6298a0178ef56508dcdc3d9",
+      "bytes": 10245,
       "mode": 420
     },
     {
@@ -22437,8 +22437,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/README.md",
-      "sha256": "ba9b2acc0aed5b7c4f50365dc07497cd65475e9857003e1df471bb9735d570c3",
-      "bytes": 889,
+      "sha256": "00627f5d939f2d23d22dde7de7fae86b2be068234576c77eca0bf054feb635f3",
+      "bytes": 1040,
       "mode": 420
     },
     {
@@ -22461,8 +22461,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-08.md",
-      "sha256": "94a95f24bdb23e92986e451263b162254a6be358e11a4a5b1a2f3756f5b32600",
-      "bytes": 208184,
+      "sha256": "6c19fe6b3ff8d0328e6db1b3fb544b7deb23aa1a3087bccc1f74ee9941ec3dc8",
+      "bytes": 208570,
       "mode": 420
     },
     {
@@ -22481,6 +22481,12 @@
       "path": "skills/math-research/references/supplemental-sources/older-project-versions-wave41.md",
       "sha256": "ee1e5eb8352eacce37ba5a0de3ce22e18392e4e5a92f5e52113b53ef7eac81de",
       "bytes": 3608,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-research/references/supplemental-sources/probability-local-downloads-2026-12-01.md",
+      "sha256": "ca4314e8e06f7211847ff96170e415ac79aa7aeb24053b84f19ce5f3efae4c12",
+      "bytes": 121328,
       "mode": 420
     },
     {

@@ -49,3 +49,5 @@
 | 谱扰动证书 | [arXiv:1910.08460v1](https://arxiv.org/abs/1910.08460v1)、[arXiv:2607.04247v1](https://arxiv.org/abs/2607.04247v1)、[arXiv:1307.0313v2](https://arxiv.org/abs/1307.0313v2) | 分别限单特征投影尾界、有界盒 Schrödinger 下端点和至少一个谱点的区间结论。识别特征值编号须另证。 |
 | 随机几何局部化 | [arXiv:2405.16461v1](https://arxiv.org/abs/2405.16461v1)、[arXiv:2509.19278v2](https://arxiv.org/abs/2509.19278v2)、[arXiv:2605.23292v1](https://arxiv.org/abs/2605.23292v1) | 分别限局部最小值均值、图册与网覆盖引理、满足所列矩条件的特定联合正态路线。未核尾界与局部化转移保持待审。 |
 | 变分极限 | [Pennanen，*Mathematics of Operations Research* (2005)](https://doi.org/10.1287/moor.1040.0114) | 正式版题录。实际阅读的是 2004 作者稿，其固定环境情景树 epi 收敛范围保持不变。 |
+
+早期概率项目的本机下载与种子稿见[补充来源索引](supplemental-sources/probability-local-downloads-2026-12-01.md)。同一论文的扫描、作者稿、期刊稿和附件按原件身份查询。
