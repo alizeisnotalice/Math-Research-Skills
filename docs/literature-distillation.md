@@ -8,7 +8,8 @@
 - 早期概率项目的直接下载和种子目录新增 100 个此前漏列的身份。逐份分类后，主库、早期 64 项原始项目和概率补充库的并集为 5,559 个身份，覆盖引用、版本、相邻来源和追溯记录。 [逐份核对](probability-local-downloads-review-2026-12-01.md)
 - 扩查中心立方体及早期项目资料目录，从 208 个新增记录路径识别出 75 个未登记的 SHA-256 身份。已扫描范围的并集达到 5,634 个身份。 [来源登记与证书版本](project-literature-recovery-2026-12-01.md)
 - 两组研究目录的 57 个新路径去重得到 42 个新增身份。该次合并范围为 5,676 个身份。 [研究稿和版本追溯](local-project-versions-2026-12-01.md)
-- 另纳入两组桌面量子检索资料，35 个原件路径去重新增 34 个身份。本机合并队列现有 5,710 个身份。22 个中文译本保留对应关系。 [量子检索原件复核](../skills/math-research/references/supplemental-sources/quantum-amplitude-search-2026-12-01.md)
+- 另纳入两组桌面量子检索资料，35 个原件路径去重新增 34 个身份。该次合并队列涵盖 5,710 个身份。22 个中文译本保留对应关系。 [量子检索原件复核](../skills/math-research/references/supplemental-sources/quantum-amplitude-search-2026-12-01.md)
+- 再登记 10 份摆动力学资料和 4 份分析 PDF，合并队列涵盖 5,724 个身份。摆文献包含译本与背景书，源记录保留各自的版本关系。 [摆动力学来源](../skills/math-research/references/supplemental-sources/pendulum-desktop-2026-12-01.md) · [分析来源](../skills/math-research/references/supplemental-sources/project-analysis-2026-12-01.md)
 - 初始盘点得到 5,324 个 PDF 文件，按文件 SHA-256 去重为 5,319 个不同文件。不同版本保留独立身份，同一作品的版本关系另行确认。
 - OpenAI 本机归档共 763 份 PDF，729 份当前目录手稿分属 375 个结果族，另有 2 份官网单独发布文件及 32 份历史或待核版本。729 份对应官方目录中的 729 个实际 PDF 链接。
 - 763 份全部通过本机清单的字节与 SHA-256 校验。逐页文本提取共 37,579 页。遇到公式、图形或排版歧义时核对 PDF 页面。全文目录、逐页文本和逐篇审计材料保存在本地。
@@ -106,6 +107,8 @@
 - 379 五篇共用 L06 的 state-sum 扁平化、谱价格运输、共享标签和次数投影。分别保留秩、边界复杂度、底域和正规点。
 
 ## 近期复核
+
+[Gregory 公分母、加权格点与补取文献](project-priority-todd-and-weighted-lattice-2026-12-01.md)记录本轮工具及更正。
 
 [欧拉常数中点与平移网格、欧式球临界格点与量子检索](project-priority-centered-gamma-and-critical-lattice-2026-12-01.md)记录本轮工具与回放。
 

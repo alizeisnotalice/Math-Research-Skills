@@ -4372,6 +4372,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。G26.04 conditional positive-multiplier/root-angle method: Corollary 2.7 requires a real univariate Q with no nonnegative real zero. it is not a factor-classification result.。版本 Pacific Journal of Mathematics 29(3) (1969), 641–652. complete 15-page official issue extract. DOI 10.2140/pjm.1969.29.641.。页码或卷页 15。 [主来源](https://doi.org/10.2140/pjm.1969.29.641)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Factorizations of polynomials with integral non-negative coefficients
 
 - 原件 84e92c6bcc558c9b0fa4a2e2de704cd2e8642a4965f27c0aef78414bf551f128。arXiv:2504.12145v1 local manuscript, 15 physical pages, dated 2025-04-16; published Semigroup Forum 99(2) (2018)。物理页 1, 2。
@@ -4383,6 +4387,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The nonnegative-integer polynomial monoid setting was checked in the local manuscript and against the formal citation. It remains context because its integral-coefficient factorization theory cannot supply integrality for the active nonnegative-real PGF factors.。版本 arXiv:2504.12145v1, 16 Apr 2025, 15-page manuscript. Published Semigroup Forum 99(2) (2018), 317-332, DOI 10.1007/s00233-018-9979-5。页码或卷页 15。 [主来源](https://doi.org/10.1007/s00233-018-9979-5)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Functional Tilings and the Coven-Meyerowitz Tiling Conditions
 
@@ -4396,6 +4404,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The published functional-tiling statement was checked in the local journal PDF. Its cyclic convolution and weighted-function counterexamples remain context because their group law and wraparound do not supply an ordinary polynomial-factorization theorem.。版本 Discrete Analysis 2025:18, 20-page published article, DOI 10.19086/da.144131。页码或卷页 20。 [主来源](https://doi.org/10.19086/da.144131)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Mahler's Measure of a Polynomial in Function of the Number of its Coefficients
 
 - 原件 21be03feb062f1d0edaa57c3e2762359f981578841789c47dddb921f48749c78。Canadian Mathematical Bulletin 34(2) (1991), pp. 186–195, local 10-page extract。物理页 1, 2。
@@ -4406,6 +4418,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Adjacent Mahler-measure context only: its theorem assumes monic Z[z], nonzero constant term, and non-cyclotomicity. no transfer to arbitrary nonnegative-real A175 factors is used.。版本 Canadian Mathematical Bulletin 34(2) (1991), 186–195. complete 10-page publisher PDF. DOI 10.4153/CMB-1991-030-5.。页码或卷页 10。 [主来源](https://doi.org/10.4153/CMB-1991-030-5)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Monic polynomials in Z[x] with roots in the unit disc
 
@@ -4419,6 +4435,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Actual preprint dependency rechecked: Kronecker's cyclotomic classification applies only after a factor is proved monic integral with all roots in the closed unit disc.。版本 arXiv:1507.02419v1, submitted 2015-07-09. 5-page preprint. journal reference American Mathematical Monthly 108 (2001), 253–257。页码或卷页 5。 [主来源](https://arxiv.org/abs/1507.02419v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Nonnegative polynomials and sums of squares
 
 - 原件 31a85b66ddebd0e3609156fc7f5de9deb4b21416b118aed5c6f94bda1517406b。arXiv:1010.3465v2, 17-page author manuscript, revised 2012-02-08; JAMS 25(3) (2012)。物理页 1, 2。
@@ -4430,6 +4450,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Cautionary real-algebraic context only: global pointwise PSD/SOS cone statements, including the printed Theorem 7.1 discrepancy, do not assert coefficientwise nonnegativity or A175 convolution factorization.。版本 arXiv:1010.3465v2, revised 8 Feb 2012. 17-page author manuscript. published JAMS 25(3) (2012), 617–635, DOI 10.1090/S0894-0347-2012-00733-4.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1010.3465v2)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Nonnegative Weak Tilings and the Coven–Meyerowitz Condition (T2)
 
 - 原件 1f0b6fa03cda537e9d74839a497eb4032876e7cd0779facd1506be9f0fa274a5。arXiv:2611.13593v1, 26 physical pages, submitted 2026-11-10。物理页 1, 2。
@@ -4440,6 +4464,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。G26.06/G26.04 context only: finite-cyclic rational weak complements and T1/T2 failures. the actual construction is explicitly non-positive-definite and supplies no ordinary nonnegative-real PGF factor classification.。版本 arXiv:2611.13593v1, submitted 10 Nov 2026. 26-page preprint.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2611.13593v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## On a Property of Polynomials of Circle Division
 
@@ -4453,6 +4481,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Raikov's full prime geometric-sum irreducibility proof in the cone of nonnegative-real polynomials was reread from the scan. The active interval-target route uses only this prime-length exclusion, including its geometric-sum and two-positive-factor hypotheses.。版本 D. A. Raikov, Matematicheskii Sbornik 2(44):2 (1937), 379-382, complete 4-page scan。页码或卷页 4。 [主来源](https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=rus&paperid=5576&wshow=paper)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## On Factorizing Aggregate Counting Distributions into Independent Latent Processes
 
 - 原件 72d24009302eb6cf03669357caa6e5d493f96cb32615c13d8a0f1dd05808dbfa。Local 23-page manuscript, version identity not visible on inspected title pages。物理页 1, 2。
@@ -4465,6 +4497,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local preprint's normalized positive-factorization model, entropy identity, injective-addition equality case, support obstructions, and low-degree factorable-region scope were reread. The active G26.01-G26.02 use preserves finite support, nonnegative coefficients, explicit degree bounds, and exact algebraic constraints.。版本 arXiv:2607.14409v1, submitted 15 Jul 2026, 23-page preprint, current arXiv version checked。页码或卷页 23。 [主来源](https://arxiv.org/abs/2607.14409v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## On Testing the Divisibility of Lacunary Polynomials by Cyclotomic Polynomials
 
 - 原件 56e0a28344b2fcede1ccf8df7cfd0caa45fe936a15dbea3f68375065df1e4589。Author manuscript dated 2002-08-30, 11 physical pages; published Mathematics of Computation 73 (2004)。物理页 1, 2。
@@ -4475,6 +4511,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。G26.04 screening method: sparse Z[x] coefficient–exponent input, with fixed term count, for detecting cyclotomic divisors of the target mask only. it does not apply to arbitrary real factors.。版本 Author manuscript dated 30 Aug 2002, 11 pages. published Mathematics of Computation 73(246) (2004), 957–965, DOI 10.1090/S0025-5718-03-01589-8.。页码或卷页 11。 [主来源](https://doi.org/10.1090/S0025-5718-03-01589-8)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## On the factorization of certain probability distributions
 
@@ -4488,6 +4528,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Context only: distinguishes real-line infinite divisibility from finite-support integer convolution. it supplies no routed finite-PGF factor theorem.。版本 Arkiv för Matematik 1(1) (1949), 61–65. complete five-page institutional-archive scan。页码或卷页 5。 [主来源](https://doi.org/10.1007/BF02590468)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## On the relations between the zeros of a polynomial and its Mahler measure
 
 - 原件 8b7ca56869cb4378beca7db3cacd9d8ca0a628f737f07c37787b81f46de350ec。arXiv:2103.07126v1 local preprint, 23 physical pages, dated 2021-03-15。物理页 1, 2。
@@ -4499,6 +4543,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local source's Mahler-measure, real-root-count, and unit-circle separation scopes were checked together with the publication citation. The active G26.04-G26.07 route invokes these only after proving each integer, monic, irreducibility, height, endpoint, and root hypothesis for the target polynomial.。版本 arXiv:2103.07126v1, 23-page preprint. Published Journal of Number Theory 224 (2021), 165-190, DOI 10.1016/j.jnt.2021.01.016。页码或卷页 23。 [主来源](https://doi.org/10.1016/j.jnt.2021.01.016)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## On three questions concerning 0,1-polynomials
 
@@ -4512,6 +4560,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Retained structured 0–1-mask component: Theorem 4.1 and Lemma 4.6 apply only to their nested-power integer exponent families, not arbitrary nonnegative-real PGF factors.。版本 Journal de Théorie des Nombres de Bordeaux 18(2) (2006), 357–370. complete 15-page archive PDF。页码或卷页 15。 [主来源](https://doi.org/10.5802/jtnb.549)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## On vanishing sums of roots of unity
 
 - 原件 b010546db8230a39741997807a1110402c4f24fb7e897441e66fc355284ce1ab。arXiv:math/9511209v1 author preprint dated 1995-11-13, 18 pages; published Journal of Algebra 224 (2000)。物理页 1, 2。
@@ -4524,6 +4576,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local preprint's integer group-ring kernel, squarefree reduction, and nonnegative vanishing-sum statements were checked with the published citation. The active G26.04 use is confined to integer multiplicity root-of-unity relations after their cyclic group and coefficient assumptions have been proved.。版本 arXiv:math/9511209v1, 13 Nov 1995, 18-page author preprint. Published Journal of Algebra 224(1) (2000), 91-109, DOI 10.1006/jabr.1999.8089。页码或卷页 18。 [主来源](https://doi.org/10.1006/jabr.1999.8089)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Progress on the unfair 0-1-polynomials conjecture using linear recurrences and numerical analysis
 
 - 原件 0240cf09cb3556f70463022a903886ff5854530d4ea87c99c06c2fb5dcb7c3b9。arXiv:2209.09843v1 local 46-page preprint。物理页 1, 2。
@@ -4534,6 +4590,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。G26.05: the restricted factor P=x^5+a x^2+1, 0<a<1. confirms only this family and retains its recurrence/resultant/numerical proof scope.。版本 arXiv:2209.09843v1, 20 Sep 2022. 46-page preprint (also Research Square DOI 10.21203/rs.3.rs-2112506/v1).。页码或卷页 46。 [主来源](https://arxiv.org/abs/2209.09843v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sharp Diameter Bounds for Nonnegative Cyclotomic Multiples
 
@@ -4547,6 +4607,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local preprint's nonnegative-coefficient cyclotomic-diameter theorem, equality form, and Fourier-moment proof route were reread. The active G26.04 screen uses the bound only after a specified cyclotomic divisor of the tested factor has independently been established.。版本 arXiv:2609.07646v1, submitted 7 Sep 2026, 9-page preprint, current arXiv version checked。页码或卷页 9。 [主来源](https://arxiv.org/abs/2609.07646v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Spectra of certain types of polynomials and tiling of integers with translates of finite sets
 
 - 原件 c3f634a823c249366883ae8050736a1d56af5620acf1c541572d9001632fc192。arXiv:math/0209204v1-marked local author manuscript, 14 pages; related JNT 103(2) (2003)。物理页 1, 2。
@@ -4558,6 +4622,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Actual preprint dependency rechecked: conditional cyclotomic divisibility and finite set-tiling criteria for irreducible integer masks or specified arithmetic-progression products, with no bridge to arbitrary real PGF factors.。版本 Local 14-page author manuscript stamped arXiv:math/0209204v1 (2002-09-16). DOI-linked Journal of Number Theory 103(2) (2003), 267–280. exact byte-equivalence unresolved。页码或卷页 14。 [主来源](https://arxiv.org/abs/math/0209204)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Spectral Sets and Factorizations of Finite Abelian Groups
 
@@ -4571,6 +4639,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The finite-abelian-group factorization and Fourier framework was checked against the local author manuscript and the published citation. It uses set masks modulo group relations, so the active ordinary-PGF factorization route retains it only after a separately proved no-wrap finite-cyclic bridge.。版本 27-page author manuscript revised 20 Mar 1996. Published Journal of Functional Analysis 145(1) (1997), 73-98, DOI 10.1006/jfan.1996.3008。页码或卷页 27。 [主来源](https://doi.org/10.1006/jfan.1996.3008)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Structural Results on the Unfair 0-1 Polynomial Conjecture
 
 - 原件 bd3e6099ae189d72c79be93918944345d68e250a8ed07d55ab7e8f7177533363。local author manuscript dated 2026-11-13, 9 physical pages。物理页 1, 3, 4, 5, 6, 7, 8。
@@ -4582,6 +4654,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Actual preprint dependency: Theorem 4 gives the conditional separated two-block fairness construction only after monic reciprocal normalization and explicit verification that the two supports do not overlap.。版本 arXiv:2611.14596v1, submitted 2026-11-10. local manuscript dated 2026-11-13。页码或卷页 9。 [主来源](https://arxiv.org/abs/2611.14596)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## The Coven--Meyerowitz Tiling Conditions for 3 Odd Prime Factors
 
@@ -4595,6 +4671,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local v1 theorem statement and finite-cyclic tiling setting were checked, together with the published version citation. The active route keeps the three-odd-prime T2 result as context because it assumes a cyclic unique tiling with 0-1 masks and does not establish those premises for arbitrary nonnegative-real PGF factors.。版本 arXiv:2106.14044v1 local 71-page preprint. Published Inventiones mathematicae 232 (2023), 365-470, DOI 10.1007/s00222-022-01169-y。页码或卷页 71。 [主来源](https://doi.org/10.1007/s00222-022-01169-y)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## The lowest degree 0,1-polynomial divisible by cyclotomic polynomial
 
 - 原件 65d8b28e479dc8a6dc93e794ededaeffa5229e714924001aa862d4eeae86d7e1。arXiv:1106.1271v2, 2011-11-15。物理页 1, 2。
@@ -4607,6 +4687,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local v2 proof of the flat and 2pq cyclotomic 0-1-multiple constructions and its degree comparison was reread. The active G26.04 screen uses it only after the target is an integer 0-1 mask with a specified cyclotomic divisor and the paper's even-prime-factor restrictions.。版本 arXiv:1106.1271v2, 15 Nov 2011, 7-page preprint, current arXiv version checked。页码或卷页 7。 [主来源](https://arxiv.org/abs/1106.1271v2)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## The Lowest-Degree Polynomial with Nonnegative Coefficients Divisible by the n-th Cyclotomic Polynomial
 
 - 原件 fbc3f132c3ed3cbc687d7f30bd7e6dcdd89fdab6e617ce138547634e12d31b34。Electronic Journal of Combinatorics 19 (2012), published version。物理页 1, 2。
@@ -4618,6 +4702,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Retained conditional minimal-degree nonnegative cyclotomic-multiple certificate under Theorem 1's exact even/prime-power/strict-prime-sum hypotheses. it does not prove a general factor theorem.。版本 Electronic Journal of Combinatorics 19(4) (2012), P1. published 2012-10-18. complete 18-page official PDF。页码或卷页 18。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v19i4p1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## The Unfair 0-1 Polynomial Problem and High-Degree Trinomials
 
@@ -4639,6 +4727,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local preprint's T1 and T2 theorem statements were checked with the published citation. The finite-set translational-tiling conditions remain context because the active problem does not supply an integer tile or a cyclic unique-sum complement.。版本 arXiv:math/9802122v1, 27 Feb 1998, 12-page preprint. Published Journal of Algebra 212 (1999), DOI 10.1006/jabr.1998.7628。页码或卷页 12。 [主来源](https://doi.org/10.1006/jabr.1998.7628)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Translational Tilings of the Integers with Long Periods
 
 - 原件 e4a3b2c7d3a8efef7dc6e6e694f437a43c4530fe7b7609b4babc1140717363d0。Electronic Journal of Combinatorics 10 (2003), published version。物理页 1, 2。
@@ -4650,6 +4742,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Retained auxiliary long-period bounds for translational tilings of integer and cyclic masks. it is not a general probability-polynomial factor theorem.。版本 Electronic Journal of Combinatorics 10 (2003), R22. complete 9-page published PDF。页码或卷页 9。 [主来源](https://doi.org/10.37236/1715)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Unsupported Cyclotomic Divisors in Three-Prime Integer Tilings
 
@@ -4663,6 +4759,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The preprint's square-period three-prime cyclic tiling construction and unsupported mixed cyclotomic divisor classification were reread at its statement and normal-form pages. The quotient-ring identity can wrap, so the active ordinary-PGF route retains it only as cyclic-tiling context pending a no-wrap bridge.。版本 arXiv:2609.06677v1, submitted 6 Sep 2026, 19-page preprint, current arXiv version checked。页码或卷页 19。 [主来源](https://arxiv.org/abs/2609.06677)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Über das Fälschen von Würfeln
 
 - 原件 b3a44cf282c139d9c2399c031b9c138408ba70a760a5515bd8e61f71e08e786e。Elemente der Mathematik 54 (1999), published version。物理页 1, 3, 4。
@@ -4674,6 +4774,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The published dice-polynomial translation, nonnegative-factor binary-coefficient lemma for an interval target, and mixed-radix classification were reread. The active route uses this only for the stated full-interval target and prescribed endpoint-degree setting, retaining the gap and unequal-degree limits.。版本 Elemente der Mathematik 54(1) (1999), 15-29, 15-page published article, DOI 10.1007/S000170050051。页码或卷页 15。 [主来源](https://doi.org/10.1007/S000170050051)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Entropy Jumps for Isotropic Log-Concave Random Vectors and Spectral Gap
 

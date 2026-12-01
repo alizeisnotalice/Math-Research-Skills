@@ -1,0 +1,14 @@
+{
+  "polynomial_coefficients_descending": ["1/2", -6, "45/2", -26],
+  "degree_bound": 3,
+  "derivative_order": 1,
+  "interval": [2, 6],
+  "uniform_norm_bound": 1,
+  "uniform_norm_certificate": {
+    "kind": "external",
+    "assertion": "p(x)=T_3((x-4)/2), so sup_{x in [2,6]} |p(x)| = 1.",
+    "reference": "Affine Chebyshev identity; equality fixture."
+  },
+  "evaluation_point": 6,
+  "expected_derivative_upper_bound": "9/2"
+}

@@ -1577,17 +1577,20 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。citation-only: epsilon-unfair conjecture manuscript identity and stated restricted result only. no factorization algorithm interface adopted。版本 arXiv:2609.09215v1 (2026-09-06)。页码或卷页 9。 [主来源](https://arxiv.org/abs/2609.09215)
 
+- 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
+- 复核处置。2026-12-01T16:47:48+08:00。citation-only。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sur une propriété des polynômes de la division du cercle
 
-- 原件 84048b8e5dd145db985dfe0ae3d8819724eaa0daaefa2159ee981c90d1c3ec3d。Marc Krasner and Britt Ranulac, Comptes rendus de l’Académie des sciences 204, 1937, pp. 397–399; local scan。物理页 1, 2。
-- cyclotomic polynomial factorization。Physical p. 1 gives the French note title and authors. Physical p. 2 starts its factorization argument.。
-- 邻近材料。The note studies factorization of a cyclotomic-division polynomial under nonnegative real coefficient restrictions.。
-- 适用范围。No finite-support integer-convolution factorization interface has been checked from the theorem. Keep as an adjacent algebraic source until its exact hypotheses and conclusion are mapped.。
+- 原件 84048b8e5dd145db985dfe0ae3d8819724eaa0daaefa2159ee981c90d1c3ec3d。Marc Krasner and Britt Ranulac, *Comptes rendus de l’Académie des sciences* 204 (1937), 397–399。三页从期刊卷扫描单独提取并逐页核对。 [法国国家图书馆期刊入口](https://gallica.bnf.fr/ark:/12148/cb343481087/date)
+- 已有技能。连续等差支持的几何多项式，且两因子为实非负系数、常数项均为 1。检查给定链及分组时用精确整数卷积。 [实际构件](../../../probability-integer-polynomial-factorization/references/krasner-ranulac-geometric-factorization.md)。
+- 适用范围。保留指定几何支持、次数及分组合同。Raikov 的俄文期刊短文是另一项来源。
 - 相关技能。[probability-integer-polynomial-factorization](../../../probability-integer-polynomial-factorization/SKILL.md)。
 
-- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
-- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
-- 处置依据。The checked historical circle-division-polynomial note is only adjacent number-theory context. it does not establish the routed integer-polynomial factorization method.。版本 D. Raikov, Rec. Math. [Mat. Sbornik] N.S. 2(44):2 (1937), 379--382.。页码或卷页 3。 [主来源](https://www.mathnet.ru/php/archive.phtml?jrnid=sm&option_lang=eng&paperid=5576&wshow=paper)
+- 复核记录。2026-12-01T16:46:15+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:46:15+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。刊本 pp.397–399 已定位并核对几何因子链的实际范围。已用有效链和两项拒绝输入核对构件。旧的 Raikov 题录移回其单独来源边界。
 
 ## A note on suprema of canonical processes based on random variables with regular moments
 

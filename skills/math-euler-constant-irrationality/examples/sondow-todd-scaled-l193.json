@@ -1,0 +1,13 @@
+{
+  "mode": "sondow_todd_scaled_interval",
+  "method": "r77_todd_scaled_gregory_v1",
+  "degree": 193,
+  "start": 5587,
+  "previous_degree": 192,
+  "expected": {
+    "scaled_error_log2_floors": [-58, -47],
+    "integer_count": 0,
+    "adjacent_multiplier": "2",
+    "adjacent_rounding_difference": "-1"
+  }
+}

@@ -942,6 +942,10 @@
 - 复核处置。2026-12-01T16:29:23+08:00。dependency-rechecked。math-euclidean-ball-maximal@e086b35c22ba48f482bde326f5c26f508e72c69ad3273203eb69bd06aad6bc72。
 - 处置依据。补入指数级热近峰充分条件和等权格点临界窗，保留既有几何假设。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。dependency-rechecked。math-euclidean-ball-maximal@41b583decd4745bd9d89f16a50471c4ac0f3b50298ace19bd3140e9cabccce57。
+- 处置依据。补入选定半径和加权格点的几何条件，保留全部既有定理的取值范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

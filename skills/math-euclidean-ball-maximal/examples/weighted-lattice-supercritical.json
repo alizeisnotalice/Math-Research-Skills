@@ -1,0 +1,9 @@
+{
+  "dimension": 64,
+  "spacing": "1",
+  "points": [
+    {"index": {}, "normalized_mass": "1"},
+    {"index": {"0": 1}, "normalized_mass": "1/4"},
+    {"index": {"1": -2}, "normalized_mass": "3/8"}
+  ]
+}

@@ -3557,6 +3557,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Retained conditional cyclotomic algorithmic interface for a finite-set translational-tiling instance. the source supplies no unrestricted factorization or fill-out-enumeration complexity guarantee.。版本 arXiv:0810.4338v1, header dated 2008-10-23. complete 13-page local manuscript。页码或卷页 13。 [主来源](https://arxiv.org/abs/0810.4338)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Combinatorial and harmonic-analytic methods for integer tilings
 
 - 原件 dfbc92b27747c10f63b731e0d46393e5d5fa6c58c9353aad347e8d2a3b59dbc5。Forum of Mathematics, Pi 10 (2022), e8。物理页 1, 2。
@@ -3569,6 +3573,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Retained conditional finite-cyclic integer-tiling methods: divisor exclusion, box/Fourier/cuboid tests, and slab/fiber reductions after their stated mask and period hypotheses are independently established.。版本 Forum of Mathematics, Pi 10:e8 (2022), 1–46. published version of record。页码或卷页 46。 [主来源](https://doi.org/10.1017/fmp.2022.3)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Computational Progress on the Unfair 0-1 Polynomial Conjecture
 
 - 原件 326e6982da29388c2d084ad2243b91a38623f8548859da4fe11ba3354145f13c。arXiv:2307.07363v1 (2023-07-14)。物理页 1, 2。
@@ -3579,6 +3587,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。G26.02/G26.03/G26.05: exact diagonal propagation, recursive branching and symbolic/QE feasibility for encoded finite cases. degree and runtime caps and the signed alpha-relaxation remain outside any unrestricted nonnegative conclusion.。版本 arXiv:2307.07363v1, 14 Jul 2023. 14-page preprint. later published in Experimental Mathematics (2025), DOI 10.1080/10586458.2025.2527786.。页码或卷页 14。 [主来源](https://arxiv.org/abs/2307.07363v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Cyclotomic Generating Functions
 
@@ -3592,6 +3604,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。Rehashed and reread the active characterization/asymptotic material on pp. 2–3, 7, 13 and 23. The CGF equivalences and normality criterion require nonnegative cyclotomic generating polynomials and their stated multiset hypotheses. they do not settle factorization for arbitrary 0–1 masks.。版本 Billey–Swanson, arXiv:2305.07620v3 (13 Sep. 2024), 44 physical pages.。页码或卷页 44。 [主来源](https://arxiv.org/abs/2305.07620v3)
 
+- 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。dependency-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Divisibility Criteria and Coefficient Formulas for Cyclotomic Polynomials
 
 - 原件 31b3a3e26a8c36487ee4dfd97484fcc14c2730cc465e6a7058a663e85853b050。Ramanujan Journal 70:44 (2026), DOI 10.1007/s11139-026-01421-6。物理页 1, 2。
@@ -3602,6 +3618,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。G26.04/G26.05: necessary-and-sufficient coefficient-sum test for a specified complex polynomial's divisibility by a specified cyclotomic polynomial. it neither finds nor forces unknown factors.。版本 Version of record: The Ramanujan Journal 70 (2026), Article 44, published 12 Jun 2026. 24-page OA PDF. DOI 10.1007/s11139-026-01421-6 (supersedes staged arXiv:2508.02722v1 for use).。页码或卷页 24。 [主来源](https://doi.org/10.1007/s11139-026-01421-6)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## Between Sobolev and Poincare
 

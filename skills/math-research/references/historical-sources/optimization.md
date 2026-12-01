@@ -1206,6 +1206,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Negative method gate: the paper's inclusion-function/reachability construction was reread, including its stated omission of floating-point error in npinterval. L03 therefore cannot use npinterval output as a rigorous outward-rounded certificate.。版本 arXiv:2306.15340v1. 2nd Workshop on Formal Verification of Machine Learning (2023)。页码或卷页 8。 [主来源](https://arxiv.org/abs/2306.15340v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Orthogonal polynomials in and on a quadratic surface of revolution
 
 - 原件 30107d99c691733a43e962fb826cedc54842c7fb8f3da2befff314710659febf。journal manuscript, 18 pp.; publication identity not established from local first pages。物理页 1, 2。
@@ -1218,6 +1222,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Published version and cited scope checked: quadratic-surface orthogonal polynomials give no rational/interval certificate method.。版本 Olver--Xu, Mathematics of Computation 89 (2020), 2847--2865, DOI 10.1090/mcom/3544. archived preprint arXiv:1906.12305.。页码或卷页 18。 [主来源](https://doi.org/10.1090/mcom/3544)
 
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## RobustArithmetic: Verified Interval Arithmetic with Correctly Rounded Kernels
 
 - 原件 5f1e990278b028504c8e381b5ca6e96eb831e848cfe9488388bd041738e6cc45。CRAN RobustArithmetic 0.2.0 reference manual, published 2026-09-16, 75 physical pages。物理页 1, 2, 38, 61, 70。
@@ -1229,6 +1237,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Direct documentation boundary: reread the manual's correctly-rounded/Rmpfr and Hansen--Sengupta routes and its distinction from fast widened kernels. L03 currently installs or runs none of them, so it records requirements rather than claiming a verified interval API.。版本 CRAN RobustArithmetic 0.2.0 reference manual, published 2026-09-16。页码或卷页 75。 [主来源](https://cran.r-project.org/package=RobustArithmetic)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Augmentation Approaches for Mixed Integer Programming
 

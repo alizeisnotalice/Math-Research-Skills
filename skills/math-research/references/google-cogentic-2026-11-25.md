@@ -167,6 +167,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Reread Lemma 6.3(2) on physical pp. 30--31. The installed finite component is limited to determinant-one row operations modulo M, rejection of a nonunit pivot, and the stated span certificate before exponent recovery. It does not certify the complete discrete-logarithm algorithm or its asymptotic analysis.。版本 Google Research, Discrete Logarithms in Finite Fields of Fixed Characteristic, fixed source commit 4a7bc8ab0bc7. archived PDF is 36 physical pages.。页码或卷页 36。 [主来源](https://github.com/google-research/google-research/blob/4a7bc8ab0bc7/cogentic_research_papers/discrete_logarithm/paper.pdf)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction
 
 - 原件。SHA-256 0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993。

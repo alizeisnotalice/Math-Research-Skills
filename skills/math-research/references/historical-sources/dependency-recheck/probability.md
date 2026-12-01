@@ -1172,6 +1172,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 - 处置依据。The local v2 even-exponent recurrence proof was reread. The active route adopts only the exact k even, k at least 4, 0<a<1 obstruction for a nonzero nonnegative cofactor producing a Boolean product. The odd high-degree theorem continues to require its stated analytic, interval, and companion-manuscript dependencies.。版本 arXiv:2608.19173v2, revised 1 Sep 2026, 53-page preprint, current arXiv version checked。页码或卷页 53。 [主来源](https://arxiv.org/abs/2608.19173v2)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Tight Asymptotic of Probability of Singularity of n x n Random Matrix with Uniform Distributed ±1 Entries
 
 - 原件 71ea8a10c878f0f571a2bcdb35e7946b19a48b4e232cbfcb96436b11d37f8f9a。Earlier card recorded arXiv:1511.05283v7 (26 Oct 2025); the 9-page local PDF identifies the same version on p. 1。物理页 1, 2, 3, 4。

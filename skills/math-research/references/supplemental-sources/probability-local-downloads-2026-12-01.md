@@ -35,6 +35,10 @@
 - 复核记录。2026-12-01T14:37:38+08:00。adjacent。context。
 - 复核处置。2026-12-01T14:37:38+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## probability-analytic-endpoint-methods
 
 ### On the Range Space of Yano’s Extrapolation Theorem and New Extrapolation Estimates at Infinity
@@ -254,6 +258,10 @@
 - 复核记录。2026-12-01T14:37:38+08:00。citation。citation。
 - 复核处置。2026-12-01T14:37:38+08:00。citation-only。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
 
+- 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
+- 复核处置。2026-12-01T16:47:48+08:00。citation-only。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
+
 ### Structure of Tilings of the Line by a Function
 
 - 原件。Mihail N. Kolountzakis, Jeffrey C. Lagarias。Published Duke Mathematical Journal 82(3) (1996), 653–678, DOI 10.1215/S0012-7094-96-08227-7. local 30-page journal PDF.。published_article。SHA-256 d198ff7c7512b5bdc1e71b138af2c2c4a1d91ec791b3ae0f840ceb3a8d91018e。
@@ -262,6 +270,10 @@
 - 当前用途。new adjacent source for the skill’s guarded use of tiling results. not a direct factorization theorem. Real-line function tilings with the compact-support/bounded-density hypotheses. does not establish finite cyclic factorization, coefficient integrality, or a Fuglede claim. [文献版本](https://doi.org/10.1215/S0012-7094-96-08227-7) [probability-integer-polynomial-factorization](../../../probability-integer-polynomial-factorization/SKILL.md)
 - 复核记录。2026-12-01T14:37:38+08:00。citation。citation。
 - 复核处置。2026-12-01T14:37:38+08:00。citation-only。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+
+- 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
+- 复核处置。2026-12-01T16:47:48+08:00。citation-only。probability-integer-polynomial-factorization@ab439a1e0bde03081364b5cd611fcb425300a3f6c411ca3fc79cf957d4aa506c。
+- 处置依据。补入几何等差多项式的原始因子链分类，通用分解仍按原入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## probability-logconcave-moment-geometry
 

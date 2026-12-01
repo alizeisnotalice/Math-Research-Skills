@@ -2,6 +2,10 @@
 
 33 distinct papers/monographs; all current rows have complete-reading evidence and independently accepted conditional uses. Shared historical readings add zero new global reads. The final package reviews record the approval of this exact source scope.
 
+## Separately audited historical source
+
+Krasner and Ranulac's three-page 1937 note is recorded separately from the frozen 33-work W18 count. The complete article extract, its source container, the exact coefficient SHA-256 values, and its narrow divisor-chain use are in the [geometric-progression source card](krasner-ranulac-geometric-factorization.md). Its classification applies only after the target and coefficient hypotheses in that card have been checked.
+
 | Work | Current method IDs | Evidence |
 |---|---|---|
 | The Complexity of Divisibility (`PR-05594f6f147e`) | G26.01 | Use and conditions（本机附件：`references/cards/PR-05594f6f147e.md`） · PDF（本机附件：`evidence/fulltexts/40ba42a4c86e3385.pdf`） |

@@ -930,6 +930,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Its residual-repair formula duplicates the separately selected coefficient-correction interface, while the corrugation/persistence chain has no additional general certificate contract.。版本 OpenAI manuscript, 2026-09-23. current unwithdrawn local copy accepted under its stated hypotheses.。页码或卷页 60。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Smooth-counterexamples-to-Yaus-nodal-upper-bound-in-dimensions-three-and-four-September-23-2026/paper.pdf)
 
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## The circulant Hadamard conjecture
 
 - 原件。SHA-256 68f1d360a86238733b5d94bc2d0d091749cbb867faa3e35fd2de79e070aa7022。

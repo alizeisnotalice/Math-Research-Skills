@@ -2393,6 +2393,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。GPU spatial branch-and-bound context: its interval lower bounds and Mean Value Form motivate a possible search route, but L03 neither invokes MAiNGO nor inherits an outward-rounding or global-optimality certificate from it.。版本 arXiv:2507.20769 (2025 archive manuscript. submitted, no journal version established in this audit)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2507.20769)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Quantifier-free descriptions for quantifier solutions to interval linear systems of relations
 
 - 原件 6bbdc72bcdcb16553af17fb2c1c4eb2a0bbdff45f7f809d564d2b39f7ffb3c48。arXiv:1802.09199v1 (26 Feb 2018).。物理页 1, 2。
@@ -2404,6 +2408,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。context。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Quantifier-free descriptions for interval linear systems of relations. it is a quantified interval-system result, not an invoked dependency of L03's finite witness verifier.。版本 arXiv:1802.09199v1 (2018 archive manuscript)。页码或卷页 17。 [主来源](https://arxiv.org/abs/1802.09199v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sliding Hopf bifurcation in interval systems
 

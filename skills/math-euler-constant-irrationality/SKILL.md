@@ -26,6 +26,8 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 构造带符号但正余项的消对数 Sondow 逼近，或给定严格有理夹逼 | 先用[带符号单元插值与 Todd 修正](references/sondow-cell-todd-corrections.md)核对正核、原始误差和分母。已有区间时用[单侧全局最优](references/sondow-one-sided-optimum.md)找使整数误差上界最小的分母。 |
 | 要在中点的短窗中构造消对数有理数，并核对二进分母 | 用[中点望远镜与完整二进因子](references/sondow-centered-telescope.md)生成整数权重和正误差区间。分开记录 \(D_2(A_L)\) 与实际奇分母，推进无理性时核对两部分的总整化成本。 |
 | 要在平移网格上一次清多个小素数的完整幂 | 用[平移网格与小素数分母](references/sondow-translated-prime-parts.md)比较部分清除和完整分母的误差，定位首次破坏小误差的新增素数。 |
+| 混用附近不同起点或插值次数，需判断完整分母会否增长 | [共同调和前缀](references/sondow-harmonic-prefix-obstruction.md)核对每个保留素数的实际既约分母，比较窄起点窗口与总权重零的修正。 |
+| 完整清掉 Gregory 公分母后，检查能否排除指定分母 | 用[纯有理 Todd 区间](references/sondow-todd-scaled-interval.md)认证区间中的整数个数，比较相邻次数整数差。要推出无理性需无穷多个空区间。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 

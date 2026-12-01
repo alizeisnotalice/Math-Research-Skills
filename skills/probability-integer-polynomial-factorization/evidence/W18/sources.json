@@ -1344,7 +1344,7 @@
       "https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&paperid=5576&what=fullt&option_lang=rus"
     ],
     "version": "Original Russian-language article, Matematicheskii Sbornik / Recueil Mathématique 2(44), no. 2 (1937), 379–382; four-page official-repository scan/OCR, with French résumé.",
-    "reason": "Direct nonnegative-real factorization theorem for the prime-length geometric polynomial; distinct Raikov note, not the unavailable Krasner–Ranulac M0152.",
+    "reason": "Direct nonnegative-real factorization theorem for the prime-length geometric polynomial; distinct Raikov note, not the separately acquired and reviewed Krasner–Ranulac M0152.",
     "topics": [
       "A175"
     ],
@@ -1359,7 +1359,7 @@
     "tool_usage": {
       "probability-integer-polynomial-factorization": "Direct factorization theorem for the prime geometric polynomial over nonnegative real factors; distinct Raikov note, not M0152 Krasner–Ranulac."
     },
-    "note": "Supplemental source ID; not in evidence/W18/sources.json. Do not conflate it with M0152, whose listed Krasner–Ranulac French note remains unacquired. Scanned page images with an OCR text layer; use page images if text extraction is unclear. D02 acquisition did not include body reading; the L06 batch later read the complete source. D02-B5 identity/path import only: verified; Rendered physical pages 1 and 4. Page 1 identifies the Russian title and D. A. Raikov, 1937, Sbornik vol. 2(44), no. 2; page 4 is printed p. 382 and contains the matching French résumé theorem. Four physical pages verified by pdfinfo and pypdf. Physical pages: 4; SHA-256 verified. Download/revalidation metadata is imported, but this worker turn did not read the paper body; reading_status was later promoted after complete L06 full-text reading; review remains pending. Supplemental D. A. Raikov source, distinct from unavailable M0152 Krasner–Ranulac note. L06 full-text evidence: physical pp.1–4 read; see canonical card and integrated coverage. Review pending.",
+    "note": "Supplemental source ID; not in evidence/W18/sources.json. Do not conflate it with the separately acquired and reviewed M0152 Krasner–Ranulac note. Scanned page images with an OCR text layer; use page images if text extraction is unclear. D02 acquisition did not include body reading; the L06 batch later read the complete source. D02-B5 identity/path import only: verified; Rendered physical pages 1 and 4. Page 1 identifies the Russian title and D. A. Raikov, 1937, Sbornik vol. 2(44), no. 2; page 4 is printed p. 382 and contains the matching French résumé theorem. Four physical pages verified by pdfinfo and pypdf. Physical pages: 4; SHA-256 verified. Download/revalidation metadata is imported, but this worker turn did not read the paper body; reading_status was later promoted after complete L06 full-text reading; review remains pending. Supplemental D. A. Raikov source, distinct from M0152 Krasner–Ranulac. L06 full-text evidence: physical pp.1–4 read; see canonical card and integrated coverage. Review pending.",
     "section_coverage": [
       {
         "section": "Russian title, definitions and theorem",

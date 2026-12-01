@@ -194,6 +194,10 @@
 - 复核处置。2026-12-01T16:29:23+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T16:47:48+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -259,6 +263,10 @@
 - 复核记录。2026-12-01T16:29:23+08:00。citation。citation。
 - 复核处置。2026-12-01T16:29:23+08:00。citation-only。math-tool-router@fa86be50d8e15a2266c5808f85bf6c48a82d40808014d5a8891b9c9d0df54b26。
 - 处置依据。加入中点消对数和临界点阵入口，原有技能调用和适用条件一致。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
+- 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-tool-router@06e3f616ce493940edb8a92abf6df6f1635f65898eac7627d0762c1e90f41e85。
+- 处置依据。加入纯有理 Todd 区间和加权格点入口，原有技能调用和适用条件一致。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -363,6 +371,10 @@
 - 复核处置。2026-12-01T16:29:23+08:00。citation-only。math-research@314c0cd0cd799f8d8fd58ff813781b124da95422fb22572c14562a3497dacb97。
 - 处置依据。重建专题提示和来源索引，既有审计边界一致。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
+- 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-research@0ef8272a1e0513c1afa15c5dd6ed0b4ae3ecd9cc4de26803d9f9862aee603f8b。
+- 处置依据。新增已核对散存文献索引并更正历史题录。此条沿用该来源既有版本、定位及数学用途。
+
 ## G39 · Transcendence of values of logarithms of E-functions
 
 - 原件。Mathematische Annalen 394 (2026), accepted 2025-11-12; local article PDF。PDF 物理页 1, 2。SHA-256 86669c0103d2a589c9a45970734a9ebac47c737382c015fa026b546960c0301d。
@@ -458,6 +470,10 @@
 - 复核记录。2026-12-01T16:29:23+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T16:29:23+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T16:47:48+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -604,6 +620,10 @@
 - 复核记录。2026-12-01T16:29:23+08:00。citation。citation。
 - 复核处置。2026-12-01T16:29:23+08:00。citation-only。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
+- 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -907,6 +927,10 @@
 - 复核处置。2026-12-01T16:29:23+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T16:47:48+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -999,6 +1023,10 @@
 - 复核处置。2026-12-01T16:29:23+08:00。citation-only。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
+- 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1078,6 +1106,10 @@
 - 复核处置。2026-12-01T16:29:23+08:00。adjacent-reviewed。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1153,6 +1185,10 @@
 - 复核记录。2026-12-01T16:29:23+08:00。adjacent。context。
 - 复核处置。2026-12-01T16:29:23+08:00。adjacent-reviewed。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
@@ -1363,3 +1399,7 @@
 - 复核记录。2026-12-01T16:29:23+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T16:29:23+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1ba84632981faf6c8c91f532382fe67cf603c2a52858ad3c78629e26a0331ed7。
 - 处置依据。拆分系数输入分流并加入中点望远镜，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T16:47:48+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
+- 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。

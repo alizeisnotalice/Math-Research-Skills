@@ -36,7 +36,7 @@
       "W18-X016",
       "W18-X017"
     ],
-    "unproved_interface": "These sources leave A175 in general unresolved. Behrends is restricted to full-interval uniform targets and equal-degree fair-square cases; Raikov proves only the prime geometric polynomial case and explicitly identifies the more general Krasner–Ranulac note as separate/unavailable; the tiling results require their stated finite-set/cyclotomic assumptions. None yields arbitrary finite-support nonnegative real factors."
+    "unproved_interface": "These sources leave A175 in general unresolved. Behrends is restricted to full-interval uniform targets and equal-degree fair-square cases; Raikov proves only the prime geometric polynomial case and identifies the separately acquired and reviewed Krasner–Ranulac note as more general; the tiling results require their stated finite-set/cyclotomic assumptions. None yields arbitrary finite-support nonnegative real factors."
   },
   {
     "problem_id": "A175",

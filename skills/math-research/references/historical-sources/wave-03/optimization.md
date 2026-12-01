@@ -2023,6 +2023,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。FPTAS for interval subset sum. approximation guarantees and its discrete interval notion are unrelated to L03's exact/validated-numerics certificate checks.。版本 arXiv:1704.06928v1 (2017 archive manuscript)。页码或卷页 31。 [主来源](https://arxiv.org/abs/1704.06928v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## A novel slacks-based interval DEA model and application
 
 - 原件 8b0fd9c42dcf259391dcb01f5181a35cfa40abaff4b13efd5a7b679c1e8bd05d。arXiv:2311.10077v1 (16 Nov 2023)。物理页 1, 2。
@@ -2034,6 +2038,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。context。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Application-specific interval DEA/slacks model. interval-valued input data here are not an outward-rounded numerical certificate used by L03.。版本 arXiv:2311.10077v1 (2023 archive manuscript)。页码或卷页 32。 [主来源](https://arxiv.org/abs/2311.10077v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## A simple proof of existence of Lagrange multipliers
 
@@ -2047,6 +2055,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Existence of smooth equality-constrained Lagrange multipliers is not a rational or directed-interval certificate.。版本 arXiv:2402.05335v2 (2024-02-09)。页码或卷页 5。 [主来源](https://arxiv.org/abs/2402.05335)
 
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Duality Gap in Interval Linear Programming
 
 - 原件 1a641412cfa0b49bdb475e9f7cd3a472a07df614eeacf43e01da1c16e1dc98be。Journal/article PDF (2018)。物理页 1, 5, 7, 9, 11。
@@ -2058,6 +2070,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。context。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Interval-LP strong/weak zero-duality-gap characterizations. its quantified-family problem is outside L03's supplied finite primal/dual witness check and supplies no rounding backend.。版本 arXiv:1802.05795v1 (2018. conference short version cited in manuscript)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1802.05795v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Enhancing Interval Observers for State Estimation Using Constraints
 
@@ -2071,6 +2087,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Constrained nonlinear-state interval-observer application, including a gain-selection LP. it does not establish the general finite certificate checks implemented by L03.。版本 arXiv:2110.11546v1 (2021 archive manuscript)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2110.11546v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Interval Systems over Idempotent Semiring
 
 - 原件 586d2b4762640c56c5960a89d1bdda586bea64455c3bfbafa4c8a7e7879c0a97。arXiv:1306.1136v1 (5 Jun 2013); extended version of LAA 431 (2009), 855–862。物理页 1, 2。
@@ -2082,6 +2102,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Idempotent-semiring intervals, not outward-rounded numerical certificates.。版本 arXiv:1306.1136v1. extended LAA 431 (2009), 855-862。页码或卷页 13。 [主来源](https://arxiv.org/abs/1306.1136)
+
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Interval Transportation Problem: Feasibility, Optimality and the Worst Optimal Value
 
@@ -2095,6 +2119,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Interval transportation feasibility/optimality and worst-optimal-value results. these are model-specific scenario theorems, not L03's general finite LP weak-duality proof obligation.。版本 arXiv:2301.12785v1 (2023 archive manuscript. no journal version established in this audit)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2301.12785v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## On convexity and solution concepts in cooperative interval games
 
 - 原件 3f3e482f758a6e434ed247ae8b8236c38d232b73be030c4394d23e9e1ec9abd5。arXiv:1811.04063v1 (9 Nov 2018)。物理页 1, 2。
@@ -2106,6 +2134,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。context。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Convexity and solution concepts for cooperative interval games. no L03 routine assumes its game-specific theorem or definition.。版本 arXiv:1811.04063v1 (2018 archive manuscript)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1811.04063v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## On the Binomial Confidence Interval and Probabilistic Robust Control
 
@@ -2119,6 +2151,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Binomial confidence-interval construction for probabilistic robust control. it provides neither an exact-witness verifier nor a general directed-rounding implementation used by L03.。版本 arXiv:0805.1572v1 (2008 archive manuscript)。页码或卷页 6。 [主来源](https://arxiv.org/abs/0805.1572v1)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Positively not SOS: Pseudo-moments and Extreme Rays in Exact Arithmetic
 
 - 原件 c6874c6e47bd2e8b5f38a60e1886e6df02240f77aac5fd91a49cddbb793732f9。arXiv:2509.01382v1。物理页 1, 2。
@@ -2130,6 +2166,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。context。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Exact-arithmetic pseudo-moment/extreme-ray separation is a possible adjacent certificate pattern. L03 has no pseudo-moment or SOS checker and does not import any theorem from this preprint.。版本 arXiv:2509.01382v1 (2025 archive manuscript)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2509.01382v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Selection-based Approach to Cooperative Interval Games
 
@@ -2143,6 +2183,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Cooperative interval-game definitions and selection-based solution concepts. not a source for L03's finite rational, LP weak-duality, cone-duality, or outward-rounding checks.。版本 arXiv:1410.3877v6 (2018 archive revision)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1410.3877v6)
 
+- 复核记录。2026-12-01T16:47:48+08:00。existing。context。
+- 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## The Interval Turnpike Property for Adjoints
 
 - 原件 ad0a2f28aa5af3d87498be3ac1b8fedf4057971806d5f131a27e8ab91589bc6a。manuscript; no date or archival identifier visible on consulted pp. 1--2。物理页 1, 2。
@@ -2154,6 +2198,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
 - 处置依据。Control-theoretic interval turnpikes are not interval arithmetic or rational outward-rounding certificates.。版本 Faulwasser and Grune, arXiv:2005.12120v1 (2020). archived copy, 22 pp.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2005.12120v1)
+
+- 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
+- 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## An efficient second-order cone programming approach for dynamic optimal transport on staggered grid discretization
 

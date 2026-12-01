@@ -24,6 +24,7 @@ Use the current, versioned source-use cards for any theorem-specific application
 ## Method routes
 
 - Translate convolution into PGF multiplication and preserve the full support mask.
+- If the target is exactly `1+x^λ+⋯+x^((k−1)λ)` for positive integers `k,λ`, a supplied divisor chain and its two-factor grouping can be checked by `scripts/check_geometric_divisor_chain.py INPUT.json`. This is a constructive certificate for that exact progression target. Read the [Krasner--Ranulac source card](references/krasner-ranulac-geometric-factorization.md) before using its classification result.
 - Write diagonal coefficient equations exactly. A finite recurrence, `0/1/*` propagation, Gröbner basis, or real quantifier elimination certifies only its encoded degree and factor-shape bounds.
 - Use cyclotomic, root-geometry, integer-monoid, and tiling results only after independently proving their coefficient-field, monicity, root, divisibility, group-law, and no-wrap hypotheses.
 - Track factor coefficients as nonnegative reals unless a theorem proves integrality. A signed epsilon-factor construction is outside this model.
@@ -35,7 +36,7 @@ See [method notes](references/method.md), [source status](references/sources.md)
 
 Request the two finite supports, exact coefficient field, normalization, degree bounds and the specific target claim. Return the exact PGF or polynomial reduction, the selected method with a cited source locator, all verified hypotheses, the certificate or proof, and any remaining transfer condition. A finite enumeration or solver result must state its encoded domain.
 
-The optional finite-check script requires Python 3 with SymPy 1.14.0; use an existing local mathematical environment.
+The even-trinomial checker requires Python 3 with SymPy 1.14.0. The geometric divisor-chain checker uses only exact Python integers.
 
 全文、附件与历史证据的定位见 [本机证据访问说明](../math-research/references/evidence.md)。
 

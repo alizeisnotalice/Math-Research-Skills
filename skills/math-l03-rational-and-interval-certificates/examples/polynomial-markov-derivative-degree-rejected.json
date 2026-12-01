@@ -1,0 +1,12 @@
+{
+  "polynomial_coefficients_descending": [2, 0, -1],
+  "degree_bound": 1,
+  "derivative_order": 1,
+  "interval": [-1, 1],
+  "uniform_norm_bound": 1,
+  "uniform_norm_certificate": {
+    "kind": "external",
+    "assertion": "This deliberately has a degree mismatch.",
+    "reference": "negative fixture"
+  }
+}

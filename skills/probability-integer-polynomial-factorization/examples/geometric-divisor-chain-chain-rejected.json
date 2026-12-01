@@ -1,0 +1,8 @@
+{
+  "k": 12,
+  "lambda": 2,
+  "chain": [12, 5, 1],
+  "left_factor_indices": [0],
+  "right_factor_indices": [1],
+  "target_exponents": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22]
+}

@@ -23,3 +23,7 @@
 [本机研究稿与版本追溯](local-project-versions-2026-12-01.md)登记 42 个新增 SHA-256 身份。
 
 [量子检索与振幅估计](quantum-amplitude-search-2026-12-01.md)登记两组本机资料的 34 个原件身份并给出实际调用与实验引用范围。
+
+[摆动力学译本与来源](pendulum-desktop-2026-12-01.md)记录 10 份本机资料的原文身份及引用范围。
+
+[项目散存的椭圆方程、极大函数与 Markov 导数来源](project-analysis-2026-12-01.md)登记四份补取 PDF。
