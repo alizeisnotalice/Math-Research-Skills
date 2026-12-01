@@ -37,7 +37,14 @@ RUNTIME_SKILLS = {
     'probability-variational-limits': ['math-d02-gibbs-entropy-duality'],
     'probability-bernoulli-extremal-orders': ['probability-moment-polynomial-duality'],
     'math-geometric-pde-reductions': ['python-math'],
-    'math-sondow-log-fractional-certificate': ['math-l03-rational-and-interval-certificates'],
+    'math-sondow-log-fractional-certificate': [
+        'math-l03-rational-and-interval-certificates',
+        'math-q-series-rational-approximants',
+    ],
+    'math-gamma-gregory-series-interval': [
+        'math-euler-constant-irrationality',
+        'math-harmonic-sum-recurrences',
+    ],
     'math-d04-entropy-chain-rule': ['math-l03-rational-and-interval-certificates'],
     'math-l03-rational-and-interval-certificates': ['python-math'],
     'math-l21-local-to-global-lattice-certificates': ['math-l03-rational-and-interval-certificates'],

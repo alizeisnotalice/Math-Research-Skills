@@ -154,6 +154,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
 - 处置依据。Proposition 1, Lemmas 2--3, and Theorem 1 were reread. They supply the installed conversion from rational kernels to linear forms and retain the source fractional-part condition for any irrationality inference.。版本 Sondow with Zlobin, Mathematica Slovaca 59(3) (2009), 307--314. Local text is arXiv:math/0211075v4.。页码或卷页 7。 [主来源](https://doi.org/10.2478/s12175-009-0127-2)
 
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
+- 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
+
 ### 04 · Metrical irrationality results related to values of the Riemann zeta-function
 
 - 版本与身份。Jaroslav Hančl and Simon Kristensen, arXiv:1802.03946v1, 12 Feb 2018, 19 pp. The local file is a preprint and no formal publication is asserted here. SHA-256 为 `6f0ff21275b0c347c0b6dc9665860b13906b12ca766a3f12587301aac70b36d9`。
@@ -218,6 +222,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
 - 处置依据。The reread q-logarithm identities and finite rational-function series support the installed directed finite interval branch. The fractional-part criterion retains its index, integrality, and asymptotic hypotheses.。版本 Sondow--Zudilin, The Ramanujan Journal 12(2) (2006), 225--244. Local text is arXiv:math/0304021v1.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s11139-006-0075-1)
 
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
+- 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
+
 ### 21 · Generalizations of Guillera-Sondow's double integral formulas
 
 - 版本与身份。Local PDF header: arXiv:math/0606287v3 \[math.NT\], 19 Aug 2006; author’s page labels it a preprint (no journal version verified). SHA-256 为 `3a46cdd2f9c24953f866d0127385d40a7ef46b016de791945bac7f60c78d6e30`。
@@ -231,6 +239,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
 - 处置依据。Theorems 1--4 and their Lerch-transcendent hypotheses were reread. They support the installed integral-representation branch only and provide no arithmetic clearing, nonzero form, or irrationality deduction.。版本 Zlobin, arXiv:math/0606287v3, 2006. No journal version was verified.。页码或卷页 6。 [主来源](https://arxiv.org/abs/math/0606287v3)
+
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
+- 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
 
 ### 22 · Integrals Over Polytopes, Multiple Zeta Values and Polylogarithms, and Euler's Constant
 
@@ -266,6 +278,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
 - 处置依据。The source asserts an irrationality conclusion from Sondow's criterion, but its stated all-n inputs are replaced by finite computations and conjectural or numerical steps. The installed route may use it only as an explicit rejection guard.。版本 Suman, arXiv:2312.00295v1, 2023. No formal version was verified.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2312.00295)
+
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
+- 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
 
 ### 44 · Rebuttal of Kowalenko's paper as concerns the irrationality of Euler's constant
 
@@ -516,6 +532,10 @@
 - 复核处置。2026-12-01T14:55:42+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
 - 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-euler-constant-irrationality@884608358c188f4c469c1fbbe2563da1088a8d6a3b0fe2d66f16a97027837d05。
+- 处置依据。保留既有显式方法，新增标准几何滤子、既约分母障碍和逆矩修正阈值。此条沿用该来源既有版本、定位及数学用途。
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
@@ -739,3 +759,7 @@
 - 复核记录。2026-12-01T14:55:42+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T14:55:42+08:00。dependency-rechecked。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
 - 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-euler-constant-irrationality@884608358c188f4c469c1fbbe2563da1088a8d6a3b0fe2d66f16a97027837d05。
+- 处置依据。保留既有显式方法，新增标准几何滤子、既约分母障碍和逆矩修正阈值。此条沿用该来源既有版本、定位及数学用途。

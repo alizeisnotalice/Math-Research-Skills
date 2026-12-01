@@ -970,7 +970,11 @@
       "path": "skills/math-gamma-gregory-series-interval/SKILL.md",
       "specialty": "euler-gamma-pade",
       "specialty_label": "欧拉常数、Padé 与整数线性形式",
-      "alias_for": "math-euler-constant-irrationality"
+      "alias_for": "math-euler-constant-irrationality",
+      "requires": [
+        "math-euler-constant-irrationality",
+        "math-harmonic-sum-recurrences"
+      ]
     },
     {
       "name": "math-gamma-meijer-cmf",
@@ -1987,7 +1991,7 @@
     {
       "name": "math-q-series-rational-approximants",
       "title": "q 级数的有理逼近构造",
-      "description": "对给定有理 q 和 z 生成 Tschakaloff 递推的精确多项式系数，核验有限整数化缩放及余项分离。",
+      "description": "对给定有理 q 和 z 生成 Tschakaloff 递推或 q-对数的精确有理数据，核验有限整数化缩放、交错余项和已证参数域。",
       "category": "research-specialists",
       "path": "skills/math-q-series-rational-approximants/SKILL.md",
       "specialty": "transcendence-diophantine-g-functions",
@@ -2084,7 +2088,8 @@
       "specialty": "euler-gamma-pade",
       "specialty_label": "欧拉常数、Padé 与整数线性形式",
       "requires": [
-        "math-l03-rational-and-interval-certificates"
+        "math-l03-rational-and-interval-certificates",
+        "math-q-series-rational-approximants"
       ]
     },
     {

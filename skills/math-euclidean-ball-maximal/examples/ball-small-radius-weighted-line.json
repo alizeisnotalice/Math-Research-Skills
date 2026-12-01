@@ -1,0 +1,12 @@
+{
+  "dimension": 1,
+  "radius": "2",
+  "epsilon": "1/4",
+  "log_series_terms": 40,
+  "atoms": [
+    {"point": "-4", "mass": "1/19"},
+    {"point": "-1", "mass": "3/19"},
+    {"point": "1", "mass": "2/19"},
+    {"point": "6", "mass": "13/19"}
+  ]
+}

@@ -45,7 +45,7 @@ python3 scripts/sondow_dense_kernel.py examples/dense-log-cancellation-rejection
 
 阅读[有限核说明](references/dense-kernel-finite-verifier.md)以核对输入格式、独立行重算和门槛的逻辑范围。Abel 门槛不通过只表示这一充分判据没有认证符号，不能推断积分为负；任何单个有限证书也不能推出无穷子列或 \(\gamma\) 无理性。
 
-需要从整点极点处的单、二重极点系数提取 \(B\gamma+L-A\) 时，用 [有理核的线性形式](references/rational-kernel-linear-form.md)。需要对 q-对数项或几何指数尾作严格计算时，用 [q-对数路线](references/q-logarithm-path.md)，另核整数缩放与指标范围。
+需要从整点极点处的单、二重极点系数提取 \(B\gamma+L-A\) 时，用 [有理核的线性形式](references/rational-kernel-linear-form.md)。q-对数项或几何指数尾是独立的 q-级数对象；使用 [q-级数有理逼近技能](../math-q-series-rational-approximants/SKILL.md#q-对数及几何指数尾)。旧参考页和脚本路径保留为兼容转发。
 
 需要扩充正积分核时，读 [高维双积分推广](references/double-integral-extensions.md)，按原文核对支路和参数域，并另证整数系数变形。
 
@@ -53,7 +53,7 @@ python3 scripts/sondow_dense_kernel.py examples/dense-log-cancellation-rejection
 
 给定 `0≤m≤n`，用 [Legendre–Padé 分数部分证书](references/prevost-legendre-fractional-gate.md) 计算 `d_n(-1)^mL_{n,m}` 及有限分母排除。
 
-参见[广义 q-对数的无理性定理](references/generalized-q-log-irrationality.md)。
+本证书不承载广义 q-对数的无理性定理；请见 [q-级数有理逼近技能](../math-q-series-rational-approximants/SKILL.md#广义-q-对数定理)。
 
 ## 补充来源的方法
 

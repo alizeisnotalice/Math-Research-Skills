@@ -87,6 +87,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
 - 处置依据。This compendium preprint collects many zeta/harmonic-number identities. It is not the operative Sondow arXiv:math/0209070v2 double-integral proof used by the installed certificate, and it supplies no replacement denominator-exclusion gate.。版本 arXiv:0710.4023 (Volume II(a), archived 221 physical PDF pages).。页码或卷页 221。 [主来源](https://arxiv.org/abs/0710.4023)
 
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
+- 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0519 · Apéry-Type Series and Colored Multiple Zeta Values
 
 - 原件。arXiv:2111.10998v3 (12 Apr 2022)。PDF 物理页 1, 2。SHA-256 f1541133a87c04e911ca2d38d67246a8decb3035734c59317a0c25cf00c2bcab。
@@ -179,6 +183,10 @@
 - 复核处置。2026-12-01T14:55:42+08:00。citation-only。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
 - 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:28:53+08:00。citation。citation。
+- 复核处置。2026-12-01T15:28:53+08:00。citation-only。math-euler-constant-irrationality@884608358c188f4c469c1fbbe2563da1088a8d6a3b0fe2d66f16a97027837d05。
+- 处置依据。保留既有显式方法，新增标准几何滤子、既约分母障碍和逆矩修正阈值。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -192,6 +200,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
 - 处置依据。The 163-page expository Volume III records Sondow/Hasse-related formulas and alternate derivations, but the routed finite denominator certificate uses the separately audited Sondow primary construction. No formula, analytic-continuation step, endpoint interchange, or integer-scale estimate from this manuscript is an active dependency.。版本 Donal F. Connon, author manuscript, arXiv:0710.4025 (Volume III. dated 18 Feb 2008)。页码或卷页 163。 [主来源](https://arxiv.org/abs/0710.4025)
+
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
+- 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0531 · Expansion of Euler’s Constant in Terms of Zeta Numbers
 
@@ -534,6 +546,10 @@
 - 复核记录。2026-12-01T14:55:42+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T14:55:42+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
 - 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-euler-constant-irrationality@884608358c188f4c469c1fbbe2563da1088a8d6a3b0fe2d66f16a97027837d05。
+- 处置依据。保留既有显式方法，新增标准几何滤子、既约分母障碍和逆矩修正阈值。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

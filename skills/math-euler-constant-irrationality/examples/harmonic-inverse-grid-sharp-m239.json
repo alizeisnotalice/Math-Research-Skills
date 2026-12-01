@@ -1,0 +1,13 @@
+{
+  "mode": "sharp_cutoff",
+  "M": 239,
+  "r": 81,
+  "expected": {
+    "first_lost_power": 81,
+    "first_lost_prime": 3,
+    "last_full_order": 80,
+    "first_loss_factor": 3,
+    "full_odd_grid": false,
+    "missing_from_full_grid": 3
+  }
+}

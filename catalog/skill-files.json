@@ -6063,8 +6063,8 @@
     },
     {
       "path": "skills/math-euclidean-ball-maximal/SKILL.md",
-      "sha256": "0e4ff94e03f42395d50d4a47213635b84eb98299a8eff3f426fa3d892ca8fd4d",
-      "bytes": 13173,
+      "sha256": "e146d3b231688bf6412578a19b1ccdc9b254548ca37f26734fa23d8a8c525b39",
+      "bytes": 13931,
       "mode": 420
     },
     {
@@ -6380,6 +6380,24 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-cluster-entropy-external.json",
+      "sha256": "d7551eb70dd3454e7979001c5ee7deb5ed19fd7e86cd393cd6f12e7e83bdacc0",
+      "bytes": 315,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-cluster-entropy-overlap-rejected.json",
+      "sha256": "a604f677de90349959218cbb1b0c09325b6663306b8ed0b152a75ec55bf06991",
+      "bytes": 276,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-cluster-entropy-separated.json",
+      "sha256": "57af10e406ffc0f4d45bd364f0c3b6c470d68b983c637dfc4100745ff4f4a605",
+      "bytes": 276,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/examples/ball-diameter-threshold-invalid.json",
       "sha256": "67184bbc97027fbdc74926260eef597bd9562f6b42c43882d78ec8e7f0e3ae32",
       "bytes": 63,
@@ -6545,6 +6563,24 @@
       "path": "skills/math-euclidean-ball-maximal/examples/ball-receiver-reject-threshold.json",
       "sha256": "338e609c2816447c9828c86d9c001844e39f81936ee9f4aedbdf67957f9459cf",
       "bytes": 258,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-small-radius-dimension-rejected.json",
+      "sha256": "3099ffe6acb83bc6601d1bcaf0796f61617194fdb087059ec8fef7199f1af2ac",
+      "bytes": 108,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-small-radius-equal-line.json",
+      "sha256": "3abf4b897b7f269d88db9addd5ff0de6a0a078dac5d669b9521c695ce6ff53df",
+      "bytes": 182,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-small-radius-weighted-line.json",
+      "sha256": "7c14ac99637019efe7b23a63f2a42a8e6059de1a25c3dc4418b258ea28d94684",
+      "bytes": 248,
       "mode": 420
     },
     {
@@ -7076,6 +7112,12 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/references/cluster-label-entropy-budget.md",
+      "sha256": "72a07a158d144516dfd2b2eeda42993126bd46cc2226a466968659616416e82e",
+      "bytes": 2482,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/references/common-line-frame-gate.md",
       "sha256": "31d53227e28b275cb295bd348c30713f93282812b77c7d59fa728c40e13100a9",
       "bytes": 1501,
@@ -7229,6 +7271,18 @@
       "path": "skills/math-euclidean-ball-maximal/references/pointwise-newton-potential-transfer.md",
       "sha256": "55061a1da0de0a0d66a32db94528d7f6577b1e1148c4683ccb033e96fd57854d",
       "bytes": 2233,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/references/product-input-radius-bounds.md",
+      "sha256": "cf82895335bc06eb0e86e0ad335c44a0556bbe30cbff2714f7240499cce374c0",
+      "bytes": 6158,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/references/small-radius-capture-bounds.md",
+      "sha256": "b44995f1923dc75ede0891e521350be947e854824eda3703074e185af805f15e",
+      "bytes": 2108,
       "mode": 420
     },
     {
@@ -7388,6 +7442,12 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/scripts/check_ball_cluster_entropy_budget.py",
+      "sha256": "47be338b70ae323f1a8455cea5d8868561ee6f0ef332299670e7ac9146aa12c4",
+      "bytes": 10324,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/scripts/check_ball_critical_neighbor_potential.py",
       "sha256": "ae60434f7944b34efcd696449b5485af8d1281c51e0a14c86697fe1d2edf3cf8",
       "bytes": 11934,
@@ -7421,6 +7481,12 @@
       "path": "skills/math-euclidean-ball-maximal/scripts/check_ball_graph_local_piercing.py",
       "sha256": "4b6a791d62af5bdf7d8bd55194a7210ae92babc036f584a08400d87b44f3f961",
       "bytes": 8066,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/scripts/check_ball_small_radius_captures.py",
+      "sha256": "bc4fe8595f40504d71c926ff5a1e200910af0ad0ea07385df098f48152aaf688",
+      "bytes": 9927,
       "mode": 420
     },
     {
@@ -7551,8 +7617,8 @@
     },
     {
       "path": "skills/math-euler-constant-irrationality/SKILL.md",
-      "sha256": "fcace243441310826a101f0eab052db3824f7fbb7701e6b3595cde2c59e43e0a",
-      "bytes": 7713,
+      "sha256": "dca5e136d16e2a4a3e0843ec359f06659313e85f14e5bb7a006540358d151d14",
+      "bytes": 8020,
       "mode": 420
     },
     {
@@ -7904,6 +7970,18 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euler-constant-irrationality/examples/harmonic-inverse-grid-sharp-m239.json",
+      "sha256": "3f8e82c9b3ff6211fedeb1840a487ccfc2900996141118580a84a0b416e921db",
+      "bytes": 243,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/examples/harmonic-inverse-grid-sharp-outside.json",
+      "sha256": "cc0060e4d0bea81506ec16815856fff51b209a7503a9c1a58c757bafb7b76966",
+      "bytes": 41,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euler-constant-irrationality/examples/harmonic-odd-minimum-r61-h4-source.json",
       "sha256": "faaa1ae9dd8a854a654090cc97b8359729f21eb56f579b5cb6a09e1057fd162d",
       "bytes": 590,
@@ -7949,6 +8027,24 @@
       "path": "skills/math-euler-constant-irrationality/examples/harmonic-output-image-regular.json",
       "sha256": "6c4ab856b3a08a8e999fb1f1e19e3359fc3e4495c68008179b3abdd34289a07d",
       "bytes": 191,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/examples/harmonic-two-place-r64-large.json",
+      "sha256": "acb0516157cffd87e89d8595d29a60e43062e1754ec92fd0e5bec42cb9c24254",
+      "bytes": 65,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/examples/harmonic-two-place-r64-small.json",
+      "sha256": "0227a7aa6cbe0c5d2c0f0167f1501d0364c16caea77f125a74c2cecaf12abdb9",
+      "bytes": 65,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/examples/harmonic-two-place-rejected.json",
+      "sha256": "34bc5e214587c25cabd51eec9ba47b47f011787d49ae484b3144df9909b281ff",
+      "bytes": 65,
       "mode": 420
     },
     {
@@ -8391,8 +8487,8 @@
     },
     {
       "path": "skills/math-euler-constant-irrationality/references/harmonic-inverse-grid.md",
-      "sha256": "f0185a5b139bc9f469dcb251a337c5f7355c4eb627f4d72a47bb7147e3760fec",
-      "bytes": 3577,
+      "sha256": "138a8284701f73c82f94737aaede81d1f625c27db7835dd2ae5408596b181787",
+      "bytes": 5476,
       "mode": 420
     },
     {
@@ -8405,6 +8501,12 @@
       "path": "skills/math-euler-constant-irrationality/references/harmonic-output-image.md",
       "sha256": "1d01a90ab161a6f50493b9a793a5deea1d49d7e4490b8ca331d24d07c0f1f5d9",
       "bytes": 2544,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/references/harmonic-two-place-filters.md",
+      "sha256": "ad36dc0d68c1012a4308c68e7b6cb40d9b213272d690d0ea055bf412403cdbb0",
+      "bytes": 2219,
       "mode": 420
     },
     {
@@ -8529,8 +8631,8 @@
     },
     {
       "path": "skills/math-euler-constant-irrationality/references/source-scope-gamma.md",
-      "sha256": "12e30ccb9c7084274c85feb8a35c07f9e0ebcde72e2397c7b12cdfce7616db09",
-      "bytes": 130528,
+      "sha256": "aeb11efd2a9bd82bfc6ee7b87c462adc2c333a4c2a73c75630c1a60eae2e1778",
+      "bytes": 133094,
       "mode": 420
     },
     {
@@ -8673,8 +8775,8 @@
     },
     {
       "path": "skills/math-euler-constant-irrationality/scripts/check_harmonic_inverse_grid.py",
-      "sha256": "2c309921060ca7634b0bb82cdfabb6653fcdcb4760027f30dfac5ad213131e64",
-      "bytes": 15555,
+      "sha256": "052f718d34a4db6b8b60da281c1a0247a48626152099bc212452b3d95a85333d",
+      "bytes": 19398,
       "mode": 420
     },
     {
@@ -8687,6 +8789,12 @@
       "path": "skills/math-euler-constant-irrationality/scripts/check_harmonic_output_image.py",
       "sha256": "8f02deda8cf51b454a37ced93f9bbca9b25e8059bd5a013addef6fb465de23fa",
       "bytes": 10391,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/scripts/check_harmonic_two_place_filter.py",
+      "sha256": "460e267a48a8269d38019d516ba8692ca1e0d19829fa0a5099b5a0dfe28d0483",
+      "bytes": 8234,
       "mode": 420
     },
     {
@@ -11349,8 +11457,8 @@
     },
     {
       "path": "skills/math-gamma-gregory-series-interval/SKILL.md",
-      "sha256": "13edf6569ae220e3b5c93c34a59fa428e55a24b7bad8434ba67a06b4ee7a1b08",
-      "bytes": 1357,
+      "sha256": "e3a0cadd114e307599de69d50da8295b64fc513ed76cb1282b7f57c9af2c5263",
+      "bytes": 1255,
       "mode": 420
     },
     {
@@ -11373,14 +11481,14 @@
     },
     {
       "path": "skills/math-gamma-gregory-series-interval/references/dobinski-gregory-finite-analogue.md",
-      "sha256": "b1da988dc85bfb4e5d7c029b5f55b6f71fe140e040b69a0c2215e248075b7445",
-      "bytes": 1947,
+      "sha256": "d0025130c4fb2a533897b97fefa05a322185bd103e2b90c79de0984e0ea60250",
+      "bytes": 339,
       "mode": 420
     },
     {
       "path": "skills/math-gamma-gregory-series-interval/scripts/dobinski_gregory_finite_recurrence.py",
-      "sha256": "8a2170d6e3f94cd0e234a7273f75468f99993bd17bc5dc090972b9921931ec65",
-      "bytes": 2742,
+      "sha256": "240bda7aafaf8e3367e26524e5e724025c5884272c07412b6630c31442b02bde",
+      "bytes": 963,
       "mode": 420
     },
     {
@@ -13059,8 +13167,14 @@
     },
     {
       "path": "skills/math-harmonic-sum-recurrences/SKILL.md",
-      "sha256": "e1f2f87a420fdf543ea157cdc30dfd7f4922d147dbe67031b6ef7386abf072a4",
-      "bytes": 2200,
+      "sha256": "33547c687319717134fa22442f70123780225fe494b7d174836ff91fb7fd30cd",
+      "bytes": 2838,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-harmonic-sum-recurrences/examples/dobinski-gregory-r2-n9.json",
+      "sha256": "6c0955d9c4cc5b7d04e3ed3d662d3572eb0705b199f36151257362a85857843e",
+      "bytes": 315,
       "mode": 420
     },
     {
@@ -13070,9 +13184,21 @@
       "mode": 420
     },
     {
+      "path": "skills/math-harmonic-sum-recurrences/references/dobinski-gregory-finite-analogue.md",
+      "sha256": "da7ea2f88ba845f5d91bf076bf15cf3ae5c13348684266b0041e1a92cc535ee8",
+      "bytes": 1653,
+      "mode": 420
+    },
+    {
       "path": "skills/math-harmonic-sum-recurrences/references/xu-hyperharmonic-finite-coefficients.md",
       "sha256": "ec3087a471850745a4dea024d32f78665bdfe8241fd8dccc3369a1e021630687",
       "bytes": 1194,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-harmonic-sum-recurrences/scripts/dobinski_gregory_finite_recurrence.py",
+      "sha256": "55e40395d84c4bd16d84eb3966cb2316cf01f283924ef30e9bd6566f53753d2d",
+      "bytes": 2658,
       "mode": 420
     },
     {
@@ -18333,8 +18459,8 @@
     },
     {
       "path": "skills/math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md",
-      "sha256": "ad4d85c22d467b6ae9674f9f679127da912ea47fb8569d6f4af48ab00e64a630",
-      "bytes": 8494,
+      "sha256": "997965be2ac7ceb96d829048aa6532ba6e570b6454e0efb889db7515bb26693a",
+      "bytes": 9184,
       "mode": 420
     },
     {
@@ -22101,8 +22227,8 @@
     },
     {
       "path": "skills/math-q-series-rational-approximants/SKILL.md",
-      "sha256": "eb66ef26879c112227fc82f312cfa9d458d713c5219f9f8a1cbb93730b85ca9b",
-      "bytes": 1010,
+      "sha256": "a110a18f7abec267d3eea09eb5ef9f119808de740e24fb78de6641414ab81d46",
+      "bytes": 2011,
       "mode": 420
     },
     {
@@ -22124,9 +22250,27 @@
       "mode": 420
     },
     {
+      "path": "skills/math-q-series-rational-approximants/references/generalized-q-log-irrationality.md",
+      "sha256": "c9064223e5c555e637861661889dbd316552df240f9ec81ba9eae949f5b56571",
+      "bytes": 1402,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-q-series-rational-approximants/references/q-logarithm-path.md",
+      "sha256": "93ef5e184bef43556e12f852e4d3d710f82e574a318c15ff3fcca5cee1f64665",
+      "bytes": 1686,
+      "mode": 420
+    },
+    {
       "path": "skills/math-q-series-rational-approximants/scripts/check_q_wz_harmonic.py",
       "sha256": "862b4693a5bf5b21c5aa8f60306105e479c0f208f52ceea3a3c0f42c0c324bc5",
       "bytes": 2200,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-q-series-rational-approximants/scripts/q_log_bounds.py",
+      "sha256": "c3e751df73cecbde59123240b15a663e6bf19a1f89d910fb88e59115ded41658",
+      "bytes": 4119,
       "mode": 420
     },
     {
@@ -22311,8 +22455,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/analysis.md",
-      "sha256": "5196a315e0b8ad326e4fe91a7edb94e966309a2aad3f22f9ea96ff7dcae7c6a6",
-      "bytes": 109621,
+      "sha256": "f7b6dc6dfa733021e45d5ed391a2d90925c3faf6d16e43bcf1f408d179074b45",
+      "bytes": 110053,
       "mode": 420
     },
     {
@@ -22629,14 +22773,14 @@
     },
     {
       "path": "skills/math-research/references/recent-non-openai-sources.md",
-      "sha256": "3507a0cd784254774fd177bd120a7f0c1b39fef29d8d8ea0fd5baaf04bff07b5",
-      "bytes": 310935,
+      "sha256": "d59b5db5a55479d8f789da9cb9865a08d6a54a77232fd0d4ab6e9267f5e4bded",
+      "bytes": 311367,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/research-specialists.md",
-      "sha256": "fbb10375d88188784588f75708f2b76087c615e751b1a0920f4ab6e111ee6a32",
-      "bytes": 37223,
+      "sha256": "1dab19841a461522e061b9b70ef2b385fb3909857ca157345d9c775e0a595d70",
+      "bytes": 37250,
       "mode": 420
     },
     {
@@ -22665,8 +22809,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-04.md",
-      "sha256": "32e44e8a17bdb6ff16da8d46556dc7fa4456b64e2e08c16fe6aae2c1f8fd4006",
-      "bytes": 88216,
+      "sha256": "2ddeae1ff1956361b2db65a26f3c35f501afc857940a7c3b3d54a3b0ab72be65",
+      "bytes": 91092,
       "mode": 420
     },
     {
@@ -22677,14 +22821,14 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-07.md",
-      "sha256": "2879dd1ec3445eab91d28378c00024ccc205fc2eb93721ad7d28f9119a3f1a0b",
-      "bytes": 1243673,
+      "sha256": "f5ad1d2585d794bca583813657667609f05c025a147eba1bb31e0462cf140cb1",
+      "bytes": 1251627,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-08.md",
-      "sha256": "91e542293ca2b7e3b4c87236e3d8f82d4f363675aad757f7cf7cd8271cf6c5c1",
-      "bytes": 213136,
+      "sha256": "6e99bd5df8a96f9c06dcd978fa42dff1a0664cfbf936f6766514eb0a41343da0",
+      "bytes": 217290,
       "mode": 420
     },
     {
@@ -22719,8 +22863,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/recovered-compendium.md",
-      "sha256": "ed3dcdeaa64c1ede348c923daaaaef021cc9593c68db6e67944e048280e96577",
-      "bytes": 117642,
+      "sha256": "ca5abcb9cf01d787cd68951fb05fca56d8e99fd22f8abfaa8a277bb756d648da",
+      "bytes": 119331,
       "mode": 420
     },
     {
@@ -22815,8 +22959,8 @@
     },
     {
       "path": "skills/math-sondow-log-fractional-certificate/SKILL.md",
-      "sha256": "aad8592522b47b6b3b782b90959e357404f69562b19c8f3274c1dc6f55469485",
-      "bytes": 5373,
+      "sha256": "a6ae8a0aef88690fcf3ce1a4cb24dcec358149ac2f5226c1281bbfc1d2f61aa9",
+      "bytes": 5518,
       "mode": 420
     },
     {
@@ -22947,8 +23091,8 @@
     },
     {
       "path": "skills/math-sondow-log-fractional-certificate/references/generalized-q-log-irrationality.md",
-      "sha256": "cc192dd7d365954336200425df546ce53bbae311123be00eaeda54731c970b1e",
-      "bytes": 2640,
+      "sha256": "da9f5c90b9aa3e74a7ccac31e6e237ea8c56157d44510053675991cf29ce6213",
+      "bytes": 327,
       "mode": 420
     },
     {
@@ -22965,8 +23109,8 @@
     },
     {
       "path": "skills/math-sondow-log-fractional-certificate/references/q-logarithm-path.md",
-      "sha256": "0578744fb684c666362e1d5a8c99e8b62fa00deca939172b6982278f47195826",
-      "bytes": 2551,
+      "sha256": "7d66d53d1709812a941588a3ab3ed7d6b7cd0e6085e5c6f3aae576d9e10d86cb",
+      "bytes": 346,
       "mode": 420
     },
     {
@@ -22995,8 +23139,8 @@
     },
     {
       "path": "skills/math-sondow-log-fractional-certificate/scripts/q_log_bounds.py",
-      "sha256": "e6021be206a481a90c7e9c54ea97179196061313e7601193193b3ea15ddbcc9d",
-      "bytes": 4284,
+      "sha256": "e70ae467a07f642d70254df24df3edad57c98d9961123f84673de2a6248ec8e5",
+      "bytes": 1099,
       "mode": 420
     },
     {
@@ -23169,8 +23313,8 @@
     },
     {
       "path": "skills/math-tool-router/SKILL.md",
-      "sha256": "0e105c303fd3d41d1ce94cd4f074e016165262875587ed209de3f8c54c907cd8",
-      "bytes": 23572,
+      "sha256": "6132c6924f2ea80d50f30b4df969cac51e05ac4de3daa11b23b7ed502298a5ba",
+      "bytes": 24320,
       "mode": 420
     },
     {

@@ -52,6 +52,21 @@ python3 -B checks/test_hyperharmonic_exact.py
 该验收对 \(1\le m\le3\)、\(1\le n\le4\)、\(1\le k\le4\) 的有限
 网格逐项比对两种精确公式，并检查非法参数被拒绝。
 
+## 有限 Dobiński/Gregory 系数
+
+当对象明确是 Matsusaka--Miyazaki--Yara 在有限环 \(\mathcal A\) 中的
+Dobiński/Gregory 系数 \(b_{r,j}(n)\)，使用：
+
+```sh
+python3 -B scripts/dobinski_gregory_finite_recurrence.py --rank 2 --through 9 --self-test
+```
+
+它精确回放 Theorem 1.2 的整数基底与二项递推，并核对原文给出的 \(r=2\)
+前缀。来源版本、递推和严格范围见
+[Dobiński/Gregory 有限类似物](references/dobinski-gregory-finite-analogue.md)。
+这些行服务于有限 Dobiński/Bessel 值，既不是实数 \(\gamma\) 的有理逼近，
+也不构成无理性或超越性证书。
+
 ## 范围边界
 
 - 该接口只认证一个给定 \((m,n,k)\) 的有限有理系数。

@@ -70,6 +70,42 @@ It rechecks in exact rational arithmetic the output, reduced numerator and
 denominator, `v_2`, all inverse moments, every prime-log row, endpoint,
 support, and coefficient sizes. Floats are rejected.
 
+## R66 sharp denominator cutoff
+
+For an odd cutoff `M`, the R59 translated column denominators are
+
+\[
+d_{t,r}=\frac{\prod_{i=0}^{r}(2t+2i+1)}{\operatorname{odd}(r!)}
+\quad\hbox{and}\quad D_r(M)=\operatorname{lcm}_t d_{t,r}.
+\]
+
+Let `Q=p^e` be the least odd prime power strictly exceeding `M/3`. The
+`sharp_cutoff` mode first requires the proved finite range
+
+\[
+M\ge101,\qquad 8Q+16\le3M.
+\]
+
+It then enumerates the exact translated-column denominators and certifies
+\(D_{Q-1}(M)=D(M)\), \(D_Q(M)=D(M)/p\), and the loss of the prime power
+`Q` from every later order. An optional `r` reports the actual denominator
+at that order. It does not invoke the R60 CRT construction, whose separate
+range is `M >= 3(2r+5)`.
+
+```sh
+python3 -B scripts/check_harmonic_inverse_grid.py \\
+  --input examples/harmonic-inverse-grid-sharp-m239.json
+python3 -B scripts/check_harmonic_inverse_grid.py \\
+  --input examples/harmonic-inverse-grid-sharp-outside.json
+```
+
+The first command records `M=239`, `Q=81=3^4`, last full order `80`, and
+the first missing factor `3`. The second input lies outside the theorem's
+finite hypothesis and must be rejected. This certificate describes the
+rational harmonic image of the translated corrections. A seed, a real
+remainder estimate, and a nonzero integer form require the additional
+conditions of their own routes.
+
 ```sh
 python3 -B scripts/check_harmonic_inverse_grid.py --self-test
 python3 -B scripts/check_harmonic_inverse_grid.py \
@@ -106,3 +142,14 @@ The implementation is distilled from T2 rounds 058--060 and their exact
 standard-library CPython 3.13.18 verifiers:
 `geometric_harmonic_valuation.py`, `harmonic_inverse_corrections.py`, and
 `harmonic_inverse_grid.py`.
+
+The sharp-cutoff extension is distilled from T2 round 066, fixed at commit
+`50a23d3f2797000639877bbd5878820c5f090bd0` in the authoritative
+`euler-preparation` clone. Its three source files byte-match the T2 working
+copy used for this distillation.
+Its source report has SHA-256
+`2b600b1f77c1719815d68581ee686f566fd87627e80bf6d2934adb60a7f9304d`.
+The proof card has SHA-256
+`b728cf81f679bdd6084087386d9821c41888c7309a1837acd99f91977892e367`,
+and the independent finite verifier has SHA-256
+`99703a7886d4a57773d9f50e285f561ccd50235fae474a263673869197028d41`.

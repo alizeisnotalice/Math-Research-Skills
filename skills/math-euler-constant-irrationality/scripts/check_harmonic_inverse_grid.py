@@ -74,6 +74,44 @@ def odd_lcm(limit: int) -> int:
     return lcm(*range(1, limit + 1, 2))
 
 
+def odd_part(value: int) -> int:
+    """Return the odd part of a positive integer."""
+    if value < 1:
+        raise ValueError("the odd part is only defined here for positive integers")
+    return value >> v2(value)
+
+
+def translated_column_denominators(M: int, r: int) -> list[int]:
+    """R66 denominators d_(t,r), computed by an exact adjacent-window update."""
+    if M % 2 == 0 or not 0 <= r <= (M - 5) // 2:
+        raise ValueError("require odd M and 0 <= r <= (M-5)/2")
+    numerator = 1
+    for value in range(5, 2 * r + 6, 2):
+        numerator *= value
+    denominator, remainder = divmod(numerator, odd_part(factorial(r)))
+    if remainder:
+        raise ArithmeticError("the first translated column is not integral")
+    result = []
+    for t in range(2, (M - 1) // 2 - r + 1):
+        result.append(denominator)
+        denominator, remainder = divmod(denominator * (2 * t + 2 * r + 3), 2 * t + 1)
+        if remainder:
+            raise ArithmeticError("an adjacent translated column update was not integral")
+    return result
+
+
+def translated_grid_denominator(M: int, r: int) -> int:
+    return lcm(*translated_column_denominators(M, r))
+
+
+def sharp_cutoff(M: int) -> tuple[int, int]:
+    """The least odd prime power Q>M/3 and its base prime."""
+    qualifying = [(power, prime_value) for power, prime_value in prime_powers(M) if 3 * power > M]
+    if not qualifying:
+        raise ArithmeticError("no odd prime power lies above M/3")
+    return min(qualifying)
+
+
 def harmonic_table(limit: int) -> list[Q]:
     values = [Q()]
     for index in range(1, limit + 1):
@@ -297,6 +335,52 @@ def certify_seed(raw: dict[str, Any]) -> dict[str, Any]:
             "claim_scope": "Exact finite R58 seed plus R60 arithmetic interface. It does not bound the corrected real remainder and does not prove gamma irrational."}
 
 
+def certify_sharp_cutoff(raw: dict[str, Any]) -> dict[str, Any]:
+    """Certify the finite R66 transition in the actual translated-column image."""
+    permitted = {"mode", "M", "r", "expected"}
+    if set(raw) - permitted:
+        raise ValueError("unrecognized sharp_cutoff input field")
+    M = integer(raw.get("M"), "M")
+    if M < 101 or M % 2 == 0:
+        raise ValueError("R66 sharp cutoff requires odd M >= 101")
+    Q_power, lost_prime = sharp_cutoff(M)
+    if 8 * Q_power + 16 > 3 * M:
+        raise ValueError("R66 sharp-cutoff theorem requires 8Q+16 <= 3M")
+    full = odd_lcm(M)
+    before = translated_grid_denominator(M, Q_power - 1)
+    at = translated_grid_denominator(M, Q_power)
+    if before != full or at * lost_prime != full or at % Q_power == 0:
+        raise ArithmeticError("the enumerated transition does not certify the R66 sharp cutoff")
+    r_value = raw.get("r")
+    selected: dict[str, Any] = {}
+    if r_value is not None:
+        r = integer(r_value, "r")
+        selected_denominator = translated_grid_denominator(M, r)
+        selected.update({
+            "r": r,
+            "grid_denominator": selected_denominator,
+            "full_odd_grid": selected_denominator == full,
+            "missing_from_full_grid": full // selected_denominator,
+        })
+        if r < Q_power and selected_denominator != full:
+            raise ArithmeticError("a pre-cutoff translated image lost an odd denominator")
+        if r >= Q_power and selected_denominator % Q_power == 0:
+            raise ArithmeticError("a post-cutoff translated image retained the lost prime power")
+    return {
+        "mode": "sharp_cutoff",
+        "M": M,
+        "first_lost_power": Q_power,
+        "first_lost_prime": lost_prime,
+        "last_full_order": Q_power - 1,
+        "full_odd_lcm": full,
+        "denominator_at_last_full_order": before,
+        "denominator_at_first_loss": at,
+        "first_loss_factor": full // at,
+        **selected,
+        "claim_scope": "Exact finite R66 denominator transition for translated R59 columns. It records the rational correction image only. It supplies no corrected real-error bound, nonzero gamma form, or irrationality conclusion.",
+    }
+
+
 def certify(raw: dict[str, Any]) -> dict[str, Any]:
     if not isinstance(raw, dict):
         raise ValueError("input must be one JSON object")
@@ -304,8 +388,10 @@ def certify(raw: dict[str, Any]) -> dict[str, Any]:
         result = certify_grid(raw)
     elif raw.get("mode") == "seed":
         result = certify_seed(raw)
+    elif raw.get("mode") == "sharp_cutoff":
+        result = certify_sharp_cutoff(raw)
     else:
-        raise ValueError("mode must be grid or seed")
+        raise ValueError("mode must be grid, seed, or sharp_cutoff")
     expected = raw.get("expected")
     result_text = as_text(result)
     if expected is not None:
@@ -322,6 +408,7 @@ def self_test() -> list[dict[str, Any]]:
         {"mode": "grid", "J": 1, "r": 2, "M": 31, "grid_index": 1},
         {"mode": "grid", "J": 2, "r": 4, "M": 127, "grid_index": -7},
         {"mode": "seed", "h": 4, "J": 1, "r": 2, "odd_seed_multiplier": 1, "integer_harmonic_index": 1},
+        {"mode": "sharp_cutoff", "M": 239, "r": 81},
     ]
     return [certify(case) for case in cases]
 

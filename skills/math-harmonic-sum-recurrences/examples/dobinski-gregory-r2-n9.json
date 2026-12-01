@@ -1,0 +1,7 @@
+{
+  "command": "python3 -B scripts/dobinski_gregory_finite_recurrence.py --rank 2 --through 9 --self-test",
+  "rank": 2,
+  "through": 9,
+  "coefficients": [[1, 0], [0, 1], [1, 0], [1, 1], [2, 2], [5, 4], [13, 10], [36, 29], [109, 90], [359, 295]],
+  "scope": "finite Dobiński/Gregory-analogue coefficients only"
+}

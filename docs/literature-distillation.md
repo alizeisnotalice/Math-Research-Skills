@@ -107,6 +107,8 @@
 
 [Gregory 余项、锐直径上界与 V22 局部传递](project-priority-gregory-and-sharp-diameter-2026-12-01.md)登记两项重点研究的改进、V22 局部算术接口与文献归档复核。
 
+[几何调和滤子与欧式球半径窗口](project-priority-filters-and-radius-windows-2026-12-01.md)登记标准滤子的既约分母障碍、完整网格门槛、乘积与团簇的半径窗口工具。
+
 [Laurent 矩区间、整数尾界与欧式球局部刺穿](project-priority-laurent-and-piercing-2026-12-01.md)登记两项研究的最新工具、V22 局部平方类修正及文献增量核验。
 
 [欧拉常数与中心欧式球技能更新](project-priority-euler-gamma-euclidean-ball-2026-12-01.md)登记短平移非零证书、临界球森林和全半径局部覆盖估计。

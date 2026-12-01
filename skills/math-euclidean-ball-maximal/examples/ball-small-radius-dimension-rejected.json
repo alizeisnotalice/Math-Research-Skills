@@ -1,0 +1,8 @@
+{
+  "dimension": 2,
+  "radius": "1",
+  "epsilon": "1/2",
+  "atoms": [
+    {"point": "0", "mass": "1"}
+  ]
+}

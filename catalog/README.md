@@ -238,7 +238,7 @@
 | [math-prevost-hurwitz-pade-remainder](../skills/math-prevost-hurwitz-pade-remainder/SKILL.md) | Construct and audit Prévost's finite [n/m] exp(-t) Padé coefficients and its signed Euler-constant/Hurwitz-zeta remainder; preserve all auxiliary zeta and logarithm terms. |
 | [math-primary-pseudopolynomial-certificates](../skills/math-primary-pseudopolynomial-certificates/SKILL.md) | 精确核对主伪多项式的有限 binomial 变换、素数乘积整除条件和已给出的全指标前提。 |
 | [math-projective-induction-cocycle-certificates](../skills/math-projective-induction-cocycle-certificates/SKILL.md) | 用有限 Cayley 表和有理相位精确核验图子群上的射影诱导校正、乘子、代表元变换和有限指标维数。 |
-| [math-q-series-rational-approximants](../skills/math-q-series-rational-approximants/SKILL.md) | 对给定有理 q 和 z 生成 Tschakaloff 递推的精确多项式系数，核验有限整数化缩放及余项分离。 |
+| [math-q-series-rational-approximants](../skills/math-q-series-rational-approximants/SKILL.md) | 对给定有理 q 和 z 生成 Tschakaloff 递推或 q-对数的精确有理数据，核验有限整数化缩放、交错余项和已证参数域。 |
 | [math-quantum-permanent-score](../skills/math-quantum-permanent-score/SKILL.md) | Check finite partition-score lower bounds from a supplied nonnegative orbital coefficient profile. |
 | [math-rational-logarithm-independence-gate](../skills/math-rational-logarithm-independence-gate/SKILL.md) | Exactly test whether positive rational inputs have a nontrivial multiplicative power relation, before applying logarithmic-ratio or linear-form results. It does not prove an irrationality exponent or a lower bound. |
 | [math-recurrence-finite-screening](../skills/math-recurrence-finite-screening/SKILL.md) | Exact bounded residual checks for k-Pell multiplicative dependence, decimal k-Lucas concatenations, and unit-constant two-sided recurrences. Never promotes a finite box to a global recurrence theorem. |

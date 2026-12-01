@@ -51,7 +51,7 @@
 - [math-primary-pseudopolynomial-certificates](../../math-primary-pseudopolynomial-certificates/SKILL.md) · 精确核对主伪多项式的有限 binomial 变换、素数乘积整除条件和已给出的全指标前提。
 - [math-syracuse-exact-words](../../math-syracuse-exact-words/SKILL.md) · Verify a supplied finite valuation word for the accelerated positive odd 3x−1 Syracuse map, including its exact source and affine identity. Do not use it to infer predecessor density or a Collatz-type conjecture.
 - [math-ax-schanuel-dimension-defect](../../math-ax-schanuel-dimension-defect/SKILL.md) · 对已明确的平坦联络、模 j、Hodge 周期映射或矩阵指数数据，选择相应 Ax--Schanuel 维数缺陷定理并核对不可省略的几何前提。
-- [math-q-series-rational-approximants](../../math-q-series-rational-approximants/SKILL.md) · 对给定有理 q 和 z 生成 Tschakaloff 递推的精确多项式系数，核验有限整数化缩放及余项分离。
+- [math-q-series-rational-approximants](../../math-q-series-rational-approximants/SKILL.md) · 对给定有理 q 和 z 生成 Tschakaloff 递推或 q-对数的精确有理数据，核验有限整数化缩放、交错余项和已证参数域。
 - [math-function-field-period-transcendence](../../math-function-field-period-transcendence/SKILL.md) · 在已给定的正特征 Drinfeld 模、t-motive 与解析平凡化数据下，定位周期、准周期、第三类周期和 Carlitz 张量周期的条件性超越/代数独立接口。
 
 <a id="analytic-number-theory-special-functions"></a>

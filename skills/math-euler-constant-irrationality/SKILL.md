@@ -21,7 +21,8 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 给定 \(s=1,k=0\) 的 dyadic 整数族和高度上界 | 用[Farey 零输出](references/hasse-prime-cell-zero-output.md)比较全族的端点界、余项上界与 Farey 分离。严格通过则同一尺度所有合格输入都输出 \(A=B=0\)。 |
 | 给定普通指标上的二次权整数形式 | 用[二次权调和符号](references/quadratic-harmonic-forms.md)核对零矩、逐素数对数消去与调和整性。首个逆矩大于双边误差时确定既约形式符号。 |
 | 已知普通整数支撑的目标 \((B,A)\)，或需定向清除给定分母 | 用[调和输出格](references/harmonic-output-image.md)核对网格、构造整数系数及计算定向修正。检查末端素数导致的二进网格例外。 |
-| 调和系数只能支撑于远离起点的窗口，或必须保持逆矩及二进整除性 | 普通窗口用[四项修正](references/harmonic-bulk-output.md)构造输出。带逆矩约束的奇分母用[显式修正格](references/harmonic-inverse-grid.md)核对网格和整数系数。 |
+| 调和系数只能支撑于远离起点的窗口，或必须保持逆矩及二进整除性 | 普通窗口用[四项修正](references/harmonic-bulk-output.md)构造输出。带逆矩约束的奇分母用[显式修正格](references/harmonic-inverse-grid.md)核对网格、首次损失的奇素数幂和整数系数。 |
+| 标准几何滤子同时消去实逆幂和二进正幂 | 用[几何调和滤子](references/harmonic-two-place-filters.md)核对根、实际既约分母和带符号的实余项。只调 \(h,s,k\) 时，任何 \(T\to\infty\) 的参数序列都无法产生小整数形式。 |
 | 已给 \(A,E,S\)，需要在所有奇数乘数中选最小误差 | 用[奇数乘数与稳定候选](references/harmonic-odd-minimum.md)做精确离散优化。相邻尺度的候选用交叉行列式比较，渐近结论另证。 |
 | 从已认证的有理区间排除小分母 | [最小分母证书](references/minimum-denominator-interval.md)给出区间中分母最小的有理数及 Farey 父分数。可直接接入原始对数已消去的 Gregory 区间。 |
 | 给定有限谐和展开、整数权重和多个尺度 | [Euler–Maclaurin 消对数](references/log-cancelled-em-linear-form.md)核对素数赋值与整数余项。[阶数比较](references/log-cancelled-em-order-grid.md)对给定有限组合比较约分后的 \(\lvert q\gamma-p\rvert\)。 |
