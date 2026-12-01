@@ -64,15 +64,15 @@
     {
       "key": "complexity-tensor-transfer",
       "label": "复杂性、张量与离散证明迁移",
-      "route": "通信复杂性、张量复杂性或已命名研究项目的有限迁移接口。",
-      "count": 3
+      "route": "通信复杂性、量子查询、张量复杂性或已命名研究项目的有限迁移接口。",
+      "count": 4
     }
   ],
   "counts": {
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 131,
+    "research-specialists": 132,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
@@ -1996,6 +1996,15 @@
       "path": "skills/math-q-series-rational-approximants/SKILL.md",
       "specialty": "transcendence-diophantine-g-functions",
       "specialty_label": "超越性、丢番图逼近与 G/Mahler 函数"
+    },
+    {
+      "name": "math-quantum-amplitude-search",
+      "title": "量子振幅放大与检索",
+      "description": "分析有限量子检索、Grover 振幅放大和振幅估计。检查给定初始好态概率时的严格成功率、未知标记率的随机迭代、定点相位选择及查找最小值，并区分理想查询和实际电路资源。",
+      "category": "research-specialists",
+      "path": "skills/math-quantum-amplitude-search/SKILL.md",
+      "specialty": "complexity-tensor-transfer",
+      "specialty_label": "复杂性、张量与离散证明迁移"
     },
     {
       "name": "math-quantum-permanent-score",

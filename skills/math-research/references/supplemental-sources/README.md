@@ -21,3 +21,5 @@
 [项目散存文献补充索引](project-literature-recovery-2026-12-01.md)新增中心立方体及早期项目资料的 75 个 SHA-256 身份。
 
 [本机研究稿与版本追溯](local-project-versions-2026-12-01.md)登记 42 个新增 SHA-256 身份。
+
+[量子检索与振幅估计](quantum-amplitude-search-2026-12-01.md)登记两组本机资料的 34 个原件身份并给出实际调用与实验引用范围。

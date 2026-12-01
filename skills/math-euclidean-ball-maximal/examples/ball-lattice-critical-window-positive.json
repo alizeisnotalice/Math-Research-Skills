@@ -1,0 +1,7 @@
+{
+  "dimension": 4096,
+  "grid_side": 2,
+  "offset_s": "1",
+  "root_bits": 96,
+  "log_series_terms": 32
+}

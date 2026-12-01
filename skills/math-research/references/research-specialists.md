@@ -190,8 +190,9 @@
 
 ## 复杂性、张量与离散证明迁移
 
-通信复杂性、张量复杂性或已命名研究项目的有限迁移接口。
+通信复杂性、量子查询、张量复杂性或已命名研究项目的有限迁移接口。
 
+- [math-quantum-amplitude-search](../../math-quantum-amplitude-search/SKILL.md) · 分析有限量子检索、Grover 振幅放大和振幅估计。检查给定初始好态概率时的严格成功率、未知标记率的随机迭代、定点相位选择及查找最小值，并区分理想查询和实际电路资源。
 - [euclidean-tensor-geometry](../../euclidean-tensor-geometry/SKILL.md) · Apply or audit OpenAI family 379 Euclidean tensor prices, Strassen spectral invariants, and common-placement network bounds in arithmetic complexity and combinatorics. 中文触发：欧几里得张量几何、张量价格、渐近谱、跨割下界。Do not use for generic tensor numerics or classical maximal operators without a proved model bridge.
 - [math-discrete-proof-transfer](../../math-discrete-proof-transfer/SKILL.md) · 为固定二叉 Derrida–Retaux/H3、连续 Cantelli、自由边界方格双峰 A022、非负因子 A30/A175、布尔 Fourier 谱维数 A28/A165 审核可迁移引理并制作可独立核验的证书。另用于周期图的有限连通分支与例外顶点预算。不要因同名 Fourier、稳定性或张量术语就迁移结论。
 - [math-logrank-rectangle-rank-halving](../../math-logrank-rectangle-rank-halving/SKILL.md) · 从有限 Boolean 通信矩阵的单色矩形出发，精确核验互补块秩分裂，并把给定矩形或协议分割转为 rank-halving 递归证书。用于审计 Log-Rank 路线的有限接口，不搜索大矩形或认证高秩渐近定理。

@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 302 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 303 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -239,6 +239,7 @@
 | [math-primary-pseudopolynomial-certificates](../skills/math-primary-pseudopolynomial-certificates/SKILL.md) | 精确核对主伪多项式的有限 binomial 变换、素数乘积整除条件和已给出的全指标前提。 |
 | [math-projective-induction-cocycle-certificates](../skills/math-projective-induction-cocycle-certificates/SKILL.md) | 用有限 Cayley 表和有理相位精确核验图子群上的射影诱导校正、乘子、代表元变换和有限指标维数。 |
 | [math-q-series-rational-approximants](../skills/math-q-series-rational-approximants/SKILL.md) | 对给定有理 q 和 z 生成 Tschakaloff 递推或 q-对数的精确有理数据，核验有限整数化缩放、交错余项和已证参数域。 |
+| [math-quantum-amplitude-search](../skills/math-quantum-amplitude-search/SKILL.md) | 分析有限量子检索、Grover 振幅放大和振幅估计。检查给定初始好态概率时的严格成功率、未知标记率的随机迭代、定点相位选择及查找最小值，并区分理想查询和实际电路资源。 |
 | [math-quantum-permanent-score](../skills/math-quantum-permanent-score/SKILL.md) | Check finite partition-score lower bounds from a supplied nonnegative orbital coefficient profile. |
 | [math-rational-logarithm-independence-gate](../skills/math-rational-logarithm-independence-gate/SKILL.md) | Exactly test whether positive rational inputs have a nontrivial multiplicative power relation, before applying logarithmic-ratio or linear-form results. It does not prove an irrationality exponent or a lower bound. |
 | [math-recurrence-finite-screening](../skills/math-recurrence-finite-screening/SKILL.md) | Exact bounded residual checks for k-Pell multiplicative dependence, decimal k-Lucas concatenations, and unit-constant two-sided recurrences. Never promotes a finite box to a global recurrence theorem. |

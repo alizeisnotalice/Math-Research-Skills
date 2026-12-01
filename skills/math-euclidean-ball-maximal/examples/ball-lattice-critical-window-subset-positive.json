@@ -1,0 +1,10 @@
+{
+  "dimension": 4096,
+  "lattice_sparse_indices": [
+    {},
+    {"0": 1}
+  ],
+  "offset_s": "1",
+  "root_bits": 96,
+  "log_series_terms": 32
+}

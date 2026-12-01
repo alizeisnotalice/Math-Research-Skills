@@ -37,7 +37,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 有严格质量阈值的局部见证若包含低方差质量、或近距点对达到指定比例，用[完整合格见证并集](references/full-witness-union-budgets.md)。任一观察点可选择自己的合格见证。
 - 临界距离等于查询半径时，用[凸核心与方向质量](references/critical-convex-core-and-direction.md)处理局部对数凹、中心对称小球和等权正交立方体。有指定近邻关系时，用[势函数与有向环](references/critical-neighbor-potential.md)核对凸组合的距离门槛。
 - 球面概率已证各向次高斯且只研究捕获至少 \(\alpha\) 质量的见证时，用[球面大质量层集](references/spherical-large-mass-budget.md)比较全部半径和截断半径。高维极限需保留质量门槛。
-- 若使用热核比较，先查[平滑球核的两步逐点损失](references/ball-smoothing-heat-comparison.md)。有同尺度小热核缺额的真实见证才使用[全尺度近峰并集](references/near-peak-all-scale-budget.md)。
+- 若使用热核比较，先查[平滑球核的两步逐点损失](references/ball-smoothing-heat-comparison.md)。有同尺度小热核缺额的真实见证用[全尺度近峰并集](references/near-peak-all-scale-budget.md)。高外部质量合格点对可核对单个 dyadic 层的体积费用。
 
 ## 按来源结构和查询半径选上界
 
@@ -57,6 +57,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 若三维的两个原子质量相等，用[全间距最优化证书](references/equal-two-atom-separation-optimizer-3d.md)查归一化的唯一最优间距，并用有理区间核对最高弱型比。一般给定双原子仍用开球并集。
 - 平面圆盘的端点 Sobolev 正则性用[有符号半径带局部化](../math-centered-cube-endpoint-budget/references/signed-band-localization.md)核对有限带输入、局部可积性与绝对连续梯度。适用对象是二维中心圆盘的平均。
 - 实轴有理原子用[精确严格超水平集](references/exact-line-atomic-superlevel.md)枚举全部连续原子块，保留仅在端点相接的开区间孔洞，复算完整测度。
+- 等权有限格点且阈值固定为单原子单位球时，用[临界近邻窗口](references/lattice-critical-window-budget.md)分离最近邻边主项和多点配置误差。保留有限间距与高维主项符号的区别。
 - 给定多维原子子集，用[最小包围半径证书](references/atomic-capture-radius.md)判断其质量能否独立产生严格开球见证，区分直径门槛和多点几何。
 - [直径端点体积夹逼](references/atomic-level-ratio-diameter-bounds.md)给出归一化完整水平集的上下界。对多点见证，用两端点共同邻域的质量控制半径。单点见证用容斥控制重叠。切触的开透镜精确为空。
 - 原子用顶点标签给出时，先用[正交立方体支撑](references/orthogonal-cube-support.md)核对平移、旋转、尺度与 Hamming 距离。稀疏高维输入从双计数公式得到全锚点费用，高维时仅计算实际支撑锚点的局部账本。

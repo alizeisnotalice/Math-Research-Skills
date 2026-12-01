@@ -236,8 +236,9 @@ SPECIALTY_FIELDS = {
     )},
     'complexity-tensor-transfer': {
         'label': '复杂性、张量与离散证明迁移',
-        'route': '通信复杂性、张量复杂性或已命名研究项目的有限迁移接口。',
+        'route': '通信复杂性、量子查询、张量复杂性或已命名研究项目的有限迁移接口。',
         'names': (
+        'math-quantum-amplitude-search',
         'euclidean-tensor-geometry',
         'math-discrete-proof-transfer',
         'math-logrank-rectangle-rank-halving',

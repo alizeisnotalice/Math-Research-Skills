@@ -1,0 +1,14 @@
+{
+  "mode": "translated_prime_parts",
+  "degree": 480,
+  "start": 11520,
+  "prime_cutoff": 12,
+  "expected": {
+    "weight_norm": "1449",
+    "small_prime_error_log2_floors": [
+      -1732,
+      -1725
+    ],
+    "first_prime_with_lower_ge_one": 149
+  }
+}
