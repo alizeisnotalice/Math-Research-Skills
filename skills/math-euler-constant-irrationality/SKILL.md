@@ -17,6 +17,8 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 
 若研究的是素数系数能否逼近目标，先算[有限指标的赋值矩](../math-sondow-log-fractional-certificate/references/finite-prime-moments.md)，再用[多指标加权拟合](../math-sondow-log-fractional-certificate/references/finite-prime-fit.md)核对有限最小误差。记录允许的素数集随指标如何变化。
 
+若输入是 Aptekarev 的递推近似，先用[约分前后的素数赋值](references/aptekarev-reduced-prime-valuations.md)核对留在分母里的素数。比较不同指标或诊断模素数递推时，用[三指标评价矩阵](references/aptekarev-three-shift-rank.md)分别验证有理秩、有限域秩和不可逆的前导系数。出现模素数退化后，再回到同一指标核对实际约分。
+
 ## 按输入路由
 
 - **Sondow 分数部分或对数线性形式：** 用 [Sondow 证书](../math-sondow-log-fractional-certificate/SKILL.md)；有限 \(n\) 只排除列明的有理分母，门槛必须在无穷子列上证明。

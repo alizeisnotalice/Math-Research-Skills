@@ -582,6 +582,9 @@
 - 已采用构件。验证双二次型结构与逐行对角占优，生成并逐项重构有限 SOS。 [math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/references/biquadratic-dd-sos.md)
 - 其余依赖。Keep the finite input contract separate from the algorithmic claim. Any future C03 implementation should enforce its exact moment and rank conditions.
 - [主来源 1](https://arxiv.org/abs/2512.02734) · [主来源 2](https://arxiv.org/pdf/2512.02734v2)
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Active source. Re-read Theorem 2.1 and proof on local pp. 3-4 and the p. 5 conjecture boundary: the exact diagonally-dominant Gram-to-bilinear-SOS construction is the one explicitly distilled in C03 references/biquadratic-dd-sos.md. symmetric M- and B0-biquadratic extensions are excluded conjectures. Corrected the skill attribution to the three authors of the checked v2 and the version of record.。版本 Local arXiv:2512.02734v2 (2025-12-11. 13 physical pages), superseded by the version of record: Yi Xu, Chunfeng Cui, Liqun Qi, Commun. Appl. Math. Comput. (2026), doi:10.1007/s42967-026-00586-7.。页码或卷页 13。 [主来源](https://doi.org/10.1007/s42967-026-00586-7)
 
 ## Sum of Squares Submodularity
 

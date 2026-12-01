@@ -533,6 +533,9 @@
 - 已有技能。The iterative LP/SOCP method starts from DSOS or SDSOS cones and changes bases. Theorem 3.1 gives strict improvement only when the stated positive-definiteness and strict SOS-gap hypotheses hold.。
 - 适用范围。It does not certify the SDP/SOS optimum in finitely many steps. Any use must retain feasibility, basis-update and strict-gap conditions, plus the LP or SOCP direction of the resulting bound.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 1-2 and 7-8: basis-updated DSOS/SDSOS LP/SOCP bounds are monotone, while strict improvement needs the theorem's positive-definite iterate and strict-gap hypotheses and finite convergence is not established. C03 has no basis-pursuit LP/SOCP routine or invocation of these claims.。版本 Local arXiv:1510.01597v2 (2016-01-29. 26 physical pages), A. A. Ahmadi and G. Hall, Sum of Squares Basis Pursuit with Linear and Second Order Cone Programming, Contemporary Mathematics 685 (2017), 27-53.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1510.01597)
 
 ## Sum of squares certificates for stability of planar, homogeneous, and switched systems
 
@@ -558,13 +561,16 @@
 - 适用范围。Use as background only. Individual algorithmic or convergence claims require their cited primary source and its precise assumptions.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
 
-## Theta Bodies for Polynomial Ideals and Graph Cuts
+## A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs
 
 - 原件 1610c4a501d1f46d910a615f1f590a24b5bdf0667ea95b7ed8d50b43a688c302。arXiv:0907.4518v2, 2010-10-15。物理页 4, 5, 6。
 - theta bodies and moment-matrix relaxations。Theorems 2.2 and 2.5 (pp.4--5); optimization discussion (p.6)。
 - 已有技能。Relates TH1 exactness to two-levelness and presents a moment-matrix spectrahedral representation for the theta hierarchy.。
 - 适用范围。Exactness is ideal- and level-dependent; uses must specify generators, quotient relations, and theta level.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 4-6: TH1 exactness is ideal/level dependent and the moment-matrix representation requires quotient-basis and truncation hypotheses. C03 contains no linked component or operational step that invokes this source. The archive paper has four authors, and the earlier heading for this SHA has been corrected to its binary-matroid and cuts title.。版本 Local arXiv:0907.4518v2 (2010-10-15. 23 physical pages): J. Gouveia, M. Laurent, P. A. Parrilo, R. Thomas, A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs, Mathematical Programming 133 (2012), doi:10.1007/s10107-010-0425-z.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s10107-010-0425-z)
 
 ## A Branch and Bound Algorithm for Multiobjective Optimization Problems Using General Ordering Cones
 

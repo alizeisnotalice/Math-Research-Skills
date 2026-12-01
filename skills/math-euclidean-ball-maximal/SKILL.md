@@ -25,6 +25,12 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [仿射平面支撑证书](references/affine-plane-support.md)核对精确仿射维数和投影。平面来源定理的常数依赖来源维数，厚层来源另需估计。
 - [球平均的单尺度热核比较](references/ball-heat-domination.md)认证给定尺度或最小尺度处的显式比较系数。热极大函数的端点估计单独处理。
 
+## 完整有限原子水平集
+
+- [直径端点体积夹逼](references/atomic-level-ratio-diameter-bounds.md)给出归一化完整水平集的上下界。对多点见证，用两端点共同邻域的质量控制半径。单点见证用容斥控制重叠。切触的开透镜精确为空。
+- 原子用顶点标签给出时，先用[正交立方体支撑](references/orthogonal-cube-support.md)核对平移、旋转、尺度与 Hamming 距离。稀疏高维输入从双计数公式得到全锚点费用，高维时仅计算实际支撑锚点的局部账本。
+- 只需一对球的中心交集时，用[透镜包含](references/pair-lens-container.md)核对给定半径和体积比例。重叠多时，改用接收盒细分以利用实际几何。
+
 ## 共点线族与球面方向
 
 - [共点线族的谱证书](references/common-line-frame-gate.md)核对原子落在指定直线上，并用精确 Schur 递推认证方向投影之和的谱上界。对等号和不正交方向都沿同一接口核验。

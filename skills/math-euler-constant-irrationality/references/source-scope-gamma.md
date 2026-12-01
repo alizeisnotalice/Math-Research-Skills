@@ -286,6 +286,9 @@
 - 核对范围。Validated finite factorial-normalized determinant identity and recurrence. Printed (9) and (10)–(11) imply a leading constant one quarter of (3). Under the same recurrence, Tulyakov’s published small branch is of order 16^(-n)/n, so the printed nonzero limit of 16^n g_n is also incompatible with its cited source. Adopt finite algebra only.
 - 依赖与状态。Tulyakov DOI 10.4213/mzm5260 for sequence integrality / Aptekarev–Tulyakov DOI 10.1090/S0077-1554-09-00175-7 for factorial lattice determinants / Tulyakov DOI 10.4213/spm16, eqs. (3)–(4), contradicts printed small-branch scale; actual g branch normalization remains to be established finite determinant replay only; printed asymptotic estimates excluded
 - 调用入口。[精确混合行列式与渐近审计](mixed-log-height-audit.md)
+- 复核记录。2026-12-01T08:40:19+08:00。adopted-local。component。
+- 已采用构件。Generate only finite exact recurrence rows and certify a displayed three-shift determinant/rank over Q or an eligible finite field. Excludes equations (9)--(11), all delta/asymptotic claims, gcd survival, and any irrationality conclusion。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/aptekarev-three-shift-rank.md)
+- 采用范围。arXiv:0902.1768v2 (2009-02-28); no journal version verified in the canonical audit。物理页 arXiv physical p. 3, recurrence (8), with the printed p/q/r initial data。 [主来源](https://arxiv.org/abs/0902.1768)
 
 ### 32 · On Rational Approximations to Euler's Constant and to γ + log(q)
 
@@ -322,6 +325,9 @@
 - 本机原文定位。local arXiv PDF p. 5, Theorem 1 and (14)–(15); p. 8, Lemma 1/(16)–(17); p. 14, Theorem 2 and Corollary 4
 - 核对范围。For rational a_1,a_2,b with a_1−a_2∉Z, a_i&gt;−1,b&gt;0, Theorem 1 approximates Γ(a_2+1)/(Γ(a_1+1)b^(a_2−a_1)). The exact integer scaling includes μ_{n}^{a_2−a_1}μ_{2n}^{a_2} and n!, and the paper explicitly says its linear forms do not prove irrationality of the quotient. Euler γ occurs only as a limit/differentiation case giving explicit Aptekarev numerators, not as a proof of γ irrationality.
 - 依赖与状态。multiple Jacobi–Laguerre polynomial integral R_n (PDF p. 8, (16)–(17)) / asymptotics and arithmetic scaling in Theorem 1 (PDF p. 5) / coalescing-parameter derivative leading to the digamma/γ formula in Theorem 2 and Corollary 4 (PDF p. 14) / formal statement/version check only formal-version-citation-checked; retain the parameterized Gamma-quotient normalization, no γ-only irrationality component
+- 复核记录。2026-12-01T08:40:19+08:00。adopted-local。component。
+- 已采用构件。Use the Euler-constant recurrence and its explicit finite numerator and denominator formulas to audit prime valuations before and after a displayed gcd reduction. It records finite divisibility only, never an irrationality or asymptotic claim。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/aptekarev-reduced-prime-valuations.md)
+- 采用范围。arXiv:1010.0429v2 (2010-12-09); Indagationes Mathematicae 20(4) (2009), 583-601。物理页 arXiv physical pp. 5, 14, Theorem 1, Theorem 2 and Corollary 4。 [主来源](https://arxiv.org/abs/1010.0429)
 
 ### 41 · Rational approximations for values of derivatives of the Gamma function
 

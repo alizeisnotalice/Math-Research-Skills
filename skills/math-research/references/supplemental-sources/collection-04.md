@@ -41,6 +41,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:34-40). the installed skill does not invoke Theorem 1.3 or Corollaries 5.3-5.4. Archive SHA and 25-page extent were recomputed locally. Published identity/citation rechecked at the primary arXiv record.。版本 arXiv:1709.00022v3 (14 Feb 2018). published as A. Dixit and B. Maji, Proc. R. Soc. Edinb. A 150 (2020), 741-769, DOI 10.1017/prm.2018.146。页码或卷页 25。 [主来源](https://arxiv.org/abs/1709.00022)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 1, 8, 17, and 18: Theorem 1.3 and Corollaries 5.3-5.4 provide a conditional/disjunctive gamma route through generalized Lambert series, not an isolated gamma result. The current Wave31 skill invokes none of these statements and has no proof of the additional set condition or elimination of companion series.。版本 Local PDF rehashed as arXiv:1709.00022v3 (14 Feb 2018), 25 pages. published as Dixit--Maji, Proc. R. Soc. Edinb. A 150 (2020), 741-769, DOI 10.1017/prm.2018.146.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1709.00022)
 
 ## P13b · Generalized Lambert series, Raabe's integral and a two-parameter generalization of Ramanujan's formula for $\zeta(2m+1)$
 
@@ -52,6 +55,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:42-48). the installed skill does not invoke Theorems 1.3/1.10 or Corollaries 1.14-1.15. Archive SHA and 48-page extent were recomputed locally. version rechecked at the primary arXiv record.。版本 arXiv:1801.09181v1 (28 Jan 2018)。页码或卷页 48。 [主来源](https://arxiv.org/abs/1801.09181)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 1, 5, 11, and 36: Theorems 1.3/1.10 and Corollaries 1.14-1.15 yield relations/disjunctions involving gamma and additional quantities, not gamma irrationality. The current Wave31 skill invokes none of those statements, and no arithmetic separation of the companion constants has been supplied.。版本 Local PDF rehashed as arXiv:1801.09181v1 (28 Jan 2018), 48 pages. arXiv currently lists v1 only and no journal reference.。页码或卷页 48。 [主来源](https://arxiv.org/abs/1801.09181)
 
 ## P24a · The linear independence of 1, ζ(2), and L(2,χ₋₃)
 
@@ -63,6 +69,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:50-56). the installed skill does not invoke Theorem A or §§13/14.5. Archive SHA and 218-page extent were recomputed locally. version/status rechecked at the primary arXiv record.。版本 arXiv:2408.15403v2 (16 Sep 2024. submitted version, comments welcome)。页码或卷页 218。 [主来源](https://arxiv.org/abs/2408.15403)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 1, 3, 171, and 187: Theorem A and sections 13/14.5 use specific Zagier G-functions and arithmetic-holonomy data to establish a relation among 1, zeta(2), and L(2,chi_-3). The current Wave31 gamma skill invokes no such theorem and has no gamma-specific holonomic family, denominator type, singularity control, or holonomy inequality.。版本 Local PDF rehashed as arXiv:2408.15403v2 (16 Sep 2024), 218 pages. arXiv identifies it as the submitted version, comments welcome, with no journal reference.。页码或卷页 218。 [主来源](https://arxiv.org/abs/2408.15403)
 
 ## P24b · Arithmetic holonomy bounds and effective Diophantine approximation
 
@@ -85,6 +94,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:65-75). the installed skill does not invoke Theorems 6-8/19 or the proposed section-11 route. Archive SHA and 15-page extent were recomputed locally. version rechecked at the primary arXiv record.。版本 arXiv:2507.03058v1 (3 Jul 2025)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2507.03058)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 1, 4, and 14: Theorems 6-8 and 19 concern harmonic-number Dirichlet-series poles/constants, while section 11 only suggests a possible gamma route and relevant assertions are not supplied with complete proofs. The current Wave31 skill does not invoke those statements or the Laurent-coefficient suggestion.。版本 Local PDF rehashed as arXiv:2507.03058v1 (3 Jul 2025), 15 pages. arXiv currently lists only v1 and no journal reference.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2507.03058)
 
 ## P26 · Three notes on Ser's and Hasse's representations for the zeta-functions
 
@@ -96,6 +108,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。Route is supplied solely by the supplemental citation index (collection-04.md:77-84). the installed SKILL.md and its local reference interfaces do not invoke Theorem 1 or equations (93)-(105). Archive SHA and 45-page extent were recomputed locally. Published identity/citation rechecked at the primary arXiv record.。版本 arXiv:1606.02044v5 (20 Mar 2018). published as I. V. Blagouchine, Integers 18A (2018), Art. A3, pp. 1-45。页码或卷页 45。 [主来源](https://arxiv.org/abs/1606.02044)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 1, 3, 9, 28-29: Theorem 1 and (93)-(105) give Hasse/Ser zeta and rational-term gamma series, but no denominator-growth or nonzero integer-linear-form mechanism. The current Wave31 skill and its reference interfaces do not invoke that theorem or those equations. the route remains a citation rather than a dependency.。版本 Local PDF rehashed as arXiv:1606.02044v5 (20 Mar 2018), 45 pages. arXiv identifies the published version as Blagouchine, Integers 18A (2018), Art. A3, 1-45.。页码或卷页 45。 [主来源](https://arxiv.org/abs/1606.02044)
 
 ## Q03 · An arithmetic criterion for the values of the exponential function
 

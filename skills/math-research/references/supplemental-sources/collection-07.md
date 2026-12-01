@@ -25,6 +25,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。Route is supplied solely by the supplemental citation index (collection-07.md:14-25). the installed skill does not invoke a selected Beukers-integral parameter tuple, its telescoping certificate, or its normalization proof. Archive SHA and 21-page extent were recomputed locally. version rechecked at the primary arXiv record.。版本 arXiv:2101.08308v1 (20 Jan 2021)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 1, 14, and 18: this is a Beukers-integral candidate-search framework, and no selected parameter tuple is supplied with a reproducible telescoping certificate, proved integer normalization, and normalized decay. The current Wave31 skill invokes no selected tuple or proof artifact from this paper.。版本 Local PDF rehashed as arXiv:2101.08308v1 (20 Jan 2021), 21 pages. arXiv currently lists v1 only and no journal reference.。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308)
 
 ## EXT-0013 · Irrationality Measures, Irrationality Bases, and a Theorem of Jarnik
 

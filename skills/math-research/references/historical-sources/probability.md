@@ -674,6 +674,9 @@
 - 已有技能。Exploration-Biased Sampling is a bounded-mean, unit-variance Gaussian fixed-confidence procedure. Its expected stopping-time asymptotic statement uses an explicitly chosen threshold and optimal-weight subroutine.。
 - 适用范围。The source does not license a generic bandit guarantee. The listed bounds depend on the Gaussian model, the restricted mean class, the exact allocation weights, and the stated confidence threshold.。
 - 相关技能。[probability-bandit-information-bounds](../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Gaussian fixed-confidence best-arm identification. card checks the characteristic-time allocation, Theorems 5-6, and the Proposition 15 range audit. Its Gaussian allocation regularity is contextual and cannot be promoted to Bernoulli-KL RKHS regret.。版本 archive SHA-256 rechecked. AISTATS 2022, PMLR 151:10078-10109. local 32-page proceedings-plus-appendices version。页码或卷页 32。 [主来源](https://proceedings.mlr.press/v151/barrier22a.html)
 
 ## On the Number of Successes in Independent Trials
 
@@ -882,6 +885,9 @@
 - 已有技能。For iid edge weights on Z² with F(0)=p_c, this source gives mean and variance comparisons involving F^{-1}(p_c+2^{-k}) and a CLT in the divergent-variance regime. The current FPP route records this source family.。
 - 适用范围。The result is critical planar Z² FPP with its eta_0 moment hypotheses. It does not cover general dimension, F(0) different from p_c, or arbitrary dependent weights.。
 - 相关技能。[probability-first-passage-growth](../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C091 2D square-lattice critical-FPP comparator: inverse-quantile mean/variance and limit-law scope. planar RSW/invasion machinery does not transfer to 3D Bernoulli edge FPP.。版本 local arXiv:1505.07544v2 (15 Aug 2015). published Ann. Probab. 45 (2017), 2941–2970, DOI 10.1214/16-AOP1129。页码或卷页 28。 [主来源](https://arxiv.org/abs/1505.07544)
 
 ## Bigeodesics in first-passage percolation
 
@@ -1138,6 +1144,9 @@
 - 已有技能。The paper proves that the exponential entropy functional of one-dimensional projections of a log-concave vector is a 1/5-seminorm and formulates reverse-entropy-power conjectures.。
 - 适用范围。The result uses log-concavity and one-dimensional projections. The discussed reverse EPI assertions are explicitly conjectural in the consulted introduction.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Adopted theorem role: the target's entropy interface uses the reverse-EPI/seminorm conclusion while retaining its limits. Re-read pp. 2-4: the setup is symmetric log-concave X. the full entropy norm is a conjecture, while the stated result gives a universal kappa-seminorm (the target records kappa=1/5). It is not a norm-moment comparison.。版本 Local file rehashed as the complete published Studia Mathematica 235(1) (2016), 17-30, DOI 10.4064/sm8418-6-2016. 14 physical pages.。页码或卷页 14。 [主来源](https://doi.org/10.4064/sm8418-6-2016)
 
 ## A Short Proof of Paouris' Inequality
 
@@ -1474,6 +1483,9 @@
 - 已有技能。Theorems A--B compare iid stopping values with expected maxima, including best finite-horizon constants and a bounded-support additive comparison.。
 - 适用范围。The source is for iid observations and the specified stopping class. It does not provide a prophet inequality under dependence or arbitrary arrival information.。
 - 相关技能。[probability-prophet-online-selection](../../../probability-prophet-online-selection/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The archive SHA-256 and 10-page extent were recomputed. The published article’s identity, citation, and Theorem A opening statement were checked. The active method guide directly uses M0034 only for the finite-n IID one-choice comparison and separately confines Theorem B to bounded support. it explicitly rejects a fixed-law/varying-law or multi-choice transfer. This is an actual, narrowly gated theorem dependency.。版本 Hill and Kertz, Annals of Probability 10(2) (1982), 336-345, DOI 10.1214/aop/1176993861。页码或卷页 10。 [主来源](https://doi.org/10.1214/aop/1176993861)
 
 ## Stochastic Optimal Control: The Discrete-Time Case
 

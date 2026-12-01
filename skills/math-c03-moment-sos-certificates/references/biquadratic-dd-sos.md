@@ -2,15 +2,14 @@
 
 ## Source and verified locus
 
-This package distils only Theorem 2.1 of Xiaoyu Xu, Qianqian Xu, Ying Hua,
-and Qingzhi Yang, *Sum of Squares Decompositions for Structured Biquadratic
-Forms*, arXiv:2512.02734v2 (11 December 2025).  The source used for this
-review is the 13-physical-page local PDF with SHA-256
+The implementation uses Theorem 2.1 of Yi Xu, Chunfeng Cui, and Liqun Qi,
+*Sum of Squares Decompositions for Structured Biquadratic Forms*,
+arXiv:2512.02734v2 (11 December 2025). The local 13-page PDF has SHA-256
 `0866821532b1970e753a4228b30402966ff9a495bb954c2fbecf01d728c1c1ab`.
-The theorem and its matrix argument occur on pp. 3--4.  Page 5 labels the
-M-biquadratic and B0-biquadratic extensions as conjectures and they are
-excluded here.  Primary record: <https://arxiv.org/abs/2512.02734>; PDF:
-<https://arxiv.org/pdf/2512.02734v2>.
+The matrix argument appears on physical pp. 3–4. Page 5 states open
+questions for symmetric M- and B0-biquadratic tensors. The version of record
+appeared in *Communications on Applied Mathematics and Computation* on
+4 June 2026. [Local manuscript version](https://arxiv.org/pdf/2512.02734v2) · [Version of record](https://doi.org/10.1007/s42967-026-00586-7)
 
 ## Input
 

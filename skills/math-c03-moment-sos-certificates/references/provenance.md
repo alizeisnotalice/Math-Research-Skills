@@ -25,7 +25,7 @@
 |E1855|07_Marteau-Ferey_2022_Second order conditions to decompose smooth functions as sum.pdf|P-8923b13567cdc945|adjacent|研究一般Cp非负光滑函数分解为Cp−2平方和的二阶充分条件；比多项式SOS更一般，局部零集增长条件可迁移到连续函数优化，但对象不是多项式证书。|
 |E1856|08_Blekherman_2022_Moments, Sums of Squares, and Tropicalization.pdf|P-c69301c3bf0d071d|direct|直接研究半代数集上截断矩锥与伪矩锥及其热带化，描述与SOS对偶相关的不等式及其区分非负锥与SOS锥的能力。|
 |E1857|09_Cui_2025_Postive Semidefinite and Sum of Squares Biquadratic Polynomi.pdf|P-2c37bb1f76571f69|direct|主定理将双二次多项式PSD和SOS问题等价化，并包含小维度PSD必为SOS结论，直接属于SOS判定及证书理论。|
-|E1858|38_Hillar_2007_Sums of squares over totally real fields are rational sums o.pdf|P-29d9cc78afbc0a90|direct|研究有理系数多项式的Gram矩阵可有理化条件以及totally real域上的SOS分解，直接关乎精确代数SOS证书。|
+|E1858|38_Hillar_2007_Sums of squares over totally real fields are rational sums o.pdf|P-29d9cc78afbc0a90|direct|证明有理系数多项式若已在全实数域上表示成平方和，则可转成有理系数的平方和。适用前提是给定全实数域上的平方和表示。|
 |E1859|14_Blekherman_2021_Sums of Squares_ A Real Projective Story.pdf|P-c094abf5ecebdbb2|adjacent|围绕实射影几何回顾SOS、非负性、表示数及乘子次数问题；主题相邻且有概念迁移价值，但主要是几何综述，非中心矩/SOS层级算法来源。|
 |E1860|01_Ahmadi_2026_Disjunctive Sum of Squares.pdf|P-6e6581b0fab0b523|direct|提出disjunctive Positivstellensatz，将非负性的单一代数恒等式替换为多条恒等式并控制各SOS项次数，直接改进SOS正性证书复杂度。|
 |E1861|24_Després_2018_Computation of sum of squares polynomials from data points.pdf|P-6dda9eb6ba37d6c6|direct|给出从数据点计算逼近SOS多项式的算法，并以严格凸/coercive函数性质证明一元Lukacs情形的唯一解及多元近似存在性，直接研究SOS构造。|
@@ -46,6 +46,14 @@
 |E1876|35_Omar_2011_Strong nonnegativity and sums of squares on real varieties.pdf|P-7a1ce94061d07ce4|direct|研究实簇上的强非负性与SOS表示，并通过奇异性解释theta-body凸包层级的收敛障碍，直接扩展实簇SOS证书理论。|
 |E1877|05_Gärtner_2026_Sums of squares in polynomial time.pdf|P-3ed63c5366958e68|direct|以位复杂度证明SOS锥弱成员问题可多项式时间判定，并给出近似最近SOS多项式算法，是SOS可计算性核心结果。|
 |E1878|26_Cifuentes_2018_Sums of squares in Macaulay2.pdf|P-5659ca453b711d0e|adjacent|描述Macaulay2中SOS分解、Gram矩阵有理化、外部SDP求解器与商环优化接口；是实现/工具论文，能迁移到证书工作流但不提供新的通用定理。|
+
+## 当前采用范围
+
+Xu、Cui 与 Qi 的对角占优双二次型构造已接入精确证书。实射影簇上的
+Pythagoras 数、Laplagne 的符号面约化、Hillar 的有理下降、有限群代数的
+Hermitian 平方和以及 DSOS/SDSOS 的换基迭代是边界或邻近方法。表中的
+主题分类保留旧资料的分工，实际调用见[双二次型构造](biquadratic-dd-sos.md)
+和逐篇来源索引。
 
 ## 实际阅读卡
 

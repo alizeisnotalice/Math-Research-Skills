@@ -80,6 +80,26 @@ class ReviewRecordsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate reviewed route"):
             source("duplicated.md", review, f"- 复核处置。{FIRST}。citation-only。{route},{route}。")
 
+    def test_existing_methods_keep_dependency_and_context_distinct(self):
+        route = f"math-c01-semidefinite-lifting@{'b' * 64}"
+        dependency = source("used.md", f"- 复核记录。{FIRST}。existing。dependency。",
+                            f"- 复核处置。{FIRST}。existing-method-rechecked。{route}。")
+        context = source("background.md", "- 依赖复核。历史结论。",
+                         f"- 复核记录。{FIRST}。existing。context。",
+                         f"- 复核处置。{FIRST}。existing-context-reviewed。{route}。")
+        self.assertEqual(dependency.classification, "existing")
+        self.assertEqual(dependency.review_disposition, "existing-method-rechecked")
+        self.assertTrue(dependency.dependency_rechecked)
+        self.assertFalse(dependency.adoption_recorded)
+        self.assertEqual(context.classification, "existing")
+        self.assertEqual(context.review_disposition, "existing-context-reviewed")
+        self.assertFalse(context.dependency_rechecked)
+
+    def test_existing_method_review_cannot_have_an_empty_route(self):
+        with self.assertRaisesRegex(ValueError, "requires an installed skill route"):
+            source("unrouted.md", f"- 复核记录。{FIRST}。existing。dependency。",
+                   f"- 复核处置。{FIRST}。existing-method-rechecked。-。")
+
     def test_review_requires_time_zone(self):
         with self.assertRaisesRegex(ValueError, "requires a time zone"):
             source("invalid.md", "- 复核记录。2026-11-26T12:00:00。citation。citation。")

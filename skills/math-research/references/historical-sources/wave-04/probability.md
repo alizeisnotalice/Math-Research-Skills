@@ -2120,6 +2120,9 @@
 - 已有技能。For critical triangular-lattice FPP with F(0)=1/2, gives an almost-sure logarithmic time-constant limit and, under an added moment condition, a normalized variance limit.。
 - 适用范围。The statement is for the triangular critical model and its distributional assumptions; it does not state a universal constant for noncritical or general planar FPP.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C091 triangular-lattice critical vertex-FPP comparator: logarithmic time constant/variance scope. does not transfer to the 3D Bernoulli edge-FPP target.。版本 local arXiv:1904.12009v1 (26 Apr 2019). published Ann. Appl. Probab. 33(3) (2023), 1701–1731, DOI 10.1214/22-AAP1808。页码或卷页 29。 [主来源](https://arxiv.org/abs/1904.12009)
 
 ## Variational Formulas and Cocycle Solutions for Directed Polymer and Percolation Models
 
@@ -3032,6 +3035,9 @@
 - 已有技能。Coefficientwise positivity, copositivity, and polynomial multiplier/divisor conditions.。
 - 适用范围。Real-polynomial orthant results do not make nonnegative-real PGF factors integral or Boolean.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。G26.04 conditional positive-multiplier/root-angle method: Corollary 2.7 requires a real univariate Q with no nonnegative real zero. it is not a factor-classification result.。版本 Pacific Journal of Mathematics 29(3) (1969), 641–652. complete 15-page official issue extract. DOI 10.2140/pjm.1969.29.641.。页码或卷页 15。 [主来源](https://doi.org/10.2140/pjm.1969.29.641)
 
 ## Factorizations of polynomials with integral non-negative coefficients
 
@@ -3056,6 +3062,9 @@
 - 已有技能。Mahler measure and its lower-bound problem for noncyclotomic monic polynomials.。
 - 适用范围。Root-geometry bounds require their integer and monic assumptions and do not classify convolution factors.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。Adjacent Mahler-measure context only: its theorem assumes monic Z[z], nonzero constant term, and non-cyclotomicity. no transfer to arbitrary nonnegative-real A175 factors is used.。版本 Canadian Mathematical Bulletin 34(2) (1991), 186–195. complete 10-page publisher PDF. DOI 10.4153/CMB-1991-030-5.。页码或卷页 10。 [主来源](https://doi.org/10.4153/CMB-1991-030-5)
 
 ## Monic polynomials in Z[x] with roots in the unit disc
 
@@ -3072,6 +3081,9 @@
 - 已有技能。Globally nonnegative forms versus sums of squares in ternary-sextic and quaternary-quartic cases.。
 - 适用范围。Pointwise nonnegativity of forms differs from coefficientwise nonnegativity. This is a cautionary auxiliary source.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。Cautionary real-algebraic context only: global pointwise PSD/SOS cone statements, including the printed Theorem 7.1 discrepancy, do not assert coefficientwise nonnegativity or A175 convolution factorization.。版本 arXiv:1010.3465v2, revised 8 Feb 2012. 17-page author manuscript. published JAMS 25(3) (2012), 617–635, DOI 10.1090/S0894-0347-2012-00733-4.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1010.3465v2)
 
 ## Nonnegative Weak Tilings and the Coven–Meyerowitz Condition (T2)
 
@@ -3080,6 +3092,9 @@
 - 已有技能。Finite-cyclic nonnegative weak tilings and weak complements.。
 - 适用范围。The examples are weighted cyclic constructions and do not settle ordinary 0–1 factorization.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。G26.06/G26.04 context only: finite-cyclic rational weak complements and T1/T2 failures. the actual construction is explicitly non-positive-definite and supplies no ordinary nonnegative-real PGF factor classification.。版本 arXiv:2611.13593v1, submitted 10 Nov 2026. 26-page preprint.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2611.13593v1)
 
 ## On a Property of Polynomials of Circle Division
 
@@ -3104,6 +3119,9 @@
 - 已有技能。A cyclotomic-divisor decision procedure for sparse integer polynomials.。
 - 适用范围。It accepts integer coefficient–exponent input and cannot be applied directly to arbitrary real PGF factors.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。G26.04 screening method: sparse Z[x] coefficient–exponent input, with fixed term count, for detecting cyclotomic divisors of the target mask only. it does not apply to arbitrary real factors.。版本 Author manuscript dated 30 Aug 2002, 11 pages. published Mathematics of Computation 73(246) (2004), 957–965, DOI 10.1090/S0025-5718-03-01589-8.。页码或卷页 11。 [主来源](https://doi.org/10.1090/S0025-5718-03-01589-8)
 
 ## On the factorization of certain probability distributions
 
@@ -3144,6 +3162,9 @@
 - 已有技能。The unfair 0–1-polynomial conjecture and a narrow factor family.。
 - 适用范围。Its conclusions concern that family. Reported numerical computations are not a global resolution.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。G26.05: the restricted factor P=x^5+a x^2+1, 0<a<1. confirms only this family and retains its recurrence/resultant/numerical proof scope.。版本 arXiv:2209.09843v1, 20 Sep 2022. 46-page preprint (also Research Square DOI 10.21203/rs.3.rs-2112506/v1).。页码或卷页 46。 [主来源](https://arxiv.org/abs/2209.09843v1)
 
 ## Sharp Diameter Bounds for Nonnegative Cyclotomic Multiples
 
@@ -3328,6 +3349,9 @@
 - 已有技能。It formulates an open general Z_p-norm bound while proving special unconditional and conditional covering estimates.。
 - 适用范围。The conjectural arbitrary log-concave statement is not a callable theorem. Apply only the explicitly proved unconditional or assumed-Sudakov branches.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Adopted theorem role: the target's Z_p-norm and covering interfaces use the unresolved general problem, the unconditional theorem, and Proposition 14. Re-read pp. 2-4 and 12-13: general bounds remain posed as problems. Proposition 14 needs an L2-Sudakov-minoration constant C_X and has covering radius e C_X/sqrt(p), not e C_X sqrt(p).。版本 Local file rehashed as arXiv:1711.02214v1 (6 Nov 2017), 14 pages. journal reference Zapiski Nauchnyh Seminarov POMI 457 (2017), 211-225, reprinted J. Math. Sci. 238 (2019), 484-494, DOI 10.1007/s10958-019-04252-7.。页码或卷页 14。 [主来源](https://arxiv.org/abs/1711.02214)
 
 ## Orlicz Centroid Bodies
 
@@ -3344,6 +3368,9 @@
 - 已有技能。Defines a generalized Lp-centroid-body family and states Brunn–Minkowski-type inequalities for its dual quermassintegrals.。
 - 适用范围。A convex-geometric body inequality is usable only with its specified body class and polarity conventions; it does not by itself provide a moment comparison for an arbitrary log-concave law.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Historical near-topic only: the target has no card or method interface adopting a theorem from this article. Its visible abstract concerns general L_p centroid bodies and dual quermassintegrals, not the probabilistic Z_p(mu) interface. The route was explicitly checked. no mathematical dependency is asserted from this incomplete local fragment.。版本 Local file rehashed. it is a 2-page identity fragment whose first page is the published Mathematical Inequalities & Applications 18(1) (2015), 39-49, DOI 10.7153/mia-18-02. No preprint version is used by the target route.。页码或卷页 2。 [主来源](https://doi.org/10.7153/mia-18-02)
 
 ## Sudakov-type minoration for log-concave vectors
 
@@ -3368,6 +3395,9 @@
 - 已有技能。Uses monotone transport to obtain quantitative transport inequalities and applications including a Brascamp–Lieb variance inequality.。
 - 适用范围。The cost, regularity and integrability assumptions on the potential must be checked; a result for the displayed transport class is not an unrestricted Wasserstein or Poincaré inequality.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Adopted theorem role: the target method explicitly uses Proposition 1, Theorem 3 and Proposition 5. Re-read local PDF pp. 2-4: the Bregman cost is c_V, the quantitative remainder requires the stated same-barycenter condition, and the variance refinement has its own vector-centering hypothesis. It is not a Z_p enlargement theorem.。版本 Local file rehashed as arXiv:1504.06147v2 (13 Jun 2016), 22 pages. published Canadian Journal of Mathematics 69(3) (2017), 481-501, DOI 10.4153/CJM-2016-046-3.。页码或卷页 22。 [主来源](https://doi.org/10.4153/CJM-2016-046-3)
 
 ## Transport proofs of weighted Poincaré inequalities for log-concave distributions
 
@@ -3384,6 +3414,9 @@
 - 已有技能。Gives two-sided expectation estimates for coordinate order statistics under centered log-concave assumptions, with separate unconditional and isotropic ranges.。
 - 适用范围。The decorrelation, centering, coordinate and k-range assumptions must remain explicit; the theorem does not imply an arbitrary-norm bound.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Adopted theorem role: the target method's order-statistics interface uses Theorem 2 and Theorems 4-5. Re-read local PDF pp. 2-5: Theorem 2 assumes pairwise tail decorrelation (with c(alpha)=[36(5+4 alpha)(1+2 alpha)]^-1). the mean-zero log-concave order-statistic bounds require uncorrelated coordinates, and the general upper expectation uses t*(k-1/2 k^(5/6),X).。版本 Local file rehashed as arXiv:1901.01587v1 (6 Jan 2019), 25 pages. later in Geometric Aspects of Functional Analysis, LNM 2266 (2020), 65-94, DOI 10.1007/978-3-030-46762-3_3.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1901.01587)
 
 ## Weak and strong moments of random vectors
 
@@ -3400,6 +3433,9 @@
 - 已有技能。Compares the p-th ℓr-norm moment to its mean and weak p-th moment for log-concave vectors, with a factor proportional to r.。
 - 适用范围。The conclusion concerns ℓr norms and has r-dependence; it cannot be promoted to dimension-free arbitrary-norm weak/strong comparability.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Adopted theorem/scope role: the target's C153 map and M0259 card use Theorem 2 (and finite-dimensional Theorem 5) for the finite-r log-concave weak/strong moment comparison with factor C r. Re-read local PDF pp. 2-4: r must be finite and the factor is not uniform, so it remains a limitation witness rather than a proof of C153.。版本 Local file rehashed as arXiv:1501.01649v2 (2 Nov 2015), 14 pages. arXiv identifies v2 and the published Proc. Amer. Math. Soc. 144 (2016), 3597-3608, DOI 10.1090/proc/13003.。页码或卷页 14。 [主来源](https://arxiv.org/abs/1501.01649)
 
 ## Cutoff for the Ising Model on the Lattice
 
@@ -4200,6 +4236,9 @@
 - 已有技能。The paper analyzes a greedy matching policy when a sample supplies limited distributional information, with a stated order-oblivious vertex-arrival ratio.。
 - 适用范围。The result is restricted to the announced graph and arrival setting and one-sample information model. It is not a general distribution-known prophet theorem.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The archive SHA-256 and 34-page extent were recomputed. The official v4 text was read for the one-sided bipartite vertex-arrival and sample-prefix model. The current S011 gate admits only Theorem 2.6’s independent-sample greedy matching guarantee p(1-p)/(1+p), optimized at p=sqrt(2)-1. it excludes adversarial-prefix and ex-ante/OCRS transfers. This is an actual scoped dependency.。版本 arXiv:2104.05771v4 (26 Dec 2021)。页码或卷页 34。 [主来源](https://arxiv.org/abs/2104.05771)
 
 ## Optimal Online Contention Resolution Schemes via Ex-Ante Prophet Inequalities
 
@@ -4280,6 +4319,9 @@
 - 已有技能。For IID values and a single selected item, it gives a quantile-policy characterization against the average of the top ℓ order statistics and discusses a separate static-threshold k-versus-ℓ objective.。
 - 适用范围。Its top-ℓ denominator, IID assumption, and quantile-access policy must remain explicit. The locally identified draft has no externally verified version here.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The archive SHA-256 and 46-page extent were recomputed. The official v2 text identifies the IID top-ell benchmark and distinguishes the k-selection asymptotic result from the static-threshold policy result. The active S015 gate uses only the finite IID tail-q=ell/n static-threshold lower certificate with tie randomization and explicitly excludes exact limits, tightness, and a maximum-prophet substitution. This is an actual, narrowly scoped dependency.。版本 arXiv:2408.07616v2 (10 Jan 2025)。页码或卷页 46。 [主来源](https://arxiv.org/abs/2408.07616)
 
 ## Prophet Inequality: Order Selection Beats Random Order
 
@@ -4288,6 +4330,9 @@
 - 已有技能。It treats independent known reward distributions when the seller may choose an arrival order and analyzes a restricted algorithmic class.。
 - 适用范围。The order-selection privilege differs from random order and adversarial fixed order. Its result must not be presented as a standard prophet-secretary guarantee.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The archive SHA-256 and 38-page extent were recomputed. The official v2 source was read at its model/theorem introduction: it separates order selection from random-order prophet secretary. The current S007 gate retains only the finite-support universal-expected-competitive-to-tailwise-ASD LP-duality equivalence, and excludes continuous-support, sample-limited, multi-choice, and numerical-ratio transfers. This is an actual scoped dependency.。版本 arXiv:2211.04145v2 (22 May 2023)。页码或卷页 38。 [主来源](https://arxiv.org/abs/2211.04145)
 
 ## Prophet Secretary and Matching: the Significance of the Largest Item
 
@@ -4368,6 +4413,9 @@
 - 已有技能。It studies IID online selection constrained to at most k posted-price thresholds and compares it with fixed and dynamic pricing.。
 - 适用范围。The finite-price restriction, IID input law and stated sales benchmark must be kept; its numerical small-k results are not universal threshold guarantees.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The archive SHA-256 and 49-page extent were recomputed. Official arXiv metadata identifies the local manuscript as v3. The active method guide contains no M0059 theorem, construction, or proof gate. its source ledger records it as acquired but not read. Its limited-number-of-threshold IID pricing model is relevant historical context only, not a dependency for the presently admitted online-selection claims.。版本 arXiv:2210.05634v3 (14 Aug 2023). local 49-page file has the matching 15 Aug 2023 date。页码或卷页 49。 [主来源](https://arxiv.org/abs/2210.05634)
 
 ## The Power of Greedy for Online Minimum Cost Matching on the Line
 

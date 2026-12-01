@@ -96,6 +96,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。The supplemental citation index is the reference in use. The skill calls no formula from Volume VI. The 179-page archive copy matches the author's arXiv v2 PDF byte for byte.。版本 Donal F. Connon, Volume VI, arXiv:0710.4032v2 (17 Feb 2008 UTC. title page dated 18 Feb 2008)。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 1-3, 101, and 152: this volume records generalized Euler-constant/Hasse identities, but the inspected formulas provide neither a one-sided finite remainder nor integer scaling and denominator-growth data. The current Wave31 skill calls no formula from Volume VI, including its new Sondow, Aptekarev, finite-prime-fit, Padé, and interval paths.。版本 Local PDF rehashed as arXiv:0710.4032v2 (17 Feb 2008 UTC. title page dated 18 Feb 2008), 179 pages. the arXiv record identifies v2 as current and describes it as mainly expository with corrections and additional material.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
 
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 

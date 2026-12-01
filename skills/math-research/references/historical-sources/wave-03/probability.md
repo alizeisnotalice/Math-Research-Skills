@@ -1894,6 +1894,9 @@
 - 已有技能。For directed planar last-passage percolation with general i.i.d. vertex weights, the authors construct stationary cocycles from queueing fixed points and use them as boundary data for variational formulas and directional Busemann functions under shape regularity.。
 - 适用范围。The source is for the stated corner-growth model with general i.i.d. weights; geodesic and competition-interface consequences are described as developed further in a sequel.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C097/C098 directed vertex-LPP comparator: only conditional cocycle/path-direction use. no undirected edge-FPP or omitted-v1-coalescence transfer.。版本 local arXiv:1510.00860v2 (24 Jul 2016). published Probab. Theory Relat. Fields 169 (2017), 223–255, DOI 10.1007/s00440-016-0734-0。页码或卷页 32。 [主来源](https://arxiv.org/abs/1510.00860)
 
 ## Large deviation principle at speed n for the random metric in first-passage percolation
 
@@ -1910,6 +1913,9 @@
 - 已有技能。With bounded edge weights it develops upper-tail random-metric LDPs at speed n^d; when weights are bounded away from zero it states a good LDP and derives crossing-time and growing-ball contractions.。
 - 适用范围。This is distinct from the speed-n lower-tail metric LDP: it requires bounded support and the full metric/topology setup, and the positive lower bound is needed for the stated full LDP.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C081 candidate only: current mapping lists W06-035 among unread candidates, not active proof dependencies. introduction confirms bounded-weight random-metric LDP scope but supplies no accepted explicit-time-constant route.。版本 local arXiv:2404.09589v2 (9 Oct 2026. 70-page local file). author page still lists it as a preprint and no journal version was verified。页码或卷页 70。 [主来源](https://arxiv.org/abs/2404.09589)
 
 ## Limiting Geodesics for First-Passage Percolation on Subsets of Z^2
 
@@ -1918,6 +1924,9 @@
 - 已有技能。For the stated connected Z² subgraphs with infinite connected complement and a boundary sequence, it proves Busemann-function limits for every passage-time configuration and limiting geodesics conditional on finite-geodesic existence; the half-plane result has one end.。
 - 适用范围。This does not resolve full-plane directional-geodesic limits. The domain class, boundary-target sequence, and separate finite-geodesic assumption must be retained.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C093/C097 exact planar-subgraph Busemann-limit and half-plane coalescence framework. no full-plane arbitrary-direction conclusion.。版本 local arXiv:1302.5413v2 (23 Jan 2015). published Ann. Appl. Probab. 25(1) (2015), 373–405, DOI 10.1214/13-AAP999。页码或卷页 34。 [主来源](https://arxiv.org/abs/1302.5413)
 
 ## Multiple Geodesics with the Same Direction
 
@@ -1926,6 +1935,9 @@
 - 已有技能。For directed LPP with iid exponential weights, it proves almost surely that no random asymptotic direction supports more than two infinite geodesics, by a local-modification argument plus prior directional results.。
 - 适用范围。This is a directed exponential LPP statement; it does not transfer to undirected FPP, arbitrary weights, or uniqueness in every deterministic direction without separate theorems.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C097/C098 directed exponential vertex-LPP comparison: Theorem 1 fixes the per-deterministic-direction quantifier and relies on planar competition-interface structure. it is not an undirected-FPP theorem.。版本 local arXiv:1104.1321v1 (7 Apr 2011). no journal publication record verified in this review。页码或卷页 10。 [主来源](https://arxiv.org/abs/1104.1321)
 
 ## Rate of Convergence in First-Passage Percolation under Low Moments
 
@@ -1958,6 +1970,9 @@
 - 已有技能。For i.i.d. edge weights in Z^d, d>=2, states exponential concentration of point-to-point passage time on the sqrt(||x||_1 log ||x||_1) scale under an exponential moment; a weaker lower-tail version uses a stated t^2(log t)+ moment.。
 - 适用范围。This is undirected lattice FPP with the stated moment conditions; it does not establish KPZ exponents, general graph results or a law-free concentration bound.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C087 concentration gate: two-sided sqrt(n/log n) tail requires an exponential moment. lower-tail-only version uses the stated 2+log moment. neither proves an FPP exponent.。版本 local arXiv:1401.0917v2 (10 Nov 2014). published Electron. J. Probab. 19 (2014), Paper 109, 1–27, DOI 10.1214/EJP.v19-3680。页码或卷页 31。 [主来源](https://arxiv.org/abs/1401.0917)
 
 ## Sublinear Variance in First-Passage Percolation for General Distributions
 
@@ -2406,6 +2421,9 @@
 - 已有技能。The paper describes an algorithm that tests candidate factors in the unfair 0–1 polynomial problem and reports exclusion of all but 975 of 7,141,686 degree-at-most-15 candidate cases.。
 - 适用范围。This is a finite, computation-assisted screening result for the stated coefficient model; it neither proves the conjecture generally nor supplies exact values of the unknown candidate coefficients.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。G26.02/G26.03/G26.05: exact diagonal propagation, recursive branching and symbolic/QE feasibility for encoded finite cases. degree and runtime caps and the signed alpha-relaxation remain outside any unrestricted nonnegative conclusion.。版本 arXiv:2307.07363v1, 14 Jul 2023. 14-page preprint. later published in Experimental Mathematics (2025), DOI 10.1080/10586458.2025.2527786.。页码或卷页 14。 [主来源](https://arxiv.org/abs/2307.07363v1)
 
 ## Cyclotomic Generating Functions
 
@@ -2422,6 +2440,9 @@
 - 已有技能。Theorem 1.1 gives necessary and sufficient coefficient-sum conditions for a complex polynomial of suitable degree to be divisible by Φ_N, and the article develops Ramanujan-sum coefficient formulas.。
 - 适用范围。It is algebraic and requires the exact degree/index conditions in Theorem 1.1; it supplies no probabilistic factorization distribution.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。G26.04/G26.05: necessary-and-sufficient coefficient-sum test for a specified complex polynomial's divisibility by a specified cyclotomic polynomial. it neither finds nor forces unknown factors.。版本 Version of record: The Ramanujan Journal 70 (2026), Article 44, published 12 Jun 2026. 24-page OA PDF. DOI 10.1007/s11139-026-01421-6 (supersedes staged arXiv:2508.02722v1 for use).。页码或卷页 24。 [主来源](https://doi.org/10.1007/s11139-026-01421-6)
 
 ## Between Sobolev and Poincare
 
@@ -2502,6 +2523,9 @@
 - 已有技能。For nonnegative-coefficient order-d chaoses of independent positive variables with logarithmically concave tails, Theorem 2.1 gives two-sided Lp estimates by an explicit deterministic N,p norm, with constants depending only on d.。
 - 适用范围。The nonnegative coefficients, independent coordinate families, tail normalization N_i^(r)(1)=1, and degree-dependent constants are essential; it is not a signed arbitrary-chaos theorem.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Historical near-topic only for the assigned route. Re-read local PDF pp. 2-3: Theorems 2.1-2.2 concern positive-coefficient decoupled chaoses of independent positive variables with logarithmically concave tails. The target's documented log-concave moment/geometry interfaces do not adopt that theorem. A separate Gaussian-polynomial skill records it as auxiliary context, which is outside this sole assigned route.。版本 Local author PDF rehashed, 16 pages. publication citation is Latała--Łochowski, in Stochastic Inequalities and Applications, Progress in Probability 56 (2003), 77-92. No arXiv version is used by this target route.。页码或卷页 16。 [主来源](https://www.mimuw.edu.pl/~rlatala/papers/latlochPP03.pdf)
 
 ## On the mean-width of isotropic convex bodies and their associated Lp-centroid bodies
 
@@ -2526,6 +2550,9 @@
 - 已有技能。It extends a volume-extremal result for general Lp-centroid bodies to quermassintegrals and treats dual quermassintegrals of polars.。
 - 适用范围。Its affine-body setting and general-Lp definition do not alone imply law-based concentration or arbitrary-norm moment bounds.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Historical near-topic/exclusion role: target method records that Gamma_p^tau K is a uniform-volume star-body construction, not the probabilistic Z_p(mu) body. Re-read pp. 1-3: its hypotheses are K in S_o^n, p>=1 and L_p Brunn--Minkowski geometry. No theorem from it is adopted for a probabilistic moment/transport interface.。版本 Local file rehashed as the complete published Journal of Mathematical Inequalities 11(1) (2017), 193-207, DOI 10.7153/jmi-11-19. 15 pages.。页码或卷页 15。 [主来源](https://doi.org/10.7153/jmi-11-19)
 
 ## Can Extra Updates Delay Mixing?
 
@@ -2934,6 +2961,9 @@
 - 已有技能。For independently distributed buyers and separable objectives with supply-only coupling, the paper presents black-box reductions from approximate single-buyer mechanisms to multi-buyer mechanisms and notes a prophet-inequality generalization.。
 - 适用范围。The reduction relies on the stated independence, separability, and demand/supply hypotheses; it is not a general auction or online-selection approximation theorem.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The archive SHA-256 and 34-page extent were recomputed. The local Theorem 6 page was visually checked: independent values, a no-atom strict threshold equation, and the gamma-conservative magician reduce the k-choice sum benchmark to a bounded-wand process. The current M0051 gate preserves precisely that independent k-choice/ex-ante use, requires tie/quantile handling for atoms, and excludes an unjustified DSIC transfer from post-rounding. It is an actual scoped dependency.。版本 arXiv:1106.0961v4 (15 Jun 2012). published as SIAM Journal on Computing 43(2) (2014), 930-972, DOI 10.1137/120878422。页码或卷页 34。 [主来源](https://arxiv.org/abs/1106.0961)
 
 ## Combinatorial Prophet Inequalities
 
@@ -2950,6 +2980,9 @@
 - 已有技能。For its stationary Markovian availability model and downward-closed feasibility family, it reduces a prophet guarantee to an appropriate contention-resolution-scheme balance, with a separate single-good analysis.。
 - 适用范围。The guarantee depends on the stationary model, ex-ante benchmark, feasibility family, and CRS assumptions; it is not the classical finite-horizon prophet inequality verbatim.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。The archive SHA-256 and 31-page extent were recomputed. Official metadata identifies a stationary, Markovian, combinatorial prophet model tied to offline CRS. The local M0063 record itself says this is auxiliary allocation/arrival-policy context rather than the active static-threshold issue, and M0063 is absent from the active method guide. It is therefore historical context, not an existing theorem dependency.。版本 arXiv:2312.08245v2 (14 Dec 2023). SODA 2024 proceedings, DOI 10.1137/1.9781611977912.164。页码或卷页 31。 [主来源](https://arxiv.org/abs/2312.08245)
 
 ## Constrained-Order Prophet Inequalities
 

@@ -980,6 +980,9 @@
 - 已有技能。It supports a bounded implementation note: nonlinear SOS formulations may be attacked by the described SQP heuristic/algorithm, separately from convex SDP SOS certificates.。
 - 适用范围。The abstract reports practical performance, not a general global certificate for nonconvex SOS programs; preserve its algorithm-specific assumptions and numerical character.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 1-3 and 6: this is a filter-line-search SQP for nonconvex SOS formulations, with numerical/algorithm-specific rather than global SOS certification claims. C03 contains no SQP implementation, linked component, or reliance on its convergence statements.。版本 Local arXiv:2602.02394v2 (2026-04-13. 31 physical pages), Jan Olucak and Torbjørn Cunis. current author repository identifies it as submitted to Mathematical Programming Computation.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2602.02394)
 
 ## Semidefinite Relaxations for Best Rank-1 Tensor Approximations
 

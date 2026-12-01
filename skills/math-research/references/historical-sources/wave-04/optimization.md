@@ -1128,6 +1128,9 @@
 - 已有技能。It seeks checkable data-level qualifications and optimality conditions for bilevel programs, noting issues with standard reformulations.。
 - 适用范围。The source does not validate a qualification outside its bilevel structure.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. Its generalized-equation/MPCC and RCPLD conclusions are tied to bilevel lower-level structure. B04 does not infer them from its conic-LP facial-reduction gates, so this remains adjacent context.。版本 Archived arXiv:1910.04072v1 (2019-10-09). published as a chapter in Bilevel Optimization (2020), pp. 227–251, DOI 10.1007/978-3-030-52119-6_8.。页码或卷页 23。 [主来源](https://doi.org/10.1007/978-3-030-52119-6_8)
 
 ## Convex minimization problems with weak constraint qualifications
 
@@ -1136,6 +1139,9 @@
 - 已有技能。The source revisits saddle-point conjugate-duality methods for convex minimization, seeking dual equalities and minimizer characterizations with weak or absent CQs through intrinsic topologies.。
 - 适用范围。Its convexity, intrinsic topology, and exact dual-pair construction are core hypotheses; this is not a nonconvex minimax result.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. Its intrinsic-topology conjugate-duality route is directly relevant to B04's weak-CQ/duality scope and remains a direct source. The current card nevertheless does not substitute its extended-dual theorem for the stated finite-dimensional PPS/FRA prerequisites, nor use it to justify a general minimax exchange.。版本 Archived arXiv:0710.1463v1 (2007-10-08). published Journal of Convex Analysis 17(1) (2010), 321–348, DOI 10.68381/jca17024.。页码或卷页 24。 [主来源](https://doi.org/10.68381/jca17024)
 
 ## Enhanced Fritz John Stationarity, New Constraint Qualifications and Local Error Bound for Mathematical Programs with Vanishing Constraints
 
@@ -1144,6 +1150,9 @@
 - 已有技能。It studies MPVC stationarity, new constraint qualifications, and local error bounds through geometric approaches.。
 - 适用范围。MPVC complementarity/vanishing structure is indispensable; the stated stationarity and error bounds do not automatically apply to standard NLP.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The enhanced Fritz–John, generalized-quasinormality, and error-bound statements are for MPVC constraints. B04 neither models the MPVC geometry nor invokes one of its theorems, hence this is adjacent context only.。版本 Archived arXiv:1805.02186v3 (2018-11-29). published Journal of Mathematical Analysis and Applications 472(1) (2019), 1042–1077, DOI 10.1016/j.jmaa.2018.11.063.。页码或卷页 32。 [主来源](https://doi.org/10.1016/j.jmaa.2018.11.063)
 
 ## Feasible-Set Reshaping for Constraint Qualification in Optimization-Based Control
 
@@ -1152,6 +1161,9 @@
 - 已有技能。This is an application-focused proposal to reshape feasible sets for constraint qualification in control optimization.。
 - 适用范围。The inspected pages do not establish a general qualification theorem or certify a publication version.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. Feasible-set reshaping establishes LICQ for a state-dependent optimization-based control construction. the B04 skill contains no control-system projection construction and treats it as adjacent context.。版本 Archived 8-page preprint/conference-style manuscript. current public preprint arXiv:2512.12600 (submitted 2025-12-14). no separate formal publication was located in the check.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2512.12600)
 
 ## On an Exact Penalty Result and New Constraint Qualifications for Mathematical Programs with Vanishing Constraints
 
@@ -1216,6 +1228,9 @@
 - 已有技能。The paper investigates weak constraint qualifications in the relation between abs-normal nonlinear programs and MPCCs.。
 - 适用范围。The abs-normal/MPCC transformation and the paper's weak-CQ definitions are necessary; it is not an unrestricted NLP CQ result.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The Abadie/Guignard kink-CQ transfer is specific to abs-normal NLP and counterpart MPCC reformulations. B04's conic-LP facial-reduction workflow does not instantiate those formulations or depend on its theorems.。版本 Archived journal version: Journal of Nonsmooth Analysis and Optimization 2 (2021), article 6673, DOI 10.46298/jnsao-2021-6673. preprint arXiv:2007.14653.。页码或卷页 22。 [主来源](https://doi.org/10.46298/jnsao-2021-6673)
 
 ## Relaxed Constant Positive Linear Dependence Constraint Qualification for Disjunctive Systems
 
@@ -1368,6 +1383,9 @@
 - 已有技能。It studies sparse Hermitian-square representations of nonnegative group-algebra elements and states a closed-form convex-relaxation solution.。
 - 适用范围。Finite-group algebra assumptions prevent direct transfer to arbitrary noncommutative polynomials.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 1-2: the sparse SOHS hierarchy and closed-form relaxation live in the finite group algebra C[G], with its involution and representation-theoretic nonnegativity. C03 supplies commutative polynomial/moment workflows only and invokes no finite-group-algebra result from this paper.。版本 Local arXiv:2207.08076v4 (2026-08-21. 25 physical pages), Jianting Yang, Ke Ye, Lihong Zhi, Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups. the checked manuscript is marked to appear in Foundations of Computational Mathematics.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2207.08076)
 
 ## Strong Nonnegativity and Sums of Squares on Real Varieties
 
@@ -1392,6 +1410,9 @@
 - 已有技能。The paper gives a constructive rational SOS representation bound when a rational polynomial is SOS over a totally real field.。
 - 适用范围。The numerical number-of-squares bound depends on the Galois closure and cannot be simplified without the full theorem.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 1-2: rational descent is conditional on a totally real coefficient field (and the stated number-of-squares bound). it is not a general rational Gram-matrix theorem. C03 has no linked exact-descent component and does not invoke this result.。版本 Local arXiv:0704.2824v4 (2008-08-29. 10 physical pages), C. J. Hillar, Sums of squares over totally real fields are rational sums of squares, Proceedings of the American Mathematical Society 137(3) (2009), 921-930, doi:10.1090/S0002-9939-08-09641-X.。页码或卷页 10。 [主来源](https://doi.org/10.1090/S0002-9939-08-09641-X)
 
 ## Symmetry in Turán Sums of Squares Polynomials from Flag Algebras
 

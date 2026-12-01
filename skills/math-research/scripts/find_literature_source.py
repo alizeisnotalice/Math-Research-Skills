@@ -38,6 +38,8 @@ REVIEW_OUTCOMES = {
     "citation-only": ("citation", "citation"),
     "adjacent-reviewed": ("adjacent", "context"),
     "dependency-rechecked": ("scoped-reference", "dependency"),
+    "existing-method-rechecked": ("existing", "dependency"),
+    "existing-context-reviewed": ("existing", "context"),
 }
 ROUTE_FINGERPRINT = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*)@([a-f0-9]{64})")
 
@@ -247,6 +249,8 @@ def read_review_disposition(entries, review, location):
                 if pair is None:
                     raise ValueError(f"invalid route fingerprint at {location}")
                 routes.append(pair.groups())
+        if outcome == "existing-method-rechecked" and not routes:
+            raise ValueError(f"existing method review requires an installed skill route at {location}")
         if len({name for name, _ in routes}) != len(routes):
             raise ValueError(f"duplicate reviewed route at {location}")
         candidate = outcome, tuple(sorted(routes))
@@ -301,7 +305,8 @@ def section_occurrences(path: Path, lines: list[str], collection: str, identity_
         if review:
             reviewed_at, classification, review_scope = review
         disposition, routes = read_review_disposition(entries, review, f"{path}:{index + 1}")
-        rechecked = rechecked or disposition == "dependency-rechecked"
+        if disposition is not None:
+            rechecked = disposition in {"dependency-rechecked", "existing-method-rechecked"}
         yield Occurrence(identity[0].lower(), title, path, index + 1, collection,
                          "\n".join([title, *body]).strip(), classification, adopted, rechecked,
                          reviewed_at, review_scope, disposition, routes)

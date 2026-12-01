@@ -2078,6 +2078,9 @@
 - 已有技能。For a finite linear-arm model with a unique best arm, it uses a convex relaxation of G-optimal allocation and randomized estimation to obtain linear-in-dimension best-arm sample-complexity guarantees.。
 - 适用范围。It concerns pure exploration with its stated design/oracle and gap assumptions; it does not transfer to logistic observations, cumulative regret, or arbitrary continuous actions.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Linear additive-subgaussian fixed-confidence best-arm identification. source card checks Lemma 7 and Theorems 12-14/22. G-allocation is a sampling-design analogy, not a direct Bernoulli-KL RKHS regret theorem.。版本 archive SHA-256 rechecked. ICML 2018, PMLR 80:2448-2456. local 10-page proceedings body, separately registered 4-page supplement。页码或卷页 10。 [主来源](https://proceedings.mlr.press/v80/tao18a.html)
 
 ## Best Arm Identification in Linear Bandits with Linear Dimension Dependency (supplement, Appendices A–G)
 
@@ -2166,6 +2169,9 @@
 - 已有技能。The paper develops Logistic-UCB variants whose stated regret separates a leading sqrt(T) term from a second-order curvature-dependent term, using a Bernstein-style self-normalized martingale inequality.。
 - 适用范围。It assumes the logistic link and bounded feature/martingale setup. Do not identify direct Bernoulli mean feedback with this GLM model or drop the curvature conditions.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Logistic-link Bernoulli GLM confidence/regret result. source card reads Theorems 1-3 and supplement proofs, but the sigmoid finite-dimensional model is an adjacent comparator, not the skill's direct-mean Bernoulli-RKHS method.。版本 archive SHA-256 rechecked. ICML 2020, PMLR 119:3052-3060. local 9-page proceedings body, with separately registered 26-page official supplement。页码或卷页 9。 [主来源](https://proceedings.mlr.press/v119/faury20a.html)
 
 ## Information Complexity in Bandit Subset Selection
 
@@ -2190,6 +2196,9 @@
 - 已有技能。It separates local κ* and global action-set κX curvature parameters and analyzes OFULog in transitory and long-term regimes, with an instance-dependent minimax lower-bound comparison.。
 - 适用范围。It assumes the stated logistic-link linear model and action-set geometry; the κ-dependent result is neither a Bernoulli-mean nor an additive-noise linear-bandit guarantee.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Finite-dimensional logistic-link Bernoulli instance-dependent regret and local minimax comparison. source card checks Theorems 1-3 and Appendix D. Its sigmoid model and local rate are adjacent, not the direct-mean Bernoulli-RKHS allocation result.。版本 archive SHA-256 rechecked. AISTATS 2021, PMLR 130:3691-3699. local 41-page official supplement (with duplicated 9-page body)。页码或卷页 41。 [主来源](https://proceedings.mlr.press/v130/abeille21a.html)
 
 ## Instance-Wise Minimax-Optimal Algorithms for Logistic Bandits
 
@@ -2206,6 +2215,9 @@
 - 已有技能。It defines the ECOLog local-learning procedure and claims statistically tight logistic-bandit confidence sets whose sufficient statistics are maintained online, coupled with efficient optimistic planning.。
 - 适用范围。The comparison is for the paper's bounded action and parameter set and logistic Bernoulli feedback; claimed regret and computational efficiencies should retain its planning-oracle/model conditions.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Finite-dimensional logistic-link Bernoulli regret algorithms. card checks Theorems 1-2 and Appendix C-D, including the stated/proved logarithmic-factor mismatch. This remains a logistic-GLM comparator rather than a direct-mean Bernoulli-RKHS theorem.。版本 archive SHA-256 rechecked. AISTATS 2022, PMLR 151:546-580. local 35-page proceedings-plus-appendices version。页码或卷页 35。 [主来源](https://proceedings.mlr.press/v151/faury22a.html)
 
 ## Lower Bounds on Regret for Noisy Gaussian Process Bandit Optimization
 
@@ -2230,6 +2242,9 @@
 - 已有技能。It formulates instance-dependent fixed-budget error-exponent bounds over general distribution classes using KL-inf-type quantities and keeps them separate from fixed-confidence theory.。
 - 适用范围。Upper/lower bounds depend on the stipulated model class and KL orientation; they are not interchangeable with cumulative regret or exact fixed-confidence complexities.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Fixed-budget non-parametric best-arm identification error-exponent theory. card checks Theorems 3,10,13-14 and their hypothesis conditions. It is a contextual information-quantity source, not a fixed-confidence or regret theorem and not an RKHS-coupled allocation result.。版本 archive SHA-256 rechecked. ALT 2023, PMLR 201:136-181. local 46-page proceedings-plus-appendices version。页码或卷页 46。 [主来源](https://proceedings.mlr.press/v201/barrier23a.html)
 
 ## On Kernelized Multi-armed Bandits
 
@@ -2246,6 +2261,9 @@
 - 已有技能。The paper gives algorithm-independent lower-bound constructions for noisy RKHS-bandit optimization and describes distinct robust models with sampling-point or final-point adversarial perturbations.。
 - 适用范围。These are lower bounds for its RKHS norm, kernel, noise, adversary, and success-probability specifications; they neither provide an upper-bound algorithm nor cover an arbitrary GP prior.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Gaussian-noise RKHS simple/cumulative-regret lower bounds. card checks Lemma 1 and Theorems 1-4. The partitioned change-of-measure pattern is contextual only: no Bernoulli-KL instance-dependent allocation theorem is supplied.。版本 archive SHA-256 rechecked. ICML 2021, PMLR 139:1216-1226. local 11-page proceedings version。页码或卷页 11。 [主来源](https://proceedings.mlr.press/v139/cai21f.html)
 
 ## On the Complexity of Best-Arm Identification in Multi-Armed Bandit Models
 
@@ -2326,6 +2344,9 @@
 - 已有技能。In the PAC bandit setting, the paper establishes matching sample-complexity lower bounds, including distribution-dependent, Bayesian and known-statistics/unknown-label variants, and discusses regret lower bounds.。
 - 适用范围。The rates cited in the abstract are tied to ε-optimality, δ confidence and the precise sampling-cost convention; they cannot be substituted for fixed-confidence instance-optimal formulas without conversion.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。Finite-arm Bernoulli PAC/sample-complexity lower bounds. card checks Theorems 1,5,8-11,13-14 and retains the printed Theorem 10 quantifier/proof-scope caveat. It lacks RKHS geometry and does not furnish the skill's structured allocation conclusion.。版本 archive SHA-256 rechecked. JMLR 5 (2004):623-648. local 26-page journal version。页码或卷页 26。 [主来源](https://www.jmlr.org/papers/v5/mannor04b.html)
 
 ## A Nonuniform Local Limit Theorem for Poisson Binomial Random Variables via Stein’s Method
 
@@ -2905,6 +2926,9 @@
 - 已有技能。It develops distributional Busemann-function limits and states sector/directional infinite-geodesic and coalescence conclusions under explicitly discussed assumptions.。
 - 适用范围。Directional and shape assumptions are material, and this card does not establish a simultaneous all-directions result or settle bigeodesic conjectures.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。C093/C097 local-file-only planar Busemann/geodesic-graph and fixed-direction target-line framework. retain the version caveat and do not identify it silently with the 52-page record.。版本 hashed local 50-page manuscript, header arXiv:1209.3036v1 and title-page 8 Nov 2018. official arXiv record is 52 pages. published Comm. Math. Phys. 325(3) (2014), 917–963, DOI 10.1007/s00220-013-1875-y. local-to-official content identity unresolved。页码或卷页 50。 [主来源](https://arxiv.org/abs/1209.3036)
 
 ## Coalescence of geodesics and the BKS midpoint problem in planar first-passage percolation
 

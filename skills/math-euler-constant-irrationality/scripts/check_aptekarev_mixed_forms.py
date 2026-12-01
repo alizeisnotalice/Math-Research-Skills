@@ -33,6 +33,21 @@ def sequence(initial, coefficients, last):
     return values
 
 
+def integer_sequence(initial: tuple[int, int, int], last: int) -> list[int]:
+    """Generate an integer solution of the original recurrence through last."""
+    if type(last) is not int or last < 0:
+        raise ValueError("last must be a nonnegative integer")
+    values = list(initial[:last + 1])
+    for n in range(2, last):
+        leading, first, second, third = original_coefficients(n)
+        numerator = first * values[n] + second * values[n - 1] + third * values[n - 2]
+        value, remainder = divmod(numerator, leading)
+        if remainder:
+            raise ArithmeticError(f"recurrence lost integrality at n={n + 1}")
+        values.append(value)
+    return values
+
+
 def delta(a, b, n):
     return a[n + 1] * b[n] - a[n] * b[n + 1]
 

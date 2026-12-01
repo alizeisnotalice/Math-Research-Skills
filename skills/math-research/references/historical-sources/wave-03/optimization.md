@@ -655,6 +655,9 @@
 - 已有技能。For equality- and inequality-constrained quasidifferentiable programs, the paper introduces a new qualification, describes contingent-cone subcones, and derives sharp necessary optimality conditions under its stated assumptions.。
 - 适用范围。The conclusions depend on individual representatives of quasidifferentials and are explicitly not invariant under their replacement; they should not be generalized to arbitrary nonsmooth models.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. Its quasidifferential contingent-cone CQ and nonsmooth optimality conditions require the special Demyanov–Rubinov–Polyakova derivative object. the installed B04 finite-dimensional conic-LP/PPS/FRA workflow invokes no result from it, so it remains adjacent context.。版本 Archived arXiv:1910.06050v3 (2020-11-17). published SIAM Journal on Optimization 30(3) (2020), 2603–2627, DOI 10.1137/19M1293478.。页码或卷页 29。 [主来源](https://doi.org/10.1137/19M1293478)
 
 ## Constraint Qualifications and Strong Global Convergence Properties of an Augmented Lagrangian Method on Riemannian Manifolds
 
@@ -679,6 +682,9 @@
 - 已有技能。It defines reduction-based constant-rank-type CQs for multifold SOCP and SDP via AKKT conditions, records their relation to Robinson CQ, and applies them to augmented-Lagrangian convergence.。
 - 适用范围。The card records the stated scope only; no claim is made here for arbitrary reducible cones or for proofs beyond the inspected introduction.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. The source directly concerns constant-rank-type CQs for multifold SOCP/SDP and is retained as B04's conic-CQ method context. Current B04 executable gates still use only its independently documented finite-dimensional closed-cone/PPS/FRA tests. no named theorem or algorithm from this paper is silently applied beyond those stated hypotheses.。版本 Archived arXiv:2008.07894v2 (2020-09-12). published Optimization Letters 16(2) (2022), 589–610, DOI 10.1007/s11590-021-01737-w.。页码或卷页 14。 [主来源](https://doi.org/10.1007/s11590-021-01737-w)
 
 ## New Constraint Qualifications for Optimization Problems in Banach Spaces Based on Asymptotic KKT Conditions
 
@@ -719,6 +725,9 @@
 - 已有技能。Develops point-based second-order tilt-stability characterizations and an exact stability-bound formula for finite-dimensional NLPs under RCRCQ.。
 - 适用范围。The conclusions require RCRCQ and the paper's local variational assumptions.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。Rehashed archived PDF. It studies tilt stability and an exact tilt bound for nonlinear programs under relaxed CRCQ. the installed B04 card is not a nonlinear-program tilt-stability procedure and uses none of these results.。版本 Archived 24-page author manuscript. formal version checked as Journal of Optimization Theory and Applications 211(1) (2026), 1–33, DOI 10.1007/s10957-026-03104-0. related preprint arXiv:2508.06927.。页码或卷页 24。 [主来源](https://doi.org/10.1007/s10957-026-03104-0)
 
 ## Calculating Entanglement Eigenvalues for Non-Symmetric Quantum Pure States Based on the Jacobian Semidefinite Programming Relaxation Method
 
@@ -911,6 +920,9 @@
 - 已有技能。It recasts exact SOS decomposition as PSD Gram-matrix feasibility and uses real zeros plus facial reduction to reduce a non-strictly feasible SDP before exact reconstruction.。
 - 适用范围。Exactness relies on symbolic/rational data and the acquired kernel relations; a floating SDP approximation alone is not certified by this method.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. The checked source's facial-reduction route requires symbolic real-zero/kernel information before exact reconstruction. a floating Gram approximation alone is not certified. C03 advises rational/exact checking in general but has no linked facial-reduction component or source-specific invocation, so this paper is not an active method dependency.。版本 Local arXiv:1810.04215v1 (2018-10-09. 19 physical pages), S. Laplagne, Facial reduction for exact polynomial sum of squares decomposition, Mathematics of Computation 89(322) (2020), 859-877, doi:10.1090/mcom/3476.。页码或卷页 19。 [主来源](https://doi.org/10.1090/mcom/3476)
 
 ## Hermitian Sums of Squares Modulo Hermitian Ideals
 
@@ -975,6 +987,9 @@
 - 已有技能。The paper bounds the Pythagoras number of a real projective subvariety and relates lower bounds to quadratic persistence, a projection-based invariant connected with linear syzygies.。
 - 适用范围。Its certificates concern sums of squares of linear forms in homogeneous coordinate rings; the stated bounds are not a general finite-order moment-SOS convergence guarantee.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+- 复核记录。2026-12-01T08:40:21+08:00。existing。context。
+- 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 1-2: its Pythagoras-number bounds and quadratic-persistence conclusions require the stated real-projective/totally-real/nondegeneracy hypotheses. C03 has no projective-variety component and no operational claim based on this source.。版本 Local arXiv:1902.02754v2 (2020-04-14. 33 physical pages), G. Blekherman, R. Sinn, G. G. Smith, M. Velasco, Sums of squares and quadratic persistence on real projective varieties, Journal of the European Mathematical Society 24 (2022), 925-965, doi:10.4171/JEMS/1108.。页码或卷页 33。 [主来源](https://doi.org/10.4171/JEMS/1108)
 
 ## Sums of Squares in Macaulay2
 

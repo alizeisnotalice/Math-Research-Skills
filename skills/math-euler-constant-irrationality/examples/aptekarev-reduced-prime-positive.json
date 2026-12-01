@@ -1,0 +1,5 @@
+{
+  "indices": [1, 2, 6, 12],
+  "primes": [2, 3, 5, 7, 11, 13],
+  "direct_check_through": 12
+}

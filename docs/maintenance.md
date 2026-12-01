@@ -18,6 +18,8 @@ OpenAI Math 采用现行、未撤回原稿的陈述和显式假设作为默认�
 
 源索引区分可执行构件、限定参考和引用用途。复核实际调用的前提、版本和来源。引用或背景已有明确处置时，在来源节保留带日期的范围和依据。新的已复核处置用 `复核处置` 绑定当时涉及的技能文件指纹。当前技能或关联路线变动后，由队列重新列出该来源供复核。
 
+对历史标为「已有技能」的文献，先查当前路由、实际调用的结论和适用条件。确认支撑在用方法时登记 `existing-method-rechecked`。只为邻近背景时登记 `existing-context-reviewed`。两者保留历史分类和当前路由指纹。找到题录后仍无法确认实际用途的记录继续留在待办。复核依据写明版本、条件与使用位置。
+
 在仓库根目录先运行 `python3 scripts/build_literature_archive_inventory.py ARCHIVE INVENTORY` 生成私有 PDF 路径、字节数和 SHA-256 清单。相同字节的多个路径在队列中合并为一个身份。新出现且暂无来源索引的身份进入 `identify-unindexed-source` 待办。
 
 在仓库根目录用 `python3 scripts/build_literature_review_queue.py . OUTPUT --inventory INVENTORY` 生成本机队列。清单和输出留在本机，生成的已复核角色仍保留在来源查找结果中。可执行构件的采用状态独立登记。

@@ -29,6 +29,20 @@ class ReviewQueueTests(unittest.TestCase):
             entry.write_text("Changed use: depends on the theorem.\n")
             self.assertIsNone(recorded_outcome("citation",[item],[route],fingerprint))
 
+    def test_existing_review_keeps_existing_status_and_reopens_changed_use(self):
+        route = "probability-prophet-online-selection"
+        other = "math-e04-snell-envelope-optimal-stopping"
+        old = SimpleNamespace(review_disposition=None, classification="existing")
+        self.assertIsNone(recorded_outcome("existing", [old], [route], lambda _: "new"))
+        for outcome in ("existing-method-rechecked", "existing-context-reviewed"):
+            item = SimpleNamespace(review_disposition=outcome, classification="existing",
+                                   reviewed_routes=((route, "old"),))
+            self.assertEqual(recorded_outcome("existing", [item], [route], lambda _: "old")[:2],
+                             (outcome, "route-bound-review"))
+            self.assertIsNone(recorded_outcome("existing", [item], [route, other], lambda _: "old"))
+            self.assertIsNone(recorded_outcome("existing", [item], [route], lambda _: "new"))
+            self.assertIsNone(recorded_outcome("scoped-reference", [item], [route], lambda _: "old"))
+
     def test_any_routed_citation_is_actionable(self):
         item = SimpleNamespace(collection="historical",evidence="Citation only.")
         action = promotion_gate("citation",[item],["math-b03-generalized-moments"])

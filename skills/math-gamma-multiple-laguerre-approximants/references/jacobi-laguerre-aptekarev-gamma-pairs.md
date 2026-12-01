@@ -55,3 +55,5 @@ scaling.  A claimed irrationality application must separately establish its
 actual integral linear form, all denominator clearing, nonvanishing, and
 smallness after the same scaling.  No such conclusion follows from a finite
 replay of these coefficient sums.
+
+对大量指标的整数递推与约分，使用 [Aptekarev 约分赋值](../../math-euler-constant-irrationality/references/aptekarev-reduced-prime-valuations.md)。保留本节的有限和作独立核对。

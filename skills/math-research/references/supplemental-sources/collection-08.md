@@ -258,6 +258,9 @@
 - 复核记录。2026-11-30T23:31:48+08:00。citation。citation。
 - 复核处置。2026-11-30T23:31:48+08:00。citation-only。math-euler-constant-irrationality@a15f4fc8d86536b7d1d8daa7a3757984d6ef5630118a5f356eede352ed217f57。
 - 处置依据。Route is supplied solely by the supplemental citation index (collection-08.md:249-256). the installed skill does not invoke its conditional generalized-Stieltjes result. Archive SHA and 11-page extent were recomputed locally. Published identity/citation rechecked at the primary arXiv record.。版本 arXiv:1809.06921v1 (18 Sep 2018). published as M. R. Murty and S. Pathak, Acta Arith. 184(2) (2018), 69-80, DOI 10.4064/aa170615-13-3。页码或卷页 11。 [主来源](https://arxiv.org/abs/1809.06921)
+- 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
+- 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
+- 处置依据。Citation-index context only. Re-read local physical pp. 2-5: the L-derivative/generalized-Stieltjes conclusions retain the Gun--Ram Murty--Rath conjecture and concern gamma_1(a,p), not ordinary Euler gamma. The current Wave31 skill invokes no conditional generalized-Stieltjes result from this paper.。版本 Local PDF rehashed as arXiv:1809.06921v1 (18 Sep 2018), 11 pages. published as Murty--Pathak, Acta Arithmetica 184(2) (2018), 69-80, DOI 10.4064/aa170615-13-3.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1809.06921)
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
