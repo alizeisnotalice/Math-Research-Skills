@@ -1,0 +1,12 @@
+{
+  "mode": "nearest",
+  "M": 16,
+  "B": "1",
+  "lower": "348905460392744377805023/604462909807314587353088",
+  "upper": "697810920785488755610047/1208925819614629174706176",
+  "direction": "nearest",
+  "expected": {
+    "fermat_terminal_exception": true,
+    "strict_one_sided_error": true
+  }
+}

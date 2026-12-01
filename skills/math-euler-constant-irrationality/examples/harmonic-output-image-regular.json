@@ -1,0 +1,11 @@
+{
+  "mode": "lift",
+  "M": 31,
+  "B": "1",
+  "A": "1/420",
+  "expected": {
+    "fermat_terminal_exception": false,
+    "requested_endpoint": 1,
+    "requested_harmonic_output": "1/420"
+  }
+}

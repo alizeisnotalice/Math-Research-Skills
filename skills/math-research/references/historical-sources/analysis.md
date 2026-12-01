@@ -914,6 +914,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。dependency-rechecked。math-euclidean-ball-maximal@2655a53a745ff5d6503b72e012f83bd7eea3d789571e0d2b1316f92361ab0a86。
 - 处置依据。保留原有限证书和热核用途，新增原子数和低维仿射支撑上界。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T14:23:47+08:00。dependency-rechecked。math-euclidean-ball-maximal@2cda2595e50f3ae59eb93c39fa43f0ac333b11981f7b643772bd568178a7f155。
+- 处置依据。保留原有限证书和热核用途，加入长方体、多分支和近距质量对工具。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

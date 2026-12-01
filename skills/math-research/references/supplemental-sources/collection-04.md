@@ -96,6 +96,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ## P13b · Generalized Lambert series, Raabe's integral and a two-parameter generalization of Ramanujan's formula for $\zeta(2m+1)$
 
 - 原件。arXiv:1801.09181v1（2018-01-28），预印本版本。PDF 物理页 1, 5, 11, 36。SHA-256 72100c825556cf08f1416aa3be5a5fe9dcaa1693d307b185469157b9eb18a357。
@@ -156,6 +160,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。citation。citation。
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
 ## P24a · The linear independence of 1, ζ(2), and L(2,χ₋₃)
 
@@ -218,6 +226,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ## P24b · Arithmetic holonomy bounds and effective Diophantine approximation
 
 - 原件。arXiv:2510.04156v1（2025-10-05）；本地件标有 SIAM 2026 版权，正式卷期未核验。PDF 物理页 1, 3, 4, 5。SHA-256 5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1。
@@ -272,6 +284,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T14:09:15+08:00。scoped-context-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
 ## P25 · On sums involving powers of harmonic numbers
 
@@ -338,6 +354,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ## P26 · Three notes on Ser's and Hasse's representations for the zeta-functions
 
 - 原件。arXiv:1606.02044v5（2018-03-20）；首页说明为 Integers 18A #A3（2018）期刊版副本。PDF 物理页 1, 3, 9, 28, 29。SHA-256 1269393e15b5007d215087145dda1929cd091190480b3094b4e132cd321c797b。
@@ -398,6 +418,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。citation。citation。
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
 ## Q03 · An arithmetic criterion for the values of the exponential function
 
@@ -479,6 +503,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T14:09:15+08:00。dependency-rechecked。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T14:23:47+08:00。dependency-rechecked。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
 ## Q10 · Periods
 

@@ -1,0 +1,11 @@
+{
+  "mode": "lift",
+  "M": 16,
+  "B": "0",
+  "A": "1/360360",
+  "expected": {
+    "certified_output_denominator": 360360,
+    "fermat_terminal_exception": true,
+    "requested_harmonic_output": "1/360360"
+  }
+}

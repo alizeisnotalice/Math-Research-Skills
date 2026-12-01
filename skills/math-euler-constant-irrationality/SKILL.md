@@ -1,6 +1,6 @@
 ---
 name: math-euler-constant-irrationality
-description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、端点素数整除和有界整数块的素数单元消去，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
+description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、素数单元与 Farey 零输出，也处理 Padé、调和输出格及定向清分母、递推逼近和特殊函数取值转移。
 ---
 
 # 欧拉常数无理性
@@ -18,6 +18,9 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 给定已核对算术行的有符号 Laurent 块，需要余项区间 | 用[Gregory 有理余项](references/hasse-dyadic-gregory-remainder.md)构造正交权重和可缩小的有理误差区间，分别核对原始余项与既约整数误差。 |
 | 已知原始整系数块，怀疑端点在素数带中强制整除 | 用[端点素数带](references/hasse-dyadic-prime-band.md)先重算所有素因子行和整数调和项，再报告整除及非零剩余类。 |
 | 给定有界整数 dyadic 块，需要排除非零主阶轮廓 | 用[素数单元消去](references/hasse-prime-cell-cancellation.md)逐移位重算所有素数对数行、调和项整性及内部素数尾和。核对 \(2H\Delta<N\) 后输出各单元零和及 Lipschitz 测试函数界。显式相邻调和四项块可用独立的 \(s=1\) 回放。 |
+| 给定 \(s=1,k=0\) 的 dyadic 整数族和高度上界 | 用[Farey 零输出](references/hasse-prime-cell-zero-output.md)比较全族的端点界、余项上界与 Farey 分离。严格通过则同一尺度所有合格输入都输出 \(A=B=0\)。 |
+| 给定普通指标上的二次权整数形式 | 用[二次权调和符号](references/quadratic-harmonic-forms.md)核对零矩、逐素数对数消去与调和整性。首个逆矩大于双边误差时确定既约形式符号。 |
+| 已知普通整数支撑的目标 \((B,A)\)，或需定向清除给定分母 | 用[调和输出格](references/harmonic-output-image.md)核对网格、构造整数系数及计算定向修正。检查末端素数导致的二进网格例外。 |
 | 从已认证的有理区间排除小分母 | [最小分母证书](references/minimum-denominator-interval.md)给出区间中分母最小的有理数及 Farey 父分数。可直接接入原始对数已消去的 Gregory 区间。 |
 | 给定有限谐和展开、整数权重和多个尺度 | [Euler–Maclaurin 消对数](references/log-cancelled-em-linear-form.md)核对素数赋值与整数余项。[阶数比较](references/log-cancelled-em-order-grid.md)对给定有限组合比较约分后的 \(\lvert q\gamma-p\rvert\)。 |
 | 给定 Guillera–Sondow 积分上的非负多项式 | [正积分核证书](references/guillera-sondow-positive-kernel.md)输出严格正余项界、精确谐和系数与需要消去的对数。 [Gregory 加权积分](references/guillera-sondow-gregory-enclosure.md)用有限个 Beta 矩收紧余项区间。 |

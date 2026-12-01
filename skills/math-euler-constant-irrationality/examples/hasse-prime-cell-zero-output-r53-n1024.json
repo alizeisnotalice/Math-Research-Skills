@@ -1,0 +1,10 @@
+{
+  "start": 1024,
+  "height_bound": 15,
+  "source": {
+    "round_053_sha256": "f62f3ac75b8ce35558b20ff72ead4360dae577cdf10e6b4afaeb10dbee008676",
+    "proof_sha256": "1c3773052c6f507be2d26a0f607465b88cb727f20e3a6439d7a043475614234a",
+    "replay_sha256": "3807da1c625923748f8c94b4fdb34d9cb4ab4a6d6b5e2fc2d7a451255fe8428f",
+    "data_sha256": "2283c67c952c5c2745882e22c37044f3c3849212c1ca2ca040c4418265cc3844"
+  }
+}

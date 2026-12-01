@@ -174,6 +174,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。scoped-context-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -219,6 +223,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。citation。citation。
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-tool-router@08de4b9560e695862d7f31e0fd4657e1a402d5de71f0a93c043d7ac029400d9e。
 - 处置依据。保留原有调用，新增素数单元和有限原子上界的选路。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-tool-router@86efe638a2f41982b53f29ae126e8764854510ac9da88c16818df09953d3ff41。
+- 处置依据。保留原有调用，加入普通调和算术和结构支撑分流。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -290,6 +298,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。citation。citation。
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-research@8bd3ca0b02c1a1ffa0f9229640302048385a2f4ff33644817b82a35d97d24673。
 - 处置依据。更新两个专题的研究路由和 V22 的已验收局部构件，原引用保持既定版本与用途。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-research@7bf1cd524bbcadd01977cd55e90610e2b539e925dac23de5f47ea70d389363a3。
+- 处置依据。更新两个专题的研究路由，原引用保持既定版本与用途。此条沿用该来源既有版本、定位及数学用途。
 
 ## G39 · Transcendence of values of logarithms of E-functions
 
@@ -366,6 +378,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T14:09:15+08:00。scoped-context-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -492,6 +508,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。citation。citation。
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -775,6 +795,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。scoped-context-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -847,6 +871,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。citation-only。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。citation。citation。
+- 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -906,6 +934,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。adjacent-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。adjacent。context。
+- 复核处置。2026-12-01T14:23:47+08:00。adjacent-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -961,6 +993,10 @@
 - 复核记录。2026-12-01T14:09:15+08:00。adjacent。context。
 - 复核处置。2026-12-01T14:09:15+08:00。adjacent-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。adjacent。context。
+- 复核处置。2026-12-01T14:23:47+08:00。adjacent-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
@@ -1151,3 +1187,7 @@
 - 复核记录。2026-12-01T14:09:15+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T14:09:15+08:00。scoped-context-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。

@@ -1,6 +1,6 @@
 # 欧拉常数相关本机文献逐篇核对
 
-本页收录从三组本机索引按题名相关性筛出、按 SHA-256 去重的 58 份非 OpenAI PDF。按主要方法归类。表内的页码是本机文件的物理页，期刊页码按正式题录使用。范围栏保留候选构造、源文献声称及本轮的依赖门槛。已形成工具的来源另附调用入口。
+本页收录从三组本机索引按题名相关性筛出、按 SHA-256 去重的 59 份非 OpenAI PDF。按主要方法归类。表内的页码是本机文件的物理页，期刊页码按正式题录使用。范围栏保留候选构造、源文献声称及本轮的依赖门槛。已形成工具的来源另附调用入口。
 
 先读 [方法和来源选择](methods.md)。检查线性形式是否真的隔离 \(\gamma\)，再比较公分母、高度、非消失和趋零。直接使用正式出版定理时，按本页版本引用。对预印本候选，先核验实际论证及所用依赖。
 
@@ -508,6 +508,10 @@
 - 复核处置。2026-12-01T14:09:15+08:00。scoped-context-reviewed。math-euler-constant-irrationality@7e9c2fe6fea5cd5f2bc00a9525dbfe8508a0e978bba8d7fc6601fe98ae03987a。
 - 处置依据。保留既有 Hasse 及逼近判据，新增对有界整系数输入的素数单元验算。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
@@ -712,3 +716,18 @@
 - 依赖与状态。The interval component uses only equations (5), (7)--(9) and the elementary alternating-series remainder theorem. It does not rely on the preprint's subsequent claims about algebraic independence or transcendence, and it cannot isolate \(\gamma\) from \(\eta(1)\). adopted-local — finite generalized-Eta enclosure and rational candidate exclusion only.
 - 复核记录。2026-11-30T21:40:00+08:00。adopted-local。component。
 - 已采用构件。For \(r\ge0\), compute two consecutive exact partial sums as strict endpoints for \(\eta(r)\). [方法说明](gumbel-eta-alternating-interval.md)。
+
+
+## 素数间隙与有界整数块
+
+### 59 · On the mean square gap between primes
+
+- 版本与身份。Julia Stadlmann，arXiv:2212.10867v2，2026-10-25，71 页。arXiv 题录标明已获 Mathematische Zeitschrift 接收。SHA-256 为 5f36c9f967da2be720b42f25e48d398ffef71fc385561d9c7d47b2e1adede549。 [固定版本](https://arxiv.org/abs/2212.10867v2)
+- 本机原文定位。第 1 节 Theorem 1，第 2.5 节式 (2.8)–(2.10) 的平方间隙计数归约。
+- 核对范围。对每个固定 \(\varepsilon>0\)，以 \(p_i\le X\) 为截断的素数平方间隙和上界为 \(O_\varepsilon(X^{1.23+\varepsilon})\)。第 2.5 节从长区间减去有限少的坏起点，在双尺度分解中使用 Lemma 1 的短长区间比较及 Proposition 3 的 prime minorant。作为欧拉常数项目输入，固定移位阶数后首尾截断单元仅合并有界多个素数间隙。
+- 依赖与状态。conditional-framework。有限 Farey 核验直接筛素数并计算间隙，平方间隙定理只用于渐近推论。论文 §6.3 的计算机积分留在原文的证明依赖范围。
+- 调用入口。[math-euler-constant-irrationality](../SKILL.md) · [素数单元及 Farey 零输出](hasse-prime-cell-zero-output.md)
+
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T14:23:47+08:00。dependency-rechecked。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
+- 处置依据。核对 Theorem 1 的无条件平方间隙和、§2.5 的短长区间小量转移及 R53 的首尾截断。渐近语句保留作者的 Dirichlet 多项式与 Harman 筛输入。有限 Farey 核验直接重算间隙。

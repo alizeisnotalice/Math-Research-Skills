@@ -85,6 +85,7 @@
 - 形式化范围。上游固定合同是较早的大多项式条件存在命题。175 变量显式式子需要自己的定理声明和回放对象。 [发布证据与本机 Lean 局部验收](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-release-evidence.md)
 - 已验收构件。147 条二次残差的有限平方和、给定局部输入的点到极点换元、投影接触、共同赋值槽、缩放 Lucas 同余及常数比较。
 - 全局链的局部接口。已核对投影接触形式、共同赋值槽、缩放 Lucas 同余和 32 组常数比较。高度、正规模性以及素数和点的存在输入分列在依赖复核。 [依赖复核](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)
+- 本轮依赖复核。已核对实际素数供应器的固定数据应用，以及已发表 Tao–Ziegler Theorem 15 在平方自由转移中的假设。H4 所引用的两个私有原版只可见精选摘录，Brox v17 的模高度结论要求实际子群包含 \(-1\) 且正亏格。 [复核记录](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)
 - 审阅状态。candidate。完整整数刻画的全局证明与显式 175 变量目标的端到端 Lean 证明保留待核。
 
 ### A Diophantine definition of Z in Q
@@ -102,6 +103,10 @@
 - 复核记录。2026-12-01T13:49:26+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T13:49:26+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@b1e8424207f92f4aaec7a9c9959dd4b9634ed68e39401f95392e8830e3dff94d。
 - 处置依据。新增投影、共同槽和 Lucas 局部组件，原 Monsky 点证书范围保持一致。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T14:23:47+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@b346b124ef10b0200e482643b490f5b0a6f3f0fea6f55f1573fb8073e2c13425。
+- 处置依据。保持 V22 有限工具及 Monsky 点证书范围，补充已发表的素数转移依赖和现有材料边界。此条沿用该来源既有版本、定位及数学用途。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 
