@@ -4,8 +4,8 @@
 For integer coefficients c_k of P(t)=sum c_k t^k, this program studies
 B=-sum c_k H_k.  Its default path is a modular-only leading-residue test at the
 largest p-power not exceeding deg(P), without constructing B as a Fraction.
-A zero leading residue is explicitly inconclusive; exact Fraction diagnostics
-are opt-in.
+Use higher modular precision to resolve cancellations of the leading layer.
+Exact Fraction diagnostics are opt-in.
 """
 
 from __future__ import annotations
@@ -109,6 +109,45 @@ def leading_residue(coefficients: list[int], p: int) -> tuple[int, int, list[dic
     return exponent, residue, list(reversed(reverse_rows))
 
 
+def unit_part(number: int, p: int) -> tuple[int, int]:
+    """Split a positive integer into its p-exponent and p-coprime part."""
+    exponent = 0
+    while number % p == 0:
+        number //= p
+        exponent += 1
+    return exponent, number
+
+
+def lifted_residue(coefficients: list[int], p: int, exponent: int, digits: int) -> int:
+    """Compute p^e B modulo p^digits using only p-coprime denominators."""
+    modulus = p ** digits
+    stride = p ** max(0, exponent - digits + 1)
+    factors = [p ** k for k in range(min(exponent + 1, digits))]
+    residue = 0
+    tail = 0
+    for index in range(len(coefficients) - 1, 0, -1):
+        tail = (tail + coefficients[index]) % modulus
+        if index % stride == 0:
+            depth, unit = unit_part(index, p)
+            residue = (residue - tail * factors[exponent - depth] * pow(unit, -1, modulus)) % modulus
+    return residue
+
+
+def precision_record(residue: int, p: int, exponent: int, digits: int) -> dict[str, int | None]:
+    valuation = unit_part(residue, p)[0] - exponent if residue else None
+    lower_bound = valuation if valuation is not None else digits - exponent
+    denominator_bound = max(0, -lower_bound)
+    return {
+        "precision_digits": digits,
+        "modulus": p ** digits,
+        "scaled_residue": residue,
+        "valuation": valuation,
+        "valuation_lower_bound": lower_bound,
+        "denominator_exponent_upper_bound": denominator_bound,
+        "denominator_exponent_exact": denominator_bound if valuation is not None or denominator_bound == 0 else None,
+    }
+
+
 def exact_harmonic_shift(coefficients: list[int]) -> Q:
     """Compute B in O(d) exact recurrence steps, only on the opt-in path."""
     harmonic_number = Q()
@@ -120,11 +159,12 @@ def exact_harmonic_shift(coefficients: list[int]) -> Q:
     return shift
 
 
-def direct_scaled_residue(value: Q, p: int, exponent: int) -> int:
+def direct_scaled_residue(value: Q, p: int, exponent: int, digits: int = 1) -> int:
     scaled = (p ** exponent) * value
+    modulus = p ** digits
     if scaled.denominator % p == 0:
         raise ArithmeticError("scaled harmonic shift still has p in its denominator")
-    return (scaled.numerator % p) * pow(scaled.denominator % p, -1, p) % p
+    return (scaled.numerator % modulus) * pow(scaled.denominator, -1, modulus) % modulus
 
 
 def original_log_check(coefficients: list[int], require: bool) -> tuple[dict[str, Any], Q | None]:
@@ -144,15 +184,21 @@ def original_log_check(coefficients: list[int], require: bool) -> tuple[dict[str
 def certificate(raw: dict[str, Any]) -> dict[str, Any]:
     if not isinstance(raw, dict):
         raise ValueError("input must be a JSON object")
-    allowed = {"coefficients", "prime", "require_original_log_cancellation", "include_exact_diagnostic"}
+    allowed = {
+        "coefficients", "prime", "require_original_log_cancellation",
+        "include_exact_diagnostic", "precision_digits",
+    }
     if set(raw) - allowed or not {"coefficients", "prime"} <= set(raw):
-        raise ValueError("input requires coefficients and prime, with optional require_original_log_cancellation and include_exact_diagnostic")
+        raise ValueError("input requires coefficients and prime and accepts no unknown fields")
     require = raw.get("require_original_log_cancellation", False)
     if type(require) is not bool:
         raise ValueError("require_original_log_cancellation must be Boolean")
     include_exact = raw.get("include_exact_diagnostic", False)
     if type(include_exact) is not bool:
         raise ValueError("include_exact_diagnostic must be Boolean")
+    digits = integer(raw.get("precision_digits", 1), "precision_digits")
+    if digits < 1:
+        raise ValueError("precision_digits must be positive")
     coefficients = parse_coefficients(raw["coefficients"])
     p = prime(raw["prime"])
     degree = len(coefficients) - 1
@@ -181,6 +227,13 @@ def certificate(raw: dict[str, Any]) -> dict[str, Any]:
         "include_exact_diagnostic": include_exact,
         "original_log_cancellation": log_check,
     }
+    if "precision_digits" in raw:
+        residue = lifted_residue(coefficients, p, exponent, digits) if digits > 1 else formula_residue
+        if residue % p != formula_residue:
+            raise ArithmeticError("lifted and leading residues disagree")
+        if exact_shift is not None and residue != direct_scaled_residue(exact_shift, p, exponent, digits):
+            raise ArithmeticError("lifted and reduced-fraction residues disagree")
+        result["precision_certificate"] = precision_record(residue, p, exponent, digits)
     if include_exact:
         assert exact_shift is not None
         result.update({"harmonic_shift_B": text(exact_shift),

@@ -1,0 +1,6 @@
+{
+  "alpha": "1/2",
+  "period": "1",
+  "intervals": [["0", "1/3"]],
+  "claimed_unit_band": {"lower_frequency": "9", "width": "1"}
+}

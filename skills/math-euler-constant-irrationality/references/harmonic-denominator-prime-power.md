@@ -28,3 +28,31 @@ intended for the Guillera--Sondow original kernel.  That optional check uses bot
 the finite log map and `original_linear_form`, so it deliberately performs exact
 rational work even when `include_exact_diagnostic` is false.  It does not supply
 positivity, an approximation estimate, or an irrationality proof.
+
+## Cancellation through several powers
+
+Set `precision_digits=m` to work modulo \(p^m\). Write \(j=p^{v_j}u_j\)
+with \(p\nmid u_j\), and \(T_j=\sum_{k=j}^d c_k\). Interchanging the two finite
+sums gives
+\[
+ p^e B\equiv -\sum_{j=1}^d T_j p^{e-v_j}u_j^{-1}\pmod{p^m}.
+\]
+Only multiples of \(p^{\max(0,e-m+1)}\) contribute. The script accumulates the
+tails modulo \(p^m\) and inverts the units in that ring.
+
+For a nonzero residue \(r\), the exact valuation is \(v_p(r)-e\). A zero
+residue proves \(v_p(B)\ge m-e\). Taking \(m=e\) for \(e\ge 1\) decides the
+exponent of \(p\) in the reduced denominator, including local integrality
+when the residue is zero. For \(e=0\), the denominator is already prime to
+\(p\). The zero residue also occurs for \(B=0\), so in that case the certificate
+reports a lower bound for the valuation. The original leading-residue
+output remains available alongside the higher-precision certificate.
+
+Run the [log-free example](../examples/harmonic-denominator-lifted-p3.json)
+with `--input`. It uses \(b_{10}-b_{12}\), where \(b_n\) are the
+[Guillera–Sondow kernel coordinates](guillera-sondow-log-kernel.md).
+The leading remainder vanishes modulo 3 and \(9B\equiv 3\pmod 9\), so the
+reduced denominator contains exactly one factor of 3. The
+[integral-at-3 example](../examples/harmonic-denominator-integral-at-p3.json)
+uses \(b_{10}+2b_{12}\) and certifies that the reduced denominator is prime
+to 3. Both finite examples use only the modular path.

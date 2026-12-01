@@ -13,3 +13,5 @@
 首批共有 589 份原件记录。另有 [63 份补取版本](recovered-compendium.md) 已定位原文并按用途登记。待审部分留在本机队列。
 
 [早期数学项目版本复核](older-project-versions-wave40.md)收录 58 份已核对来源。
+
+[早期项目的第 41 批来源](older-project-versions-wave41.md)补充五个原件的身份、引用或有限工具用途。

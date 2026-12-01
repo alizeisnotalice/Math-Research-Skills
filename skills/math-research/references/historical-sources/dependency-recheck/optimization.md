@@ -641,6 +641,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。l0-constrained nonlinear optimization. not an L02 adversarial-input certificate。版本 published article, SIAM Journal on Optimization 23(3) (2013), 1480–1509, DOI 10.1137/120869778。页码或卷页 34。 [主来源](https://doi.org/10.1137/120869778)
 
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## Stability of Weak Supermartingale Optimal Transport Problems
 
 - 原件 59ffa2f370f57a15a0eaeb5c34f40ec55b31a8d80f6ed5a461c6318c831e249f。arXiv:2603.27940v2 (14 Sep 2026), 30 physical pages; SHA-matched local PDF。物理页 1, 3, 4, 5, 6, 7, 8, 9, 10, 19, 20, 21, 22, 23, 24。

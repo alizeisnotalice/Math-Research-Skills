@@ -5,12 +5,12 @@ OpenAI 现行未撤回稿件默认按原文陈述与假设直接蒸馏。这里�
 
 | 分类 | 数量 | 页面 |
 | --- | ---: | --- |
-| 已安装构件 | 545 | [installed.md](installed.md) |
+| 已安装构件 | 546 | [installed.md](installed.md) |
 | 限定参考 | 148 | [scoped-reference.md](scoped-reference.md) |
 | 待蒸馏构件 | 0 | [candidate.md](candidate.md) |
 | 待整理来源 | 0 | [held.md](held.md) |
 | 仅版本或题录核对 | 14 | [version-only.md](version-only.md) |
-| 邻近材料 | 24 | [adjacent.md](adjacent.md) |
+| 邻近材料 | 23 | [adjacent.md](adjacent.md) |
 | 待标构件位置 | 0 | [pending.md](pending.md) |
 | 历史版本或状态待确认 | 32 | [archive.md](archive.md) |
 

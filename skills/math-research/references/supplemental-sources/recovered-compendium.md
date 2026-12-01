@@ -151,6 +151,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
 - 处置依据。Wave 40 independently rehashed the archive and recomputed 179 pages. This remains broad zeta/binomial/harmonic-number background: the current Euler-constant route invokes no particular result from it.。版本 Donal F. Connon, arXiv:0710.4032v2 (2008), archived 179-page author manuscript. no published-version dependency is used.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
 
+- 复核记录。2026-12-01T12:19:17+08:00。citation。citation。
+- 复核处置。2026-12-01T12:19:17+08:00。citation-only。math-euler-constant-irrationality@dbcc05bb8e3ca0d8b2ef7dbb52ebfb1527d6d20d39623142f80647b061de5779。
+- 处置依据。旧的单层余数输出、数值和引文入口复算保持一致。新增可选多层模数。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -478,6 +482,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
 - 处置依据。Special-function expressions are representation/numerical context only. no certified zero/tail/sign or irrationality conclusion is supplied.。版本 arXiv:1904.09855v1 (2019). later CMST 31 (2025), 55–62。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855v1)
+
+- 复核记录。2026-12-01T12:19:17+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:19:17+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dbcc05bb8e3ca0d8b2ef7dbb52ebfb1527d6d20d39623142f80647b061de5779。
+- 处置依据。旧的单层余数输出、数值和引文入口复算保持一致。新增可选多层模数。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

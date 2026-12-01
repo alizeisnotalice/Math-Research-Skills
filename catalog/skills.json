@@ -41,7 +41,7 @@
       "key": "analysis-geometry-pde",
       "label": "调和、几何与泛函分析及 PDE",
       "route": "极大算子、Fourier/谱、度量几何、热核、共形或几何 PDE。",
-      "count": 14
+      "count": 16
     },
     {
       "key": "algebraic-arithmetic-geometry",
@@ -72,7 +72,7 @@
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 129,
+    "research-specialists": 131,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
@@ -875,6 +875,15 @@
       "specialty_label": "超越性、丢番图逼近与 G/Mahler 函数"
     },
     {
+      "name": "math-fourier-bessel-high-frequency-sampling",
+      "title": "Fourier–Bessel high-frequency sampling",
+      "description": "Certify periodic observation-set density for the high-frequency Fourier–Bessel sampling theorem. Use only with an independently proved Fourier–Bessel unit-band support condition.",
+      "category": "research-specialists",
+      "path": "skills/math-fourier-bessel-high-frequency-sampling/SKILL.md",
+      "specialty": "analysis-geometry-pde",
+      "specialty_label": "调和、几何与泛函分析及 PDE"
+    },
+    {
       "name": "math-free-group-presentation-traces",
       "title": "Free-group transformations and group word certificates",
       "description": "核验有限 Andrews–Curtis 自由群表示轨迹，以及已给成员关系时的带并自由积正规形见证。",
@@ -1078,7 +1087,7 @@
     {
       "name": "math-hankel-pade-certificates",
       "title": "Hankel–Padé 有限证书",
-      "description": "对整数幂级数做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。",
+      "description": "对整数幂级数或指定多对数 Laurent 展开做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。",
       "category": "research-specialists",
       "path": "skills/math-hankel-pade-certificates/SKILL.md",
       "specialty": "euler-gamma-pade",
@@ -1631,6 +1640,15 @@
       "path": "skills/math-mahler-system-admission/SKILL.md",
       "specialty": "transcendence-diophantine-g-functions",
       "specialty_label": "超越性、丢番图逼近与 G/Mahler 函数"
+    },
+    {
+      "name": "math-matrix-carleson-embedding",
+      "title": "Finite Matrix Carleson Embedding Certificates",
+      "description": "Certify finite rational matrix-valued Carleson tests and a direct block embedding inequality on a rooted atomic filtration.",
+      "category": "research-specialists",
+      "path": "skills/math-matrix-carleson-embedding/SKILL.md",
+      "specialty": "analysis-geometry-pde",
+      "specialty_label": "调和、几何与泛函分析及 PDE"
     },
     {
       "name": "math-mixed-determinant-border-certificates",

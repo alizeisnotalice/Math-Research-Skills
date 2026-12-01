@@ -1190,6 +1190,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2207.04342v1。页码或卷页 23。 [主来源](https://arxiv.org/abs/2207.04342v1)
 
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## A Toolbox for Fast Interval Arithmetic in numpy with an Application to Formal Verification of Neural Network Controlled Systems
 
 - 原件 03282aa9acfadc13512dbb47a7fe8bf56ce8483293330938f80aaf3957051589。2023 anonymous-submission PDF, 8 physical pages。物理页 1, 2, 3。

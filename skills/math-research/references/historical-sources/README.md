@@ -57,3 +57,5 @@
 [第 39 批已核验构件](verified-components-wave39.md)登记 4 份原件的工具和适用条件。
 
 [第 40 批已核验构件](verified-components-wave40.md)登记 5 份原件的工具和适用条件。
+
+[第 41 批的已核验工具](verified-components-wave41.md)涵盖 Fourier–Bessel 抽样、多对数 Padé 和指定支撑内的 OUQ 合并。

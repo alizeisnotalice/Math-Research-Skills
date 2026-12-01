@@ -1,6 +1,6 @@
 ---
 name: math-hankel-pade-certificates
-description: 对整数幂级数做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。
+description: 对整数幂级数或指定多对数 Laurent 展开做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。
 ---
 
 # Hankel–Padé 有限证书
@@ -25,6 +25,10 @@ python3 scripts/hankel_pade_certificate.py examples/ineligible-singular-hankel.j
 - 逐项复核 `Qf-P` 在 `z^(k+k_prime)` 前为零，并复核其首项是 `H_{k,k_prime}/H_k`。
 
 这只是被给定的有限系数前缀蕴含的证书。`H_ell != 0` 和上面的边界行列式是 Theorem 3.1 的有限部分；它们不提供无限多个非零 Hankel 行列式。
+
+## 多对数 Laurent 逼近
+
+对给定整数阶的多对数，用[指定阶数的 Laurent–Padé 证书](references/kawashima-polylog-laurent-pade.md)构造正规化多项式、精确行列式和余项首项。该族的正常性可引用原文附录。
 
 ## Theorem 2.1 的准入审计
 

@@ -894,6 +894,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。dependency-rechecked。math-euclidean-ball-maximal@cd280a6c940d23d553e35e4f55a4dd02b8796e90cf26524872bf47b154f707b2。
 - 处置依据。采用 Corollary 1.2 中的中心球强 L^p 比较。已复核原件物理页 11–14 的球面比较及球平均推导。仅用于固定 1<p<∞ 的高维极限。版本 arXiv:2607.06041v1, 2026-07-07。本机原件 27 页。 [主来源](https://arxiv.org/abs/2607.06041v1)
 
+- 复核记录。2026-12-01T12:19:17+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T12:19:17+08:00。dependency-rechecked。math-euclidean-ball-maximal@abb059cce477d6911a14dea7b20fa4bd6de4d98176f7f5bc516aaf15bdc765ef。
+- 处置依据。原有球平均与弱型证书保留。径向频带抽样另有独立入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

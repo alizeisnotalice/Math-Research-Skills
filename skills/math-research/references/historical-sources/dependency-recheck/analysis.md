@@ -10,7 +10,7 @@
 - 邻近材料。The preprint/version issue is resolved: the local v2 result is now a 2026 published Fourier–Bessel high-frequency sampling theorem. The proof supports the exact source statement for alpha>-1/2, mu_alpha-relative density, and Fourier–Bessel support in [R,R+1] for sufficiently large R; the finite-union extension additionally assumes alpha-1/2 is a nonnegative integer。
 - 结论位置。Local pp. 1–4 state Theorems 1.3, 1.6, and 1.8 with their Fourier–Bessel/radial density hypotheses; pp. 5–9 prove Theorem 1.3 through density equivalence, Bessel asymptotics, Kovrijkine's multi-interval theorem, and error absorption; pp. 11–16 show the separate finite-union argument. The official arXiv and journal records recover the canonical publication。
 - 适用范围。It is not a tensor-kernel Fourier-positivity or soft-square supremum result. Its observability inequality is L2, Fourier–Bessel/radial, unit-band, and density dependent; its proof imports Bessel asymptotics and a Logvinenko–Sereda theorem rather than giving positivity of a spatial tensor kernel. Thus it cannot justify an F02 positivity/maximal claim。
-- 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)
+- 相关技能。[math-fourier-bessel-high-frequency-sampling](../../../../math-fourier-bessel-high-frequency-sampling/SKILL.md)
 - 其余依赖。No active F02 claim relies on this source (the current provenance table already labels it irrelevant). Any new uncertainty-principle component must retain the transform, support-band, density, and alpha restrictions and be integrated separately。
 - [主来源 1](https://arxiv.org/abs/2509.25500) · [主来源 2](https://doi.org/10.1007/s00041-026-10252-4)
 

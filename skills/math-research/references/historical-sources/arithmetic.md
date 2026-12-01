@@ -65,6 +65,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:1604.00186v1。页码或卷页 20。 [主来源](https://arxiv.org/abs/1604.00186v1)
 
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。原通用有限 Hankel 接口保留。新增指定多对数 Laurent 特化。此条沿用该来源既有版本、定位及数学用途。
+
 ## Infinite Hankel Block Matrices, Extremal Problems
 
 - 原件 9b44c88157f83da67fa274a4e6bc93310816ace4085f1522499a3abb58f9ecc2。arXiv:0901.1200v1, 9 Jan 2009。物理页 1, 2。
@@ -77,6 +81,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。operator-valued Hankel/Nehari interpolation. not scalar Padé moment determinants。版本 arXiv:0901.1200v1。页码或卷页 9。 [主来源](https://arxiv.org/abs/0901.1200)
 
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。原通用有限 Hankel 接口保留。新增指定多对数 Laurent 特化。此条沿用该来源既有版本、定位及数学用途。
+
 ## Maximal norm Hankel operators
 
 - 原件 be556febada284289f6538d1a16e8904afacc0407f584baadb6e9060fbfe6f49。arXiv:2301.07937v1, 19 Jan 2023。物理页 1, 2。
@@ -88,6 +96,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。adjacent context only. Hardy-space Hankel norm results are not a Hankel-Pade certificate dependency。版本 J. Math. Anal. Appl. 529 (2024), 127221. local arXiv:2301.07937v1。页码或卷页 11。 [主来源](https://doi.org/10.1016/j.jmaa.2023.127221)
+
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。原通用有限 Hankel 接口保留。新增指定多对数 Laurent 特化。此条沿用该来源既有版本、定位及数学用途。
 
 ## On spectrum of irrationality exponents of Mahler numbers
 
@@ -104,6 +116,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。Direct finite Mahler gap-transfer source. The checked reusable part is the reduced-image gap step. the global exponent formula remains gated by the homogeneous equation, nonrationality, convergence point, and all-orbit nonvanishing.。版本 Badziahin, Journal de Théorie des Nombres de Bordeaux 31(2) (2019), 431–453, DOI 10.5802/jtnb.1090. archived arXiv:1806.02946v1 has 19 physical pages.。页码或卷页 19。 [主来源](https://doi.org/10.5802/jtnb.1090)
 
+- 复核记录。2026-12-01T12:19:17+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:19:17+08:00。existing-method-rechecked。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。原通用有限 Hankel 接口保留。新增指定多对数 Laurent 特化。此条沿用该来源既有版本、定位及数学用途。
+
 ## On the irrationality exponent of the regular paperfolding numbers
 
 - 原件 445fa2a978d9674e1840046636d2faa73c10c6487fd0c2d8fa430afd8789ec21。Yingjun Guo, Wen Wu and Zhixiong Wen, arXiv:1310.2138v1, 8 October 2013, 25 pages.。物理页 1, 2, 3, 20, 21。
@@ -115,3 +131,7 @@
 - 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。Theorem 1 and the Padé construction require an integer functional equation, an infinite nonzero adjacent Hankel-determinant subsequence, and b at least 2. The paperfolding proof supplies the 10i+1 subsequence. The finite skill checks only specified Hankel and Padé identities and retains the infinite-subsequence gate.。版本 Guo–Wu–Wen, arXiv:1310.2138v1, 8 October 2013。页码或卷页 25。 [主来源](https://arxiv.org/abs/1310.2138)
+
+- 复核记录。2026-12-01T12:19:17+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:19:17+08:00。existing-method-rechecked。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。原通用有限 Hankel 接口保留。新增指定多对数 Laurent 特化。此条沿用该来源既有版本、定位及数学用途。

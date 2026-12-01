@@ -20,7 +20,7 @@
 - [math-openai-arithmetic-determinants](../../math-openai-arithmetic-determinants/SKILL.md) · 从 OpenAI 算术预印本提取 Taylor 接触消元、整数多项式行构造、行列式算术下界与解析上界比较。用于设计或审查 Catalan 常数、π 与欧拉常数研究中的行列式候选。
 - [math-alternating-reciprocal-criteria](../../math-alternating-reciprocal-criteria/SKILL.md) · 用 Sondow 的交错倒数和—连分数判据，严格区分可证明的无理性、有限前缀核验，以及需要整条简单连分数假设的超越性结论。适用于 Pierce 展开或快速增长分母的交错倒数和；不用于仅凭数值近似宣称无理或超越。
 - [math-integer-linear-form-rates](../../math-integer-linear-form-rates/SKILL.md) · 用已经证明的整数线性形式高度与双边余项界，生成给定分母的有理逼近下界或推导无理性指数上界。适用于核对 Apéry 型证据和同时逼近的非消失条件。
-- [math-hankel-pade-certificates](../../math-hankel-pade-certificates/SKILL.md) · 对整数幂级数做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。
+- [math-hankel-pade-certificates](../../math-hankel-pade-certificates/SKILL.md) · 对整数幂级数或指定多对数 Laurent 展开做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。
 - [math-euler-maclaurin-quadrature-certificates](../../math-euler-maclaurin-quadrature-certificates/SKILL.md) · 为满足端点消失条件的多项式 Euler--Maclaurin 求积构造精确余项与可复核误差包围；不用于未经认证的一般浮点积分。
 - [math-harmonic-sum-recurrences](../../math-harmonic-sum-recurrences/SKILL.md) · 用精确有理算术生成和核对广义超调和数的有限系数。适用于需要把嵌套调和定义化为有限递推、初等对称和或普通调和数的场景；不用于无限 Euler 和、zeta 值化简或无理性结论。
 - [math-zeta-polynomial-expansion-coefficients](../../math-zeta-polynomial-expansion-coefficients/SKILL.md) · 精确生成指定 Riemann ζ 多项式展开系数中的 γ、ζ(2),…,ζ(m+1) 与有理余项；不数值求 ζ，也不认证无穷级数收敛。
@@ -107,6 +107,8 @@
 - [math-tube-maximal-transfer](../../math-tube-maximal-transfer/SKILL.md) · Transfer a specified three-dimensional tube or curved extension packet estimate through its declared maximal, capacity, and level-set interfaces. Not a generic Kakeya, restriction, or incidence certificate.
 - [math-centered-cube-endpoint-budget](../../math-centered-cube-endpoint-budget/SKILL.md) · Audit or extend centered axis-parallel cube Hardy–Littlewood weak-(1,1) bounds: all-scale source/receiver budgets, joint high-capacity remainders, and finite-dimensional square/cube certificates. Use for centered-cube-upper-bound, the Round 830 remainder, or cubical endpoint constants; not for Euclidean balls, Kakeya tubes, or strong rectangular maxima.
 - [math-euclidean-ball-maximal](../../math-euclidean-ball-maximal/SKILL.md) · 研究 Lebesgue 测度上的中心欧式球 Hardy–Littlewood 极大算子端点。用精确证书核对接收区域弱型下界、全半径高度带、集中支撑上界及共享来源质量。
+- [math-fourier-bessel-high-frequency-sampling](../../math-fourier-bessel-high-frequency-sampling/SKILL.md) · Certify periodic observation-set density for the high-frequency Fourier–Bessel sampling theorem. Use only with an independently proved Fourier–Bessel unit-band support condition.
+- [math-matrix-carleson-embedding](../../math-matrix-carleson-embedding/SKILL.md) · Certify finite rational matrix-valued Carleson tests and a direct block embedding inequality on a rooted atomic filtration.
 - [math-short-directional-hilbert](../../math-short-directional-hilbert/SKILL.md) · Apply short-scale L² bounds for the planar Hilbert transform along a Lipschitz unit direction field, and certify the admissible truncation scale for a rational clamped stereographic field.
 - [math-hbl-finite-presentation](../../math-hbl-finite-presentation/SKILL.md) · 对已给定的有理有限子空间图和边权，精确核验 HBL 有效表示并分解平衡边流；不搜索表示或计算一般 HBL 常数。
 - [math-torus-packet-spectral-density](../../math-torus-packet-spectral-density/SKILL.md) · 对给定有理分段仿射扭转与有限角向 Fourier 包，精确计算模一推前的阶梯谱密度、色间正交门槛和可选 L1 密度差。

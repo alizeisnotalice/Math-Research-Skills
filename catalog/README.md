@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 300 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 302 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -180,6 +180,7 @@
 | [math-finite-nonassociative-algebra-audits](../skills/math-finite-nonassociative-algebra-audits/SKILL.md) | 核验指定有理轴代数乘法表、消去后的线性泛函，或素域上的仿射 medial rack 恒等式和见证。 |
 | [math-finite-permutation-terrace-certificates](../skills/math-finite-permutation-terrace-certificates/SKILL.md) | Verify a supplied ordering of all even permutations as a finite basic-terrace certificate; includes a reader for the public packed A7 witness format. |
 | [math-four-square-witness-certificates](../skills/math-four-square-witness-certificates/SKILL.md) | Produce or verify an exact finite four-square witness while explicitly separating that certificate from the incomplete descent in the source note. |
+| [math-fourier-bessel-high-frequency-sampling](../skills/math-fourier-bessel-high-frequency-sampling/SKILL.md) | Certify periodic observation-set density for the high-frequency Fourier–Bessel sampling theorem. Use only with an independently proved Fourier–Bessel unit-band support condition. |
 | [math-free-group-presentation-traces](../skills/math-free-group-presentation-traces/SKILL.md) | 核验有限 Andrews–Curtis 自由群表示轨迹，以及已给成员关系时的带并自由积正规形见证。 |
 | [math-function-field-period-transcendence](../skills/math-function-field-period-transcendence/SKILL.md) | 在已给定的正特征 Drinfeld 模、t-motive 与解析平凡化数据下，定位周期、准周期、第三类周期和 Carlitz 张量周期的条件性超越/代数独立接口。 |
 | [math-g-function-restricted-approximation](../skills/math-g-function-restricted-approximation/SKILL.md) | 对已认证为有理系数非有理 G-函数的有理值，调用有效的固定基底分母逼近下界；也用于限制其 b 进制展开中的长重复数字块。 |
@@ -193,7 +194,7 @@
 | [math-graded-character-order](../skills/math-graded-character-order/SKILL.md) | Certify finite graded multiplicity comparisons through cumulative coefficient differences and optimal ordered matching. |
 | [math-graph-spectral-moment-certificates](../skills/math-graph-spectral-moment-certificates/SKILL.md) | Compute adjacency trace moments and short-cycle counts of finite simple graphs, and exact integral circulant spectra and energy by Ramanujan sums. |
 | [math-grid-piecewise-translation-embedding](../skills/math-grid-piecewise-translation-embedding/SKILL.md) | Certify a finite cellwise translation embedding between two strict-size subsets of a specified square cell grid. Use after a geometric argument has supplied an allowable common grid; it does not polygonize sets or prove a general equidecomposition theorem. |
-| [math-hankel-pade-certificates](../skills/math-hankel-pade-certificates/SKILL.md) | 对整数幂级数做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。 |
+| [math-hankel-pade-certificates](../skills/math-hankel-pade-certificates/SKILL.md) | 对整数幂级数或指定多对数 Laurent 展开做精确 Hankel 行列式与 Padé 有限证书，核验正矩投影的有理下界，并审计 Mahler–Hankel 定理的独立准入门槛；不以有限计算断言超越性或无理度指数。 |
 | [math-harmonic-sum-recurrences](../skills/math-harmonic-sum-recurrences/SKILL.md) | 用精确有理算术生成和核对广义超调和数的有限系数。适用于需要把嵌套调和定义化为有限递推、初等对称和或普通调和数的场景；不用于无限 Euler 和、zeta 值化简或无理性结论。 |
 | [math-hbl-finite-presentation](../skills/math-hbl-finite-presentation/SKILL.md) | 对已给定的有理有限子空间图和边权，精确核验 HBL 有效表示并分解平衡边流；不搜索表示或计算一般 HBL 常数。 |
 | [math-heisenberg-group-determinant-certificates](../skills/math-heisenberg-group-determinant-certificates/SKILL.md) | Exactly compute the finite group-determinant matrix of a supplied sparse element of the order-125 Heisenberg group, with a replay for one documented witness. |
@@ -213,6 +214,7 @@
 | [math-logrank-rectangle-rank-halving](../skills/math-logrank-rectangle-rank-halving/SKILL.md) | 从有限 Boolean 通信矩阵的单色矩形出发，精确核验互补块秩分裂，并把给定矩形或协议分割转为 rank-halving 递归证书。用于审计 Log-Rank 路线的有限接口，不搜索大矩形或认证高秩渐近定理。 |
 | [math-mahler-purity-filtration](../skills/math-mahler-purity-filtration/SKILL.md) | Apply the generalized-Mahler Hahn/Puiseux purity filtration to a supplied Mahler equation, while tracking exceptional arithmetic-growth layers and decomposition hypotheses. |
 | [math-mahler-system-admission](../skills/math-mahler-system-admission/SKILL.md) | Apply scoped basis, lifting and purity theorems for supplied Mahler equations or systems after certifying the coefficient field, transformation, regularity and orbit hypotheses. |
+| [math-matrix-carleson-embedding](../skills/math-matrix-carleson-embedding/SKILL.md) | Certify finite rational matrix-valued Carleson tests and a direct block embedding inequality on a rooted atomic filtration. |
 | [math-mixed-determinant-border-certificates](../skills/math-mixed-determinant-border-certificates/SKILL.md) | Exactly check the finite rank-one bordering identity for a caller-supplied tuple of rational symmetric matrices in the mixed-determinant construction. |
 | [math-mixed-littlewood-pseudoadic](../skills/math-mixed-littlewood-pseudoadic/SKILL.md) | 对满足有限素数支撑和增长条件的伪绝对值序列，调用已发表的混合 Littlewood 存在性定理；不把它当作给定 alpha 的有限逼近算法。 |
 | [math-modified-dirichlet-character-omega-bound](../skills/math-modified-dirichlet-character-omega-bound/SKILL.md) | 对有限素数修改的原始 Dirichlet 特征，按解析、Baker 和差异度量门槛调用部分和的对数 Ω 下界。 |

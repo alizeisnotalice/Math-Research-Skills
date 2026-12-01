@@ -488,6 +488,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
 - 处置依据。Published finite-gamma analogues stay in their finite-ring/conjectural framework. no transfer to real gamma or irrationality. The new exact harmonic prime-power detector is separate and narrow.。版本 arXiv:2401.09935v2 (2025). IMRN 2025(2), rnae281。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
 
+- 复核记录。2026-12-01T12:19:17+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:19:17+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dbcc05bb8e3ca0d8b2ef7dbb52ebfb1527d6d20d39623142f80647b061de5779。
+- 处置依据。旧的单层余数输出、数值和引文入口复算保持一致。新增可选多层模数。此条沿用该来源既有版本、定位及数学用途。
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。

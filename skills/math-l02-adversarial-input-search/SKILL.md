@@ -38,6 +38,8 @@ description: 开展对抗输入优化与反例搜索，区分有限搜索证据�
 
 ## 文献复核采用的构件
 
+- 对分布型 OUQ 的指定原子对，用[支撑内的同分支合并](references/ouq-supported-branch-merge.md)验证重心可实现、目标变化及约束方向。
+
 - [Exact expected-improvement non-density construction](references/yarotsky-fixed-kernel-ei-nondensity.md)
 
 - [Exact simplex-corner certificate for a Minkowski-length lower bound](references/minkowski-length-corner-certificate.md)

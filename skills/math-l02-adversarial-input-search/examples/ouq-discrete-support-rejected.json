@@ -1,0 +1,18 @@
+{
+  "support_cells": [
+    {"matrix": [["1"], ["-1"]], "bound": ["-1", "1"]},
+    {"matrix": [["1"], ["-1"]], "bound": ["1", "-1"]}
+  ],
+  "objective_branches": [
+    {"linear": ["0"], "constant": "1"}
+  ],
+  "constraint_branches": [
+    {"linear": ["0"], "constant": "0"}
+  ],
+  "affine_equality": {"matrix": [["1"]], "offset": ["0"]},
+  "left": {"weight": "1/2", "point": ["-1"]},
+  "right": {"weight": "1/2", "point": ["1"]},
+  "objective_branch": 0,
+  "constraint_branch": 0,
+  "support_cell": 0
+}

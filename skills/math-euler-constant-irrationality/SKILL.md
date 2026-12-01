@@ -17,7 +17,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区
 | 给定 Guillera–Sondow 积分上的非负多项式 | [正积分核证书](references/guillera-sondow-positive-kernel.md)输出严格正余项界、精确谐和系数与需要消去的对数。 [Gregory 加权积分](references/guillera-sondow-gregory-enclosure.md)用有限个 Beta 矩收紧余项区间。 |
 | 给定带符号的积分多项式 | [带符号 Gregory 区间](references/guillera-sondow-signed-gregory.md)分别控制两侧余项。原始对数消去后，按归一化方向核对整数形式的符号或零值。 |
 | 构造指定次数内全部消对数的多项式 | [Guillera–Sondow 消对数基](references/guillera-sondow-log-kernel.md)按整数的素因子生成全部有理核坐标，反向检查给定多项式并提取约化整数形式。 |
-| 给定整数核并要核对谐和项的约分深度 | [素数幂分母证书](references/harmonic-denominator-prime-power.md)用最高素数幂的系数尾和精确认证 \(v_p(B)=-e\)。余数为零时另核对约分分数。 |
+| 给定整数核并要核对谐和项的约分深度 | [素数幂分母证书](references/harmonic-denominator-prime-power.md)用最高素数幂的系数尾和精确认证 \(v_p(B)=-e\)。最高层消去后可提升模数，继续检测较浅的分母或确认局部整性。 |
 | 联合核验两支消对数整数形式 | [双形式分母排除](references/guillera-sondow-joint-denominator.md)核对逐支清分母、二阶行列式和严格绝对值上界。可用 Brent–McMillan 的精确包围收紧。 |
 | 给定 Sondow 整数向量、对数或分数部分 | [整核与递推路线](references/gamma-arithmetic-workflows.md)先确定整数关系与定号，再处理分母和无穷指标。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |

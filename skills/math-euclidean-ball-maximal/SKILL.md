@@ -25,6 +25,8 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [仿射平面支撑证书](references/affine-plane-support.md)核对精确仿射维数和投影。平面来源定理的常数依赖来源维数，厚层来源另需估计。
 - [球平均的单尺度热核比较](references/ball-heat-domination.md)认证给定尺度或最小尺度处的显式比较系数。热极大函数的端点估计单独处理。
 
+在径向谱或径向观测问题中，用[Fourier–Bessel 单位频带抽样](../math-fourier-bessel-high-frequency-sampling/SKILL.md)精确核对周期观测区间的最小重叠。其用途是径向谱抽样。
+
 ## 完整有限原子水平集
 
 - 给定三维的两个有理正原子，用[双原子完整超水平集](references/two-atom-strict-superlevel-volume-3d.md)直接核对开球并集与透镜相交，用有理根包围严格计算体积和弱型比。

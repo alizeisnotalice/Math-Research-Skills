@@ -1903,6 +1903,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。adjacent context only. reverse-convex duality supplies no installed adversarial-input-search component。版本 arXiv:2308.02020v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/2308.02020)
 
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## An Efficient and Easy-to-Extend Matlab Code of the Moving Morphable Component Method for Three-Dimensional Topology Optimization
 
 - 原件 bde1b0e740c7fc7935b82ae64f6cd68c5a82b42071bb83c3e612b62baddbd107。manuscript; no date or archival identifier visible on consulted pp. 1--2。物理页 1, 2。
@@ -1915,6 +1919,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:2201.02491 (local PDF accepted 2022-03-26)。页码或卷页 29。 [主来源](https://arxiv.org/abs/2201.02491)
 
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## An Efficient Global Optimization Algorithm with Adaptive Estimates of the Local Lipschitz Constants
 
 - 原件 0227fcd63f5cf6b22d4be3ed39e2ff00930817ac688195b35b0f6636d8f69c96。manuscript; no archival identifier or date visible on consulted pp. 1--2。物理页 1, 2。
@@ -1926,6 +1934,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。existing。context。
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。Preprint context: global optimization with adaptive local Lipschitz estimates. no finite adversarial-input search certificate for the route was used or proved.。版本 arXiv:2211.04129 (2022 preprint)。页码或卷页 39。 [主来源](https://arxiv.org/abs/2211.04129)
+
+- 复核记录。2026-12-01T12:19:17+08:00。existing。context。
+- 复核处置。2026-12-01T12:19:17+08:00。existing-context-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
 
 ## Convex Optimal Uncertainty Quantification
 
@@ -1947,6 +1959,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。NExOS solves a compact-convex plus sparse or low-rank nonconvex model through decreasing-penalty subproblems and gives local regularity-dependent guarantees. This is not a certificate of a globally optimal adversarial input.。版本 Das Gupta–Stellato–Van Parys, Journal of Optimization Theory and Applications 2024, DOI 10.1007/s10957-024-02448-9. archived arXiv:2011.04552v7。页码或卷页 39。 [主来源](https://doi.org/10.1007/s10957-024-02448-9)
 
+- 复核记录。2026-12-01T12:19:17+08:00。existing。context。
+- 复核处置。2026-12-01T12:19:17+08:00。existing-context-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## On representations of the feasible set in convex optimization
 
 - 原件 469e01fa5320cdb3e03d000f15b355c39005b46c6bac772b7346ad38c85dc2c3。arXiv:0911.1182v1 (2009-11-06)。物理页 1, 3, 4。
@@ -1958,6 +1974,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。The Slater/nondegeneracy KKT representation result is not an adversarial-input search procedure or finite global-completeness certificate.。版本 Lasserre, arXiv:0911.1182v1 (2009). archived copy, 4 pp.。页码或卷页 4。 [主来源](https://arxiv.org/abs/0911.1182v1)
+
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
 
 ## On the Complexity of Inverse Mixed Integer Linear Optimization
 
@@ -1971,6 +1991,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。Inverse-MILP verification and cutting-plane complexity are optimization context only, not a generic adversarial-input search procedure.。版本 arXiv:2104.09002 (2021). archive PDF: 32 physical pages.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2104.09002)
 
+- 复核记录。2026-12-01T12:19:17+08:00。existing。context。
+- 复核处置。2026-12-01T12:19:17+08:00。existing-context-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## Revisiting Wireless Network Jamming by SIR-Based Considerations and Multiband Robust Optimization
 
 - 原件 4c810396a24ba0faa0cefb141bc66bd34413ba076c6c2ae24736f6ffb0bb8208。arXiv:1704.06673v1 (21 Apr 2017); title page identifies Optimization Letters 9 (2015), DOI 10.1007/s11590-014-0839-2。物理页 1, 2。
@@ -1982,6 +2006,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
 - 处置依据。SIR-based wireless-network jamming model. no general finite adversarial-input search certificate.。版本 D'Andreagiovanni et al., Optimization Letters 9 (2015), 1495--1510. arXiv:1704.06673v1.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1704.06673)
+
+- 复核记录。2026-12-01T12:19:17+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:19:17+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原有有限反例和来源约束保留。新增给定支撑单元内的一次合并核验。此条沿用该来源既有版本、定位及数学用途。
 
 ## A New Fully Polynomial Time Approximation Scheme for the Interval Subset Sum Problem
 

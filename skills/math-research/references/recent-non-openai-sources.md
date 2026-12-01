@@ -78,6 +78,7 @@
 ### Z is Diophantine in Q, Version 22
 
 - 来源与本机版本。Elliot Glazer and attributed contributors，Version 22。856 页。SHA-256 为 `11b5217654f5f1f9476b19fcb387fc90498509ca62ad637a1b8bdf85274ef264`。 [固定发布](https://github.com/elliotglazer/diophantine-z-q/releases/tag/quartic-175-version-22)
+- 来源报告。固定发布对应合并提交 eb618fc。发布者报告 Kernel Lean build and audit 成功。本机尚未复跑对应 Lean 工具链或完整证明对象。
 - 原文位置。摘要和版本目录。物理页 12 为 V22 起点，物理页 13–14 Lemma V22.2.1。
 - 依赖。摘要提出 175 元整系数四次方程的整数刻画，其中正向的全局整数到有理解断言援引 Bhargava–Burungale 预印本 Theorem 2.3，牵涉额外算术依赖。 [所引预印本](https://arxiv.org/abs/2611.16130v2)
 - 审阅状态。candidate，待核。完整整数刻画及形式化证明仍待复核。
