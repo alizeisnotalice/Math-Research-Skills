@@ -17229,8 +17229,14 @@
     },
     {
       "path": "skills/math-l21-local-to-global-lattice-certificates/SKILL.md",
-      "sha256": "b2c84a8710e68e511f40d295fad4f115493f08f02e42a4e1e25e43bc3a200d7d",
-      "bytes": 6414,
+      "sha256": "138ef3a11fcf367f24b193c84d7d7fb44e06bff49d050de19739f02c70be4b02",
+      "bytes": 7046,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/FiniteRationalSumSquares.lean",
+      "sha256": "b19eed46feab38ab765a090145127b05d67e92e836514f7db05ca627ce892bc3",
+      "bytes": 2808,
       "mode": 420
     },
     {
@@ -17255,6 +17261,24 @@
       "path": "skills/math-l21-local-to-global-lattice-certificates/examples/low_selmer_bsd_two_primary_rank_one.json",
       "sha256": "20e80e1d460b1bd53bec5813cb9aad6ffab23748558a1f3fa511efa18c037f35",
       "bytes": 309,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/monsky-d21-source-positive.json",
+      "sha256": "218db70af0ef59a7b106590f7958fcdb768e14111a5c9eaca30711d53631597c",
+      "bytes": 140,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/monsky-d21-wrong-squareclass-negative.json",
+      "sha256": "c98a75533cd9eb68c8394ac0574b6a5f6bee0e1409985fbb2e797d868864870b",
+      "bytes": 140,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/monsky-d2373-source-positive.json",
+      "sha256": "0cc1fbdf8fbf23616ac3905b6757da98afcbc84bf66450d32a6f14291509706f",
+      "bytes": 161,
       "mode": 420
     },
     {
@@ -17294,9 +17318,51 @@
       "mode": 420
     },
     {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/sparse-quartic-sos-positive-expanded.txt",
+      "sha256": "726ffd0cf0b6dee575c8781660c8874dff7079fe44e62ee6bfbb1bcfbe0881b7",
+      "bytes": 33,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/sparse-quartic-sos-positive.json",
+      "sha256": "7a5e817730d06ab818d0bebf1304375e1bde7dc275ad952e768cc7751e71d2dd",
+      "bytes": 435,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/sparse-quartic-sos-reject-expanded.txt",
+      "sha256": "0230054da39b3e11b7988fb7b655d88b522390bc76d0813eb2f938448c90d882",
+      "bytes": 33,
+      "mode": 420
+    },
+    {
       "path": "skills/math-l21-local-to-global-lattice-certificates/examples/two_dimensional_determinant_c2.json",
       "sha256": "141afd362038b749f44daab4d6df9934198d70ec5e9e6370d12ea2e05626e038",
       "bytes": 125,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/zq-v22-pole-curve-pair.json",
+      "sha256": "54aeae8b3ab061d875bd9676c7ebce3b83140f07289701851a89f3b319d2088f",
+      "bytes": 143,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/zq-v22-pole-invalid-point.json",
+      "sha256": "55db27076daa1acecd587b357bf69b55b773f7c1bdca96d6ce8beea44b2050de",
+      "bytes": 143,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/zq-v22-pole-square-complement.json",
+      "sha256": "46686e747ea191443094cf7d1241aa7bacdd5073c58fdeababfba410a56e0a7f",
+      "bytes": 21,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/examples/zq_v22_local_valuation_large_square.json",
+      "sha256": "02ced1cae625bf2f2a17945f3723e6fecb6251f45fc25a370d78807984568197",
+      "bytes": 151,
       "mode": 420
     },
     {
@@ -17315,6 +17381,12 @@
       "path": "skills/math-l21-local-to-global-lattice-certificates/examples/zq_v22_local_valuation_unit.json",
       "sha256": "74c9591a22474766b5d745daa6b6852266b1df9ce28bc7d154896ced5c649f02",
       "bytes": 75,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/references/bhargava-burungale-2026-monsky-source-ledger.md",
+      "sha256": "b6d17ef12f60629b26ac6e1952d3ff819791075fc4316280fe8e9faf7a169845",
+      "bytes": 1948,
       "mode": 420
     },
     {
@@ -17354,9 +17426,21 @@
       "mode": 420
     },
     {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/references/monsky-finite-checker-usage.md",
+      "sha256": "f768683de99a9f17ae22c9e04f44c0e66b1e20820cda4626c5749187415bf3fc",
+      "bytes": 1274,
+      "mode": 420
+    },
+    {
       "path": "skills/math-l21-local-to-global-lattice-certificates/references/sextic-packet-cusp-weights.md",
       "sha256": "db72d29c7420a101e7906cf5956de79f255de692656b86c18bf47f4cc8ed1899",
       "bytes": 1626,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/references/sparse-quartic-sum-of-squares.md",
+      "sha256": "187ada350df0de81576d0787b0ecf362949db233a26f5dfe21b0715c620aa21e",
+      "bytes": 2771,
       "mode": 420
     },
     {
@@ -17367,8 +17451,26 @@
     },
     {
       "path": "skills/math-l21-local-to-global-lattice-certificates/references/zq-v22-local-valuation-obstruction.md",
-      "sha256": "ca8d4858d45ef273d020b570a25b65ecd9b2b387a5bd07d846f11c8225341b6e",
-      "bytes": 2723,
+      "sha256": "20186f05e7975d295eeff574a4e0c2afe27059500f995b9c7dfb7307e7cdfb5c",
+      "bytes": 3130,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/references/zq-v22-native-pole-transfer.md",
+      "sha256": "56cfb3bbada7c38be18b6c69ff9bfa11774d5f076e75cc27e32581b3763041d8",
+      "bytes": 2050,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/references/zq-v22-release-evidence.md",
+      "sha256": "c60e32391db1a84177243d0ce3f68f660e19b4fbd6db6797a1f3d97a05ac1868",
+      "bytes": 3407,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/scripts/check_congruent_monsky_certificate.py",
+      "sha256": "bbb53817ab3fa80464145a1f8af924820ae7818723dbe410c60d6fd881c4fc28",
+      "bytes": 10436,
       "mode": 420
     },
     {
@@ -17396,6 +17498,12 @@
       "mode": 420
     },
     {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/scripts/check_sparse_quartic_sum_of_squares.py",
+      "sha256": "684aaab0cf08c95ee8f9f27b00442c72390904d3c3c1ef18f2724551d2b9f386",
+      "bytes": 16032,
+      "mode": 420
+    },
+    {
       "path": "skills/math-l21-local-to-global-lattice-certificates/scripts/check_two_dimensional_determinant.py",
       "sha256": "27ad7c1897b90703c5e65193001d21106ae23cc06bb7f7a6c5f4867ff6fae0d6",
       "bytes": 5529,
@@ -17409,8 +17517,14 @@
     },
     {
       "path": "skills/math-l21-local-to-global-lattice-certificates/scripts/check_zq_v22_local_valuation.py",
-      "sha256": "c8d1bbebc04dfdc68df95fc49282229a42a7a98ee98191f0a300fbacc92cdd54",
-      "bytes": 4237,
+      "sha256": "5da713ea59d04e19b488cc59e72b6e64c41e2b54f46c4bdf171a055c6c63c832",
+      "bytes": 4682,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/scripts/check_zq_v22_native_pole_witness.py",
+      "sha256": "63c5cc2d856c08a49b85a2572cf84ba05351e615fddc103349509ef06f7263d6",
+      "bytes": 3662,
       "mode": 420
     },
     {
@@ -21579,8 +21693,8 @@
     },
     {
       "path": "skills/math-research/references/recent-non-openai-sources.md",
-      "sha256": "dc2de05bb92043c9b008a1b09886af4562d70b2b2dcb9fa79e8d36a815f0345f",
-      "bytes": 306309,
+      "sha256": "f2abfcfb4ef1585f60142f9274dbb997ddb53500426dfe7111bc0a8d7ad2b1fd",
+      "bytes": 308046,
       "mode": 420
     },
     {
@@ -21633,8 +21747,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-08.md",
-      "sha256": "8cfa1b6970abe24227af02df330585031191344c051028338fe9cec47eee08b8",
-      "bytes": 186753,
+      "sha256": "9bb13035ded28aeae9e8f7223caa0606fe7472914ee331c750009ad0a92b6653",
+      "bytes": 187495,
       "mode": 420
     },
     {
@@ -22107,8 +22221,8 @@
     },
     {
       "path": "skills/math-tool-router/SKILL.md",
-      "sha256": "2bee2bf37add7d1d8c6bce20966477d3098b58e2788b4845fdb1af3f548c9dd9",
-      "bytes": 19348,
+      "sha256": "c0d5fada9a720f522e2bd4ca08d68daaf3e1225cb573ea0e660a0cca54e9fbb5",
+      "bytes": 19588,
       "mode": 420
     },
     {

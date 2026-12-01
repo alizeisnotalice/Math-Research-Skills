@@ -184,6 +184,10 @@
 - 复核处置。2026-12-01T12:19:17+08:00。citation-only。math-tool-router@1f081c8f8ced0372065b2bbd31eb3ebb6cc3e0fa3e4e5e9c2a729ab9a458847c。
 - 处置依据。原有工具入口及参数范围保留，核对新增选择与旧用途相容。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T12:45:10+08:00。citation。citation。
+- 复核处置。2026-12-01T12:45:10+08:00。citation-only。math-tool-router@67a22a698a76eb61d04d930054f6fc8b7024db2d61b06733c8c56edc7f188fa1。
+- 处置依据。原有工具入口及参数范围保留，核对新增选择与旧用途相容。此条沿用该来源既有版本、定位及数学用途。
+
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
 - 原件。arXiv:2604.20741。PDF 物理页 1, 2。SHA-256 fcbcc22ee7504b9e057c534c0e5fae3f3812af8548d132cd2018ce4857a20bef。
@@ -233,6 +237,10 @@
 
 - 复核记录。2026-12-01T12:19:17+08:00。citation。citation。
 - 复核处置。2026-12-01T12:19:17+08:00。citation-only。math-research@ae74ce05b779882292c86aa823e2adf76165ee67091631b3005c8c3dbae8b833。
+- 处置依据。原有研究路由和复核内容保留。本批补充出处及版本记录。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T12:45:10+08:00。citation。citation。
+- 复核处置。2026-12-01T12:45:10+08:00。citation-only。math-research@5650a527424e73b148db86a6b30a55726c8999c1b24db6787599515018ae6b54。
 - 处置依据。原有研究路由和复核内容保留。本批补充出处及版本记录。此条沿用该来源既有版本、定位及数学用途。
 
 ## G39 · Transcendence of values of logarithms of E-functions

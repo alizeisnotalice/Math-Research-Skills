@@ -1,0 +1,20 @@
+{
+  "variables": 2,
+  "parameter": "C=2^3",
+  "input": 1,
+  "residuals": [
+    {
+      "name": "inputSquare.definition",
+      "terms": [
+        {"parameterPower": 0, "monomial": [1, 1], "coefficient": "1"},
+        {"parameterPower": 0, "monomial": [2], "coefficient": "-1"}
+      ]
+    },
+    {
+      "name": "scaled.cross",
+      "terms": [
+        {"parameterPower": 1, "monomial": [1, 2], "coefficient": "1"}
+      ]
+    }
+  ]
+}

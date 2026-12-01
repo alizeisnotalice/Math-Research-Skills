@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact bounded checker for the soundness half of V22.2.1.
+"""Exact checker for the soundness half of V22.2.1.
 
 This checks a supplied rational tuple only.  It does not search for a tuple,
 establish the converse, or certify any of the manuscript's global claims.
@@ -71,6 +71,8 @@ def valuations(d: Fraction) -> list[dict[str, int]]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path, help="JSON object with d,e,p,U,V,q")
+    parser.add_argument("--denominator-only", action="store_true",
+                        help="Check parity through the square reduced denominator without factoring")
     args = parser.parse_args()
     try:
         raw = json.loads(args.input.read_text(encoding="utf-8"))
@@ -90,12 +92,14 @@ def main() -> int:
             - values["d"] * values["q"] ** 2,
         }
         all_identities_hold = all(value == 0 for value in residuals.values())
-        d_valuations = valuations(values["d"])
+        denominator = values["d"].denominator
+        square_denominator = math.isqrt(denominator)**2 == denominator
+        d_valuations = None if args.denominator_only else valuations(values["d"])
     except (OSError, ValueError, json.JSONDecodeError) as exc:
         print(json.dumps({"status": "invalid-input", "reason": str(exc)}, sort_keys=True))
         return 2
 
-    negative_odd = [
+    negative_odd = None if d_valuations is None else [
         item for item in d_valuations if item["valuation"] < 0 and item["valuation"] % 2
     ]
     output = {
@@ -105,8 +109,10 @@ def main() -> int:
         "negative_odd_valuations": negative_odd,
         "residuals": {name: str(value) for name, value in residuals.items()},
         "scope": "V22.2.1 soundness half only; no converse or global Diophantine claim",
-        "status": "soundness-certified" if all_identities_hold and not negative_odd else "rejected",
+        "status": "soundness-certified" if all_identities_hold and square_denominator else "rejected",
     }
+    if args.denominator_only:
+        output["square_reduced_denominator"] = square_denominator
     print(json.dumps(output, sort_keys=True))
     # A nonzero exit means that this finite supplied tuple cannot be a witness
     # to the stated soundness implication (or its identities fail).

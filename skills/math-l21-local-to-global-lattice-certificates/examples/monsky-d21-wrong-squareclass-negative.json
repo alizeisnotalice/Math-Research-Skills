@@ -1,0 +1,7 @@
+{
+  "D": 21,
+  "primes": [3, 7],
+  "claimed_pair": {"a": [0, 1], "b": [0, 1]},
+  "expected_squareclass": 3,
+  "point": {"x": 28, "y": 98}
+}

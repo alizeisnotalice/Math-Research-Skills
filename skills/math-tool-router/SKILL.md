@@ -13,6 +13,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立目标命题、显式等价桥接及各自的公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
 | 欧拉常数的有理区间、连分数和对数线性形式 | 按所给输入选择 [欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)，运行相应的精确 Python 脚本。固定素数集的赋值矩和加权拟合走 Sondow 分支。给定非负核时用 Beta 矩收紧积分余项并核对精确对数系数。 对严格区间用 Farey 证书排除指定范围的小分母。 带符号核使用两侧余项，需构造给定次数的全部消对数多项式时用素赋值核坐标。递推近似走 Aptekarev 分支。有限谐和展开的余项和消对数阶数比较走 Euler–Maclaurin 分支。 |
+| 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[局部到整体的格子证书](../math-l21-local-to-global-lattice-certificates/SKILL.md)核对给定曲线点、局部方程或发布的多项式系数。 |
 | 从整数多项式核查谐和项的素数幂分母 | 用[素数幂余数](../math-euler-constant-irrationality/references/harmonic-denominator-prime-power.md)筛查约分后的深度。最高层消去时逐步提升模数。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
 | 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |

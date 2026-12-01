@@ -11,6 +11,12 @@ description: 用有限商模的主分解拼接指定局部整格，并核对乘�
 
 给定满足三条方程的有理数见证时，用[局部赋值障碍](references/zq-v22-local-valuation-obstruction.md)核对指定参数在所有素数处的负赋值必须为偶数。可用于排查有理分母。
 
+## 曲线点、局部方程与平方和
+
+- 用[原生极点换元](references/zq-v22-native-pole-transfer.md)把给定的两条有理曲线点转为 V22 的三条方程。补数为平方时直接给出见证。
+- 用[有限 Monsky 检查器](references/monsky-finite-checker-usage.md)核对给定平方自由扭曲的 Legendre 行、二元核、横坐标平方类及有理点等式。
+- 用[稀疏四次平方和](references/sparse-quartic-sum-of-squares.md)独立展开二次残差，逐项核对给定四次式。指定 V22 原件的发布、定理使用和 Lean 范围见[发布证据](references/zq-v22-release-evidence.md)。
+
 ## 可认证的局部拼接
 
 设 \(q=[R:O]\)，于是 \(qR\subset O\)。对每个有理素数 \(p\)，写

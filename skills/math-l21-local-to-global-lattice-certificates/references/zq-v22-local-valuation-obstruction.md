@@ -24,8 +24,9 @@ forward implication.  All six displayed variables are rational; the letter
 
 ## Independent proof
 
-Assume \(v_\ell(d)<0\) is odd.  If \(p\ne0\), the finite valuations of
-\(e^2\) and \(dp^2\) have opposite parity and hence differ.  Their sum is
+Assume \(v_\ell(d)<0\) is odd. If \(e=0\), then \(dp^2=1\) forces
+\(v_\ell(d)=-2v_\ell(p)\), a contradiction. If both \(p\) and \(e\) are
+nonzero, the valuations of \(e^2\) and \(dp^2\) have opposite parity and hence differ.  Their sum is
 one, so neither can have negative valuation and \(e\) must be a unit.  If
 \(p=0\), the first equation gives \(e^2=1\), with the same conclusion.
 Thus \(v_\ell(1-d)=v_\ell(d)\), and the second equation gives
@@ -50,7 +51,10 @@ The JSON object must have exactly `d`, `e`, `p`, `U`, `V`, `q`; values are
 integers or `numerator/denominator` strings.  The checker evaluates all three
 identities with `fractions.Fraction`, factors numerator and denominator of
 `d` deterministically up to absolute value \(10^{12}\), and reports its full
-finite valuation support.  A zero exit means the supplied tuple satisfies the
+finite valuation support. To check parity without factoring, pass
+`--denominator-only`. All negative prime valuations are even exactly
+when the reduced denominator is a perfect square. In this mode the
+per-prime fields are null. A zero exit means the supplied tuple satisfies the
 three identities and has no negative odd valuation.  It is not a solver and
 does not turn failed searches into a proof.
 
@@ -62,3 +66,5 @@ calls Bhargava--Burungale, arXiv:2611.16130v2, Theorem 2.3.  That converse is
 not adopted or checked here.  Neither the claimed 175-variable quartic, the
 global definition of \(\mathbb Z\) in \(\mathbb Q\), nor any Lean replay is
 certified by this component.
+
+已给曲线点时，参见[原生极点换元](zq-v22-native-pole-transfer.md)构造并复算三条方程。
