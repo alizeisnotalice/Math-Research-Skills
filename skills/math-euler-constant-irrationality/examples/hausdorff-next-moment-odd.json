@@ -1,0 +1,5 @@
+{
+  "moments": ["1", "1/2", "1/3"],
+  "positive_density_on_open_unit_interval": true,
+  "affine_gamma_form": {"B": "2", "A": "1"}
+}

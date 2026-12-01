@@ -638,7 +638,7 @@
     {
       "name": "math-euclidean-ball-maximal",
       "title": "中心欧式球极大算子",
-      "description": "研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套森林，以及由局部覆盖数给出的全半径上界。",
+      "description": "研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套和全半径局部覆盖上界。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。",
       "category": "research-specialists",
       "path": "skills/math-euclidean-ball-maximal/SKILL.md",
       "specialty": "analysis-geometry-pde",
@@ -650,7 +650,7 @@
     {
       "name": "math-euler-constant-irrationality",
       "title": "欧拉常数无理性",
-      "description": "研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse–Jacobi 短平移的全素数消对数、变号根与非零余项，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。",
+      "description": "研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间或整数形式的有理尾界，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。",
       "category": "research-specialists",
       "path": "skills/math-euler-constant-irrationality/SKILL.md",
       "specialty": "euler-gamma-pade",

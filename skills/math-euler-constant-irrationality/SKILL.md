@@ -1,6 +1,6 @@
 ---
 name: math-euler-constant-irrationality
-description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse–Jacobi 短平移的全素数消对数、变号根与非零余项，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
+description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间或整数形式的有理尾界，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
 ---
 
 # 欧拉常数无理性
@@ -13,6 +13,8 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | --- | --- |
 | 需要高精度严格区间或核对特殊级数 | [区间与恒等式](references/finite-gamma-workflows.md)按误差类型分流。高精度独立核对用 [Brent–McMillan B1](references/brent-mcmillan-enclosure.md)。 |
 | 给定 Hasse–Jacobi 残差和连续短平移 | 用[短平移非零证书](references/hasse-jacobi-finite-shift-block.md)重算全部素数的对数系数、相邻调和条件和变号根。保留约分后的整化倍数与非零证据。搜索只给原始普通系数时，读[两种变换根数测试](references/hasse-jacobi-original-coefficient-tests.md)。 |
+| 已知正 Laurent 块的调和输出或正测度有理矩 | 用[正 Laurent 矩区间](references/hasse-laurent-next-moment.md)构造下一矩的最优区间。给定明确的仿射关系后换算到 γ，再核对最低有理分母。 |
+| 给定普通系数的稀疏 Laurent 输入，需验证非零整数形式 | 用[双倍区间上的整数块](references/hasse-dyadic-integer-blocks.md)检查各移位的素数与调和约束，将首个未受约束的逆阶乘系数和有理尾界比较。 |
 | 从已认证的有理区间排除小分母 | [最小分母证书](references/minimum-denominator-interval.md)给出区间中分母最小的有理数及 Farey 父分数。可直接接入原始对数已消去的 Gregory 区间。 |
 | 给定有限谐和展开、整数权重和多个尺度 | [Euler–Maclaurin 消对数](references/log-cancelled-em-linear-form.md)核对素数赋值与整数余项。[阶数比较](references/log-cancelled-em-order-grid.md)对给定有限组合比较约分后的 \(\lvert q\gamma-p\rvert\)。 |
 | 给定 Guillera–Sondow 积分上的非负多项式 | [正积分核证书](references/guillera-sondow-positive-kernel.md)输出严格正余项界、精确谐和系数与需要消去的对数。 [Gregory 加权积分](references/guillera-sondow-gregory-enclosure.md)用有限个 Beta 矩收紧余项区间。 |

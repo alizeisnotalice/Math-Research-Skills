@@ -1,0 +1,10 @@
+{
+  "dimension": 3,
+  "L": 1,
+  "balls": [
+    {"name": "a", "center": ["0", "0", "0"], "radius": "1"}
+  ],
+  "local_piercings": [
+    {"root": "a", "atoms": [{"point": ["1", "0", "0"], "mass": "1"}]}
+  ]
+}

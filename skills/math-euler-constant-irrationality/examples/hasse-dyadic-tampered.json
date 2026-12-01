@@ -1,0 +1,9 @@
+{
+  "start": 64,
+  "order": 1,
+  "initial_vanishing": 0,
+  "tail_limit": 5,
+  "coefficients": {
+    "64": "1"
+  }
+}

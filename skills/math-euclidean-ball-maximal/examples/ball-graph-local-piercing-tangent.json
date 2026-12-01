@@ -1,0 +1,12 @@
+{
+  "dimension": 4,
+  "L": 1,
+  "balls": [
+    {"name": "left", "center": ["0", "0", "0", "0"], "radius": "1"},
+    {"name": "right", "center": ["2", "0", "0", "0"], "radius": "1"}
+  ],
+  "local_piercings": [
+    {"root": "left", "atoms": [{"point": ["0", "0", "0", "0"], "mass": "1"}]},
+    {"root": "right", "atoms": [{"point": ["2", "0", "0", "0"], "mass": "1"}]}
+  ]
+}

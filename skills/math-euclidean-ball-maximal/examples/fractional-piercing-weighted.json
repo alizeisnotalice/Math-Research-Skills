@@ -1,0 +1,13 @@
+{
+  "dimension": 5,
+  "auxiliary_atoms": [
+    {"weight": "1/4", "point": ["0", "0", "0", "0", "0"]},
+    {"weight": "3/4", "point": ["2", "0", "0", "0", "0"]}
+  ],
+  "source_balls": [
+    {"id": "left", "center": ["0", "0", "0", "0", "0"], "radius": "1"},
+    {"id": "all", "center": ["1", "0", "0", "0", "0"], "radius": "2"}
+  ],
+  "theta": "1/4",
+  "weak_ratio_cap": "3"
+}

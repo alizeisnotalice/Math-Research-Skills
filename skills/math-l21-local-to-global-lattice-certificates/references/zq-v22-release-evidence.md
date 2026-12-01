@@ -17,9 +17,10 @@ V22 physical pp. 13–14 give the local pole lemma. The integer completeness
 argument on physical p. 20 uses that lemma on three comparison inputs and the
 scalar input. Theorem V22.9.1 on physical p. 32 describes the two directions
 and their dependencies. The point-supply step uses Bhargava–Burungale
-arXiv:2611.16130v2, Theorem 2.3. The p. 13 application prepares
-\(j=7\), \(k=\operatorname{sqf}(D^2-A)\) for \(d=A/D^2\). Oddness of \(D\)
-and \(16\mid A\) give the required mod \(8\) classes. In lowest terms
+arXiv:2611.16130v2, Theorem 2.3. The p. 13 application takes
+\(j=\operatorname{sqf}(A)\) and \(k=\operatorname{sqf}(D^2-A)\) for
+\(d=A/D^2\). The dyadic square class of \(d\) gives \(j\equiv7\pmod8\).
+Oddness of \(D\) and \(16\mid A\) give \(k\equiv1\pmod8\). In lowest terms
 \(\gcd(A,D^2-A)=1\). At each prime dividing one square class, the other
 rational parameter is congruent to one, giving the mutual residue conditions.
 The branch \(k=1\) provides an explicit witness.

@@ -80,8 +80,8 @@
 - 来源与本机版本。Elliot Glazer and attributed contributors，Version 22。856 页。SHA-256 为 11b5217654f5f1f9476b19fcb387fc90498509ca62ad637a1b8bdf85274ef264。 [固定发布](https://github.com/elliotglazer/diophantine-z-q/releases/tag/quartic-175-version-22)
 - 原文位置。物理页 12 为 V22 起点，物理页 13–14 给出 Lemma V22.2.1。物理页 20 应用该引理，物理页 32 给出 Theorem V22.9.1。
 - 依赖。整数到有理解方向使用 Bhargava–Burungale Theorem 2.3 的两条曲线点结论。已核对本机稿物理页 13 的假设和显式换元，并保留作者的全局高度、接触和标量输入。 [固定依赖](https://arxiv.org/abs/2611.16130v2)
-- 可核局部方法。采用三条有理方程的单向赋值障碍及给定曲线点的换元。 [赋值障碍](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-local-valuation-obstruction.md) · [点到极点](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-native-pole-transfer.md)
-- 有限式子。对固定提交中 147 条二次残差独立求平方和，逐项核对 3,196 项、175 个坐标及首坐标规范。 [稀疏证书](../../math-l21-local-to-global-lattice-certificates/references/sparse-quartic-sum-of-squares.md)
+- 可核局部方法。采用三条有理方程的单向赋值障碍及给定曲线点的换元。输入 \(d\) 的平方类检查按原文使用 \(\mathbb Q_2\)，每个按原式缩放后的横坐标除以 \(d\) 仍须为有理平方。 [赋值障碍](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-local-valuation-obstruction.md) · [点到极点](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-native-pole-transfer.md)
+- 有限式子。对固定提交中 147 条二次残差独立求平方和，逐项核对 3,196 项、175 个坐标及首坐标规范。 独立解析固定 TeX 的 147 个标记行，核对行号、行名和每个系数与机器输入一致。 [稀疏证书](../../math-l21-local-to-global-lattice-certificates/references/sparse-quartic-sum-of-squares.md)
 - 形式化范围。上游固定合同是较早的大多项式条件存在命题。175 变量显式式子需要自己的定理声明和回放对象。 [发布证据与本机 Lean 局部验收](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-release-evidence.md)
 - 审阅状态。candidate。完整整数刻画的全局证明与显式 175 变量目标的端到端 Lean 证明保留待核。
 
@@ -92,6 +92,10 @@
 - 复核记录。2026-12-01T12:45:10+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T12:45:10+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@803d599e18e73eecfaf97afbd8b81523d7f70a13d8c757bf41c0cbe26fa76f46。
 - 处置依据。读物理页 5–8 的 Theorem 2.3、Lemma 2.4、双星图及 genus parity 论证，核对 V22 的实际输入和用到的点结论。已复算原文的两个给定有理点与四个有限双星图扭曲。Tian–Yuan–Zhang 的已发表输入保留版本和引用范围。全篇丢番图定义与高度估计另有论证。 [主来源](https://arxiv.org/abs/2611.16130v2)
+
+- 复核记录。2026-12-01T13:28:51+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T13:28:51+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@30ed2e0996bb5dac2a71ac7a3c09691f933f43e57b2ec55aed4f02854d4341fc。
+- 处置依据。局部平方类按 V22 原文使用二进域条件，原 Monsky 点证书的适用范围保持一致。此条沿用该来源既有版本、定位及数学用途。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 

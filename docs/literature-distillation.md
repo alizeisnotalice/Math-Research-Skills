@@ -103,6 +103,8 @@
 
 ## 近期复核
 
+[Laurent 矩区间、整数尾界与欧式球局部刺穿](project-priority-laurent-and-piercing-2026-12-01.md)登记两项研究的最新工具、V22 局部平方类修正及文献增量核验。
+
 [欧拉常数与中心欧式球技能更新](project-priority-euler-gamma-euclidean-ball-2026-12-01.md)登记短平移非零证书、临界球森林和全半径局部覆盖估计。
 
 [V22 四次式复算、Lean 局部重放与依赖复核](source-distillation-wave-42-2026-12-01.md)登记 175 变量发布式的有限验收和实际预印本依赖。

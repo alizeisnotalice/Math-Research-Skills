@@ -50,7 +50,13 @@ def certificate(raw):
     if not 0 < d < 1 or d.denominator % 2 == 0 or d.numerator % 16:
         raise ValueError("d must lie strictly between 0 and 1 with v_2(d) at least 4")
     positive_root(Fraction(d.denominator), "denominator of d")
-    positive_root(d/7, "d/7")
+    unit = d.numerator
+    depth = 0
+    while unit % 2 == 0:
+        unit //= 2
+        depth += 1
+    if depth % 2 or (unit * pow(d.denominator, -1, 8)) % 8 != 7:
+        raise ValueError("d must belong to the square class of 7 over Q_2")
     if set(raw) == {"d"}:
         eta = positive_root(1-d, "1-d")
         e, p, u, v, q = Fraction(1), Fraction(0), eta, eta, Fraction(0)
