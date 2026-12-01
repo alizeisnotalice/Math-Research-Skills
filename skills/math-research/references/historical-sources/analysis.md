@@ -958,6 +958,10 @@
 - 复核处置。2026-12-01T17:55:33+08:00。dependency-rechecked。math-euclidean-ball-maximal@9feae6bcbd2f0f39b0d82e5b2ad223b4ff5dfe930b737731523bec8182b7f306。
 - 处置依据。补入正余维比例的高斯尺度运输，保留有限原子和具体常数工具的入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T18:29:48+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T18:29:48+08:00。dependency-rechecked。math-euclidean-ball-maximal@1f408b3bfa49374dc20e576a38b2b636175da0271aae7c628410d6dda6e2586d。
+- 处置依据。加入单高斯全半径界与混合中心矩条件，保留原支撑假设和有限检查入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

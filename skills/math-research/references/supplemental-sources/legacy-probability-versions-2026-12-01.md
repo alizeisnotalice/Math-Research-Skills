@@ -276,12 +276,11 @@
 ### R103 · Sets with Few Subset Sums
 
 - 原件。arXiv:2605.05498 本机版本。arXiv v2 SHA-256 e1f2e63f37042ad5ee964997854c0279ca164720b53e1c8359bfbcfe67d995a7。 [主来源](https://arxiv.org/abs/2605.05498)
-- 核对来源。 [主来源](https://arxiv.org/html/2605.05498v2#S1.SS2)
-- 定位。arXiv:2605.05498v2, 24-page exact local copy, §1.2 Theorems 1.1–1.2.
-- 构件候选。Small finite-subset-sum support of a finite positive real set and the resulting rank-one scaling with bounded exceptions.
-- 复核记录。2026-12-01T17:53:25+08:00。candidate。dependency。
-- 本次依据。The August 2026 v2 matches the current archive version. A usable next input is an exact finite positive rational set with verified subset-sum cardinality. The general additive route currently verifies supplied sumset covers.
+- 定位。arXiv:2605.05498v2, physical p. 1 for the empty-sum convention, p. 2 for Theorem 1.1, pp. 4–6 for Lemma 2.1 and its use.
+- 已采用方法。Exact near-minimum subset-sum threshold and primitive rational lattice scale for finite sets of distinct positive rational numbers, with n at least four and integer slack M between zero and n minus four.
+- 本次依据。The exact local v2 and the consumed proof were checked. The threshold check uses the internal Lemma 2.1, the finite progression decomposition and the source's direct converse. The implementation verifies the count and the primitive integer total independently. The separate Theorem 1.2 gives an existential structure statement.
 - 相关技能。[math-additive-structure-certificates](../../../math-additive-structure-certificates/SKILL.md)。
+- 复核记录。2026-12-01T18:29:42+08:00。adopted-local。component。
 
 ### R105 · A Natural Extension of the BK Inequality
 
@@ -842,10 +841,11 @@
 ### R004 · Bi-infinite systems of singularly interacting Brownian particles and the KPZ equation
 
 - 原件。Banerjee, Budhiraja, and Rudzis, arXiv:2607.05671v1 (2026); no journal edition was located in the authoritative arXiv record. 本机版本。arXiv v1, 86 pages; local SHA-256 was recomputed and matches. SHA-256 054c5a891798393b312df72946f851e5eb6a78fab9e3cc9c6df5c5e68aa132da。 [主来源](https://arxiv.org/abs/2607.05671)
-- 定位。Only title/abstract and version identity were checked for this unadopted preprint.
-- 构件候选。Candidate only: singular asymmetric collision-local-time Brownian particles, stationary exponential gap laws, and a weak-asymmetry KPZ/SHE fluctuation limit. No theorem, assumptions, or proof dependency is currently callable.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。No installed source ledger or evidence record consumes this preprint hash. Per policy, its unreviewed preprint claims are left open rather than promoted into a skill.
+- 定位。arXiv:2607.05671v1, physical p. 1, title, abstract and version metadata.
+- 版本与引用。Bibliographic context on a bi-infinite system of asymmetric collision-local-time Brownian particles.
+- 本次依据。The exact local 86-page preprint matches the v1 record. The installed skills have no input contract for this paper's growth, local-time or weak-asymmetry assumptions.
+- 复核记录。2026-12-01T18:29:42+08:00。citation。citation。
+- 复核处置。2026-12-01T18:29:42+08:00。citation-only。-。
 
 ### R006 · On renewal theory for cluster processes
 

@@ -1,0 +1,15 @@
+{
+  "mode": "declared_moving_midpoint_selective_prime_clearing",
+  "method": "declared_reduced_U_v1",
+  "U": "5/756",
+  "scaled_error": {
+    "strict_lower": "1/100",
+    "strict_upper": "1/10"
+  },
+  "selected_primes": [3, 7],
+  "expected": {
+    "selected_prime_exponents": {"3": 3, "7": 1},
+    "actual_remaining_denominator": "4",
+    "cleared_rational": "5/4"
+  }
+}

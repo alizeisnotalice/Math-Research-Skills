@@ -1,0 +1,7 @@
+{
+  "dimension": 2,
+  "covariance": [["1", "1"], ["1", "1"]],
+  "claimed_rank": 1,
+  "lower_spectral_bound": "0",
+  "upper_spectral_bound": "2"
+}

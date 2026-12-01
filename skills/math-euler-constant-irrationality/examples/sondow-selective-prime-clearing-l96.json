@@ -1,0 +1,12 @@
+{
+  "mode": "sondow_selective_prime_clearing",
+  "method": "r83_selected_components_v1",
+  "degree": 96,
+  "start": 1382,
+  "selected_primes": [19, 23, 29],
+  "expected": {
+    "selected_prime_exponents": {"19": 2, "23": 1, "29": 1},
+    "remaining_denominator_is_one": false,
+    "strict_scaled_error_log2_floors": [-4, 6]
+  }
+}

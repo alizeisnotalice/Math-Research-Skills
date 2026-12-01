@@ -1,0 +1,31 @@
+{
+  "h": 4,
+  "rounding_bits": 251,
+  "source": {
+    "construction": "R88--R90 two-scale Bessel truncation tail; pinned source revision 151a4f2"
+  },
+  "expected": {
+    "status": "finite_bessel_tail_certificate",
+    "h": 4,
+    "m": 16,
+    "checked_from": 96,
+    "infinite_tail_from": 128,
+    "required_rounding_bits": 251,
+    "prefix_minimum_denominator_bits": 1856,
+    "prefix_argmin": 96,
+    "farey_parents_q_a": {
+      "left": [
+        5151385401836733625193083209592819238,
+        2973460349885240236461449910975468579
+      ],
+      "right": [
+        851122334011226433607979903120168335,
+        491281143938834601836614262120831357
+      ],
+      "determinant": 1
+    },
+    "interval_minimum_denominator": 6002507735847960058801063112712987573,
+    "all_cutoffs_lower_bound_log2_floor": 24,
+    "uses_gamma_digits": false
+  }
+}

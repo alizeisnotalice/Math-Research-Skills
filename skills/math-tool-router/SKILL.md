@@ -12,6 +12,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | Lean 4 形式化、证明修复或模块重放 | 用 [Lean 4 形式化证明](../lean-formal-proof/SKILL.md) 核对工具链、构建目标和证明。 |
 | 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立目标命题、显式等价桥接及各自的公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
+| 有限正有理数集合的子集和支持或近极小计数 | 用[有限子集和检查器](../math-additive-structure-certificates/references/finite-subset-sum-support.md)核对空集项、整数格尺度和精确计数。 |
 | 欧拉常数 γ 的无理性、严格区间或指定分母排除 | 由[欧拉常数专题](../math-euler-constant-irrationality/SKILL.md)按输入选择逼近、同余或分母证书，有理数检查用 Python。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[有限有理四次证书](../math-l21-local-to-global-lattice-certificates/references/finite-rational-quartic-workflow.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |

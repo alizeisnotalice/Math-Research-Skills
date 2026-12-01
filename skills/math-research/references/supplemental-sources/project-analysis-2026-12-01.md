@@ -16,6 +16,10 @@
 - 复核记录。2026-12-01T16:38:00+08:00。citation。citation。
 - 本次依据。核对题录及引文用途，当前证据支持篇级定位和版本关联。
 
+- 复核记录。2026-12-01T18:29:42+08:00。citation。citation。
+- 复核处置。2026-12-01T18:29:42+08:00。citation-only。-。
+- 处置依据。Wiley 刊载元数据确认第 51 卷第 1 期、第 1–21 页和 DOI。本机文件已按原件重算哈希，现有项目用途为论文定位。
+
 ## A Search for Best Constants in the Hardy-Littlewood Maximal Theorem
 
 - 原件。Ron Dror、Suman Ganguli、Robert S. Strichartz，*J. Fourier Anal. Appl.* 2, 473–486。印刷扫描标 1996，Springer 目录标 1995。SHA-256 `5eaece6407285eb6450a0133448138abad475cf63b73f6aaa8d8c20f92311989`。 [出版社题录](https://doi.org/10.1007/s00041-001-4039-y)

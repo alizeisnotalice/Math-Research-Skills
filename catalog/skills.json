@@ -209,7 +209,7 @@
     {
       "name": "math-additive-structure-certificates",
       "title": "有限加法结构证书",
-      "description": "对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。适用于加法组合中的有限结构证书。",
+      "description": "对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。也核验有限正有理数集合的子集和支持、格子尺度和近极小计数条件。",
       "category": "research-specialists",
       "path": "skills/math-additive-structure-certificates/SKILL.md",
       "specialty": "discrete-combinatorics-games",

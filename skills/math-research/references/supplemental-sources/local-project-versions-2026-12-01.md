@@ -151,6 +151,10 @@
 - 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。math-euclidean-ball-maximal@9feae6bcbd2f0f39b0d82e5b2ad223b4ff5dfe930b737731523bec8182b7f306。
 - 处置依据。补入正余维比例的高斯尺度运输，保留有限原子和具体常数工具的入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T18:29:48+08:00。adjacent。context。
+- 复核处置。2026-12-01T18:29:48+08:00。adjacent-reviewed。math-euclidean-ball-maximal@1f408b3bfa49374dc20e576a38b2b636175da0271aae7c628410d6dda6e2586d。
+- 处置依据。加入单高斯全半径界与混合中心矩条件，保留原支撑假设和有限检查入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列

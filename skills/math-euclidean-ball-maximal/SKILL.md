@@ -43,6 +43,9 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 
 ## 按来源结构和查询半径选上界
 
+- 单个任意协方差高斯输入、法向高斯增厚或次线性余维使用[高斯协方差与全半径界](references/gaussian-covariance-maximal-budget.md)，核对具体测度类别后选相应估计。
+- 各向同性分量混合用[带宽与中心位置矩](references/gaussian-mixture-centre-moments.md)比较共同参考点、相对带宽和中心矩。固定带宽测试及球壳路线先区分已证界和验收条件。
+
 - 独立乘积且 \(r\) 至少为给定常数乘 \(\sqrt n\) 时，用[连续半径乘积界](references/product-input-radius-bounds.md)。在固定非退化同分布情形，有限比例半径区间的整个并集为 \(\Theta(n^{-1/2})\)。等权符号立方体可另查指数捕获质量门槛。
 - 有正权原子坐标和查询半径上限 \(R\) 时，用[小半径捕获预算](references/small-radius-capture-bounds.md)，按实际原子质量抽样、核对交叠与局部捕获倍数。
 - 已知有限混合分量、支撑球和标签条件熵，且半径有限制 \(r_0\le r\le R\) 时，用[团簇标签熵界](references/cluster-label-entropy-budget.md)。标签熵和分量支撑扩张各自计费。

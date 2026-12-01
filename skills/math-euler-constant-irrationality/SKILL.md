@@ -34,6 +34,9 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 要检验局部素数幂能否完全清除 | 用[素数幂清除](references/sondow-prime-power-clearing.md)核对分母的逐素数成本和严格误差。完整整数形式仍须处理剩余平方自由分母。 |
 | 给定多个不同尺度的调和插值与有理权重 | 用[调和分母轮廓](references/sondow-harmonic-profile.md)找出整段消去的素数和约分分母的主项。证明有符号实误差时需要另外使用原插值的余项。 |
 | 固定二次或超二次中心，允许各单位区间独立移位 | 用[逐格移动中点](references/sondow-moving-midpoints.md)比较正余项、可用中心比例与既约分母增长。 |
+| 用移动中点逼近清除用户指定的素数幂 | 用[选择性素数幂清除](references/sondow-selective-prime-clearing.md)计算剩余分母与实际缩放误差，核对有限证书和渐近选择范围。 |
+| 给定双尺度 Bessel 截断或需要覆盖所有后续截断 | 用[Bessel 无对数上逼近与尾段](references/bessel-log-free-rational-tails.md)核对严格误差、Farey 分母门槛和适用中心。 |
+| 固定 Bessel 中心并要求排除给定分母上界 | 用[Bessel 尾段极限的取值](references/bessel-tail-limit-special-values.md)比较逐中心 Farey 终止条件和微分伽罗瓦证明依赖。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 

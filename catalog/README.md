@@ -133,7 +133,7 @@
 | 技能 | 用途 |
 | --- | --- |
 | [euclidean-tensor-geometry](../skills/euclidean-tensor-geometry/SKILL.md) | Apply or audit OpenAI family 379 Euclidean tensor prices, Strassen spectral invariants, and common-placement network bounds in arithmetic complexity and combinatorics. 中文触发：欧几里得张量几何、张量价格、渐近谱、跨割下界。Do not use for generic tensor numerics or classical maximal operators without a proved model bridge. |
-| [math-additive-structure-certificates](../skills/math-additive-structure-certificates/SKILL.md) | 对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。适用于加法组合中的有限结构证书。 |
+| [math-additive-structure-certificates](../skills/math-additive-structure-certificates/SKILL.md) | 对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。也核验有限正有理数集合的子集和支持、格子尺度和近极小计数条件。 |
 | [math-ag-divisor-intersection-ledger](../skills/math-ag-divisor-intersection-ledger/SKILL.md) | 对已给定的精确除子、公共解消与交叉数表核验局部代数几何接口；不构造几何对象或采纳丰度/Iitaka 主定理。 支持点吹起中零循环的整系数推拉。 |
 | [math-algebraic-group-logarithm-distance](../skills/math-algebraic-group-logarithm-distance/SKILL.md) | 对给定代数点的对数与代数 Lie 子空间，按交换代数群或仿射代数群模型核对距离下界的各自前提。 |
 | [math-algebraic-transfer-certificates](../skills/math-algebraic-transfer-certificates/SKILL.md) | 核对已给定的余留映射、整系数转移、链提升、格拼接或有限对称张量资料。适用于 Gersten 与 Milnor 障碍、升 HNN 扩张的同调输入和纤维函子条件。 |

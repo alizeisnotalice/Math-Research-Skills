@@ -1,0 +1,5 @@
+{
+  "dimension": 2,
+  "covariance": [["1", "2"], ["2", "1"]],
+  "claimed_rank": 2
+}

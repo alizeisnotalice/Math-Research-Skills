@@ -16,12 +16,16 @@
 - 复核记录。2026-12-01T16:27:47+08:00。citation。citation。
 - 本次依据。核对 IOP DOI 和作者机构公开书目；未对衍生件作全文或实验结论复核。
 
-## P03 · Harmonographs I: Pendulum Design
+## P03 · Harmonographs. I. Pendulum design
 
-- 原件。Robert J. Whitaker, “Harmonographs I: Pendulum Design,” *American Journal of Physics* 69(2) (2001), 162–173, [DOI](https://doi.org/10.1119/1.1309521)。本机登记件为中译/重排版衍生件；published paper。SHA-256 `dbe7340215f022654c78de66dda7e834259605bb88315bbb49d0d36873a49106`。
+- 原件。Robert J. Whitaker, “Harmonographs. I. Pendulum design,” *American Journal of Physics* 69(2) (2001), 162–173, [DOI](https://doi.org/10.1119/1.1309521)。本机登记件为中译/重排版衍生件；published paper。SHA-256 `dbe7340215f022654c78de66dda7e834259605bb88315bbb49d0d36873a49106`。
 - 版本与引用。保留上述期刊页码和 DOI；本机页数与刊载页码不等，故不能作为原版完整性证据。仅作 harmonograph 机械设计背景。
 - 复核记录。2026-12-01T16:27:47+08:00。citation。citation。
 - 本次依据。核对期刊书目信息和 DOI；未据此导出独立的可调用证明或模型结论。
+
+- 复核记录。2026-12-01T18:29:42+08:00。citation。citation。
+- 复核处置。2026-12-01T18:29:42+08:00。citation-only。-。
+- 处置依据。AIP 和作者机构记录确认期号、页码、题名标点和 DOI。本机复刻件绑定对应哈希，其使用范围是机械设计背景。
 
 ## P04 · Recurrence in Lissajous Curves and the Visual Representation of Tuning Systems
 

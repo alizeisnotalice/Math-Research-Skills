@@ -1,9 +1,11 @@
 ---
 name: math-additive-structure-certificates
-description: 对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。适用于加法组合中的有限结构证书。
+description: 对有限整数集的小和集、Ruzsa 覆盖见证及调用者给定的广义等差级数容器做精确核验。也核验有限正有理数集合的子集和支持、格子尺度和近极小计数条件。
 ---
 
 # 有限加法结构证书
+
+给定有限个互异正有理数时，用[有限子集和支持](references/finite-subset-sum-support.md)计算不同子集和数与原始格子尺度。使用近极小阈值前核对空集项、集合基数和允许的整数余量。
 
 给定有限整数集 `A` 与非空有限整数集 `B`，运行 `scripts/check_ruzsa_covering.py`。
 它贪心构造使平移 `x+B` 两两不交的极大集合 `X⊆A`，并返回每个
