@@ -123,14 +123,10 @@
 
 ## Errata and Addenda to Enumerative Combinatorics, Volume 1
 
-- 原件 3b9670f7863953d84377bbcfafa109254a4f9e352032d083afae6c6b2b02f8ec。Exact local 8-page scan; physical p. 1 identifies errata for Volume 1 and refers to the 1997 hardcover second printing。物理页 1, 2。
-- 依赖复核。根据本轮对原件及现有技能的复核更新。
-- 规范版本。not identified: the official EC1 site has a current 2025 Volume-1 errata record, but the local historic errata sheet must not be merged with it without a byte/version comparison
-- 邻近材料。Raw SHA and eight-page count match. The local bytes are an errata-and-addenda sheet for Stanley's Enumerative Combinatorics, Volume 1, not the Volume 2 book asserted by the filename/input title. The checked official EC1 page independently confirms that the author maintains Volume-1 errata, but no local theorem or source locator for the poset-counting skill is present.
-- 结论位置。Visual inspection of local physical p. 1 identifies the document and its Volume-1/1997 scope; p. 2 continues correction entries
-- 适用范围。Individual corrections cannot be used as a poset-counting/sampling theorem, and neither the intended book edition nor the particular corrected statement is identified. No active probability-poset-counting-sampling claim cites this record.
-- 其余依赖。If a book theorem is needed, recover the intended EC volume/edition and its theorem locator, then consult the matching errata version before relying on it.
-- [主来源 1](https://math.mit.edu/~rstan/ec/ec1/)
+- 原件 3b9670f7863953d84377bbcfafa109254a4f9e352032d083afae6c6b2b02f8ec。Richard P. Stanley，卷一初印本长勘误，八页。
+- 规范版本。作者发布的 PDF 与本机 SHA-256 一致。勘误收入卷一 1997 年精装二印本第 319–325 页。
+- 适用范围。引用某个定理时使用实际卷、版次和定理号。归档文件名误标为卷二。
+- [作者公布的版本关系](https://math.mit.edu/~rstan/ec/)
 
 ## Estimates for maximal Fourier multiplier operators on R^2 via square functions
 

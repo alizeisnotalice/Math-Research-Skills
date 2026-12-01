@@ -71,6 +71,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Proof reread: Lemma 2, Theorems 3 and 9. their finite test-set claims are not current L04 dependencies.。版本 arXiv:2507.08525v2 [math.OC], 29 Sep 2025。页码或卷页 25。 [主来源](https://arxiv.org/abs/2507.08525)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。The finite test-set statements require the fixed integer matrix, basis-path, universal MIP-Graver, feasibility, and improving-objective hypotheses. The generic standard-form LP certificate does not supply those inputs.。版本 arXiv:2507.08525v2 [math.OC], 29 Sep 2025。页码或卷页 25。 [主来源](https://arxiv.org/abs/2507.08525)
+
 ## Benders Decomposition with Partial Non-Anticipativity Relaxation for Multi-Stage Stochastic Clean Energy Transition Planning
 
 - 原件 17fc1b8f863c4b37e06857824ca506b7bcecf7674c71cc5439d8c5ecb5480708。Local 30-page PDF has no embedded arXiv version line; SHA-256 and page count were verified. Its title, authors, and abstract match the checked canonical arXiv v1; byte equality to the official PDF was not tested。物理页 1, 5, 7, 8, 16, 17, 30。

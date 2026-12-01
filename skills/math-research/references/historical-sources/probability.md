@@ -193,6 +193,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Version and cited scope checked. Nested occupancy in a random environment is governed by a weighted branching process and asymptotic regimes. It is not a controlled finite-horizon occupation-measure flow LP.。版本 Archived arXiv:2106.04843 (2021). published in Stochastic Models 38(1) (2022), 130–166, DOI 10.1080/15326349.2021.1984948.。页码或卷页 37。 [主来源](https://doi.org/10.1080/15326349.2021.1984948)
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Archive SHA-256 and 37-page extent recomputed. The nested-occupancy analysis concerns a randomly weighted branching process and asymptotic regimes, not a controlled finite-horizon occupation-measure flow LP. The finite CILP moment-tail addition supplies no use of this source and enlarges no result.。版本 Alexander, Stochastic Models 38(1) (2022), 130-166, DOI 10.1080/15326349.2021.1984948. archived preprint arXiv:2106.04843.。页码或卷页 37。 [主来源](https://doi.org/10.1080/15326349.2021.1984948)
+
 ## Truncated Hausdorff Moment Problem and Analytic Solution of the Time-Optimal Problem for One Class of Nonlinear Control Systems
 
 - 原件 c8906ecb0fe430907ebd1d785c973d842770e48c9150013ae296118459f05352。journal manuscript, 27 pp.; publication identity not established from local first pages。物理页 1, 2, 14。

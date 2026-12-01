@@ -51,5 +51,7 @@ description: 组织数学规划软件的建模与结果核验，检查求解器�
 
 ## 文献复核采用的构件
 
+- [有理原对偶与基证书](references/exact-rational-lp-basis-verification.md)直接核对标准等式形式的原问题可行性、对偶可行性与零间隙。若给出基，再用精确消元复算。
+
 - [Combination guard for probing and dual fixing](references/probing-dual-fixing-combination-policy.md)
 - [Layer window for a transitive-symmetry integer program](references/transitive-ilp-layer-window.md)

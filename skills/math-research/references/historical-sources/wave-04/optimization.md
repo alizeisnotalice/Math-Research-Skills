@@ -137,6 +137,10 @@
 - 邻近材料。It proposes C-MICL, which uses conformal prediction to attach probabilistic feasibility guarantees to learned optimization constraints.。
 - 适用范围。The guarantee is probabilistic and data/model dependent, not a deterministic shared-nonanticipativity certificate.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。C-MICL gives data- and model-dependent conformal feasibility guarantees for learned mixed-integer constraints, not a deterministic shared-decision/nonanticipativity certificate.。版本 arXiv:2506.03531v1 (4 Jun 2025)。页码或卷页 30。 [主来源](https://arxiv.org/abs/2506.03531)
+
 ## Conic-Optimization Based Algorithms for Nonnegative Matrix Factorization
 
 - 原件 d203e1d4bb2b9d0480bcd0e3e8b605a8b1c00162363444bf806f6d9e3f351ea0。2023 manuscript, compiled 2023-01-25。物理页 1, 2。
@@ -231,6 +235,10 @@
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。It encodes personalized tourist-agenda construction as planning/scheduling subject to visitor preferences, including travel style and visit priorities.。
 - 适用范围。This is application-specific itinerary planning; the reviewed pages do not verify a general CSP/SAT encoding certificate.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Tourist-agenda PDDL-versus-CSP planner comparison and application-specific quality metrics. it is not a mathematical-programming certificate or reusable optimization theorem.。版本 arXiv:1706.05518v1 (17 Jun 2017)。页码或卷页 11。 [主来源](https://arxiv.org/abs/1706.05518)
 
 ## Extension of the safeguarding stepsize interval in Adaptive Gradient Descent
 
@@ -527,6 +535,10 @@
 - colorful Steinitz lemma and block integer programs。SHA-256 and 25 physical PDF pages verified; consulted pp. 1, 2.。
 - 邻近材料。It proves a multi-sequence “colorful” Steinitz variation and applies it to block-structured integer programming.。
 - 适用范围。Vector-ordering bounds are not Farkas certificates or Lagrange duality.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Colorful Steinitz ordering for block integer programs. no current route accepts its multi-sequence bounded-vector data or proximity objective.。版本 arXiv:2201.05874v2 (25 Nov 2022)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2201.05874)
 
 ## On Continuous Local BDD-Based Search for Hybrid SAT Solving
 
@@ -2421,6 +2433,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The claimed finite simplex analogue has measure or bounded-variation decision variables on a continuous time horizon. L04 includes no continuous-LP algorithm and correctly requires a separately justified discretization for finite-solver use.。版本 Archived 40-page manuscript dated 2018-11-15. The arXiv record 1705.04959 identifies the same Shindin-Weiss title and continuous-LP model.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1705.04959)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the finite-horizon continuous LP statement with measure or bounded-variation decision variables. A finite exact standard-form certificate does not provide a discretization or continuous-LP algorithm.。版本 Archived 40-page manuscript dated 2018-11-15. arXiv:1705.04959 identifies the same continuous-LP model.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1705.04959)
+
 ## Binary Optimization via Mathematical Programming with Equilibrium Constraints
 
 - 原件 e80af77c1fd807176497c389e412688e265f125f89e67db5ea086ce0b4fe64d9。2016 manuscript; verified 16-page PDF.。物理页 1, 2。
@@ -2433,6 +2449,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Context-only binary-MPEC record. no L04 method rule is derived from it.。版本 arXiv:1608.04425v4 [math.OC], 6 Dec 2017。页码或卷页 16。 [主来源](https://arxiv.org/abs/1608.04425)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Context-only binary MPEC reformulation record. It retains the source nonconvexity and does not certify global optimality of an arbitrary numerical solution.。版本 arXiv:1608.04425v4 [math.OC], 6 Dec 2017。页码或卷页 16。 [主来源](https://arxiv.org/abs/1608.04425)
+
 ## CCOpt: an Open-Source Solver for Large-Scale Mathematical Programs with Complementarity Constraints
 
 - 原件 aa39aabc6e3794e52d9850d9837c388949d21284810f45f8ff2f6fe73c7de5d7。2026 manuscript; verified 51-page PDF.。物理页 1, 2。
@@ -2444,6 +2464,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Context-only CCOpt/MPCC solver record. no L04 rule is sourced from it.。版本 arXiv:2604.18726v2 [math.OC], 22 Apr 2026。页码或卷页 51。 [主来源](https://arxiv.org/abs/2604.18726)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Context-only CCOpt and complementarity-constrained solver record. The generic exact primal-dual LP verifier does not derive any L04 rule from this model- and tolerance-dependent solver paper.。版本 arXiv:2604.18726v2 [math.OC], 22 Apr 2026。页码或卷页 51。 [主来源](https://arxiv.org/abs/2604.18726)
 
 ## A Mining-Based Compression Approach for Constraint Satisfaction Problems
 

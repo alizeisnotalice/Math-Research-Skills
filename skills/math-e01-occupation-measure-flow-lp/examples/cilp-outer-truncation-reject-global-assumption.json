@@ -1,0 +1,6 @@
+{
+  "schema": "cilp-outer-truncation-v1", "truncation_level": "3", "moment_bound": "2", "tail_g_over_w_bound": "1/4", "tail_abs_f_over_w_bound": "1/2",
+  "states": [{"id":"0","w":"1","g":"1","f":"2","primal":"1"},{"id":"1","w":"2","g":"1","f":"5","primal":"0"}], "interior_rows": [],
+  "declared_global_assumptions": {"metzler_on_full_state_space":true,"g_nonnegative_on_full_state_space":true,"a_r_is_global_tail_bound":true,"w_is_norm_like_and_truncation_is_its_sublevel_set":true,"each_h_column_has_finite_support":true,"infinite_feasible_set_is_nonempty":true,"moment_bound_holds_for_every_infinite_feasible_point":true,"interior_rows_have_no_omitted_incoming_coefficients":false,"objective_is_in_W":true,"objective_tail_bound_is_global":true},
+  "dual": {"equality_multipliers":{},"lower_mass_multiplier":"-2","upper_mass_multiplier":"0","moment_multiplier":"0"}, "claimed_finite_primal_objective":"2"
+}

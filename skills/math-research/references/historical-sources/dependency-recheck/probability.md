@@ -720,6 +720,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。The exact local preprint portions pp. 7–9 and 19 were reread. They give a trajectory-to-measure upper relaxation and measure/function-program duality for the stated finite-horizon delay DDE, while Conjecture 3.1 leaves relaxation exactness open. The current E01 finite flow-LP tool does not depend on this delayed-state theorem.。版本 Miller–Korda–Magron–Sznaier, 62nd IEEE Conference on Decision and Control (2023), 5294–5300, DOI 10.1109/CDC49753.2023.10384165. local arXiv:2303.12863v3, 34 pages.。页码或卷页 34。 [主来源](https://doi.org/10.1109/CDC49753.2023.10384165)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。The actual preprint pp. 7–9 and 19 were reread: it proves a trajectory-to-measure upper relaxation and measure/function duality for the stated finite-horizon delay DDE, while Conjecture 3.1 leaves original-problem exactness open. current E01 does not depend on that delayed-state theorem.。版本 Miller, Korda, Magron and Sznaier, CDC 2023, 5294–5300, DOI 10.1109/CDC49753.2023.10384165. local arXiv:2303.12863v3.。页码或卷页 34。 [主来源](https://doi.org/10.1109/CDC49753.2023.10384165)
+
 ## Phase Transitions in Edge-Weighted Exponential Random Graphs: Near-Degeneracy and Universality
 
 - 原件 151a6887b0bec45379e4e50e8972c37e2d49b8d77c1477f77c4a7a5c0e3a74b8。Local arXiv:1706.02163v2, 21 pages, dated 23 Feb 2018; journal-manuscript layout。物理页 1, 7, 8, 10, 15, 16。

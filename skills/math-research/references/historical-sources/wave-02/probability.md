@@ -305,6 +305,10 @@
 - 邻近材料。This preprint proposes Cramér-type normal-tail relative-error results for double-index permutation statistics via bounded exchangeable pairs, including sparse examples such as descents, inversions, and Chatterjee correlation.。
 - 适用范围。It is an unrefereed v1 and the exact theorem conditions and error bound must be checked before any implementation. The exchangeable-pair construction and bounded-array normalization are model-specific.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Cramer-type moderate deviations for bounded-exchangeable-pair double-index permutation statistics. its bounded-array and model-specific exchangeable-pair conditions are not a current generic route.。版本 Local arXiv:2603.25459v1 (26 Mar 2026 preprint. later active revision is not used)。页码或卷页 49。 [主来源](https://arxiv.org/abs/2603.25459)
+
 ## Cramér-type Moderate Deviation for Quadratic Forms with a Fast Rate
 
 - 原件 94bb78e924867ecc3891eb3ed9a20453b972a70158cbb9066586e5ea79ed248a。arXiv:2111.00679v1 (1 Nov 2021)。物理页 1。
@@ -2164,6 +2168,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Context for impulse-control aggregated occupation measures. not an active proof dependency。版本 JMAA 499(2) (2021), 125070. DOI 10.1016/j.jmaa.2021.125070。页码或卷页 41。 [主来源](https://doi.org/10.1016/j.jmaa.2021.125070)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Rehashed the 41-page local journal-manuscript copy and checked the cited impulse-control context. Its aggregated occupation-measure equivalence retains the specified Borel-space, finiteness, normality, cost and measurability conditions. It is not an active E01 proof dependency. the finite CILP moment-tail certificate does not authorize aggregation for general impulse or jump models.。版本 Piunovskiy and Zhang, Journal of Mathematical Analysis and Applications 499(2) (2021), 125070, DOI 10.1016/j.jmaa.2021.125070.。页码或卷页 41。 [主来源](https://doi.org/10.1016/j.jmaa.2021.125070)
+
 ## Controller Synthesis for Discrete-Time Polynomial Systems via Occupation Measures
 
 - 原件 aac215965bebc368d318d664d0723c914a3706ae3eb805d988c4ece77289ed37。conference manuscript PDF (2018)。物理页 1, 2, 3, 6。
@@ -2175,6 +2183,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Direct discrete-time controlled Liouville LP and moment/SOS relaxation。版本 IROS 2018, DOI 10.1109/IROS.2018.8594400 (accepted manuscript)。页码或卷页 8。 [主来源](https://doi.org/10.1109/IROS.2018.8594400)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Rehashed the operative 8-page preprint and reread the controlled Liouville balance (1), measure LP (2), moment SDP (4), and SOS dual (5). These remain limited to deterministic discrete-time polynomial dynamics with compact semialgebraic sets. controller extraction is heuristic and needs posterior validation. The new finite CILP moment-tail certificate is narrower and does not enlarge this method.。版本 Han and Tedrake, arXiv:1803.09022v2 (26 Jul 2018), IROS 2018, DOI 10.1109/IROS.2018.8594400.。页码或卷页 8。 [主来源](https://arxiv.org/abs/1803.09022)
 
 ## Mean Field Game with Reflected Jump Diffusion Dynamics: A Linear Programming Approach
 
@@ -2188,6 +2200,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Direct reflected jump-diffusion LP / weak-relaxed-control equivalence。版本 arXiv:2508.20388v2 (2025-11-13)。页码或卷页 48。 [主来源](https://arxiv.org/abs/2508.20388)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Rehashed the 48-page operative preprint and reread its Section 3 equivalence proof: the occupation constraint is converted to a controlled martingale problem via Kurtz–Stockbridge, then to a relaxed control under the listed measurability, boundedness/growth, reflection and mean-field conditions. Current manuscript claims are accepted under those hypotheses only. The new finite CILP moment-tail certificate does not prove this infinite-dimensional equivalence or enlarge it.。版本 Liang, Yu and Zhang, arXiv:2508.20388v1 (28 Aug 2025), 48-page preprint. the archive copy matches v1.。页码或卷页 48。 [主来源](https://arxiv.org/abs/2508.20388)
+
 ## Nonlinear Optimal Control Synthesis via Occupation Measures
 
 - 原件 0a6262177bc3b3c454ffd89fbb53fde6c24abccc1a6a8939466e49ea2c71c5bc。arXiv:0803.1570v1 (11 Mar 2008); PDF dated 29 Oct 2018。物理页 1, 3, 4, 5, 6, 7, 8。
@@ -2199,6 +2215,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Foundational continuous-time occupation-measure / LMI formulation。版本 CDC 2008, DOI 10.1109/CDC.2008.4739136。页码或卷页 17。 [主来源](https://doi.org/10.1109/CDC.2008.4739136)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Reread physical pp. 3–8: the fixed-horizon polynomial OCP construction gives moment balance, necessary PSD/localizing constraints and an SOS dual under its compact semialgebraic support assumptions. it is not a trajectory-realization theorem for every truncated feasible moment vector.。版本 Henrion, arXiv:0803.1570v1 (2008). published CDC 2008, DOI 10.1109/CDC.2008.4739136.。页码或卷页 17。 [主来源](https://doi.org/10.1109/CDC.2008.4739136)
 
 ## On the continuity of the projection mapping from strategic measures to occupation measures in absorbing Markov decision processes
 
@@ -2212,6 +2232,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Adjacent continuity/compactness condition for strategic-to-occupation projection。版本 Applied Mathematics & Optimization 89 (2024), 58. DOI 10.1007/s00245-024-10124-7。页码或卷页 21。 [主来源](https://doi.org/10.1007/s00245-024-10124-7)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Wave 40 independently rehashed the archive and recomputed 21 pages. The strategic-to-occupation projection continuity result remains contextual: it requires its semi-continuous absorbing-MDP and fixed-initial-law hypotheses and supplies neither a generic flow-LP realization nor a compactness theorem. The finite CILP moment-tail certificate does not alter that boundary.。版本 Piunovskiy and Zhang, Applied Mathematics & Optimization 89 (2024), 58, DOI 10.1007/s00245-024-10124-7.。页码或卷页 21。 [主来源](https://doi.org/10.1007/s00245-024-10124-7)
+
 ## Parameter Estimation of Fiber Lay-down in Nonwoven Production – An Occupation Time Approach
 
 - 原件 8e661b9e530a011a64e4712bb17455c91f7b9ce62d6ce556303eeecdca3dd5fb。source PDF dated 16 Jan 2020; filename year not treated as publication version。物理页 1, 2, 4。
@@ -2223,6 +2247,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。The expected rectangular occupation-time formula and inverse fitting are specific to the fibre-laydown model. They do not establish a general occupation-flow LP or certified parameter identification theorem.。版本 Bock--Gotz--Liyanage, International Journal of Advances in Engineering Sciences and Applied Mathematics 10 (2018), 2--8, DOI 10.1007/s12572-018-0203-3. archived preprint arXiv:1112.3550v1.。页码或卷页 10。 [主来源](https://doi.org/10.1007/s12572-018-0203-3)
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Archive SHA-256 and 10-page extent recomputed. The expected rectangular occupation-time formula and inverse fitting remain specific to the fibre-laydown model. they prove neither a general occupation-flow LP nor certified parameter identification. The finite CILP moment-tail addition supplies no use of this source and enlarges no result.。版本 Bock, Gotz and Liyanage, International Journal of Advances in Engineering Sciences and Applied Mathematics 10 (2018), 2-8, DOI 10.1007/s12572-018-0203-3. archived preprint arXiv:1112.3550v1.。页码或卷页 10。 [主来源](https://doi.org/10.1007/s12572-018-0203-3)
 
 ## Peak Estimation of Time Delay Systems using Occupation Measures
 
@@ -2244,6 +2272,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Adjacent trajectory/control recovery from truncated occupation moments。版本 CDC 2014 preprint, arXiv:1404.4079。页码或卷页 7。 [主来源](https://arxiv.org/abs/1404.4079)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。The finite-grid LP post-processes truncated occupation moments into atomic trajectory/control suggestions. it does not prove that an arbitrary truncated moment sequence has a feasible trajectory and retains grid/local-solver dependence.。版本 Claeys, Daafouz and Henrion, arXiv:1404.4079v1 (2014).。页码或卷页 7。 [主来源](https://arxiv.org/abs/1404.4079)
+
 ## Safety Verification of Nonlinear Autonomous System via Occupation Measures
 
 - 原件 38eb110ed131a199090e8052ac8b0f0ac9144418221b405f92d458150315f97e。arXiv:1903.05311v2 (2019-04-11)。物理页 1, 2, 4, 6。
@@ -2256,6 +2288,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Direct safety-verification LP example. flow equation and SOS hierarchy。版本 arXiv:1903.05311v2。页码或卷页 9。 [主来源](https://arxiv.org/abs/1903.05311)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Wave 40 independently rehashed the archive and recomputed 9 pages, and reread the operative Theorem 1 (physical p.4) and moment/SOS hierarchy (p.6). The method remains a deterministic, finite-horizon, compact semialgebraic ODE safety-exposure LP with the stated positivity/flow assumptions. The new finite CILP moment-tail certificate is a narrow discrete conditional-independence tail gate. it does not enlarge this ODE-flow or SOS result.。版本 Chen, Chen and Preciado, arXiv:1903.05311v2 (2019-04-11).。页码或卷页 9。 [主来源](https://arxiv.org/abs/1903.05311)
+
 ## Sharpness and non-sharpness of occupation measure bounds for integral variational problems
 
 - 原件 f8e1ed1dfb1932d91fb772937dad9f72b5288bcf4d378fa63ebd0f1824e2caef。journal/preprint PDF (2022)。物理页 1, 2, 3, 6。
@@ -2267,6 +2303,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Direct sharpness/no-gap guard for occupation-measure variational relaxations。版本 arXiv:2207.13570 (preprint. in review)。页码或卷页 24。 [主来源](https://arxiv.org/abs/2207.13570)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Wave 40 independently rehashed the archive and recomputed 24 pages, retaining the checked sharpness gate at physical p.6, equation (3.14): this is only a lower-bound relaxation. The deterministic integral-variational exactness conditions remain restricted to the stated one-dimensional, scalar, or convex classes. the finite CILP moment-tail certificate cannot enlarge them.。版本 Fantuzzi and Fuentes, arXiv:2207.13570 (2022), preprint in review.。页码或卷页 24。 [主来源](https://arxiv.org/abs/2207.13570)
 
 ## The gap between a variational problem and its occupation measure relaxation
 
@@ -2287,6 +2327,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Direct ROA occupation-measure / SOS example。版本 ISGT 2019, DOI 10.1109/ISGT.2019.8791570。页码或卷页 5。 [主来源](https://doi.org/10.1109/ISGT.2019.8791570)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Reread physical pp. 1–5: the swing-equation model uses the Liouville occupation-measure LP and moment/SOS outer ROA approximation only for its stated polynomial/manifold treatment. it is not a generic stochastic, controlled, or hybrid-process guarantee.。版本 Josz et al., published ISGT 2019, DOI 10.1109/ISGT.2019.8791570. archive is the 2018 manuscript.。页码或卷页 5。 [主来源](https://doi.org/10.1109/ISGT.2019.8791570)
 
 ## Comparison Principle for Hamilton-Jacobi-Bellman Equations via a Bootstrapping Procedure
 

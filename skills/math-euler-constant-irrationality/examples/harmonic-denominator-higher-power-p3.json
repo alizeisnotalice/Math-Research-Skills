@@ -1,0 +1,5 @@
+{
+  "coefficients": ["0", "-2", "-1", "0", "0", "0", "0", "0", "0", "0", "0", "1"],
+  "prime": 3,
+  "require_original_log_cancellation": true
+}

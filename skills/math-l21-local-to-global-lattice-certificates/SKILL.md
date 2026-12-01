@@ -9,6 +9,8 @@ description: 用有限商模的主分解拼接指定局部整格，并核对乘�
 
 给定六次理想格包的盒半径、坐标积和有限计数输入时，使用 [尖点积分权重](references/sextic-packet-cusp-weights.md) 包围五维单纯形体积与对数权重。
 
+给定满足三条方程的有理数见证时，用[局部赋值障碍](references/zq-v22-local-valuation-obstruction.md)核对指定参数在所有素数处的负赋值必须为偶数。可用于排查有理分母。
+
 ## 可认证的局部拼接
 
 设 \(q=[R:O]\)，于是 \(qR\subset O\)。对每个有理素数 \(p\)，写

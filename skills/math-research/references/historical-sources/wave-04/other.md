@@ -64,6 +64,10 @@
 - 邻近材料。For rooted-at-infinity trees with flow measures, characterizes weights for boundedness of a Hardy–Littlewood maximal operator defined using admissible trapezoids.。
 - 适用范围。Although tree-based, it concerns exponential-growth metric-measure geometry and A_p weights, not the E03 transition-probability/budget-potential conditions.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Weighted maximal theory on nonhomogeneous trees with flow measures. its trapezoid geometry is outside current routes.。版本 Rev. Mat. Complut. 38 (2025), 505--530. archived arXiv:2312.11455v1。页码或卷页 22。 [主来源](https://doi.org/10.1007/s13163-024-00501-9)
+
 ## Adiabatic reduction of a model of stochastic gene expression with jump Markov process
 
 - 原件 f8e0d31d8d133d8f013bdc1768a42ad80bb382e4b949b8b45291ae734c5c9f8c。arXiv:1202.5411v3 (2013)。物理页 1, 2。
@@ -422,6 +426,10 @@
 - 邻近材料。It develops Bernstein, Rosenthal, and Hoffmann--Jørgensen type inequalities for generalized U-statistics under canonical or nonnegative-kernel hypotheses.。
 - 适用范围。Those kernel, order, and decoupling hypotheses are not a log-concave moment-geometry interface and cannot be imported as a general convex-measure bound.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Canonical/nonnegative generalized U-statistic Bernstein, Rosenthal, and Hoffmann--Jorgensen inequalities. the installed two-sample skill instead checks a specific nondegenerate Studentized moderate-deviation interface, so no theorem transfer follows.。版本 Gine, Latala, Zinn, High Dimensional Probability II (2000), 13-38. archived arXiv:math/0003228v1。页码或卷页 25。 [主来源](https://arxiv.org/abs/math/0003228)
+
 ## Extreme value analysis for mixture models with heavy-tailed impurity
 
 - 原件 1ae9a7690f67a9b57e7286ebb0f8197c315234cf52deded9c5566f7bb7c26d8e。manuscript received 17 Mar 2021。物理页 1, 2。
@@ -439,6 +447,10 @@
 - classical univariate and multivariate extreme-value theory。Title page and contents, physical pp. 1–3.。
 - 邻近材料。The document surveys extreme-value models and limit theory, including a univariate-domain-of-attraction chapter.。
 - 适用范围。It does not specify a prophet-arrival model, irrevocable online policy, or prophet benchmark, so it does not furnish a transferable theorem for the assigned online-selection skill.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。General univariate/multivariate extreme-value exposition. no specific theorem or certified estimator is used by an existing skill.。版本 Smith--Weissman unfinished draft book/course text (author-hosted current manuscript)。页码或卷页 38。 [主来源](https://rls.sites.oasis.unc.edu/s834-2020/ExtremeValues.pdf)
 
 ## Fixed Points of Set-Based Bellman Operator
 
@@ -480,6 +492,10 @@
 - 邻近材料。The manuscript states weak convergence of a two-component extremal/running-minimum point process for drifted branching Brownian motion with an absorbing barrier, yielding a killed-BBM extremal limit.。
 - 适用范围。Its extremal decorated-Poisson statement is a branching-process asymptotic, not a generic killed-process transition identity; the parameter rho and order of limits are part of the claim.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。BBM extremal-process convergence under drift/absorption assumptions. no current skill consumes its DPPP limit theorem.。版本 arXiv:2609.28989 (2026 preprint. archive matches author manuscript)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2609.28989)
+
 ## Frozen 1-RSB structure of the symmetric Ising perceptron
 
 - 原件 59370bacb9a4b74e497337a788d380886acb011ee86bfc7f13dfff1cff191a62。manuscript dated 11 Feb 2021。物理页 1, 2。
@@ -497,6 +513,10 @@
 - dynamic matching with Poisson arrivals and abandonment。Abstract p.1; model p.3; homogeneous-departure theorem p.4.。
 - 邻近材料。The source compares a greedy policy to an omniscient dynamic benchmark in a matching market with arrivals, matches, and abandonment.。
 - 适用范围。Its state, departure rates, and long-run omniscient denominator differ from one-shot prophet, OCRS, and stochastic matching interfaces.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Dynamic matching with Poisson arrivals, abandonment, and an omniscient long-run benchmark. its state and denominator do not supply a one-shot prophet/OCRS or existing installed-skill certificate.。版本 arXiv:2507.04551v2 (archived version)。页码或卷页 44。 [主来源](https://arxiv.org/abs/2507.04551)
 
 ## Heavy-Tailed Mixed p-Spin Spherical Model: Breakdown of Ultrametricity and Failure of the Parisi Formula
 
@@ -622,6 +642,10 @@
 - 邻近材料。Proves projection-dimension results for rescaling-stationary Euclidean fractal measures.。
 - 适用范围。This is not a harmonic-measure coding theorem or a generic random-walk entropy tool.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Entropy-average projection dimensions for rescaling-stationary Euclidean fractal measures. it is not a harmonic-measure coding theorem or generic random-walk entropy tool.。版本 Annals of Mathematics 175 (2012), 1001-1059, DOI 10.4007/annals.2012.175.3.1。页码或卷页 59。 [主来源](https://doi.org/10.4007/annals.2012.175.3.1)
+
 ## Markov Decision Processes
 
 - 原件 d5db5d23de836c52be3ee77e882096b851321d1f3f3fd1c3bd5e73378fbc4d4f。MIT 6.390 Fall 2024, Chapter 11, 8 physical pages。物理页 1, 7。
@@ -639,6 +663,10 @@
 - discounted MDP value-function linear programs。Discounted-value LP p.1; state-relevance weights p.3; LP duality p.6.。
 - 邻近材料。The notes identify a finite discounted-MDP value function with a Bellman-inequality LP and discuss the occupation-measure dual view.。
 - 适用范围。Discounted controlled MDP LPs do not transfer a prophet or online-matching competitive ratio without a separately fixed state, discount, action, and benchmark model.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Finite discounted-MDP Bellman-inequality LP lecture notes. background exposition only, without a present research-skill dependency or transferable undiscounted occupation-measure theorem.。版本 Benjamin Van Roy, Lecture Notes 07, 3 Nov 2025。页码或卷页 6。 [主来源](https://web.stanford.edu/class/msande235a/files/lectures/lecture07.pdf)
 
 ## Natural Policy Gradient as Doubly Smoothed Policy Iteration: A Bellman-Operator Framework
 
@@ -847,6 +875,10 @@
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Studies recursively costed path-dependent stochastic control and states a path-dependent Bellman PDE, a viscosity framework, and uniqueness for the value functional.。
 - 适用范围。The source needs its path regularity, functional Ito calculus, and restricted semijets; it does not reduce to an ordinary tree recursion without proof.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Path-dependent Bellman/viscosity theory requires its functional-Ito regularity and restricted semijets. it does not yield an ordinary finite tree-recursion transfer without an additional theorem.。版本 arXiv:1210.2078v3 (5 Mar 2013. local PDF dated 27 Nov 2024)。页码或卷页 60。 [主来源](https://arxiv.org/abs/1210.2078)
 
 ## Phase transitions in nonequilibrium stochastic particle systems with local conservation laws
 
@@ -1229,6 +1261,10 @@
 - 邻近材料。It proves a sufficiently-high childward-bias speed comparison under ordered offspring couplings.。
 - 适用范围。Speed ordering does not yield harmonic-measure dimension monotonicity and uses a different bias convention from generic tree-walk questions.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。High-bias speed comparison for leafless Galton-Watson trees under ordered offspring couplings. it neither proves harmonic-measure dimension monotonicity nor shares the generic bias convention.。版本 arXiv:1212.3004v4 (2 Mar 2015). Ann. Inst. H. Poincare Probab. Statist. 51 (2015), 304-318。页码或卷页 17。 [主来源](https://arxiv.org/abs/1212.3004v4)
+
 ## The symbolic dynamics of tiling the integers
 
 - 原件 c4d8c52322189eb75c73b5070c6059241a134c011e548ad31e89346a36d0d69d。arXiv:math/9810024v1, 1998-10-05。物理页 1, 2。
@@ -1280,6 +1316,10 @@
 - potential theory for Levy processes。PDF pp. 1–2, abstract and introduction。
 - 邻近材料。For transient unimodal isotropic Levy processes satisfying a scaling condition, the paper gives necessary and sufficient avoidability criteria for disjoint ball collections in terms of characteristic exponents or Green functions.。
 - 适用范围。This is a potential-theoretic hitting-at-infinity criterion, not a first-jump/Duhamel interface; transience, isotropy, unimodality, and scaling hypotheses are essential.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Potential-theoretic avoidability of disjoint-ball obstacles for transient isotropic unimodal Levy processes under weak scaling. balls are hitting targets, not averaging sets.。版本 archive arXiv:1306.5909v4. published Stochastic Processes and their Applications 124 (2014), 1303-1334, DOI 10.1016/j.spa.2013.11.003。页码或卷页 39。 [主来源](https://doi.org/10.1016/j.spa.2013.11.003)
 
 ## Unidentified seven-page AIP scan
 

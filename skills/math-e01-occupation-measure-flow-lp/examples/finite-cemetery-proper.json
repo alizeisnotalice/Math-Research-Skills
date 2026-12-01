@@ -1,0 +1,15 @@
+{
+  "states": ["start", "middle"],
+  "cemetery": "grave",
+  "initial_distribution": {"start": "1"},
+  "actions": {"start": ["advance"], "middle": ["finish"]},
+  "transition": {
+    "start": {"advance": {"start": "1/2", "middle": "1/2"}},
+    "middle": {"finish": {"grave": "1"}}
+  },
+  "policies": [
+    {"name": "advance-then-finish", "probabilities": {
+      "start": {"advance": "1"}, "middle": {"finish": "1"}
+    }}
+  ]
+}

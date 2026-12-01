@@ -1246,6 +1246,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The source derives two ILPs for recurrent sandpile configurations and a duality computation for a cone of a regular graph. L04 has no sandpile model, Laplacian construction, or reliance on these formulations.。版本 Archived 8-page preprint is arXiv:2008.13672v1, dated 2020-08-31 on the local PDF.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2008.13672)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the graph-specific sandpile ILP formulation. The finite exact LP certificate does not create a sandpile model, establish recurrence, or transfer its duality result.。版本 Archived 8-page preprint, arXiv:2008.13672v1.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2008.13672)
+
 ## Enhancing Presolve in Mixed Integer Programming by Combining Probing and Dual Fixing
 
 - 原件 3bf4856c846a0a634e0a356a50ffb92aa94e0e71f80b3ae99f34b1071a2a7b09。Undated manuscript, 15 physical pages; PDF says received/accepted dates will be inserted。物理页 1, 5, 8, 9。
@@ -1266,6 +1270,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Citation-level floating-point SDP-solver workflow and benchmark source. it is not an exact rational certificate or universal L04 stopping guarantee.。版本 arXiv:2207.13862v2 (manuscript dated 10 November 2023)。页码或卷页 22。 [主来源](https://arxiv.org/abs/2207.13862)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as a floating-point SDP solver and benchmark citation. The added finite rational primal-dual-basis verifier does not supply a floating-point stopping guarantee.。版本 arXiv:2207.13862v2, manuscript dated 10 November 2023.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2207.13862)
+
 ## L1 penalization of volumetric dose objectives in optimal control
 
 - 原件 ef30187b2b7fea40bc5b8ae8fedc1c8e4224cd7e647b7309eb2e65c77d8bcebc。Local 19-page 2018 manuscript。物理页 1, 2。
@@ -1277,6 +1285,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:1607.01655。页码或卷页 19。 [主来源](https://arxiv.org/abs/1607.01655)
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。The PDE dose-control formulation and L1 surrogate are adjacent context. The exact finite LP verifier has no PDE state-to-control or threshold transfer.。版本 arXiv:1607.01655, local 19-page manuscript。页码或卷页 19。 [主来源](https://arxiv.org/abs/1607.01655)
 
 ## Lower Bound for a Polynomial on a Product of Hyperellipsoids Using Geometric Programming
 
@@ -1298,6 +1310,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。The published survey catalogues learned MILP branch-and-bound components and benchmarks. It contributes neither a solver-specific optimality certificate nor a performance guarantee to the mathematical-programming workflow.。版本 Scavuzzo, Aardal, Lodi and Yorke-Smith, Mathematical Programming 217 (2026), 123–166, DOI 10.1007/s10107-024-02130-y. Local copy is the 32-page preprint.。页码或卷页 32。 [主来源](https://doi.org/10.1007/s10107-024-02130-y)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as learned MILP branch-and-bound survey and benchmark context. The generic exact LP verifier adds no solver-specific performance or optimality guarantee.。版本 Scavuzzo, Aardal, Lodi and Yorke-Smith, Mathematical Programming 217 (2026), 123–166, DOI 10.1007/s10107-024-02130-y. Local copy is the 32-page preprint.。页码或卷页 32。 [主来源](https://doi.org/10.1007/s10107-024-02130-y)
+
 ## Outer Approximations of Core Points for Integer Programming
 
 - 原件 3971b19fd8672edb6d104fa7c15ac24261e14e965991a717c0c36a6217d96570。2020 research manuscript, 31 physical pages; inspected PDF does not show a publication marker。物理页 1, 3, 12, 18, 21, 22, 24。
@@ -1317,6 +1333,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Actual source of graver-augmentation.md: pp.16–23 verify conformal decomposition/greedy augmentation/Theorem 3.11. pp.28–32 verify fixed-bimatrix n-fold restriction/Theorem 3.20.。版本 arXiv:0911.4191v2 [math.OC], 3 Dec 2009. Mixed Integer Nonlinear Programming (2012), pp. 559–593。页码或卷页 36。 [主来源](https://arxiv.org/abs/0911.4191v2)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Actual source of the existing Graver-augmentation interface. The reread retains conformal decomposition, greedy feasible line search, fixed-bimatrix restriction, exact integer data, and separable convex oracle requirements.。版本 arXiv:0911.4191v2 [math.OC], 3 Dec 2009. Mixed Integer Nonlinear Programming (2012), pp. 559--593。页码或卷页 36。 [主来源](https://arxiv.org/abs/0911.4191v2)
 
 ## A Predictive Modular Approach to Constraint Satisfaction under Uncertainty, with Application to Glycosylation in Continuous Monoclonal Antibody Biosimilar Production
 

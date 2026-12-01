@@ -80,7 +80,8 @@
 - 来源与本机版本。Elliot Glazer and attributed contributors，Version 22。856 页。SHA-256 为 `11b5217654f5f1f9476b19fcb387fc90498509ca62ad637a1b8bdf85274ef264`。 [固定发布](https://github.com/elliotglazer/diophantine-z-q/releases/tag/quartic-175-version-22)
 - 原文位置。摘要和版本目录。物理页 12 为 V22 起点，物理页 13–14 Lemma V22.2.1。
 - 依赖。摘要提出 175 元整系数四次方程的整数刻画，其中正向的全局整数到有理解断言援引 Bhargava–Burungale 预印本 Theorem 2.3，牵涉额外算术依赖。 [所引预印本](https://arxiv.org/abs/2611.16130v2)
-- 审阅状态。candidate，待核。只记录来源与作者主张。局部赋值障碍的显式见证可候选为有限工具，完整整数刻画及形式化证明仍待复核。
+- 审阅状态。candidate，待核。完整整数刻画及形式化证明仍待复核。
+- 可核局部方法。已核对 Lemma V22.2.1 的局部赋值障碍前向结论与有限有理见证。 [局部赋值证书](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-local-valuation-obstruction.md)
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 

@@ -276,6 +276,10 @@
 - 邻近材料。The published first page states an affine subspace concentration inequality for centered convex bodies.。
 - 适用范围。Its concentration term is geometric, not a probabilistic Talagrand concentration theorem.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Affine subspace concentration for centered convex bodies. the polar/cone-volume hypotheses do not match any present Euclidean-ball maximal interface.。版本 Acta Math. Hungar. 175 (2025), 26--36. DOI 10.1007/s10474-025-01508-4。页码或卷页 11。 [主来源](https://doi.org/10.1007/s10474-025-01508-4)
+
 ## The Star-Vertex-Reinforced Jump Process
 
 - 原件 350a6f3d1a4ab46437ef20e96ebbcf39e07cb25d718e0796a00f429f39a5d8f6。arXiv:2102.08988v3, 27 December 2024。物理页 1, 2。
@@ -3554,6 +3558,10 @@
 - 适用范围。Its arrival, coupling and service discipline are model-specific; no generic boundary-value solver follows.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Direct, model-specific G09 dependency: the local report's Eq. (2) stationary joint-PGF functional equation, common-zero A=B=0 normalization, and later K=0 contour boundary trace are retained. its formal Riemann--Hilbert/Dirichlet reconstruction is expressly excluded.。版本 Operations Research Letters 31(5) (2003), 383--389, DOI 10.1016/S0167-6377(03)00046-4. local TU/e SPOR Report 200208 (2002)。页码或卷页 13。 [主来源](https://doi.org/10.1016/S0167-6377%2803%2900046-4)
+
 ## Boxma_Adan_Resing_2010_Time_Limited_k_Limited_Polling_Matrix_Analytic_arXiv0910.0702__6157a24716f98e53
 
 - 原件 6157a24716f98e53e791d7ac4e3a8f9438dfa0d24383b8c97a7fe6bae4fbcba2。Exact local PDF; title-page metadata inspected (pp.1–2)。物理页 1, 2。
@@ -5232,6 +5240,11 @@
 - 引用核对。The note is a concise identity and elementary-example reference for uniform-integrability terminology.。
 - 适用范围。No author, publication identity, or complete proof provenance is visible. It is not used for a nontrivial theorem dependency.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+- 关联入口。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。已逐页核对收敛方式、均匀可积与初等例子。仅登记术语背景与本机文件身份，无署名论文或定理依赖。版本 本机匿名教学笔记，署名与出版未见。本机原件 2 页。
 
 ## Weak and strong solutions of general stochastic models
 

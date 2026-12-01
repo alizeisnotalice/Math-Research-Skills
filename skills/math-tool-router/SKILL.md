@@ -13,6 +13,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立目标命题、显式等价桥接及各自的公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
 | 欧拉常数的有理区间、连分数和对数线性形式 | 按所给输入选择 [欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)，运行相应的精确 Python 脚本。固定素数集的赋值矩和加权拟合走 Sondow 分支。给定非负核时用 Beta 矩收紧积分余项并核对精确对数系数。 对严格区间用 Farey 证书排除指定范围的小分母。 带符号核使用两侧余项，需构造给定次数的全部消对数多项式时用素赋值核坐标。递推近似走 Aptekarev 分支。有限谐和展开的余项和消对数阶数比较走 Euler–Maclaurin 分支。 |
+| 从整数多项式核查谐和项的素数幂分母 | 用[最高素数幂余数](../math-euler-constant-irrationality/references/harmonic-denominator-prime-power.md)筛出约分后保留的完整分母深度。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
 | 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |
 | 有限二分匹配的 BK 不等式 | 用[精确匹配枚举](../probability-determinantal-dependence/references/bipartite-matching-bk.md)检查离散见证和指定范围内的概率比较。 |
@@ -36,6 +37,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 中心欧式球极大算子的严格水平集或条件上界 | 用 [欧式球精确证书](../math-euclidean-ball-maximal/SKILL.md)核对距离、开球阈值、接收体积及来源质量。共点线族可检查方向谱和球面命中概率。有限原子完整水平集可用直径端点夹逼。给定分块时可检查共同牛顿势。图面来源可检查同半径捕获和变换体积。有限旋转轨道混合可核对开球质量、固定查询的全半径极值或阈值，以及指定接收区域的弱型下界与点态高度上界，或包围完整水平集体积。 |
 | 一维原子严格超水平集、指定多维原子开球捕获 | 用[一维精确并集](../math-euclidean-ball-maximal/references/exact-line-atomic-superlevel.md)或[最小包围半径](../math-euclidean-ball-maximal/references/atomic-capture-radius.md)比较严格阈值。 |
 | 三维双原子的完整严格超水平集 | 用[双原子包围](../math-euclidean-ball-maximal/references/two-atom-strict-superlevel-volume-3d.md)计算开球透镜和归一化弱型比。 |
+| 优化三维等质量双原子间距 | 用[全间距最优化](../math-euclidean-ball-maximal/references/equal-two-atom-separation-optimizer-3d.md)得到唯一最优间距和严格弱型比区间。 |
 | 平面 Lipschitz 方向场的短 Hilbert 变换 | 用[短尺度方向场](../math-short-directional-hilbert/SKILL.md)检查冻结方向、单位向量、全局 Lipschitz 常数和外截断。 |
 | 有限二元群 Fourier 平方和、矩阵谱范数后向误差与有限条件鞅耦合 | 分别用[Walsh 系数核验](../math-c03-moment-sos-certificates/references/finite-walsh-fourier-sos.md)、[后向误差](../math-l17-filtered-linear-algebra-certificates/references/minberr-normwise-backward-error-wave39.md)和[分层鞅耦合](../math-d01-kantorovich-duality/references/finite-conditional-martingale-coupling.md)。 |
 | 有理对数线性池、有限相似性核熵 | 用[精确对数线性池](../math-d02-gibbs-entropy-duality/references/finite-log-linear-pool.md)核验整数指数的正规化；给定确定性表示映射 时用[相似性核熵](../probability-similarity-kernel-entropy/SKILL.md)计算诱导核和熵差。 |

@@ -21,3 +21,7 @@ but this skill does not manufacture those constants from a bare power series.
 
 Read [the source statement and version record](references/fischler-rivoal-g-function-fixed-base.md)
 before claiming a numerical bound.
+
+## Exact integral comparison
+
+For positive rational parameters \(a>b\) and an integral index \(n\geq0\), use the [rational substitution and recurrence certificate](references/bostan-chamizo-sundqvist-integral-identity.md) to verify the two integrands and their shared generating-function coefficients.

@@ -350,6 +350,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Theorem 2 identifies two measure LPs only with common-time-marginal reconstruction. Moment-hierarchy and trajectory recovery need the cited Archimedean and representation assumptions, while the printed chattering example remains non-certifying.。版本 arXiv:1404.4699v2, local draft dated 11 Sep 2018.。页码或卷页 32。 [主来源](https://arxiv.org/abs/1404.4699v2)
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Archive SHA-256 and 32-page extent recomputed. Reread Theorem 2 and the cited hierarchy material: modal-measure equivalence requires common-time-marginal reconstruction. hierarchy and recovery retain the stated Archimedean and moment-representation assumptions, and the printed chattering example remains non-certifying. The finite CILP moment-tail addition supplies no use of this source and enlarges no result.。版本 Claeys, Daafouz, Henrion and Rami, arXiv:1404.4699v2. archived 32-page draft dated 11 Sep 2018.。页码或卷页 32。 [主来源](https://arxiv.org/abs/1404.4699v2)
+
 ## 03c75b17a83d · Asymptotic theory for statistics of the Poisson–Voronoi approximation
 
 - 原件。arXiv:1503.08963v2; Bernoulli 22(4) (2016), 31 physical pages。PDF 物理页 1。SHA-256 03c75b17a83de4e492303e9835099d4aefb584c230f5ace9f115c3e2f94d92fc。
@@ -535,6 +539,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Rehashed v1 and reread Theorem 2, Corollary 1, and Theorem 5 on physical pp.6-8. PSD convexity applies to the unscaled interaction, so the routed objective additionally needs lambda nonnegative or absorbed into the kernel. The Frank-Wolfe statement still needs an attained classical OCP and a rho0-measurable optimal selection.。版本 Yu et al., arXiv:2603.16094v1, 16 physical PDF pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/2603.16094)
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。dependency-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Actual E01 dependency: Theorem 2/Corollary 1 and Theorem 5 were reread. PSD interaction alone requires lambda nonnegative or absorbed. exact attained classical OCP and rho0-measurable selection remain required. The new finite CILP moment-tail certificate is separate and narrow.。版本 arXiv:2603.16094v1 (17 Mar 2026)。页码或卷页 16。 [主来源](https://arxiv.org/abs/2603.16094)
 
 ## 08911b9c8668 · On the convergence of the quadratic method
 
@@ -997,6 +1005,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Theorem 1 uses a signed-measure kernel PSD condition for convexity and Theorem 2 uses a separated LMO. The cited superposition and chattering results and the additional oracle, selection, interiority, and curvature hypotheses remain explicit external gates.。版本 arXiv:2607.09907v2, 6 physical PDF pages.。页码或卷页 6。 [主来源](https://arxiv.org/abs/2607.09907)
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Under its declared heterogeneous mean-field and signed-measure PSD-kernel hypotheses it records weak Liouville/disintegration and a frozen-gradient LMO. neither establishes convexity of a different original objective nor enlarges the finite CILP moment-tail certificate.。版本 Yu et al., arXiv:2607.09907v2 (2026 current preprint. archive matches v2).。页码或卷页 6。 [主来源](https://arxiv.org/abs/2607.09907)
 
 ## 23069a4d6dfc · Concentration of Measure without Independence: a Unified Approach via the Martingale Method
 
@@ -1518,6 +1530,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。The local occupation-measure setup, weak OCP and jump-process discussion on physical pp. 2, 4, 6 and 14 were reread. The dependency retains explicit generator, regularity, integrability, control and boundary assumptions.。版本 Holtorf–Edelman–Rackauckas, arXiv:2211.15652. archived 22-page manuscript matches the listed identity.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2211.15652)
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。dependency-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Archive SHA-256 and 22-page extent recomputed. Reread physical pp. 2, 4, 6 and 14: the weak occupation form uses Dynkin's formula for C^{1,2} observables and explicit generator, regularity, integrability, admissible-control and boundary hypotheses. the jump extension needs its full jump generator. The finite CILP moment-tail addition supplies no use of this dependency and enlarges no result.。版本 Holtorf, Edelman and Rackauckas, arXiv:2211.15652. archived 22-page manuscript.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2211.15652)
+
 ## 3cb38458d93d · Heavy Traffic Joint Queue Length Distribution without Resource Pooling
 
 - 原件。arXiv:2206.06504v2 (15 Sep 2023), 46 pages。PDF 物理页 1, 2。SHA-256 3cb38458d93d1c196148ca21b7d778b24902962fb476fb790c121bd0faf6eaeb。
@@ -2007,6 +2023,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Problem 5.1 and Theorems 5.3–5.5 were checked. The route retains the one-sided occupation-measure upper-bound construction and rejects an unsupported deterministic fixed-time no-gap equality.。版本 Miller, Tacchi, Sznaier and Jasour, arXiv:2303.16064 (2023). archive copy has 29 physical pages.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2303.16064)
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。dependency-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Archive SHA-256 and 29-page extent recomputed. Reread physical pp. 10-11 and 29: Theorem 5.4 supplies the one-sided ES occupation-measure upper bound under A2-A4. Program (29) uses a time-state terminal measure, so its Theorem 5.5 does not establish the route's deterministic fixed-time no-gap equality. That equality remains rejected. The finite CILP moment-tail addition supplies no use of this dependency and enlarges no result.。版本 Miller, Tacchi, Sznaier and Jasour, arXiv:2303.16064 (2023). archived 29-page manuscript.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2303.16064)
 
 ## 61325d6612c8 · Convex Optimization
 
@@ -3377,6 +3397,10 @@
 - 当前用法。probability-determinantal-dependence 仅以 Scoped use 登记该文。
 - 限域采用。范围门：引言的主结果针对 sofic 群上等变正收缩 Q1≤Q2 所诱导的 determinantal measures，给出不变单调 coupling；这不是任意 DPP、非 sofic 群或一般负依赖过程的 coupling 定理。依据。sofic-group approximation 与等变 positive contractions 的 determinantal construction。
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。probability-determinantal-dependence@6318da2ff3d1079390825b765990ab9add31cf7e2e9867ba0fc4651d14afa2eb。
+- 处置依据。The source records invariant monotone coupling only for equivariant positive contractions over countable finitely generated sofic groups. it is retained as constrained context, never as a generic DPP, BK, or arbitrary-group coupling theorem.。版本 Lyons--Thom, Ergodic Theory and Dynamical Systems 36 (2016), 574-607. published online 2014. archived arXiv:1402.0969。页码或卷页 35。 [主来源](https://doi.org/10.1017/etds.2014.70)
+
 ## ae95901b46e2 · Second-order Poincaré inequalities and localization on the Poisson space
 
 - 原件。arXiv:2605.23292v1 (22 May 2026), 56 pages。PDF 物理页 1, 6。SHA-256 ae95901b46e27c12169bb0612324a7d2d6a17411835b549fef10ca21aa969d34。
@@ -3432,6 +3456,10 @@
 - 原文位置。PDF p.8, Theorem 3.1 and Eq. (3.2)–(3.3); p.9, scope of simultaneous event。
 - 当前用法。math-k03 以 Theorem 3.1 提供有限多混合尾度量的同一高概率事件上的逐点包络，并列出锚点、先验、连续修改和共同 tail 假设。
 - 引用与范围相符。匹配：Theorem 3.1 的结论确为对全部 t 同时成立而右端仍逐点依赖 Φ_j(t)、v_j(t)，常数依赖 m 与 α；原文要求其此前定义的 anchored m-regime mixed-tail setup，不能对未验证可测性/可分性或非共同尾界直接使用。依据。Theorem 3.1 及其 Appendix C 的 common-refinement/separable-index passage。
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。dependency-rechecked。math-k03-dirksen-mixed-tail-generic-chaining@3a487e4564a414bd1d5042459259d97fa79961e72fb2efbc89bd8603dcccada7。
+- 处置依据。Theorem 3.1 (PDF pp. 8–9) supplies the scoped simultaneous pointwise mixed-tail envelope only under the anchored finite-m-regime, common-tail, fixed-Borel-prior, continuous-modification and separability hypotheses recorded in K03. it is not a generic additive tail bound.。版本 arXiv:2609.01576v2 (archived version)。页码或卷页 46。 [主来源](https://arxiv.org/abs/2609.01576)
 
 ## b364bdd3c41b · Mirror Couplings and Neumann Eigenfunctions
 
@@ -3579,6 +3607,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
 - 处置依据。Theorem 5.2 proves the optimal-control equality only under OC1–OC3, including fiberwise convexity, minimizer attainment and measurable selection. Finite moment matching alone does not recover a control trajectory.。版本 arXiv:2303.02434v1, local 20-page PDF.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2303.02434v1)
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。Rehashed the 20-page preprint and reread Section 5.1, OC1–OC3 and Theorem 5.2. The no-gap control conclusion requires fiberwise convexity, attained closed argmins and locally bounded convex reduced costs, with disintegration, measurable selection and Jensen. The new finite CILP moment-tail certificate has a narrower finite scope and does not yield trajectories or enlarge this result.。版本 Henrion, Korda, Kružík and Ríos-Zertuche, arXiv:2303.02434v1 (2023-03-07), 20-page preprint.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2303.02434)
 
 ## b86fef3235b5 · Marcinkiewicz–Zygmund inequalities in quasi-Banach function spaces
 

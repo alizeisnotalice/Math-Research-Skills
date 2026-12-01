@@ -1509,6 +1509,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The pseudo-convex surrogate framework targets stationary points under its convex feasible-set, differentiability, surrogate, and line-search assumptions. L04 does not call its algorithm or use stationarity as an optimality certificate.。版本 Archived 17-page author manuscript matches arXiv:1506.04972v2, dated 2016-04-07 on the arXiv PDF.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1506.04972)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the pseudo-convex surrogate and line-search assumptions. The finite exact LP certificate supplies no stationarity or global-optimality statement for this nonconvex framework.。版本 Archived 17-page author manuscript matching arXiv:1506.04972v2.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1506.04972)
+
 ## Accelerated First-Order Methods for Hyperbolic Programming
 
 - 原件 2ff9ab15893d95221d28f8bc1c31bc525adfc7d3c52de87a3851364f7e5d856d。arXiv:1512.07569v3 (26 May 2017)。物理页 1, 2, 4, 7, 12。
@@ -1520,6 +1524,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The paper transforms a hyperbolic program with a known strictly feasible point into an equality-constrained smooth convex problem. L04 contains no hyperbolicity transformation, spectral calculation, or complexity bound from this source.。版本 Archived 27-page preprint is arXiv:1512.07569v3, dated 2017-05-26 on the local PDF.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1512.07569)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the hyperbolic-programming transformation and its strict-feasibility, spectral, and accuracy assumptions. The finite exact LP certificate does not transfer its first-order complexity guarantee.。版本 Archived 27-page preprint, arXiv:1512.07569v3 dated 2017-05-26.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1512.07569)
 
 ## Convex mixed integer nonlinear programming problems and an outer approximation algorithm
 
@@ -1533,6 +1541,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3 and the stated outer-approximation setup. KKT subgradients produce the paper's MILP master only under its convexity, discrete-domain, and KKT hypotheses. L04 does not implement these cuts or depend on its finite-convergence claim.。版本 Archived 17-page preprint is arXiv:1502.06315v1, dated 2015-02-23 on the local PDF.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1502.06315)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked the prior outer-approximation context. The paper's MILP master requires convexity, discrete-domain and KKT-subgradient hypotheses. The new exact standard-form certificate supplies no such cuts and does not invoke finite convergence.。版本 Archived 17-page preprint is arXiv:1502.06315v1, dated 2015-02-23 on the local PDF.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1502.06315)
+
 ## Global Optimization of Mixed-Integer Nonlinear Programs with SCIP 8
 
 - 原件 8609a2d25daeb5eb66ff129da886b824e816a604e0fab984012ff2807afb1302。2023-01-03 author manuscript (no journal or arXiv identifier on the consulted title page)。物理页 1, 2。
@@ -1544,6 +1556,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. This is a solver-feature and benchmarking overview for convex and nonconvex MINLP. L04 neither invokes SCIP nor treats reported global-solver behavior as a certificate for a user model.。版本 Archived 62-page manuscript dated 2023-01-03 matches arXiv:2301.00587 on title, authors, and SCIP 8 scope.。页码或卷页 62。 [主来源](https://arxiv.org/abs/2301.00587)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as a solver-feature and benchmarking context for convex and nonconvex MINLP. The generic finite rational LP checker does not invoke SCIP or turn reported solver behavior into a certificate for another model.。版本 Archived 62-page manuscript dated 2023-01-03 matches arXiv:2301.00587 on title, authors, and SCIP 8 scope.。页码或卷页 62。 [主来源](https://arxiv.org/abs/2301.00587)
 
 ## LCQPow – A Solver for Linear Complementarity Quadratic Programs
 
@@ -1557,6 +1573,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3 and rechecked the local complementarity-QP statement. LCQPow uses penalty sequential convex programming for a nonconvex nonsmooth LCQP class. L04 has no LCQPow route and does not adopt its local-convergence or benchmark claims.。版本 Archived 26-page manuscript dated 2022-11-30 matches arXiv:2211.16341v1 on title, authors, and abstract.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2211.16341)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the nonconvex LCQP penalty and sequential-convex-programming context. The finite exact LP certificate does not establish LCQP local convergence or global correctness.。版本 Archived 26-page manuscript matching arXiv:2211.16341v1.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2211.16341)
+
 ## Maximum Independent Set (Stable Set) Problem: Computational Testing with Binary Search and Convex Programming Using a Bin Packing Approach
 
 - 原件 4bdde63343a3bb6876447e301997ec8b20ab907ff4868b0576ebf1d5b8cb7735。arXiv:2206.12531v11 (2023-12-19)。物理页 1, 2。
@@ -1568,6 +1588,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Computational stable-set experiments based on bin packing. it does not provide a certified general mathematical-programming workflow.。版本 Manyem, arXiv:2206.12531v11 (2023).。页码或卷页 40。 [主来源](https://arxiv.org/abs/2206.12531)
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as computational stable-set experiments using bin packing. The generic exact finite LP checker does not yield a certified general stable-set or bin-packing workflow.。版本 Manyem, arXiv:2206.12531v11, 2023.。页码或卷页 40。 [主来源](https://arxiv.org/abs/2206.12531)
 
 ## Shrink-Wrapping trajectories for Linear Programming
 
@@ -1581,6 +1605,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The source studies the geometry of hyperbolic-relaxation Shrink-Wrapping trajectories for LP. L04 has no trajectory construction or convergence claim from this paper.。版本 Archived 47-page preprint is arXiv:1005.5522v1, dated 2010-05-30 in the arXiv header and 2021-11-14 in the manuscript body.。页码或卷页 47。 [主来源](https://arxiv.org/abs/1005.5522)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the hyperbolic-relaxation Shrink-Wrapping trajectory setting. The finite exact LP certificate contains no trajectory construction or convergence claim from this paper.。版本 Archived 47-page preprint, arXiv:1005.5522v1, with manuscript body dated 2021-11-14.。页码或卷页 47。 [主来源](https://arxiv.org/abs/1005.5522)
+
 ## Warm-starting outer approximation for parameterized convex MINLP
 
 - 原件 ac451d7e2e07784e50ef6249754f0bde7fa42ab61c6432c6596e3faf485fc8f7。author manuscript, 2025 (no identifier on reviewed cover)。物理页 1, 7, 10, 12, 15。
@@ -1592,3 +1620,7 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Context-only parameterized convex-MINLP record. no L04 rule is derived from it.。版本 arXiv:2507.08595v3 [math.OC], 25 Jun 2026. published in EURO Journal on Computational Optimization 14 (2026), Article 100130。页码或卷页 31。 [主来源](https://arxiv.org/abs/2507.08595)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Context-only parameterized convex-MINLP outer-approximation record. Its one-iteration guarantee retains the stated parameter, integer-assignment, and globally solved MILP/NLP hypotheses.。版本 arXiv:2507.08595v3 [math.OC], 25 Jun 2026. EURO Journal on Computational Optimization 14 (2026), Article 100130。页码或卷页 31。 [主来源](https://arxiv.org/abs/2507.08595)

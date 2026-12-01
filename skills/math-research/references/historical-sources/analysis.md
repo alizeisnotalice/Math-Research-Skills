@@ -115,6 +115,10 @@
 - 待核。The local filename and title hint are not the work displayed in the PDF. The PDF is a correction sheet for a different book volume.。
 - 适用范围。It cannot support a poset-counting theorem until the intended book edition, relevant corrected statement and exact page are identified.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。version-only。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。version-relation-reviewed。-。
+- 处置依据。作者 MIT 站点的八页 PDF 与本机原件 SHA-256 完全相同。更正卷册身份为卷一初印本勘误，卷二文件名是历史误标。版本 Richard P. Stanley，卷一初印本的长勘误。卷一 1997 年精装二印本第 319–325 页收录。本机原件 8 页。 [主来源](https://math.mit.edu/~rstan/ec/errata2phc.pdf)
+
 ## Fourier optimization and quadratic forms
 
 - 原件 57b0ba363bb3ce215be39f40d6725ae8d731fb3c3ca943081861fc8946149a06。arXiv:2012.07781v2 (2021-08-04)。物理页 1, 2。
@@ -884,7 +888,11 @@
 - High-dimensional maximal-function asymptotics。Abstract and introduction on pp. 1–2.。
 - 邻近材料。The manuscript reports dimension-asymptotic Lp norm limits for specified radial log-concave maximal operators and an extremizer framework.。
 - 适用范围。It is not a Prékopa–Leindler or marginal-inequality result. The radial log-concavity, operator family and asymptotic dimension regime are indispensable.。
-- 相关技能。[math-n02-log-concave-marginal-inequalities](../../../math-n02-log-concave-marginal-inequalities/SKILL.md)。
+- 关联入口。[math-euclidean-ball-maximal](../../../math-euclidean-ball-maximal/references/high-dimensional-strong-ball-comparison.md)。
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T12:01:01+08:00。dependency-rechecked。math-euclidean-ball-maximal@cd280a6c940d23d553e35e4f55a4dd02b8796e90cf26524872bf47b154f707b2。
+- 处置依据。采用 Corollary 1.2 中的中心球强 L^p 比较。已复核原件物理页 11–14 的球面比较及球平均推导。仅用于固定 1<p<∞ 的高维极限。版本 arXiv:2607.06041v1, 2026-07-07。本机原件 27 页。 [主来源](https://arxiv.org/abs/2607.06041v1)
 
 ## Convergence exponent of Pierce expansion digit sequences
 

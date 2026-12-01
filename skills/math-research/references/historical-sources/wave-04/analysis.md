@@ -141,6 +141,10 @@
 - 邻近材料。Gives a deterministic PTAS for the expected supremum over a finite vector set, with the displayed dimension and epsilon dependence.。
 - 适用范围。This is finite Gaussian-process approximation, not a measurable supremum-selection theorem.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Published PTAS for expected suprema of finite Gaussian processes. it is an approximation algorithm, not a measurable-supremum-selection theorem or current generic-chaining proof component.。版本 R. Meka, Annals of Applied Probability 25 (2015), 465–476, DOI 10.1214/13-AAP997. archived arXiv:1202.4970v2。页码或卷页 13。 [主来源](https://doi.org/10.1214/13-AAP997)
+
 ## A proof of Carleson's epsilon-squared conjecture
 
 - 原件 f3efe3227f7e7096e91c5548fb8dac6467cbdce923e3854ae63580e4a7a4e3f5。arXiv:1909.08581v2 (2019)。物理页 1, 2, 3, 4。
@@ -290,6 +294,10 @@
 - continuous-dimension Sobolev stability。Abstract, extended Sobolev statement, and local/global proof outline, PDF pp. 1–2, 6, 9–10。
 - 邻近材料。The paper extends a Bianchi–Egnell-type Sobolev stability problem to a weighted continuous-dimension space and describes a local estimate near its explicitly parameterized extremal manifold followed by concentration compactness.。
 - 适用范围。The result is tied to the weighted half-space, continuous-dimension parameters, normalization, and a nontrivial concentration-compactness step; the current M03 package does not certify its general constant or global transfer.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Weighted continuous-dimension Sobolev stability near an explicit extremal manifold. it supplies no current callable M03 stability constant or global transfer certificate.。版本 arXiv:1512.06121v2 (2 Sep 2020)。页码或卷页 40。 [主来源](https://arxiv.org/abs/1512.06121v2)
 
 ## An improved Julia-Carathéodory theorem for Schur-Agler mappings of the unit ball
 
@@ -528,6 +536,10 @@
 - log-concave-marginal-inequalities。Abstract and contents, pp. 1–2。
 - 邻近材料。Uses Brascamp–Lieb inequalities to bound upper box, packing, and Assouad dimensions through projection dimensions and states nonlinear analogues.。
 - 适用范围。It addresses fractal dimensions and specifically notes failure for Hausdorff/lower-box analogues; it is not a measure log-concavity result.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Fractal-dimensional Brascamp--Lieb inequalities for specified projection data. no present task supplies the required fractal/projection interface.。版本 arXiv:2605.20412v1 (2026 preprint)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2605.20412)
 
 ## Caffarelli–Kohn–Nirenberg inequalities on Lie groups of polynomial growth
 
@@ -1366,6 +1378,10 @@
 - 邻近材料。Develops parabolic BMO John–Nirenberg inequalities with time lags, chaining, and a quasihyperbolic boundary criterion.。
 - 适用范围。It is a parabolic oscillation theory and does not address ellipsoids.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Parabolic-BMO John--Nirenberg estimates in p-parabolic rectangle geometry with time lags. it is not an ellipsoidal or Euclidean-ball maximal-operator certificate.。版本 Math. Ann. 387 (2023), 1125--1162, DOI 10.1007/s00208-022-02480-y. local arXiv:2202.06321v1。页码或卷页 27。 [主来源](https://doi.org/10.1007/s00208-022-02480-y)
+
 ## John–Nirenberg Inequality for Riemann Type Series
 
 - 原件 a75254d90d43c11c7c6a6d208d119bf3aebf9dec22c43b9f5693fc22bfe77879。arXiv:2106.15607v1 (29 Jun 2021)。物理页 1, 2。
@@ -1662,12 +1678,20 @@
 - 邻近材料。Proves maximal ergodic inequalities for stated positive contractions on semifinite von Neumann algebras using polynomial identities and square-function estimates.。
 - 适用范围。Its spectral/numerical-range assumptions and noncommutative setting are outside LPR scope.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Maximal and variational ergodic estimates require the paper's positive L-infinity--L-one contraction, numerical-range/peripheral-spectrum, and (where used) von-Neumann-algebra hypotheses. no installed maximal skill adopts this noncommutative interface.。版本 arXiv:2606.16506v3 (22 Sep 2026)。页码或卷页 48。 [主来源](https://arxiv.org/abs/2606.16506)
+
 ## Maximal Estimates for the Bilinear Spherical Averages and the Bilinear Bochner-Riesz Operators
 
 - 原件 cc789924e3e2878619d4eb999b794a554ffc1013822df37b64977ec3412cc44f。arXiv:1903.07980v3 (14 Nov 2019)。物理页 1, 2。
 - bilinear maximal and Bochner-Riesz estimates。PDF pp. 1-2, abstract and introduction.。
 - 邻近材料。Gives stated optimal-range bilinear spherical maximal estimates and improves maximal bilinear Bochner-Riesz estimates via a square-function connection.。
 - 适用范围。Bilinear spherical/Bochner-Riesz operators lie outside the bounded interval LPR tool's direct scope.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Bilinear spherical surface averages with Lp x Lq to Lr maximal estimates in d>=2. it is not a scalar filled-ball averaging operator or a Euclidean-ball weak endpoint.。版本 archive arXiv:1903.07980v3. published Journal of Functional Analysis 279 (2020), 108629, DOI 10.1016/j.jfa.2020.108629。页码或卷页 25。 [主来源](https://doi.org/10.1016/j.jfa.2020.108629)
 
 ## Maximal Ideals in Rings of Real Measurable Functions
 
@@ -2031,6 +2055,10 @@
 - 邻近材料。The source surveys Poissonian pair correlation for sequences, including a multidimensional formulation and open problems.。
 - 适用范围。A survey of sequence spacings is not a source for N03 phase derivatives, Jacobians, or remainders.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Survey of Poissonian pair correlation for sequences in [0,1), including multidimensional variants and open problems. no active skill has an adopted PPC/discrepancy theorem interface.。版本 arXiv:1903.09978v1 (24 Mar 2019 survey preprint)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1903.09978)
+
 ## On Quadratic Gauss Sums and Variations Thereof
 
 - 原件 fbe588997c3f2345da7ed753ac1bee3a53025992830456bb63196e1ebe7e7d15。arXiv:1405.3194v2 (2014-10-23)。物理页 1, 2。
@@ -2192,12 +2220,20 @@
 - 邻近材料。Proves sharp L3 bounds for variable-coefficient Wolff circular maximal operators under cinematic curvature, using polynomial partitioning.。
 - 适用范围。The geometric circular-maximal setting is unrelated to the orthogonal maximal-partial-sum framework.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Planar delta-neighbourhood averages of circles/curves under cinematic curvature with an L3 result. it does not transfer to averages over filled Euclidean balls.。版本 archive arXiv:1110.5595v3. published Illinois Journal of Mathematics 56 (2012), 1281-1295, DOI 10.1215/ijm/1399395832。页码或卷页 13。 [主来源](https://doi.org/10.1215/ijm/1399395832)
+
 ## On Those Weights Satisfying a Weak-Type Inequality for the Maximal Operator and Fractional Maximal Operator
 
 - 原件 b0222bec531394521b66ff4b1bd4be8751d1e548df357547f35345a81f4561af。arXiv:2410.04031v1 (5 Oct 2024)。物理页 1, 2。
 - Muckenhoupt-Wheeden weak-type maximal inequalities。physical pp. 1-2, Abstract and introduction。
 - 邻近材料。Completes, for p>1, a characterization of weights for a multiplier-form weighted weak (p,p) inequality for the Hardy-Littlewood maximal operator and gives fractional analogues.。
 - 适用范围。It concerns Hardy-Littlewood and fractional maximal operators, not maximal partial sums or Rubio de Francia square-function frequency geometry.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Multiplier-form weighted weak-(p,p) and fractional-maximal characterization for p>1. no unweighted centred Euclidean-ball weak-(1,1) conclusion is supplied.。版本 arXiv:2410.04031v1 (5 Oct 2024)。页码或卷页 12。 [主来源](https://arxiv.org/abs/2410.04031)
 
 ## On Trigonometric Approximation of Functions in the Lp Norm
 
@@ -2469,6 +2505,10 @@
 - analysis。pp. 1-2, statement and reduction; p. 5, certified theta-tail continuation; p. 14, second proof completion。
 - 邻近材料。A 2026 preprint claims strict log-concavity of the first Laguerre expression of the Riemann theta kernel by two certified routes, explicitly disavowing a Riemann-Hypothesis conclusion.。
 - 适用范围。Its computational certificates and full scripts were not independently run; the specialized theta-kernel claim is not a general marginal inequality.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Specialized Riemann-Xi theta-kernel log-concavity claim with unrun external computational certificates. it is not a general log-concave marginal or active procedural result.。版本 arXiv:2608.19160v1 (2026)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2608.19160)
 
 ## Sharp Log-Sobolev Inequalities and Quartic Stability on Finite Cyclic Groups
 
@@ -3091,6 +3131,10 @@
 - 邻近材料。It proves parameter-uniform bounds for several oscillatory and polynomial Carleson operators, reducing a family of phases via a gap decomposition to a quadratic case.。
 - 适用范围。It concerns maximally modulated singular integrals, not a Carleson-measure or tree-embedding certificate.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Uniform estimates for maximally modulated oscillatory and polynomial Carleson operators. it is not a Carleson-measure/tree-embedding or current Euclidean-ball route.。版本 J. Fourier Anal. Appl. 27 (2021), Article 14, DOI 10.1007/s00041-020-09806-x. local arXiv:2012.08913v1。页码或卷页 12。 [主来源](https://doi.org/10.1007/s00041-020-09806-x)
+
 ## Uniform distribution via lattices: from point sets to sequences
 
 - 原件 8032462c8dbc8e833247bab2bb5e08a60df01c0ce64c515ca74a739d8b0a2ce4。author manuscript dated 2023; no preprint identifier visible on inspected first page。物理页 1, 2。
@@ -3182,12 +3226,20 @@
 - 邻近材料。Presents a weighted-graph condition yielding a global Poincaré inequality as a discrete analogue of a John-domain criterion.。
 - 适用范围。The discretization concerns Poincaré geometry, not ellipsoidal optimization.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。A weighted-graph John condition implying a global Poincare inequality. its discrete geometric decomposition is not an ellipsoidal-optimization procedure.。版本 arXiv:2511.17921v2 (24 Mar 2026)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2511.17921v2)
+
 ## Weighted Hardy Inequalities Involving Supremum for Decreasing Sequences
 
 - 原件 5a7621b9dd7c3972de1adde29d106cf0ecdeab40f58f68aecf8d563bad56b804。2026 manuscript PDF; no preprint identifier visible on p. 1。物理页 1, 2。
 - analysis。pp. 1–2, abstract and inequality (1.1)。
 - 邻近材料。Claims a complete weighted characterization for a discrete Hardy inequality with a supremum operator on nonincreasing sequences.。
 - 适用范围。This is a parameterized sequence inequality, not a theorem on selecting measurable maximizers; the characterization proof was not checked.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Complete weighted supremum-Hardy characterization only on the paper's cone of non-increasing sequences and weighted discrete operators. it is not an admitted theorem for an installed endpoint or maximal-operator route.。版本 arXiv:2606.17558v1 (16 Jun 2026)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2606.17558)
 
 ## Weighted Operator Least Squares Problems and the J-trace in Krein Spaces
 

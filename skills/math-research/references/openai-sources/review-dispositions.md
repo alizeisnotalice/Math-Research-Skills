@@ -1328,3 +1328,9 @@
 - 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-nonarchimedean-analytic-transfer@2d0e2ba803da591d2c0062d2c9a916d357e75a8eb1dfb3c760057511213bde8f。
 - 处置依据。Physical pp. 23–24, Lemma 5.2, were reread for the fixed-order analytic-jet transfer. The route preserves complete nonarchimedean field, invertible linear jet, integral coefficient matching, and fixed m. it does not assert full formal-series convergence or thick-ideal classification.。版本 OpenAI current unwithdrawn manuscript dated 2026-09-24, pinned OpenAI/math commit 3344da59991ed94f9ba711217b29c1d760badfa6.。页码或卷页 34。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Stabilizer-Orbits-and-Thick-Tensor-Ideals-of-Dualizable-Kn-Local-Spectra-September-24-2026/paper.pdf)
+## A Torsion-Free Group Algebra That Is Not Directly Finite
+
+- 原件。SHA-256 7950476863f21811aaccb99ab12f24f81741e5077ca290394d029063024aaee8。
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Torsion-free group-algebra non-direct-finiteness construction. the elementary one-sided-inverse implication is not a standalone current interface.。版本 OpenAI manuscript, 4 Oct 2026 (current unwithdrawn local preprint)。页码或卷页 31。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-Torsion-Free-Group-Algebra-That-Is-Not-Directly-Finite-October-4-2026/direct-finiteness.pdf)

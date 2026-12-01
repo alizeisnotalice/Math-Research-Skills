@@ -147,6 +147,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 179-page extent were recomputed. It remains a broad collection of zeta, binomial-coefficient and harmonic-number identities. the current Euler-constant skill invokes no particular result from it.。版本 Donal F. Connon, arXiv:0710.4032v2 (2008), archived 179-page author manuscript. No published-version dependency is used.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Wave 40 independently rehashed the archive and recomputed 179 pages. This remains broad zeta/binomial/harmonic-number background: the current Euler-constant route invokes no particular result from it.。版本 Donal F. Connon, arXiv:0710.4032v2 (2008), archived 179-page author manuscript. no published-version dependency is used.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -156,6 +160,10 @@
 - 本次依据。The re-hashed 163-page Volume III manuscript gives polylogarithm/binomial-sum identities in its abstract and lists a later Sondow-formula section, but the inspected local pages contain no verified theorem-level bridge from those identities to a gamma linear form. The manuscript itself labels the series mainly expository and some claims merely believed new.。定位。physical pp.1--3; abstract and contents。全卷 163 页。后续条件。Read the exact III/42 Sondow section and compare its proof and domain to the audited Sondow primary source; otherwise retain this only as a discovery bibliography.。
 - 复核记录。2026-11-26T19:33:26+08:00。scoped-reference。statement。
 - 本次依据。Physical pp. 32, 35, 82, 93, 115 and 132 derive Hasse/Sondow and generalized-Euler-constant formulas. The finite denominator-sensitive use remains covered by math-sondow-log-fractional-certificate, while this volume supplies useful bibliography and alternate derivations。定位。physical pp. 32, 35, 82, 93, 115 and 132, Hasse/Sondow and generalized Euler-constant identities。全卷 163 页。后续条件。A distinct callable component would require one formula with all analytic-continuation and integration conditions checked against its primary source。
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
+- 处置依据。The 163-page expository Volume III records Sondow/Hasse-related formulas and alternate derivations, but the routed finite denominator certificate uses the separately audited Sondow primary construction. No formula, analytic-continuation step, endpoint interchange, or integer-scale estimate from this manuscript is an active dependency.。版本 Donal F. Connon, author manuscript, arXiv:0710.4025 (Volume III. dated 18 Feb 2008)。页码或卷页 163。 [主来源](https://arxiv.org/abs/0710.4025)
 
 ## EXT-0531 · Expansion of Euler’s Constant in Terms of Zeta Numbers
 
@@ -466,6 +474,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Formula collection scoped as Euler-gamma context only. it does not supply an irrationality proof or a routed finite certificate.。版本 Marek Wolf, arXiv:1904.09855v1 (2019). published CMST 31 (2025), 55–62.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855v1)
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Special-function expressions are representation/numerical context only. no certified zero/tail/sign or irrationality conclusion is supplied.。版本 arXiv:1904.09855v1 (2019). later CMST 31 (2025), 55–62。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855v1)
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

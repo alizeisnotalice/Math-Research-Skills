@@ -258,6 +258,10 @@
 - 邻近材料。For independently varying interval supply, demand and cost data, it describes local search, genetic and memetic heuristics for an NP-hard worst-optimal-value problem.。
 - 适用范围。The reported methods are approximations and numerical experiments, not outward-rounded interval arithmetic or rational primal/dual certificates.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Interval transportation worst-value heuristics (local, genetic, and memetic search) under its scenario encoding. it is not an exact certificate or a present callable optimization route.。版本 arXiv:2602.01209v1 (1 Feb 2026 preprint)。页码或卷页 22。 [主来源](https://arxiv.org/abs/2602.01209)
+
 ## Idempotent and Tropical Mathematics and Problems of Mathematical Physics (Vol. I)
 
 - 原件 48b6282b2c857c55149f240f5e20af0203e4a50629a030066bbd980831628617。arXiv:0710.0377v1 (1 Oct 2007); workshop proceedings, Moscow 2007。物理页 1, 2。
@@ -386,6 +390,10 @@
 - 邻近材料。It proposes chance-constraint learning for mixed-integer linear optimization by fitting linearizable predictive models for conditional quantiles and encoding their confidence constraints.。
 - 适用范围。The paper does not establish a shared nonanticipative MIP method on the inspected pages; data/model assumptions and guarantees require full-paper review.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Data-driven mixed-integer chance-constraint learning using linearizable quantile predictors. application framework rather than a reusable certified solver component.。版本 Appl. Math. Model. 121 (2023), 445--462. DOI 10.1016/j.apm.2023.04.032。页码或卷页 31。 [主来源](https://doi.org/10.1016/j.apm.2023.04.032)
+
 ## On Dynamic Programming Principle for Stochastic Control under Expectation Constraints
 
 - 原件 935d169aba15d33ca7e765ce7b826b4486e79889db7c754881d4eb053b8d2074。arXiv:1802.03954v4 (21 Apr 2020)。物理页 1, 2。
@@ -436,6 +444,10 @@
 - mixed categorical-continuous structural optimization。Abstract and §1, PDF pp. 1–2。
 - 邻近材料。The authors use differentiable Gumbel-Softmax samples to obtain sensitivities for categorical frame-design choices together with continuous variables.。
 - 适用范围。This is a gradient-based engineering design heuristic; it does not provide an adversarial-input coverage argument or a certified global counterexample search.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Published engineering Gumbel–Softmax design heuristic uses relaxed categorical sensitivities and numerical case studies. it supplies neither adversarial-input coverage nor a certified global optimization search.。版本 M. Ebrahimi et al., Structural and Multidisciplinary Optimization 67 (2024), Article 31, DOI 10.1007/s00158-024-03745-7. archived 32-page manuscript。页码或卷页 32。 [主来源](https://doi.org/10.1007/s00158-024-03745-7)
 
 ## Optimal Recovery of Damaged Infrastructure Networks
 
@@ -550,6 +562,10 @@
 - 邻近材料。Uses identified multi-step predictors and propagated uncertainty to tighten predictive-control constraints for chance-constraint satisfaction.。
 - 适用范围。Probabilistic control constraints are not finite CSP/SAT encodings; validity depends on the stated linear-system assumptions.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Chance-constrained data-driven predictive control with identified multi-step predictors. it depends on its linear-system and uncertainty assumptions, not a finite CSP/SAT encoding.。版本 arXiv:2409.10405v2 (15 Mar 2025)。页码或卷页 6。 [主来源](https://arxiv.org/abs/2409.10405v2)
+
 ## Supplementary Materials to Graph Convolutional Branch and Bound
 
 - 原件 3701734af53a6778fc2013f29d1ec789b7ff320fe265b7f6ec3b748408b16f8b。arXiv:2406.03099v4 (3 Apr 2026); supplementary manuscript。物理页 1, 2。
@@ -567,6 +583,10 @@
 - nonsmooth local optimization。PDF pp. 1–2 (abstract and introduction)。
 - 邻近材料。Survey descent uses multiple local samples for nonsmooth local optimization and states linear convergence for max-of-smooth objectives under its specified model.。
 - 适用范围。This is a local nonsmooth-optimization method, not a general adversarial-input search procedure; the asserted rate is tied to the max-of-smooth structure.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Multipoint local descent for nonsmooth max-of-smooth objectives. its model-dependent local linear rate is not a general adversarial-input-search certificate.。版本 arXiv:2111.15645v5 (27 Sep 2022)。页码或卷页 32。 [主来源](https://arxiv.org/abs/2111.15645v5)
 
 ## The use of Grossone in Mathematical Programming and Operations Research
 
@@ -2119,6 +2139,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Context-only DOT/SOCP implementation record. no L04 workflow rule is derived from it.。版本 arXiv:2505.05424v3 [math.OC], 20 May 2026. published as Mathematical Programming Computation (2026), DOI 10.1007/s12532-026-00329-y。页码或卷页 28。 [主来源](https://arxiv.org/abs/2505.05424)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as DOT and SOCP implementation context. The finite rational LP certificate does not derive a workflow rule from this source.。版本 arXiv:2505.05424v3 [math.OC], 20 May 2026. Published as Mathematical Programming Computation (2026), DOI 10.1007/s12532-026-00329-y.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2505.05424)
+
 ## Fix and Bound: An Efficient Approach for Solving Large-scale Quadratic Programming Problems with Box Constraints
 
 - 原件 d0be0641c39ba52fbb7e8416d35a9fed453cbc15bbd7a351e476e575221bae5b。2022 manuscript。物理页 1, 2。
@@ -2130,6 +2154,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Context-only BoxQP branch-and-bound record. no L04 workflow rule is derived from it.。版本 arXiv:2211.08911v2 [math.OC], 2 Oct 2024。页码或卷页 31。 [主来源](https://arxiv.org/abs/2211.08911)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Context-only BoxQP branch-and-bound record. Its SDP bounds, cuts, and variable fixing remain specific to box-constrained quadratic programs.。版本 arXiv:2211.08911v2 [math.OC], 2 Oct 2024。页码或卷页 31。 [主来源](https://arxiv.org/abs/2211.08911)
 
 ## Learning to Configure Mathematical Programming Solvers by Mathematical Programming
 
@@ -2143,6 +2171,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The two-phase method learns solver-performance relations and optimizes a configuration with consistency constraints. L04 does not use learned configuration performance to prove model feasibility or optimality.。版本 Archived 10-page manuscript dated 2024-01-08 matches arXiv:2401.05041v1. Its bibliographic record identifies the 2020 LION proceedings DOI 10.1007/978-3-030-53552-0_34.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2401.05041)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as learned solver-configuration context. The exact LP basis certificate verifies supplied primal and dual data. It does not use learned performance relations to establish feasibility or optimality.。版本 Archived 10-page manuscript dated 2024-01-08 matches arXiv:2401.05041v1. Its bibliographic record identifies the 2020 LION proceedings DOI 10.1007/978-3-030-53552-0_34.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2401.05041)
+
 ## Linear Programming using Limited-Precision Oracles
 
 - 原件 0af5d66d0492bded6b084b47beb059fda53e46ea0241c73c7531aa618e49c154。ZIB Report 19-57; arXiv:1912.12820v1 (30 Dec 2019); title page cites Mathematical Programming DOI 10.1007/s10107-019-01444-6。物理页 1, 2。
@@ -2154,6 +2186,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。The local report was rehashed and its bibliographic cover and limited-precision-LP oracle scope reread. The current L04 workflow does not import an algorithmic guarantee from the consulted report pages.。版本 Gleixner–Steffy, Mathematical Programming 188 (2021), 91–124, DOI 10.1007/s10107-019-01444-6. local ZIB Report 19-57/arXiv:1912.12820v1, 27 pages.。页码或卷页 27。 [主来源](https://doi.org/10.1007/s10107-019-01444-6)
+
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rehashed local report and reread its bibliographic cover and limited-precision LP-oracle scope. The new exact standard-form certificate neither imports this report's algorithmic guarantee nor changes its citation role.。版本 Gleixner–Steffy, Mathematical Programming 188 (2021), 91–124, DOI 10.1007/s10107-019-01444-6. Local ZIB Report 19-57 and arXiv:1912.12820v1.。页码或卷页 27。 [主来源](https://doi.org/10.1007/s10107-019-01444-6)
 
 ## Mathematical Program Networks
 
@@ -2167,6 +2203,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。networked multilevel/equilibrium program modeling. not a solver-validation workflow。版本 arXiv:2404.03767v2。页码或卷页 33。 [主来源](https://arxiv.org/abs/2404.03767)
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Networked multilevel and equilibrium-program modeling is adjacent context. It does not provide a solver-validation workflow or alter the exact LP certificate scope.。版本 arXiv:2404.03767v2, 23 Apr 2024。页码或卷页 33。 [主来源](https://arxiv.org/abs/2404.03767)
+
 ## MPAX: Mathematical Programming in JAX
 
 - 原件 9d31fec0cb0a9cea73e3f26bf1c8a29d7e39adceb6a10234b52f182504a7659d。2024 manuscript。物理页 1, 2。
@@ -2178,6 +2218,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Context-only MPAX software record. no L04 rule depends on this preprint.。版本 arXiv:2412.09734v3 [math.OC], 18 Jan 2026。页码或卷页 22。 [主来源](https://arxiv.org/abs/2412.09734)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as MPAX software context. The finite rational LP certificate does not rely on this preprint.。版本 arXiv:2412.09734v3 [math.OC], 18 Jan 2026.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2412.09734)
 
 ## On the Solution Existence and Stability of Polynomial Optimization Problems
 
@@ -2191,6 +2235,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The asymptotic regularity condition supports existence and stability results only for the stated polynomial optimization settings. L04 provides no polynomial-regularity implementation or use of the source's Frank-Wolfe or Eaves-type theorems.。版本 Archived 16-page preprint is arXiv:1808.06100v6, dated 2021-08-09 on the local PDF.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1808.06100)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked the previous context scope against the generic rational LP certificate. The source's polynomial-optimization existence and stability results require its stated asymptotic regularity setting. The new standard-form finite LP checker neither implements nor invokes the source's Frank-Wolfe or Eaves-type results.。版本 Archived 16-page preprint is arXiv:1808.06100v6, dated 2021-08-09 on the local PDF.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1808.06100)
+
 ## Optimal Binning: Mathematical Programming Formulation
 
 - 原件 0b915405d5306c64af4900ba0fe201992d8c051ae0d1f557f40163f0f80e55bf。2022-12-12 manuscript。物理页 1, 2。
@@ -2202,6 +2250,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. It gives convex MIP formulations for a particular supervised-binning family. L04 has no formulation, script, reference link, or correctness step derived from this paper, so its role is background only.。版本 Archived 22-page manuscript dated 2022-12-12. The arXiv record 2001.08025 identifies the same title and author.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2001.08025)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the supervised-binning convex MIP context. The new exact standard-form LP certificate has no formulation or correctness claim derived from this source.。版本 Archived 22-page manuscript dated 2022-12-12. arXiv:2001.08025 identifies the same title and author.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2001.08025)
 
 ## Polynomial Mathematical Programs with Equilibrium Constraints and Semidefinite Programming Relaxations
 
@@ -2215,6 +2267,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. The source proposes SDP relaxations for polynomial MPEC global minimizers and states convergence for its polynomial equilibrium formulation. L04 contains no MPEC relaxation or adopted convergence theorem.。版本 Archived 22-page preprint is arXiv:1903.09534v1, dated 2019-03-22 on the local PDF.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1903.09534)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Rechecked as polynomial-MPEC SDP-relaxation context. The generic finite standard-form LP verifier contains no MPEC relaxation and adopts no convergence theorem from this source.。版本 Archived 22-page preprint is arXiv:1903.09534v1, dated 2019-03-22 on the local PDF.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1903.09534)
+
 ## Relaxation Schemes for Mathematical Programs with Switching Constraints
 
 - 原件 d73d3432ebf500e2fcaa9cdfab71573064d04d4df2e65f69df74f377652a5a80。preprint dated 10 Sep 2018。物理页 1, 2。
@@ -2226,6 +2282,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。adjacent context only. switching-constraint relaxation is a distinct model-specific workflow。版本 arXiv:1809.02388v1。页码或卷页 33。 [主来源](https://arxiv.org/abs/1809.02388)
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Switching-constraint relaxation and its stationarity theory remain a distinct model-specific workflow. The standard-form LP certificate has no transfer to its constraint qualifications.。版本 arXiv:1809.02388v1, 10 Sep 2018。页码或卷页 33。 [主来源](https://arxiv.org/abs/1809.02388)
 
 ## SDPNAL+: A Matlab software for semidefinite programming with bound constraints
 
@@ -2239,6 +2299,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. This source documents an ALM, semismooth Newton-CG, and ADMM implementation for bound-constrained SDP. L04 cites no SDPNAL+ stopping rule and its generic demand for model, residual, tolerance, and witness verification remains independent.。版本 Archived 31-page SDPNAL+ version 1.0 manual dated 2018-12-28. The arXiv record 1710.10604 identifies the same solver manual.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1710.10604)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the SDP solver and stopping-condition context. The finite exact LP certificate does not validate SDP solver tolerances, residuals, or optimality claims.。版本 Archived 31-page SDPNAL+ version 1.0 manual dated 2018-12-28. arXiv:1710.10604 identifies the same solver manual.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1710.10604)
+
 ## Software for cut-generating functions in the Gomory--Johnson model and beyond
 
 - 原件 b217c75f12a1659f44aaa8add2330a775b82f81fc204dc74ee2a2e696ac356be。conference-style software paper; no date visible on consulted pp. 1--2。物理页 1, 2。
@@ -2251,6 +2315,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Context-only SageMath cut-generation software note. not an L04 dependency.。版本 arXiv:1605.00197v1 [math.OC], 1 May 2016。页码或卷页 8。 [主来源](https://arxiv.org/abs/1605.00197)
 
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Context-only SageMath cut-generating-function software record for the one-row Gomory--Johnson model. It is not a general LP or MIP proof-certificate dependency.。版本 arXiv:1605.00197v1 [math.OC], 1 May 2016。页码或卷页 8。 [主来源](https://arxiv.org/abs/1605.00197)
+
 ## ZERO: Playing Mathematical Programming Games
 
 - 原件 0f95813d22f09fa2300561e7ad5a0b445710e299698d3313ab0789c368e4f996。2021 software paper (PDF title page)。物理页 1, 2。
@@ -2262,6 +2330,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
 - 处置依据。Read pp. 1-3. ZERO is a C++ toolkit for reciprocally bilinear games, including equilibrium algorithms and integer extensions. L04 supplies general model and solver-result checks without invoking ZERO or an RBG theorem.。版本 Archived 12-page paper matches arXiv:2111.07932, whose title and authors agree with the local copy.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2111.07932)
+
+- 复核记录。2026-12-01T12:01:01+08:00。existing。context。
+- 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
+- 处置依据。Reread the ZERO toolkit description for reciprocally bilinear games. The generic exact LP certificate does not invoke ZERO, its equilibrium algorithms, or its integer extensions.。版本 Archived 12-page paper matching arXiv:2111.07932 on title and authors.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2111.07932)
 
 ## A SAT Encoding to Compute Aperiodic Tiling Rhythmic Canons
 

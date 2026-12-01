@@ -940,6 +940,10 @@
 - 邻近材料。For finite subsets of a Grassmannian, the paper studies maximal averaging operators and announces essentially sharp L2 bounds, including a critical weak (2,2) result in codimension one.。
 - 适用范围。It concerns directional/subspace averaging geometry rather than maximal Fourier partial sums.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Singular averages over finite subsets of Gr(d,n), 1<=d<n. the proper-subspace L2 and critical weak-(2,2) results do not give a full-dimensional Euclidean-ball maximal result.。版本 archive arXiv:2107.02109v1. published Advances in Mathematics 410 (2022), 108749, DOI 10.1016/j.aim.2022.108749。页码或卷页 40。 [主来源](https://doi.org/10.1016/j.aim.2022.108749)
+
 ## Menshov's Adjustment Theorem with Respect to General Measures
 
 - 原件 3b6219a5eba9bfe1d53c83b1c681d21f2be94a699ef859b0ff490ffb1c01e8f9。arXiv:1605.08516v1 (27 May 2016)。物理页 1, 2。
@@ -1023,6 +1027,10 @@
 - noncommutative interpolation。p. 1 abstract and introduction。
 - 邻近材料。It gives a noncommutative Boyd interpolation theorem and records maximal-inequality applications including Doob and BDG variants.。
 - 适用范围。No mixed-tail increment condition, pair of semimetrics, or generic-chaining functional is present.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Noncommutative Boyd interpolation and associated maximal inequalities. it has no mixed-tail metric/increment hypothesis or generic-chaining functional.。版本 arXiv:1203.1653v2 (9 Jun 2013)。页码或卷页 29。 [主来源](https://arxiv.org/abs/1203.1653v2)
 
 ## Nonstandard Approach to Hausdorff Outer Measure
 
@@ -1290,6 +1298,10 @@
 - finite-rank multivariate Hankel and Toeplitz operators。SHA-256 verified; p. 1 abstract and keywords, p. 2 introduction.。
 - 邻近材料。It studies positive-semidefinite multivariate Hankel/Toeplitz settings, relating finite rank to sums of exponential functions and discussing discretization.。
 - 适用范围。Despite the Carathéodory–Fejér name, this is structured-operator theory rather than a convex-hull extreme-point method.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Finite-rank multivariate Hankel/Toeplitz characterization. no existing callable route has its sampling, PSD, or rank hypotheses.。版本 arXiv:1506.05566v2 (2015 preprint)。页码或卷页 24。 [主来源](https://arxiv.org/abs/1506.05566)
 
 ## On the lack of dimension free estimates in Lp for maximal functions associated to radial measures
 
@@ -1706,6 +1718,10 @@
 - representation theory; Dunkl operators。pp. 1–2, abstract and introduction。
 - 邻近材料。The source constructs a deformed total-angular-momentum symmetry algebra for an S3 Dunkl–Dirac equation.。
 - 适用范围。It contains no oscillatory-integral remainder estimate of the N03 kind on the consulted material.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Representation theory for the S3 Dunkl-Dirac symmetry algebra. no N03 oscillatory-integral remainder estimate or compatible interface is present.。版本 arXiv:1705.08751v2 (7 Nov 2017)。页码或卷页 29。 [主来源](https://arxiv.org/abs/1705.08751v2)
 
 ## The weak type (1,1) bounds for the maximal function associated to cubes grow to infinity with the dimension
 

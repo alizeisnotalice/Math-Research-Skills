@@ -22,4 +22,7 @@ description: 建立占用测度、有限时域概率流和流守恒 LP，核对�
 
 ## 文献复核采用的构件
 
+- [有限墓地状态占据量](references/finite-cemetery-occupation.md)用有理线性方程核对指定平稳策略的可达状态、吸收与流平衡。也可核对给定有限凸组合。
+- [可数无限 LP 的有限外截断](references/cilp-outer-truncation.md)核对已给有限约束和有理对偶下界。原问题的矩界与尾项条件来自独立证据。
+
 - [Scalar-codomain no-gap guard for occupation relaxations](references/scalar-codomain-no-gap-occupation.md)

@@ -1,0 +1,38 @@
+{
+  "paper_id": "P-92b542665234ed99",
+  "observed_title": "Approximations of Countably-Infinite Linear Programs over Bounded Measure Spaces",
+  "authors": ["Juan Kuntz", "Philipp Thomas", "Guy-Bart Stan", "Mauricio Barahona"],
+  "version": "Directly hashed local source: arXiv:1810.03658v3 (2020-12-01), 22 physical pages, SHA-256 92b542665234ed99a83af24bd903a18980895207ca6d1f3e26fc09c10e6dae13. Published version: SIAM J. Optim. 31 (2021), 604--625, DOI 10.1137/19M1268847.",
+  "read_status": "scoped_theorem_read",
+  "topic_relevance": {"E01": "direct"},
+  "read_ranges": [
+    {"locator": "direct local PDF", "physical_pages": [4], "content": "Assumption 2.2 (i)--(vi)"},
+    {"locator": "direct local PDF", "physical_pages": [8, 9], "content": "L_r, its outer property, and the finite objective bounds"},
+    {"locator": "direct local PDF", "physical_pages": [10], "content": "Theorem 3.5"},
+    {"locator": "direct local PDF", "physical_pages": [12], "content": "Theorem 4.1 and its boundary"},
+    {"locator": "arXiv HTML v3", "lines": "157--190, 321--377, 398--404, 457--504", "content": "independent version/location cross-check"}
+  ],
+  "theorem_cards": [
+    {
+      "name": "Assumption 2.2 and Scheme-A outer truncation",
+      "assumptions": ["H is Metzler", "G is nonnegative", "known a_r bounds g/w outside X_r and tends to zero", "the reachability condition for w(x)=0", "each H column has finite support", "L is nonempty", "f belongs to W for objective convergence"],
+      "statement": "The restriction of each infinite feasible point lies in L_r. Therefore l_f^r-c sup_{X_r^c}|f|/w <= l_f and u_f <= u_f^r+c sup_{X_r^c}|f|/w.",
+      "limits": ["The tail constants and the statement that an interior column has no omitted support are global facts, not consequences of a finite coefficient table.", "A finite primal point of L_r is not an infinite feasible point."]
+    },
+    {
+      "name": "Theorem 3.5",
+      "assumptions": ["All of Assumption 2.2"],
+      "statement": "Every subsequence of points rho^r in L_r has a weak-star convergent subsequence and every weak-star accumulation point belongs to L.",
+      "limits": ["It is an asymptotic compactness/identification result for a full sequence of truncations, not a certificate from one finite LP."]
+    },
+    {
+      "name": "Theorem 4.1",
+      "assumptions": ["All of Assumption 2.2", "L has a minimal point", "the coordinate lower LPs and the indicator upper LP are solved"],
+      "statement": "For l^r assembled from coordinate lower bounds, ||rho_m-l^r|| is at most u^r_{X_r}+c/r-l^r(X_r). Weak-star convergence follows; this error tends to zero in the unique-feasible-point case.",
+      "limits": ["The present finite objective lower-bound checker does not claim this minimal-point certificate."]
+    }
+  ],
+  "reusable_methods": ["Use exact rational finite primal and dual arithmetic for L_r.", "Carry c, a_r, and the objective tail bound as named external proof obligations.", "Separate a finite LP gap from the infinite CILP tail error."],
+  "unchecked": ["No claim is made that a particular CTMC or occupation-flow model satisfies Assumption 2.2.", "The formal article's bibliographic version and pages were checked; no assertion is made here that its typography is page-identical to the local arXiv v3 PDF."],
+  "review_source": "references/cilp-outer-truncation.md"
+}

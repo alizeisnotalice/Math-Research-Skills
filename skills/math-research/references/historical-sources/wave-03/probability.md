@@ -192,6 +192,10 @@
 - 邻近材料。For majority-spin dynamics with random frozen vertices, the source states fixation and nonpercolation results under asymmetric frozen-plus/frozen-minus densities.。
 - 适用范围。A frozen spatial spin vertex is not the user-defined frozen-coordinate interface required by J05; no private interface semantics or compensation result is supplied.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Majority-spin coarsening on Z^d with frozen spatial vertices. it supplies neither the frozen-coordinate compensation semantics nor a current process-interface dependency.。版本 J. Stat. Phys. 160 (2015), DOI 10.1007/s10955-015-1247-4. local author manuscript dated 11 Oct 2018。页码或卷页 13。 [主来源](https://doi.org/10.1007/s10955-015-1247-4)
+
 ## Coarsening with a Frozen Vertex
 
 - 原件 8f60b4cb31f0b9cfeb89847efd887bb96cfac8b2f9683e163a8513331612f040。arXiv:1512.08491v1 (28 Dec 2015; PDF dated 19 Oct 2018)。物理页 1, 2。
@@ -752,6 +756,10 @@
 - 邻近材料。The document records open problems and informal conjectures about Cayley-graph bootstrap processes, infection times, and graph-H running times; it is useful only as a lead list.。
 - 适用范围。It is not a verified theorem source and names unresolved questions. Do not promote any listed assertion or bound into an established reusable method without the cited primary paper.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Open bootstrap-percolation and graph-process questions, explicitly labelled not guaranteed error-free. it provides no theorem, proof dependency, or admissible source basis for an installed skill.。版本 Gabor Pete, problem-session notes (local 4-page handout. not guaranteed error-free)。页码或卷页 4。 [主来源](https://warwick.ac.uk/fac/sci/statistics/staff/academic-research/kolesnik/birs_bp/bp_ops.pdf)
+
 ## On a class of self-similar processes with stationary increments in higher order Wiener chaoses
 
 - 原件 56db30ef6c14dc414a3f2d9de653b8c2df9ada7589314a388fbe7f564c367840。arXiv:1211.4343v2 (31 Jul 2013; manuscript front matter dated 2018)。物理页 1, 2。
@@ -1069,6 +1077,10 @@
 - processes。Abstract and introduction, pp. 1–2。
 - 邻近材料。For a maximum-entropy random multihypergraph model, the paper states phase-transition estimates for the expected number of inclusion-wise minimal edges and attributes its bounds to a sharpened Chernoff–Hoeffding inequality.。
 - 适用范围。This is a random-hypergraph structural result; an abstract-level mention of a concentration tool is not a transferable proof of a Chernoff–Hoeffding–Bernstein inequality.。
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Phase transition for inclusion-minimal edges in the maximum-entropy random multihypergraph model and a model-specific tight binomial-tail estimate. it supplies no current callable hypergraph-minimization, general Chernoff, or probability-route component.。版本 arXiv:1910.00308v3 (30 Oct 2020). ESA 2020, LIPIcs 173, Art. 21。页码或卷页 28。 [主来源](https://arxiv.org/abs/1910.00308)
 
 ## The pre-commitment best-choice problem: exact finite-n formulas
 

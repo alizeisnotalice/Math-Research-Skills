@@ -15,7 +15,7 @@
 |E1977|31_Claeys_2014_Reconstructing trajectories from the moments of occupation m.pdf|P-c4534358e3e04fe8|adjacent|全文已读：研究由 occupation measure 有限阶矩恢复近似轨迹/控制节点，是流 LP 的逆问题后处理；重构不保证可行，需局部直接法验证。|
 |E1978|17_Ahmad_2025_Impact of occupancy patterns on buildings performances gaps.pdf|P-e8c31b56f76bacb8|irrelevant|医院术后床位占用预测是调度应用，不是数学占用测度。|
 |E1979|15_Alexander_2021_Late levels of nested occupancy scheme in random environment.pdf|P-b9e72f8116a5d4d3|irrelevant|随机环境下 balls-in-boxes 的嵌套占用方案，术语相同但对象不同。|
-|E1980|29_Kuntz_2018_Approximations of countably-infinite linear programs over bo.pdf|P-92b542665234ed99|adjacent|给出有界测度空间上的可数无限 LP 有限维近似与误差界，支持离散化思路但非特定控制流式。|
+|E1980|29_Kuntz_2018_Approximations of countably-infinite linear programs over bo.pdf|P-92b542665234ed99|direct|已核对本机 SHA-256 原件、arXiv:1810.03658v3 的 Assumption 2.2、(3.2)--(3.14)、Theorems 3.5/4.1，及正式发表版 SIAM J. Optim. 31 (2021), 604--625。新增的有理检查器仅验证有限外 LP 的原始/对偶下界，并把遗漏状态的矩/尾界与列支持完整性列为外部条件。|
 |E1981|24_Chen_2019_Safety Verification of Nonlinear Autonomous System via Occup.pdf|P-38eb110ed131a199|direct|全文含附录已读：occupation-measure 流 LP 精确编码固定 ODE 与初始分布下危险区暴露时间，并证明 LP 强对偶和矩/SOS 上界收敛；几何极大函数迁移仍需新建模型。|
 |E1982|40_Henrion_2008_Nonlinear optimal control synthesis via occupation measures.pdf|P-0a6262177bc3b3c4|direct|全文17页已读：连续时间多项式OCP的三测度流守恒、矩/SOS下界与HJB次解直接展示占用LP操作；控制构造只给算法和例子，不是一般最优性定理。|
 |E1983|32_Claeys_2014_Modal occupation measures and LMI relaxations for nonlinear.pdf|P-0297391ab7ac5c7b|direct|32页全文给出finite-mode occupation projection/merge、weak LP与HJB dual、Archimedean moment/SOS hierarchy及joint time-marginal reconstruction；原switching无gap条件和source example矛盾分开保留。|

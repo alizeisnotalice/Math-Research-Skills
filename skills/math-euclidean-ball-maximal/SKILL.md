@@ -28,6 +28,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 ## 完整有限原子水平集
 
 - 给定三维的两个有理正原子，用[双原子完整超水平集](references/two-atom-strict-superlevel-volume-3d.md)直接核对开球并集与透镜相交，用有理根包围严格计算体积和弱型比。
+- 若三维的两个原子质量相等，用[全间距最优化证书](references/equal-two-atom-separation-optimizer-3d.md)查归一化的唯一最优间距，并用有理区间核对最高弱型比。一般给定双原子仍用开球并集。
 - 平面圆盘的端点 Sobolev 正则性用[有符号半径带局部化](../math-centered-cube-endpoint-budget/references/signed-band-localization.md)核对有限带输入、局部可积性与绝对连续梯度。适用对象是二维中心圆盘的平均。
 - 实轴有理原子用[精确严格超水平集](references/exact-line-atomic-superlevel.md)枚举全部连续原子块，保留仅在端点相接的开区间孔洞，复算完整测度。
 - 给定多维原子子集，用[最小包围半径证书](references/atomic-capture-radius.md)判断其质量能否独立产生严格开球见证，区分直径门槛和多点几何。
@@ -62,5 +63,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 ## 证据范围
 
 一般弱型用 \(\alpha|\{M_B^c\mu>\alpha\}|/\mu(\mathbb R^d)\)。限制弱型只比较特征函数的相应比值。原子证书与小支撑的光滑化余量可转成有限 \(L^1\) 下界，特征函数模型另需构造。强 \(L^p\) 和离散格点球的结论须核对底空间与指数再引用。
+
+固定 \(1<p<\infty\) 且维数趋于无穷时，用[球与高斯的强型比较](references/high-dimensional-strong-ball-comparison.md)核对球体积归一化、坐标方差和适用指数。该路线的结论是强 \(L^p\) 算子范数极限。
 
 基线文献中，Spector–Stockdale v2 在连续中心欧式球上给出 \(O(\sqrt d\log(1+d))\) 弱型上界。应用其热极大算子路线时单列球核比较与热端点估计。 [Spector–Stockdale v2](https://arxiv.org/abs/2609.05377v2)

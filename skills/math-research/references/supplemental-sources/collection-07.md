@@ -52,6 +52,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Beukers-integral exploration citation. no source-specific gamma linear form, integrality, or decay chain is installed.。版本 Dougherty-Bliss, Koutschan and Zeilberger, arXiv:2101.08308v1 (2021-01-20).。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Beukers-integral search framework. no selected parameters with certified telescoping, integrality normalization, and decay are provided.。版本 arXiv:2101.08308v1 (2021 preprint)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308)
+
 ## EXT-0013 · Irrationality Measures, Irrationality Bases, and a Theorem of Jarnik
 
 - 原件。arXiv:math/0406300v1。PDF 物理页 1, 4, 5, 6, 8, 9, 10。SHA-256 537c120ed1ce44e5bf5fd65e7bbc4084707198970dbf95773e229ec920adaf3c。
@@ -231,6 +235,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 31-page extent were recomputed. The E-operator connection and Stokes-constant framework requires E/G-function and connection data absent from the gamma route. finite Gregory kernels do not furnish an E-operator or Stokes data.。版本 Fischler and Rivoal, arXiv:1406.5995. Published in Journal de l'École polytechnique — Mathématiques 3 (2016), 31-83.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1406.5995)
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。E-operator connection/Stokes-constant theory is retained only as a structural admissibility boundary: the gamma route supplies neither an E-operator nor connection/Stokes data, and the exact harmonic prime-power detector adds no such input.。版本 Fischler and Rivoal, arXiv:1406.5995v1. published Journal de l'École polytechnique — Mathématiques 3 (2016), 31–83.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1406.5995)
 
 ## EXT-0041 · Essential singularities of Euler products
 
@@ -493,6 +501,10 @@
 - Fourier–Legendre 到超几何/Euler 和变换。Abstract；公式 (1)–(8)。用 Fourier–Legendre 展开、对称性和 Parseval 把中心二项式超几何级数转为 1/π、1/π² 或 Euler 和；也把若干 _{p+1}F_p(±1) 和 Stirling 扭曲级数转换为低权 Euler sums。
 - 构件候选。需要被积函数具有可控 FL 展开且端点/内积收敛；仅在特定对称多项式权和参数族中成立。 未审查全文所有参数分类、常数识别或数值验证。
 - 第四批定向筛选。REJECT_SCOPE。The abstract and pp. 1--2 concern special hypergeometric/FL transformations to pi, pi^2, lemniscate constants, and Euler sums. No explicit Euler--Mascheroni representation, finite remainder, or admissible gamma specialization was located. 后续条件。Would require a proved gamma-valued input with all endpoint/Parseval hypotheses, not merely the generic transformation principle.
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Fourier--Legendre conversions for specified hypergeometric and Euler-sum families require the paper's symmetry, expansion, and endpoint hypotheses. they neither produce an integer linear form in Euler's constant nor a present callable certificate.。版本 Cantarini--D'Aurizio, Boll. Unione Mat. Ital. 12 (2019), DOI 10.1007/s40574-019-00198-5. archived arXiv:1806.08411v1 (21 Jun 2018)。页码或卷页 35。 [主来源](https://doi.org/10.1007/s40574-019-00198-5)
 
 ## EXT-0071 · Semi-abelian analogues of Schanuel Conjecture and applications
 
@@ -1319,10 +1331,15 @@
 
 ## EXT-0148 · Linear independence of odd zeta values using Siegel's lemma
 
-- 原件。本地稿 2025-12-01；库存标 arXiv:2109.10136v3，版本对应待核。PDF 物理页 1, 2, 3, 6, 32, 33, 37, 39, 40, 42, 43。SHA-256 39fa3b82b09ad56dbc8364acd6b27e5fb5683f548f62583e82e78b1500ddffaa。
+- 原件。本机 44 页作者稿，日期 2025-12-01，arXiv 具体版序待核。SHA-256 39fa3b82b09ad56dbc8364acd6b27e5fb5683f548f62583e82e78b1500ddffaa。期刊版与本机 46 页后期作者稿拥有独立版本身份。
 - Siegel 引理与奇 ζ 线性独立。Theorems 1–2；§§2、4.5–4.7。以 Siegel 引理构造非显式线性形式、乘法度估计和精化线性独立准则，声称 odd ζ 值张成空间的 √(s/log s) 下界。
 - 构件候选。证明确实依赖 Minkowski/Siegel 线性代数、Shidlovsky 型 multiplicity estimate 及自构 Padé 体系；参考文献列有后续版本。 需先消除本地日期与库存 arXiv 版本矛盾，并审计参数渐近与正式发表版；组件不提供单个 ζ 或 γ 的无理性。
 - 第四批定向筛选。REJECT_SCOPE。The local Theorem 1 concerns the rational span of 1,zeta(3),zeta(5),...,zeta(s), and the preprint's polylogarithm extension is also not a gamma construction. It supplies no explicit finite gamma form. 后续条件。Because no result is adopted, its multiplicity estimate/Siegel-lemma proof chain is not treated as verified here.
+- 关联入口。[math-integer-linear-form-rates](../../../math-integer-linear-form-rates/references/fischler-odd-zeta-siegel-lemma.md)。
+
+- 复核记录。2026-12-01T12:01:01+08:00。version-only。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。version-relation-reviewed。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
+- 处置依据。核对为同一作品的早期归档稿。现有奇 ζ 渐近空间维数引用以期刊陈述为依据，另有独立 SHA-256 的 46 页作者稿。44 页原件仅作版本追溯。版本 本机 44 页作者稿。其具体 arXiv 版序待核。正式发表版 JLMS 113 (2026), e70535。本机原件 44 页。 [主来源](https://doi.org/10.1112/jlms.70535)
 
 ## EXT-0149 · A Note on Arithmetical Properties of Multiple Zeta Values
 
@@ -1610,6 +1627,10 @@
 - 多点 Padé 的 Shidlovsky 重数估计。Abstract; Theorem 1。推广 Shidlovsky 引理：微分系统余项在多点（含奇点/∞）的消失阶足够大时导数系数矩阵非恒零；用于以 Siegel 判据替代 Nesterenko 判据。
 - 构件候选。候选构件依赖微分 Galois 论、余项在各点全纯及不等式 (1.2) 的精确满足。 核对完整 Theorem 1 的前提/结论；未审计其 Galois 证明或到具体 Padé 系统的专门化。
 - 第四批定向筛选。REJECT_SCOPE。Theorem 1 is an abstract multiplicity/nonzero-determinant result for a differential system and multi-point Padé remainders. It does not construct a gamma approximant or discharge the required hypotheses for any gamma system. 后续条件。Needs a separately specified gamma differential system, remainder orders, and Galois/nonvanishing verification; none is available.
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。The published Shidlovsky estimate gives a conditional rank conclusion only after a differential system, local Nilsson bases, holomorphic remainders, vanishing-order budget, and evaluation hypotheses are proved. No such certified input family is present in an installed route, and it has no Euler-constant specialization.。版本 Stéphane Fischler, J. Aust. Math. Soc. 105 (2018), 145--172, DOI 10.1017/S1446788717000386. archived arXiv:1609.09770v1。页码或卷页 28。 [主来源](https://doi.org/10.1017/S1446788717000386)
 
 ## EXT-0177 · Nesterenko's linear independence criterion for vectors
 
@@ -2030,6 +2051,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 27-page extent were recomputed. Its E/G-function consequences remain conditional on Siegel-type classification and asymptotic hypotheses. the current gamma skill provides no gamma-specific E-function, verified differential system, or finite-linear-form transfer.。版本 Fischler and Rivoal, arXiv:1910.06817v3 (2020). Published in Rendiconti del Seminario Matematico della Università di Padova 145 (2021), 251-280.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1910.06817)
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Rehashed the 27-page preprint and reread Theorem 1 and Proposition 1. The E/G-function consequence remains conditional on the stated Siegel classification and asymptotic hypotheses. no gamma-specific E-function, verified differential system, or finite linear form is supplied. The new finite gamma detector does not satisfy those gates.。版本 Fischler and Rivoal, arXiv:1910.06817v3 (2020), published in Rendiconti del Seminario Matematico della Università di Padova 145 (2021), 251–280.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1910.06817)
+
 ## EXT-0218 · On the singularities of differential equations satisfied by E-functions
 
 - 原件。arXiv:2604.20332v1 (title page)。PDF 物理页 1, 2, 3。SHA-256 6bc1905029fddd975004f55ca88ac31c05f5532defb4d1f392978252ea1b9728。
@@ -2215,6 +2240,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Rehashed the archived preprint and reread its E-operator and differential-Galois construction. It gives structural context only. No gamma route supplies the irreducible order-three operator or Fourier-Laplace singularity data, and finite log cancellation does not establish them. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current gamma route provides neither the irreducible E-operator nor Fourier–Laplace singularity data required by this structural example.。版本 Fresán and Jossen, arXiv:2012.11005v2 (2021), published in Annals of Mathematics 194(3) (2021), 659-683.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2012.11005)
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。The non-hypergeometric E-function construction is structural context only: no gamma route supplies the required irreducible order-three operator or Fourier-transform singularity data. exact harmonic prime-power tests do not provide either prerequisite.。版本 Fresán and Jossen, arXiv:2012.11005v2 (2021). published Annals of Mathematics 194(3) (2021), 659–683.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2012.11005)
+
 ## EXT-0234 · Zilber-Pink in a product of modular curves assuming multiplicative degeneration
 
 - 原件。arXiv:2208.06338v4（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 954b5f34892e9e0fdafe908ef1212468c3b3718fd66720329a6056b0632072ce。
@@ -2302,6 +2331,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Reread Theorem 1.1, Corollary 1.3 and Proposition 4.1. The E/M-function transfer still requires a normalized target representation and nonzero algebraic specialization. The signed log-free finite compiler produces no E- or M_q-function model, so the route remains adjacent context. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current gamma interfaces supply no normalized E/M-function target at a nonzero algebraic point, so the transfer theorem remains contextual.。版本 Adamczewski and Faverjon, Comptes Rendus Mathématique 362 (2024), 1215–1241, DOI 10.5802/crmath.634.。页码或卷页 25。 [主来源](https://doi.org/10.5802/crmath.634)
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Archive SHA-256 and 25-page extent recomputed. The preprint's Theorem 1.1, Corollary 1.3 and Proposition 4.1 transfer E/M-function value relations only after a normalized target representation and nonzero algebraic specialization. No current gamma route supplies either prerequisite, so it remains adjacent. The added gamma prime-power detector has no source dependency here and enlarges no result.。版本 Adamczewski and Faverjon, Comptes Rendus Mathématique 362 (2024), 1215-1241, DOI 10.5802/crmath.634. operative archived preprint arXiv:2303.05997v1.。页码或卷页 25。 [主来源](https://doi.org/10.5802/crmath.634)
+
 ## EXT-0239 · Second moment of incomplete Eisenstein series revisited
 
 - 原件。arXiv:2611.05764v1（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 5eb4e5867a357ecfb0e363b0c4682dea2ab4e8d70006d7182a3964dc57434cdb。
@@ -2348,6 +2381,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。G-function/motive survey citation. it supplies background and pointers, not a gamma representation, decay estimate, or denominator certificate.。版本 Yves André, arXiv:2501.09867v1 (2025-01-16).。页码或卷页 11。 [主来源](https://arxiv.org/abs/2501.09867)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Wave 40 independently rehashed the archive and recomputed 11 pages. The G-function/motive survey supplies background and pointers, not a gamma representation, decay bound, or denominator certificate.。版本 Yves Andre, arXiv:2501.09867v1 (2025-01-16).。页码或卷页 11。 [主来源](https://arxiv.org/abs/2501.09867)
+
 ## EXT-0242 · Algebraic Independence Measures for Values of E-functions and M-functions
 
 - 原件。arXiv:2502.09999v1（首页核对）。PDF 物理页 1, 2, 3。SHA-256 59c9967c273716b07928c3143ae25b19b865dc49ad3e531c786ec4b1dc5c7449。
@@ -2393,6 +2430,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。G-function classification obstruction adjacent to the target. it gives no Euler-gamma representation, rational approximation, or integer linear form.。版本 Fresán, Lam and Qin, arXiv:2502.02147v1 (2025).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2502.02147)
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Archive SHA-256 and 24-page extent recomputed. The G-function classification obstruction uses geometric local systems and monodromy data and supplies no Euler-gamma representation, rational approximation, arithmetic scaling or shrinking integer linear form. The added gamma prime-power detector has no source dependency here and enlarges no result.。版本 Fresan, Lam and Qin, arXiv:2502.02147v1 (2025).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2502.02147)
+
 ## EXT-0244 · On the Algebraic Independence of $E$- and $G$-Functions, II: An Effective Version
 
 - 原件。arXiv:2507.20429v2（目录记录；首页无版本行）。PDF 物理页 1, 2, 3, 4, 8。SHA-256 6bbef87c06d100893eb616f335499852ff5e27233e60bb79da99e5a9eb51c37c。
@@ -2429,6 +2470,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Rehashed the preprint and reread Theorem 1.1 and Theorem 2.5. Its effective p-adic E/G-function criterion requires a Frobenius field, strong Frobenius structure, and MOM condition for an MF(K) series. No gamma generating series meets those hypotheses, and current finite log cancellation does not provide them. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current gamma route provides none of the Frobenius, strong-Frobenius, or MOM hypotheses for this effective E/G criterion.。版本 Adamczewski and Faverjon, arXiv:2507.20429v2 (2025), 42-page preprint.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2507.20429)
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Effective p-adic E/G algebraic-independence criteria require its Frobenius/MOM hypotheses. no gamma generating function or approximation sequence is shown to meet them, so it remains adjacent context.。版本 Fresán and Jossen, arXiv:2507.20429v2 (archived preprint).。页码或卷页 42。 [主来源](https://arxiv.org/abs/2507.20429)
 
 ## EXT-0245 · New approximations for the higher order coefficients in an asymptotic expansion for the Barnes $G$-function
 
@@ -2539,6 +2584,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 22-page extent recomputed. The G-approximation framework remains adjacent only: the finite signed/log-free gamma route does not furnish rational-coefficient G-functions or a quotient/value representation.。版本 Fischler and Rivoal, arXiv:1103.6022v2 (2011).。页码或卷页 22。 [主来源](https://arxiv.org/abs/1103.6022v2)
 
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Wave 40 independently rehashed the archive and recomputed 22 pages. The G-approximation framework remains adjacent: the finite signed/log-free gamma route and exact prime-power detector furnish neither rational-coefficient G-functions nor a quotient/value representation.。版本 Fischler and Rivoal, arXiv:1103.6022v2 (2011).。页码或卷页 22。 [主来源](https://arxiv.org/abs/1103.6022v2)
+
 ## EXT-0252 · Some new cases of Zilber-Pink in $Y(1)^3$
 
 - 原件。arXiv:2510.09603v2（首页核对）。PDF 物理页 1, 4, 5。SHA-256 1f3c9ede599dfb35d95ce192df68e88b60feb020e2b5b435db35fbe1d443e90e。
@@ -2600,6 +2649,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 16-page extent were recomputed. The paper constructs Padé approximants for a specified rational-parameter G-function class. No Euler-constant integral or series is embedded in that class with permitted parameters and evaluation. Finite Gregory kernels provide no embedding, denominator, or error certificate for it. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current gamma route gives no permitted G-function embedding, parameter/evaluation, denominator, or error certificate.。版本 Fischler and Rivoal, arXiv:1807.10011v1 (2018).。页码或卷页 16。 [主来源](https://arxiv.org/abs/1807.10011)
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Wave 40 independently rehashed the archive and recomputed 16 pages. The specified rational-parameter G-function Padé construction remains adjacent: the current finite gamma route, including its exact harmonic prime-power detector, supplies no permitted G-function embedding, evaluation, denominator, or error certificate.。版本 Fischler and Rivoal, arXiv:1807.10011v1 (2018).。页码或卷页 16。 [主来源](https://arxiv.org/abs/1807.10011)
 
 ## EXT-0255 · Multiplicative convolution and double shuffle relations
 
@@ -2761,6 +2814,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 21-page extent recomputed. The perturbed radix-orbit mechanism and stated normality limitation remain adjacent only: no current gamma route proves its orbit property or converts it into an integer linear form.。版本 Lagarias, arXiv:math/0101055v2 (2002). published Experimental Mathematics 10(3) (2001), 355-368.。页码或卷页 21。 [主来源](https://arxiv.org/abs/math/0101055)
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Archive SHA-256 and 21-page extent recomputed. The perturbed radix-orbit mechanism and stated normality limitation remain adjacent only: no current gamma route proves its orbit property or converts it into an integer linear form. The added gamma prime-power detector has no source dependency here and enlarges no result.。版本 Lagarias, Experimental Mathematics 10(3) (2001), 355-368. operative archived preprint arXiv:math/0101055v2.。页码或卷页 21。 [主来源](https://arxiv.org/abs/math/0101055)
 
 ## EXT-0267 · On the linear independence of values of $G$-functions
 
@@ -4309,6 +4366,10 @@
 - 复核记录。2026-11-26T18:35:59+08:00。scoped-reference。statement。
 - 本次依据。The physical 16-page arXiv:2409.09791v4 source states complete solution lists for J_n+J_m=L_k and L_n+L_m=J_k and explicitly uses Binet bounds, a nonzero Matveev linear form, Dujella--Petho reduction, and a final Sage search. That conditional dominant-root/linear-form/reduction route is already represented by math-integer-linear-form-rates/references/supp-c07-10-recurrence-log-reduction.md; the source contributes no checked source-specific finite replay.。定位。Physical pp.1--3: abstract, Theorems 1.1--1.2, Binet formulas, and Matveev statement; proofs in sections 3--4.。全卷 16 页。后续条件。For either solution table, provide the actual nonzero linear forms, number-field height ledger, reduction convergents/epsilon signs, and Sage exhaustive-range transcript.。
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
+- 处置依据。The paper specializes Matveev bounds, Dujella--Petho reduction, and a finite computation to two Jacobsthal--Lucas equations. The routed generic rate gate imports none of the source-specific Binet-error, nonvanishing, continued-fraction, or exhaustive-search data, so this is context rather than an operational dependency.。版本 Salah--Elsonbaty--Anwar--Seoud, Gulf J. Math. 22(1) (2026), 1--15, DOI 10.56947/gjom.v22i1.3814. archived arXiv:2409.09791v4。页码或卷页 16。 [主来源](https://doi.org/10.56947/gjom.v22i1.3814)
+
 ## EXT-0415 · Linear combinations of prime powers in sums of terms of binary recurrence sequences
 
 - 原件。arXiv:1612.05869v1。PDF 物理页 1, 2, 3。SHA-256 0e1628cecbec972efc412d2f76aef281b5fd82262a5867b21fcb1c0f5a8ff9ef。
@@ -5337,6 +5398,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 24-page extent recomputed. The published p-adic Euler-product setup and non-Archimedean Euler-Mascheroni quantity remain citation-only. no verified transfer reaches the real constant or its integer forms.。版本 Delbourgo, Proceedings of the Edinburgh Mathematical Society 52 (2009), 583-606, DOI 10.1017/S0013091507000636.。页码或卷页 24。 [主来源](https://doi.org/10.1017/S0013091507000636)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Archive SHA-256 and 24-page extent recomputed. The published p-adic Euler-product setup and non-Archimedean Euler-Mascheroni quantity remain citation-only. no verified transfer reaches the real constant or its integer forms. The added gamma prime-power detector has no source dependency here and enlarges no result.。版本 Delbourgo, Proceedings of the Edinburgh Mathematical Society 52 (2009), 583-606, DOI 10.1017/S0013091507000636.。页码或卷页 24。 [主来源](https://doi.org/10.1017/S0013091507000636)
+
 ## EXT-0530 · On the Extremal Theory of Continued Fractions
 
 - 原件。Journal of Mathematical Sciences 194 (2014), DOI 10.1007/s10959-014-0577-5。PDF 物理页 1, 3, 11。SHA-256 9a75d67705fd43d8513b9f72a76ea65e6a61212ab97664796cd4f1e505a04117。
@@ -5472,6 +5537,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and the published 17-page copy were rechecked. Its L-value and derivative consequences retain stated conjectural independence hypotheses in the gamma-related case. The current skill invokes no theorem or construction from it, and the finite Gregory additions supply no L-function realization. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current gamma SKILL invokes no L-value/derivative theorem and has no L-function realization.。版本 Gun, Murty and Rath, Canadian Journal of Mathematics 63(1) (2011), 136–152, DOI 10.4153/CJM-2010-078-9.。页码或卷页 17。 [主来源](https://doi.org/10.4153/CJM-2010-078-9)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Published L-value/derivative results remain conditional for gamma-related consequences and give no unconditional ordinary-gamma approximation route.。版本 Canadian Journal of Mathematics 63(1) (2011), 136–152. DOI 10.4153/CJM-2010-078-9。页码或卷页 17。 [主来源](https://doi.org/10.4153/CJM-2010-078-9)
+
 ## EXT-0580 · Report on some recent advances in Diophantine approximation
 
 - 原件。HAL hal-00407199v1, 24 Jul 2009。PDF 物理页 1, 2, 6, 7, 20。SHA-256 a8e5c6a7c4b6c4b886e7ce81c6695d22c27b6a8052ec50befb02167513b14b11。
@@ -5573,6 +5642,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 33-page scan extent recomputed. Theorems 1-2 remain E-function linear-form context only: the current gamma route has no qualifying E-function/system, evaluation data, or instantiated gamma linear form.。版本 Xu Guangshan and Wang Lianxiang, Bulletin of the Australian Mathematical Society 25 (1982), 37-69, DOI 10.1017/S0004972700005037.。页码或卷页 33。 [主来源](https://doi.org/10.1017/S0004972700005037)
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Rehashed the 33-page published scan and reread Theorems 1–2. Explicit E-function linear-form estimates require a qualifying E-function, nonsingular algebraic evaluation, functional independence, system data and an instantiated form. The current gamma route has none. the finite prime-power detector adds no E-function realization.。版本 André, Bulletin of the Australian Mathematical Society 25 (1982), 37–69, DOI 10.1017/S0004972700005037.。页码或卷页 33。 [主来源](https://doi.org/10.1017/S0004972700005037)
+
 ## EXT-0598 · New Problems in the Theory of Transcendental Polyadic Numbers
 
 - 原件。Doklady Mathematics 106(1) (2022), 265–267, DOI 10.1134/S106456242204007X。PDF 物理页 1, 2, 3。SHA-256 cb9d33c7ca7d89fd222248c5f96ed4f0c7f79a0c84537e8fa08ced784dea0c96。
@@ -5615,6 +5688,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 15-page extent were recomputed. The order-two E-function result is structural context. the gamma route exhibits no gamma-specific E-function of the required order, suitable point, or certified linear form.。版本 Fischler and Rivoal, HAL hal-03327786v1 (2021). Published in Springer Proceedings in Mathematics and Statistics 373 (2021), 473-488, DOI 10.1007/978-3-030-84304-5_21.。页码或卷页 15。 [主来源](https://hal.science/hal-03327786)
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Order-two E-function discussion is structural context. further use requires a strict E-function/minimal irreducible order-two certificate and still gives no finite linear-form or sign conclusion.。版本 HAL hal-03327786v1 (2021). Springer Proc. Math. Stat. 373 (2021), 473–488。页码或卷页 15。 [主来源](https://hal.science/hal-03327786)
+
 ## EXT-0605 · Arithmetic properties of the values of some hypergeometric F-series
 
 - 原件。Chebyshevskii Sbornik 22(2) (2021), DOI 10.22405/2226-8383-2021-22-2-519-527。PDF 物理页 1, 2, 8。SHA-256 ccfdcaf5e2b535e8f407f63bbe18a9af882945fef99d8aed228ab6908130e1ba。
@@ -5650,6 +5727,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Published parameter-specific hypergeometric F-series citation. the routed skill has no matching F-series family or gamma integer linear form.。版本 A. Kh. Munos Vaskes, Chebyshevskii Sbornik 22(2) (2021), 519–527, DOI 10.22405/2226-8383-2021-22-2-519-527.。页码或卷页 9。 [主来源](https://www.mathnet.ru/eng/cheb1051)
 
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Archive SHA-256 and the published 9-page copy were rechecked. Parameter-specific hypergeometric F-series estimates import other approximation results. the current skill has no matching F-series family or gamma integer linear form. The added gamma prime-power detector supplies neither missing input and enlarges no result.。版本 A. Kh. Munos Vaskes, Chebyshevskii Sbornik 22(2) (2021), 519-527, DOI 10.22405/2226-8383-2021-22-2-519-527.。页码或卷页 9。 [主来源](https://www.mathnet.ru/eng/cheb1051)
+
 ## EXT-0609 · Les E-fonctions et G-fonctions de Siegel
 
 - 原件。HAL hal-03807479v1 (2022); cited X-UPS/Éditions de l’École Polytechnique edition (2024)。PDF 物理页 1, 9, 20, 40, 69。SHA-256 e072003ca2ea2ab6a42bd1fe802d48806fb5662e8954bf11933c80f9e0457c35。
@@ -5684,6 +5765,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and 78-page extent were recomputed. The published lecture text is E/G-function and Padé background. the direct finite logarithm-free identity in the current Euler-constant skill invokes no theorem from it.。版本 Tanguy Rivoal, HAL hal-03807479v1 (2022). Published in Journées mathématiques X-UPS, Périodes et transcendance (2024), DOI 10.5802/xups.2019-03.。页码或卷页 78。 [主来源](https://numdam.org/articles/10.5802/xups.2019-03/)
+
+- 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
+- 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Archive SHA-256 and 78-page extent were recomputed. The published lecture text is E/G-function and Pade background. the direct finite logarithm-free identity in the current Euler-constant skill invokes no theorem from it. The added gamma prime-power detector has no source dependency here and enlarges no result.。版本 Tanguy Rivoal, HAL hal-03807479v1 (2022). published in Journees mathematiques X-UPS, Periodes et transcendance (2024), DOI 10.5802/xups.2019-03.。页码或卷页 78。 [主来源](https://numdam.org/articles/10.5802/xups.2019-03/)
 
 ## EXT-0613 · Unearthing the Visions of a Master: Harmonic Maass Forms and Number Theory
 
@@ -5744,6 +5829,10 @@
 - 最佳同步丢番图逼近。§1 Theorems 1.2–1.3。说明高维连续最佳同步逼近的相邻近似矩阵可长期退化，并在二维 sup 范数构造任意大的行列式。
 - 版本与引用。对象是实向量的最佳同步近似及固定范数；结论不自动给出指定常数的线性形式。 未复核构造细节。
 - 第六批定向筛选。adjacent。SHA and 31 physical pages match Pacific Journal of Mathematics 102(1) (1982). Theorems 1.2--1.3 concern consecutive best simultaneous approximations for specified real vectors and norms; they do not construct integer forms for a chosen constant. 定位。Physical pp.1, 3 and 4, Section 1 and Theorems 1.2--1.3.。全卷 31 页。 后续条件。Supply a fixed approximation norm and vector plus the full source construction before using its determinant-degeneracy phenomenon.
+
+- 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
+- 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。-。
+- 处置依据。Theorems on consecutive best simultaneous approximations concern arbitrary real vectors and a fixed norm. they supply no linear-form nonvanishing, height/remainder bounds, or Euler-constant transfer.。版本 J. C. Lagarias, Pacific J. Math. 102(1) (1982), 61--88。页码或卷页 31。 [主来源](https://msp.org/pjm/1982/102-1/pjm-v102-n1-p08-s.html)
 
 ## EXT-0630 · Equidistribution and Counting Under Equilibrium States in Negative Curvature and Trees: Applications to Non-Archimedean Diophantine Approximation
 
@@ -5856,3 +5945,7 @@
 - 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Reread Propositions 1–3. The non-holonomic arguments require a specified generating function, positive convergence radius, Abelian asymptotics and a holonomic structure theorem. They remain an admission boundary and do not certify a gamma candidate. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current gamma route has no generating function and singularity/holonomic data meeting this rejection test.。版本 Flajolet–Gerhold–Salvy, Electronic Journal of Combinatorics 12 (2005), R03.。页码或卷页 16。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v12i1r3)
+
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Rehashed the published 16-page copy and reread Propositions 1–3. The non-holonomic arguments require a specified generating function, positive convergence radius, Abelian asymptotics, and a holonomic structure theorem. The current gamma route supplies none of these. its finite prime-power detector is outside this admission test.。版本 Flajolet–Gerhold–Salvy, Electronic Journal of Combinatorics 12 (2005), R03.。页码或卷页 16。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v12i1r3)

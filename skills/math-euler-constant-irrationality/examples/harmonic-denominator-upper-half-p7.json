@@ -1,0 +1,6 @@
+{
+  "coefficients": ["0", "-1", "0", "0", "0", "0", "-1", "0", "0", "0", "0", "0", "0", "1"],
+  "prime": 7,
+  "include_exact_diagnostic": true,
+  "require_original_log_cancellation": true
+}

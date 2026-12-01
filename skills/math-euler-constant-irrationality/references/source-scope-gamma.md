@@ -484,6 +484,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
 - 处置依据。Archive SHA-256 and both 14-page duplicate extents were recomputed. The published finite-multiple-zeta/finite-adelic analogue explicitly keeps real gamma irrationality unresolved. its finite-ring framework does not transfer to the current classical finite enclosures.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025). Published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
 
+- 复核记录。2026-12-01T12:01:01+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T12:01:01+08:00。scoped-context-reviewed。math-euler-constant-irrationality@43b6744ea72c735135c16703af274091c88150e0344d4991a0e0eda5bf011ba7。
+- 处置依据。Published finite-gamma analogues stay in their finite-ring/conjectural framework. no transfer to real gamma or irrationality. The new exact harmonic prime-power detector is separate and narrow.。版本 arXiv:2401.09935v2 (2025). IMRN 2025(2), rnae281。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。

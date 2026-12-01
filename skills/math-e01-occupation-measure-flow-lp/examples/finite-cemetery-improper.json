@@ -1,0 +1,10 @@
+{
+  "states": ["start"],
+  "cemetery": "grave",
+  "initial_distribution": {"start": "1"},
+  "actions": {"start": ["loop"]},
+  "transition": {"start": {"loop": {"start": "1"}}},
+  "policies": [
+    {"name": "reachable-loop", "probabilities": {"start": {"loop": "1"}}}
+  ]
+}
