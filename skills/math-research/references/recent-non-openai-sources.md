@@ -95,6 +95,7 @@
 - 来源与本机版本。Manjul Bhargava and Ashay Burungale，arXiv:2611.16130v2，2026-11-19，17 个物理页。SHA-256 为 11ab4dc80292a06dffedf5b3afadf5c11b5d56a0d916afb1910d1a04d62cf38f。 [原文](https://arxiv.org/abs/2611.16130v2)
 - 局部工具。[math-l21-local-to-global-lattice-certificates](../../math-l21-local-to-global-lattice-certificates/references/bhargava-burungale-2026-monsky-source-ledger.md) 核对源码约定的有限二元系统和给定有理点。
 - 两星输入。v2 第 6–8 页的固定两星构造可用[精确组合证书](../../math-l21-local-to-global-lattice-certificates/references/two-star-redei-genus.md)验算。式 (2.4) 及 Gross–Zagier–Kolyvagin 的曲线点供应是另外的输入。
+- 点供应接口。定位了式 (2.4) 实际调用的已发表定理 3.5(2) 的第二括号及逆否方向，独立检查负判别式扭曲的等式与两个输入点。保留 genus 点非挠条件、同源及全局存在论证的各自前提。 [模 8 与换元](../../math-l21-local-to-global-lattice-certificates/references/v22-genus-twist-bridge.md)
 - 复核记录。2026-12-01T12:45:10+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T12:45:10+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@803d599e18e73eecfaf97afbd8b81523d7f70a13d8c757bf41c0cbe26fa76f46。
 - 处置依据。读物理页 5–8 的 Theorem 2.3、Lemma 2.4、双星图及 genus parity 论证，核对 V22 的实际输入和用到的点结论。已复算原文的两个给定有理点与四个有限双星图扭曲。Tian–Yuan–Zhang 的已发表输入保留版本和引用范围。全篇丢番图定义与高度估计另有论证。 [主来源](https://arxiv.org/abs/2611.16130v2)
@@ -142,6 +143,10 @@
 - 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@059db34d72f78269353b1535cb72e9ccc964095d4facaff22f9f435102d7c1e1。
 - 处置依据。补入固定两星输入的 Rédei 组合检查，原有局部方法与全局点供应前提保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:45:39+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@89e5ad2ab48fa86c9c633bcaf9a595a56891e1079c2d28c4fd296e37799c2075。
+- 处置依据。拆清 V22 前向候选链的算术桥接前提，原有两星与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 

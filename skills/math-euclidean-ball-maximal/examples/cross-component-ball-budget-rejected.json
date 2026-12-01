@@ -1,0 +1,12 @@
+{
+  "dimension": 16,
+  "separation": "2",
+  "small_radius_factor": "8/5",
+  "band_ratio": "5/4",
+  "cap_chord": "3/2",
+  "projected_cap_factor": "7/5",
+  "tiny_radius_factor": "4",
+  "medium_band_count": 5,
+  "distance_tail_factor": "6/5",
+  "fractional_colour_upper": "2"
+}

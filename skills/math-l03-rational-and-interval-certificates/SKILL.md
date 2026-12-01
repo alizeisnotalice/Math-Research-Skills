@@ -31,6 +31,10 @@ description: 构造或核验区间算术、有理对偶与证明型数值证书�
 
 核对已给出的幂等式与有限群的子群成员证书时，读[有限群见证](references/finite-subgroup-witness.md)。
 
+## 欧拉常数的共享有理包围
+
+用[精确 Euler–Maclaurin 模块](scripts/gamma_euler_maclaurin_enclosure.py)的 gamma_euler_maclaurin_interval(bits) 生成一对 Fraction 端点。它按需计算偶 Bernoulli 数，用首个未取项和有理对数级数的尾界作向外舍入。Bessel 和多重 Laguerre 工具共用这个包围，分别使用各自的有理逼近构造。
+
 ## 无限系数表的存在性与误差
 
 用有限表近似无限插值方程时，读[有限块与无限尾部逆证书](references/finite-tail-inverse.md)。分别认证有限逆、尾部算子范数和残差包围。

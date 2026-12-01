@@ -1,0 +1,20 @@
+{
+  "index": 25,
+  "rounding_bits": 128,
+  "expected": {
+    "status": "finite-unscaled-wolfs-crossing",
+    "normalization": "F1_n(1) - gamma*F2_n(1), with no n! scaling and no reduced-error normalization",
+    "index": 25,
+    "right_index": 26,
+    "unscaled_remainder_signs": {
+      "left": "positive",
+      "right": "negative"
+    },
+    "nearest_integer_distance_times_billion": [
+      3112381,
+      3112382
+    ],
+    "uses_gamma_digits": false,
+    "irrationality_claim": false
+  }
+}

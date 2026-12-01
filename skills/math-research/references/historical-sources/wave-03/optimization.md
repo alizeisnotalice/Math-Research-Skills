@@ -2027,6 +2027,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## A novel slacks-based interval DEA model and application
 
 - 原件 8b0fd9c42dcf259391dcb01f5181a35cfa40abaff4b13efd5a7b679c1e8bd05d。arXiv:2311.10077v1 (16 Nov 2023)。物理页 1, 2。
@@ -2042,6 +2046,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。existing。context。
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## A simple proof of existence of Lagrange multipliers
 
@@ -2059,6 +2067,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Duality Gap in Interval Linear Programming
 
 - 原件 1a641412cfa0b49bdb475e9f7cd3a472a07df614eeacf43e01da1c16e1dc98be。Journal/article PDF (2018)。物理页 1, 5, 7, 9, 11。
@@ -2074,6 +2086,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。existing。context。
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Enhancing Interval Observers for State Estimation Using Constraints
 
@@ -2091,6 +2107,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Interval Systems over Idempotent Semiring
 
 - 原件 586d2b4762640c56c5960a89d1bdda586bea64455c3bfbafa4c8a7e7879c0a97。arXiv:1306.1136v1 (5 Jun 2013); extended version of LAA 431 (2009), 855–862。物理页 1, 2。
@@ -2106,6 +2126,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
 - 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Interval Transportation Problem: Feasibility, Optimality and the Worst Optimal Value
 
@@ -2123,6 +2147,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## On convexity and solution concepts in cooperative interval games
 
 - 原件 3f3e482f758a6e434ed247ae8b8236c38d232b73be030c4394d23e9e1ec9abd5。arXiv:1811.04063v1 (9 Nov 2018)。物理页 1, 2。
@@ -2138,6 +2166,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。existing。context。
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## On the Binomial Confidence Interval and Probabilistic Robust Control
 
@@ -2155,6 +2187,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Positively not SOS: Pseudo-moments and Extreme Rays in Exact Arithmetic
 
 - 原件 c6874c6e47bd2e8b5f38a60e1886e6df02240f77aac5fd91a49cddbb793732f9。arXiv:2509.01382v1。物理页 1, 2。
@@ -2170,6 +2206,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。existing。context。
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Selection-based Approach to Cooperative Interval Games
 
@@ -2187,6 +2227,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。existing。context。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## The Interval Turnpike Property for Adjoints
 
 - 原件 ad0a2f28aa5af3d87498be3ac1b8fedf4057971806d5f131a27e8ab91589bc6a。manuscript; no date or archival identifier visible on consulted pp. 1--2。物理页 1, 2。
@@ -2202,6 +2246,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。adjacent。context。
 - 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## An efficient second-order cone programming approach for dynamic optimal transport on staggered grid discretization
 

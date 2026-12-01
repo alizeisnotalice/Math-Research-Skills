@@ -16,6 +16,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 有限加权图的离散 Neumann 条件 | 用[边界黏合检查](../probability-planar-isoperimetry/references/discrete-neumann-boundary-gluing.md)核对分量通量、有理势及外边界接触。 |
 | 欧拉常数 γ 的无理性、严格区间或指定分母排除 | 由[欧拉常数专题](../math-euler-constant-irrationality/SKILL.md)按输入选择逼近、同余或分母证书，有理数检查用 Python。 |
 | 相邻 Bessel 中心的严格夹逼或指定素数下的 Laguerre 约分 | 用[连续中心区间](../math-euler-constant-irrationality/references/bessel-consecutive-brackets.md)或[素数位数检查](../math-gamma-multiple-laguerre-approximants/references/wolfs-prime-digit-denominators.md)，分别验算端点或约分赋值。 |
+| 多重 Laguerre 真余项的相邻线性插值 | 用[余项符号与零点区间](../math-gamma-multiple-laguerre-approximants/references/wolfs-crossing-locations-r103.md)比较未乘阶乘的相邻两项。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[有限有理四次证书](../math-l21-local-to-global-lattice-certificates/references/finite-rational-quartic-workflow.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
 | 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |
@@ -40,6 +41,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | Grover 振幅放大、有限量子检索或振幅估计 | 用[量子振幅检索](../math-quantum-amplitude-search/SKILL.md)复算有限迭代成功率，区分已知标记率、未知标记率及查询资源。 |
 | 中心欧式球（欧氏球）极大算子的弱型端点 | 从[中心欧式球专题](../math-euclidean-ball-maximal/SKILL.md)按支撑结构、严格见证及半径范围选证书。有理几何用 Python 核算。 |
 | 有限欧式球半径窗的单场兼容性或已知半径上界的局部费用 | 用[最大权反链](../math-euclidean-ball-maximal/references/radius-window-lipschitz-antichain.md)核对共用半径场。已有局部上界和正测度分区时，用[有理费用账本](../math-euclidean-ball-maximal/references/local-laplacian-rational-accumulator.md)核算条件费用。 |
+| 非等权原子的近邻关系和森林分块 | 先用[临界半径近邻图](../math-euclidean-ball-maximal/references/weighted-near-neighbour-graph.md)核对点对和图条件，再给定根与周期，用[模层切边](../math-euclidean-ball-maximal/references/forest-witness-cut.md)核对团见证保留率。 |
 | 指定阶数的多对数 Laurent–Padé 构造 | 用[Hankel–Padé 证书](../math-hankel-pade-certificates/SKILL.md)求正规化多项式及精确首项余量。 |
 | 分布型 OUQ 在给定支撑单元内合并原子 | 用[同分支原子合并](../math-l02-adversarial-input-search/references/ouq-supported-branch-merge.md)核对重心属于支撑及约束、目标变化。 |
 | 平面 Lipschitz 方向场的短 Hilbert 变换 | 用[短尺度方向场](../math-short-directional-hilbert/SKILL.md)检查冻结方向、单位向量、全局 Lipschitz 常数和外截断。 |

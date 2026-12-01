@@ -1,0 +1,20 @@
+{
+  "levels": 3,
+  "vertices": [
+    {"id": "v0", "weight": "1"},
+    {"id": "v1", "weight": "18"},
+    {"id": "v2", "weight": "35"},
+    {"id": "v3", "weight": "2"},
+    {"id": "v4", "weight": "19"},
+    {"id": "v5", "weight": "36"},
+    {"id": "v6", "weight": "3"}
+  ],
+  "edges": [["v0", "v1"], ["v1", "v2"], ["v2", "v3"], ["v3", "v4"], ["v4", "v5"], ["v5", "v6"]],
+  "roots": ["v0"],
+  "witnesses": [
+    {"id": "edge-v2-v3", "vertices": ["v2", "v3"]},
+    {"id": "edge-v4-v5", "vertices": ["v4", "v5"]},
+    {"id": "single-v0", "vertices": ["v0"]}
+  ],
+  "expected": {"maximum_degree": 2, "maximum_component_vertices": 3}
+}

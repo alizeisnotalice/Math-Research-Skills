@@ -28,6 +28,7 @@ RUNTIME_SKILLS = {
         'math-l03-rational-and-interval-certificates',
     ],
     'math-research': ['math-tool-router'],
+    'math-gamma-multiple-laguerre-approximants': ['math-l03-rational-and-interval-certificates'],
     'math-euclidean-ball-maximal': ['math-l03-rational-and-interval-certificates'],
     'math-discrete-proof-transfer': ['probability-nonlinear-law-dynamics', 'math-binary-matroid-certificates'],
     'probability-concentration-chaining': ['probability-martingale-stopping'],

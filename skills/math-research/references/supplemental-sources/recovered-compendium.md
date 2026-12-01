@@ -227,6 +227,10 @@
 - 复核处置。2026-12-01T19:25:04+08:00。citation-only。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
 - 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。citation。citation。
+- 复核处置。2026-12-01T19:45:39+08:00。citation-only。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
+- 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -631,6 +635,10 @@
 - 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
 - 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
+- 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
@@ -676,6 +684,10 @@
 - 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@adc4e3a13a713d061f418cbd08089e71c3357f0def4e77dae74b9f15eda25593。
 - 处置依据。对已发表的有限和补入明确的素数单位、进位与实际约分检验，保留已有归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@fe685736aac5c5078efb9aef119ae2ebb8356babea2f1d2ac4b410c142e59104。
+- 处置依据。补入未乘阶乘的余项插值及固定素数幂平移的实际赋值，保留发表版有限和归一化。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0615 · Quasi-periodic standing wave solutions of gravity-capillary water waves
 

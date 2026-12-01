@@ -992,7 +992,10 @@
       "category": "research-specialists",
       "path": "skills/math-gamma-multiple-laguerre-approximants/SKILL.md",
       "specialty": "euler-gamma-pade",
-      "specialty_label": "欧拉常数、Padé 与整数线性形式"
+      "specialty_label": "欧拉常数、Padé 与整数线性形式",
+      "requires": [
+        "math-l03-rational-and-interval-certificates"
+      ]
     },
     {
       "name": "math-geometric-g-function-special-points",

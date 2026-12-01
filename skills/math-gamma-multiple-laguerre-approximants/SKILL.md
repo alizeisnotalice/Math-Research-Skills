@@ -21,6 +21,9 @@ description: 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和�
 当 \(x=a/b\) 为正有理数，且需要把 Proposition 2.2 的原始 Laguerre 型和 Proposition 2.5 的混合型修正逐系数关联时，用[导数与有理点评证书](references/mixed-laguerre-operator-normalization.md)。它输出缩放后的 \(\gamma+\log(a/b)\) 整数线性型，保留共同因子，且不把有限整化误写成误差或无理性结论。
 
 ## 余项和进展判据
+
+- 用[未缩放余项的相邻插值](references/wolfs-crossing-locations-r103.md)对给定指标重算两个余项及插值零点的有理包围。普通整数形式与原稿余项采用不同缩放。
+- 用[固定素数幂平移的实际赋值](references/wolfs-local-translate-r104.md)逐项核对头尾分拆、既约分母指数和给定高度的退化。
 在 \(x=1\) 研究实际既约分母时，先用[素数位数与约分赋值](references/wolfs-prime-digit-denominators.md)比对模 \(p\) 的位数分解和直接约分。分子留数为零时，该判据保留退化状态。
 
 Theorem 1.2 在 x=1 给出绝对误差 O(exp(−4n^(3/4)+n^(1/2)+3n^(1/4)/8))。用 D 乘清分母时，log Q 的主阶为 n log n。因而论文给出的误差上界乘 Q 以后不足以认证 Qγ−P 趋零。若提出更好的 gcd、参数选择或余项界，用同一缩放计算 log|Q|+log|γ−P/Q|，并另证非消失。绝对误差上界本身不提供误差下界。

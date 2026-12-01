@@ -171,6 +171,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction
 
 - 原件。SHA-256 0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993。

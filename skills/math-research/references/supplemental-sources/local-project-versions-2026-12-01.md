@@ -163,6 +163,10 @@
 - 复核处置。2026-12-01T19:25:04+08:00。adjacent-reviewed。math-euclidean-ball-maximal@b5c864703b04b5a1f47a024bf367381e521567d5be4565d6d342f3678eecd4bd。
 - 处置依据。用半径窗兼容性与显式反例区分单场覆盖和完整水平集，局部费用沿用原有测度与阈值条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-euclidean-ball-maximal@9873ead951c94e70ca48b1b198e65cd363db8b71c6a969e1fbdd80091bb604ff。
+- 处置依据。补入指定阈值下的临界半径近邻图、跨团费用与森林切边，保留已有球见证及阈值范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列

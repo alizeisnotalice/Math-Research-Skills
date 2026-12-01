@@ -113,6 +113,8 @@
 
 [连续 Bessel 区间、半径场和有限下降核验](project-priority-consecutive-brackets-and-radius-fields-2026-12-01.md)记录新证书和本机文献库对账。
 
+[Laguerre 过零与近邻图检查](project-priority-laguerre-crossings-and-near-neighbour-graphs-2026-12-01.md)记录共享有理包围、具体算例和 V22 点供应接口。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。

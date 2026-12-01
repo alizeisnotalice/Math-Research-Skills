@@ -1,0 +1,11 @@
+{
+  "ambient_dimension": 2,
+  "threshold_normalization": "1",
+  "separation_multiplier": "3/2",
+  "require_resolved": true,
+  "require_forest": true,
+  "atoms": [
+    {"id": "a", "coordinate": ["0", "0"], "mass": "1", "radius_squared_bounds": ["1", "1"]},
+    {"id": "b", "coordinate": ["3/2", "3/2"], "mass": "1", "radius_squared_bounds": ["1", "1"]}
+  ]
+}

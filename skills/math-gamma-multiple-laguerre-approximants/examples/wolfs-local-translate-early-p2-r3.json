@@ -1,0 +1,20 @@
+{
+  "p": 2,
+  "a": 1,
+  "r": 3,
+  "h": 7,
+  "expected": {
+    "T": 128,
+    "n": 131,
+    "head_terms": 4,
+    "tail_terms": 128,
+    "reduced_denominator_valuation": 3,
+    "rho_r": "-1727047/524288",
+    "constant_error_order": -10,
+    "linear_error_order": -12,
+    "standard_eventual_formula_at_h": 8,
+    "matches_standard_formula_at_sample": false,
+    "finite_status": "early_exception_before_unspecified_threshold",
+    "irrationality_claim": false
+  }
+}

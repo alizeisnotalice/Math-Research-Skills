@@ -1210,6 +1210,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## Orthogonal polynomials in and on a quadratic surface of revolution
 
 - 原件 30107d99c691733a43e962fb826cedc54842c7fb8f3da2befff314710659febf。journal manuscript, 18 pp.; publication identity not established from local first pages。物理页 1, 2。
@@ -1226,6 +1230,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## RobustArithmetic: Verified Interval Arithmetic with Correctly Rounded Kernels
 
 - 原件 5f1e990278b028504c8e381b5ca6e96eb831e848cfe9488388bd041738e6cc45。CRAN RobustArithmetic 0.2.0 reference manual, published 2026-09-16, 75 physical pages。物理页 1, 2, 38, 61, 70。
@@ -1241,6 +1249,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。existing。dependency。
 - 复核处置。2026-12-01T16:47:48+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@338e71c6e4cb7b361d16b21158f27cc2a5d59a06201449ca05b5b82d858989cd。
 - 处置依据。新增有显式全区间范数前提的 Markov 导数界，原有定号和区间接口保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:45:39+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。接入可复用的 Euler–Maclaurin 有理包围，已有有理区间与有限证书接口保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## Augmentation Approaches for Mixed Integer Programming
 

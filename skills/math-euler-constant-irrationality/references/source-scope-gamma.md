@@ -353,6 +353,10 @@
 - 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@adc4e3a13a713d061f418cbd08089e71c3357f0def4e77dae74b9f15eda25593。
 - 处置依据。对已发表的有限和补入明确的素数单位、进位与实际约分检验，保留已有归一化。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:45:39+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@fe685736aac5c5078efb9aef119ae2ebb8356babea2f1d2ac4b410c142e59104。
+- 处置依据。补入未乘阶乘的余项插值及固定素数幂平移的实际赋值，保留发表版有限和归一化。此条沿用该来源既有版本、定位及数学用途。
+
 ### 24 · Legendre modified moments for Euler's constant
 
 - 版本与身份。Local author manuscript dated 25 Jun 2007. Primary publication verified: Marc Prévost, Journal of Computational and Applied Mathematics 219(2) (1 Oct 2008), 484–492, DOI 10.1016/j.cam.2007.09.015. SHA-256 为 `daf112a9a9a8f9e6f25e9e9cb04fce8f2356c10644654b90ce411ca8c864af56`。
@@ -411,6 +415,8 @@
 
 - 对应研究构件。R97 对已发表的有限和独立推导有限的素数位数公式，比较单位、进位和退化时的实际约分。 [本机检查方法](../../math-gamma-multiple-laguerre-approximants/references/wolfs-prime-digit-denominators.md)
 
+- 新增有限复用。R103 在已发表的 \(x=1\) 有限和上认证未乘阶乘余项的线性插值零点。R104 比较固定平移上的有限赋值和渐近门槛。 [余项检查](../../math-gamma-multiple-laguerre-approximants/references/wolfs-crossing-locations-r103.md) · [平移检查](../../math-gamma-multiple-laguerre-approximants/references/wolfs-local-translate-r104.md)
+
 ### 39 · Rational approximation to Euler's constant at a geometric rate of convergence
 
 - 版本与身份。José A. Adell and Alberto Lekuona, Mathematics of Computation 89(325) (2020), 2553–2561, DOI:10.1090/MCOM/3528; local source has pre-publication placeholder front matter, hash-verified (287,905 bytes). SHA-256 为 `02e459a234ae8fbd961e4240142cc70886803e7d40f064e9fade148f81656d25`。
@@ -452,6 +458,10 @@
 - 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@adc4e3a13a713d061f418cbd08089e71c3357f0def4e77dae74b9f15eda25593。
 - 处置依据。对已发表的有限和补入明确的素数单位、进位与实际约分检验，保留已有归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@fe685736aac5c5078efb9aef119ae2ebb8356babea2f1d2ac4b410c142e59104。
+- 处置依据。补入未乘阶乘的余项插值及固定素数幂平移的实际赋值，保留发表版有限和归一化。此条沿用该来源既有版本、定位及数学用途。
 
 ### 42 · Rational approximations for values of the digamma function and a denominators conjecture
 
@@ -599,6 +609,10 @@
 - 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T19:25:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
 - 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
+- 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
@@ -863,3 +877,7 @@
 - 复核记录。2026-12-01T19:25:04+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T19:25:04+08:00。dependency-rechecked。math-euler-constant-irrationality@ec4b1a6c39d6c4b45c6adc44c955d6852791a19ac744fb092fe0c934d301e64c。
 - 处置依据。加入逐整数中心 Bessel 有理区间与分母谱转移，原有正性、尾段和最小分母门槛保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T19:45:39+08:00。dependency-rechecked。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
+- 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
