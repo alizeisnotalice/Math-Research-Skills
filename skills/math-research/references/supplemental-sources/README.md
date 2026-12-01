@@ -19,3 +19,5 @@
 [早期概率项目的补充来源](probability-local-downloads-2026-12-01.md)按原件区分论文、版本与附材，共 100 个 SHA-256 身份。
 
 [项目散存文献补充索引](project-literature-recovery-2026-12-01.md)新增中心立方体及早期项目资料的 75 个 SHA-256 身份。
+
+[本机研究稿与版本追溯](local-project-versions-2026-12-01.md)登记 42 个新增 SHA-256 身份。

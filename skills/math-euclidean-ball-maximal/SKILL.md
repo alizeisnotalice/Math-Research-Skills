@@ -44,6 +44,8 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 有正权原子坐标和查询半径上限 \(R\) 时，用[小半径捕获预算](references/small-radius-capture-bounds.md)，按实际原子质量抽样、核对交叠与局部捕获倍数。
 - 已知有限混合分量、支撑球和标签条件熵，且半径有限制 \(r_0\le r\le R\) 时，用[团簇标签熵界](references/cluster-label-entropy-budget.md)。标签熵和分量支撑扩张各自计费。
 
+用固定距离球面平均交叠比较形状时，先用[双球反例](references/fixed-shift-spherical-overlap.md)检查该层是否允许对称重排。
+
 ## 完整有限原子水平集
 
 - 原子位置、质量和半径任意时，先比较[按原子数给出的近远搭档上界](references/near-far-atomic-count-bound.md)。它只需环境维数和正原子数，适合筛掉弱型比目标过高的输入族。

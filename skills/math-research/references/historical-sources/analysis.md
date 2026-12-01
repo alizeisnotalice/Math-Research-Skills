@@ -930,6 +930,10 @@
 - 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-euclidean-ball-maximal@ed2eabf53487e1c301d9333750f0b5be17bcb9de2d2b092af32b6aca460ab402。
 - 处置依据。以真实并集补充乘积输入、小半径捕获及有限混合，既有工具的适用条件保持有效。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-euclidean-ball-maximal@19969577b505c6ef7f1ff9a05d2754fb8d41c8959e3c4ac5719bf4ef65a5b81b。
+- 处置依据。补入固定球面平移的重排反例，保留既有真实并集工具及适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

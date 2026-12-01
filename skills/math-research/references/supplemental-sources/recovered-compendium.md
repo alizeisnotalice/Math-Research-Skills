@@ -91,6 +91,10 @@
 - 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
 - 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:37:44+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0519 · Apéry-Type Series and Colored Multiple Zeta Values
 
 - 原件。arXiv:2111.10998v3 (12 Apr 2022)。PDF 物理页 1, 2。SHA-256 f1541133a87c04e911ca2d38d67246a8decb3035734c59317a0c25cf00c2bcab。
@@ -204,6 +208,10 @@
 - 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
 - 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:37:44+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0531 · Expansion of Euler’s Constant in Terms of Zeta Numbers
 

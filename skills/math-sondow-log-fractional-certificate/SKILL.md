@@ -45,6 +45,8 @@ python3 scripts/sondow_dense_kernel.py examples/dense-log-cancellation-rejection
 
 阅读[有限核说明](references/dense-kernel-finite-verifier.md)以核对输入格式、独立行重算和门槛的逻辑范围。Abel 门槛不通过只表示这一充分判据没有认证符号，不能推断积分为负；任何单个有限证书也不能推出无穷子列或 \(\gamma\) 无理性。
 
+若最早非零列为 \(N\)，其余支撑都在 \([N+g,2N]\)，先用[孤立首列整除条件](references/isolated-leading-gap.md)重算尾行和两条首行，筛掉不可能的首系数。
+
 需要从整点极点处的单、二重极点系数提取 \(B\gamma+L-A\) 时，用 [有理核的线性形式](references/rational-kernel-linear-form.md)。q-对数项或几何指数尾是独立的 q-级数对象；使用 [q-级数有理逼近技能](../math-q-series-rational-approximants/SKILL.md#q-对数及几何指数尾)。旧参考页和脚本路径保留为兼容转发。
 
 需要扩充正积分核时，读 [高维双积分推广](references/double-integral-extensions.md)，按原文核对支路和参数域，并另证整数系数变形。

@@ -2015,6 +2015,10 @@
 - 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6,math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
 - 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:37:44+08:00。scoped-context-reviewed。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6,math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0208 · Irrationality of ζ_q(1) and ζ_q(2)
 
 - 原件。arXiv:math/0604312v1 (title page)。PDF 物理页 1, 2, 3。SHA-256 1687777a636088e1065fd7de469b8cc163f3cb146198419388d9a72eab785df9。

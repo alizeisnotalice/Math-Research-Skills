@@ -158,6 +158,10 @@
 - 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
 - 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
+
 ### 04 · Metrical irrationality results related to values of the Riemann zeta-function
 
 - 版本与身份。Jaroslav Hančl and Simon Kristensen, arXiv:1802.03946v1, 12 Feb 2018, 19 pp. The local file is a preprint and no formal publication is asserted here. SHA-256 为 `6f0ff21275b0c347c0b6dc9665860b13906b12ca766a3f12587301aac70b36d9`。
@@ -226,6 +230,10 @@
 - 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
 - 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
+
 ### 21 · Generalizations of Guillera-Sondow's double integral formulas
 
 - 版本与身份。Local PDF header: arXiv:math/0606287v3 \[math.NT\], 19 Aug 2006; author’s page labels it a preprint (no journal version verified). SHA-256 为 `3a46cdd2f9c24953f866d0127385d40a7ef46b016de791945bac7f60c78d6e30`。
@@ -243,6 +251,10 @@
 - 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
 - 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
 
 ### 22 · Integrals Over Polytopes, Multiple Zeta Values and Polylogarithms, and Euler's Constant
 
@@ -282,6 +294,10 @@
 - 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@82cdab62becea4894e1b9a64b832191a3a9a31d6be5036ef47d689d528823660。
 - 处置依据。保留 γ 证书的实际算术和原 q 对数 CLI，规范 q 对数说明移至 q 级数入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
 
 ### 44 · Rebuttal of Kowalenko's paper as concerns the irrationality of Euler's constant
 
