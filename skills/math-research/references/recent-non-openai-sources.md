@@ -83,6 +83,7 @@
 - 可核局部方法。采用三条有理方程的单向赋值障碍及给定曲线点的换元。输入 \(d\) 的平方类检查按原文使用 \(\mathbb Q_2\)，每个按原式缩放后的横坐标除以 \(d\) 仍须为有理平方。 [赋值障碍](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-local-valuation-obstruction.md) · [点到极点](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-native-pole-transfer.md)
 - 有限式子。对固定提交中 147 条二次残差独立求平方和，逐项核对 3,196 项、175 个坐标及首坐标规范。 独立解析固定 TeX 的 147 个标记行，核对行号、行名和每个系数与机器输入一致。 [稀疏证书](../../math-l21-local-to-global-lattice-certificates/references/sparse-quartic-sum-of-squares.md)
 - 形式化范围。上游固定合同是较早的大多项式条件存在命题。175 变量显式式子需要自己的定理声明和回放对象。 [发布证据与本机 Lean 局部验收](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-release-evidence.md)
+- 已验收构件。147 条二次残差的有限平方和、给定局部输入的点到极点换元、投影接触、共同赋值槽、缩放 Lucas 同余及常数比较。
 - 全局链的局部接口。已核对投影接触形式、共同赋值槽、缩放 Lucas 同余和 32 组常数比较。高度、正规模性以及素数和点的存在输入分列在依赖复核。 [依赖复核](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)
 - 审阅状态。candidate。完整整数刻画的全局证明与显式 175 变量目标的端到端 Lean 证明保留待核。
 

@@ -1,6 +1,6 @@
 ---
 name: math-euler-constant-irrationality
-description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项与端点素数整除，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
+description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、端点素数整除和有界整数块的素数单元消去，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
 ---
 
 # 欧拉常数无理性
@@ -17,6 +17,7 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 给定普通系数的稀疏 Laurent 输入，需验证非零整数形式 | 用[双倍区间上的整数块](references/hasse-dyadic-integer-blocks.md)检查各移位的素数与调和约束，将首个未受约束的逆阶乘系数和有理尾界比较。 |
 | 给定已核对算术行的有符号 Laurent 块，需要余项区间 | 用[Gregory 有理余项](references/hasse-dyadic-gregory-remainder.md)构造正交权重和可缩小的有理误差区间，分别核对原始余项与既约整数误差。 |
 | 已知原始整系数块，怀疑端点在素数带中强制整除 | 用[端点素数带](references/hasse-dyadic-prime-band.md)先重算所有素因子行和整数调和项，再报告整除及非零剩余类。 |
+| 给定有界整数 dyadic 块，需要排除非零主阶轮廓 | 用[素数单元消去](references/hasse-prime-cell-cancellation.md)逐移位重算所有素数对数行、调和项整性及内部素数尾和。核对 \(2H\Delta<N\) 后输出各单元零和及 Lipschitz 测试函数界。显式相邻调和四项块可用独立的 \(s=1\) 回放。 |
 | 从已认证的有理区间排除小分母 | [最小分母证书](references/minimum-denominator-interval.md)给出区间中分母最小的有理数及 Farey 父分数。可直接接入原始对数已消去的 Gregory 区间。 |
 | 给定有限谐和展开、整数权重和多个尺度 | [Euler–Maclaurin 消对数](references/log-cancelled-em-linear-form.md)核对素数赋值与整数余项。[阶数比较](references/log-cancelled-em-order-grid.md)对给定有限组合比较约分后的 \(\lvert q\gamma-p\rvert\)。 |
 | 给定 Guillera–Sondow 积分上的非负多项式 | [正积分核证书](references/guillera-sondow-positive-kernel.md)输出严格正余项界、精确谐和系数与需要消去的对数。 [Gregory 加权积分](references/guillera-sondow-gregory-enclosure.md)用有限个 Beta 矩收紧余项区间。 |

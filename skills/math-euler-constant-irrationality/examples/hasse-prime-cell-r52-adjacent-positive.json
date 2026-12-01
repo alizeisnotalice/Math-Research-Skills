@@ -1,0 +1,20 @@
+{
+  "mode": "adjacent_packet_s1",
+  "start": 1024,
+  "source": {
+    "round_052_sha256": "0bde553d9f83bc939919b14d1ffea4a6fc8a50729fb4974dcbb9de2d183c4414",
+    "proof_sha256": "de6f66c44562abc47001c914b54d85da0d142daa697b96bc956f37c123d42e03",
+    "r52_replay_sha256": "6c192192e9278291c96c0c898509778a0cd9093a37cbfbdb6458beb5f822cfe0",
+    "r52_data_sha256": "0453ebfdf0c06f894c150e570284bc0b474e749283f399e5e5644793f7f8a6bf"
+  },
+  "expected": {
+    "status": "adjacent_prime_cell_cancellation_certified",
+    "packets": 170,
+    "support_size": 680,
+    "actual_height": "3",
+    "max_gap_delta": 34,
+    "sum_squared_gaps": 11434,
+    "strict_gate": {"left": "204", "right": "1024", "holds": true},
+    "lipschitz_budget_per_unit_lipschitz": "17151/524288"
+  }
+}

@@ -6,9 +6,9 @@
 
 ## 欧拉常数、Padé 与整数线性形式
 
-γ 的无理性、特殊值逼近、精确递推或有限 Padé/行列式证书。
+γ 的无理性、Hasse 素数单元消去、特殊值逼近、精确递推或有限 Padé/行列式证书。
 
-- [math-euler-constant-irrationality](../../math-euler-constant-irrationality/SKILL.md) · 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项与端点素数整除，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
+- [math-euler-constant-irrationality](../../math-euler-constant-irrationality/SKILL.md) · 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、端点素数整除和有界整数块的素数单元消去，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
 - [math-order-two-casoratian-audit](../../math-order-two-casoratian-audit/SKILL.md) · Audit supplied rational second-order recurrences by exact Casoratian and consecutive quotient identities. It certifies finite identities only.
 - [math-prevost-hurwitz-pade-remainder](../../math-prevost-hurwitz-pade-remainder/SKILL.md) · Construct and audit Prévost's finite [n/m] exp(-t) Padé coefficients and its signed Euler-constant/Hurwitz-zeta remainder; preserve all auxiliary zeta and logarithm terms.
 - [math-euler-series-continued-fraction](../../math-euler-series-continued-fraction/SKILL.md) · Convert a finite nondegenerate rational series segment to Euler generalized continued-fraction data exactly. Use for finite algebraic identity checks, not for convergence or irrationality claims.
@@ -106,7 +106,7 @@
 - [math-conformal-domain-estimates](../../math-conformal-domain-estimates/SKILL.md) · Manage gated conformal-domain coordinate-energy and univalent inverse-integral-means transfers. Use only with the specified normalization, boundary, and source-model hypotheses; not for arbitrary holomorphic maps or planar compactness.
 - [math-tube-maximal-transfer](../../math-tube-maximal-transfer/SKILL.md) · Transfer a specified three-dimensional tube or curved extension packet estimate through its declared maximal, capacity, and level-set interfaces. Not a generic Kakeya, restriction, or incidence certificate.
 - [math-centered-cube-endpoint-budget](../../math-centered-cube-endpoint-budget/SKILL.md) · Audit or extend centered axis-parallel cube Hardy–Littlewood weak-(1,1) bounds: all-scale source/receiver budgets, joint high-capacity remainders, and finite-dimensional square/cube certificates. Use for centered-cube-upper-bound, the Round 830 remainder, or cubical endpoint constants; not for Euclidean balls, Kakeya tubes, or strong rectangular maxima.
-- [math-euclidean-ball-maximal](../../math-euclidean-ball-maximal/SKILL.md) · 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套及小直径质量核的锐上界。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。
+- [math-euclidean-ball-maximal](../../math-euclidean-ball-maximal/SKILL.md) · 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及按原子数、质量熵或仿射维数给出的全半径上界。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。
 - [math-fourier-bessel-high-frequency-sampling](../../math-fourier-bessel-high-frequency-sampling/SKILL.md) · Certify periodic observation-set density for the high-frequency Fourier–Bessel sampling theorem. Use only with an independently proved Fourier–Bessel unit-band support condition.
 - [math-matrix-carleson-embedding](../../math-matrix-carleson-embedding/SKILL.md) · Certify finite rational matrix-valued Carleson tests and a direct block embedding inequality on a rooted atomic filtration.
 - [math-short-directional-hilbert](../../math-short-directional-hilbert/SKILL.md) · Apply short-scale L² bounds for the planar Hilbert transform along a Lipschitz unit direction field, and certify the admissible truncation scale for a rational clamped stereographic field.

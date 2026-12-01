@@ -1,6 +1,6 @@
 ---
 name: math-euclidean-ball-maximal
-description: 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套及小直径质量核的锐上界。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。
+description: 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及按原子数、质量熵或仿射维数给出的全半径上界。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。
 ---
 
 # 中心欧式球极大算子
@@ -34,6 +34,9 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 
 ## 完整有限原子水平集
 
+- 原子位置、质量和半径任意时，先比较[按原子数给出的近远搭档上界](references/near-far-atomic-count-bound.md)。它只需环境维数和正原子数，适合筛掉弱型比目标过高的输入族。
+- 有各原子质量和支撑方向信息时，再比较[远方向并集与质量熵](references/far-direction-entropy-budget.md)给出的上界。有理原子可复核质量和仿射秩。
+
 - 给定三维的两个有理正原子，用[双原子完整超水平集](references/two-atom-strict-superlevel-volume-3d.md)直接核对开球并集与透镜相交，用有理根包围严格计算体积和弱型比。
 - 若三维的两个原子质量相等，用[全间距最优化证书](references/equal-two-atom-separation-optimizer-3d.md)查归一化的唯一最优间距，并用有理区间核对最高弱型比。一般给定双原子仍用开球并集。
 - 平面圆盘的端点 Sobolev 正则性用[有符号半径带局部化](../math-centered-cube-endpoint-budget/references/signed-band-localization.md)核对有限带输入、局部可积性与绝对连续梯度。适用对象是二维中心圆盘的平均。
@@ -42,6 +45,10 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [直径端点体积夹逼](references/atomic-level-ratio-diameter-bounds.md)给出归一化完整水平集的上下界。对多点见证，用两端点共同邻域的质量控制半径。单点见证用容斥控制重叠。切触的开透镜精确为空。
 - 原子用顶点标签给出时，先用[正交立方体支撑](references/orthogonal-cube-support.md)核对平移、旋转、尺度与 Hamming 距离。稀疏高维输入从双计数公式得到全锚点费用，高维时仅计算实际支撑锚点的局部账本。
 - 只需一对球的中心交集时，用[透镜包含](references/pair-lens-container.md)核对给定半径和体积比例。重叠多时，改用接收盒细分以利用实际几何。
+
+## 低维仿射支撑
+
+- 给出承载整个测度的仿射平面时，用[仿射维数与全层集上界](references/atomic-affine-dimension-budget.md)评估尺度窗、方向尾与重复次数。\(k/n\le 3/10\) 时得到指数趋近 1 的上界，\(k/n\) 一致低于 \(1/2\) 时得到按比例确定的统一上界。有理点可计算仿射秩；一般有限正 Borel 测度需要另证实际支撑条件。
 
 ## 共点线族与球面方向
 

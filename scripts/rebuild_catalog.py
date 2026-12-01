@@ -61,7 +61,7 @@ FAMILIES = {'a':'归一化、外放松与紧性','b':'对偶、矩问题与交�
 SPECIALTY_FIELDS = {
     'euler-gamma-pade': {
         'label': '欧拉常数、Padé 与整数线性形式',
-        'route': 'γ 的无理性、特殊值逼近、精确递推或有限 Padé/行列式证书。',
+        'route': 'γ 的无理性、Hasse 素数单元消去、特殊值逼近、精确递推或有限 Padé/行列式证书。',
         'names': (
         'math-euler-constant-irrationality',
         'math-order-two-casoratian-audit',
