@@ -103,6 +103,9 @@
 
 ## 近期复核
 
+[加权 Gregory 区间与欧式球旋转轨道接收区域](source-distillation-wave-35-2026-12-01.md)登记两个优先技能的实算构件及 401 条新结案文献。
+
+
 [Guillera–Sondow 正核与欧式球旋转轨道](source-distillation-wave-34-2026-12-01.md)登记两条实算路线及 291 条逐篇复核。
 
 [欧拉常数多尺度消对数与欧式球同半径转移](source-distillation-wave-33-2026-12-01.md)登记两条精确计算路线与 151 条逐篇复核。

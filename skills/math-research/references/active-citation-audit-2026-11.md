@@ -414,6 +414,10 @@
 - 当前用法。The queueing-heavy-traffic skill uses this as a constrained jump-diffusion stability source with separate gates for finite return, invariant measure, Harris recurrence and uniqueness.。
 - 限域采用。Scoped support. The local source card's separation of conclusions matches the source's model-specific assumption structure. This current citation line is only a use/card pointer, so it must not be read as an SRBM or arbitrary queueing-network stability theorem.。依据。Conditions 2.1, 2.4, 2.7, 2.12 and additional communication conditions for stronger recurrence conclusions.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current bounded dependency: Theorem 2.11(1), physical p. 7, for the reflected-Lévy escape conclusion when the mean input is outside the negative-reflection cone. It does not transfer finite return, invariant existence, Harris recurrence, or uniqueness.。版本 Electronic Journal of Probability 7 (2002), Paper 22, pp. 1–31. DOI 10.1214/EJP.v7-121。页码或卷页 31。 [主来源](https://doi.org/10.1214/EJP.v7-121)
+
 ## 0ad6ade55136 · A stochastic fixed point equation for weighted minima and maxima
 
 - 原件。Annales de l'Institut Henri Poincaré - Probabilités et Statistiques 44(1) (2008), 89–103, 15 physical pages。PDF 物理页 1。SHA-256 0ad6ade5513644b6aa7c99580d59201fdb54cf8a074d6336283f36c8823a0f70。
@@ -479,6 +483,10 @@
 - 当前用法。队列重交通技能把它列为受限 MaxWeight/服务平滑性材料。
 - 限域采用。摘要的结论针对离散时间 generalized switch、MaxWeight 与重交通极限，给出队列差过程驻态收敛到正再生链；第2页明确讨论 CRP 与非 CRP 的区别。不能推广为一般排队网络结论。依据。该文对指定模型的重交通分析。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Preprint reread. Limited generalized-switch MaxWeight dependency: under its bounded discrete-time and density hypotheses, Theorem 21 gives the stationary queue-differential weak limit and Theorem 2 gives asymptotic service smoothness. It is not a full scaled queue-length joint-limit result.。版本 arXiv:1502.03793v1 (2015-02-12). SIGMETRICS 2015 DOI 10.1145/2745844.2745878。页码或卷页 9。 [主来源](https://doi.org/10.1145/2745844.2745878)
+
 ## 115093ef8c30 · The CS decomposition and conditional negative correlation inequalities for determinantal processes
 
 - 原件。arXiv:2005.12824v3, 8 Dec 2023, 29页。PDF 物理页 1, 2。SHA-256 115093ef8c30d8b287935bf1833e944056d150cc952908affb84bc03c801ba0d。
@@ -486,6 +494,10 @@
 - 原文位置。第1页摘要与第1节；第2页式(3)–(4)。
 - 当前用法。行列式过程的条件负相关不等式的限定来源。
 - 限域采用。原文处理有限基本离散 DPP，并以 CS 分解导出条件负相关；第2页给出所用负相关形式。它不自动覆盖任意连续 DPP 或不在文中列明的条件化。依据。该文关于基本离散 determinantal process 的条件负相关定理。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Reread physical pp. 1–3. The finite basic discrete projection-DPP setup and the conditional negative-correlation/BK boundary are a live dependency for the skill's conditional-avoidance warning. It is limited to the elementary finite model and its stated conditioning, not a general continuous-DPP or random-witness BK transfer.。版本 André Goldman, arXiv:2005.12824v3, 8 Dec 2023. archived author preprint.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2005.12824v3)
 
 ## 11d2f38c7084 · On the perturbation series for eigenvalues and eigenprojections
 
@@ -524,6 +536,10 @@
 - 原文位置。第1页摘要/目录；第2页 stationary Zd 范围。
 - 当前用法。平稳行列式过程的 Bernoulli、熵、支配与相变材料，按原文条件使用。
 - 限域采用。原文范围是由多维 Toeplitz minors 给出的、以 Z^d 为指标的平稳过程；摘要列出 Bernoulli、熵、支配和相变结论。不能仅据此迁移到任意 DPP。依据。各章节在 stationary Z^d determinantal-process 假设下的结论。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Reread physical pp. 3 and 8–12, including Theorem 2.1 and the Z^d positive-contraction construction. This supports the live P_f stationary-lattice DPP interface: finite-coordinate conditional NA and the source-specific domination/entropy/Bernoulli claims. It does not license an arbitrary DPP or group-action transfer.。版本 Russell Lyons and Jeffrey E. Steif, arXiv:math/0204324v5, 23 Jan 2003. archived preprint.。页码或卷页 58。 [主来源](https://arxiv.org/abs/math/0204324v5)
 
 ## 13142f48f4c1 · Quantitative Harris type theorems for diffusions and McKean-Vlasov processes
 
@@ -571,6 +587,10 @@
 - 当前用法。无限图上 free/wired uniform spanning forest 的限定背景来源。
 - 限域采用。原文摘要明确把 FSF/WSF 定义为有限子图 UST 的弱极限，并列出图结构、调和函数和随机游走条件下的结论。故不能脱离无限图、边界条件及各定理假设泛化。依据。FSF/WSF 的定义及各指定图类结果。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Published identity and cited scope were checked at physical pp. 1–2: FSF and WSF are weak limits of finite-subgraph USTs with distinct free/wired boundary conditions. It remains contextual. no theorem from this archive copy was used as a new live dependency.。版本 Benjamini, Lyons, Peres, and Schramm, Annals of Probability 29 (2001), 1–65. archived 27 Jan 2009 author version.。页码或卷页 72。 [主来源](https://doi.org/10.1214/aop/1023481000)
+
 ## 17f7e72d0b34 · Markov Chains for Linear Extensions, the Two-Dimensional Case
 
 - 原件。Felsner–Wernisch 作者稿, 13页。PDF 物理页 1, 2。SHA-256 17f7e72d0b346f1fc769c41e7fac3a898a16ab037fff7a00be8494863e60229c。
@@ -594,6 +614,10 @@
 - 原文位置。第1页 Theorem 1.1；第2页 Corollary 1.2 与 Theorems 1.3–1.4。
 - 当前用法。随机二部图匹配诱导集合的 BK/负依赖材料。
 - 限域采用。Theorem 1.1 针对二部图的均匀随机 matching 和 B(M)，仅对 increasing events 给 BK；第2页列出负关联推论及加权/条件化扩展。不可省略二部图、B(M) 定义或事件单调性。依据。Theorems 1.1、1.3、1.4 及 Corollary 1.2。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Published identity and cited scope were checked at pp. 1–3: Theorems 1.1, 1.3–1.4 prove BK only for B(M)=V(M) triangle S from a bipartite matching, with the stated weighted/conditioned extensions. This is a transferable finite restricted component, not a DPP or weighted-UST BK theorem.。版本 András Mészáros, Combinatorics, Probability and Computing 32 (2023), 151–157, DOI 10.1017/S0963548322000189.。页码或卷页 7。 [主来源](https://doi.org/10.1017/S0963548322000189)
 
 ## 197fd197c6d0 · Sharp estimates for Brownian non-intersection probabilities
 
@@ -621,6 +645,10 @@
 - 原文位置。第1页题名/报告身份；第2页版权和报告信息。
 - 当前用法。负依赖技能将其列为 balls-and-bins 的限定背景来源。
 - 限域采用。原件身份、报告号、年月和30页长度一致。此次实际检查只覆盖篇首身份页，未把报告中的任何具体负依赖定理作为已完整复核的证明依据。依据。仅保留为该主题的来源定位；具体定理仍须按原报告条件核对。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Identity and report scope were reread at the front matter. The current skill retains it only as balls-and-bins background and explicitly does not accept its printed general non-iid regression proof as a live route.。版本 Devdatt Dubhashi and Desh Ranjan, BRICS Report Series RS-96-25, July 1996. archived report.。页码或卷页 30。 [主来源](https://tidsskrift.dk/index.php/brics/issue/view/2572)
 
 ## 1ca885d3d928 · Coalescence of synchronous couplings
 
@@ -897,6 +925,10 @@
 - 原文位置。p.1 abstract and introduction。
 - 当前用法。当前 determinantal-dependence 技能将其作为 scoped source card，并未借它推出一般确定行列式过程结论。
 - 限域采用。身份一致。原文给出负关联不足以推出 BK 不等式、以及 BK 类的若干非闭包例，故只能作反例/范围警告，不能替代 determinantal measure 的正向闭包定理。依据。反例和范围限制，而非正向工具定理。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Published identity and cited counterexample scope were checked at physical p. 3, Theorem 2.3: the displayed three-coordinate laws are NA but fail BK. It supplies only the boundary 'NA alone is insufficient'. it is neither DPP nor strong-Rayleigh evidence.。版本 Klas Markström, Electronic Communications in Probability 15 (2010), 449–456, DOI 10.1214/ECP.v15-1575.。页码或卷页 8。 [主来源](https://doi.org/10.1214/ECP.v15-1575)
 
 ## 2c39e47ba180 · A Myopic Adjustment Process for Mean Field Games with Finite State and Action Space
 
@@ -1224,6 +1256,10 @@
 - 原文位置。p.1 abstract; p.2 functional-inequality definitions; physical p.5 Theorem 2。
 - 当前用法。probability-determinantal-dependence 的 sources 表仅将其列为 scoped use；可用范围是有限 boolean lattice 上、满足 SCP/强 Rayleigh 的可逆局部链。
 - 限域采用。摘要和 Theorem 2 给出 SCP 的 intrinsic modified log-Sobolev inequality；strong Rayleigh 是充分而非所需的唯一负依赖条件。不得泛化到任意 DPP、非齐次测度或任意链。依据。SCP/strong-Rayleigh 性质与论文构造的 normalized flip-swap walk。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Reread the abstract and physical pp. 5–6. The live finite Boolean-lattice component is the modified log-Sobolev/concentration interface under SCP for the paper's specified reversible flip-swap dynamics. strong Rayleigh is one sufficient route to SCP. It does not follow from NA alone and does not control BK witness unions.。版本 Jonathan Hermon and Justin Salez, arXiv:1902.02775v2, 26 Feb 2020. archived preprint.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1902.02775v2)
 
 ## 444d583231bf · Verified Error Bounds for All Eigenvalues and Eigenvectors of a Matrix
 
@@ -1611,6 +1647,10 @@
 - 当前用法。probability-brownian-potential-fractals sources.md:116 仅以 worker 文件名和 SHA-256 指向该源。
 - 背景或历史记录。可追溯性匹配，但版本须限缩：本地 PDF 是 2000 arXiv v1；路径名中的“2002”不是该 PDF 的 arXiv 版本日期。该行未实际调用解析性交叉指数结论。依据。无现行定理依赖。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rechecked Proposition 4.1 (physical pp. 10–13): the h-process coupling has exponentially small failure only under the exact shared-terminal-segment and accessible-boundary hypotheses recorded in the skill.。版本 arXiv:math/0005295v1 (31 May 2000), 24 physical pages. published Acta Math. 189 (2002), 179–201。页码或卷页 24。 [主来源](https://arxiv.org/abs/math/0005295v1)
+
 ## 670ed164d671 · A Complete Semidefinite Algorithm for Detecting Copositive Matrices and Tensors
 
 - 原件。arXiv:1711.03704v1 (2017-11-10), 16 pages。PDF 物理页 1, 2, 16。SHA-256 670ed164d67187902b733f4ac74f5f71a38b6bad7a3680dc08f5a295a17da29b。
@@ -1640,6 +1680,10 @@
 - 原文位置。p.1 abstract and arXiv masthead.。
 - 当前用法。probability-brownian-potential-fractals sources.md:236 仅以文件名和 SHA 指向该源。
 - 背景或历史记录。身份匹配：p.1 为 Benjamini–Burdzy–Chen 的 shy coupling 预印本，摘要限制于其所研究的 Markov coupling 类；现行行没有采纳一个超范围的耦合结论。依据。无现行定理依赖。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rechecked Theorem 4.1(ii) (physical pp. 21–23): the non-shy conclusion requires bounded strictly convex D, the reflected common-filtration setup, and sublinear displacement quadratic variation. it is not a general coupling assertion.。版本 arXiv:math/0509458v1 (20 Sep 2005), 34 physical pages. published Probab. Theory Relat. Fields 137 (2007), 345–377。页码或卷页 34。 [主来源](https://arxiv.org/abs/math/0509458v1)
 
 ## 6823eca2545a · Convex semi-infinite programming algorithms with inexact separation oracles
 
@@ -1751,6 +1795,10 @@
 - 当前用法。probability-brownian-potential-fractals sources.md:164 仅以文件名和 SHA 指向来源。
 - 背景或历史记录。身份匹配：p.1 证明二维 Brownian trace 内 Jordan arcs 的 labyrinth dimension 为2 a.s.；该行没有把这一二维结论用作其他维度、势论或耦合模型的现行规则。依据。无现行定理依赖。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rechecked the conditional finite-surgery construction around Lemmas 2.3–2.8 (physical pp. 8–16): its conclusion remains conditional on the named P-path, no-local-double-cut, and exact-gauge hypotheses.。版本 Archived 35-page University of Washington author manuscript. published Probability and Mathematical Statistics 15 (1995), 165–193 (pagination/byte identity not asserted)。页码或卷页 35。 [主来源](https://www.math.uni.wroc.pl/~pms/files/15/HTML/15.14.abs.html)
+
 ## 761b4047d749 · Covering a compact space by fixed-radius or growing random balls
 
 - 原件。ALEA 19 (2022), pp.755–767, 13 pages。PDF 物理页 1, 2, 13。SHA-256 761b4047d749b429848df02d7ddbb3062fc780312e157918e8c65a65ac7678e2。
@@ -1802,6 +1850,10 @@
 - 需修正。原文摘要确称对有界开集外构型条件下的 generalized Ginibre 条件测度为显式权的正交多项式系综；但快照中指向的 references/cards/EXSRC-77e019f8e1fee753.md 和 PDF 证据对象均不存在，故没有可审计的实际使用、条件或限制。依据。若恢复使用，须明确 generalized Fock projection、外部构型条件及条件核/权的定理定位。
 - 现行复核。scoped-reference。已登记 Fock 投影、窗口条件和原文页位。 [Ginibre](../../probability-determinantal-dependence/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Reread physical pp. 1 and 4–5, including Theorem 1.5 and Corollary 1.6. The live conditional-OPE use is restricted to the stated generalized Fock projection DPP, bounded region and rigidity hypotheses. the product formula additionally requires radial phi and 0 in the region.。版本 Alexander I. Bufetov and Yanqi Qiu, arXiv:1608.03736v2, 27 Apr 2017. archived preprint.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1608.03736v2)
+
 ## 783dff58d54a · A Slightly Lifted Convex Relaxation for Nonconvex Quadratic Programming with Ball Constraints
 
 - 原件。arXiv:2303.01624v2; title page revised 2023-10-31。PDF 物理页 12, 14, 22。SHA-256 783dff58d54a2ee6872a6ce2c663428037d10d7f9f61cec6336ae903f4945048。
@@ -1827,6 +1879,10 @@
 - 需修正。摘要支持 strong Rayleigh/CNA+ 与 Sampford/Pareto sampling 的结论；但快照内相应 source card 和 PDF object 均缺失，无法确定技能实际取用的是哪一条定理或是否满足抽样模型前提。依据。若启用，需明确强 Rayleigh generating polynomial、条件化事件及具体采样设计。
 - 现行复核。scoped-reference。已登记独立输入、条件事件的正概率及定理页位。 [强 Rayleigh](../../probability-determinantal-dependence/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Reread the abstract and physical pp. 9–10. The live result preserves strong Rayleigh under the paper's independent 0–1 input families after positive-probability disjointness conditioning. the sampling applications stay conditional on their design. It is not generic NA/CNA and gives no BK inequality.。版本 Petter Brändén and Johan Jonasson, Negative Dependence in Sampling, Scandinavian Journal of Statistics 39 (2012), 830–838, DOI 10.1111/j.1467-9469.2011.00766.x. archived 19-page manuscript layout.。页码或卷页 19。 [主来源](https://doi.org/10.1111/j.1467-9469.2011.00766.x)
+
 ## 7b689a4d6922 · Regular variation of fixed points of the smoothing transform
 
 - 原件。HAL hal-02487852v1 (2020); published SPA 130 (2020), 4104–4140。PDF 物理页 5, 6。SHA-256 7b689a4d692222ec2e3052f2059df7b1fe4e51a98632d1ca71cdfe8e35e92c67。
@@ -1842,6 +1898,10 @@
 - 原文位置。§2 data/examples pp.6–8; covariance comparison beginning p.47。
 - 当前用法。queueing-heavy-traffic 技能将其限作四/五维 SRBM 正再生而流体路径发散的反例及协方差依赖，不外推到队列网络。
 - 引用与范围相符。p.8 陈述五维 alpha=1.28020 SRBM 的正再生/发散流体路径，p.47 回到固定 drift/reflection 的协方差比较；现行卡片保留数值阈值为原文陈述而非独立区间证明，范围正确。依据。文中完全-S 反射矩阵、指定 drift/covariance 与 predator–prey capture-tail 估计。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current scope is only the fixed beta>=3 analytic capture-to-four-dimensional stopping argument, with its stated SRBM data. The four/five-dimensional recurrence examples, numerical thresholds, and covariance comparison remain background and do not transfer to queueing networks.。版本 Queueing Systems 110, article 48 (2026). DOI 10.1007/s11134-026-10006-5。页码或卷页 58。 [主来源](https://doi.org/10.1007/s11134-026-10006-5)
 
 ## 7d0a6788b11f · Time-uniform Chernoff bounds via nonnegative supermartingales
 
@@ -1860,6 +1920,10 @@
 - 需修正。原文确研究 half-plane property、尤其 homogeneous multiaffine generating polynomials；但相应 source card/PDF object 在快照中不存在，无法从现行仓库判定具体使用（稳定性、Rayleigh 或 matroid 分支）与前提。依据。若恢复使用，需指定所用定理及多仿射齐次生成多项式/半平面非零条件。
 - 现行复核。scoped-reference。已登记半平面转换与单向拟阵支撑结论。 [半平面多项式](../../probability-determinantal-dependence/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Reread Theorem 1.1 (p. 4), Theorem 7.1 (p. 46), the determinant section (p. 50), and Theorem 10.2 (p. 64). The live component is the right-half-plane HPP convention plus its one-way matroid-support/determinant/permanent constructions. It does not make every matroid basis polynomial stable or create a general DPP/BK result.。版本 Choe, Oxley, Sokal, and Wagner, arXiv:math/0202034v2, 4 Dec 2002. archived preprint.。页码或卷页 111。 [主来源](https://arxiv.org/abs/math/0202034v2)
+
 ## 7d81d08341e1 · On Positive Recurrence of Constrained Diffusion Processes
 
 - 原件。arXiv:math/0501018v1 (2005); published Ann. Probab. 29(2) (2001)。PDF 物理页 9, 10, 20。SHA-256 7d81d08341e14b89b21b4f85b851d29cc25c3867f59e65a44df5d04f3ad7adac。
@@ -1868,6 +1932,10 @@
 - 当前用法。queueing-heavy-traffic 技能用于多面锥约束扩散在 Lipschitz Skorokhod map、内向 drift、椭圆性下的正再生/唯一不变律。
 - 引用与范围相符。p.9 主定理与现行四个条件相符；现行卡片没有把 constrained-diffusion 定理误写为 queueing network 正 Harris 再生。依据。良定义全局 Lipschitz Skorokhod map、全局 Lipschitz系数/有界 sigma、漂移在 C(delta)、一致非退化。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Preprint reread. Current dependency is the deterministic constrained-ODE decay/drain route in Theorem 3.2, physical pp. 10–12, and its hitting-time Lyapunov use. Do not import its constrained-diffusion recurrence or invariant-law conclusion as a queueing-network result.。版本 arXiv:math/0501018v1 (2005-01-02), preprint of Annals of Probability 29(2) (2001), 979–1000。页码或卷页 30。 [主来源](https://arxiv.org/abs/math/0501018v1)
+
 ## 7df23d50dc92 · Pseudo-conservation laws in cyclic-service systems
 
 - 原件。J. Applied Probability 24 (1987), 949–964。PDF 物理页 7, 14。SHA-256 7df23d50dc922a7748eab69e56176f5ae9557466ac791f58f57255381996d660。
@@ -1875,6 +1943,10 @@
 - 原文位置。Theorem 1 pp.955–958; Theorem 2 p.962。
 - 当前用法。queueing-heavy-traffic 技能只用循环 polling 的 workload decomposition 与混合策略 pseudo-conservation law 作均等待时间校验。
 - 引用与范围相符。抽查页显示分解证明和 Theorem 2 残余工作计算；现行卡片保留 Poisson arrivals、固定循环、切换时间及 NE/SE 系数，未声称解决一般 PGF 或 fluid limit。依据。平稳遍历单服务器循环系统、独立 Poisson 到达、给定服务/切换矩及文中策略。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current dependency: Theorem 1 workload decomposition on physical pp. 7–10 and Theorem 2 pseudo-conservation identity on pp. 14–15, only for the paper's stationary cyclic Poisson polling model with stated service and switch-over gates. It controls selected mean-waiting-time combinations, not a general joint PGF.。版本 Journal of Applied Probability 24(4) (1987), 949–964. DOI 10.2307/3214218。页码或卷页 16。 [主来源](https://doi.org/10.2307/3214218)
 
 ## 7fe9e8a108b8 · Amenable cones: error bounds without constraint qualifications
 
@@ -1960,6 +2032,10 @@
 - 需修正。原文摘要确有 sampled kernels completeness、conditioning preserves determinantal property 的关键引理；但所指 source card/PDF object 缺失，故无法核定技能到底用 completeness、conditional DPP 还是 local-kernel lemma。依据。若恢复使用，需指定 self-adjoint reproducing kernel、局部有界 Borel 条件化及 Theorem 1.4/Lemma 1.9 或 1.10 的具体接口。
 - 现行复核。scoped-reference。已登记正压缩与投影过程各自适用的定理。 [条件核](../../probability-determinantal-dependence/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Published identity and cited scope were checked at physical pp. 7, 10, and 28: Theorems 1.4/1.6 and Lemma 1.9 require a self-adjoint locally trace-class positive contraction, while completeness adds an orthogonal-projection hypothesis. The review preserves these conditions and makes no unrestricted ergodicity or BK transfer.。版本 Bufetov, Qiu, and Shamov, Journal of the European Mathematical Society 23 (2021), 1477–1519, DOI 10.4171/JEMS/1038.。页码或卷页 43。 [主来源](https://doi.org/10.4171/JEMS/1038)
+
 ## 85720190328b · Concentration Bounds for Geometric Poisson Functionals: Logarithmic Sobolev Inequalities Revisited
 
 - 原件。arXiv:1504.03138v1 (50-page preprint)。PDF 物理页 1, 2。SHA-256 85720190328bf6d27eec1e857b8d782e1c5f55bc30b06d12620351ff45a2fa8d。
@@ -1991,6 +2067,10 @@
 - 原文位置。摘要与§1。
 - 当前用法。determinantal-dependence 将其列为 scoped use。
 - 限域采用。摘要确立 tournament SSP 的负关联及条件负关联，并说明存在不具负关联的 SSP 反例；因此不能把结论推广到任意 Srinivasan sampling process 或 DPP。依据。只在论文定义的 TSSP、以及所述条件化结构下取得负关联。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Published identity and cited scope were checked from the archived pp. 1–3: the results concern tournament Srinivasan sampling processes with their tree/match-order structure and include a non-NA SSP example. It is a model-specific boundary, not a theorem about arbitrary SSPs or DPPs.。版本 Josh Brown Kramer, Jonathan Cutler, and A. J. Radcliffe, Combinatorics, Probability and Computing 20 (2011), 347–361, DOI 10.1017/S0963548311000095. archived 13-page manuscript.。页码或卷页 13。 [主来源](https://doi.org/10.1017/S0963548311000095)
 
 ## 89977bf85e23 · Uniform Chernoff and Dvoretzky-Kiefer-Wolfowitz-type Inequalities for Markov Chains and Related Processes
 
@@ -2057,6 +2137,10 @@
 - 原文位置。摘要、Proposition 1 与 Theorem 1。
 - 当前用法。queueing-heavy-traffic 条目只以“use/identity”索引此来源。
 - 限域采用。原文研究 MaxWeight 广义交换机、无 complete resource pooling、可相关到达；Theorem 1 给特定线性队长稳态均值的渐近紧界，依赖 SSC 与模型中的容量面。它不是一般队列网络的重交通公式。依据。须逐一验证 generalized-switch/MaxWeight、重交通参数、稳定性、SSC 与权重所在指定 face 的条件。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current dependency: Theorem 1, physical p. 9, supplies selected non-CRP heavy-traffic mean combinations after the repaired covariance and uniform SSC interface. It does not identify individual means, a joint stationary law, or a transform.。版本 Mathematics of Operations Research 47(4) (2022), 3129–3155. DOI 10.1287/moor.2021.1248。页码或卷页 45。 [主来源](https://doi.org/10.1287/moor.2021.1248)
 
 ## 8c541dc0bb43 · Poisson Stochastic Integration in Banach Spaces
 
@@ -2158,6 +2242,10 @@
 - 当前用法。determinantal-dependence 将其列为 scoped use。
 - 限域采用。摘要明确的 BK 不等式范围是离散 determinantal process 中由 simple points 生成的 increasing events；不能省略离散性、事件单调性或 simple-point 条件。依据。调用应逐一验证离散 DPP 核与事件生成条件，不能迁移到连续一般 DPP。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-determinantal-dependence@447309ba7d42d06313d85828ab73425383b90f8d5dc584c1df161c6ac6658205。
+- 处置依据。Reread physical pp. 1–3 and Theorem 3 at pp. 16–17. The live boundary is BK for increasing events generated by simple points in the paper's discrete DPP setting. It does not cover arbitrary witnesses or weighted UST events.。版本 André Goldman, arXiv:1905.03579v5, 3 May 2022. archived preprint.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1905.03579v5)
+
 ## 96ba41b14434 · Strong duality in conic linear programming: facial reduction and extended duals
 
 - 原件。arXiv:1301.7717v3 (2013-07-19; PDF title-page date 2018-10-09)。PDF 物理页 1, 2。SHA-256 96ba41b1443459510b343446f52d296299ff67f68ad3b1a9e9c0a41a4b7628ae。
@@ -2217,6 +2305,10 @@
 - 当前用法。`probability-queueing-heavy-traffic` labels it `legacy / no new method ID`; its source card uses it only to distinguish deterministic bounded-trajectory stability from stochastic positive recurrence.。
 - 限域采用。Match. Theorem 1 is an undecidability result for a deterministic multiclass buffer-priority model; it does not yield a heavy-traffic stationary theorem.。依据。Theorem 1 and the paper's deterministic stability definition.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Preprint reread for scope. Theorem 1, physical p. 7, is an undecidability result for deterministic multiclass networks with a static buffer-priority policy and its own bounded-trajectory stability definition. It is retained as context only, not as a positive-Harris-recurrence or ordinary-priority theorem.。版本 arXiv:0708.1034v2 (2009-11-19). Annals of Applied Probability 19(5) (2009), 2008–2037. DOI 10.1214/09-AAP597。页码或卷页 31。 [主来源](https://doi.org/10.1214/09-AAP597)
+
 ## 9b2f026174c4 · Limit Theorems for Combinatorial Structures via Discrete Process Approximations
 
 - 原件。Random Structures & Algorithms 3(3) (1992) official scan。PDF 物理页 1, 4, 5。SHA-256 9b2f026174c43847215507aabf1b710b57e8fa85a6c27434f084a4b8885576ec。
@@ -2243,6 +2335,10 @@
 - 原文位置。physical pp.6–7, Theorem 1。
 - 当前用法。`probability-queueing-heavy-traffic` registers it as G12.01; its associated source card limits use to functional weak limits for the multiple-channel model, not stationary-law conclusions.。
 - 限域采用。Match and scoped. Theorem 1 separates finite, positive-infinite and negative-infinite scaled-drift regimes; the negative-drift conclusion invokes continuous-path support. This is not a stationary or total-variation theorem.。依据。Theorem 1 and its reflection-map/weak-convergence argument.。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current dependency: Theorem 1, physical pp. 6–7, gives the finite-horizon reflection/process-limit interface with a separate continuous-limit C-tightness gate in part (c). It is not a stationary or total-variation convergence theorem.。版本 Iglehart–Whitt, Advances in Applied Probability 2(2) (1970), 355–369. local scan of article。页码或卷页 15。 [主来源](https://purl.stanford.edu/gf966tw7968)
 
 ## 9c442ea403ea · Random Coverage from Within with Variable Radii, and Johnson–Mehl Cover Times
 
@@ -2324,6 +2420,10 @@
 - 当前用法。`probability-queueing-heavy-traffic` registers it as G11.04; its evidence card uses it only for polling systems satisfying Resing's branching property and distinguishes every-state from state-zero immigration.。
 - 限域采用。Match and correctly scoped. The branching embedding/stationary PGF theorems require the source's cyclic polling, Poisson-arrival, service-discipline and branching-property setup; they do not cover 1-limited/Bernoulli disciplines in general.。依据。Theorems 1–5 and Property 1.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current dependency: Property 1 and Theorems 3–5, physical pp. 9–14, give the polling-epoch multitype-branching representation, distinct positive versus zero switch-over immigration, and the stated ergodicity gate. They do not apply automatically to 1-limited service or arbitrary-time queues.。版本 Queueing Systems 13(4) (1993), 409–426. DOI 10.1007/BF01149263。页码或卷页 18。 [主来源](https://doi.org/10.1007/BF01149263)
+
 ## a2ac6859f090 · Normal Approximation on Poisson Spaces: Mehler's Formula, Second Order Poincare Inequalities and Stabilization
 
 - 原件。arXiv:1401.7568v1 (2014-01-29); later PTRF publication not assumed version-equivalent。PDF 物理页 1, 2。SHA-256 a2ac6859f0908f889f468fd119adc27f0daab07284180bda080deee0c57dd7d8。
@@ -2355,6 +2455,10 @@
 - 原文位置。physical p.1 abstract; p.12 Proposition 2; pp.17–23 Theorem 1 proof; p.30 moment verification。
 - 当前用法。`probability-queueing-heavy-traffic` registers it as G11.01; its source card uses steady-state mean and state-space-collapse moment bounds only for the fixed-size input-queued MaxWeight switch, and rejects an inference to joint-limit uniqueness.。
 - 限域采用。Match and correctly scoped. Proposition 2 gives the perpendicular moment bound and Theorem 1 the mean total-queue heavy-traffic limit under iid bounded-arrival, face/interiority, fixed-n assumptions. It is not a joint weak-limit or boundary-measure uniqueness theorem.。依据。Proposition 2, Lemma 5, and Theorem 1.。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Preprint reread. Current dependency: Proposition 2, physical pp. 12–15, supplies stationary moment SSC for the specified input-queued MaxWeight switch, and Theorems 1–2, pp. 17–25, supply the total-mean asymptotic. Neither yields a joint weak limit or transform uniqueness.。版本 arXiv:1503.05872v3 (2015-06-10). Stochastic Systems 6(1) (2016), 211–250. DOI 10.1214/15-SSY193。页码或卷页 30。 [主来源](https://doi.org/10.1214/15-SSY193)
 
 ## a83329d2453f · Carcara: An efficient proof checker and elaborator for SMT proofs in the Alethe format
 
@@ -2504,6 +2608,10 @@
 - 当前用法。probability-queueing-heavy-traffic lists it as the scoped G10.02/G10.03 source for BAR heavy-traffic steady-state analysis.。
 - 限域采用。正式卷期为 2025。物理页 1 标注 2024 年在线日期。Theorem 5.1 的稳态重交通用途保留为背景。依据。§6.1 的残余状态事件 Palm BAR 仍依赖稳态律、事件强度和并列事件的顺序条件。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current dependency is only the stationary residual-state event-Palm BAR in Section 6.1, under an existing stationary law and exact event-intensity and tie-order conditions. Theorem 5.1 stationary heavy traffic is retained as background, not an operational transfer.。版本 Stochastic Systems 15(1) (2025), 1–49. DOI 10.1287/stsy.2023.0011。页码或卷页 49。 [主来源](https://doi.org/10.1287/stsy.2023.0011)
+
 ## b7592e844240 · The Bellman Functions of the Carleson Embedding Theorem and the Doob's Martingale Inequality
 
 - 原件。arXiv:1411.5408v3 (2015), 18 pages。PDF 物理页 1, 2。SHA-256 b7592e844240da1c74f950278dc3e2814138378d0061f5619740284cea8a8f29。
@@ -2570,6 +2678,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。scoped-reference。statement。
 - 本次依据。The frozen bibliographic-identity hold is obsolete and contradicted by the actual scan: it is J. G. Dai, On positive Harris recurrence of multiclass queueing networks: a unified approach via fluid limit models, Annals of Applied Probability 5(1) (1995), 49--77. The 29-page scan rehashes correctly and its rendered first page gives the title/author. The current queueing skill identifies it as W14-008 and already records the conditional actual-fluid-limit-to-positive-Harris interface; it no longer relies on a title-free table row.。定位。Dai, title/abstract physical p.1; Theorem 3.1 p.12, Theorems 4.1--4.2 pp.18--20; current probability-queueing-heavy-traffic/evidence/W14/cards/W14-008.md and references/method.md.。全卷 29 页。后续条件。No new adoption. Preserve Dai's full primitive, state, compactness, uniform-integrability and spread-out assumptions; a trajectory only in a larger associated fluid-model set is insufficient.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current dependency: Theorems 3.1, 4.1 and 4.2, physical pp. 12 and 18–20, transfer stability of the actual fluid-limit model to positive Harris recurrence only with the full primitive, compactness, uniform-integrability, work-conservation, and spread-out assumptions. A larger associated-fluid trajectory is insufficient.。版本 Dai, Annals of Applied Probability 5(1) (1995), 49–77. DOI 10.1214/aoap/1177004828. local scanned article。页码或卷页 29。 [主来源](https://doi.org/10.1214/aoap/1177004828)
+
 ## ba2136b0727e · Extrapolation of Solvability of the Regularity and the Poisson Regularity Problems in Rough Domains
 
 - 原件。arXiv:2306.06185v2, 6 Dec 2023, 48 pages。PDF 物理页 1, 4, 6, 18, 19, 27。SHA-256 ba2136b0727e6a0914d75f6d5525f2855be3c24ca477006b0833d250120b6bbe。
@@ -2625,6 +2737,10 @@
 - 当前用法。The cited line gives only the source-PDF identity for a Brownian/potential-fractals skill.。
 - 背景或历史记录。context only: identity and version match the local PDF; no active theorem transfer occurs in the cited line.。依据。None at the cited location.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rechecked Theorem 4.1 and Lemma 4.1 (physical pp. 16–18): the normalized generalized Poisson kernel is only a stopped/local martingale in the specified finitely connected analytic-boundary Loewner setup.。版本 arXiv:math/0610304v3 (21 Apr 2008), 65 physical pages. Ann. Probab. 36(2) (2008), 467–529。页码或卷页 65。 [主来源](https://arxiv.org/abs/math/0610304v3)
+
 ## c02507d859f4 · Speed and Concentration of the Covering Time for Structured Coupon Collectors
 
 - 原件。44-page author accepted manuscript; cited as Annals of Applied Probability 52 (2020), 433--462。PDF 物理页 1, 2。SHA-256 c02507d859f430043a836bff72a542fcffd6b2d29eca7177438378c259665884。
@@ -2676,6 +2792,10 @@
 - 当前用法。The cited line is an identity-only source-PDF entry for Brownian/potential-fractal materials.。
 - 背景或历史记录。context only: the local paper proves a dimension statement for Brownian cut times in d=2,3 in terms of an intersection exponent, but the active line does not invoke it.。依据。None in the cited line.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rechecked Theorem 1.1 and its dimension consequence (physical pp. 3–8): the cut-time/cut-point dimensions are tied to the d=2,3 Brownian nonintersection exponent and do not yield a generic path statement.。版本 Electron. J. Probab. 1 (1996), paper 2, 1–20. archived journal copy。页码或卷页 20。 [主来源](https://doi.org/10.1214/EJP.v1-2)
+
 ## c27d3d2bbb3b · On the Behaviour of Trajectories and the Ergodic Hypothesis for Quadratic Mappings of a Simplex
 
 - 原件。Russian Math. Surveys 33:6 (1978), pp.265--266; local 2-page scan。PDF 物理页 1, 2。SHA-256 c27d3d2bbb3b4b54609f28be9854049dcf7bd6038eb771df5724d3646453c634。
@@ -2726,6 +2846,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。scoped-reference。statement。
 - 本次依据。The frozen source-table-only status is obsolete. The 20-page published paper rehashes correctly; pp.5--8 state the fluid-stability definition, forward stochastic transfer and max-of-linear drainage lemma, and pp.11--14 establish the Lu--Kumar boundary. Current queueing method text already gives the narrow reentrant-line Lyapunov interface and distinguishes fluid instability from stochastic transience. One citation precision note remains: printed Theorem 5.1 says m2+m4>1 (p.11), while its proof p.13 separately shows equality produces a periodic, hence unstable, fluid solution; current wording should cite theorem-plus-proof rather than call the inclusive boundary the literal theorem statement.。定位。Dai--Weiss, Definition 1.3/Theorem 1.1 physical p.5; Lemma 3.2 and three-buffer proof pp.7--8; Theorem 5.1 p.11 and equality periodicity p.13; current probability-queueing-heavy-traffic/evidence/W14/cards/W14-010.md.。全卷 20 页。后续条件。No new adoption. Retain actual route, nonidling/fluid equations and Theorem 1.1 primitive assumptions for positive-Harris transfer; resolve the theorem/proof attribution note when editing the canonical card.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-queueing-heavy-traffic@fd236024b2b71e8c9c36d598b270df4bb07a043fa2c2830967a2eeb7f41b00ea。
+- 处置依据。Current dependency: Lemma 2.2 and Theorem 3.1, physical pp. 6–8, give the max-of-linear workload drainage certificate for the three-buffer reentrant line. Theorem 1.1, p. 5, has separate stochastic positive-Harris assumptions. The four-buffer unstable-policy construction is not a proof that every policy or stochastic network is unstable.。版本 Mathematics of Operations Research 21(1) (1996), 115–134. DOI 10.1287/moor.21.1.115。页码或卷页 20。 [主来源](https://doi.org/10.1287/moor.21.1.115)
+
 ## c6dace1707fa · Effective Perturbation Theory for Simple Isolated Eigenvalues of Linear Operators
 
 - 原件。local author manuscript dated 20 Dec 2018, 21 pages; later JOT 81(1) (2019), 175--194。PDF 物理页 1, 2。SHA-256 c6dace1707facd7560c748825b4e9b2fad298ecd7b2c4628f6d859119fe1b392。
@@ -2761,6 +2885,10 @@
 - 当前用法。The cited line is only a source-PDF identity entry for Brownian/potential-fractal materials.。
 - 背景或历史记录。context only: the PDF identifies the Lawler--Schramm--Werner two-sided-exponent paper and states its planar Brownian scope. No current theorem transfer is made in the cited line.。依据。None in the cited line.。
 
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rechecked Theorem 3.1 (physical pp. 6–9): the derivative-moment bound uses the killed-Jacobi eigenfunction and is restricted to kappa>0, positive weights, x in (0,1), and the pre-swallowing stopping regime.。版本 arXiv:math/0005294v1 (31 May 2000), 15 physical pages。页码或卷页 15。 [主来源](https://arxiv.org/abs/math/0005294v1)
+
 ## c99b1f570d8f · Basic properties of SLE
 
 - 原件。arXiv:math/0106036v4, 20 Jan 2004; Annals of Mathematics 161 (2005)。PDF 物理页 1。SHA-256 c99b1f570d8f7f2ad3aec13cdd918d81050f8cdac50bc6296e1790c06bafb622。
@@ -2768,6 +2896,10 @@
 - 原文位置。PDF p.1 title, authors, arXiv version and abstract.。
 - 当前用法。现行位置仅保存该 PDF 的 SHA-256 作为 SLE 来源索引，未以其推出当前技能中的可操作结论。
 - 背景或历史记录。身份与版本匹配；该行是文献/溯源条目，不是对 SLE 定理的现行依赖。依据。无现行方法依赖。
+
+- 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rechecked Lemma 6.2 and Theorem 6.1 (physical pp. 23–28): boundary non-hitting/simple-trace use chordal H SLE with hydrodynamic normalization and the restricted kappa<=4 regime. no unrestricted SLE trace claim follows.。版本 arXiv:math/0106036v4 (20 Jan 2004), 51 physical pages. Ann. Math. 161 (2005), 879–920。页码或卷页 51。 [主来源](https://arxiv.org/abs/math/0106036v4)
 
 ## cd55a9e0f1e0 · Invariant Wedges for a Two-Point Reflecting Brownian Motion and the Hot Spots Problem
 

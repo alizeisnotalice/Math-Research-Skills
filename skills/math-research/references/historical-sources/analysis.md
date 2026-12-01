@@ -300,6 +300,10 @@
 - 适用范围。The circle-valued topological-degree setting does not yield positive scalar tensor kernels or the soft-square supremum claim of F02.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Degree and weighted Fourier-coefficient statements for continuous circle-valued functions. no positive tensor kernel or soft-square conclusion.。版本 arXiv:1003.5747v1 (2010-03-30. local preprint displays manuscript date 2018, 15 pages)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1003.5747)
+
 ## The class of Clifford-Fourier transforms
 
 - 原件 9be9c3d5ba89bc37ea298b506cd63621a4344288f0f16a4a943c7dade91fcf8e。arXiv:1101.1793v1, 10 January 2011, local 30-page preprint。物理页 1, 2。
@@ -307,6 +311,10 @@
 - 邻近材料。The paper characterizes a class of solutions to the Clifford-Fourier kernel PDE system under its Clifford-algebra assumptions.。
 - 适用范围。PDE solutions in a Clifford algebra do not establish positivity or L1 Fourier factorization for the scalar tensor kernels of F02.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Classifies Clifford-Fourier PDE kernels under Clifford-algebra assumptions. no scalar L1 factorization, Fourier-positivity, or soft-square claim follows.。版本 arXiv:1101.1793v1 (2011-01-10. local assigned PDF, 30 pages)。页码或卷页 30。 [主来源](https://arxiv.org/abs/1101.1793)
 
 ## Behavior of weak type bounds for high dimensional maximal operators defined by certain radial measures
 
@@ -327,6 +335,10 @@
 - 适用范围。This is a geometric-measure result with Borel and Hausdorff-dimension hypotheses. It does not validate the Hilbert–Schmidt radial layer or square-envelope estimates in the current F03 route.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The planar radial-projection dimension lower bound uses Hausdorff-dimension hypotheses on two sets. It has no common operator, measure-space kernel, or layer-sum conclusion with F03.。版本 arXiv:2508.18228 (2025 preprint), 15 pages.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2508.18228)
+
 ## Multiple Orthogonal Polynomials on the Ball and Radial Extensions
 
 - 原件 7b54997ce58d18a75769a0ece35ef345938deea7e29cc4b3e8e2661cb576afcf。2026 preprint, 26 pp.; local PDF has no arXiv identifier on first page。物理页 1, 2。
@@ -334,6 +346,10 @@
 - 邻近材料。Constructs multivariate orthogonal polynomial bases. It supplies no Hilbert–Schmidt radial-layer square envelope.。
 - 适用范围。The source concerns its Jacobi–Piñeiro radial weights and spherical-harmonic construction.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The preprint constructs multiple orthogonal polynomials on the ball from Jacobi-type radial and spherical-harmonic factors. The current F03 skill has no use of its orthogonality system, and the paper supplies no Hilbert–Schmidt layer square-envelope transfer.。版本 arXiv:2606.03446 (2026 preprint), 26 pages.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2606.03446)
 
 ## Analytic Schur multipliers
 
@@ -527,6 +543,10 @@
 - 适用范围。Disjointness preservation in commutative Banach algebras is distinct from Hahn–Banach separation and support-function certificates in M02.。
 - 相关技能。[math-m02-separation-support-certificate](../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: its separating maps preserve zero products in commutative Banach algebras and establish automatic continuity or maximal-ideal-space consequences. This is not the finite-dimensional closed-convex-set versus exterior-point strict hyperplane certificate implemented by the routed skill.。版本 arXiv:1111.5922v1 preprint (2011-11-25)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1111.5922)
+
 ## Extremizer Stability of Higher-order Hardy–Rellich Inequalities for Baouendi–Grushin Vector Fields
 
 - 原件 8d0eb5c5ab1ae895a031719f593550e1366207f32c9fd60e2880c461ddc7efb0。2025 manuscript, 38 physical pages。物理页 1, 2。
@@ -653,3 +673,7 @@
 - 邻近材料。The manuscript proposes a broad calculus for finite sums, periodic weights, asymptotic analysis and summability extensions.。
 - 适用范围。A proposed summability framework does not provide N04's layerwise error budget or entropy-descent hypotheses. Individual transformation rules need separate proof-level checks before use.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。This develops a general calculus of summability, asymptotics, information, and finite differences. Its use of summability is not the summable additive error in a bounded-below potential recursion required by N04, and no reusable descent certificate was found.。版本 arXiv:1209.5739v1 (25 Sep 2012. local title page dated 27 Nov 2024), 137-page preprint.。页码或卷页 137。 [主来源](https://arxiv.org/abs/1209.5739v1)

@@ -1283,6 +1283,10 @@
 - 适用范围。The result concerns Elliott--Kalton strategies and super-square-integrable controls, not a free-energy variational identity. Its weak DPP should not be promoted to a strong DPP or applied without its BSDE integrability assumptions.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Weak dynamic programming for unbounded-control zero-sum SDE games, outside the Gibbs entropy-duality interface.。版本 arXiv:1210.2788v2 (2013-03-13)。页码或卷页 42。 [主来源](https://arxiv.org/abs/1210.2788v2)
+
 ## Finite Free Probability and S Transforms of Compact Jacobi Processes
 
 - 原件 be663158dbae0d8966b1e97464b3d8f17b3718e7706d177600c83b6b2134a5f9。arXiv:2511.02758v4 (7 Sep 2026; source PDF)。物理页 1, 2。
@@ -1298,6 +1302,10 @@
 - 邻近材料。It proves cost one for quotients H/H^n of non-elementary torsion-free hyperbolic groups at sufficiently large odd exponent, with the stated Burnside-group consequences.。
 - 适用范围。Here cost is the measured-equivalence-relation invariant, unrelated to transport cost or thermodynamic free energy. The theorem has no D03 interface and should remain only an indexed adjacent source.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Cost-one theorem for large-odd-exponent free Burnside groups, unrelated to free-energy analysis.。版本 arXiv:2608.20472 preprint。页码或卷页 15。 [主来源](https://arxiv.org/abs/2608.20472)
 
 ## Free Energy and Complexity of Spherical Bipartite Models
 
@@ -1355,6 +1363,10 @@
 - 适用范围。The theorem is asymptotic, random, and specific to the spherical SK normalization, external-field sequence, and Plefka constraint; it is not a general free-energy inequality.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。TAP-Plefka variational principle for the spherical SK model, model-specific and not a D03 dependency.。版本 arXiv:1802.05782v2 preprint。页码或卷页 30。 [主来源](https://arxiv.org/abs/1802.05782v2)
+
 ## Uniform-in-Time Weak Propagation of Chaos for Consensus-Based Optimization
 
 - 原件 3fb9c4a81386af071a322b5c036fc9b426d32986f3e1c19248541f51af41a687。arXiv:2502.00582v1 (1 Feb 2025; source PDF)。物理页 1, 2。
@@ -1363,6 +1375,10 @@
 - 适用范围。Laplace’s principle is motivational here; the result is a specialized interacting-particle convergence theorem, not a free-energy variational bound for arbitrary reference measures.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Uniform-in-time weak propagation of chaos for consensus-based optimization, not a free-energy duality proof.。版本 arXiv:2502.00582v1 preprint。页码或卷页 37。 [主来源](https://arxiv.org/abs/2502.00582v1)
+
 ## Vanishing-Noise Asymptotics of Donsker--Varadhan Rate Functions on the Circle
 
 - 原件 3f0023ef8f203fcfc660fb959f19f94b9e39e908d78aa4744e55de947ca64c18。local 35-page manuscript; version label absent on cover。物理页 1, 2, 3, 13, 14。
@@ -1370,6 +1386,10 @@
 - 邻近材料。For one-dimensional circle diffusions it compares the small-noise limits of the principal-eigenvalue Legendre form and variational Donsker--Varadhan form, documenting possible discontinuity; Theorem 4.1 gives a specified finite-zero eigenvalue asymptotic.。
 - 适用范围。This is a diffusion LDP problem, not D03's fixed-beta free-energy inequality. Its conclusions depend on the circle coefficients and zero-set assumptions and cannot be recast as a general parameterized free-energy certificate.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Vanishing-noise Donsker-Varadhan asymptotics on the circle, not a Gibbs variational transfer.。版本 Electron. J. Differential Equations 2026, No. 71. DOI 10.58997/ejde.2026.71。页码或卷页 35。 [主来源](https://doi.org/10.58997/ejde.2026.71)
 
 ## Weak Solutions of the Stochastic Landau--Lifschitz--Gilbert Equations with Non-Zero Anisotropy Energy
 
@@ -1571,6 +1591,10 @@
 - 适用范围。The self-normalizer, starting law, Poisson/Stein equation, and SDE hypotheses are integral to the statement; this is not an all-SDE discretization certificate.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Model-specific Euler-Maruyama component: under Assumption 2.1 and stationary initialization, the proof decomposes the invariant-empirical statistic into a martingale difference sum plus an exponentially negligible remainder and obtains the stated self-normalized range x=o(eta^(-1/6)). It does not erase discretization, invariant-law, or time-change conditions.。版本 Bernoulli 28(2) (2022), DOI 10.3150/21-BEJ1372. local 35-page archive is arXiv:2012.04328v4. Published record and cited scope checked.。页码或卷页 35。 [主来源](https://doi.org/10.3150/21-BEJ1372)
+
 ## Cramér type moderate deviation theorems for self-normalized processes
 
 - 原件 603c30fd4e32d8e88733ee32a3b3dd43594a3d572969d27c63b15887a12ed44c。arXiv:1405.1218v5; Bernoulli 22(4) (2016), 2029-2079, DOI 10.3150/15-BEJ719。物理页 1, 4, 5。
@@ -1579,6 +1603,10 @@
 - 适用范围。The independent leave-one-out remainder construction, positivity of 1+D2n, and smallness conditions (2.7)-(2.8) are indispensable. This is not an unconditional theorem for every Studentized statistic.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Context only under H01's 2026-10-07 re-screen: the article proves self-normalized relative-tail results under explicit truncated-moment and perturbation hypotheses, including Studentized nonlinear statistics. Those hypotheses do not replace the generic unstudentized Cramer-array gates.。版本 Bernoulli 22(4) (2016), 2029-2079, DOI 10.3150/15-BEJ719. local 51-page article PDF. Published record and cited scope checked.。页码或卷页 51。 [主来源](https://doi.org/10.3150/15-BEJ719)
+
 ## Cramér type moderate deviations for self-normalized psi-mixing sequences
 
 - 原件 7f48683bb49c37722ed66d3b994965e6a488d3a77439a310ee44595c14311c52。arXiv:1810.01099v2 (28 Mar 2019)。物理页 1, 4, 5。
@@ -1586,6 +1614,10 @@
 - 已有技能。For blocked self-normalized sums of psi-mixing observations, Theorem 2.1 gives explicit relative Gaussian-tail errors in terms of delta_n and gamma_n; the displayed corollary gives tail equivalence only on its stated o(n^((1-alpha)rho/(4+2rho))) range under polynomial mixing decay.。
 - 适用范围。The block choice m=floor(n^alpha), moment assumptions (1.5),(1.7),(1.8), and decay requirements are part of the result. It is not a bound for arbitrary dependent or unblocked studentized data.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Model-specific block self-normalization component: it uses m=floor(n^alpha), k=floor(n/(2m)), the retained block sums Y_j, and psi-mixing controls to expand P(S_k^o/sqrt([S^o]_k)>=x). The block indexing and mixing class cannot be silently converted to beta mixing or iid input.。版本 Journal of Mathematical Analysis and Applications 486(2) (2020), 123902, DOI 10.1016/j.jmaa.2020.123902. local 18-page archive is arXiv:1810.01099v1. Published record and cited scope checked.。页码或卷页 18。 [主来源](https://doi.org/10.1016/j.jmaa.2020.123902)
 
 ## Cramér type moderate deviations for stationary sequences of bounded random variables
 
@@ -1603,6 +1635,10 @@
 - 适用范围。The theorem is for the specified i.i.d. trimmed L-statistic setup and requires trimming, inverse-cdf, and coefficient hypotheses; it is not a black-box robust-statistics bound.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Model-specific heavy-trimmed L-statistic component: the reduction uses iid order statistics together with smoothness of F^{-1} at the two trimming points and smooth L-statistic weights. The result is not a moment-free conclusion for arbitrary self-normalized or triangular sums.。版本 Mathematical Methods of Statistics 25(4) (2016), 313-322, DOI 10.3103/S1066530716040050. local 13-page archive is arXiv:1608.05015v1. Published record and cited scope checked.。页码或卷页 13。 [主来源](https://doi.org/10.3103/S1066530716040050)
+
 ## Cramér-type moderate deviation of normal approximation for unbounded exchangeable pairs
 
 - 原件 781aebaa250add67725ff6192fc5fc817bcbbe42a7e9d90186dac4fcc79151ac。arXiv:1901.09526v2 (23 September 2022)。物理页 1, 3, 4。
@@ -1611,6 +1647,10 @@
 - 适用范围。The theorem requires all four stated tilted-integrability/error assumptions and a range z≤τ₀(θ); it is not a generic consequence of exchangeability.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Model-specific exchangeable-pair component: the normal-tail theorem runs through the regression identity E(Delta|W)=lambda(W+R) and conditional-error controls for unbounded pairs. H01 retains the exchangeability/regression gates. it is not an independent-array theorem.。版本 Bernoulli 29(1) (2023), 274-299, DOI 10.3150/21-BEJ1457. local 28-page archive is arXiv:1901.09526v1. Published record and cited scope checked.。页码或卷页 28。 [主来源](https://doi.org/10.3150/21-BEJ1457)
+
 ## Cramér-type Moderate Deviation Theorems for Nonnormal Approximation
 
 - 原件 2760b700df3b12ce7142ec78ba9c91665d7a16c9dbda83dbe2c4d0ff45bb82d6。arXiv:1809.07966v3 (27 April 2021)。物理页 1, 4, 5。
@@ -1618,6 +1658,10 @@
 - 已有技能。For a target density proportional to exp(-G) and a general Stein identity, its theorem bounds the tail ratio P(W>z)/P(Y>z) through kernel and remainder controls, with exchangeable-pair and Stein-coupling corollaries.。
 - 适用范围。This is a nonnormal target framework only after its monotonicity/growth conditions on g and all kernel/remainder bounds are verified.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Model-specific nonnormal route: the general Stein identity/exchangeable-pair or Stein-coupling proof compares P(W>=x) with the actual limiting tail P(Y>=x), including Curie-Weiss and monomer-dimer examples. It cannot be replaced by 1-Phi(x), nor does exchangeability imply independent-sum assumptions.。版本 Annals of Applied Probability 31(1) (2021), DOI 10.1214/20-AAP1589. local 49-page archive is arXiv:1809.07966v3 final-form manuscript. Published record and cited scope checked.。页码或卷页 49。 [主来源](https://doi.org/10.1214/20-AAP1589)
 
 ## Cramér-type moderate deviations for Euler-Maruyama scheme for SDE
 
@@ -1635,6 +1679,10 @@
 - 适用范围。One must instantiate the local-dependence neighborhoods and exponential controls. The paper’s claims do not license a result for arbitrary dependence.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Model-specific local-dependence component: its Stein-plus-recursion method requires the paper's local dependency-neighborhood and exponential-moment controls before giving a normal relative-tail bound. It does not justify deleting those parameters or using a generic independent-array conclusion.。版本 Annals of Applied Probability 33(6A) (2023), 4747-4797, DOI 10.1214/23-AAP1931. local 51-page archive is arXiv:2112.10946v1. Published record and cited scope checked.。页码或卷页 51。 [主来源](https://doi.org/10.1214/23-AAP1931)
+
 ## Moderate Deviations for Nonlinear Hawkes Processes
 
 - 原件 3ed4c636ca19a156239547200d34b5c3ba81f7c58cc7e28b3536f00faf7bf172。Manuscript dated 10 September 2026。物理页 1, 5, 6。
@@ -1642,6 +1690,10 @@
 - 已有技能。Under a Lipschitz subcritical nonlinear rate with ρ=L‖h‖_1<1 and sublinear growth, it states a functional MDP for centered stationary Hawkes counts with quadratic Brownian action and gives a corrector response formula for long-run variance.。
 - 适用范围。The manuscript relies on nonlinear-Hawkes stability, a process-level LDP, and stated rate/kernel assumptions; its 2026 status/version requires independent publication checking.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Context only: its nonlinear-Hawkes sample-path MDP uses a past-configuration Markov state, Poisson corrector, bounded-jump martingale, and exponentially negligible boundary remainder. These are process-specific MDP ingredients, not H01's scalar normal relative-tail conclusion.。版本 arXiv:2609.10203v1 (2026-09-09 preprint. local 28-page PDF).。页码或卷页 28。 [主来源](https://arxiv.org/abs/2609.10203)
 
 ## Moderate Deviations for the SSEP with a Slow Bond
 
@@ -1651,6 +1703,10 @@
 - 适用范围。The rate functional and topology are specific to this slow-bond SSEP scaling and its equilibrium initial law.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Context only: the one-dimensional SSEP slow-bond result is a hydrodynamic sample-path MDP with rates N^2 and N and Robin-boundary topology, proved through exponential martingales. It has no scalar Cramer relative-tail interface for H01.。版本 arXiv:2005.14393v1 (2020-05-29 preprint. local 24-page PDF).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2005.14393)
+
 ## Noncentral moderate deviations for fractional Skellam processes
 
 - 原件 23ded6a809b7265174d7826c5970b3580dd1e08b85304d30f34a20cfa3dcbc6c。Manuscript dated 5 December 2023。物理页 1, 2, 3, 5。
@@ -1659,6 +1715,10 @@
 - 适用范围。These are model-specific fractional Skellam results; they do not yield the usual Gaussian Cramér-tail approximation for arbitrary point processes.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Context only: fractional Skellam processes have noncentral MDPs between convergence to zero and a non-Gaussian weak limit. That rate-function comparison is not a normal Cramer relative-tail result or a triangular-array tool used by H01.。版本 Modern Stochastics: Theory and Applications 11(1) (2024), 43-61, DOI 10.15559/23-VMSTA235. local 16-page archive is arXiv:2208.06376v2. Published record and cited scope checked.。页码或卷页 16。 [主来源](https://doi.org/10.15559/23-VMSTA235)
+
 ## Refined Cramér Type Moderate Deviation Theorems for General Self-Normalized Sums with Applications to Dependent Random Variables and Winsorized Mean
 
 - 原件 a25ac110a29ababa29602dcd0e178043c076123824cb6a343c0682c7225fd103。arXiv:2107.13205v1 (28 July 2021)。物理页 1, 3, 4, 5。
@@ -1666,6 +1726,10 @@
 - 已有技能。For independent bivariate summands (X_i,Y_i), the main theorem controls the tail of S_n/V_n with an explicit skewness correction and remainder terms, and its framework is then applied to weak dependence and winsorized means.。
 - 适用范围。The general form requires its exponential integrability and third-moment/remainder conditions; transfer to dependent data uses separate block constructions.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Method component rechecked at the archive's Theorem 2.1 and its proof applications: for independent bivariate (X_i,Y_i), the refined self-normalized expansion keeps the coupled exponential condition, L3,n, R_x and its explicit x gates. One-dependent, geometrically beta-mixing, GMC, and winsorized extensions require their separate constructions. none is a free generic H01 transfer.。版本 Annals of Statistics 50(2) (2022), 673-697, DOI 10.1214/21-AOS2122. local 68-page archive is arXiv:2107.13205v1. Published record and cited scope checked.。页码或卷页 68。 [主来源](https://doi.org/10.1214/21-AOS2122)
 
 ## Self-normalized Cramér type moderate deviations for martingales and applications
 
@@ -1868,6 +1932,10 @@
 - 适用范围。The source's characterization is specific to its right-continuous unit-jump process and filtration conditions; it does not license a generic compensator claim.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: minimal predictable intensity for a simple unit-jump counting process and its Poisson characterization. it does not supply a universal intensity rule for I02.。版本 arXiv:2407.21651v3。页码或卷页 13。 [主来源](https://arxiv.org/abs/2407.21651)
+
 ## On Some Inequalities for the Optional Projection and the Predictable Projection of a Discrete Parameter Process
 
 - 原件 91b11ad176c80402120a6b9fc2a32b332b8ed83036e5679afbaec3034e70ceaf。Annales Mathématiques Blaise Pascal 29 (2022), 149–185, DOI 10.5802/ambp.409。物理页 1, 2, 5, 6。
@@ -1886,6 +1954,10 @@
 - 已有技能。The paper is a model-specific compensator application: each switching mode carries a point-process compensator and associated dominated probability, with a nonexplosive quasi-left-continuous marked process and Brownian motion.。
 - 适用范围。It proves a reflected-BSDE/switching result under its model assumptions, not a general projection or Doob–Meyer theorem; use it only after matching the filtration and compensator construction.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: switching with a marked point process whose compensator changes by mode and Girsanov density. no such controlled model is asserted by I02.。版本 arXiv:1710.08506v2 (31 Oct 2017)。页码或卷页 43。 [主来源](https://arxiv.org/abs/1710.08506)
 
 ## Optional and predictable projections of normal integrands and convex-valued processes
 
@@ -1917,6 +1989,10 @@
 - 适用范围。It is an existence proof, not an algorithm for an arbitrary input. One still needs the stated path, adaptedness, local-integrability and localization hypotheses; predictable compensator and optional quadratic variation are distinct objects.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: subsequence proof of predictable-compensator and quadratic-variation existence under its stated usual-filtration hypotheses. no current I02 procedure invokes this proof.。版本 arXiv:1205.2482v2 (29 May 2012)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1205.2482)
+
 ## Simplified Calculus for Semimartingales: Multiplicative Compensators and Changes of Measure
 
 - 原件 a652ce850f79785940892921856962e0f0b87e8ecab8a7f64dece0fda9d65272。manuscript (PDF title page; no persistent version identifier located)。物理页 1, 2。
@@ -1924,6 +2000,10 @@
 - 已有技能。It develops multiplicative compensation for complex semimartingales and derives change-of-measure and transform consequences when the compensator is meaningful.。
 - 适用范围。The construction has special-semimartingale and integrability/domain requirements; it must not be replaced by an additive compensator or used as a generic Girsanov theorem.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: multiplicative compensation and measure-change calculus for complex semimartingales. it is not a generic projection or compensator construction used by I02.。版本 Stochastic Processes and their Applications 161 (2023), 572–602. local 30-page manuscript copy。页码或卷页 30。 [主来源](https://doi.org/10.1016/j.spa.2023.04.010)
 
 ## Random matrices: Localization of the eigenvalues and the necessity of four moments
 
@@ -1997,6 +2077,10 @@
 - 适用范围。The two cases have different regularity/covariance assumptions and approximation mechanisms; spherical geometry cannot be omitted when transferring either result.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorem 2.4 proves the local-chart reduction for a centered locally isotropic Gaussian field on a spherical Jordan set: the tail carries the spherical area, dimension N, c, alpha, and H_alpha. Its proof explicitly transfers the covariance expansion through coordinates. This is a reusable geometry gate only when those spherical local-isotropy assumptions hold. it is not a generic field formula.。版本 Bernoulli 22(2) (2016), pp. 1113--1130. archive arXiv:1401.5498v2 (15 Feb 2016), 18 pages.。页码或卷页 18。 [主来源](https://doi.org/10.3150/14-BEJ688)
+
 ## Extremes of vector-valued Gaussian processes
 
 - 原件 0985d1830e7eae1ed7ce5e49c05bc9c63b22c481cd83df260038b89c54f55062。arXiv:1911.06350v1 (14 Nov 2019)。物理页 1, 3, 5。
@@ -2004,6 +2088,10 @@
 - 已有技能。The paper develops a uniform double-sum treatment for simultaneous high exceedances of vector-valued Gaussian processes, with stationary and non-stationary asymptotics and vector-valued Borell–TIS/Piterbarg ingredients.。
 - 适用范围。It concerns the stated componentwise threshold event and its covariance/regularity hypotheses; scalar double-sum bounds or marginal normality alone do not imply this vector result.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorem 2.1 and the surrounding uniform-double-sum setup give a reusable local-block asymptotic only under its vector covariance assumptions (B1)--(B2). Theorem 2.4 additionally separates the beta versus alpha variance regimes. It may support K02 only after recording the active constraint and local covariance hypotheses, not for arbitrary dependent vector coordinates or fields.。版本 arXiv:1911.06350v1 (14 Nov 2019 preprint), 29 pages.。页码或卷页 29。 [主来源](https://arxiv.org/abs/1911.06350v1)
 
 ## Extremes of Vector-Valued Gaussian Processes: Exact Asymptotics
 
@@ -2013,6 +2101,10 @@
 - 适用范围。Independence of coordinates and the uniform local P1–P3 controls are essential. The result does not automatically cover dependent vectors, nonstationary fields outside the stated regimes, or arbitrary multivariate tail events.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Proposition 2.1 supplies a finite-block Pickands--Piterbarg limit and its Section 5 proof is the relevant local-block mechanism. Theorem 4.1 requires independent continuous coordinates, uniform local covariance expansion, and off-diagonal correlation strictly below one. It is reusable only with those recorded hypotheses, never for dependent coordinates or arbitrary Gaussian fields.。版本 arXiv:1505.06461v1 (24 May 2015 preprint), 20 pages.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1505.06461v1)
+
 ## Generalized Pickands constants and stationary max-stable processes
 
 - 原件 2ad8cf991bcb49564617db1044c2dc533f4633f8db18cd88055656cc9f9a087b。arXiv:1602.01613v1 (4 Feb 2016)。物理页 1, 3, 5。
@@ -2020,6 +2112,10 @@
 - 已有技能。The paper extends Dieker–Yakir-type representations from classical Gaussian Pickands constants to a class including Gaussian and Lévy processes, and relates the constants to mixed moving-maxima max-stable processes.。
 - 适用范围。The representation requires the paper's process and max-stable hypotheses; it is not a license to identify every high-excursion constant with a generalized Pickands constant.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorems 1--2 establish generalized Pickands/Dieker--Yakir representations in a stationary max-stable setting, conditional on their finiteness and stationarity hypotheses. K02 does not use a supremum-to-integral representation or a max-stable transfer, hence this remains constant-theory context rather than an active proof dependency.。版本 arXiv:1602.01613v1 (4 Feb 2016 preprint), 20 pages.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1602.01613v1)
 
 ## On the speed of convergence of discrete Pickands constants to continuous ones
 
@@ -2029,6 +2125,10 @@
 - 适用范围。Rates depend on alpha, grid spacing, and the estimator definition; they do not certify a numerical Pickands constant for an unrelated covariance model.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorems 2.1, 2.3, and 2.4 prove alpha-dependent discrete-to-continuous Pickands-constant rates and estimator bias bounds. K02 records no discretization-error rate or estimator accuracy, so the result is reviewed as context. its alpha is not interchangeable with the fBM Hurst parameter without the paper's normalization.。版本 arXiv:2108.00756v3 (16 Jan 2023 preprint), 21 pages.。页码或卷页 21。 [主来源](https://arxiv.org/abs/2108.00756v3)
+
 ## On the Speed of Convergence of Piterbarg Constants
 
 - 原件 0525c1fbfd329604c29fedf1271af81425ea3ff75a27d1ae41ee9d4bea1869d7。arXiv:2209.13972v2 (5 Jan 2023)。物理页 1, 2, 3。
@@ -2036,6 +2136,10 @@
 - 已有技能。For fBM with alpha in (0,2) and d>0, Theorems 2.1–2.2 bound continuous-versus-grid and infinite-versus-truncated Piterbarg constants, yielding a stated Monte-Carlo approximation error rate apart from sampling error.。
 - 适用范围。The bounds are for the paper's fBM Piterbarg constants and their grid/truncation convention. They do not certify simulation error or arbitrary Gaussian-process extremes.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorem 2.1 and its proof bound the continuous-versus-discrete Piterbarg-constant error for fBM with alpha in (0,2) and d>0. K02 retains no Monte-Carlo estimator or discretization-rate claim, so this is scope/context rather than an active double-sum dependency. a numerical approximation cannot be promoted to an exact constant.。版本 arXiv:2209.13972v2 (5 Jan 2023 preprint), 7 pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/2209.13972v2)
 
 ## An elementary proof of the A2 bound
 
@@ -2513,6 +2617,10 @@
 - 适用范围。The statement uses independent Bernoulli trials and the variance sigma_n; it does not apply to arbitrary dependence or directly order tails.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual arXiv version and published result rechecked for the sharp independent heterogeneous-Bernoulli concentration bound and its limited two-level extremizer statement.。版本 local arXiv:0806.2350v4 (2013-11-28). published Combinatorics, Probability and Computing 25(3), 352-361 (2016)。页码或卷页 15。 [主来源](https://doi.org/10.1017/S0963548315000127)
+
 ## A sharpening of a problem on Bernstein polynomials and convex functions and related results
 
 - 原件 21ac4ef258fc1698f32d4ef1ee212edeee44895f851117f36b86d1b71bfaba97。Mathematical Inequalities & Applications 21(4) (2018)。物理页 1, 2。
@@ -2562,6 +2670,10 @@
 - 适用范围。It concerns the specified approximation metric and independent triangular arrays; it does not establish convex-order comparisons or an unrestricted-dependence Poisson-binomial result.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Published current-parameter operator bound rechecked. The route conditions a random index correctly and does not replace the current or mixed parameter by a limiting value without a transfer bound.。版本 Journal of Inequalities and Applications 2013:30 version of record 2013-01-24。页码或卷页 10。 [主来源](https://doi.org/10.1186/1029-242X-2013-30)
+
 ## Cross Modality of the Extended Binomial Sums
 
 - 原件 d3662771c1c4171cefa00fced6ca176a43f96d3fe3a6f52585ffc52381f151ce。2024 manuscript (supplied 31-page PDF)。物理页 1, 17, 20, 21。
@@ -2600,6 +2712,10 @@
 - 适用范围。The introductory display assumes variance at least one for the quoted prior nonuniform form; exact new constants and theorem hypotheses were not extracted from the proof pages.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Published version and the currently held local-normal scope rechecked. The current skill records the source-proof defects and makes no active method adoption.。版本 Journal of Inequalities and Applications 2024:67 version of record 2024-05-10。页码或卷页 26。 [主来源](https://doi.org/10.1186/s13660-024-03143-z)
+
 ## Extreme Expectations of Bernoulli Convolutions Given Their First Few Moments Are Attained at Shifted Convolutions of as Few Binomials
 
 - 原件 7466f1d8621c483b2ff91111526d4990171bfd95b76313dec1b6a777ca275bbc。arXiv:2204.06040v1 (12 Apr 2022)。物理页 1, 2, 3。
@@ -2618,6 +2734,10 @@
 - 已有技能。The supplied source is a 2022 arXiv manuscript on high-dimensional Bernoulli distributions and their algebraic representation; its placement is relevant to dependent Bernoulli-law modeling rather than independent Poisson-binomial identities.。
 - 适用范围。The first two pages contain no abstract or theorem statement, so no particular representation, extremal construction or dependence claim has been verified from this review.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Preprint and published scope rechecked for the common-margin arbitrary-dependence convex-order minimum and exchangeable attainment construction. Wider constructions remain out of route scope.。版本 local arXiv:2205.12744v1 (2022-05-25). published Bernoulli 30(1), 825-850 (2024)。页码或卷页 36。 [主来源](https://doi.org/10.3150/23-BEJ1618)
 
 ## Muirhead inequality for convex orders and a problem of I. Raşa on Bernstein polynomials
 
@@ -2649,6 +2769,10 @@
 - 适用范围。All order conclusions require the paper's parameter restrictions; majorization alone must not be substituted for the displayed transformed-vector conditions.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Published likelihood-ratio and reversed-hazard prefix tests rechecked for finite independent interior Bernoulli vectors only. No convex-order inference is made.。版本 Journal of Applied Probability 48(3), 877-884 (2011)。页码或卷页 8。 [主来源](https://doi.org/10.1239/jap/1316796922)
+
 ## On the monotonicity of tail probabilities
 
 - 原件 f2b1ad9a54a1b27c5f0cca86aeba34a55a36960a25a91b293c61b16506be5d10。arXiv:2011.11795v2 (30 Mar 2021)。物理页 1, 2。
@@ -2665,6 +2789,10 @@
 - 适用范围。The dependence condition is not reproduced on the consulted pages, so it must be checked before using the dependent-summand extension.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Published convolution log-concavity result rechecked. The route retains contiguous-support requirements and does not transfer its dependent extension to arbitrary dependence.。版本 ESAIM: Probability and Statistics 10 206-215 (2006)。页码或卷页 10。 [主来源](https://doi.org/10.1051/ps:2006008)
+
 ## Statistical Applications of the Poisson-Binomial and Conditional Bernoulli Distributions
 
 - 原件 aac069d7244cbbe4f8682d408dd7eb06de568489b6cb52ac84f3b82d91874000。Statistica Sinica 7 (1997), 875–892。物理页 1, 2。
@@ -2672,6 +2800,10 @@
 - 已有技能。The article identifies the Poisson-binomial mass as a weighted elementary-symmetric sum, notes O(nN) recursive evaluation, and relates the conditioned vector to a maximum-entropy conditional Bernoulli model.。
 - 适用范围。This source addresses computation and statistical applications; it does not itself certify ordering/extremality claims outside its conditional model.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Published exact coefficient dynamic-programming and conditional fixed-size sampler scope rechecked. Endpoint reduction and the distinction from an independent product law are retained.。版本 Statistica Sinica 7, 875-892 (1997)。页码或卷页 18。 [主来源](https://www3.stat.sinica.edu.tw/statistica/j7n4/j7n44/j7n44.htm)
 
 ## Stochastic Ordering of Classical Discrete Distributions
 
@@ -2681,6 +2813,10 @@
 - 适用范围。Do not replace this with only a mean comparison, infer convex order, or use a monotone-likelihood-ratio shortcut unless its endpoint/support hypotheses are checked.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Published binomial stochastic-order criterion and its conditional half-monotone-likelihood-ratio interface rechecked with the endpoint and support conditions preserved.。版本 local revised manuscript 2010-03-07. published Advances in Applied Probability 42(2) 392-410 (2010)。页码或卷页 24。 [主来源](https://www.cambridge.org/core/journals/advances-in-applied-probability/article/stochastic-ordering-of-classical-discrete-distributions/D6EFCD79B1B4E2E712E7724B18B4D9EC)
+
 ## Symmetric Bernoulli Distributions and Minimal Dependence Copulas
 
 - 原件 981c81c2d08721c5ede5ca05359ddbc5bdca208db452ac29610bcde745080b94。arXiv:2309.17346v3 (18 Jun 2025), 33 pages。物理页 1, 5, 6, 10, 12。
@@ -2688,6 +2824,10 @@
 - 已有技能。The preprint characterizes symmetric Bernoulli laws with convex-order-minimal sums through its algebraic representation; in the equal-margin setting it supports the narrow minimal-sum construction retained by the route.。
 - 适用范围。Keep symmetry/common-margin and the specified dependence class. The broader algebraic generation references are not a license for an arbitrary dependence optimizer or an independence result.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Preprint and its now-published version rechecked for the common-half-margin convex-order-minimal sum. The broader algebraic minimizer characterization remains excluded because its cited polynomial-generation dependency was not adopted.。版本 local arXiv:2309.17346v3 (2025-06-18). published Journal of Multivariate Analysis 212, 105545 (2026)。页码或卷页 33。 [主来源](https://doi.org/10.1016/j.jmva.2025.105545)
 
 ## The Density Ratio of Poisson Binomial versus Poisson Distributions
 
@@ -2712,6 +2852,10 @@
 - 已有技能。The source gives a direct proof of the Kearns–Saul Laplace-transform inequality, proves strict unimodality of the one-parameter auxiliary function, and analyzes a two-Bernoulli extension through explicit parameter regions.。
 - 适用范围。The two-variable region description includes numerical boundary determination; it is not a substitute for a general n-variable concentration certificate.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual preprint rechecked for the one-factor Kearns-Saul MGF inequality. The route retains independent multiplication only and excludes the paper's separate two-term parameter-region branch.。版本 local arXiv:1405.4496v1 (2014). published Journal of Theoretical Probability 29, 48-62 (2016)。页码或卷页 11。 [主来源](https://doi.org/10.1007/s10959-014-0564-x)
 
 ## The Poisson Binomial Distribution—Old & New
 
@@ -2742,6 +2886,10 @@
 - 已采用构件。有限独立 Bernoulli 的严格原子反转和距离二均值阈值。[使用说明](../../../../probability-bernoulli-extremal-orders/references/kleiner_distance_two_exact.md)
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current probability-bernoulli-extremal-orders reference `kleiner_distance_two_exact.md` already records the exact finite independent-Bernoulli threshold, the strict-versus-infimum direction, the distance-two staircase parameter, and rational audit/boundary checks. The local v1 Theorem 1.1 gives precisely these thresholds; its reduction and boundary analysis confirm that the result is about strict atom reversal, not a converse, tail order, or dependent sums.。定位。Theorem 1.1, physical pp. 1--2; shifted-binomial reduction, p. 3; r>=3 argument, p. 5; staircase optimizer and boundary ties, pp. 7--8; live route probability-bernoulli-extremal-orders/references/kleiner_distance_two_exact.md.。全卷 11 页。后续条件。For a caller instance, verify finite independence and the exact atom comparison; use the existing exact calculator only for rational parameters and retain that a mean above the threshold is not sufficient for reversal.。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual preprint rechecked for the finite independent Poisson-binomial atom-reversal thresholds and distance-two staircase scope only.。版本 arXiv:2610.10664v1 (2026-10-07)。页码或卷页 11。 [主来源](https://arxiv.org/abs/2610.10664v1)
 
 ## An Asymptotically Optimal Bernoulli Factory for Certain Functions That Can Be Expressed as Power Series
 
@@ -2955,6 +3103,10 @@
 - 适用范围。It is a broad reference: each application still needs its exact measure, degree/influence, moment-matching, and anti-concentration hypotheses; no theorem may be invoked just from the book-level topic match.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The checked book edition is broad background for Boolean Fourier analysis. The installed route separately derives its normalization identities and points to narrower admitted theorem cards, so no particular book theorem, constant, or proof is consumed as an atomic dependency here.。版本 Ryan O'Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), arXiv edition (2021). archived 419-page book PDF.。页码或卷页 419。 [主来源](https://doi.org/10.1017/CBO9781139814782)
+
 ## Boolean Functions with Small Spectral Norm, Revisited
 
 - 原件 06f037b26d4c3681bc793f63f9d12bb3eb4485a650986e7d3eea06025c0c6212。arXiv:1804.04050v3 (5 Feb 2019); published 2019。物理页 1, 3。
@@ -2973,6 +3125,10 @@
 - 已有技能。It proves that poly(1/ε)-wise independence ε-fools degree-2 Boolean polynomial threshold functions and describes multivariate FT-mollification plus a quadratic-form hypercontractive estimate as the route.。
 - 适用范围。The guarantee is for the stated degree-two PTF class and target distributions; it is not a dimension-free statement for arbitrary thresholded nonlinear statistics.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread proof supports the existing calibrated bounded-independence interface only for degree-2 PTFs on the uniform Boolean cube: sign(0)=+1, the event/sign factor 2, absolute influence, and the stated evenness/independence conditions remain explicit. The separate Gaussian-coordinate branch is not merged with it, and no generic-degree or optimality claim is used.。版本 Diakonikolas--Kane--Nelson, archived arXiv:0911.3389v2 (2009), 36-page preprint.。页码或卷页 36。 [主来源](https://arxiv.org/abs/0911.3389v2)
 
 ## Bounded Independence Fools Halfspaces
 
@@ -3001,6 +3157,10 @@
 - 适用范围。The result is about total Boolean functions on the cube and its specified degree/sensitivity notions; it does not yield a quantitative low-influence invariance theorem or a general Fourier bound.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread published proof supplies an induced-hypercube sensitivity/real-degree comparator only. The current Boolean-Fourier route has no atomic Fourier-support method or conclusion from it. the Gotsman--Linial link remains an imported dependency rather than a new Fourier-L0 theorem.。版本 Hao Huang, published in Annals of Mathematics 190(3) (2019), 949--955, DOI 10.4007/annals.2019.190.3.6. archived 7-page article copy.。页码或卷页 7。 [主来源](https://doi.org/10.4007/annals.2019.190.3.6)
+
 ## Influential Coalitions for Boolean Functions
 
 - 原件 e0fe2d0a2f34a89ac905ba98fa5714f365b368f2e90043ec5a8ff205e43d41e5。arXiv:1409.3033v1 (10 Sep 2014), 21 pages。物理页 1, 2, 3。
@@ -3008,6 +3168,10 @@
 - 已有技能。For uniform-cube Boolean functions it gives counterexamples to strong near-half-size coalition hopes and a complementary polynomial-density result yielding a coalition of size below n/2 with completion probability above .9.。
 - 适用范围。Its existential completion quantity J_S^+ differs from conditional bias after a fixed assignment. It neither proves a logarithmic coalition result nor settles a current open status.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread preprint proof supports the current random-k-CNF coalition construction only under its stated k, delta, m, n, and xi hypotheses, with asymptotic selected density and coalition-completion probability. Its Eq. (16) has the recorded factor-4 Walsh-normalization mismatch but only an absolute threshold is used. It neither proves the projection headline nor an O(log n) coalition from small individual influence.。版本 Bourgain--Kahn--Kalai, archived arXiv:1409.3033v1 (2014), 21-page preprint.。页码或卷页 21。 [主来源](https://arxiv.org/abs/1409.3033v1)
 
 ## k-Independent Gaussians Fool Polynomial Threshold Functions
 
@@ -3027,6 +3191,10 @@
 - 已有技能。The source states noise sensitivity for a broad product-space class, noise stability for weighted majorities, and percolation applications through an independently rerandomized configuration.。
 - 适用范围。The opening percolation illustration and contents do not by themselves verify every necessary/sufficient criterion. Product-law, noise model, and Boolean observable must be matched before use.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The published result is retained as the exact noise-sensitivity method: Theorem 1.9 uses only positive Fourier levels 1 <= |S| <= k and excludes the constant coefficient. fixed-noise transfer also needs high-level-tail control. The skill preserves forced-flip influence and distinguishes flip noise from resampling noise, and makes no finite-n rate claim.。版本 Benjamini--Kalai--Schramm, published in Publications Mathématiques de l'IHÉS 90 (1999), 5--43. archived PDF is arXiv:math/9811157v2 and has 46 physical pages.。页码或卷页 46。 [主来源](https://www.numdam.org/item/PMIHES_1999__90__5_0.pdf)
 
 ## Noise sensitivity of Boolean functions and percolation
 
@@ -3071,6 +3239,10 @@
 - 适用范围。The decision-tree conclusions are for Boolean functions over the paper's finite vector-space setting; they are structural bounds, not an algorithmic guarantee without the stated access/model assumptions.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread folding proof supports the existing safe tree-depth consequence O(A^2 log(2s)) only after recoding 0/1-valued f to F=1-2f and using F's actual spectral norm A and support size s. It does not certify the paper's other headline, algorithmic, or odd-prime claims for this route.。版本 Archived arXiv:1304.0371v2 (2013), 26-page preprint.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1304.0371v2)
+
 ## Polynomial Threshold Functions: Structure, Approximation and Pseudorandomness
 
 - 原件 646d2645b5929885ae7f74d56d62a92a1d586d3a5f8d8d094dbd005a591319e1。arXiv:0911.3473v3, 29 Nov 2009; supplied title page dated 9 Sep 2021。物理页 1, 2。
@@ -3108,6 +3280,10 @@
 - 已有技能。For monotone Boolean functions on the continuous cube, the manuscript derives an existentially chosen fixed-output coalition of order O(n/(epsilon log n)) with success probability at least 1−epsilon.。
 - 适用范围。This continuous-cube result (and its imported junta/discretization inputs) does not prove the discrete Boolean fixed-error O(log n) coalition conjecture; the manuscript itself describes an AI-assisted simplification, so retain its cited dependencies.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread preprint supplies the retained continuous-cube interface for measurable monotone f:[0,1]^n -> {0,1}: its low-total-endpoint-influence junta lemma and biased-measure path under product/section-measurability gates. The target bit is existentially selected. this is not a discrete O(log n) small-individual-influence coalition theorem.。版本 Ehud Friedgut, archived arXiv:2610.03086v1 (2026), 6-page preprint.。页码或卷页 6。 [主来源](https://arxiv.org/abs/2610.03086v1)
 
 ## Percolation dimension of fractals
 

@@ -1,0 +1,11 @@
+{
+  "axial_dimension": 0,
+  "transverse_dimension": 1,
+  "tau": "1/8",
+  "atoms": [
+    {"axial": [], "transverse_radius": "2", "mass": "1"}
+  ],
+  "blocks": [
+    {"axial_lower": [], "axial_upper": [], "radial_lower": "1", "radial_upper": "3/2", "witness_squared_radius": "2"}
+  ]
+}

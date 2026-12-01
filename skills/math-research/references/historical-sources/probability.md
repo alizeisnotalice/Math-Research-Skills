@@ -85,6 +85,10 @@
 - 适用范围。It does not establish the Gibbs variational or parameterized free-energy interface for arbitrary measures. The noise scaling, smooth dynamics, boundary conditions, and quasipotential selection must be stated before importing any expansion.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Freidlin-Wentzell quasipotential expansion for overdamped nonequilibrium dynamics, not D03's static entropy duality.。版本 Phys. Rev. E 111, 024106 (2025). DOI 10.1103/PhysRevE.111.024106。页码或卷页 12。 [主来源](https://doi.org/10.1103/PhysRevE.111.024106)
+
 ## Gradient flow of the infinite-volume free energy for lattice systems of continuous spins
 
 - 原件 e99d70463286756451148bc85f0710e9c23ee13566b3a414f4807cf5e11f10d8。arXiv:2502.06500v1, 2025-02-10。物理页 1, 2。
@@ -108,6 +112,10 @@
 - 邻近材料。The paper builds an interpolation between CREM and a Ruelle probability cascade and analyzes weak-correlation free energy using a Hamilton–Jacobi route.。
 - 适用范围。The model-specific covariance and cascade construction do not certify D03's parameterized free-energy variational interface without matching order parameters and regularity assumptions.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。CREM Hamilton-Jacobi model result with a weak-correlation gate, not a generic entropy-duality lemma.。版本 arXiv:2508.17313 preprint。页码或卷页 42。 [主来源](https://arxiv.org/abs/2508.17313)
 
 ## Markov chain models for inspecting response dynamics in psychological testing
 
@@ -565,6 +573,10 @@
 - 适用范围。The result needs a uniform random permutation and the source's ordering, separation, and interval conventions. It cannot be used for independent-coordinate small balls or for arbitrary exchangeable dependence. The existing K04 entry retains its exact-vector and interval-scale conditions pending proof-level audit.。
 - 相关技能。[math-k04-anti-concentration-empirical-process](../../../math-k04-anti-concentration-empirical-process/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Rechecked Theorem 1.2 (p. 2) and the Theorem 1.4 proof (p. 5): weighted sums under a uniform permutation require the zero-sum/separation structure on the vectors. Coordinatewise independent Littlewood–Offord estimates are not interchangeable with this law.。版本 arXiv:2601.04384v1 (archive preprint PDF. version observed on p. 1)。页码或卷页 7。 [主来源](https://arxiv.org/abs/2601.04384)
+
 ## The anti-concentration phenomenon with respect to random permutations
 
 - 原件 95d3c558c2ef1b3dea2c52177361fd8a652fc8a4063c3fb949fa51498d94afd7。2025 local preprint, 59 pp.。物理页 1, 2, 5。
@@ -572,6 +584,10 @@
 - 已有技能。The source studies small-ball and inverse anti-concentration for weighted sums indexed by a uniform random permutation, explicitly outside a product probability space.。
 - 适用范围。The permutation law, vector separation/structure assumptions and the paper's discrete-versus-continuous regimes must be retained. It must not be treated as independent Rademacher anti-concentration.。
 - 相关技能。[math-k04-anti-concentration-empirical-process](../../../math-k04-anti-concentration-empirical-process/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Rechecked the permutation-model theorem statements (pp. 1–2) and proof inputs (pp. 5 and 14): inverse/additive-combinatorial and characteristic-function arguments concern uniformly random permutations, not a product space. The fixed-permutation dependence remains part of every use.。版本 arXiv:2512.21779v2 (archive preprint PDF. version observed on p. 1)。页码或卷页 59。 [主来源](https://arxiv.org/abs/2512.21779)
 
 ## Concentration of the Langevin Algorithm's Stationary Distribution
 
@@ -727,6 +743,10 @@
 - 适用范围。The scanned first pages do not settle the applicable metric, dependence assumptions or constants for a particular Bernoulli approximation.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Published source and accepted independent Bernoulli total-variation Poisson bracket rechecked, including the stated convention and independence scope.。版本 Mathematical Proceedings of the Cambridge Philosophical Society 95(3) 473-480 (1984)。页码或卷页 5。 [主来源](https://doi.org/10.1017/S0305004100061806)
+
 ## A debiased Bernoulli factory and unbiased estimation of a probability
 
 - 原件 85bc6a2ec6b57416f3b492bb6d45d5fe0cd5353061f77f95ac2a946cb95bca18。Koskela, Karvonen, Latuszyński and Spanò, local manuscript dated 2026-09-02。物理页 1, 2, 3, 4, 5。
@@ -781,6 +801,10 @@
 - 适用范围。The consulted pages do not establish the current skill's low-influence invariance, noise-stability, or bounded-independence gates. It must not be used as a source for those sharper transfers.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../probability-boolean-fourier-invariance/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread published survey remains the source boundary for the uniform-cube character/Parseval framework, Bonami--Beckner statement, and qualified Fourier-weight/influence consequences. Its parity-bias calculation has 1 <= k <= n and k <= 2 ln R. the survey's deferred one-bit hypercontractivity proof is not treated as supplied by this source.。版本 Ronald de Wolf, Theory of Computing Graduate Surveys 1 (2008), article 1. archived 18-page author copy.。页码或卷页 18。 [主来源](https://theoryofcomputing.org/articles/gs001/)
+
 ## A Resolution of Friedgut's Conjecture on Influential Coalitions
 
 - 原件 b11a4f3d2a44d93ad4eea4ce42085886cca20527c884ac0a2a07e268bc554b6d。Chattopadhyay–Gurumukhani, 18-page manuscript; formal publication/version was not established from the consulted pages.。物理页 1, 2, 8。
@@ -796,6 +820,10 @@
 - 已有技能。The abstract identifies a stability result for Boolean functions whose Fourier mass lies on the lowest two levels, with closeness to a constant or dictator-type function.。
 - 适用范围。The source concerns Boolean functions on the discrete cube and its stated concentration condition. It does not independently establish an invariance-principle transfer, a noisy setting, or a quantitative constant for a current use.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../probability-boolean-fourier-invariance/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread published article supplies the retained near-level-1 stability interface: under small squared Fourier mass above level 1, a uniform Boolean function is close to a constant or dictator. The skill keeps its 0/1 coding, squared-L2/Hamming conversion, and explicit rounding gates. it does not adopt the paper's social-choice citation as a proved dependency.。版本 Friedgut--Kalai--Naor, published in Advances in Applied Mathematics 29(3) (2002), 427--437, DOI 10.1016/S0196-8858(02)00024-6. archived 12-page article copy.。页码或卷页 12。 [主来源](https://doi.org/10.1016/S0196-8858%2802%2900024-6)
 
 ## Boolean Functions with small Spectral Norm
 
@@ -836,6 +864,10 @@
 - 引用核对。The source proves positive probability for a specified planar Brownian cut-point configuration and almost-sure recurrent cut-point statements after scaling and time reversal.。
 - 适用范围。The result is planar Brownian geometry with the paper's h-process and separation events. It does not give a generic fractal-dimension or arbitrary Markov-path cut-point criterion.。
 - 相关技能。[probability-brownian-potential-fractals](../../../probability-brownian-potential-fractals/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
+- 复核处置。2026-12-01T09:58:09+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Cut-point existence statement retained only as historical context. no conclusion from it is invoked by the skill.。版本 Archived 23-page manuscript. published Ann. Probab. 17(3) (1989), 1012–1036 (byte/pagination identity not asserted)。页码或卷页 23。 [主来源](https://doi.org/10.1214/aop/1176991254)
 
 ## Cutting Brownian Paths
 
@@ -1050,6 +1082,10 @@
 - 适用范围。The equivalence needs a fixed homogeneous Wiener chaos with the stated norm convention. It cannot be used for mixtures of growing order or generic Gaussian polynomials.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../probability-gaussian-polynomial-approximation/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Preprint scope checked: the fixed-chaos and projection-level CLTs require explicit derivative, contraction and tail conditions. they are diagnostics for a supplied sequence, not a dimension-uniform B167 absolute-value-loss estimate.。版本 Official arXiv v2 author manuscript (9 March 2007). journal reference Stochastic Processes and their Applications 118(4) (2008), 614–628. PDF body date says 2 November 2018.。页码或卷页 16。 [主来源](https://arxiv.org/abs/math/0703240)
+
 ## Central limit theorems for sequences of multiple stochastic integrals
 
 - 原件 b8c80cb9b03b016da921316239d0acaed6594fc9303a6176c860fe25db173ea9。Annals of Probability 33 (2005), 177--193; arXiv:math/0503598v1.。物理页 1, 3, 4。
@@ -1057,6 +1093,10 @@
 - 已有技能。Theorem 1 is the fixed-order fourth-moment and contraction characterization for multiple Wiener integrals with variance normalized to one.。
 - 适用范围。The statement requires a fixed order n at least two and the explicit variance normalization. It supplies convergence in law, not a finite-sample error estimate.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Preprint scope checked: fixed-order Wiener-chaos normal convergence is equivalent to fourth-moment and contraction criteria under its variance normalization. B167 does not provide a fixed-chaos asymptotic sequence or a loss-to-contraction reduction.。版本 Official arXiv v1 author manuscript. journal reference Annals of Probability 33(1) (2005), 177–193.。页码或卷页 18。 [主来源](https://arxiv.org/abs/math/0503598)
 
 ## Concentration inequalities for non-Lipschitz functions with bounded derivatives of higher order
 
@@ -1076,6 +1116,10 @@
 - 已有技能。For a degree-at-most-d Banach-valued polynomial over a volume-one convex body, it gives dimension-sensitive Lq comparisons and small-value distribution bounds for the d-th-root norm p#.。
 - 适用范围。Normalization by volume one, convex-body domain, polynomial degree, and the precise p# transform are all required. These inequalities are not Gaussian-law estimates without a separately justified transfer.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Rechecked current auxiliary anti-concentration method: Theorem 7 gives the max(q,1)/max(r,1) ratio for log-concave measures. Theorem 8 is usable here only at q>=1 because its printed Cq range fails the constant-polynomial test for q<1. No sharp B167 constant follows.。版本 Published Mathematical Research Letters 8(3) (2001), 233–248. 16 physical pages.。页码或卷页 16。 [主来源](https://doi.org/10.4310/mrl.2001.v8.n3.a1)
 
 ## Tail and Moment Estimates for Some Types of Chaos
 
@@ -1128,6 +1172,10 @@
 - 已有技能。The paper formulates a departure-epoch joint queue-length generating function as a boundary-value problem for a model with two Poisson arrival streams, paired service and general service law. It is separately represented in the queueing skill.。
 - 适用范围。The model’s service rule, independent Poisson inputs and departure-epoch observation are part of the interface. It cannot be substituted for stationary or unequal-service results.。
 - 相关技能。[probability-generating-function-boundaries](../../../probability-generating-function-boundaries/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, source-specific time-dependent paired-service example: physical pp. 3–13 derive the departure-epoch FE, conjugate kernel contour, Hilbert condition, and Cauchy reconstruction. It does not establish a stationary, unequal-service, or mixed polling transfer.。版本 J. P. C. Blanc, in Modelling and Performance Evaluation Methodology (1984), pp. 504–517, DOI 10.1007/BFb0005189. archived proceedings PDF, 14 physical pages.。页码或卷页 14。 [主来源](https://doi.org/10.1007/BFb0005189)
 
 ## Cusp excursion in hyperbolic manifolds and singularity of harmonic measure
 
@@ -1542,6 +1590,10 @@
 - 适用范围。No uniform approximation rate or subset-sum conclusion is admitted from the abstract. Use requires the source’s parameter regime, truncation and distance statement.。
 - 相关技能。[probability-permutation-subset-sums](../../../probability-permutation-subset-sums/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Complete source reread confirms the Ewens/Feller coupling and its independent Poisson process approximation under the stated finite-coordinate scope. The skill retains these finite-model and fixed-coordinate components, not an unstated growing-window error rate.。版本 Published version: Ann. Appl. Probab. 2(3) (1992), 519–535, DOI 10.1214/AOAP/1177005647. reviewed copy has 17 physical pages.。页码或卷页 17。 [主来源](https://doi.org/10.1214/AOAP/1177005647)
+
 ## The Cycle Structure of Random Permutations
 
 - 原件 5d38bd477cc033e00c63a81653801d6ffaeaefb3d84cdce73e0d315af0b1f472。Richard Arratia and Simon Tavaré, Annals of Probability 20(3), 1992, pp. 1567–1591。物理页 1, 2。
@@ -1550,6 +1602,10 @@
 - 适用范围。The paper concerns its stated cycle-count process. It cannot be transferred to arbitrary dependent combinatorial counts without a verified coupling or comparison.。
 - 相关技能。[probability-permutation-subset-sums](../../../probability-permutation-subset-sums/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Complete source reread confirms the exact finite cycle-structure representation and the stated Poisson approximation framework for uniform permutations. The skill uses it with its explicit range and conditioning, not as unconstrained independence of all cycle counts.。版本 Published version: Ann. Probab. 20(3) (1992), 1567–1591, DOI 10.1214/aop/1176989707. reviewed copy has 25 physical pages.。页码或卷页 25。 [主来源](https://doi.org/10.1214/aop/1176989707)
+
 ## Total Variation Asymptotics for Poisson Process Approximations of Logarithmic Combinatorial Assemblies
 
 - 原件 892e79f03c362077b66b9cb98906dffa0a933f95005cd1e52cdcb6fc82edb381。Richard Arratia, Dudley Stark and Simon Tavaré, Annals of Probability 23(3), 1995, pp. 1347–1388。物理页 1, 2。
@@ -1557,6 +1613,10 @@
 - 已有技能。The article analyzes total-variation distance between component-size counts and independent Poisson processes for logarithmic combinatorial assemblies.。
 - 适用范围。The asymptotic regimes use analytic conditions on the assembly generating function. No general Poisson-process approximation is claimed from this bibliographic check.。
 - 相关技能。[probability-permutation-subset-sums](../../../probability-permutation-subset-sums/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Rechecked the total-variation asymptotics used by the skill: under the assembly hypotheses, the usable window is b=o(n/log n), with the theta=1 leading cancellation treated as stated. No stronger window or unspecified constant is retained.。版本 Published version: Ann. Probab. 23(3) (1995), 1347–1388, DOI 10.1214/aop/1176988188. reviewed copy has 42 physical pages.。页码或卷页 42。 [主来源](https://doi.org/10.1214/aop/1176988188)
 
 ## The Edge-Isoperimetric Problem for Regular Planar Tessellations
 
@@ -1687,6 +1747,10 @@
 - 已有技能。Theorem 1 is an almost-local additive-functional CLT for a conditioned critical Galton--Watson tree, with explicit toll-growth, offspring-moment, truncation-error, and summability gates.。
 - 适用范围。It is not a random-recursive-tree theorem and does not apply from locality alone. The offspring law needs mean one, finite positive variance and the stated 2alpha+1 moment, while the chosen truncation sequence must satisfy both displayed approximation conditions.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。RT027 almost-local conditioned-GW additive-functional CLT reread at Theorem 1 and conditions (3)–(5). the local/Kesten approximation, moment, and summability gates remain mandatory.。版本 arXiv:1810.00467v1, 30 Sep 2018, 28 pages. same work as Algorithmica 82(3) (2020), 642–679, DOI 10.1007/s00453-019-00622-4。页码或卷页 28。 [主来源](https://arxiv.org/abs/1810.00467)
 
 ## A functional limit theorem for the profile of random recursive trees
 

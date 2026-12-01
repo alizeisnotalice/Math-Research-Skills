@@ -79,6 +79,18 @@ def polynomial_mass(raw: dict[str, Any], coefficients: list[int]) -> Q:
     return sum((Q(value, index + 1) for index, value in enumerate(coefficients)), Q())
 
 
+def original_linear_form(coefficients: list[int]) -> tuple[int, Q, dict[int, Q]]:
+    """Return C, harmonic shift, and prime exponents of the original logs."""
+    endpoint = sum(coefficients)
+    shift = Q()
+    logs: dict[int, Q] = {}
+    for power, coefficient in enumerate(coefficients):
+        if coefficient:
+            shift -= coefficient * harmonic(power)
+            add_logs(logs, factor(power + 1), Q(coefficient))
+    return endpoint, shift, logs
+
+
 def stringify(logs: dict[int, Q]) -> dict[str, str]:
     return {str(prime): str(logs[prime]) for prime in sorted(logs)}
 
@@ -103,17 +115,9 @@ def certificate(raw: dict[str, Any]) -> dict[str, Any]:
     if type(terms) is not int or not 1 <= terms <= 10000:
         raise ValueError("hasse_terms must be an integer from 1 through 10000")
     coefficients, positivity = power_coefficients(raw)
-    gamma_coefficient = sum(coefficients)
+    gamma_coefficient, harmonic_shift, limiting_logs = original_linear_form(coefficients)
     if gamma_coefficient <= 0:
         raise ValueError("the polynomial must have positive value at t=1")
-
-    limiting_logs: dict[int, Q] = {}
-    harmonic_shift = Q()
-    for power, coefficient in enumerate(coefficients):
-        if coefficient == 0:
-            continue
-        harmonic_shift -= coefficient * harmonic(power)
-        add_logs(limiting_logs, factor(power + 1), Q(coefficient))
 
     mass = polynomial_mass(raw, coefficients)
     if mass <= 0:

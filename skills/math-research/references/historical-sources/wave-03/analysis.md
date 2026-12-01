@@ -1346,6 +1346,10 @@
 - 适用范围。The existing G01 audit preserves a source-proof accounting gap for the displayed construction; this card records the paper’s stated separation only, not an independently certified counterexample.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Rechecked the bi-tree box-versus-Carleson construction and its proof portions. It is retained solely as a conditional source-proof gap, not as a verified counterexample or a transferable general conclusion.。版本 arXiv:1903.02478v3, 18 Mar 2019。页码或卷页 17。 [主来源](https://arxiv.org/abs/1903.02478)
+
 ## Bergman-type Singular Integral Operators and the Characterization of Carleson Measures for Besov–Sobolev Spaces on the Complex Ball
 
 - 原件 03043ef442ac5747016bd81b8a3b2d958b7926988ab3407c344290c7b5705433。arXiv:0910.1142v3 (23 Apr 2010)。物理页 1, 2。
@@ -1361,6 +1365,10 @@
 - 已有技能。It surveys and proves solvability statements for Lp Dirichlet, Regularity, and Neumann problems on Lipschitz domains under small or large Carleson coefficient conditions.。
 - 适用范围。These are scalar elliptic PDE results; their Carleson assumptions do not automatically yield a generic box/tent certificate.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Elliptic boundary-value solvability under small or bounded coefficient Carleson conditions. It is retained as PDE context and does not license a box or tent conclusion without its domain and coefficient assumptions.。版本 arXiv:2210.17499v2, 1 Dec 2022。页码或卷页 51。 [主来源](https://arxiv.org/abs/2210.17499)
 
 ## Lp-improving properties of certain singular measures on the Heisenberg group
 
@@ -1378,6 +1386,10 @@
 - 适用范围。The exact dyadic-star operation, disjointness and smallness assumptions in the displayed theorem control its use; it is not an unconditional extrapolation principle.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Rechecked the dyadic and abstract sawtooth extrapolation statements and proof route. Any use remains conditional on the two measures, tree structure, and stopping-family hypotheses, with no unrestricted box-to-Carleson inference.。版本 arXiv:2204.10915v1, 22 Apr 2022。页码或卷页 8。 [主来源](https://arxiv.org/abs/2204.10915)
+
 ## Perturbations of elliptic operators in 1-sided chord-arc domains. Part II: Non-symmetric operators and Carleson measure estimates
 
 - 原件 791da22a524a5f11011bfc9611084d97c1bcaefb1407c6ca52a025dbf68005f9。arXiv:1908.02268v1 (6 Aug 2019)。物理页 1, 2。
@@ -1385,6 +1397,10 @@
 - 已有技能。In 1-sided chord-arc domains, relates Carleson-measure estimates for bounded solutions of real uniformly elliptic equations to A-infinity control of elliptic measure, including nonsymmetric perturbative consequences.。
 - 适用范围。The conclusion requires the stated domain, ellipticity, and coefficient assumptions; it is PDE-specific evidence, not a universal box/tent test.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。One-sided chord-arc elliptic-operator Carleson estimates. The PDE result requires its ADR, corkscrew, Harnack-chain, and coefficient hypotheses, none of which are supplied by the generic G01 gate.。版本 arXiv:1908.02268v1, 6 Aug 2019。页码或卷页 35。 [主来源](https://arxiv.org/abs/1908.02268)
 
 ## Relations among Besov-Type Spaces, Triebel-Lizorkin-Type Spaces and Generalized Carleson Measure Spaces
 
@@ -1401,6 +1417,10 @@
 - 已有技能。It relates uniform rectifiability of a boundary to quantitative absolute continuity of associated elliptic measure for divergence-form operators under a Carleson condition.。
 - 适用范围。The result is a geometric/PDE equivalence, not a standalone Carleson box/tent testing theorem.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Uniform-rectifiability and elliptic-measure result under a coefficient Carleson condition. It is PDE and geometric context only, not a generic positive-measure packing rule.。版本 arXiv:2008.04834v1, 11 Aug 2020。页码或卷页 69。 [主来源](https://arxiv.org/abs/2008.04834)
 
 ## A^p_α classes in the Dirichlet range: inner-outer factorizations, Carleson measures and weak products
 
@@ -1593,6 +1613,10 @@
 - 邻近材料。The Chinese-language article studies continuous embedding for Banach spaces with an ℓp-tree property; it is a short functional-analysis result rather than a separation/support-certificate source.。
 - 适用范围。No convex duality or supporting-hyperplane mechanism was established by the inspected material.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the published article's stated embedding result for Banach spaces with the ell_p-tree property. Its cited problem and proof scope are embeddings, not a support-functional or strict separation certificate, so no component is adopted.。版本 Science China Mathematics 53 (2023), 1847-1851. DOI 10.1360/SSM-2022-0211 (published version)。页码或卷页 5。 [主来源](https://doi.org/10.1360/SSM-2022-0211)
 
 ## Isomorphisms, Moduli, and Cohomological Dimension for Twisted Triangular Banach Algebras
 

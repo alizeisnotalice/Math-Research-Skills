@@ -190,6 +190,10 @@
 - 其余依赖。None for the active F02 route; any future graph-signal component must first byte-identify a chosen arXiv version and specify the finite graph, basis, Banach/Hilbert target, and norm convention。
 - [主来源 1](https://arxiv.org/abs/2505.22325) · [主来源 2](https://arxiv.org/html/2505.22325v2)
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Finite-graph Banach/Hilbert-valued Fourier analysis with graph/basis-dependent norm estimates. no LCA convolution-kernel or dimension-uniform F02 conclusion.。版本 Local unversioned 39-page manuscript. current arXiv:2505.22325v2 has 38 pages and is not byte-identified with this copy.。页码或卷页 39。 [主来源](https://arxiv.org/abs/2505.22325)
+
 ## Linear Programming over Exponent Pairs
 
 - 原件 b229047f8662ec4ed0e2a952c380f4627155252753f636f4cc29c90b0282c3d7。local arXiv:1402.1993v2, dated 23 December 2014 on physical p. 1。物理页 1, 2, 6, 7, 8。
@@ -257,6 +261,10 @@
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)
 - 其余依赖。None for the active F02 route. A future rearrangement tool should obtain a clean publisher PDF and inspect the theorem/proof pages under its own Fourier normalization and set-measure hypotheses。
 - [主来源 1](https://arxiv.org/abs/0809.0604) · [主来源 2](https://www.numdam.org/articles/10.5802/aif.2597/) · [主来源 3](https://www.numdam.org/item/10.5802/aif.2597.pdf)
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Published rearrangement inequality controls local Fourier L2 behavior by a symmetric decreasing rearrangement. it is neither tensor-product Fourier positivity nor a soft-square estimate.。版本 Local arXiv:0809.0604v1 (2008-09-03), 20 pages. published as Ann. Inst. Fourier 61(1) (2011), 53-77, DOI 10.5802/aif.2597.。页码或卷页 20。 [主来源](https://www.numdam.org/articles/10.5802/aif.2597/)
 
 ## On the variation of maximal operators of convolution type
 

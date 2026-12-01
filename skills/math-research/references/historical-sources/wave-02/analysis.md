@@ -611,6 +611,10 @@
 - 适用范围。These are analytic uncertainty statements under Gaussian-window and boundary-profile hypotheses. They neither establish tensor-kernel Fourier positivity nor control F02's soft square supremum.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。STFT/HRT uncertainty result under Gaussian-window and boundary-profile hypotheses. no tensor positive-definite kernel or soft-square estimate.。版本 arXiv:1911.12241v1 (2019-11-27. local assigned PDF, 6 pages)。页码或卷页 6。 [主来源](https://arxiv.org/abs/1911.12241)
+
 ## Almost everywhere convergence of Fejér means of two-dimensional triangular Walsh–Fourier series
 
 - 原件 28ab949dfb84247f0c011489cf671262caa0b4e9c0c6a2bbbbe9b1825541686f。arXiv:1705.05792v1 (16 May 2017)。物理页 1, 2。
@@ -618,6 +622,10 @@
 - 邻近材料。The paper asserts almost-everywhere convergence to f of triangular two-variable Walsh–Fourier Fejér means for every integrable f, contrasting it with divergence of the unsummed triangular series in lower Lp ranges.。
 - 适用范围。This is a Walsh summability theorem, not a statement that a Euclidean/tensor kernel has nonnegative Fourier transform. It supplies neither the F02 factor hypotheses nor any soft-square supremum bound.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Almost-everywhere convergence of triangular Walsh-Fejer means. has no Euclidean product-kernel Fourier-positivity or soft-square interface.。版本 arXiv:1705.05792v1 (2017-05-16. local assigned PDF, 23 pages)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1705.05792)
 
 ## Characterization of Strict Positive Definiteness on products of complex spheres
 
@@ -635,6 +643,10 @@
 - 适用范围。L1 extremal approximation and exponential type do not establish positivity of a tensor Fourier kernel or a soft-square supremum estimate; no F02 normalization is present.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。L1 extremal entire approximation of truncated odd functions. exponential type and majorants do not supply F02 positivity or a soft-square bound.。版本 arXiv:1309.1527v1 (2013-09-06. local manuscript dated 2018-06-22, 25 pages)。页码或卷页 25。 [主来源](https://arxiv.org/abs/1309.1527)
+
 ## Functions of q-positive type
 
 - 原件 2594d4a54906e45b74e21590e83eccef923478f4235c159c06e7a48a35714fa7。arXiv:0707.2007v1 (2007-07-13)。物理页 1, 2。
@@ -643,6 +655,10 @@
 - 适用范围。This is a different discrete q-Bessel setting. It can prompt a positivity-definition check, but it does not prove classical LCA tensor positivity or F02's softmax bound.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。q-Bessel Fourier/Bochner analogue on the q-real lattice. not a classical LCA tensor-kernel positivity or soft-square result.。版本 arXiv:0707.2007v1 (2007-07-13. local assigned PDF, 10 pages)。页码或卷页 10。 [主来源](https://arxiv.org/abs/0707.2007)
+
 ## Lp–Lq local smoothing estimates for the wave equation via k-broad Fourier restriction
 
 - 原件 440bf8c97a0e0230deb9c135596ec533b085a1aea040466ca1385e43a0e13f89。arXiv:2203.07923v2 (17 Aug 2022)。物理页 1, 2。
@@ -650,6 +666,10 @@
 - 邻近材料。The paper studies sharp Lp–Lq local-smoothing regularity for the half-wave propagator in dimensions n≥3 through broad–narrow analysis and k-broad restriction estimates.。
 - 适用范围。Its spacetime wave estimates are not positivity assertions for product kernels and have no soft-square supremum or finite-softmax interface. The cited route is therefore adjacent only.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。k-broad/broad-narrow local smoothing for half-wave propagation. unrelated to product-kernel positivity and finite soft maxima.。版本 arXiv:2203.07923v2 (2022-08-17. local assigned PDF, 23 pages)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2203.07923)
 
 ## Positive definiteness of fourth order three dimensional symmetric tensors
 
@@ -667,6 +687,10 @@
 - 适用范围。It concerns singular distributions and support dimension, not positive-definite tensor kernels or any soft-square supremum mechanism.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。One-sided Fourier decay and support-dimension phenomena for circle distributions. not Fourier positivity of tensor kernels.。版本 arXiv:1004.3631v2 (2011-01-25. local assigned PDF, 19 pages)。页码或卷页 19。 [主来源](https://arxiv.org/abs/1004.3631)
+
 ## The entrywise calculus and dimension-free positivity preservers, with an appendix on sphere packings
 
 - 原件 60830612beeb212e095436150884588c0864a4657e05c1155d3f7a33c82fcddb。2025 survey PDF (no arXiv/version identifier visible on inspected title page)。物理页 1, 2。
@@ -674,6 +698,10 @@
 - 邻近材料。This survey organizes classifications of functions preserving positive semidefiniteness entrywise in all matrix dimensions, and relates them to Schoenberg theory, positive-definite functions, and sphere packings.。
 - 适用范围。Matrix entrywise positivity is not the F02 claim of pointwise nonnegative Fourier transform for an arbitrary tensor kernel. The survey supplies no stated softmax/square-envelope estimate.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Survey of dimension-free entrywise PSD preservers and Schoenberg theory. matrix entrywise positivity is not pointwise Fourier nonnegativity for F02 kernels.。版本 Local 48-page 2025 manuscript. arXiv:2511.08406 v1 is the matching dated preprint, while current v2/publication was not byte-identified.。页码或卷页 48。 [主来源](https://arxiv.org/abs/2511.08406)
 
 ## The Orthogonal 2D Planes Split of Quaternions and Steerable Quaternion Fourier Transformations
 
@@ -683,6 +711,10 @@
 - 适用范围。Quaternionic noncommutative signal transforms do not give the scalar LCA-group kernel positivity or finite softmax inequality required by F02.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Quaternionic Fourier transforms and orthogonal-plane splitting. noncommutative signal transforms do not imply scalar LCA tensor-kernel positivity.。版本 arXiv:1306.2157v1 (2013-06-10. local assigned PDF, 25 pages)。页码或卷页 25。 [主来源](https://arxiv.org/abs/1306.2157)
+
 ## Topological computation of some Stokes phenomena on the affine line
 
 - 原件 79868a353a7b0a93153ec099e95644734672ce4584ad3e33e8338662ee3b9934。2017 manuscript/PDF version (no arXiv identifier visible on inspected title page)。物理页 1, 2。
@@ -690,6 +722,10 @@
 - 邻近材料。For holonomic algebraic D-modules on the affine line, the paper gives a topological/Borel–Moore-cycle computation of Fourier–Laplace Stokes data and also discusses irregular examples such as Airy.。
 - 适用范围。Fourier–Laplace/Stokes data for D-modules is distinct from Fourier nonnegativity of an L1 tensor kernel. No product-kernel positivity or soft maximum bound is supplied.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Topological Fourier-Laplace/Stokes computation for holonomic D-modules. not harmonic-analysis kernel positivity.。版本 Local 50-page 2017 manuscript. identified with arXiv:1705.07610, no byte-level version equivalence asserted.。页码或卷页 50。 [主来源](https://arxiv.org/abs/1705.07610)
 
 ## Two-dimensional Hardy-Littlewood theorem for functions with general monotone Fourier coefficients
 
@@ -707,6 +743,10 @@
 - 适用范围。This frequency-block L7 estimate is neither Hilbert–Schmidt nor radial-layered, and it does not imply the private F03 square envelope.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The sharp L7 square-function theorem is for the moment curve in R3. Its curved-frequency induction is outside the radial Schrödinger and Hilbert–Schmidt kernel interfaces retained by F03.。版本 arXiv:2210.17436v1 (2022), 46 pages.。页码或卷页 46。 [主来源](https://arxiv.org/abs/2210.17436v1)
+
 ## Ahlfors-Beurling operator on radial functions
 
 - 原件 02a79c26f3757063e7df854a4ec8725b95faec4a33af0d11dac83d33b79ad9cb。arXiv:1203.2291v1 (2012-03-10)。物理页 1, 2。
@@ -714,6 +754,10 @@
 - 邻近材料。The article claims a sharp bound for the Ahlfors–Beurling operator on complex-valued radial functions and relates the discussion to stretch/twist functions and quasiconvexity questions.。
 - 适用范围。A single singular integral on radial functions does not furnish F03's Hilbert–Schmidt layered-kernel or square-envelope interface.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The abstract and radial-function estimate concern the Ahlfors–Beurling operator and stretch/twist variational quantities. The installed F03 route uses Hilbert–Schmidt layer sums and a separately scoped radial Schrödinger Schatten estimate. No common kernel, operator class, or square-envelope implication is supplied.。版本 arXiv:1203.2291v1 (2012), 16-page preprint.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1203.2291v1)
 
 ## Break of radial symmetry for a class of attractive-repulsive interaction energy minimizers
 
@@ -731,6 +775,10 @@
 - 适用范围。The nonlinear isomonodromic/Riemann–Hilbert construction has no Hilbert–Schmidt kernel, radial frequency block, or F03 square-envelope assertion.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。This radial Toda work studies connection formulae and monodromy data. The nonlinear integrable-system setting does not provide a linear Hilbert–Schmidt or Schatten layer estimate for F03.。版本 arXiv:2501.17783 (2025 preprint), 31 pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2501.17783)
+
 ## Improved Strichartz estimates for a class of dispersive equations in the radial case and their applications to nonlinear Schrödinger and wave equations
 
 - 原件 0d44d302516b43bf57b2cd95684a067d4c131f2a7c4c0f03468af0723d8def02。arXiv:1007.4299v3 (2011-05-03)。物理页 1, 2。
@@ -739,6 +787,10 @@
 - 适用范围。A radial data improvement for spacetime estimates does not by itself yield a Hilbert–Schmidt kernel estimate or control cross-layer terms in F03.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The introduction gives radial Strichartz improvements for dispersive equations and nonlinear applications. F03 does not consume those estimates. Its active radial Schrödinger Schatten statement has separately recorded exponent, cutoff, and operator hypotheses.。版本 arXiv:1007.4299v3 (2011), 30 pages.。页码或卷页 30。 [主来源](https://arxiv.org/abs/1007.4299v3)
+
 ## Maximal regularity as a tool for partial differential equations
 
 - 原件 11c82b320fa95fe7ca2ca2b0a59d9a752c4e5e6e701719dcbb435bb4fe54edc3。arXiv:2311.07971v1 (14 Nov 2023)。物理页 1, 2, 4, 5。
@@ -746,6 +798,10 @@
 - 邻近材料。The notes formulate maximal Lp regularity for analytic-semigroup generators and state the UMD-space resolvent characterization, then use it as a tool for nonlinear parabolic fixed-point arguments.。
 - 适用范围。Maximal regularity is a temporal Banach-space property, not a Hilbert–Schmidt radial layer estimate. The stated theorem requires an analytic semigroup and UMD/R-bounded resolvents and supplies no F03 square sum.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。This survey concerns maximal Lp regularity for analytic semigroup generators on Banach spaces. It supplies neither the concrete radial kernel nor a cross-layer Hilbert–Schmidt square identity required by F03.。版本 arXiv:2311.07971v1 (2023), 10 pages.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2311.07971v1)
 
 ## Mixed radial-angular bounds for a class of integral operators on Heisenberg groups
 
@@ -763,6 +819,10 @@
 - 适用范围。“Radial basis” here denotes a machine-learning architecture, not a radial integral-kernel or Hilbert–Schmidt construction; it is outside F03's mathematical interface.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The machine-learning classification comparison uses a radial basis function as a model feature. It is unrelated to radial analytic functions or Hilbert–Schmidt operator kernels and has no mathematical component for F03.。版本 Research Square rs.3.rs-3994161/v1 (2024), 16 pages.。页码或卷页 16。 [主来源](https://doi.org/10.21203/rs.3.rs-3994161/v1)
+
 ## On nearly radial product functions
 
 - 原件 282c2ac72973a3234f5795ddff8d7cde2580ac369ac6e19a8fa5165a1771b921。arXiv:1506.00155v1 (2015-05-30)。物理页 1, 2。
@@ -770,6 +830,10 @@
 - 邻近材料。For normalized L2 functions, the source gives a quantitative deficit bound for the radial projection of f⊗g in terms of distance to pairs of proportional centered radial complex Gaussians.。
 - 适用范围。This is a stability theorem for a radial projection of one tensor product; it does not give F03's layered kernels, Hilbert–Schmidt hypotheses, or square-envelope control.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The result characterizes nearly radial tensor-product functions through Gaussian stability. It has no stated Hilbert–Schmidt kernel or radial dispersive estimate transfer to the F03 input class.。版本 arXiv:1506.00155v1 (2015), 16 pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1506.00155v1)
 
 ## On the radial derivative of the delta distribution
 
@@ -787,6 +851,10 @@
 - 适用范围。These nonlinear p-Laplacian existence results are unrelated to the linear Hilbert–Schmidt/Schatten layer setting. Radial symmetry alone cannot justify F03 square-summing or a maximal-envelope estimate.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The paper gives existence conditions for radial entire solutions of a quasilinear Schrödinger-type elliptic system. Its nonlinear radial ODE setting does not instantiate F03's operator-valued layer hypotheses.。版本 arXiv:1105.2863v1 (2011), 10 pages.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1105.2863v1)
+
 ## Refined Estimates on the Dimensions of Maximal Faces of Completely Positive Cones
 
 - 原件 db878a43976054a2e2c7fba0cd63b7f647e1da1b2294a717a49a686f79b84463。arXiv:2603.09633v1 (10 Mar 2026)。物理页 1, 2。
@@ -802,6 +870,10 @@
 - 邻近材料。For n≥4 and f∈C∞c(Rn∖{0}), the paper proves nonnegative real cross term between radial and spherical Laplacian parts, yielding the displayed orthogonal-style lower decomposition used for Rellich's inequality.。
 - 适用范围。This is an L2 differential-operator identity on compactly supported smooth functions, not Hilbert–Schmidt block orthogonality. It cannot establish F03's finite-layer cross-term condition or its claimed kernel envelope.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The note proves a Rellich inequality by radial dissipativity for the Laplacian. It contains no F03 layer kernel, Schatten bound, or square-envelope premise.。版本 arXiv:2305.05539v1 (2023), 3 pages.。页码或卷页 3。 [主来源](https://arxiv.org/abs/2305.05539v1)
 
 ## Sharp bound on the radial derivatives of the Zernike circle polynomials (disk polynomials)
 
@@ -819,6 +891,10 @@
 - 适用范围。These inverse results rely on the specific radial ODE/system and quantum-defect data. They do not give an HS norm calculation, a radial frequency layer decomposition, or F03 cross-term control.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The paper studies inverse and half-inverse radial Dirac and Schrödinger boundary data. Its radial ODE reconstruction assumptions do not establish the Hilbert–Schmidt layer or dispersive square-function hypotheses of F03.。版本 arXiv:1302.2078v1 (2013), 29 pages.。页码或卷页 29。 [主来源](https://arxiv.org/abs/1302.2078v1)
+
 ## Transmutation operators and complete systems of solutions for the radial Bicomplex Vekua equation
 
 - 原件 081b3b3341d73e1fb152c364d3717f2882fdb1fb55f3338a789087d43bfe5b9a。2023 manuscript PDF (no arXiv/version identifier visible on inspected title page)。物理页 1, 2, 3, 4, 5。
@@ -826,6 +902,10 @@
 - 邻近材料。For a radial nonvanishing coefficient on a bounded star-shaped planar domain, the paper constructs transmutation operators, proves completeness of radial formal powers in stated classical/Bergman settings, and obtains an orthogonal basis claim on the disk.。
 - 适用范围。Its transmutation and bicomplex Bergman-space results require that Vekua model and do not identify the F03 operators as Hilbert–Schmidt kernels. “Radial” and “orthogonal” here do not imply F03 layerwise square summation.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The radial bicomplex Vekua transmutation construction maps solution systems for a coefficient-dependent first-order PDE. It does not give an L2 kernel, Hilbert–Schmidt cross-term identity, or the frequency-truncated Schrödinger Schatten interface consumed by F03.。版本 arXiv:2305.09150 (2023 manuscript), 31 pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2305.09150)
 
 ## Weighted convolution inequalities for radial functions
 

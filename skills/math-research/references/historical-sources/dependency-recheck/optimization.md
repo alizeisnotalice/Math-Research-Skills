@@ -189,6 +189,10 @@
 - 其余依赖。If promoted, package the two exact rational V/P/N identities as a tiny Horn-only certificate with symbolic expansion and branch-coverage checks. Audit the net construction and cited compact-POP reduction independently before exposing any general disjunctive hierarchy or lower-bound convergence claim.
 - [主来源 1](https://arxiv.org/abs/2605.28674)
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Method component rechecked: physical pp. 28–29 give the displayed V1,V2 Horn disjunction and exact V_i^T H V_i=P_i+N_i identities. C02 restricts use to that two-cone rational certificate. it does not claim the paper's general strict-positive hierarchy or imported convergence results.。版本 arXiv:2605.28674v1 preprint。页码或卷页 45。 [主来源](https://arxiv.org/abs/2605.28674v1)
+
 ## Enhancing Presolve in Mixed Integer Programming by Combining Probing and Dual Fixing
 
 - 原件 3bf4856c846a0a634e0a356a50ffb92aa94e0e71f80b3ae99f34b1071a2a7b09。arXiv:2607.10767v1 (12 July 2026), local 15-page PDF。物理页 5, 6, 8, 9, 13。
@@ -287,6 +291,10 @@
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)
 - 其余依赖。No active dependency. Any reuse would need an explicit model match and verification of Assumptions 1–2 plus the imported supercritical result used at p. 10。
 - [主来源 1](https://arxiv.org/abs/2608.30829)
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Directed-polymer free energy and phase transition with critical spatial correlations, model-specific and not used by D03.。版本 arXiv:2608.30829v2 (2026-09-01)。页码或卷页 35。 [主来源](https://arxiv.org/abs/2608.30829v2)
 
 ## Gibbs Conditioning Principle for Log-Concave Independent Random Variables
 
@@ -405,6 +413,10 @@
 - 已采用构件。给定正定主块、谱下界和单坐标切片 KKT 证人的有限整数最小值枚举。 [math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/references/one-difficult-coordinate.md)
 - 其余依赖。Integrate the overlay script, examples and reference into C02, then independently rerun positive, invalid-KKT and finite-enumeration checks in the release package.
 - [主来源 1](https://arxiv.org/abs/2509.23696)
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Method component rechecked: physical pp. 12–13, Lemma 5.1 proves f(s)=s^2 f(1) for the one-difficult-coordinate nonnegative slice. C02's exact KKT/finite-enumeration guard additionally keeps the unconstrained Schur value separate from f(1).。版本 arXiv:2509.23696v1 preprint。页码或卷页 19。 [主来源](https://arxiv.org/abs/2509.23696v1)
 
 ## On the Monge-Kantorovich Problem with Additional Linear Constraints
 

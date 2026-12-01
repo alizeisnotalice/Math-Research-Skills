@@ -35,6 +35,10 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。Theorem 1 的双侧游走点结论按原稿的区别方向调用。 [方法或引用说明](../../../probability-brownian-potential-fractals/references/historical-publication-versions.md)
 
+- 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
+- 复核处置。2026-12-01T09:58:09+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Historical Theorem 1 citation (absence of two-sided meandering times for distinct directions) only. not used for a trace/frontier inference.。版本 Kodai Math. J. 11(2) (1988), 169–176. archived journal-layout copy。页码或卷页 8。 [主来源](https://doi.org/10.2996/kmj/1138038871)
+
 ## Multiple Intersection Exponents for Planar Brownian Motion
 
 - 原件 18362759f60ab1a154fbed68bae646c46a664ad59c0080c738c5d47542d8e3a9。26 页作者稿，2009-06-08 修订；正式为 J. Stat. Phys. 136 (2009), 373–397。物理页 1。 [正式来源或版本](https://doi.org/10.1007/s10955-009-9780-7)
@@ -50,6 +54,10 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。frontier 双重点的维数结论保留正式引文，页码依实际版本。 [方法或引用说明](../../../probability-brownian-potential-fractals/references/historical-publication-versions.md)
 
+- 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
+- 复核处置。2026-12-01T09:58:09+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Published-version citation reconciled. the local v1 is not substituted for the article and no frontier double-point dimension formula is a current dependency.。版本 arXiv:0808.0425v1 (4 Aug 2008), 15 physical pages. version of record J. Theor. Probab. 23 (2010), 605–623。页码或卷页 15。 [主来源](https://doi.org/10.1007/s10959-009-0262-2)
+
 ## Thick points for planar Brownian motion and the Erdős-Taylor conjecture on random walk
 
 - 原件 24a5c796c0db39e046cd52653908ed3824fd0c4c1d6653125475cda25acdbc49。本机 34 页早期稿；正式为 Acta Math. 186 (2001), 239–270。物理页 1。 [正式来源或版本](https://doi.org/10.1007/BF02401841)
@@ -64,6 +72,10 @@
 - 原件 464d70d787221e7b5d55c22ea3479fa16d0bb48e821d9d43955e5b2a54cd3e4f。27 页期刊排版副本；正式为 AIHP 36(6) (2000), 749–774。物理页 1。 [正式来源或版本](https://www.numdam.org/item/AIHPB_2000__36_6_749_0/)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。薄点结论以论文的占用测度尺度为准。 [方法或引用说明](../../../probability-brownian-potential-fractals/references/historical-publication-versions.md)
+
+- 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
+- 复核处置。2026-12-01T09:58:09+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Historical thin-point spectrum citation only. no occupation-measure estimate is an operative skill dependency.。版本 Ann. Inst. H. Poincaré Probab. Statist. 36(6) (2000), 749–774. archived journal-layout copy。页码或卷页 27。 [主来源](https://www.numdam.org/item/AIHPB_2000__36_6_749_0/)
 
 ## Almost everywhere convergence of mock Fourier series for the middle-fourth Cantor measure
 

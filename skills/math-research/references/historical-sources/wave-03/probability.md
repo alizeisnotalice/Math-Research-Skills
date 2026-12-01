@@ -778,6 +778,10 @@
 - 适用范围。Despite the statistical-mechanics terminology in the introduction, this is not a parameterized free-energy method; no detailed transform calculation was checked.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Free multiplicative convolution and Cauchy-Stieltjes kernel families, unrelated to the D03 free-energy functional.。版本 arXiv:2004.07191v1 preprint。页码或卷页 12。 [主来源](https://arxiv.org/abs/2004.07191v1)
+
 ## Existence of the Free Energy for Heavy-Tailed Spin Glasses
 
 - 原件 30db025e9cd82520bf9d58e70ace841e0d381a0996d202aa85cfd4a16c812ce1。arXiv:2211.09879v2 (4 Dec 2022)。物理页 1, 2。
@@ -786,6 +790,10 @@
 - 适用范围。This is a thermodynamic-limit result for a specified spin-glass model, not a verified parameterized variational free-energy inequality; no transfer to the D03 input class is justified.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Existence argument for heavy-tailed spin-glass free energy, not a transferable specified-parameter inequality.。版本 arXiv:2211.09879v2 preprint。页码或卷页 17。 [主来源](https://arxiv.org/abs/2211.09879v2)
+
 ## Free Energy of Ising Models under a Spectral Condition
 
 - 原件 5ac7050f270598d0d95ce10bb0bed86d6e3bd457c61fe8cc3b9b1150b3b9688f。manuscript dated 10 Aug 2026。物理页 1, 2。
@@ -793,6 +801,10 @@
 - 邻近材料。Under a spectral condition on weighted adjacency matrices, the paper states continuity of Ising free-energy density in left convergence and applies it to locally tree-like model families.。
 - 适用范围。The method relies on a spectral hypothesis, log-concave mixture representation and Langevin mixing; it is not a general parameterized free-energy weak form.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Spectral-condition analysis for Ising-model free energy and Langevin mixing, not a generic D03 component.。版本 arXiv:2608.06500 preprint。页码或卷页 41。 [主来源](https://arxiv.org/abs/2608.06500)
 
 ## On the GREM Approximation of TAP Free Energies
 
@@ -818,6 +830,10 @@
 - 适用范围。This uses a model-specific Feynman–Kac/large-deviation setting and βv condition; it is not a general D03 variational weak-form certificate.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Quantum SK weak-disorder expansion under its own parameter regime, not D03's general entropy inequality.。版本 arXiv:1912.06633v4. J. Stat. Phys. 182, 55 (2021)。页码或卷页 41。 [主来源](https://arxiv.org/abs/1912.06633v4)
+
 ## The Free Energy of Matrix Models
 
 - 原件 9f39847947b8128246fcaa727608e15539a0d51e3cba9242a8c89d3ee60f8b6d。2023 manuscript。物理页 1, 2。
@@ -833,6 +849,10 @@
 - 邻近材料。The preprint studies a tamed Euler--Maruyama scheme for kinetic SDEs with integrable drift and states 1/2-rate convergence of marginal densities independent of the criticality gap.。
 - 适用范围。This numerical-SDE approximation result is not a parameterized free-energy argument; the theorem assumptions and proof have not been independently checked.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Tamed Euler weak approximation for kinetic SDEs, not a variational free-energy result.。版本 arXiv:2602.18411v2 preprint。页码或卷页 30。 [主来源](https://arxiv.org/abs/2602.18411)
 
 ## Weak well-posedness of energy solutions to singular SDEs with supercritical distributional drift
 
@@ -1046,6 +1066,10 @@
 - 适用范围。This is a general weak-LDP framework; it does not by itself supply a uniform moderate-deviation estimate or finite-sample bound.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Context only: asymptotically decoupled fields yield weak large deviations and the entropy/pressure Fenchel relation under local control and local convex tension. It gives neither moderate-deviation normal tail ratios nor an H01 triangular-array transfer.。版本 arXiv:1103.4415v1 (2011-03-22 preprint. local 26-page PDF).。页码或卷页 26。 [主来源](https://arxiv.org/abs/1103.4415)
+
 ## A Girsanov-type formula for a class of anticipative transforms of Brownian motion associated with exponential functionals
 
 - 原件 aeab16bf49f0633efb9cb42cd458d2a27e2529c896c1355c99dbf83c91ceefc3。arXiv:2211.12755v3 (4 Sep 2023)。物理页 1, 2。
@@ -1164,6 +1188,10 @@
 - 适用范围。It is a robust financial/Skorokhod-space result; aggregation and continuity assumptions must be checked before using its decomposition pattern elsewhere.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: quasi-sure optional decomposition and robust super-hedging on Skorokhod space under a rich martingale-measure family and payoff regularity.。版本 Finance and Stochastics 25 (2021), 505–528. arXiv:2004.11105v1。页码或卷页 16。 [主来源](https://doi.org/10.1007/s00780-021-00458-3)
+
 ## Are American options European after all?
 
 - 原件 1712e58dd3b1393fe7d40aaf3cbce5c2c1143f482fecd94f5fcd3ba2da116d4f。PDF title-page copy; 45 pages; no version marker observed。物理页 1, 2。
@@ -1191,6 +1219,10 @@
 - 适用范围。The scope is bounded BSDE solutions with its generator assumptions; it should not be cited as a general filtration projection theorem.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: monotone stability, comparison, and well-posedness for Brownian-plus-jump BSDEs under its weak predictable-representation and generator assumptions.。版本 arXiv:1607.06644. local PDF dated 21 Nov 2019。页码或卷页 29。 [主来源](https://arxiv.org/abs/1607.06644)
+
 ## Subordination of Predictable Compensators
 
 - 原件 b531c8c15798e0cd4839b946e5352ac87821dded853f24641b2a5dad493e2022。arXiv:1411.7547v3 (9 Aug 2015)。物理页 1, 2。
@@ -1198,6 +1230,10 @@
 - 已有技能。The source studies random time changes and announces a formula for the predictable compensator of a subordinated process.。
 - 适用范围。Only the source’s subordination setup is covered; a compensator cannot be transplanted without its filtration, predictability, and integrability hypotheses.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: formulae for predictable compensators after a specified random time change. I02 contains no subordination step or its assumptions.。版本 arXiv:1411.7547v3 (9 Aug 2015)。页码或卷页 7。 [主来源](https://arxiv.org/abs/1411.7547)
 
 ## Convergence of the Fourth Moment and Infinite Divisibility: Quantitative Estimates
 
@@ -1520,6 +1556,10 @@
 - 适用范围。It is not a direct Pickands-constant proof, and its smoothness/nondegeneracy conditions need theorem-page review before reuse.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorem 1 concerns tail/density expansions of a smooth homogeneous function of a finite-dimensional Gaussian vector. It has neither a process-index block decomposition nor a pair-intersection estimate, so it is contextual Gaussian-tail material and cannot serve as a K02 double-sum theorem.。版本 arXiv:1307.5857v3 (17 Feb 2015 preprint), 31 pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1307.5857v3)
+
 ## On maximum of Gaussian process with unique maximum point of its variance
 
 - 原件 65caaafb7a0195656cafacae14fbb82aad983e904901e040db1334568d47eb18。arXiv:1901.09753v1 (2019-01-28)。物理页 1, 2。
@@ -1527,6 +1567,10 @@
 - 已有技能。It obtains exact asymptotic behavior for large absolute maxima when a Gaussian process variance attains its maximum at a unique point, using a double-sum method.。
 - 适用范围。The stated unique-variance-maximizer and local regularity requirements are essential; it is not a black-box bound for arbitrary Gaussian maxima.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorem 1 and Lemma 2 explicitly implement the local block and variance-peak branch of the double-sum method for a unique variance maximizer. The theorem requires A1--A4, rho(t)<1 away from the peak, and its stated moving-set restrictions. it supports K02's variance-maximum gate but not a generic nonstationary formula.。版本 arXiv:1901.09753v1 (28 Jan 2019 preprint), 15 pages.。页码或卷页 15。 [主来源](https://arxiv.org/abs/1901.09753v1)
 
 ## On maximum of Gaussian random field having unique maximum point of its variance
 
@@ -1552,6 +1596,10 @@
 - 适用范围。The result uses the specified fBm/reflection parameters (and treats the infinite-horizon case separately); it is not a ready-made theorem for arbitrary reflected Gaussian processes.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorems 1.1, 2.1, 2.3, and 2.5 derive exact tails for gamma-reflected fBM and a particular non-homogeneous field after a two-parameter transformation. Their proofs are tied to H, gamma, drift, and finite/infinite-horizon branches. K02 has no reflected-process interface, so no general double-sum conclusion is imported.。版本 arXiv:1306.2000v1 (9 Jun 2013 preprint. PDF dated 11 Aug 2018), 15 pages.。页码或卷页 15。 [主来源](https://arxiv.org/abs/1306.2000v1)
+
 ## Parisian Ruin for Insurer and Reinsurer under Quota-Share Treaty
 
 - 原件 a6a947fc28b194d381a674fd5dfb02dfc64fe7339ab20c4aa862a0def758ed92。arXiv:2103.03213v2 (19 Jan 2024).。物理页 1, 2。
@@ -1568,6 +1616,10 @@
 - 适用范围。Only the introductory claim was checked here; no uniform-in-α conclusion or reusable proof module is certified.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。The paper disproves the small-alpha identity H_alpha=1/Gamma(1/alpha) by a finite Gaussian conditioning/comparison and Brownian-hitting argument. It usefully forbids treating that expression as an exact constant, but K02 asserts no such formula and does not consume this lower-bound proof.。版本 arXiv:1404.5505v1 (22 Apr 2014 preprint), 19 pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1404.5505v1)
+
 ## Pickands-Piterbarg Constants for Self-Similar Gaussian Processes
 
 - 原件 98cb6ba678fafd523769fcbe5a20ad9d7e7aeeebe8949a4aa69bc3ad3db292c4。arXiv:1902.11240v2, 8 March 2019.。物理页 1, 2。
@@ -1575,6 +1627,10 @@
 - 已有技能。For a centered self-similar Gaussian process it studies the asymptotic exponential-supremum functional, proving the stated positive finite limits and bounds under its assumptions.。
 - 适用范围。The constants and exponents depend on the paper's self-similarity and continuity hypotheses; this is not a substitute for a double-sum verification in another covariance model.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Theorems 3.1 and 3.4 establish positivity/finite limits for Pickands--Piterbarg constants of self-similar processes under the class S(alpha,kappa,cY), with separate R>0 and R=0 normalizations. K02 preserves its constants symbolically and uses neither this self-similar representation nor its growth exponent, so no theorem is imported.。版本 arXiv:1902.11240v2 (8 Mar 2019 preprint), 19 pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1902.11240v2)
 
 ## Piterbarg Theorems for Chi-processes with Trend
 
@@ -1648,6 +1704,10 @@
 - 适用范围。The lower bound needs the stated centered infinite-support marginal (with the explicit log-concave isotropic case), and non-product extensions are limited to the separately stated homogeneous Lp-ball setting.。
 - 相关技能。[math-k04-anti-concentration-empirical-process](../../../../math-k04-anti-concentration-empirical-process/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Rechecked Theorems 1–2 (pp. 3–4) and the orthogonal-decomposition proof (p. 10): it supplies dimension-free coefficient/covariance control for degree-d polynomials under a product measure or specified isotropic Lp-ball law. A separate small-ball transfer is still required.。版本 arXiv:2108.04268v2 (archive preprint PDF. version observed on p. 1)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2108.04268)
+
 ## Anti-concentration of polynomials: Lp balls and symmetric measures
 
 - 原件 52e38ec747eff1f5b2db3b496fa23e54e984001187c2a1b601ce4427fdb94fd0。2026 manuscript (no identifier on inspected pages)。物理页 1, 2, 3, 4。
@@ -1664,6 +1724,10 @@
 - 适用范围。No claimed rate or almost-sure representation is imported without checking the theorem pages and their assumptions.。
 - 相关技能。[math-k04-anti-concentration-empirical-process](../../../../math-k04-anti-concentration-empirical-process/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Rechecked Theorem 3 (p. 8) and its proof (pp. 10–16): the uniform Bahadur–Kiefer representation is for iid fractional-Brownian-motion paths, with stated lower-time cutoff and central quantile range. Its Gaussian strong couplings are imported from Kevei–Mason, so the paper is not a self-contained generic Gaussian-max result.。版本 arXiv:1606.06045v1 (archive preprint PDF. version observed on p. 1)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1606.06045)
+
 ## Empirical Distribution of Ancestral Lineages in Populations with Density-Dependent Interactions
 
 - 原件 adb096a1bb48b9b3316eb51bba91830afddbf5ea2c43f035920d50e6e8902ddb。dated manuscript (24 Aug 2026)。物理页 1, 2。
@@ -1679,6 +1743,10 @@
 - 已有技能。Computes the infimum standardized outside-probability function for selected distribution families, distinguishing families with a nonzero function from several families for which it is identically zero.。
 - 适用范围。The conclusion is about a familywise infimum over one-dimensional distributional parameters; it is not a general anti-concentration theorem for maxima, sums, or arbitrary standardized variables.。
 - 相关技能。[math-k04-anti-concentration-empirical-process](../../../../math-k04-anti-concentration-empirical-process/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Rechecked Theorem 2.4 and its proof (pp. 4–6): a familywise infimum of standardized outside probabilities for specified familiar laws. It supplies a scope check against turning fixed-parameter anti-concentration into a uniform family claim. it is not a Gaussian-supremum bound.。版本 arXiv:2401.09998v2 (archive preprint PDF. version observed on p. 1)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2401.09998)
 
 ## Second- and higher-order Gaussian anticoncentration inequalities and error bounds in Slepian’s comparison theorem
 
@@ -1703,6 +1771,10 @@
 - 已有技能。It claims uniform exponential avoidance of proper algebraic subvarieties by random walks on semisimple algebraic groups, using a uniform spectral gap and Diophantine heights.。
 - 适用范围。This group/random-walk conclusion is not a Gaussian or empirical-process interval anti-concentration result.。
 - 相关技能。[math-k04-anti-concentration-empirical-process](../../../../math-k04-anti-concentration-empirical-process/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Rechecked the stated spectral-gap/escape strategy and proof setup (pp. 6–8): non-abelian Littlewood–Offord anti-concentration is obtained for random walks on semisimple algebraic groups through a uniform spectral gap. The group, algebraic-subvariety, and generating-measure hypotheses remain indispensable.。版本 arXiv:2512.15364v1 (archive preprint PDF. version observed on p. 1)。页码或卷页 45。 [主来源](https://arxiv.org/abs/2512.15364)
 
 ## Around the Entropic Talagrand Inequality
 
@@ -1835,6 +1907,10 @@
 - 适用范围。This concerns geometry internal to a 3D Brownian range; the inspected material does not supply a general Brownian potential/fractal transfer rule.。
 - 相关技能。[probability-brownian-potential-fractals](../../../../probability-brownian-potential-fractals/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
+- 复核处置。2026-12-01T09:58:09+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Context citation for three-dimensional trace graph/percolation dimension. no result from this manuscript is an installed dependency.。版本 arXiv:2610.32137v1 (23 Oct 2026), 57 physical pages。页码或卷页 57。 [主来源](https://arxiv.org/abs/2610.32137)
+
 ## Minkowski content of Brownian cut points
 
 - 原件 dadc06519a453a973c338f0d3a0479ae00156ab2fcb056f28068a6bbce99cf4f。manuscript dated 30 Mar 2021; no publication or arXiv identifier located on inspected first pages。物理页 1, 3。
@@ -1874,6 +1950,10 @@
 - 引用核对。Lawler and Werner construct conformally invariant path/set measures and show that their associated intersection exponents agree with planar Brownian intersection exponents in the framework developed with their earlier work.。
 - 适用范围。The article describes conformally invariant planar ensembles; its discussion of self-avoiding walk and percolation exponents is conditional/conjectural rather than a proof for lattice models.。
 - 相关技能。[probability-brownian-potential-fractals](../../../../probability-brownian-potential-fractals/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
+- 复核处置。2026-12-01T09:58:09+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Published intersection-exponent result retained as context/citation only. no universality theorem is imported into the installed interface.。版本 J. Eur. Math. Soc. 2 (2000), 291–328, DOI 10.1007/s100970000024. archived journal-layout copy。页码或卷页 38。 [主来源](https://doi.org/10.1007/s100970000024)
 
 ## Bounding suprema of canonical processes via convex hull
 
@@ -2065,6 +2145,10 @@
 - 适用范围。The hydrodynamic statement depends on the model’s graphical construction and scaling; it is not a generic random-poset limit theorem.。
 - 相关技能。[probability-flow-poset-growth](../../../../probability-flow-poset-growth/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-flow-poset-growth@21d234ab0b2abb95dc2692ac984895583a1ee41ae009ba352301e9c24125227c。
+- 处置依据。The route retains Theorem 4.1's homogeneous-PPP random-order height/Hopf--Lax limit and Theorem 5.1's bounded-height same-PPP defect-boundary inclusions. The source's d>=2 and one-sided/local conditions remain explicit. it is not a Bernoulli edge-cover or uniform sparse-limit theorem.。版本 arXiv:math/0211066v2. IMS Lecture Notes--Monograph Series 55 (2007), 204--233. the archived artifact is 31 physical pages and prints 204--234.。页码或卷页 31。 [主来源](https://doi.org/10.1214/074921707000000373)
+
 ## A Theorem on Flows in Networks
 
 - 原件 317060b4fa50e391b12c99c438629447e07fc5dffcdea74dec090348fb36404d。Pacific Journal of Mathematics 7(2) (Feb 1957)。物理页 1, 2, 3。
@@ -2072,6 +2156,10 @@
 - 已有技能。Gale states and proves a cut-condition characterization of feasibility for node supplies/demands with edge capacities, extending Hall’s theorem; the proof is based on minimum-cut ideas.。
 - 适用范围。The result is a finite deterministic flow theorem, not a stochastic growth theorem; integrality requires the further specialized setting noted by the author.。
 - 相关技能。[probability-flow-poset-growth](../../../../probability-flow-poset-growth/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-flow-poset-growth@21d234ab0b2abb95dc2692ac984895583a1ee41ae009ba352301e9c24125227c。
+- 处置依据。The route uses Gale's finite directed real net-demand cut-feasibility criterion, including unused supply, for its binary-incidence application. Integer extraction and marked-edge covers are separately derived and are not attributed to this criterion.。版本 Pacific Journal of Mathematics 7(2) (1957), 1073--1082.。页码或卷页 13。 [主来源](https://doi.org/10.2140/pjm.1957.7.1073)
 
 ## Lower Large Deviations for the Maximal Flow through a Domain in First-Passage Percolation
 
@@ -2081,6 +2169,10 @@
 - 适用范围。Only the first physical page was legibly inspected: exact rate, tail/moment hypotheses, boundary regularity, and the full theorem normalization must be read from a legible theorem page before any quantitative use.。
 - 相关技能。[probability-flow-poset-growth](../../../../probability-flow-poset-growth/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-flow-poset-growth@21d234ab0b2abb95dc2692ac984895583a1ee41ae009ba352301e9c24125227c。
+- 处置依据。The current route uses its lower-tail finite-cover construction for continuum-domain maximal flow only: a union bound over localized minimal-cut events under the paper's exponential-moment and zero-mass threshold hypotheses. It does not supply a directed edge-cover or sparse Poisson transfer.。版本 arXiv:0907.5501v1 (31 July 2009), 23-page archived preprint.。页码或卷页 23。 [主来源](https://arxiv.org/abs/0907.5501v1)
+
 ## Maximal Flow Through a Network
 
 - 原件 344c1288f84ccddba6e292751813d613657c69fbe71b9bedb7b19df72a3bdf08。Ford–Fulkerson original article PDF; issue metadata not printed on inspected opening pages。物理页 1, 2。
@@ -2088,6 +2180,10 @@
 - 已有技能。Formulates the capacitated source–sink flow problem and proves the minimal-cut theorem, with consequences for an effective planar-network procedure and shortest-path duality.。
 - 适用范围。Finite deterministic networks only; the source does not provide a probabilistic growth or random-flow theorem.。
 - 相关技能。[probability-flow-poset-growth](../../../../probability-flow-poset-growth/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-flow-poset-growth@21d234ab0b2abb95dc2692ac984895583a1ee41ae009ba352301e9c24125227c。
+- 处置依据。The route uses only the finite single-commodity undirected max-flow/min-cut result and its planar topmost-chain cut property. It does not treat this source as a directed integral-flow, multicommodity, poset, or stochastic-limit theorem.。版本 Canadian Journal of Mathematics 8 (1956), 399--404.。页码或卷页 6。 [主来源](https://doi.org/10.4153/CJM-1956-045-5)
 
 ## Poisson Limit Theorems for the Robinson--Schensted Correspondence and for the Multi-Line Hammersley Process
 
@@ -2097,6 +2193,10 @@
 - 适用范围。The theorem is for the specified random-input/Plancherel scaling regime; it is not an unrestricted finite-poset or arbitrary-capacity max-flow result.。
 - 相关技能。[probability-flow-poset-growth](../../../../probability-flow-poset-growth/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-flow-poset-growth@21d234ab0b2abb95dc2692ac984895583a1ee41ae009ba352301e9c24125227c。
+- 处置依据。The archived v3 was reread at its theorem-level interface: fixed-k Plancherel row-increment decoupling in total variation and Corollary 1.4's local multi-line Hammersley limit. The route does not extend it to growing k, growing windows, or unbounded functionals.。版本 arXiv:2005.13824v3 (14 December 2022), 42 physical pages. published as Advances in Applied Mathematics 145 (2023), 102478.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2005.13824v3)
+
 ## Second class particles and cube root asymptotics for Hammersley's process
 
 - 原件 246e0bc36ae7979b15a0642623ac9e0e90f254ea65e3c74eeb669a9e6cd9843a。Annals of Probability 34(4) (2006), 1273–1295; arXiv:math/0603345v2。物理页 1, 4。
@@ -2104,6 +2204,10 @@
 - 已有技能。For the stationary sourced-and-sinked Hammersley process, it relates Var L(t,t) to a second-class-particle/exit-point displacement and derives order-t^(2/3) bounds in that model.。
 - 适用范围。The relation uses stationarity, Poisson sources and sinks, and the weak north-east path convention; it is not a general cube-root result for arbitrary poset growth models.。
 - 相关技能。[probability-flow-poset-growth](../../../../probability-flow-poset-growth/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-flow-poset-growth@21d234ab0b2abb95dc2692ac984895583a1ee41ae009ba352301e9c24125227c。
+- 处置依据。The route uses the stationary classical-Hammersley flux/second-class variance identity and the source/sink coupling route to cube-root upper and lower variance bounds. These are confined to the paper's classical stationary source/sink HAD model and do not identify the separate A17 drift process.。版本 arXiv:math/0603345v2. Annals of Probability 34(4) (2006), 1273--1295.。页码或卷页 25。 [主来源](https://doi.org/10.1214/009117906000000089)
 
 ## Change Intolerance in Spanning Forests
 
@@ -2213,6 +2317,10 @@
 - 适用范围。This is an early arXiv version; the stated exponents apply to PTFs under its Boolean/Gaussian distributional setup and are not a general concentration theorem.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Preprint scope checked: Theorem 1.3 bounds Gaussian PTF noise sensitivity only for sign polynomials and delta in (0,1). it does not control the B167 residual E[(|p|-1)^2] for arbitrary signed nonhomogeneous polynomials.。版本 Acquired 21-page file bears arXiv:0909.5175v1 (28 Sep 2009). the first-page body separately prints 16 February 2019. the 2014 Theory of Computing version was not asserted equivalent.。页码或卷页 21。 [主来源](https://arxiv.org/abs/0909.5175)
+
 ## Estimates of Moments and Tails of Gaussian Chaoses
 
 - 原件 05aeac5a1a8e9a39a6099eb0facfb4019d3e9eddbc33fee21aa57bd5388f0340。Annals of Probability 34(6) (2006); PDF arXiv:math/0505313v2。物理页 1, 2。
@@ -2254,6 +2362,10 @@
 - 适用范围。The title/abstract use the convex-tail class, while an opening sentence contains a concave-tail wording; rely on the formal assumptions and theorem text, not that inconsistent prose, before application.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Published version/scope checked: chaos comparison is conditional on independent symmetric log-convex-survival inputs (HMO-supported N concave). the source’s p. 2 convexity wording conflicts and must not be transferred to Gaussian/log-concave-survival inputs.。版本 Published in Statistics & Probability Letters 107 (December 2015), pp. 210–214. local author PDF has 8 physical pages.。页码或卷页 8。 [主来源](https://doi.org/10.1016/j.spl.2015.08.019)
+
 ## Robust Dimension Free Isoperimetry in Gaussian Space
 
 - 原件 d21dcf95545c96e88f1fa33d47764b1ec03f45844402923a01f0d458c10c57db。arXiv:1202.4124v3, 4 June 2015; Annals of Probability 43 (2015), 971–991, DOI printed on p. 1.。物理页 1, 2。
@@ -2261,6 +2373,10 @@
 - 已有技能。For Gaussian-measure-one-half sets with near-minimal boundary measure, it gives a dimension-free logarithmic stability estimate to a half-space.。
 - 适用范围。The stated normalization fixes Gaussian measure 1/2 and controls symmetric difference; it is not an arbitrary Gaussian-polynomial approximation theorem.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Published version and cited scope checked: dimension-free stability for near-extremizers of Bobkov Gaussian isoperimetry/noise-stability functionals remains context only until a separate link to the B167 polynomial absolute-value objective is proved.。版本 arXiv:1202.4124v3 (4 June 2015). published Annals of Probability 43(3) (2015), 971–991.。页码或卷页 22。 [主来源](https://doi.org/10.1214/13-AOP860)
 
 ## A Compensation Approach for Two-Dimensional Markov Processes
 
@@ -2281,6 +2397,10 @@
 - 适用范围。The compensation series is model-specific and initially formal; boundary equations, stability parameters, and the stated convergence region must be verified before treating it as a probability distribution.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active method-selection comparator only: physical pp. 5–9 construct the model-specific stationary-mass compensation series, prove tail-region convergence, and recover the finite remainder inward. It is not a PGF functional equation or RH result.。版本 Archived journal scan: Adan, van Houtum, Wessels & Zijm, OR Spektrum 15 (1993), printed pp. 95–106, title “A compensation procedure …”, 12 physical pages. DOI 10.1007/BF01720521 is catalogued as the closely matching “approach” record in OR Spectrum 15(2), 96–109. bibliographic page/title relation remains flagged.。页码或卷页 12。 [主来源](https://doi.org/10.1007/BF01720521)
+
 ## A Finite Compensation Procedure for a Class of Two-Dimensional Random Walks
 
 - 原件 bf24d4390f1e4b0162d56f00c18cb6cdeab03687d297c4252a9823a839e2a26e。Indagationes Mathematicae 34(5) (2023), 891–935, publisher PDF。物理页 1, 2。
@@ -2288,6 +2408,10 @@
 - 已有技能。The version of record presents a finite compensation procedure for a specified class of two-dimensional random walks, directly relevant to boundary/generating-function analyses.。
 - 适用范围。The phrase “a class” is essential: no universal compensation algorithm for arbitrary two-dimensional walks follows from the reviewed pages.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, narrow finite-compensation boundary: physical pp. 9–13 give the stationary-mass kernel and Conditions A–C/three-term stopping path. pp. 27–32 give the source-specific examples and theorems. It does not derive an RH BVP or a general PGF solution.。版本 Adan & Dimitriou, Indagationes Mathematicae 34(5) (2023), 891–935, DOI 10.1016/j.indag.2023.05.007. version-of-record PDF, 46 physical pages.。页码或卷页 46。 [主来源](https://doi.org/10.1016/j.indag.2023.05.007)
 
 ## Application of the Theory of Boundary Value Problems in the Analysis of a Queueing Model with Paired Services
 
@@ -2313,6 +2437,10 @@
 - 适用范围。It explicitly reports no universal solution method. A formal two-variable equation cannot be transferred without the observation epoch, stability law, all boundary terms, and analytic-domain conditions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Context-only survey after version and scope check: physical pp. 1–3 state the common two-trace queueing FE pattern and expressly deny a universal solution method. The installed route adopts no theorem or solve procedure from it.。版本 El-hady, Brzdęk & Nassar, Aequationes Mathematicae 91 (2017), 445–477, DOI 10.1007/s00010-017-0471-1. version-of-record PDF, 33 physical pages.。页码或卷页 33。 [主来源](https://doi.org/10.1007/s00010-017-0471-1)
+
 ## Polling Systems
 
 - 原件 ece24651d44bf385a617b78fec6ccb188104670d6a9e455763b472fbc0e007d8。S. C. Borst, CWI Tract (1996), ISBN 90 6196 467 9。物理页 2, 3, 4, 5, 75, 77, 117。
@@ -2328,6 +2456,10 @@
 - 已有技能。Surveys cyclic single-server multi-queue polling models, their analysis methodologies, recent developments, and open problems, including joint queue-length and branching-process viewpoints.。
 - 适用范围。A survey rather than a new universal theorem; methods depend on the polling discipline, arrival, service, and switchover assumptions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Context-only survey: physical pp. 1–2 and its polling-method overview identify discipline-dependent branching and PGF approaches, but the installed route takes no theorem or derivation from this survey.。版本 Borst & Boxma, TOP 26 (2018), 335–369, DOI 10.1007/s11750-018-0484-5. version-of-record PDF, 35 physical pages.。页码或卷页 35。 [主来源](https://doi.org/10.1007/s11750-018-0484-5)
 
 ## Harmonic Measures on the Bowditch Boundaries of Groups Hyperbolic Relative to Virtually Nilpotent Subgroups
 
@@ -3039,6 +3171,10 @@
 - 适用范围。Finite-n permutation counts and limiting/independent Poisson counts must not be conflated; the exact Bernoulli parameters and Ewens parameter are essential.。
 - 相关技能。[probability-permutation-subset-sums](../../../../probability-permutation-subset-sums/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Complete source reread confirms the fixed-theta Feller coupling and the Poisson-spacing construction. It is retained for its explicit finite coupling and fixed-coordinate consequences, without claiming a new uniform growing-k rate.。版本 Published version: Electron. Commun. Probab. 25 (2020), article 73, 1–11, DOI 10.1214/20-ECP352. reviewed local copy is arXiv:1907.09587v2.。页码或卷页 11。 [主来源](https://doi.org/10.1214/20-ECP352)
+
 ## Four Random Permutations Conjugated by an Adversary Generate Sn with High Probability
 
 - 原件 336e3163fd4be98e98be3e421d23a621c170027ab682a95f36cbac3526fc7cc0。arXiv:1412.3781v1 (11 Dec 2014)。物理页 1, 2。
@@ -3046,6 +3182,10 @@
 - 已有技能。Shows that four independently random cycle types force generation of the full symmetric group with probability bounded away from zero even under separate adversarial conjugations, via a random subset-sum model.。
 - 适用范围。The result is asymptotic/probabilistic and specific to four permutations and the stated adversarial conjugation model.。
 - 相关技能。[probability-permutation-subset-sums](../../../../probability-permutation-subset-sums/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Rechecked the Poisson-model four-copy/intersection argument and its quenched reachable-sum content. It is retained only in the independent Poisson setting. this paper alone is not used as a certified finite-permutation transfer or marginal-law proof.。版本 Published version: Random Struct. Alg. 49(3) (2016), 409–428, DOI 10.1002/rsa.20632. reviewed local copy is arXiv:1412.3781v1.。页码或卷页 19。 [主来源](https://doi.org/10.1002/rsa.20632)
 
 ## On the Distribution of the Length of the Longest Increasing Subsequence of Random Permutations
 
@@ -3055,6 +3195,10 @@
 - 适用范围。This is an asymptotic result for uniform permutations and its specified scaling; it is not a finite-N concentration certificate.。
 - 相关技能。[probability-permutation-subset-sums](../../../../probability-permutation-subset-sums/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。The paper proves the Tracy–Widom limit for the longest increasing subsequence of a uniform permutation. That statistic, its determinantal formula, and its Riemann–Hilbert asymptotics are not used by the current invariant-cycle subset-sum route.。版本 Published version: J. Amer. Math. Soc. 12(4) (1999), 1119–1178, DOI 10.1090/S0894-0347-99-00307-0. reviewed local copy is arXiv:math/9810105v2.。页码或卷页 60。 [主来源](https://doi.org/10.1090/S0894-0347-99-00307-0)
+
 ## Poisson and Independent Process Approximation for Random Combinatorial Structures with a Given Number of Components, and Near-Universal Behavior for Low Rank Assemblies
 
 - 原件 24bd869910dbd933ef00e1af11499be758802d1adee59c75c3b134fc582ef601。arXiv:1606.04642v1 (15 Jun 2016)。物理页 1, 2, 3。
@@ -3063,6 +3207,10 @@
 - 适用范围。The asymptotics exclude zero-radius generating functions and are for assemblies; the authors explicitly say the conclusion does not extend to general multisets or selections.。
 - 相关技能。[probability-permutation-subset-sums](../../../../probability-permutation-subset-sums/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Rechecked the exact conditioned independent-process representation for assemblies with a prescribed component count, subject to its normalizer and rank hypotheses, and the qualitative critical-window conclusion. No rate beyond what the paper explicitly proves is retained.。版本 Reviewed local copy is arXiv:1606.04642v1 (2016), 35 pages.。页码或卷页 35。 [主来源](https://arxiv.org/abs/1606.04642v1)
+
 ## Rough Permutations with a Fixed Set of a Given Size
 
 - 原件 192b0fee45246f9415fc9156afbbe8aa2496c3dade7fda6ed6d001b13b82541c。Combinatorics, Probability and Computing 35 (2026), 524–541。物理页 1, 2。
@@ -3070,6 +3218,10 @@
 - 已有技能。Defines the proportion of permutations fixing a k-set while avoiding cycles shorter than r and states a uniform order-of-magnitude result for 2 <= r <= k <= n/2.。
 - 适用范围。The result is a range-restricted asymptotic order statement; it is not an exact formula or a result for all parameter regimes.。
 - 相关技能。[probability-permutation-subset-sums](../../../../probability-permutation-subset-sums/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Rechecked Proposition 3.1 and Lemma 2.1: for 1≤k≤n/2 and 1≤r≤0.04k, the rough-permutation count is comparable to E|L(X_{r,k})|/(rk), with the stated conditional division. This is retained only as that bounded comparison. the global Theorem 1.1 proof is not imported.。版本 Published version: Combin. Probab. Comput. 35 (2026), 524–541, DOI 10.1017/S096354832610042X. reviewed copy has 18 physical pages.。页码或卷页 18。 [主来源](https://doi.org/10.1017/S096354832610042X)
 
 ## Isoperimetric Constants of (d,f)-Regular Planar Graphs
 
@@ -3272,6 +3424,10 @@
 - 适用范围。It concerns the displayed Kuramoto normalization and particular graph families/coupling signs. Similar asymptotic graph statistics do not by themselves transfer a stability conclusion.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Fourier/Jacobian q-twist stability on Cayley graphs and finite-horizon ER comparison. current route preserves the Lemma 7.3 limitation.。版本 arXiv:1407.3990 author manuscript (local PDF dated 8 Aug 2018. published DOI 10.1007/s00332-015-9252-y cited)。页码或卷页 36。 [主来源](https://arxiv.org/abs/1407.3990)
+
 ## The Kuramoto model on dynamic random graphs
 
 - 原件 1ebf57615ffd094b4483af9a66a43ebedc9ac16f779c33dc3b9d574635f1621b。manuscript; no date or publication identifier verified from the consulted pages。物理页 1, 3。
@@ -3467,6 +3623,10 @@
 - 适用范围。The limit theory uses sampling consistency and the stated dislocation/regular-variation hypotheses; it is not a result for every recursively grown tree or arbitrary tree statistic.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。EXSRC G23.07 unit-edge fragmentation-tree GH scaling reread at Theorem 2 and Propositions 7/9. strong sampling consistency and gamma in (0,1) remain required, excluding critical beta=-1.。版本 arXiv:math/0604350v2, 25 Sep 2008, 49 pages. same work as Annals of Probability 36(5) (2008), 1790–1837, DOI 10.1214/07-AOP377。页码或卷页 49。 [主来源](https://arxiv.org/abs/math/0604350)
+
 ## Fringe Subtrees of Split Trees and Fractional Split Trees
 
 - 原件 aa3db9b40ac20bbc9097440d829b5003ba8b5a5fa9196a62b9f639cc7c5a94ff。arXiv:2603.21780v1 (23 Mar 2026)。物理页 1, 2。
@@ -3490,6 +3650,10 @@
 - 已有技能。Surveys CMJ-process methods for fringe and extended fringe trees stopped at suitable times, covering recursive, preferential-attachment, fragmentation, and m-ary search-tree families with applications.。
 - 适用范围。It is primarily a survey and applies to tree models admitting the indicated CMJ representation; not every random tree has this construction.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。RT022 CMJ stopped-tree sampled-fringe law and A1–A6 gating interface. published survey citation and its non-primary-proof limitation rechecked.。版本 Probability Surveys 14 (2017), 53–154, DOI 10.1214/16-PS272. complete Uppsala DiVA PDF, 102 pages. arXiv:1601.03691。页码或卷页 102。 [主来源](https://doi.org/10.1214/16-PS272)
 
 ## The Critical Beta-splitting Random Tree II: Overview and Open Problems
 

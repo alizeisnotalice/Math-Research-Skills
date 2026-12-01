@@ -615,6 +615,10 @@
 - 适用范围。The result relies on the paper's oracle, bounded sequence, and centering assumptions. A finite sampled master problem or an arbitrary positive violation is not by itself a global SIP certificate.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Central cutting-surface method context only. Its centering, boundedness and oracle assumptions are not represented by the current B02 generic exchange checker.。版本 local author PDF dated 2018-10-30 without arXiv stamp, published in SIAM Journal on Optimization 24(4), 1670-1697 (2014)。页码或卷页 28。 [主来源](https://doi.org/10.1137/130925013)
+
 ## An Inexact Primal-Dual Algorithm for Semi-Infinite Programming
 
 - 原件 9a632a388e489afbe8852721be69d37ac5e4feaf4edef28ddd4955d5fca92bf8。Wei--Haskell--Zhao PDF dated 16 Jan 2019, 31 pages; no arXiv version stamp is displayed on physical page 1.。物理页 1, 2。
@@ -630,6 +634,10 @@
 - 已有技能。For SIPLOG—smooth objective minus a positive log determinant, infinitely many convex inequalities, a positive-definite matrix constraint and linear equalities—the paper proposes an interior-point SQP method whose abstract claims weak-star convergence to a KKT point under its mild assumptions.。
 - 适用范围。Its finite exchange statement is tied to positive-definite SQP matrices, while Proposition 1 adds affine-in-x and continuity hypotheses. This is not a generic exchange-method convergence certificate.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。SIPLOG interior-point SQP context only. Its positive-definite matrix and log-determinant assumptions are absent from the callable generic exchange route.。版本 local arXiv:1809.08838v1, 2018-09-24, published in Journal of Computational and Applied Mathematics 376 (2020), 112784。页码或卷页 21。 [主来源](https://doi.org/10.1016/j.cam.2020.112784)
 
 ## Generalized Semi-Infinite Programming for Robust Optimal Control with Decision-Dependent Uncertainty
 
@@ -665,6 +673,10 @@
 - 已采用构件。一元有理多项式在闭区间上的显式平方和恒等式，或一个严格负值见证。[使用说明](../../../../math-b02-semi-infinite-exchange/references/papp-univariate-interval-positivity.md)
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current math-b02-semi-infinite-exchange papp-univariate-interval-positivity.md implements the explicit rational interval SOS identity/negative-witness check and preserves the interpolation-error and SIP feasibility gates.。定位。Chebyshev error Proposition 1 p.5; interval SOS representations p.6; Hermite PSD interpolation Theorem 5 p.7; scaling discussion p.8.。全卷 23 页。后续条件。To transfer an interpolant certificate to the original SIP function, provide a one-sided uniform approximation error in the correct direction; general SDP, multivariate SOS, and exchange convergence are separate.。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Current B02 invokes only the published univariate interval SOS representation and its stated interpolation-error limitation. Citation scope and local pp. 5-8 match the rational certificate checker boundary.。版本 local arXiv:1512.06796v2, 2017-03-22, published in SIAM Journal on Optimization 27(3), 1858-1879 (2017)。页码或卷页 23。 [主来源](https://doi.org/10.1137/15M1053578)
 
 ## Semi-Infinite Programs for Robust Control and Optimization: Efficient Solutions and Extensions to Existence Constraints
 

@@ -283,6 +283,10 @@
 - 适用范围。This does not remove a primal-dual gap, nor cover arbitrary index sets or topological duals. The exact sequence-space and finite-value conventions remain part of the statement.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Current B02 cites the published Theorem 2.4 and Example 3.5 only for the R^N versus c or ell-infinity finite-support-dual boundary. Citation scope and local pp. 7-11 match that narrow warning.。版本 local arXiv:1304.3832v2, 2014-04-29, published in Operations Research Letters 42(1), 16-20 (2014)。页码或卷页 13。 [主来源](https://doi.org/10.1016/j.orl.2013.11.002)
+
 ## Semidefinite Programming Relaxations for Linear Semi-Infinite Polynomial Programming
 
 - 原件 4033503c69070497cc2620bcb9c2383217fa3dbe493c357a6ade24dda2dd8905。local manuscript, 2015。物理页 5, 7, 10, 12。
@@ -291,6 +295,10 @@
 - 适用范围。Rates are conditional and finite exactness is special-case; compactness and strict feasibility cannot be omitted.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。LSIPP moment-SOS hierarchy context only. Current B02 does not execute this hierarchy or transfer its compactness and Slater hypotheses to generic exchange.。版本 local 22-page manuscript without an arXiv stamp, published as Pacific Journal of Optimization 16(3), 395-418 (2020)。页码或卷页 22。 [主来源](https://arxiv.org/abs/1509.06394)
+
 ## An ideal-sparse generalized moment problem reformulation for completely positive tensor decomposition exploiting maximal cliques of multi-hypergraphs
 
 - 原件 2e7ec0a57bbbcecad39fd135612220a8ebc8aa0e535feedfdc71bd353b35647a。arXiv:2505.15056v1, 21 May 2025。物理页 1, 2。
@@ -298,6 +306,10 @@
 - 已有技能。Applies moment relaxations to a multi-hypergraph clique decomposition of completely positive tensors.。
 - 适用范围。Its equivalence and convergence require the particular monomial ideal and clique construction; it is not generic correlative sparsity.。
 - 相关技能。[math-b03-generalized-moments](../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: multi-hypergraph ideal-sparse GMP for completely positive tensor decomposition. B03’s active finite ideal-sparse guide instead names and scopes a different Korda–Laurent–Magron–Steenkamp source.。版本 archive arXiv:2505.15056v1 (21 May 2025). 23-page PDF。页码或卷页 23。 [主来源](https://arxiv.org/abs/2505.15056)
 
 ## Exploiting ideal-sparsity in the generalized moment problem with application to matrix factorization ranks
 
@@ -326,6 +338,10 @@
 - 适用范围。Homogenization, its cone-closure hypotheses and flatness/extraction conditions must be checked. A finite SDP result does not itself prove a representing measure.。
 - 相关技能。[math-b03-generalized-moments](../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: homogenized Moment-SOS treatment of unbounded generalized truncated moment sets. B03 does not currently expose its hierarchy or atomic/nonexistence certificates.。版本 archive arXiv:2208.00354v1 (31 Jul 2022). 27-page PDF. published Journal of Scientific Computing 95 (2023), article 15, DOI 10.1007/s10915-023-02139-z。页码或卷页 27。 [主来源](https://doi.org/10.1007/s10915-023-02139-z)
+
 ## Positivstellensätze and Moment Problems with Universal Quantifiers
 
 - 原件 af82c7b6d22f9a8eb1e41f6f783d40e584c8957ccc802ea37d1f7ecfac5704f8。arXiv:2401.12359v2, 3 Dec 2024。物理页 1, 2。
@@ -344,6 +360,10 @@
 - 已采用构件。有限概率向量的对数凹、几何分段和 IFR 精确检验。[使用说明](../../../math-b03-generalized-moments/references/discrete-shape-exact-guide.md)
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current math-b03-generalized-moments discrete-shape-exact-guide.md already supplies the independently justified finite log-concavity, IFR tail, and geometric-piece checks while retaining the source's nonconvex-optimality boundary.。定位。Theorem 3.6 p.10 and Theorems 4.1--4.2 pp.15--16, with the discrete model introduced on pp.1--2.。全卷 31 页。后续条件。For source-level extreme-point claims, provide the compact feasible formulation, affine-rank hypotheses, moment constraints, and precise shape class; the current checker is only for a supplied finite vector.。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Active discrete-shape guide dependency. Reread actual v1 Definition 2.1 (physical p.5), Lemma 2.6 and proof (pp.7,24), Theorem 3.6 and proof (pp.10–12), Theorems 4.1–4.2 and proofs (pp.13–16,28–29). The guide only exposes independently checkable finite LC/IFR conditions and does not infer the paper’s optimal-extreme-point existence/structure without its hypotheses.。版本 archive arXiv:1708.02079v1 (7 Aug 2017). 31-page PDF. published Operations Research 69(1) (2021), 279–296, DOI 10.1287/opre.2020.1990。页码或卷页 31。 [主来源](https://doi.org/10.1287/opre.2020.1990)
 
 ## The Effective Countable Generalized Moment Problem
 
@@ -491,6 +511,10 @@
 - 已有技能。Establishes the stated angle result for the 3 by 3 copositive cone using explicit low-dimensional copositivity criteria.。
 - 适用范围。Tools are dimension-specific and must not be generalized to larger copositive cones without a separate argument.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: the geometric angle result for 3-by-3 copositive matrices is not an input to C02's CP/COP duality, moment hierarchy, or exact certificates.。版本 arXiv:2501.03773v1 preprint。页码或卷页 12。 [主来源](https://arxiv.org/abs/2501.03773v1)
 
 ## A Moment-SOS Hierarchy for Robust Polynomial Matrix Inequality Optimization with SOS-Convexity
 
@@ -778,6 +802,10 @@
 - 适用范围。The PDF erratum limits the main lower bound to deterministic algorithms. It cannot be stated as a randomized-oracle lower bound without a different proof.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: incremental finite-sum optimization oracle lower bound. The deterministic-only erratum was noted, but neither theorem is used by L01.。版本 Local PDF is arXiv:1410.0723v4 (4 Oct 2015), 19 pages, carrying an erratum that limits its lower-bound proof to deterministic algorithms. published at ICML 2015, PMLR 37, 78--86. Published record and cited scope checked.。页码或卷页 19。 [主来源](https://proceedings.mlr.press/v37/agarwal15.html)
+
 ## Designing controllers with predefined convergence-time bound using bounded time-varying gains
 
 - 原件 974c0c803e3a7dd223cbae6d12d63d9609b54afec91585963fb0c2758d17de0f。31-page chapter/manuscript; no arXiv/version identifier printed on consulted pages。物理页 1, 2, 3。
@@ -802,6 +830,10 @@
 - 适用范围。The bounds depend on the resource-request incidence, capacities and positive weights of that model. They are not universal lower-bound test parameters for unrelated optimization problems.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: lower bounds for weighted alpha-fair resource allocation. no allocation result or proof is imported into L01.。版本 Local 7-page manuscript corresponds to arXiv:1802.02932 (2018). checked record remains a preprint/conference-formatted source rather than a verified journal version.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1802.02932)
+
 ## Improved Lower Bounds for Submodular Function Minimization
 
 - 原件 b46bb7fd72da6d68c282918500e7fcd19c50309c754bb4ae6bad191e393ee137。arXiv:2207.04342v1, 9 Jul 2022, 23 physical pages。物理页 1, 2, 3, 13, 14。
@@ -818,6 +850,10 @@
 - 适用范围。The paper explicitly leaves floating-point roundoff outside its npinterval accounting. It cannot supply a rigorous machine-level numerical certificate without an independently validated outward-rounding backend.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../math-l03-rational-and-interval-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Negative method gate: the paper's inclusion-function/reachability construction was reread, including its stated omission of floating-point error in npinterval. L03 therefore cannot use npinterval output as a rigorous outward-rounded certificate.。版本 arXiv:2306.15340v1. 2nd Workshop on Formal Verification of Machine Learning (2023)。页码或卷页 8。 [主来源](https://arxiv.org/abs/2306.15340v1)
+
 ## Orthogonal polynomials in and on a quadratic surface of revolution
 
 - 原件 30107d99c691733a43e962fb826cedc54842c7fb8f3da2befff314710659febf。journal manuscript, 18 pp.; publication identity not established from local first pages。物理页 1, 2。
@@ -833,6 +869,10 @@
 - 已有技能。This is already a direct L03 source. It distinguishes a fast widened-kernel route from an Rmpfr-backed rigorous route and provides interval Newton and operator-table rechecks.。
 - 适用范围。The local skill has not installed or executed this R package. The manual itself labels fast elementary-kernel provenance as measured rather than a universal rounding theorem, and it does not claim full IEEE 1788.1 conformance.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../math-l03-rational-and-interval-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Direct documentation boundary: reread the manual's correctly-rounded/Rmpfr and Hansen--Sengupta routes and its distinction from fast widened kernels. L03 currently installs or runs none of them, so it records requirements rather than claiming a verified interval API.。版本 CRAN RobustArithmetic 0.2.0 reference manual, published 2026-09-16。页码或卷页 75。 [主来源](https://cran.r-project.org/package=RobustArithmetic)
 
 ## Augmentation Approaches for Mixed Integer Programming
 

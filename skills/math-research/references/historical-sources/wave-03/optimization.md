@@ -545,6 +545,10 @@
 - 适用范围。The advertised gap and termination behavior depend on the chosen policy class and globally solved inner trajectory problem; a finite scenario sample alone is not a universal guarantee.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Mixed discrete-continuous MDP constraint-generation context only. It is not a generic SIP and no B02 theorem or executable routine depends on its policy optimization result.。版本 local arXiv:2401.12243v2, 2025-03-14, corresponding to CPAIOR 2025 proceedings。页码或卷页 17。 [主来源](https://arxiv.org/abs/2401.12243)
+
 ## Data-Driven Distributionally Robust MPC for Systems with Multiplicative Noise: A Semi-Infinite Semidefinite Programming Approach
 
 - 原件 25edfbd4a946fb56ca4856ca8edc2d00e4c52dabb84ab54b61330956d9c9a58e。arXiv:2408.15193v3 (3 Oct 2024)。物理页 1, 2, 4, 5, 9。
@@ -552,6 +556,10 @@
 - 已有技能。For a specified multiplicative-noise DRMPC model, the source recasts the control problem as a semi-infinite SDP and adapts a convex-SIP numerical approach to solve that SI-SDP.。
 - 适用范围。The algorithmic claim is tied to its controlled-system, ambiguity, and SDP assumptions; the abstract-level evidence does not certify finite exchange termination for arbitrary SI-SDPs.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。DRO MPC SI-SDP application context only. Current B02 has no multiplicative-noise or DRMPC callable route and does not import its algorithmic guarantee.。版本 local arXiv:2408.15193v3, 2024-10-03。页码或卷页 12。 [主来源](https://arxiv.org/abs/2408.15193)
 
 ## Distributed alternating gradient descent for convex semi-infinite programs over a network
 
@@ -561,6 +569,10 @@
 - 适用范围。It is a networked gradient method rather than a finite-exchange algorithm; convergence assumptions and rates were not inferred beyond the stated abstract.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Distributed gradient SIP context only. Current B02 exposes neither a network model nor its consensus and local-gradient convergence result.。版本 local 24-page author manuscript without a version stamp, matched by title and authors to arXiv:2408.11937。页码或卷页 24。 [主来源](https://arxiv.org/abs/2408.11937)
+
 ## Polynomial Optimization Relaxations for Generalized Semi-Infinite Programs
 
 - 原件 fb59ad9aea84dab774fd6f411a60350ec8e60dd1606a51828a828f7c27944edd。arXiv:2303.14308v2 (2025-04-14)。物理页 1, 2。
@@ -568,6 +580,10 @@
 - 已有技能。Builds polynomial-optimization relaxations for polynomial generalized semi-infinite programs from multiplier expressions and polynomial extensions, using Moment-SOS subproblems; it identifies a convex-infinity-constraint subclass with a single-relaxation result.。
 - 适用范围。Convergence and one-shot exactness are conditional on the paper's algebraic and convexity assumptions; it does not validate exchange methods on arbitrary nonpolynomial indices.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Polynomial GSIP relaxation context only. Current B02 does not execute its multiplier or Moment-SOS hierarchy and does not transfer its conditional exactness claim.。版本 local arXiv:2303.14308v2, 2025-04-14, published in Mathematical Programming Computation (2025)。页码或卷页 32。 [主来源](https://doi.org/10.1007/s12532-025-00280-4)
 
 ## Quantitative Stability and Optimality Conditions in Convex Semi-Infinite and Infinite Programming
 
@@ -577,6 +593,10 @@
 - 适用范围。The result is variational stability analysis, not an exchange-algorithm stopping certificate; Banach/reflexive-space assumptions and the specified perturbation model are material.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Convex infinite-system stability and optimality context only. Current B02 does not call its Lipschitz-modulus or Banach-space result as an exchange stopping certificate.。版本 local arXiv:1102.0958v1, 2011-02-04。页码或卷页 25。 [主来源](https://arxiv.org/abs/1102.0958)
+
 ## Computational Analysis of Sparsity-Exploiting Moment Relaxations of the OPF Problem
 
 - 原件 8390636c956069de30367a296bba506850171d230134a28488de1111b36c8eb4。arXiv:1603.05188v1 (16 Mar 2016)。物理页 1, 2。
@@ -585,6 +605,10 @@
 - 适用范围。It is a computational parameter study, not a universal complexity or exactness theorem.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: computational parameter study for sparse OPF moment relaxations, not a B03 general-measure result.。版本 archive arXiv:1603.05188v1 (16 Mar 2016). 7-page PDF。页码或卷页 7。 [主来源](https://arxiv.org/abs/1603.05188)
+
 ## Convergence Rates of RLT and Lasserre-Type Hierarchies for the Generalized Moment Problem over the Simplex and the Sphere
 
 - 原件 9a1b62ec2ad3c819026a149bdd41392a920d4f5ffd8be8a2b8225685b9dccc33。arXiv:2103.02924v1 (2021-03-04)。物理页 1, 2。
@@ -592,6 +616,10 @@
 - 已有技能。Analyzes RLT and Lasserre-type relaxations for generalized moment problems on the simplex and sphere, assuming dual attainment and strong duality and giving a stated O(1/r) simplex rate.。
 - 适用范围。The rate is tied to the specified domains, hierarchy, and dual assumptions; it is not a generic guarantee for moment problems or arbitrary semialgebraic supports.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: RLT/Lasserre rates restricted to simplex and sphere and assuming strong duality/dual attainment. the active B03 countable-GMP rate guide uses a different source and does not import these rates.。版本 archive arXiv:2103.02924v1 (4 Mar 2021). 14-page PDF。页码或卷页 14。 [主来源](https://arxiv.org/abs/2103.02924)
 
 ## Likelihood Analysis of Power Spectra and Generalized Moment Problems
 
@@ -617,6 +645,10 @@
 - 适用范围。Exactness and polynomial-time claims depend on the listed moment order, support and convexity structure. An SDP relaxation alone is not a recovered extremal probability law.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: published moment-inequality/SDP framing. current B03 callable weak-duality workflow is sourced separately and no theorem from this paper is invoked.。版本 SIAM Journal on Optimization 15(3) (2005), 780–804, DOI 10.1137/S1052623401399903. 25-page PDF。页码或卷页 25。 [主来源](https://doi.org/10.1137/S1052623401399903)
+
 ## Piecewise SOS-Convex Moment Optimization and Applications via Exact Semi-Definite Programs
 
 - 原件 ec78cd78268be31b62458211841946b2fa513fdf2974656b371fc86340e71fee。arXiv:2402.07064v6 (2 Jul 2024)。物理页 1, 2, 10, 12, 13, 14。
@@ -633,6 +665,10 @@
 - 适用范围。The source reports selected-system approximate quality, not a general global-optimality certificate.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: OPF-specific moment-relaxation plus objective penalization. no B03 general certificate or guarantee imports it.。版本 archive arXiv:1508.05037v1 (20 Aug 2015). 8-page PDF. published in 2015 IEEE CDC, pp.31–38。页码或卷页 8。 [主来源](https://arxiv.org/abs/1508.05037)
+
 ## Solving Moment and Polynomial Optimization Problems on Sobolev Spaces
 
 - 原件 947cbaf82e4e3078346db0f4ebc0c113f53eea4a849a5ef2cd2866c52607010e。arXiv:2401.07734v4 (7 Jul 2025)。物理页 1, 2。
@@ -641,6 +677,10 @@
 - 适用范围。The scope is the stated Sobolev/unit-ball and harmonic-analysis construction; finite-dimensional Lasserre behavior or numerical convergence should not be transferred without its functional-analytic hypotheses.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: Sobolev-space moment/SOS hierarchy. it is not a current B03 callable finite-dimensional GMP procedure.。版本 archive arXiv:2401.07734v4 (7 Jul 2025). 18-page PDF. published SIAM Journal on Optimization 35(2) (2025), 989–1003, DOI 10.1137/24M163133X。页码或卷页 18。 [主来源](https://doi.org/10.1137/24M163133X)
+
 ## Sparsity-Exploiting Moment-Based Relaxations of the Optimal Power Flow Problem
 
 - 原件 67b88482d416115f2dfc3db4d7f84428b3dbd5ce2d00bde6f8b4e324475bcb5e。arXiv:1404.5071v2 (17 Nov 2014)。物理页 1, 2。
@@ -648,6 +688,10 @@
 - 已有技能。Uses the Lasserre moment hierarchy and selectively raises local orders at mismatch-selected buses to form tractable sparse OPF SDPs.。
 - 适用范围。Reported global solutions are for specified OPF systems; the bus heuristic is not a general exactness guarantee.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: sparse moment relaxations for optimal power flow. no current B03 certificate claims its OPF guarantees.。版本 archive arXiv:1404.5071v2 (17 Nov 2014). 14-page PDF. published IEEE Transactions on Power Systems 30(6) (2015), 3168–3180, DOI 10.1109/TPWRS.2014.2372478。页码或卷页 14。 [主来源](https://doi.org/10.1109/TPWRS.2014.2372478)
 
 ## A minimal face constant rank constraint qualification for reducible conic programming
 
@@ -828,6 +872,10 @@
 - 适用范围。A stationary point of this nonconvex factorization need not certify complete positivity or global optimality.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: Riemannian smoothing delivers a numerical CP-factorization method under its own convergence framework. C02 requires exact nonnegative-factor witnesses and does not invoke that algorithm.。版本 arXiv:2107.01538v4. Computational Optimization and Applications 83, 933–966 (2022), DOI 10.1007/s10589-022-00417-4。页码或卷页 25。 [主来源](https://doi.org/10.1007/s10589-022-00417-4)
+
 ## Copositive and completely positive cones over symmetric cones of rank at least 5
 
 - 原件 eeaf5dbad4c207b58e1e8eb5c4a6f012a7a407bd0bdb21300919f872cec69d0a。Manuscript PDF dated 2026-07-21。物理页 1, 3, 11, 30, 32。
@@ -844,6 +892,10 @@
 - 适用范围。The method is for sparse Laurent polynomials/signomials with the stated signed-support condition, not a generic decision algorithm for matrix copositivity or arbitrary polynomial cones.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: discriminant and signed-support criteria are for sparse Laurent polynomials on the positive orthant, not the matrix CP/COP routes implemented in C02.。版本 arXiv:2512.07373v3 preprint。页码或卷页 33。 [主来源](https://arxiv.org/abs/2512.07373v3)
+
 ## Extended Trust–Region Problems with One or Two Balls: Exact Copositive and Lagrangian Relaxations
 
 - 原件 c9b350ca02ff6345e072d9e50029774a3414726c7b3bbcd5f24333f078160cce。arXiv:1702.08113v2 (2 Oct 2017; revised 15 Sep 2017)。物理页 1, 2。
@@ -851,6 +903,10 @@
 - 已有技能。It gives geometric conditions for exact copositive relaxation under two quadratic and several linear constraints, compares it with Lagrangian relaxation, and states verifiable exactness conditions for extended two-ball trust-region problems.。
 - 适用范围。Exactness is conditional on the paper’s geometric hypotheses; no general claim for arbitrary QCQPs follows from this source card.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: exact copositive/Lagrangian relaxation claims require the paper's one/two-ball trust-region geometry and optimization assumptions, none of which is a current C02 certificate contract.。版本 arXiv:1702.08113v2. Journal of Global Optimization 71(3), 551–569 (2018), DOI 10.1007/s10898-018-0607-4。页码或卷页 22。 [主来源](https://doi.org/10.1007/s10898-018-0607-4)
 
 ## Face Reduction and the Immobile Indices Approaches to Regularization of Linear Copositive Programming Problems
 
@@ -879,6 +935,10 @@
 - 适用范围。It supplies upper bounds for the L2+ system-analysis problem, particularly addressing the single-input weakness of the earlier construction; it is not an exact generic copositivity test.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: positive-filter L2+ norm bounds are LTI control applications of copositive programming, outside C02's static cone and certificate scope.。版本 arXiv:2401.03242v1. European Control Conference 2022, 1385–1390, DOI 10.23919/ECC55457.2022.9838085。页码或卷页 9。 [主来源](https://doi.org/10.23919/ECC55457.2022.9838085)
+
 ## Non-facial exposedness of copositive cones over symmetric cones
 
 - 原件 ee27633c5cfc1db8f1c4abbce097a276f4cd757a6f4a5267d5180d9e5754aaaf。arXiv:2402.12964v2 (2024-12-04)。物理页 1, 17, 18。
@@ -903,6 +963,10 @@
 - 适用范围。The discussion targets copositive programming under its stated face data; it does not make generic KKT conditions or strong duality automatic.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: the published face/minimal-zero representations are not used by any current C02 checker or theorem route, so no face-reduction conclusion is promoted.。版本 arXiv:2012.03610v1. Optimization 71(11), 3211–3239 (2022), DOI 10.1080/02331934.2022.2027939。页码或卷页 22。 [主来源](https://doi.org/10.1080/02331934.2022.2027939)
+
 ## Positive semidefinite approximations to the cone of copositive kernels
 
 - 原件 49051440c6de8832eec4c17493da607f50a68769025af8c192389b3efb940b1d。arXiv:1812.00274v1 (2018-12-04 PDF)。物理页 1, 6, 11。
@@ -922,6 +986,10 @@
 - 适用范围。It is structural work for these cones, not a tractable general copositivity-membership test.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: complementarity-set identities for the COP/CP dual pair are not invoked by the present matrix-cone certificates or hierarchy interface.。版本 arXiv:2404.17375v1. Optimization (published 2026), DOI 10.1080/02331934.2024.2448312。页码或卷页 26。 [主来源](https://doi.org/10.1080/02331934.2024.2448312)
+
 ## Stability Analysis of Recurrent Neural Networks by IQC with Copositive Multipliers
 
 - 原件 6c23608f4b77f2fe0968132d505a1e02510090cec2ae850a21977e66a53126c1。conference-style manuscript; version metadata not visible on inspected first page。物理页 1, 2。
@@ -929,6 +997,10 @@
 - 已有技能。It augments IQC stability analysis of ReLU recurrent neural networks with copositive or inner-approximated copositive multipliers to encode signal nonnegativity, claiming no additional conservatism relative to the cited multiplier setup.。
 - 适用范围。It is an application-specific stability condition, not a near-extremizer stability result; numerical effectiveness and LMI details require later sections.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: IQC stability for ReLU recurrent neural networks uses copositive multipliers, but C02 implements neither an IQC model nor the paper's dynamical-system assumptions.。版本 arXiv:2202.04592v1 preprint。页码或卷页 6。 [主来源](https://arxiv.org/abs/2202.04592v1)
 
 ## There Are Many More Positive Maps Than Completely Positive Maps
 
@@ -1143,6 +1215,10 @@
 - 适用范围。The result concerns irrevocable online packing into unit-square bins and its specified adversarial item construction; it does not transfer automatically to other online allocation models.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: online rectangle-packing competitive-ratio lower bound. not a source of L01's maximal-operator test parameters or proof.。版本 Local PDF is arXiv:1811.09573v1 (23 Nov 2018), 16 pages. published in Journal of Combinatorial Optimization 38(3) (2019), 846--866, DOI 10.1007/s10878-019-00423-z. Published record and cited scope checked.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1811.09573)
+
 ## A new lower bound for classic online bin packing
 
 - 原件 eff102316365f4c42222fdc7297c5380cb25e1b2d035c8da66b8c138e72e3a43。arXiv:1807.05554v1 (15 Jul 2018)。物理页 1, 2。
@@ -1159,6 +1235,10 @@
 - 适用范围。These are capacity estimates under real stability and specified gradient data; they do not themselves provide a branch-and-bound coverage or pruning proof.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: capacity bounds for real stable polynomials via productization. L01 uses neither its theorem nor the extended-preprint proof.。版本 Local PDF is arXiv:2007.08390v4 (22 Sep 2022), 27 pages. published STOC 2021, 847--858. Published record and cited scope checked.。页码或卷页 27。 [主来源](https://arxiv.org/abs/2007.08390)
+
 ## Error Lower Bounds of Constant Step-size Stochastic Gradient Descent
 
 - 原件 2d77c2cbbf2f60b79f6e41d73f3df35f42e82d21b06236ff4bb109f3df3a49c4。2019 manuscript。物理页 1, 2。
@@ -1166,6 +1246,10 @@
 - 已有技能。The source studies error lower bounds for constant-step SGD with Lipschitz gradients without imposing strong convexity, and frames the result as a limitation of fixed-step stochastic optimization.。
 - 适用范围。The visible scope is the paper's SGD model and assumptions; it does not by itself give a lower-bound construction for unrelated optimization algorithms.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: constant-step stochastic-gradient-descent error lower bounds. L01 does not rely on its analysis or its preprint proof.。版本 Local 15-page manuscript corresponds to arXiv:1910.08212 (2019). no published counterpart was located in the checked primary record.。页码或卷页 15。 [主来源](https://arxiv.org/abs/1910.08212)
 
 ## Improved Lower Bound for Competitive Graph Exploration
 
@@ -1175,6 +1259,10 @@
 - 适用范围。This is an adversarial online-exploration construction, not a general lower-bound certificate or a result about the other methods in the route.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: online competitive graph-exploration lower bound. it has no interface with L01's finite-measure maximal-operator witnesses.。版本 Local PDF is arXiv:2002.10958v1 (25 Feb 2020), 30 pages. published in Theoretical Computer Science 868 (2021), 65--86. Published record and cited scope checked.。页码或卷页 30。 [主来源](https://arxiv.org/abs/2002.10958)
+
 ## Lower Bounds for Contingency Tables via Lorentzian Polynomials
 
 - 原件 22a75c77a50f1c75a4c7070bb30bb8663a24fe77b4b5595aa31d3ce442325ab8。arXiv:2008.05907v3 (13 Feb 2021)。物理页 1, 2。
@@ -1183,6 +1271,10 @@
 - 适用范围。The result counts structured tables; it is not a generic adversarial-test-parameter framework, and no proof section was reviewed.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: Lorentzian-polynomial counting bounds for contingency tables and transportation/flow polytopes. no theorem, construction, or preprint proof enters L01.。版本 Local PDF is arXiv:2008.05907v3 (13 Feb 2021), 28 pages. published as Israel Journal of Mathematics 253(1) (2023), 43--90, DOI 10.1007/s11856-022-2364-9. Published record and cited scope checked.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2008.05907)
+
 ## Lower Bounds for Non-Convex Stochastic Optimization
 
 - 原件 9b46af1b0dd300a87bdefd2e403c098adb9a66090767e1efa698d945a07fd309。2019 manuscript (PDF title page)。物理页 1, 2。
@@ -1190,6 +1282,10 @@
 - 已有技能。Gives stochastic first-order oracle lower bounds for epsilon-stationarity, separating bounded-variance from mean-squared-smoothness models.。
 - 适用范围。The lower bounds apply only to the precise smooth stochastic-oracle models, not arbitrary nonconvex algorithms.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: stochastic first-order oracle complexity for nonconvex optimization. no lower-bound construction or preprint proof is used by L01.。版本 Local 43-page author manuscript corresponds to arXiv:1912.02365. published version indexed as Mathematical Programming 199 (2023). Published record and cited scope checked.。页码或卷页 43。 [主来源](https://arxiv.org/abs/1912.02365)
 
 ## Lower Bounds for Ranking-based Pivot Rules
 
@@ -1222,6 +1318,10 @@
 - 已有技能。For black-box optimization over bounded-norm RKHS functions, the paper states lower-bound techniques for standard noisy GP bandits and deterministic robust strategies under point perturbations.。
 - 适用范围。The lower bounds depend on the stated RKHS/noise/adversary models and do not transfer automatically to generic online or combinatorial lower-bound problems.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: information-theoretic/RKHS Gaussian-process bandit lower bounds. no result or proof component is used by L01.。版本 Published at ICML 2021, PMLR 139, 1216--1226. local 20-page PDF. Corresponding preprint arXiv:2008.08757. Published record and cited scope checked.。页码或卷页 20。 [主来源](https://proceedings.mlr.press/v139/cai21f.html)
 
 ## On Lower Iteration Complexity Bounds for the Saddle Point Problems
 
@@ -1303,6 +1403,10 @@
 - 适用范围。This is an approximation-algorithm result, not a rational or interval-arithmetic certificate for a numerical inequality.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。FPTAS for interval subset sum. approximation guarantees and its discrete interval notion are unrelated to L03's exact/validated-numerics certificate checks.。版本 arXiv:1704.06928v1 (2017 archive manuscript)。页码或卷页 31。 [主来源](https://arxiv.org/abs/1704.06928v1)
+
 ## A novel slacks-based interval DEA model and application
 
 - 原件 8b0fd9c42dcf259391dcb01f5181a35cfa40abaff4b13efd5a7b679c1e8bd05d。arXiv:2311.10077v1 (16 Nov 2023)。物理页 1, 2。
@@ -1310,6 +1414,10 @@
 - 已有技能。Formulates interval-data DEA targets and slacks through interval arithmetic and a mixed-integer linear program, with a super-efficiency extension.。
 - 适用范围。Its guarantees concern the proposed DEA model and interval inputs, not a general interval-arithmetic certificate.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Application-specific interval DEA/slacks model. interval-valued input data here are not an outward-rounded numerical certificate used by L03.。版本 arXiv:2311.10077v1 (2023 archive manuscript)。页码或卷页 32。 [主来源](https://arxiv.org/abs/2311.10077v1)
 
 ## A simple proof of existence of Lagrange multipliers
 
@@ -1327,6 +1435,10 @@
 - 适用范围。The classifications depend on the paper's exact interval-LP form and feasibility meanings; they do not supply floating-point outward-rounding or a universal interval solver.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Interval-LP strong/weak zero-duality-gap characterizations. its quantified-family problem is outside L03's supplied finite primal/dual witness check and supplies no rounding backend.。版本 arXiv:1802.05795v1 (2018. conference short version cited in manuscript)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1802.05795v1)
+
 ## Enhancing Interval Observers for State Estimation Using Constraints
 
 - 原件 1e4c461a5f46fdfdc7b85e495d7ff9c77c22e06c3e8c5d171530e78c0c9131dc。2021-10-25 manuscript。物理页 1, 2。
@@ -1334,6 +1446,10 @@
 - 已有技能。This work incorporates bounded-error measurements as state constraints to tighten interval-observer enclosures and proposes an LP-based observer-gain calculation without special system structure.。
 - 适用范围。It concerns nonlinear dynamical state estimation with stated bounded-input and measurement-error assumptions, not a universal interval-certificate procedure.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Constrained nonlinear-state interval-observer application, including a gain-selection LP. it does not establish the general finite certificate checks implemented by L03.。版本 arXiv:2110.11546v1 (2021 archive manuscript)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2110.11546v1)
 
 ## Interval Systems over Idempotent Semiring
 
@@ -1351,6 +1467,10 @@
 - 适用范围。“Interval” models uncertainty in transportation data; the opening pages do not provide a general outward-rounded interval-arithmetic certificate.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Interval transportation feasibility/optimality and worst-optimal-value results. these are model-specific scenario theorems, not L03's general finite LP weak-duality proof obligation.。版本 arXiv:2301.12785v1 (2023 archive manuscript. no journal version established in this audit)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2301.12785v1)
+
 ## On convexity and solution concepts in cooperative interval games
 
 - 原件 3f3e482f758a6e434ed247ae8b8236c38d232b73be030c4394d23e9e1ec9abd5。arXiv:1811.04063v1 (9 Nov 2018)。物理页 1, 2。
@@ -1358,6 +1478,10 @@
 - 已有技能。Compares convexity, core, and Shapley-value concepts when coalition worths are closed intervals.。
 - 适用范围。Interval cooperative-game theory, not generic interval-arithmetic certification.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Convexity and solution concepts for cooperative interval games. no L03 routine assumes its game-specific theorem or definition.。版本 arXiv:1811.04063v1 (2018 archive manuscript)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1811.04063v1)
 
 ## On the Binomial Confidence Interval and Probabilistic Robust Control
 
@@ -1367,6 +1491,10 @@
 - 适用范围。Limited to binomial sampling and the stated robustness model.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Binomial confidence-interval construction for probabilistic robust control. it provides neither an exact-witness verifier nor a general directed-rounding implementation used by L03.。版本 arXiv:0805.1572v1 (2008 archive manuscript)。页码或卷页 6。 [主来源](https://arxiv.org/abs/0805.1572v1)
+
 ## Positively not SOS: Pseudo-moments and Extreme Rays in Exact Arithmetic
 
 - 原件 c6874c6e47bd2e8b5f38a60e1886e6df02240f77aac5fd91a49cddbb793732f9。arXiv:2509.01382v1。物理页 1, 2。
@@ -1375,6 +1503,10 @@
 - 适用范围。The stated constructive procedures concern the named forms and pseudo-moment/SOS cone setting; positivity itself and the exact certificate conditions must still be checked per target polynomial.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Exact-arithmetic pseudo-moment/extreme-ray separation is a possible adjacent certificate pattern. L03 has no pseudo-moment or SOS checker and does not import any theorem from this preprint.。版本 arXiv:2509.01382v1 (2025 archive manuscript)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2509.01382v1)
+
 ## Selection-based Approach to Cooperative Interval Games
 
 - 原件 186dd3a2f01be7174a911e6fe87af4cda0e1b8dcde32ac13d361efa8ca45a522。arXiv:1410.3877v6 (25 Jul 2018)。物理页 1, 2。
@@ -1382,6 +1514,10 @@
 - 已有技能。Defines selection-based classes of cooperative interval games and studies characterizations, core/imputation relations, and strong solution concepts.。
 - 适用范围。The intervals are coalition payoffs; this is not a general interval proof framework.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Cooperative interval-game definitions and selection-based solution concepts. not a source for L03's finite rational, LP weak-duality, cone-duality, or outward-rounding checks.。版本 arXiv:1410.3877v6 (2018 archive revision)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1410.3877v6)
 
 ## The Interval Turnpike Property for Adjoints
 

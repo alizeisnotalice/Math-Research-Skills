@@ -999,6 +999,10 @@
 - 适用范围。Its error results depend on the sampling scheme and inexact separation oracle; they are not deterministic exchange certificates.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Randomized inexact cut-generation context only. Current B02 deliberately requires global or fixed-quality separation and makes no stochastic rate claim.。版本 local arXiv:1812.09017v1, 2018-12-21。页码或卷页 26。 [主来源](https://arxiv.org/abs/1812.09017)
+
 ## New extremal principles with applications to stochastic and semi-infinite programming
 
 - 原件 ff08a2dba86a58558e9434e2ee4f13e8f057ce0759c8f4e70f604e0ed27c8830。arXiv:1911.10850v3 (22 Jul 2020)。物理页 1, 2, 23, 24, 25。
@@ -1015,6 +1019,10 @@
 - 适用范围。An algorithm description cannot be transferred to general SIP exchange without its semidefinite structure, convexity, path-following assumptions, and convergence proof.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Nonlinear semi-infinite SDP path-following context only. Current B02 does not import its central-path, scaling-direction or convergence theorem.。版本 local arXiv:1810.00353v1, 2018-09-30, published in Mathematical Programming 199, 251-303 (2023)。页码或卷页 38。 [主来源](https://doi.org/10.1007/s10107-022-01827-2)
+
 ## State-Dependent Uncertainty Modeling in Robust Optimal Control Problems through Generalized Semi-Infinite Programming
 
 - 原件 ef89e86fccc03703058c6aff5b3bfbb2f1cfa6ff5611c1dd99a7f9c0b8230f64。PDF pp. 1--2 show title/authors but no verified arXiv or publication identifier.。物理页 1, 2。
@@ -1022,6 +1030,10 @@
 - 已有技能。It models robust optimal-control problems as generalized SIPs whose infinite constraint set depends on the decision variable.。
 - 适用范围。Decision-dependent uncertainty distinguishes generalized SIP from the fixed-index exchange setting; no standard exchange guarantee follows without a separate reduction.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Decision-dependent-uncertainty GSIP control context only. Current B02 uses a separately audited GSIP separation warning and does not adopt this local-reduction procedure.。版本 local 6-page conference PDF without a version stamp, matched to arXiv:2503.10389 and MED 2025。页码或卷页 6。 [主来源](https://doi.org/10.1109/MED64031.2025.11073530)
 
 ## A Non-Gaussian Bayesian Filter Using Power and Generalized Logarithmic Moments
 
@@ -1038,6 +1050,10 @@
 - 已有技能。It weakens a stated regularity condition for realization of a multidimensional spectral density in a nu-moment problem.。
 - 适用范围。This specialized spectral-density result retains its dimension and nu regularity conditions and is not a generic truncated-moment theorem.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: multidimensional ν-moment spectral-density regularity, not a callable B03 method or dependency.。版本 archive arXiv:2302.12965v1 (25 Feb 2023). 6-page PDF。页码或卷页 6。 [主来源](https://arxiv.org/abs/2302.12965)
 
 ## General Discrete-Time Fokker-Planck Control by Power Moments
 
@@ -1071,6 +1087,10 @@
 - 适用范围。The method needs the paper's measure support, moment representability, and relaxation assumptions; finite moments alone do not establish transport exactness.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: Moment-SOS optimal-transport formulation and convergence. no current B03 procedure cites or imports it.。版本 archive arXiv:2211.10742v2 (2 Dec 2022). 31-page PDF. published Numerische Mathematik 156 (2024), 1541–1578, DOI 10.1007/s00211-024-01422-x。页码或卷页 31。 [主来源](https://doi.org/10.1007/s00211-024-01422-x)
+
 ## On stochastic control problems with higher-order moments
 
 - 原件 969c8d817643b4fa3204a6b0c3ea50a2f0cf2508c7c086dbc77238e6b335ce78。arXiv:2412.13521v2 (30 Jan 2025)。物理页 1, 2。
@@ -1087,6 +1107,10 @@
 - 适用范围。This is a correction/qualification of a particular theorem; do not cite it as a general uniqueness result without reading the stated hypotheses and the criticized theorem.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: counterexample to injectivity in a spectral-estimation moment map. outside the B03 measure-duality workflow.。版本 archive arXiv:1805.12060v3 (7 Aug 2019). 6-page PDF. published IEEE Transactions on Information Theory 65(7) (2019), 4634–4639。页码或卷页 6。 [主来源](https://arxiv.org/abs/1805.12060)
+
 ## Worst-Case Risk Quantification under Distributional Ambiguity using Kernel Mean Embedding in Moment Problem
 
 - 原件 21b418417150d856f78c3f684ee549e775b6c40ff17f64ffab7980a2a4253312。PDF pp. 1--2 show title/authors; publication identity not independently verified.。物理页 1, 2。
@@ -1094,6 +1118,10 @@
 - 已有技能。It formulates worst-case risk under distributional ambiguity through a generalized moment problem with kernel-mean-embedding constraints.。
 - 适用范围。The ambiguity set and kernel constraint are essential; this does not cover arbitrary finite moment constraints or prove an exact SDP representation.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Context only: RKHS kernel-mean-embedding ambiguity set for worst-case risk. not a current B03 dependency.。版本 archive arXiv:2004.00166v2 (6 Sep 2020). 8-page PDF。页码或卷页 8。 [主来源](https://arxiv.org/abs/2004.00166)
 
 ## A New Constraint Qualification for Continuous-Time Nonlinear Programming Based on Asymptotic KKT Conditions
 
@@ -1392,6 +1420,10 @@
 - 适用范围。No rate or implementability guarantee is imported without its full assumptions and oracle-error model.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: the inexact subgradient method and O(epsilon^-2) approximate guarantee are not an exact CP/COP membership or factor-witness component in C02.。版本 arXiv:2510.27160v3 preprint。页码或卷页 39。 [主来源](https://arxiv.org/abs/2510.27160v3)
+
 ## Necessary and sufficient conditions for copositive tensors
 
 - 原件 72363c7e8a1d84f1f6d2ab8aff4a1f823f9051cb81164f37a535716bdc6fc737。arXiv:1302.6084v3 (30 Jul 2013)。物理页 1, 2。
@@ -1399,6 +1431,10 @@
 - 已有技能。States spectral characterizations of strict and non-strict copositivity of symmetric tensors through H++/Z++ eigenvalues of all principal subtensors.。
 - 适用范围。These are tensor-specific spectral conditions; they should not be conflated with the matrix completely-positive/copropositive cone tests.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: the tensor H++/Z++ eigenvalue conditions concern higher-order symmetric tensors. C02's active route concerns matrix CP/COP duality and its stated matrix certificates.。版本 arXiv:1302.6084v3. Linear and Multilinear Algebra 63(1), 120–131 (2015), DOI 10.1080/03081087.2013.851198。页码或卷页 13。 [主来源](https://doi.org/10.1080/03081087.2013.851198)
 
 ## On the Longest Chain of Faces of the Completely Positive and Copositive Cones
 
@@ -1426,6 +1462,10 @@
 - 已有技能。The source studies boundary loci for the first nontrivial 5-by-5 CP cone and discusses cp-ranks 5 and 6 plus a numerical procedure.。
 - 适用范围。The scope is dimension five and does not supply a general CP-cone characterization.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: the C P_5 boundary and cp-rank analysis does not supply a factorization or low-dimensional theorem used by the current C02 scripts.。版本 arXiv:2108.11928v2. Discrete & Computational Geometry 71, 442–466 (2024), DOI 10.1007/s00454-023-00620-y。页码或卷页 20。 [主来源](https://doi.org/10.1007/s00454-023-00620-y)
 
 ## A convex form that is not a sum of squares
 
@@ -1541,6 +1581,10 @@
 - 适用范围。Its bound is designed for its oracle model; it does not establish a universal algorithmic lower bound.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: optimal global lower model for smooth convex first-order optimization. L01 does not invoke its interpolation theorem or any preprint proof.。版本 Published in Foundations of Computational Mathematics 25 (2025), 1939--1973, DOI 10.1007/s10208-025-09712-y. local 29-page article PDF. Related preprint arXiv:2404.18889. Published record and cited scope checked.。页码或卷页 29。 [主来源](https://doi.org/10.1007/s10208-025-09712-y)
+
 ## Asymptotic Lower Bounds for Continuous Optimization
 
 - 原件 2870ab1f11a4b2e44c985b534cfe2094db2d95772bc2abe9138d4f332d13acd9。dated manuscript (29 Sep 2026)。物理页 1, 2。
@@ -1549,6 +1593,10 @@
 - 适用范围。It is future-dated and cannot be cited as settled without checking the final theorem/version.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: asymptotic lower-bound constructions for continuous optimization. it is not an L01 dependency, so no preprint proof step is imported.。版本 Local PDF is arXiv:2609.34303v1, dated 29 Sep 2026, 38 pages. no published counterpart found in the checked primary record.。页码或卷页 38。 [主来源](https://arxiv.org/abs/2609.34303)
+
 ## Complexity Lower Bounds for Nonconvex-Strongly-Concave Min-Max Optimization
 
 - 原件 1dbf8c47379f533e5b372f12490fa7d240ccd587c5581dd762b86f693c5af732。PDF supplied without a preprint identifier on inspected pages。物理页 1, 2。
@@ -1556,6 +1604,10 @@
 - 已有技能。The source states a first-order oracle lower bound for stationary points in smooth nonconvex–strongly-concave min-max optimization.。
 - 适用范围。The saddle structure and first-order oracle model are required for the claim.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: first-order oracle lower bounds for smooth nonconvex--strongly-concave min--max optimization. no finite-mass test configuration, common-source constraint, average, or strict-threshold bridge is used by L01.。版本 Published NeurIPS 2021 version. local 20-page author/accepted-paper PDF, with corresponding preprint arXiv:2104.08708. Published record and cited scope checked.。页码或卷页 20。 [主来源](https://proceedings.neurips.cc/paper_files/paper/2021/hash/0e105949d99a32ca1751703e94ece601-Abstract.html)
 
 ## Curvature-Dependent Lower Bounds for Frank–Wolfe
 
@@ -1589,6 +1641,10 @@
 - 适用范围。The lower bound is tied to the stated even-degree and ball constraint structure.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Context only: geometric-programming lower bounds for polynomial global minimization on a ball. unrelated to the finite-average test parameters in L01.。版本 Published in Computational Optimization and Applications 57(2) (2014), 387--402. local 12-page author PDF, corresponding preprint arXiv:1209.3049. Published record and cited scope checked.。页码或卷页 12。 [主来源](https://arxiv.org/abs/1209.3049)
+
 ## On the Combinatorial Lower Bound for the Extension Complexity of the Spanning Tree Polytope
 
 - 原件 d669efc313c51968f91f9730423794179084d2797a6f29b6b589653ec9b13ccc。arXiv:1702.01424v1 (5 Feb 2017)。物理页 1, 2。
@@ -1613,6 +1669,10 @@
 - 适用范围。GPU throughput does not certify outward rounding by itself. L03 use still requires a particular implementation's rounding guarantees, domain-valid intrinsic operations, and branch-and-bound proof record.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。GPU spatial branch-and-bound context: its interval lower bounds and Mean Value Form motivate a possible search route, but L03 neither invokes MAiNGO nor inherits an outward-rounding or global-optimality certificate from it.。版本 arXiv:2507.20769 (2025 archive manuscript. submitted, no journal version established in this audit)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2507.20769)
+
 ## Quantifier-free descriptions for quantifier solutions to interval linear systems of relations
 
 - 原件 6bbdc72bcdcb16553af17fb2c1c4eb2a0bbdff45f7f809d564d2b39f7ffb3c48。arXiv:1802.09199v1 (26 Feb 2018).。物理页 1, 2。
@@ -1620,6 +1680,10 @@
 - 已有技能。The paper studies interval linear systems with equality and order relations and seeks quantifier-free descriptions of their quantified solution sets.。
 - 适用范围。Its exact descriptions depend on the paper's quantified relation pattern and interval data; they are not a generic certificate for arbitrary nonlinear interval computations.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../../math-l03-rational-and-interval-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Quantifier-free descriptions for interval linear systems of relations. it is a quantified interval-system result, not an invoked dependency of L03's finite witness verifier.。版本 arXiv:1802.09199v1 (2018 archive manuscript)。页码或卷页 17。 [主来源](https://arxiv.org/abs/1802.09199v1)
 
 ## Sliding Hopf bifurcation in interval systems
 

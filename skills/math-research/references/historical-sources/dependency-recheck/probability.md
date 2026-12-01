@@ -122,6 +122,10 @@
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/1204.0543) · [主来源 2](https://ieee-focs.org/FOCS-2012-Papers/4874a091.pdf)
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Directly rechecked conditional diffuse-decomposition interface: Theorem 1 and its pp. 10–22 proof turn derivative smallness into lower-degree product structure. pp. 34–45 add multilinear/influence hypotheses. It is structural PTF machinery, not a sharp B167 sign-distance bound.。版本 arXiv:1204.0543v2 (header date 2012-08-15). FOCS 2012 version.。页码或卷页 57。 [主来源](https://doi.org/10.1109/focs.2012.52)
+
 ## A Viscosity Solution Theory of Stochastic Hamilton-Jacobi-Bellman Equations in the Wasserstein Space
 
 - 原件 c72ab0d8c833fb1fddc034c43c680cf75c2fc51240a95530df75496bd5537f34。arXiv:2310.14446v1 (22 Oct 2023; local PDF creation date 23 Oct 2023)。物理页 1, 2, 10, 12, 16, 17, 18, 23, 28。
@@ -176,6 +180,10 @@
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)
 - [主来源 1](https://projecteuclid.org/journals/electronic-communications-in-probability/volume-31/issue-none/An-infinite-balls-in-boxes-approach-to-the-critical-beta/10.1214/26-ECP766.full)
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。EXSRC G23.03: Proposition 2.1 joint uniform-leaf occupied-gap/inverse-subordinator representation reread (statement p.4, proof pp.5–6). full count-vector CLT is not adopted.。版本 Electronic Communications in Probability 31 (2026), Paper 15, DOI 10.1214/26-ECP766. local 10-page author manuscript is not asserted byte-identical to the version of record。页码或卷页 10。 [主来源](https://doi.org/10.1214/26-ECP766)
+
 ## Anti-concentration of polynomials: Lp balls and symmetric measures
 
 - 原件 52e38ec747eff1f5b2db3b496fa23e54e984001187c2a1b601ce4427fdb94fd0。Earlier card recorded an unidentified 2026 manuscript; the 45-page local PDF identifies arXiv:2603.22664v1, dated 24 Mar 2026, on p. 1。物理页 1, 2, 3, 4, 7, 12, 27。
@@ -210,6 +218,10 @@
 - 适用范围。The proof uses the source’s exact beta kernel, zero erosion, paintbox labels, uniform one-leaf or all-leaf maximum observable, and martingale/collision hypotheses. The positive-beta contour expansion and Appendix-C fluctuation material are not cleared by this card; neither the one-leaf nor maximum result transfers to a prescribed circularly separated leaf pair。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2608.18320)
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。EXSRC G23.03–G23.05 tagged fragmentation potential, one-leaf and global-maximum interfaces reread at Theorem 2.1, Corollary 2.2, and Theorem 2.12. positive-beta contour and fixed-gap transfers remain unadopted.。版本 arXiv:2608.18320v1, 18 Aug 2026, 53 pages. no journal version of record identified。页码或卷页 53。 [主来源](https://arxiv.org/abs/2608.18320)
 
 ## Asymptotics of Parking Search in Hyperfractal Networks
 
@@ -257,6 +269,10 @@
 - 适用范围。This is an arXiv v2 result, not a general synchronization theorem: it requires the stated real MaxCut-type factorization, known rank-one certificate z, PSD/gap hypotheses and the strict rank/condition-number inequality. The random signed Erdős--Rényi asymptotic statement in Theorem 3.2 has its separate epsilon, p, delta and n-to-infinity conditions; it cannot be used for an oriented model or a different signed complete-graph threshold。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2503.18801v2)
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Diagonal-preconditioned second-order landscape certificate and symmetric signed Erdős–Rényi sufficient regime. it does not settle the smaller C118 threshold.。版本 arXiv:2503.18801v2 author manuscript (24 Aug 2026)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2503.18801v2)
 
 ## Convergence of Virial Expansions
 
@@ -318,6 +334,10 @@
 - 其余依赖。If adopting extended Darroch or cross-modality claims, reconstruct the proof from a correctly indexed balance identity, separately justify all infinite-coordinate limits and Poisson-component conditions, and test the repaired formulas on finite exact pmfs。
 - [主来源 1](https://arxiv.org/abs/2408.06477)
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual preprint rechecked for the elementary fixed-atom local sensitivity identity only. The printed extended-Darroch and peak-formula branches remain explicitly excluded.。版本 arXiv:2408.06477v1 (2024-08-12)。页码或卷页 31。 [主来源](https://arxiv.org/abs/2408.06477v1)
+
 ## Dimension Drop of Harmonic Measure for Some Finite Range Random Walks on Fuchsian Schottky Groups
 
 - 原件 9701e54633ccc7cb394cc6313b97cfc06db947675ed0818f8f37d37e464bf4e2。local manuscript dated 25 Jul 2025, 21 physical pages。物理页 1, 2, 6, 11, 12, 13, 14, 15, 16。
@@ -361,6 +381,10 @@
 - 相关技能。[probability-permutation-subset-sums](../../../../probability-permutation-subset-sums/SKILL.md)
 - 其余依赖。No separate integration is needed. Preserve the existing restricted contract and require a new explicit bridge before using the omitted number-theoretic portions.
 - [主来源 1](https://arxiv.org/abs/2609.26014)
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Rechecked the fixed-k Bernoulli(1/i) entropy/pivot and translated-count comparison at c>gamma_k. It is retained only for that independent Bernoulli model, not as an alpha-identity, a permutation-cycle transfer, or an adjacent-comparison result.。版本 Reviewed local copy is arXiv:2609.26014v1 (2026), 12 pages. no refereed version was identified for this audit.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2609.26014v1)
 
 ## Equality conditions for correlation inequalities
 
@@ -450,6 +474,10 @@
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/1106.1049) · [主来源 2](https://www.sciencedirect.com/science/article/pii/S0166218X12001795)
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread preprint's moment proof supplies only the current even/fourth-moment inequalities for nonzero pseudo-Boolean functions on the uniform sign cube with bounded Fourier width. Bounded Fourier width is retained as a gate and is not replaced by Fourier L0, real degree, or a Fourier-sparsity conclusion.。版本 Gutin--Yeo, archived arXiv:1106.1049v3 (2012), 10-page manuscript corresponding to Discrete Applied Mathematics, DOI 10.1016/j.dam.2012.04.020.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1106.1049v3)
+
 ## Jump Plus AM-FM Mode Decomposition
 
 - 原件 22840a4e585dc0b73465485039492af2f644ae10640c6dd5089bf7a90bf99501。arXiv:2407.07800v1 (submitted 10 July 2024; local 11-page “Submitted to IEEE TSP” copy, not byte-compared to the e-print)。物理页 1, 2, 4, 5。
@@ -519,6 +547,10 @@
 - 适用范围。BGP2012 does not prove a recursion for arbitrary-depth ternary-majority trees, nor a general Boolean-to-Gaussian finite-independence transfer. For the lower construction, the XOR0/XOR1 parity choice must be selected so the block bias has the claimed sign。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/1201.3261)
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The reread preprint proof supports the narrow bounded-independence cross-interface only: finite Boolean-cube k-wise marginals, Proposition 4's LP/pointwise-polynomial dual, the formal K2 class, and all mixed block moments in the reviewed lift. Theorem 16 proves only the two-level odd-majority estimate. Section 5 Question 4 leaves iterated majority of threes open.。版本 Archived arXiv:1201.3261v1 (2012), 20-page preprint.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1201.3261v1)
 
 ## On Lower Bounds for the Capacity of Deletion Channels
 

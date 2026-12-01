@@ -2236,6 +2236,10 @@
 - 适用范围。The measure is scalar and the dyadic/matrix-weighted setup is specialized; it is not a general matrix-measure theorem.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Matrix-weighted bilinear Carleson embedding and maximal-function context. G01 uses neither a matrix weight nor the paper's bilinear hypotheses, so no theorem is transferred.。版本 arXiv:1811.05838v2, 28 Mar 2023。页码或卷页 15。 [主来源](https://arxiv.org/abs/1811.05838)
+
 ## Carleson measure and balayage
 
 - 原件 663854e2e1333f62e9f84419f5a6e8cf5f188615224943ac05cb170ee682770a。arXiv:0908.1097v1 (2009)。物理页 1, 2, 3, 5。
@@ -2243,6 +2247,10 @@
 - 已有技能。It shows that balayage of a Carleson measure is BMO but the converse fails, and gives a two-sided Carleson-norm estimate using suitable balayages.。
 - 适用范围。The paper works with dyadic balayage and positive measures; the counterexample blocks treating BMO membership as an equivalence.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Disk balayage and BMO norm comparison. Its explicit failure of the naive BMO converse supports a scope warning, but supplies no adopted general box-test theorem.。版本 arXiv:0908.1097v1, 7 Aug 2009。页码或卷页 8。 [主来源](https://arxiv.org/abs/0908.1097)
 
 ## Carleson measure spaces with variable exponents and their applications
 
@@ -2252,6 +2260,10 @@
 - 适用范围。All statements depend on variable-exponent hypotheses and the chosen discrete decomposition.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Variable-exponent Hardy and Carleson function-space theory. It is adjacent context only, since G01 does not transfer its Littlewood-Paley or phi-transform statements to the scalar box or tent gate.。版本 arXiv:1903.02205v1, 6 Mar 2019。页码或卷页 26。 [主来源](https://arxiv.org/abs/1903.02205)
+
 ## Carleson Measures and Logvinenko–Sereda Sets on Compact Manifolds
 
 - 原件 4abd45f185853970d6122c09eb1b81a5bf22e390df509b06bdff5e56d88448f2。arXiv:1004.2456v1 (2010)。物理页 1, 2, 3。
@@ -2259,6 +2271,10 @@
 - 已有技能。For Laplace–Beltrami spectral subspaces it characterizes L2-Carleson measures by uniform mass bounds on balls of radius L^{-1/2}, and characterizes the corresponding Logvinenko–Sereda sets.。
 - 适用范围。The setting is compact Riemannian manifolds and a spectral bandwidth parameter, not Euclidean box/tent testing in general.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Compact-manifold spectral Carleson and Logvinenko-Sereda characterization. Its Laplace-Beltrami spectral setting is not an input to G01's box, tent, or finite-tree tests.。版本 arXiv:1004.2456v1, 14 Apr 2010。页码或卷页 19。 [主来源](https://arxiv.org/abs/1004.2456)
 
 ## Carleson measures on planar sets
 
@@ -2268,6 +2284,10 @@
 - 适用范围。Only the opening scope was checked; the domain-specific characterizations should not be treated as a universal box/tent test.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Planar-domain characterization with multi-nicely connected and harmonic-measure assumptions. It is a distinct geometric domain problem and no theorem is adopted in G01.。版本 arXiv:1307.0424v1, 1 Jul 2013。页码或卷页 13。 [主来源](https://arxiv.org/abs/1307.0424)
+
 ## Carleson–Buckley measures beyond the scope of A-infinity and their applications
 
 - 原件 1bb76f48d9719898b31734bd07215835b28c25d1ba16408f598ca63ba1a87cf4。arXiv:1202.2931v2 (8 Sep 2012)。物理页 1, 2。
@@ -2275,6 +2295,10 @@
 - 已有技能。Develops generalized discrete and continuous Carleson–Buckley measures for positive weights beyond the A-infinity setting and connects them to bump-condition applications.。
 - 适用范围。The source explicitly modifies the classical Buckley construction outside dyadic A-infinity; classical equivalences cannot be carried over without its generalized definitions.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Rechecked the weighted Carleson-Buckley route, including Theorem 2.4 and its Bellman-function proof context. It remains a conditional weighted embedding method, not a general scalar box or tent equivalence.。版本 arXiv:1202.2931v2, 8 Sep 2012。页码或卷页 12。 [主来源](https://arxiv.org/abs/1202.2931)
 
 ## Characterization of Carleson measures by the Hausdorff–Young property
 
@@ -2284,6 +2308,10 @@
 - 适用范围。The equivalence is for the stated p range and half-plane Laplace-transform geometry; it is not a generic Fourier-side criterion.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Half-plane Laplace-transform Hausdorff-Young characterization of Carleson measures. It has no reusable box, tent, or finite-tree proof component in the active route.。版本 arXiv:1111.4603v1, 20 Nov 2011。页码或卷页 10。 [主来源](https://arxiv.org/abs/1111.4603)
+
 ## Infinitesimal Carleson property for weighted measures induced by analytic self-maps of the unit disk
 
 - 原件 efb3d36524ba73aebbbd634fa4e8e5f5c6d522540fba11c7248b87305d6cde83。arXiv:1206.1178v1 (6 Jun 2012; source dated 15 Jan 2021)。物理页 1, 2。
@@ -2291,6 +2319,10 @@
 - 已有技能。For pullback weighted Bergman measures under analytic disk self-maps, gives scale-refined Carleson-window control with epsilon^{alpha+2} decay and applies it to composition-operator compactness.。
 - 适用范围。The estimate is tied to analytic self-maps of the disk and weighted Bergman measures, not arbitrary measurable selections or Carleson measures.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。existing。context。
+- 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Infinitesimal weighted pullback-Carleson property for analytic disk self-maps. Its disk and composition-operator framework is not an active G01 box or tree dependency.。版本 arXiv:1206.1178v1, 6 Jun 2012. title page dated 15 Jan 2021。页码或卷页 16。 [主来源](https://arxiv.org/abs/1206.1178)
 
 ## Estimates for maximal Fourier multiplier operators on R^2 via square functions
 
@@ -2452,6 +2484,10 @@
 - 适用范围。No relevant Hahn--Banach/separation construction is identified.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it constructs generalized-matrix Banach algebras and studies approximate units, ideals, and derivations. It supplies no separation certificate for a point outside a finite-dimensional closed convex set.。版本 arXiv:1605.04097v1 preprint (2016-05-13)。页码或卷页 8。 [主来源](https://arxiv.org/abs/1605.04097)
+
 ## A Duality Operators/Banach Spaces
 
 - 原件 ed7dc62b596c97b20b84858b0afebf6e41fc46762f19cca8cb3c1affcdc62524。arXiv:2101.07666v2 (9 Mar 2021)。物理页 1, 2。
@@ -2516,6 +2552,10 @@
 - 适用范围。It has no identified separation/support-certificate component.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the local preprint against the published record: the result distinguishes Dedekind-finiteness from stable rank one for operator algebras on specified Banach spaces. The citation scope remains operator-algebraic and yields no convex separation component for the routed skill.。版本 arXiv:1807.10578 local preprint. published proceedings version DOI 10.1515/9783110602418-009 (2020)。页码或卷页 9。 [主来源](https://doi.org/10.1515/9783110602418-009)
+
 ## Calderón--Lozanovskii Interpolation on Quasi-Banach Lattices
 
 - 原件 76fbc470cca24079e40fb5a36f94cdf3e004709fd9723e1d76ebe83df28f113a。arXiv:1611.09079v2 (5 Jul 2017)。物理页 1, 2。
@@ -2524,6 +2564,10 @@
 - 适用范围。It does not present a Hahn--Banach separation/support certificate.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it extends the Calderon-Lozanovskii interpolation construction to quasi-Banach lattices using regular operators. This analytic interpolation result provides no adopted finite-dimensional support or strict-separation certificate.。版本 arXiv:1611.09079v2 preprint。页码或卷页 19。 [主来源](https://arxiv.org/abs/1611.09079)
+
 ## Daugavet Property and Separability in Banach Spaces
 
 - 原件 3cccc0f5a8f46c4931a35bcafc51f480a68fcbaa1275386acee9ad493dfb5e8d。arXiv:1611.09698v1 (29 Nov 2016)。物理页 1, 2。
@@ -2531,6 +2575,10 @@
 - 邻近材料。Characterizes separable Banach spaces with the Daugavet property and studies a projective-tensor-product application.。
 - 适用范围。It is structural Banach-space theory and gives no support/separation route.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it characterizes separable Daugavet spaces and treats a projective tensor-product application. Its Banach-space geometric terminology does not yield the routed strict supporting-hyperplane construction.。版本 arXiv:1611.09698v1 preprint (2016-11-29)。页码或卷页 18。 [主来源](https://arxiv.org/abs/1611.09698)
 
 ## Decomposition of Functions Between Banach Spaces in the Orthogonality Equation
 
@@ -2548,6 +2596,10 @@
 - 适用范围。The consulted pages contain no Hahn--Banach theorem statement or usable certificate.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived thesis proof context: it concerns computability structures and higher-order recursion for Banach spaces. It neither establishes nor operationalizes the finite-dimensional convex separation condition required by the routed skill.。版本 arXiv:1207.6622v1 thesis preprint (2012-07-27)。页码或卷页 33。 [主来源](https://arxiv.org/abs/1207.6622)
+
 ## Garland's Method with Banach Coefficients
 
 - 原件 9ea4afe2dc957c1fa1ae4b2f0e62c0b57c8c799e18a15de4b9bce0724d1de429。arXiv:2009.01234v3 (13 May 2021)。物理页 1, 2。
@@ -2555,6 +2607,10 @@
 - 邻近材料。Develops a Banach-coefficient version of Garland's cohomology-vanishing method for groups acting on simplicial complexes.。
 - 适用范围。Cohomology criteria and fixed-point applications are not separation certificates.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it applies Garland's method to Banach-valued cohomology. The functional-analytic coefficients are not a source of the routed finite-dimensional convex separation algorithm.。版本 arXiv:2009.01234v3 preprint。页码或卷页 34。 [主来源](https://arxiv.org/abs/2009.01234)
 
 ## Hahn Banach Theorem And Its Applications
 
@@ -2588,6 +2644,10 @@
 - 适用范围。No connection to Hahn--Banach separation/support certificates is supplied.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it proves logarithm and exponential results for invertible elements of real and complex Banach algebras. Its spectrum condition is unrelated to separating an exterior vector from a closed finite-dimensional convex set.。版本 arXiv:1411.5139 preprint (2014-11-19)。页码或卷页 9。 [主来源](https://arxiv.org/abs/1411.5139)
+
 ## On Closedness of Convex Sets in Banach Lattices
 
 - 原件 99142c0e7d3eecc8b677deb3322261fb38a0154a32befc5f8ce45605c5bcc706。manuscript; no archival identifier/date visible on pp. 1--2。物理页 1, 2。
@@ -2596,6 +2656,10 @@
 - 适用范围。It is a lattice-closure result, not a general constructive separation certificate.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it studies when order closed convex sets in Banach lattices are closed for specified weak topologies. Although it concerns convex sets, it does not provide a finite-dimensional exterior-point strict separating functional or a computational support certificate. its order-topological hypotheses are outside the routed skill.。版本 arXiv:1808.06747 preprint (2018-08-21)。页码或卷页 26。 [主来源](https://arxiv.org/abs/1808.06747)
+
 ## On Hahn-Banach Smoothness of L1-Preduals and Related Weak-Star--Weak Points of Continuity of Unit Balls of Dual Spaces
 
 - 原件 aaab01680ec9cbf3fc374d37bb788c5f1c0e13fd97998fb0235ae76f85ce0f65。manuscript; no archival identifier/date visible on pp. 1--2。物理页 1, 2。
@@ -2603,6 +2667,10 @@
 - 邻近材料。Characterizes Hahn--Banach smooth L1-preduals and studies unique norm-preserving extensions.。
 - 适用范围。Smoothness concerns uniqueness of extensions, not a general separation construction.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it concerns Hahn-Banach smoothness of L1-preduals and weak-star--weak continuity points of dual unit balls. It treats uniqueness and continuity of extensions, not strict separation of two finite-dimensional convex objects, so no component is adopted.。版本 arXiv:2601.01567 local preprint (2026)。页码或卷页 20。 [主来源](https://doi.org/10.48550/arXiv.2601.01567)
 
 ## On the Banach--Mazur Type for Normed Spaces
 
@@ -2628,6 +2696,10 @@
 - 适用范围。No separation/support-certificate scope is present.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: its inequalities compare continuous algebra multiplications on a Banach space. The claims concern algebraic operations rather than the routed finite-dimensional support-function or strict-separation workflow.。版本 arXiv:1907.10042v1 preprint (2019-07-23)。页码或卷页 9。 [主来源](https://arxiv.org/abs/1907.10042)
+
 ## Some Problems in Functional Analysis Inspired by Hahn Banach Type Theorems
 
 - 原件 e82b3f16a0f7d29ebb39d46ac0e699e049a83a1ec79e95e7348ace3a25a127f5。arXiv:1310.3382v1 (12 Oct 2013)。物理页 1, 2。
@@ -2643,6 +2715,10 @@
 - 邻近材料。Provides spectral-free proofs for properties of hereditarily indecomposable Banach spaces, including non-isomorphism to proper subspaces.。
 - 适用范围。The result is structural Banach-space theory, not a support/separation method.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Checked the archived proof context: it develops spectral-free arguments for hereditary indecomposability and into-isomorphisms of Banach spaces. No finite-dimensional convex-set/exterior-point separation or implementable support certificate is proved.。版本 arXiv:1909.12813v3 preprint。页码或卷页 12。 [主来源](https://arxiv.org/abs/1909.12813)
 
 ## Uniqueness of Hahn--Banach Extensions and Inner Ideals in Real C*-Algebras and Real JB*-Triples
 
@@ -2933,6 +3009,10 @@
 - 适用范围。Matrix column sums have no direct implication for a descent inequality or summable perturbations.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The note computes column sums of Sonnenschein summability matrices from a generating function. Matrix summation here is unrelated to summable perturbations of a potential descent inequality, so it cannot support N04's conclusion.。版本 arXiv:1907.07674v1 (17 Jul 2019), 3-page preprint.。页码或卷页 3。 [主来源](https://arxiv.org/abs/1907.07674v1)
+
 ## A Note on Strong Summability of Two-Dimensional Walsh–Fourier Series
 
 - 原件 3e542030787f3143ce5cd2f7919772652781c125768ab37e8c3b18fef939e2b3。arXiv:2002.03768v1 (4 Feb 2020)。物理页 1, 2。
@@ -2941,6 +3021,10 @@
 - 适用范围。Fourier-series strong summability is unrelated to N04’s potential/error accounting.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The result concerns strong summability and sharpness for two-dimensional Walsh-Fourier series in martingale Hardy spaces. It does not establish a nonnegative potential descent inequality or a reusable error-budget conclusion of the form used by N04.。版本 arXiv:2002.03768v1 (4 Feb 2020), 7-page preprint.。页码或卷页 7。 [主来源](https://arxiv.org/abs/2002.03768v1)
+
 ## Actual Problems of Approximation Theory in Metrics of Discrete Spaces on Sets of Summable Periodic and Almost Periodic Functions
 
 - 原件 33d83a3fc9c5c0fc00265ae55dc4b6ec53d644e509e72cd1544e0f6c093c7889。arXiv:2407.04329v1 (5 Jul 2024)。物理页 1, 2。
@@ -2948,6 +3032,10 @@
 - 邻近材料。This is an approximation-theory survey concerning discrete-space metrics on periodic and almost-periodic summable functions.。
 - 适用范围。It has no identified entropy descent or cumulative-error mechanism.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。This survey treats approximation extremal problems for periodic and almost-periodic functions with summable Fourier-coefficient sequences. It provides no potential decrement, lower-bound hypothesis, or partial-sum error control for the N04 telescope.。版本 arXiv:2407.04329v1 (5 Jul 2024), 42-page preprint.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2407.04329v1)
 
 ## Almost Absolute Weighted Summability with Index k
 
@@ -2965,6 +3053,10 @@
 - 适用范围。The fuzzy-integral setting does not supply an entropy descent with a summable perturbation budget.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。Version and cited publication scope were checked. The preprint gives Cesaro summability and Tauberian conditions for improper fuzzy-number-valued integrals, not a nonnegative entropy/potential recursion with a summable additive error as required by N04.。版本 arXiv:1604.05338v2 (28 Jan 2018). published in Communications Faculty of Sciences University of Ankara Series A1 67(2) (2018), 38-49. local preprint 12 pages.。页码或卷页 12。 [主来源](https://arxiv.org/abs/1604.05338v2)
+
 ## Construction of Solutions of Nonlinear Irregular Singular Differential Equations by Borel Summable Functions and an Application to Painlevé Equations
 
 - 原件 512863a6139867a3460d3feb276f0b637226c9f2a5bc30a829c67484e14c3a73。arXiv:2211.04650v2 (24 Jan 2023)。物理页 1, 2。
@@ -2972,6 +3064,10 @@
 - 邻近材料。It constructs Borel-summable solutions near irregular singularities and applies the framework to Painlevé equations.。
 - 适用范围。This is a local asymptotic-analysis construction, not a quantified iterative error budget.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The paper constructs Borel-summable solutions to nonlinear irregular-singular differential equations and applies them to Painleve equations. This analytic Borel summability has no identified connection to the scalar entropy/potential recursion certified by N04.。版本 arXiv:2211.04650v2 (24 Jan 2023), 31-page preprint.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2211.04650v2)
 
 ## Convergence and Strong Summability of the Two-Dimensional Vilenkin–Fourier Series
 
@@ -2981,6 +3077,10 @@
 - 适用范围。It does not establish summable errors in an iterative descent.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。This investigates convergence and strong summability of two-dimensional Vilenkin-Fourier series in martingale Hardy spaces. It has no checked implication for a potential decrease plus summable-error budget and is not an N04 dependency.。版本 arXiv:2002.04065v1 (4 Feb 2020), 18-page preprint.。页码或卷页 18。 [主来源](https://arxiv.org/abs/2002.04065v1)
+
 ## Introduction to 1-Summability and Resurgence
 
 - 原件 7b317d0f45080113c07c7f4b9fc7c93128213d119bef0308436eed254046b2c6。2014 lecture notes; 127 pages; no arXiv/version identifier observed。物理页 1, 2。
@@ -2988,6 +3088,10 @@
 - 邻近材料。It introduces Borel and Laplace transforms, 1-summability, Gevrey asymptotics, and resurgence.。
 - 适用范围。The notes concern divergent power series rather than descent errors or a uniformly lower-bounded potential.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The notes introduce 1-summability, Borel-Laplace transforms, Gevrey asymptotics, and resurgence. These formal-series tools are not an actual dependency of N04's elementary telescoping argument, and no descent-recursion transfer is established.。版本 arXiv:1405.0356v1 (2 May 2014), 127-page lecture-note preprint.。页码或卷页 127。 [主来源](https://arxiv.org/abs/1405.0356v1)
 
 ## Inverse Problem for Dirac Systems with Locally Square-Summable Potentials and Rectangular Weyl Functions
 
@@ -3051,6 +3155,10 @@
 - 适用范围。Borel summation of an asymptotic solution is not an entropy-descent argument.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。Version and publication identity were checked. The preprint proves Borel summability of formal WKB solutions under conditions on a Schrodinger-type potential. it does not supply the discrete nonnegative-potential descent inequality or error summability required by N04.。版本 arXiv:2004.13367v3 (15 Feb 2021). published as Journal of Approximation Theory 265 (2021), Article 105562. local preprint 29 pages.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2004.13367v3)
+
 ## On the Relation Between Lebesgue Summability and Some Other Summation Methods
 
 - 原件 5e6ae1d47fb39fbc027c884c09559d4635a0b863327d550c8a3667bb4843953b。arXiv:1305.0200v2 (23 Sep 2013)。物理页 1, 2。
@@ -3059,6 +3167,10 @@
 - 适用范围。Equivalence of summation methods does not imply the N04 signed-error partial-sum condition.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The paper proves equivalence of Lebesgue, Cesaro, Abel, Riemann, and gamma-kappa summability methods under a coefficient condition. This is a summation-method equivalence, not a certificate for a bounded-below entropy or potential descent recursion.。版本 arXiv:1305.0200v2 (23 Sep 2013), 11-page preprint.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1305.0200v2)
+
 ## On the Summability and Convergence of Formal Solutions of Linear q-Difference-Differential Equations with Constant Coefficients
 
 - 原件 2b5391ecc383908264972d883078ea6a127d9540f1d60feeae899825328b855b。arXiv:2301.10331v2 (7 Jul 2023)。物理页 1, 2。
@@ -3066,6 +3178,10 @@
 - 邻近材料。It characterizes convergence, k-summability, and multisummability of formal q-difference-differential solutions through analytic continuation and growth of data.。
 - 适用范围。Formal-series summability is not a summable-error budget or entropy-descent recursion.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The paper characterizes convergence and k- or multisummability of formal q-difference-differential equation solutions through analytic continuation and growth of Cauchy data. This is Borel-type formal-series summability, not N04's summable error budget in a descent recursion.。版本 arXiv:2301.10331v2 (7 Jul 2023), 22-page preprint.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2301.10331v2)
 
 ## On Uniform Summability
 
@@ -3094,6 +3210,10 @@
 - 适用范围。No nonnegative potential, descent term, or uniformly controlled cumulative error is identified on the consulted pages.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
 
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。This concerns summability and multisummability of formal solutions to singularly perturbed differential and moment-differential equations. Its Borel-transform and moment-PDE methods do not furnish N04's bounded-below potential or summable additive-error hypothesis.。版本 arXiv:2607.01532v1 (1 Jul 2026), 24-page preprint.。页码或卷页 24。 [主来源](https://arxiv.org/abs/2607.01532v1)
+
 ## Summable Analogous to the Ivashev–Musatov Theorems
 
 - 原件 21dd31051c02f692db2c0e6e04e1fde4ed800fc4d3cc748c81537184775559b4。arXiv:2505.08980v2 (1 Jun 2025)。物理页 1, 2。
@@ -3101,3 +3221,7 @@
 - 邻近材料。It gives analogues of Ivashev–Musatov phenomena in weighted l1 and Orlicz sequence spaces.。
 - 适用范围。Its support/range pathology results are not a convergence certificate for a descent recursion.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+
+- 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
+- 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。The checked abstract and introduction concern Ivashev-Musotav-type support and range pathologies in weighted l1 and Orlicz sequence spaces. They supply neither a nonnegative potential recursion nor a controlled cumulative error term for N04's descent telescope.。版本 arXiv:2505.08980v2 (1 Jun 2025), 28-page preprint.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2505.08980v2)
