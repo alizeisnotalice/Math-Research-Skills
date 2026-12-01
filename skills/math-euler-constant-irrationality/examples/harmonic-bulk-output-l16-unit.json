@@ -1,0 +1,11 @@
+{
+  "mode": "bulk_lift",
+  "L": 16,
+  "B": 0,
+  "A": "1/591133442051411133755680800",
+  "expected": {
+    "certified_indices": [16, 64],
+    "requested_endpoint": 0,
+    "requested_harmonic_output": "1/591133442051411133755680800"
+  }
+}

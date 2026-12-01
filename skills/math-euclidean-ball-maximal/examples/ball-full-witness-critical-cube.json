@@ -1,0 +1,5 @@
+{
+  "mode": "critical_cube",
+  "epsilon": "1/16",
+  "exp_steps": 128
+}

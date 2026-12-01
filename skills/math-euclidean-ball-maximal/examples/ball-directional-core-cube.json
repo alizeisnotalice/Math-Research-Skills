@@ -1,0 +1,54 @@
+{
+  "mode": "uniform_cube",
+  "dimension": 2,
+  "query_center": [
+    0,
+    0
+  ],
+  "core_center": [
+    0,
+    0
+  ],
+  "radius_squared": "3/4",
+  "threshold_scaled": 1,
+  "atoms": [
+    {
+      "point": [
+        "-1/2",
+        "-1/2"
+      ],
+      "mass": "1/4"
+    },
+    {
+      "point": [
+        "-1/2",
+        "1/2"
+      ],
+      "mass": "1/4"
+    },
+    {
+      "point": [
+        "1/2",
+        "-1/2"
+      ],
+      "mass": "1/4"
+    },
+    {
+      "point": [
+        "1/2",
+        "1/2"
+      ],
+      "mass": "1/4"
+    }
+  ],
+  "edges": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ]
+}

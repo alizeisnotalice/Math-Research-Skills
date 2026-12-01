@@ -1,0 +1,5 @@
+{
+  "mode": "low_variance",
+  "variance_ratio": "0",
+  "root_bits": 48
+}

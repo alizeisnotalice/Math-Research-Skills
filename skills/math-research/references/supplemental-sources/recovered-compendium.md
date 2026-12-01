@@ -175,6 +175,10 @@
 - 复核处置。2026-12-01T14:23:47+08:00。citation-only。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
 - 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:55:42+08:00。citation。citation。
+- 复核处置。2026-12-01T14:55:42+08:00。citation-only。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
+- 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -526,6 +530,10 @@
 - 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
 - 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T14:55:42+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:55:42+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
+- 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

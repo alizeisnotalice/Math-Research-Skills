@@ -74,3 +74,10 @@ The bundled `examples/LeanProofSmoke.lean` exercises only the locally active
 Lean version. It can validate that local executable and its reported axioms;
 it is never evidence that the locked CM project built, that the Comparator
 accepted it, or that the source theorem matches the paper.
+
+
+## Targeted local and upstream evidence
+
+The pinned 4.34.1 environment confirmed the challenge and solution source declarations use the same binders and conclusion via their qualified names. The Solution delegates to MainSolution. The public workflow at the pinned source revision only locks pull requests, and no public target build receipt was found. [Pinned workflow](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/.github/workflows/lock-prs.yml)
+
+The targeted cache request completed but returned no artifact for this target. A source-header walk reaches 33,170 local modules and the Mathlib umbrella import. In an isolated build with the fixed manifest, the last logged completed package task was number 1,760. The 480-second attempt then terminated. A target theorem import and its axiom report, a Comparator result and a fresh target kernel replay remain unverified.

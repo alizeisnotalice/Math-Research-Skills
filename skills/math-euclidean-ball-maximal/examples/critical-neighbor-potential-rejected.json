@@ -1,0 +1,10 @@
+{
+  "dimension": 1,
+  "query_center": ["1/2"],
+  "radius_squared": "3/4",
+  "atoms": [
+    {"weight": "1/2", "point": ["0"]},
+    {"weight": "1/2", "point": ["1"]}
+  ],
+  "edges": [[0, 1]]
+}

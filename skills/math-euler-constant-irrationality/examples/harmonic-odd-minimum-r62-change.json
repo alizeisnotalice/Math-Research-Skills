@@ -1,0 +1,9 @@
+{
+  "mode": "plateau",
+  "left": {"B": 99225, "S": 256, "q": 11491, "k": 2570852},
+  "right": {"B": 99225, "S": 2048, "q": 258819, "k": 7238114},
+  "expected": {
+    "r62_adjacent_determinant": "4",
+    "same_recovered_rational": false
+  }
+}

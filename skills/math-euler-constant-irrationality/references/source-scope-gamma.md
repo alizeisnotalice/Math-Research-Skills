@@ -512,6 +512,10 @@
 - 复核处置。2026-12-01T14:23:47+08:00。scoped-context-reviewed。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
 - 处置依据。保留既有 Hasse 及逼近判据，新增 Farey 零输出与普通调和输出格。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:55:42+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T14:55:42+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
+- 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
@@ -731,3 +735,7 @@
 - 复核记录。2026-12-01T14:23:47+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T14:23:47+08:00。dependency-rechecked。math-euler-constant-irrationality@286caccdbaf2994e96d10e7a848a3ae94939ab28fb57604ef3b6dfa4ffc1a329。
 - 处置依据。核对 Theorem 1 的无条件平方间隙和、§2.5 的短长区间小量转移及 R53 的首尾截断。渐近语句保留作者的 Dirichlet 多项式与 Harman 筛输入。有限 Farey 核验直接重算间隙。
+
+- 复核记录。2026-12-01T14:55:42+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T14:55:42+08:00。dependency-rechecked。math-euler-constant-irrationality@f8577680c860ff648146e937836917cbc75d473676272c869bea2203cf9da3af。
+- 处置依据。保留既有 Hasse、Farey 及调和输出工具，新增远端支撑、逆矩修正和奇数乘数。此条沿用该来源既有版本、定位及数学用途。

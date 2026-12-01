@@ -1,0 +1,12 @@
+{
+  "mode": "narrow_interval",
+  "L": 16,
+  "T": 19,
+  "lower": "1/17226649440",
+  "upper": "3/17226649440",
+  "direction": "lower",
+  "expected": {
+    "certified_indices": [16, 40],
+    "selected_harmonic_output": "1/17226649440"
+  }
+}

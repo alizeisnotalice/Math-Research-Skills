@@ -1,6 +1,6 @@
 ---
 name: math-euclidean-ball-maximal
-description: 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及按原子数、近距质量对、仿射分支或正交盒支撑给出的全半径上界。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。
+description: 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及低方差、临界近邻或球面大质量见证的完整观察并集。对有限原子可核对原子数、仿射分支和正交盒支撑。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。
 ---
 
 # 中心欧式球极大算子
@@ -31,6 +31,12 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [球平均的单尺度热核比较](references/ball-heat-domination.md)认证给定尺度或最小尺度处的显式比较系数。热极大函数的端点估计单独处理。
 
 在径向谱或径向观测问题中，用[Fourier–Bessel 单位频带抽样](../math-fourier-bessel-high-frequency-sampling/SKILL.md)精确核对周期观测区间的最小重叠。其用途是径向谱抽样。
+
+## 按见证条件控制完整观察并集
+
+- 有严格质量阈值的局部见证若包含低方差质量、或近距点对达到指定比例，用[完整合格见证并集](references/full-witness-union-budgets.md)。任一观察点可选择自己的合格见证。
+- 临界距离等于查询半径时，用[凸核心与方向质量](references/critical-convex-core-and-direction.md)处理局部对数凹、中心对称小球和等权正交立方体。有指定近邻关系时，用[势函数与有向环](references/critical-neighbor-potential.md)核对凸组合的距离门槛。
+- 球面概率已证各向次高斯且只研究捕获至少 \(\alpha\) 质量的见证时，用[球面大质量层集](references/spherical-large-mass-budget.md)比较全部半径和截断半径。高维极限需保留质量门槛。
 
 ## 完整有限原子水平集
 

@@ -1,0 +1,6 @@
+{
+  "mode": "near_pair",
+  "alpha": "3/4",
+  "gamma": "99/100",
+  "root_bits": 64
+}

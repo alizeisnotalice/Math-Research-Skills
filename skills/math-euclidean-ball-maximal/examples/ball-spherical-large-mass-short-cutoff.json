@@ -1,0 +1,9 @@
+{
+  "ambient_dimension": 64,
+  "alpha": "1/2",
+  "cutoff_L": "1/2",
+  "model": {
+    "kind": "balanced-origin-orthogonal-cube",
+    "rho_squared": "1"
+  }
+}

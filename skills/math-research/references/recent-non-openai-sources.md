@@ -108,6 +108,10 @@
 - 复核处置。2026-12-01T14:23:47+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@b346b124ef10b0200e482643b490f5b0a6f3f0fea6f55f1573fb8073e2c13425。
 - 处置依据。保持 V22 有限工具及 Monsky 点证书范围，补充已发表的素数转移依赖和现有材料边界。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T14:55:42+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T14:55:42+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@924885b8efe9dfdaf87acf21e96a31186ce2b870d4447f3a0c79206effdb7bac。
+- 处置依据。保持 V22 有限工具及 Monsky 点证书范围，补充已发表的素数转移依赖和现有材料边界。此条沿用该来源既有版本、定位及数学用途。
+
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 
 - 来源与本机版本。Sahibzada Allahyar。Zenodo v1。27 页。SHA-256 为 `293d28a3c6be4c42ace6060d0d43ca1b43d7f3be24525b00a99787ddcae03fa1`。 [登记版本](https://doi.org/10.5281/zenodo.24430590) · [固定源码 PDF](https://github.com/sahibzada-allahyar/math/blob/98dd9c9b95b22913916f6be0934da25e0c1773df/preprint/kloosterman-fourier/finite_exceptional_fourier_bound.pdf)

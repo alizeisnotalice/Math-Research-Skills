@@ -1,0 +1,30 @@
+{
+  "mode": "central_symmetry",
+  "dimension": 2,
+  "query_center": [
+    0,
+    0
+  ],
+  "core_center": [
+    0,
+    0
+  ],
+  "radius_squared": "1/2",
+  "threshold_scaled": 1,
+  "atoms": [
+    {
+      "point": [
+        "-1/2",
+        0
+      ],
+      "mass": "2/3"
+    },
+    {
+      "point": [
+        "1/2",
+        0
+      ],
+      "mass": "1/3"
+    }
+  ]
+}

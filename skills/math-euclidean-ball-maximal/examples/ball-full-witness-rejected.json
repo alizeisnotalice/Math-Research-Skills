@@ -1,0 +1,5 @@
+{
+  "mode": "near_pair",
+  "alpha": "1/2",
+  "gamma": "1"
+}

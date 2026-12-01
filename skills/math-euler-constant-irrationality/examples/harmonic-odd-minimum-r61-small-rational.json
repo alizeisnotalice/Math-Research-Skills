@@ -1,0 +1,10 @@
+{
+  "mode": "odd-minimum",
+  "A": "7/13",
+  "E": "1/17",
+  "S": 16,
+  "brute_force_through": 99,
+  "expected": {
+    "multiplier": "1"
+  }
+}
