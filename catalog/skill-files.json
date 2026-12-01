@@ -5799,8 +5799,8 @@
     },
     {
       "path": "skills/math-euclidean-ball-maximal/SKILL.md",
-      "sha256": "249553944f6e7b8ae46a9fc2d9ef6356c7f25c38e220c84aebcae26f105ddc2c",
-      "bytes": 3422,
+      "sha256": "0899f02ab98dc48116999f5a008f1ae43f62a6876848f5af1873bd77cea7e98f",
+      "bytes": 4062,
       "mode": 420
     },
     {
@@ -5906,6 +5906,48 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/examples/common-line-frame-ambient-9.json",
+      "sha256": "ad0ef7f61a81a57f9f010352c87b91e4c7f3168b351f10e4b49a7cca5874249c",
+      "bytes": 1645,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/common-line-frame-cap-rejected.json",
+      "sha256": "e8f616ad9fc08d6d600a7cdaaa9b02fbcdd46bde57405fb236687b0a8482f040",
+      "bytes": 331,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/common-line-frame-duplicate-rejected.json",
+      "sha256": "86d034830ce953404afec200edef9a206c397612dad70d19bba7c51ce364cc53",
+      "bytes": 256,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/common-line-frame-equality.json",
+      "sha256": "d652255930ba48e11cec44072253bd2331f53a84da19f1c5a5cb129beac4deeb",
+      "bytes": 299,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/common-line-frame-nonorthogonal.json",
+      "sha256": "71f885262b377f5ebaccf7ea0c6d56f0a808439ad705ec40c4de7bc204719dec",
+      "bytes": 360,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/common-line-frame-uncovered-rejected.json",
+      "sha256": "c98bc8e2ab86358d957bcf8ffb7761a8164f694f7525c11c1821f9917e0c9de8",
+      "bytes": 204,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/common-line-frame-zero-block-rejected.json",
+      "sha256": "ebf3b7ebabbd20cf2c37aa69f65836811733b011e138cdbd08949c27628768e4",
+      "bytes": 315,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/examples/concentrated-ball-positive.json",
       "sha256": "87d18bff938186681b05fb5bf3b3547276644733f0bb297b930e2f6127f20250",
       "bytes": 198,
@@ -5930,6 +5972,60 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-cap-chernoff-fractional-frame.json",
+      "sha256": "dfc9889f001159b4f2870b87b79de2e73f27452bb61acdcbaf23e08aa4d3eddb",
+      "bytes": 345,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-cap-chernoff-fractional.json",
+      "sha256": "74248f714d5984f71dcccb34d555acf1709e81959f70c05dc451f94bb8e7325c",
+      "bytes": 158,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-cap-chernoff-no-positive-tilt.json",
+      "sha256": "362f08221f864c27cd6395a347ba32192039d58efbe4bcbe14deee8bed84b87a",
+      "bytes": 154,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-cap-chernoff-positive.json",
+      "sha256": "a6aee115089a54453614b8b6b2fd873dba0647667108b26057e0ccf6aad7d495",
+      "bytes": 157,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-cap-chernoff-rejected.json",
+      "sha256": "7d38a14a4ae1e451dbdc495b7ff6d46e559a3b218f91bbcc3f30d88930309c55",
+      "bytes": 156,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-cap-chernoff-zero.json",
+      "sha256": "5e26aba48076f51b0245f58f8a453cf21ef0f17fe0218a74aadff2e288110abb",
+      "bytes": 151,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-marginal-tail-endpoint.json",
+      "sha256": "b9c973685c829e929265629caa97c4d53020e314e34b437adb3eb4fb866f669a",
+      "bytes": 63,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-marginal-tail-invalid.json",
+      "sha256": "414177e905d6100984deaa7f1e5d5c9f3abf911f16a89841d81b9d395e3e6928",
+      "bytes": 66,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/spherical-marginal-tail-positive.json",
+      "sha256": "6ee654dd3725cae2e59f6399d28a7da053f59ea23558183c352c91cec456a659",
+      "bytes": 66,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/references/adaptive-height-band-volume.md",
       "sha256": "7d0c443d11e45e443a14f694fa35003d7b9058e6497fe965a7a8d7a07b9c3a48",
       "bytes": 2230,
@@ -5951,6 +6047,12 @@
       "path": "skills/math-euclidean-ball-maximal/references/ball-heat-domination.md",
       "sha256": "7e4dee9b73b79abb9a41ee6eb9842b9faa865a4c305d2af82242166356c021bc",
       "bytes": 2916,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/references/common-line-frame-gate.md",
+      "sha256": "31d53227e28b275cb295bd348c30713f93282812b77c7d59fa728c40e13100a9",
+      "bytes": 1501,
       "mode": 420
     },
     {
@@ -5984,6 +6086,18 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/references/spherical-cap-chernoff.md",
+      "sha256": "872b2b3301b1ce1c0a864a9856afa815ecf026a82fd736ecfe51fc663e3ed77e",
+      "bytes": 2693,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/references/spherical-marginal-even-moments.md",
+      "sha256": "8d3d71689316085c670f608aea7d0901b4ca9000dbaf6be04b1417782b039081",
+      "bytes": 1327,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/scripts/certify_atomic_ball_height_band.py",
       "sha256": "d128007e9dea0680449009c86b3640b63060b4ed514e85fa731b4223b91e9bb1",
       "bytes": 3895,
@@ -5993,6 +6107,12 @@
       "path": "skills/math-euclidean-ball-maximal/scripts/certify_ball_affine_support.py",
       "sha256": "4a29447228fab4e43d407560b1d67d0135f391d7e467f8619dffa0b2b686d16b",
       "bytes": 13214,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/scripts/certify_ball_common_line_frame.py",
+      "sha256": "8c18373ff55acfde67e93d252982af305fe72a33567740cff3570cff4f3c88d1",
+      "bytes": 11493,
       "mode": 420
     },
     {
@@ -6014,6 +6134,12 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/scripts/certify_spherical_cap_chernoff.py",
+      "sha256": "5dcd358e768b3bdd53eaeaab222857e69cc6b412362eeb84b3aae2fb3a5b2d56",
+      "bytes": 11943,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/scripts/check_ball_fixed_source_budget.py",
       "sha256": "ec664cf26918a518cf01f63c26b44824a51c41f02676fba05cb0ee6cac20488b",
       "bytes": 12196,
@@ -6032,9 +6158,15 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/scripts/spherical_marginal_tail.py",
+      "sha256": "95cd5508c7cf23f2d9ec0ba00f06f403d62f2cac9d9c4e348dbba6da1287f1b1",
+      "bytes": 2530,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euler-constant-irrationality/SKILL.md",
-      "sha256": "e62d0c467862ca6749d413be7a82116c73cdd9e47de977286ac4437d318679b9",
-      "bytes": 14128,
+      "sha256": "139ce116182db591e7d2cffc843613e21258cb517c1e2895e189bdc68001344e",
+      "bytes": 14469,
       "mode": 420
     },
     {
@@ -6285,8 +6417,8 @@
     },
     {
       "path": "skills/math-euler-constant-irrationality/references/source-scope-gamma.md",
-      "sha256": "3d88624d2709874f14177b6f8f61daef6e9be4b4264562924feee2224ac79c64",
-      "bytes": 100496,
+      "sha256": "c8c6261294d24d2a372bdbbd09512ba6d228f0bcf5a8f1cd68bbd87077abc3c3",
+      "bytes": 101201,
       "mode": 420
     },
     {
@@ -19407,8 +19539,8 @@
     },
     {
       "path": "skills/math-research/references/active-citation-audit-2026-11.md",
-      "sha256": "5a62963f376ec75f54f2d78fff1afb7849a7dd725be5504ae611d245941c9e6f",
-      "bytes": 382628,
+      "sha256": "88caaa41340162329e0fdcabcc555cbb3777b0c44e8082d9bd339ceff89b20cd",
+      "bytes": 400653,
       "mode": 420
     },
     {
@@ -19431,8 +19563,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/analysis.md",
-      "sha256": "02a282707cb27d0553f3e8418cba3850d0832d7a98f0082e75c8daa71d3e8178",
-      "bytes": 67908,
+      "sha256": "8411a7702a8b667183d7152a82b6e877d20e119a46b2d4db3b78587c657cbf53",
+      "bytes": 68872,
       "mode": 420
     },
     {
@@ -19491,8 +19623,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/reconciled-legacy-routes.md",
-      "sha256": "e1770f66d970da5b6d6adb2d9a23e34abb375cf8d41c043a9f9751c0090fd37b",
-      "bytes": 19141,
+      "sha256": "fb00eda6488af040c6c9f78e36fd1eed1f91fe4df4ca27ce31e06d153ccb5290",
+      "bytes": 22428,
       "mode": 420
     },
     {
@@ -19581,8 +19713,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/wave-03/analysis.md",
-      "sha256": "3a1760e612f1cfffc26f3a9eb015267c17257e567ef61d56463c8be669e4ac55",
-      "bytes": 161223,
+      "sha256": "840d8325a03b85c133615985f7bc68e8a6931492f7cd792760f011eeb8e74426",
+      "bytes": 162109,
       "mode": 420
     },
     {
@@ -19593,8 +19725,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/wave-03/probability.md",
-      "sha256": "05c3090374210dc26018c4d64bd36304a407a07b27f01525141a996f8668c813",
-      "bytes": 369788,
+      "sha256": "54c3d2e1233005bb9bd7210bd0ebe71865305269c95ae5b9b288ad9272c5c2c3",
+      "bytes": 370643,
       "mode": 420
     },
     {
@@ -19623,8 +19755,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/wave-04/probability.md",
-      "sha256": "5306376374682a66bd143cb9a0e6b6b98d27c0acf0950ce65064f36b207d8349",
-      "bytes": 532293,
+      "sha256": "0fd88307da535c9e79d9e25c42f0a6063e56fb8b7d97a3408eec3aee399a9010",
+      "bytes": 538735,
       "mode": 420
     },
     {
@@ -19755,14 +19887,14 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-07.md",
-      "sha256": "d6b622839b81c93064d4a0c82dea8621846115d9848ea1b70f040f16456772f0",
-      "bytes": 1005814,
+      "sha256": "6659e8452849314a0a22936c1c965308e54716a7c7e661753e9f0f02642e7d7d",
+      "bytes": 1011665,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-08.md",
-      "sha256": "3db5c3200726fa8c287ad1675c817def89cfa7c693c67394544d76195587b4b6",
-      "bytes": 126793,
+      "sha256": "ece5aef3edc83ac2f661e6ee4c86160960bc7d112bbccf41c48329744cc186d9",
+      "bytes": 127771,
       "mode": 420
     },
     {
@@ -19827,8 +19959,8 @@
     },
     {
       "path": "skills/math-sondow-log-fractional-certificate/SKILL.md",
-      "sha256": "d51bfb525580a41310e64a2c9b1e07059c5c103c17309d73900c5d2d2170f7f8",
-      "bytes": 4740,
+      "sha256": "aad8592522b47b6b3b782b90959e357404f69562b19c8f3274c1dc6f55469485",
+      "bytes": 5373,
       "mode": 420
     },
     {
@@ -19868,6 +20000,24 @@
       "mode": 420
     },
     {
+      "path": "skills/math-sondow-log-fractional-certificate/examples/finite-prime-fit-multi-index.json",
+      "sha256": "f69506eecfc5c1335de2ea527a02c8c42b438794f364957177f3a2dd805d255c",
+      "bytes": 182,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/examples/finite-prime-fit-positive.json",
+      "sha256": "99f171c73a987e71b55474e38efb30b98774d1cef2ec83db57b0c0f610922994",
+      "bytes": 121,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/examples/finite-prime-fit-singular.json",
+      "sha256": "d0b84e7b0712dccef2ecd3008ab3e9b009d3f0fe915a21c3b2806a150a784995",
+      "bytes": 113,
+      "mode": 420
+    },
+    {
       "path": "skills/math-sondow-log-fractional-certificate/examples/prevost-pade-n15-m0.json",
       "sha256": "b6d3f2f4d493868827f6950d506913ebb16d77c1833fa6e37b8a645a0676171b",
       "bytes": 294,
@@ -19877,6 +20027,18 @@
       "path": "skills/math-sondow-log-fractional-certificate/examples/prevost-pade-n7-m0.json",
       "sha256": "1576344960a9e24aefc23947ea59ffbbe9163fea8e5a0a935f84c2cc94e4f16a",
       "bytes": 220,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/examples/prime-moments-outside-window.json",
+      "sha256": "a5958d69ec0f441c3549ef32f9968eb407176fb073f5424b147ad8481ab5fa18",
+      "bytes": 113,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/examples/prime-moments-positive.json",
+      "sha256": "145e163ae12b92316778c4e0077801cbf4b55c076a1c9fe5d54a03b653a7d102",
+      "bytes": 160,
       "mode": 420
     },
     {
@@ -19913,6 +20075,18 @@
       "path": "skills/math-sondow-log-fractional-certificate/references/double-integral-extensions.md",
       "sha256": "88a2085dd35311d87a44f002d5614c5d0eca1646742ef91b46affc9d5c839860",
       "bytes": 4917,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/references/finite-prime-fit.md",
+      "sha256": "25a998c38729c8a194e415427991b1d22b89e0d257b983b401ac07f29f2f18a1",
+      "bytes": 1970,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/references/finite-prime-moments.md",
+      "sha256": "9fa4b5a9d9bc634c6f9f32a3e0463d16a7a9519feed1ae369d1eb9e504873aaa",
+      "bytes": 1719,
       "mode": 420
     },
     {
@@ -19989,8 +20163,20 @@
     },
     {
       "path": "skills/math-sondow-log-fractional-certificate/scripts/sondow_dense_kernel.py",
-      "sha256": "1e71739c4a9f67e2911c79d6e07034b5b52842ada32e586a0f2ad60fe1b62692",
-      "bytes": 11282,
+      "sha256": "4064988f0181a153c74641608f60b60707ce2442b0a0c0b38a241f41074750c6",
+      "bytes": 11647,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/scripts/sondow_finite_prime_fit.py",
+      "sha256": "d8f4ecf980afe182c8bbdf6cbc5ec2ab83ebf1d2b6053ef8a6820290193a9a8b",
+      "bytes": 11310,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-sondow-log-fractional-certificate/scripts/sondow_prime_moments.py",
+      "sha256": "9744edb2cecc3d508ddca431f31380afce7f1f5e8264d5e6354dc8fc8f573537",
+      "bytes": 9433,
       "mode": 420
     },
     {
@@ -20127,8 +20313,8 @@
     },
     {
       "path": "skills/math-tool-router/SKILL.md",
-      "sha256": "56671e5e9d71d11500e583614e02d4d9964b2d90107aa5cd984641d628fc9927",
-      "bytes": 14921,
+      "sha256": "2a30130312e43b8bb7d17ccb0504e99021891969c77e6c48715b7264b903d26f",
+      "bytes": 15046,
       "mode": 420
     },
     {

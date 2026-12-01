@@ -25,6 +25,9 @@
 - 原件 120e90f48c4c9cf5191fabdfaedca330fd56da846258c40b73d7582926411f33。本机 16 页，嵌入字库限制；正式为 Progress in Probability 57 (2004), 135–150。物理页 1。 [正式来源或版本](https://doi.org/10.1007/978-3-0348-7891-3_9)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。综述身份由作者与出版社记录核实，仅供交叉指数与多重分形背景。 [方法或引用说明](../../../probability-brownian-potential-fractals/references/historical-publication-versions.md)
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。The active route keeps this as a survey/background citation. Rehashed archive copy and the skill's historical-publication record agree on its title, chapter locator, and non-operative role. No theorem, formula, or proof step from the chapter is invoked by the installed interface.。版本 P. Mörters, Progress in Probability 57 (2004), 135–150, DOI 10.1007/978-3-0348-7891-3_9. archived 16-page chapter PDF。页码或卷页 16。 [主来源](https://doi.org/10.1007/978-3-0348-7891-3_9)
 
 ## Meandering points of two-dimensional Brownian motion
 
@@ -37,6 +40,9 @@
 - 原件 18362759f60ab1a154fbed68bae646c46a664ad59c0080c738c5d47542d8e3a9。26 页作者稿，2009-06-08 修订；正式为 J. Stat. Phys. 136 (2009), 373–397。物理页 1。 [正式来源或版本](https://doi.org/10.1007/s10955-009-9780-7)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。区分 packet 指数的存在性、已证特殊情形与数值讨论。 [方法或引用说明](../../../probability-brownian-potential-fractals/references/historical-publication-versions.md)
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。The archived author manuscript was rehashed and its title page and abstract were read. It studies p-packet planar intersection exponents, including an exact special case and numerical conjectures. The installed route calls no packet-exponent theorem, numerical observation, or conjecture from it.。版本 A. Klenke and P. Mörters, Journal of Statistical Physics 136(2) (2009), 373–397, DOI 10.1007/s10955-009-9780-7. archived 26-page author manuscript revised 8 Jun 2009。页码或卷页 26。 [主来源](https://doi.org/10.1007/s10955-009-9780-7)
 
 ## The Hausdorff Dimension of the Double Points on the Brownian Frontier
 
@@ -49,6 +55,9 @@
 - 原件 24a5c796c0db39e046cd52653908ed3824fd0c4c1d6653125475cda25acdbc49。本机 34 页早期稿；正式为 Acta Math. 186 (2001), 239–270。物理页 1。 [正式来源或版本](https://doi.org/10.1007/BF02401841)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。布朗厚点与 Erdős–Taylor 结果保留正式引用。 [方法或引用说明](../../../probability-brownian-potential-fractals/references/historical-publication-versions.md)
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。The archived 1999 manuscript was rehashed and its abstract and introductory theorem statements were checked. Its planar occupation-measure thick-point and Erdős–Taylor results remain formal context. The installed interface does not invoke a thick-point estimate or a random-walk consequence.。版本 A. Dembo, Y. Peres, J. Rosen and O. Zeitouni, Acta Mathematica 186(2) (2001), 239–270, DOI 10.1007/BF02401841. archived 34-page 1999 manuscript。页码或卷页 34。 [主来源](https://doi.org/10.1007/BF02401841)
 
 ## Thin points for Brownian motion
 
@@ -191,6 +200,9 @@
 - 原件 2a0c8295e7358095c352ae036760fc9dbdb45e97d1458657de0242fe96ec2555。2021 第二版标记重印本；2014 与 2021 出版记录单列。物理页 1–2。 [正式来源或版本](https://doi.org/10.1007/978-3-030-82595-9)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。以教材作 Gaussian/subgaussian 链式与分解术语的背景，使用编号结论时匹配版本。 [方法或引用说明](../../../probability-concentration-chaining/references/historical-decomposition-scope.md)
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 727-page extent were recomputed. The source is retained by the current historical-decomposition note to distinguish generic chaining from the Bernoulli decomposition theorem. The installed skill supplies no numbered assertion, calculation, or proof step from this reprint. The publisher records 2014 and 2021 editions, and the local reprint is not asserted page-for-page identical to either publisher object.。版本 Michel Talagrand, Upper and Lower Bounds for Stochastic Processes: Decomposition Theorems, second edition, Springer 2014 DOI 10.1007/978-3-642-54075-2. local author-hosted reprint labelled 2021。页码或卷页 727。 [主来源](https://doi.org/10.1007/978-3-030-82595-9)
 
 ## High-Dimensional Probability: An Introduction with Applications in Data Science
 

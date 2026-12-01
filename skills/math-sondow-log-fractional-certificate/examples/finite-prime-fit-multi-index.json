@@ -1,0 +1,7 @@
+{
+  "indices": [3, 4, 5],
+  "index_weights": ["1", "2", "3"],
+  "primes": [2, 3],
+  "feature_mode": "centered_geometric",
+  "target": {"kind": "values", "values": ["1", "2", "0"]}
+}

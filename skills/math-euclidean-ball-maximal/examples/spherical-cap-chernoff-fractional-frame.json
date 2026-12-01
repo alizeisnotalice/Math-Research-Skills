@@ -1,0 +1,13 @@
+{
+  "dimension": 2,
+  "common_origin": ["0", "0"],
+  "bessel_cap": "3/2",
+  "lines": [
+    {"id": "horizontal", "direction": ["1", "0"]},
+    {"id": "rational-slope", "direction": ["5", "12"]}
+  ],
+  "atoms": [
+    {"mass": "1", "point": ["1", "0"], "line": "horizontal"},
+    {"mass": "1", "point": ["5", "12"], "line": "rational-slope"}
+  ]
+}

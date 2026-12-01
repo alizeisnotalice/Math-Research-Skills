@@ -315,6 +315,9 @@
 - 邻近材料。The paper proves exponential dimensional growth of specified radial maximal-operator weak-type constants and treats restricted strong-type ranges.。
 - 适用范围。The radial-measure maximal operator is not the Hilbert–Schmidt radial-layer envelope of F03. Dimensional lower bounds cannot be repurposed as its square-function estimate.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The archive SHA-256 and 13-page extent were recomputed. The reviewed arXiv v2 preprint, pp. 1–3, defines a centered Euclidean-ball maximal operator with respect to dimension-dependent finite radial measures f(|y|)dy and gives dimensional lower bounds under radial-density hypotheses. This neither supplies the Hilbert–Schmidt radial-layer square-envelope premise nor a Lebesgue-measure centered-ball endpoint bound. The route remains an adjacent scope rejection.。版本 arXiv:0908.0643v2 (9 Mar 2010), published as J. M. Aldaz and J. Pérez Lázaro, Positivity 15(2) (2011), 199–213, DOI 10.1007/s11117-010-0051-2。页码或卷页 13。 [主来源](https://arxiv.org/abs/0908.0643v2)
 
 ## Improved bounds for radial projections in the plane
 

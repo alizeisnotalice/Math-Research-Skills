@@ -1,0 +1,6 @@
+{
+  "n": 4,
+  "primes": [2, 11],
+  "feature_mode": "valuation",
+  "target": {"kind": "constant", "value": "1"}
+}

@@ -1,0 +1,6 @@
+{
+  "n": 4,
+  "primes": [2, 3],
+  "feature_mode": "centered_geometric",
+  "target": {"kind": "constant", "value": "1"}
+}

@@ -493,6 +493,9 @@
 - 版本与引用。结论经解析子群定理和 1-motive 比较；适用对象是代数 1-形式沿路径的周期，未给出 γ 的此类实现或整数逼近接口。 未审阅全部 237 页的分类公式；未验证其是否可对 γ 给出新接口。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。adjacent。The monograph's abstract and introduction give a complete framework for periods of algebraic 1-forms along algebraic paths, including transcendence and Q-linear relations. The checked source does not identify Euler's constant as such a 1-period or derive an integer approximation interface for it. 定位。Abstract, physical p. 2; Chapter 1 period-integral setup, physical p. 17.。全卷 237 页。 后续条件。A verified 1-motive/relative-period representation of Euler's constant with its path, form, and field of definition.
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
+- 处置依据。The archive SHA and 237-page extent were recomputed. The local v8 abstract, introductory period setup at p. 17, and stated 1-motive framework treat algebraic differential forms on algebraic curves and their paths. No proof realizes Euler's constant as one of those 1-periods, and the book yields no integer linear form for gamma. The book identity and citation were checked, while the actual dependency review used the listed arXiv version.。版本 arXiv:1805.10104v8. published as A. Huber and G. Wüstholz, Transcendence and Linear Relations of 1-Periods, Cambridge Tracts in Mathematics 227, Cambridge University Press, 2022, DOI 10.1017/9781009019729。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
 
 ## P19 · Exponential periods and o-minimality
 

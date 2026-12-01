@@ -25,6 +25,11 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [仿射平面支撑证书](references/affine-plane-support.md)核对精确仿射维数和投影。平面来源定理的常数依赖来源维数，厚层来源另需估计。
 - [球平均的单尺度热核比较](references/ball-heat-domination.md)认证给定尺度或最小尺度处的显式比较系数。热极大函数的端点估计单独处理。
 
+## 共点线族与球面方向
+
+- [共点线族的谱证书](references/common-line-frame-gate.md)核对原子落在指定直线上，并用精确 Schur 递推认证方向投影之和的谱上界。对等号和不正交方向都沿同一接口核验。
+- [球面边缘的偶次矩](references/spherical-marginal-even-moments.md)给出任意单位方向在指定角度的命中概率上界。将该有理上界和方向谱上界交给[球面多方向命中数](references/spherical-cap-chernoff.md)，检验指定阈值的概率预算。把计数估计用于极大函数还需要证明质量分层、半径和真实捕获之间的关系。
+
 ## 证据范围
 
 一般弱型用 \(\alpha|\{M_B^c\mu>\alpha\}|/\mu(\mathbb R^d)\)。限制弱型只比较特征函数的相应比值。原子证书与小支撑的光滑化余量可转成有限 \(L^1\) 下界，特征函数模型另需构造。强 \(L^p\) 和离散格点球的结论须核对底空间与指数再引用。

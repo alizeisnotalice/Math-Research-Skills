@@ -15,6 +15,8 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 
 需要生成候选时，先用[有限精确搜索](../math-sondow-log-fractional-certificate/references/dense-relation-search.md)，再用[有符号 Beta 证书](../math-sondow-log-fractional-certificate/references/signed-beta-certificate.md)比较同一向量的归一化模型与误差。纯数值精度任务可用[Demailly 带方向余项](references/demailly-b3-directed-enclosure.md)核对指定尺度的严格区间。
 
+若研究的是素数系数能否逼近目标，先算[有限指标的赋值矩](../math-sondow-log-fractional-certificate/references/finite-prime-moments.md)，再用[多指标加权拟合](../math-sondow-log-fractional-certificate/references/finite-prime-fit.md)核对有限最小误差。记录允许的素数集随指标如何变化。
+
 ## 按输入路由
 
 - **Sondow 分数部分或对数线性形式：** 用 [Sondow 证书](../math-sondow-log-fractional-certificate/SKILL.md)；有限 \(n\) 只排除列明的有理分母，门槛必须在无穷子列上证明。

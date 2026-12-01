@@ -1962,6 +1962,9 @@
 - 第五批定向筛选。screened-no-adoption。arXiv:2303.05997v1 transfers algebraic relations of E/M-function values to functional relations, but no current gamma representation satisfies the E- or M_q-function hypotheses; it would duplicate the existing function-class admission gate without a target. 定位。Theorem 1.1, Corollary 1.3 and Proposition 4.1; physical pp. 1,3,4,13. 后续条件。First supply a normalized E- or M_q-function model for the target and check the nonzero algebraic specialization point.
 - 复核记录。2026-11-26T18:35:59+08:00。adjacent。context。
 - 本次依据。25-page arXiv:2303.05997v1 transfers E/M-function value relations to functional relations. It is adjacent to math-euler-constant-irrationality’s E-operator/E-value admission gates, but no target is shown to meet its E- or M_q-function hypotheses.。定位。PDF pp. 1--4 and Proposition 4.1 (p. 13).。全卷 25 页。后续条件。Supply a normalized E- or M_q-function model and a nonzero algebraic evaluation point, then audit the Beukers/Andre or Mahler-side theorem actually invoked.。
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
+- 处置依据。The archive SHA and 25-page extent were recomputed. The local v1 proof portions at pp. 1-4 and Proposition 4.1 on p. 13 transfer E- or Mq-function value relations to functional relations. The Euler-constant route supplies neither a normalized E/Mq representation nor a nonzero algebraic specialization, so this article supplies no callable gamma approximation, remainder, or linear-form component. The published identity and citation were checked, while the actual dependency review used the listed local preprint.。版本 arXiv:2303.05997v1. published as B. Adamczewski and C. Faverjon, Comptes Rendus Mathématique 362 (2024), 1215-1241, DOI 10.5802/crmath.634。页码或卷页 25。 [主来源](https://arxiv.org/abs/2303.05997)
 
 ## EXT-0239 · Second moment of incomplete Eisenstein series revisited
 
@@ -1995,6 +1998,9 @@
 - 第五批定向筛选。no_transfer。The recent G-function counterexamples use geometric rank-two local systems and monodromy/Galois computations, not a reusable arithmetic approximation or gamma workflow. 定位。physical pp. 1--4, Theorem 1.1.3 and Proposition 4.3.4 后续条件。Verify Proposition 4.3.4 and the geometric-origin/monodromy prerequisites if a G-function classification skill is later needed.
 - 复核记录。2026-11-26T18:35:59+08:00。adjacent。context。
 - 本次依据。arXiv:2502.02147v1 produces rank-two G-functions outside bounded hypergeometric polynomial representations via geometric local systems and monodromy/Galois calculations. It is a classification obstruction, not a gamma approximation or linear-form method.。定位。Theorem 1.1.3 and Proposition 4.3.4, physical pp. 1, 3, 5。全卷 24 页。后续条件。Verify Proposition 4.3.4 and geometric-origin/monodromy conditions for a concrete classification target.。
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
+- 处置依据。The archive SHA and 24-page extent were recomputed. The local v1 Theorem 1.1.3 and Proposition 4.3.4 on pp. 1, 3, and 5 construct non-hypergeometric rank-two G-functions through geometric local systems and monodromy. That classification obstruction neither supplies an Euler-constant representation nor a rational-approximation or linear-form method. The primary preprint itself was the reviewed source.。版本 arXiv:2502.02147v1。页码或卷页 24。 [主来源](https://arxiv.org/abs/2502.02147)
 
 ## EXT-0244 · On the Algebraic Independence of $E$- and $G$-Functions, II: An Effective Version
 
@@ -2005,6 +2011,9 @@
 - 第五批定向筛选。screened-no-adoption。The local preprint is catalogued as arXiv:2507.20429v2; its effective E/G criterion is conditional on strong Frobenius structure and MOM hypotheses, and no current gamma representation has been verified to lie in MF(K). 定位。Theorem 1.1 and Theorem 2.5, physical pp. 1-4,8. 后续条件。Verify a concrete generating series has the stated Frobenius/MOM structure and audit the Part I multiplicative-relation input before routing it to an independence claim.
 - 复核记录。2026-11-26T18:35:59+08:00。adjacent。context。
 - 本次依据。42-page arXiv:2507.20429v2 gives an effective p-adic MF(K) criterion only under strong Frobenius and MOM conditions. It is adjacent to the installed Euler E/G admission gate, but no current generating series is certified in MF(K).。定位。PDF pp. 1--4 and Theorem 2.5 (p. 8).。全卷 42 页。后续条件。Verify a concrete series’ Frobenius field, strong structure and MOM condition, then audit the Part I multiplicative-relation input before any independence claim.。
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
+- 处置依据。The archive SHA and 42-page extent were recomputed. The local v2 pp. 1-4 and Theorem 2.5 on p. 8 require a Frobenius field, strong Frobenius structure, and MOM condition for an MF(K) series. No installed Euler-constant representation is certified to meet those hypotheses, so the p-adic algebraic-independence criterion cannot enter an irrationality claim or finite certificate. The primary preprint itself was the reviewed source.。版本 arXiv:2507.20429v2。页码或卷页 42。 [主来源](https://arxiv.org/abs/2507.20429)
 
 ## EXT-0245 · New approximations for the higher order coefficients in an asymptotic expansion for the Barnes $G$-function
 
@@ -2058,6 +2067,9 @@
 - 版本与引用。依赖非交换幺正元与连分数收敛子；误差对象是轨道几何。 虽用连分数但非常数逼近/线性形式框架，不可直接转作 γ 证据。
 - 相关入口。[math-gamma-continued-fraction-recurrence](../../../math-gamma-continued-fraction-recurrence/SKILL.md)。
 - 第六批定向筛选。adjacent。The continued-fraction estimates quantify non-uniform discreteness of SL(2,R) orbit geometry; a continued fraction alone does not provide a rational approximation or linear form for gamma. 定位。Propositions 1.3--1.4 and Theorem 1.6 (physical pp. 2--5)。全卷 11 页。 后续条件。A proved link from its rho-parameter to gamma and a height/error analysis would be required.
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-gamma-continued-fraction-recurrence@5de359aaa5790fcbe45241140ad738c992ea16bc485697be9928609fe531261d。
+- 处置依据。The archive SHA and 11-page extent were recomputed. The local v3 pp. 1-5 use continued-fraction denominators and SL(2,R) orbit geometry to prove non-uniform discreteness. Those results provide no rational approximants, height estimate, or error remainder for Euler's constant, and the installed gamma continued-fraction route invokes no theorem from this paper. The primary preprint itself was the reviewed source.。版本 arXiv:2409.05935v3。页码或卷页 11。 [主来源](https://arxiv.org/abs/2409.05935)
 
 ## EXT-0251 · On the values of G-functions
 
@@ -2068,6 +2080,9 @@
 - 第五批定向筛选。screened-no-adoption。The local arXiv:1103.6022v2 supports a structural G-approximation framework, not an irrationality conclusion; its analytic-continuation and connection-constant hypotheses do not establish that gamma belongs to the relevant value class. 定位。Theorems 1-2 and Section 2; physical pp. 1-5. 后续条件。For a target sequence, prove both generating series are rational-coefficient G-functions and verify the needed quotient/value representation before applying the framework.
 - 复核记录。2026-11-26T18:35:59+08:00。adjacent。context。
 - 本次依据。The local arXiv:1103.6022v2 source gives a structural characterization of G-function values and G-approximations, but it supplies neither a gamma representation nor an input-level finite construction that would prove irrationality.。定位。Definitions 1--3 and Theorems 1--2 (physical pp. 1--5)。全卷 22 页。后续条件。A specified target sequence together with proofs that both generating series are rational-coefficient G-functions and that its quotient/value lies in the source's framework.。
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
+- 处置依据。The archive SHA and 22-page extent were recomputed. The local v2 Definitions 1-3 and Theorems 1-2 on pp. 1-5 characterize G-values and G-approximations. They do not show that Euler's constant belongs to the required class and do not give an input-level finite approximation certificate. The published identity and citation were checked, while the actual dependency review used the listed arXiv version.。版本 arXiv:1103.6022v2. published as S. Fischler and T. Rivoal, Commentarii Mathematici Helvetici 89(2) (2014), 313-341, DOI 10.4171/CMH/321。页码或卷页 22。 [主来源](https://arxiv.org/abs/1103.6022)
 
 ## EXT-0252 · Some new cases of Zilber-Pink in $Y(1)^3$
 
@@ -2103,6 +2118,9 @@
 - 构件候选。必须满足正有理参数、α_i−α_j∉Z、评价点/素数大小条件；下界还依赖分母增长估计。 最接近可复用的显式 Padé 模板；尚未核对 γ 的积分/级数能否嵌入该超几何类。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第四批定向筛选。REJECT_SCOPE。The exact G-function family phi_j(z)=sum (alpha_j)_n/(alpha_j+alpha_0)_n z^n serves p-adic lower bounds and restricted real rational approximation. Gamma is not shown to be a member/evaluation of this family. 后续条件。Requires a source-backed embedding of gamma with all rational-parameter and evaluation restrictions; generic G-function language is insufficient.
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
+- 处置依据。The archive SHA and 16-page extent were recomputed. The local v1 pp. 1-4 constructs second-kind Pade approximants for a specified rational-parameter class of G-functions and derives p-adic and restricted real estimates. No Euler-constant integral or series is embedded in that class with its parameter and evaluation restrictions, so it cannot furnish a gamma linear form or irrationality conclusion. The primary preprint itself was the reviewed source.。版本 arXiv:1807.10011v1。页码或卷页 16。 [主来源](https://arxiv.org/abs/1807.10011)
 
 ## EXT-0255 · Multiplicative convolution and double shuffle relations
 
@@ -2225,6 +2243,9 @@
 - 算术常数正规性动力学。Abstract; §1。分析 Bailey--Crandall 假设背后的离散动力系统轨道机制，并说明该机制本身不足以推出数位正规性。
 - 版本与引用。文章不证明欧拉常数或相关常数的正规性；其结论是对一个一般机制的限制。 未逐一追踪文中 G-函数特殊值的引用。
 - 第六批定向筛选。adjacent。Physical review confirms that the source gives the perturbed radix orbit relation, not a normality or irrationality proof. No installed gamma route accepts base-b orbit/distribution data, and its theorem does not yield the integer linear forms, height bounds, or remainders required by math-euler-constant-irrationality. 定位。Physical pp. 1, 6--7: abstract, §1, Theorem 3.1 and equation (3.10)。全卷 21 页。 后续条件。Do not invoke it as a normality result; a target-specific irrationality or digit-distribution theorem would be required before any new route exists.
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。math-euler-constant-irrationality@6fd18756929e252ab69c61bafc206ee14e79d4b265699f7ee118cbec3e042615。
+- 处置依据。The archive SHA and 21-page extent were recomputed. The local v2 pp. 1 and 6-7 state a perturbed radix-orbit mechanism and its limitations for normality. It does not prove normality or irrationality of Euler's constant and supplies none of the integer linear forms, denominator heights, or certified remainders required by the installed route. The published identity and citation were checked, while the actual dependency review used the listed arXiv version.。版本 arXiv:math/0101055v2. published as J. C. Lagarias, Experimental Mathematics 10(3) (2001), 355-368。页码或卷页 21。 [主来源](https://arxiv.org/abs/math/0101055)
 
 ## EXT-0267 · On the linear independence of values of $G$-functions
 

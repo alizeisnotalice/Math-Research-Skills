@@ -1,0 +1,8 @@
+{
+  "direction_count": 2,
+  "cap_probability_upper": "1/8",
+  "hit_count": 2,
+  "frame_bound": "3/2",
+  "e_terms": 10,
+  "claimed_probability_upper": "1/2"
+}

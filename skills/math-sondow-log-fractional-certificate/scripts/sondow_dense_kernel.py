@@ -65,21 +65,30 @@ def integer_linear_form(index_weights: dict[int, int]) -> tuple[int, int]:
     return a,b
 
 
+def integer_weights(index: int) -> list[int]:
+    """The coefficients of log(index+k), in order k=1,...,index."""
+    if isinstance(index, bool) or not isinstance(index, int) or index < 1:
+        raise ValueError("index must be a positive integer")
+    d = denominator(index)
+    harmonics = [0]
+    for divisor in range(1, index + 1):
+        harmonics.append(harmonics[-1] + d // divisor)
+    prefix = []
+    running = 0
+    binomial = 1
+    for offset in range((index + 1) // 2):
+        harmonic_difference = harmonics[index - offset] - harmonics[offset]
+        running += 2 * binomial**2 * harmonic_difference
+        prefix.append(running)
+        binomial = binomial * (index - offset) // (offset + 1)
+    return [prefix[min(k - 1, index - k)] for k in range(1, index + 1)]
+
+
 def integer_row(index: int) -> Counter[int]:
     """Prime-exponent row of log(S_index), using Sondow's integer weights."""
-    d = denominator(index)
-    harmonics = scaled_harmonics(index,d)
-    prefix: list[int] = []
-    running = 0
-    for offset in range((index + 1) // 2):
-        # d*(H_(index-offset)-H_offset) is integral; calculate it directly.
-        harmonic_difference = harmonics[index-offset] - harmonics[offset]
-        running += 2 * comb(index, offset) ** 2 * harmonic_difference
-        prefix.append(running)
     result: Counter[int] = Counter()
-    for k in range(1, index + 1):
-        weight = prefix[min(k - 1, index - k)]
-        for prime in factor_multiset(index + k):
+    for value, weight in enumerate(integer_weights(index), index + 1):
+        for prime in factor_multiset(value):
             result[prime] += weight
     return result
 

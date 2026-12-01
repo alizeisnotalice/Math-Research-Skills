@@ -220,6 +220,25 @@ def main() -> None:
                 )
             else:
                 by_status["unmatched"] += 1
+                action = "identify-unindexed-source"
+                action_counts[action] += 1
+                paths = sorted(files)
+                follow_up_items.append(
+                    {
+                        "sha256": sha256,
+                        "title": Path(paths[0]).stem,
+                        "archive_paths": paths,
+                        "current_state": "unmatched",
+                        "source_policy": "local-identity-and-scope-check-only",
+                        "skill_routes": [],
+                        "follow_up": {
+                            "action": action,
+                            "promotion": "unresolved",
+                            "reasons": ["no-source-index-record"],
+                        },
+                        "index_records": [],
+                    }
+                )
             continue
 
         preferred = min(

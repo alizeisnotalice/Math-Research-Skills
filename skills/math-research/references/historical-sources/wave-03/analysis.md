@@ -848,6 +848,9 @@
 - dimension dependence of maximal functions。Abstract and theorem setup, pp. 1–2。
 - 邻近材料。It shows dimension-free Lp estimates can fail near p=1 for centered maximal functions of radial measures with decreasing densities, and discusses Gaussian examples.。
 - 适用范围。The source studies radial-measure maximal operators rather than the outer-LP stopping-time method.。
+- 复核记录。2026-12-01T08:13:35+08:00。adjacent。context。
+- 复核处置。2026-12-01T08:13:35+08:00。adjacent-reviewed。-。
+- 处置依据。The archive SHA-256 and 14-page extent were recomputed. The reviewed arXiv v1 preprint, pp. 1–2, treats centered Euclidean balls for finite radial measures with decreasing densities and proves dimension growth near p=1. Its Theorem 1.1 has a radial-measure and p-range hypothesis, while the Euclidean-ball project concerns Lebesgue weak-(1,1) estimates. No installed route currently uses this paper, so it is retained as closed adjacent context rather than a component.。版本 arXiv:0907.4326v1 (24 Jul 2009), published as A. Criado, Proceedings of the Royal Society of Edinburgh Section A: Mathematics 140(3) (2010), 541–552, DOI 10.1017/S0308210509001000。页码或卷页 14。 [主来源](https://arxiv.org/abs/0907.4326)
 
 ## On the regularity of the maximal function of a BV function
 

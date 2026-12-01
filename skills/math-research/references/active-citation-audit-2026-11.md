@@ -312,6 +312,9 @@
 - 原文位置。PDF p.1 title, author and abstract.。
 - 当前用法。The concentration-chaining skill records this exact source/version only.。
 - 背景或历史记录。Identity is supported. The cited row is bibliographic context, not a present invocation of a matrix-tail theorem or constants.。依据。None used by the current cited line.。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 32-page extent were recomputed. The active scope ledger admits only the independent finite-dimensional self-adjoint matrix Chernoff, Hoeffding, and Bernstein interfaces. The archived arXiv v7 reader card was checked at its theorem pages. It retains independence, self-adjointness, the stated almost-sure bounds, and the dimension factors, so it does not furnish an arbitrary dependent or tensor concentration bound.。版本 arXiv:1004.4389v7 (15 Jun 2011). published as J. A. Tropp, Foundations of Computational Mathematics 12 (2012), 389–434, DOI 10.1007/s10208-011-9099-z。页码或卷页 32。 [主来源](https://doi.org/10.1007/s10208-011-9099-z)
 
 ## 0555b28282bd · Counting Linear Extensions
 
@@ -339,6 +342,9 @@
 - 原文位置。PDF p.1 title/authors/abstract.。
 - 当前用法。The optimization-certificates skill records this exact source/version only.。
 - 背景或历史记录。Identity is supported. This row makes no current theorem or performance claim, so the audit does not endorse an unqualified DSOS/SDSOS replacement for SOS.。依据。None used by the current cited line.。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. Current use is sources.md S022. The local preprint was reread at physical pp. 1 and 7–14 for the Gram representation and the DD/SDD LP/SOCP certificate route. The route retains fixed Gram-vector coefficient matching and exact diagonal-dominance or scaled-diagonal-dominance checks. It does not transfer DSOS/SDSOS feasibility to arbitrary SOS or polynomial nonnegativity.。版本 arXiv:1706.02586v3 (29 Aug 2018). published as A. A. Ahmadi and A. Majumdar, SIAM Journal on Applied Algebra and Geometry 3(2) (2019), 193–230, DOI 10.1137/18M118935X。页码或卷页 44。 [主来源](https://doi.org/10.1137/18M118935X)
 
 ## 0623831a2058 · Conditional Measures of Determinantal Point Processes
 
@@ -434,6 +440,9 @@
 - 原文位置。第1页摘要与第2页 Sturm–Habicht 序列定义。
 - 当前用法。当前条目仅登记该精确 PDF、版本与哈希；未以其推出概率优化结论。
 - 背景或历史记录。题名、作者、v1 日期、16个物理页和哈希均与原件一致。摘要确实讨论实代数数计算、实根隔离和符号/不等式判定。依据。仅提供文献身份与 Sturm–Habicht 背景，不能单独充当当前优化证书的证明。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. The current G32 source register uses the preprint for exact univariate square-free preprocessing, Sturm–Habicht root isolation, and isolating-interval sign comparison. The archived preprint was reread at pp. 1–2 and the stated Theorem 19 and Proposition 17 route was checked against the existing restricted card. It keeps square-free, exact-sign, common-root, and endpoint gates, and excludes the printed Theorem 16 upper Mahler-gap inequality and unrestricted bivariate solving.。版本 Emiris and Tsigaridas, arXiv:cs/0512072v1 (18 Dec 2005). no formal publication was verified for this exact title/version。页码或卷页 16。 [主来源](https://arxiv.org/abs/cs/0512072)
 
 ## 0ea584040fb4 · Efficient Certified RAT Verification
 
@@ -442,6 +451,9 @@
 - 原文位置。第1页摘要；第2页 LRAT 检查链说明。
 - 当前用法。当前条目仅登记 LRAT 论文版本、出版元数据和精确 PDF。
 - 背景或历史记录。原件为 v2、12页；摘要说明 LRAT 以提示支持经证明检查器验证 DRAT/不可满足性证明。当前条目没有把该结果外推为优化问题的数学证明。依据。仅为可检查子句证明格式的背景/身份来源。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. The current G32 source register uses the preprint for finite CNF LRAT checking with ordered unit/conflict hints and an independently bounded SAT encoding. The archived preprint was reread at pp. 1–2 and 9 for its LRAT representation and satisfiability-reduction distinction. It retains explicit input and hint binding, and does not certify arbitrary RAT steps, an external encoding, or a rebuilt Coq/ACL2 implementation.。版本 arXiv:1612.02353v2 (8 Dec 2016). published as L. Cruz-Filipe, M. Heule, W. A. Hunt Jr., M. Kaufmann, and P. Schneider-Kamp, CADE 26, LNCS 10395 (2017), 220–236, DOI 10.1007/978-3-319-63046-5_14。页码或卷页 12。 [主来源](https://doi.org/10.1007/978-3-319-63046-5_14)
 
 ## 0f4338a6ea2f · Profiles of random trees: Limit theorems for random recursive trees and binary search trees
 
@@ -490,6 +502,9 @@
 - 原文位置。第1页摘要；第2页 Theorem 1.2。
 - 当前用法。当前条目仅核对精确预印本身份；该材料可说明端点非重根时的半开区间 Sturm 计数。
 - 背景或历史记录。题名、作者、v1 日期、4页与哈希一致。Theorem 1.2 明确要求端点不是重根；因此不支持把端点多重根情形作为同一公式的无条件输入。依据。Theorem 1.2 的端点版 Sturm 定理。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. The current G32 source register uses this preprint only for the endpoint-aware distinct-root convention, while replacing its defective literal proof with an independently derived generalized signed-PRS proof. The archived preprint was reread at pp. 1–2, including Theorem 1.2. Use remains limited to a nonzero polynomial, half-open interval, nonmultiple endpoints, exact signs, and the independently repaired sequence. Neither the printed Lemma 1.4(2) identity nor its erroneous examples are adopted.。版本 P. Pébay, J. M. Rojas, and D. C. Thompson, arXiv:2208.07904v1 (16 Aug 2022). no formal publication was verified。页码或卷页 4。 [主来源](https://arxiv.org/abs/2208.07904)
 
 ## 12380a4a56f0 · Efficient Markovian couplings: examples and counterexamples
 
@@ -646,6 +661,9 @@
 - 原文位置。p.1 abstract/introduction。
 - 当前用法。optimization-certificates 仅登记 eDRAT/VALIDO 文献身份与精确附件。
 - 背景或历史记录。当前位置没有以该文推出概率或优化定理；身份、作者、会议与 SHA 匹配。应保持为背景/证书格式来源。依据。eDRAT proof checking for QF_LRA and QF_UF, not a mathematical optimization certificate theorem.。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. The current G32 source register uses the published paper for a finite QF_LRA or QF_UF theory-lemma validator placed behind a separately verified Boolean core. The archived version of record was reread at pp. 1 and 4 for the eDRAT architecture. It retains exact rational Farkas and typed congruence certificate checks tied to the actual core lemma, and excludes unbound elaboration, CNF conversion, and arbitrary SMT soundness.。版本 S. Hitarth, C. Codel, H. Lachnitt, and B. Dutertre, FMCAD 2024, 18–28, DOI 10.34727/2024/isbn.978-3-85448-065-5_8。页码或卷页 11。 [主来源](https://doi.org/10.34727/2024/isbn.978-3-85448-065-5_8)
 
 ## 2118f65acc30 · General limit theorem for recursive algorithms and combinatorial structures
 
@@ -707,6 +725,9 @@
 - 原文位置。p.1 abstract/introduction。
 - 当前用法。concentration-chaining only gives a source/reader-card record.。
 - 背景或历史记录。身份和有限页数匹配；当前可见位置没有具体 theorem application，不能从该登记推导一般 dependent concentration bound.。依据。Martingale-method concentration results; hypothesis and theorem locator not invoked at cited line.。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 27-page extent were recomputed. The active ledger uses the archived v3 Theorem 4.2 route for a product of Polish coordinate spaces with bounded coordinate metrics and valid Wasserstein matrices for the actual conditional-expectation kernels. The reader card records the theorem statement and proof pages. Dependence alone does not provide these matrices, and the alternative transport-information route has separate conditional one-coordinate gates.。版本 arXiv:1602.00721v3 (17 Nov 2016). published as A. Kontorovich and M. Raginsky, Convexity and Concentration (2017), 183–210, DOI 10.1007/978-1-4939-7005-6_6。页码或卷页 27。 [主来源](https://doi.org/10.1007/978-1-4939-7005-6_6)
 
 ## 23e5783355f8 · Permutations contained in transitive subgroups
 
@@ -854,6 +875,9 @@
 - 原文位置。p.1 abstract and introduction。
 - 当前用法。当前技能仅把该 PDF 列为 probability-brownian-potential-fractals 的来源对象，未把其中定理作为可执行步骤。
 - 背景或历史记录。哈希、题名和版本与原件相符；原文摘要给出 SLE 曲线 Hausdorff 维数 a.s. 为 min(2,1+κ/8)，但当前条目并未调用该结论。依据。无活动推理依赖；仅来源可追溯性。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rehashed the 33-page preprint/reprint and rechecked the installed use at references/sources.md:42–51 and card M0179. The operative result is the fixed-kappa chordal SLE trace dimension min(2,1+kappa/8), with the one-point, fjord/two-point, energy, and germ chain. It supplies no radial whole-curve transfer, Brownian containment, frontier identity, or Jordan-arc-infimum conclusion.。版本 V. Beffara, Annals of Probability 36(4) (2008), 1421–1452, DOI 10.1214/07-AOP364. archived arXiv:math/0211322v3 electronic reprint。页码或卷页 33。 [主来源](https://doi.org/10.1214/07-AOP364)
 
 ## 2b52c200e491 · Comparison Theorems for Reversible Markov Chains
 
@@ -892,6 +916,9 @@
 - 原文位置。p.1 abstract。
 - 当前用法。当前 brownian-potential-fractals 技能仅保存来源定位。
 - 背景或历史记录。身份一致。摘要所述是半平面 Brownian 交叉指数的精确值，证明经 SLE6/conformal restriction；当前没有将其误用为一般域或有限时间界。依据。无活动推理依赖。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rehashed the 44-page v2 preprint and rechecked the installed use at references/sources.md:92–101. The retained component is stopped chordal SLE6 locality plus the stated rectangle crossing moment. Its Brownian numerical-exponent transfer, cascades, radial comparison, percolation scaling, and frontier or arc-dimension inferences are excluded.。版本 G. F. Lawler, O. Schramm and W. Werner, Acta Mathematica 187(2) (2001), 237–273, DOI 10.1007/BF02392618. archived arXiv:math/9911084v2。页码或卷页 44。 [主来源](https://arxiv.org/abs/math/9911084v2)
 
 ## 2e07c2da9beb · Poset Probability in Two-Row Partition Posets
 
@@ -995,6 +1022,9 @@
 - 原文位置。p.1 abstract/introduction。
 - 当前用法。当前 concentration-chaining 技能将其作为 P030 scoped reader-card 来源。
 - 背景或历史记录。身份一致。原文的 large-excursion 渐近需 Gaussian field 位于有限维 smooth manifold 且方差最大集为 smooth submanifold 并满足局部条件；因此不能当作一般 sub-Gaussian chaining 尾界。当前仅来源记录，范围安全。依据。无活动推理依赖。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 17-page extent were recomputed. The active scope is limited to the archived preprint's fixed-neighborhood localization in Section 2, Equation (3), for a compact index set, centered almost surely continuous field, maximum variance one, and a uniform strict variance gap on the compact complement. The high-excursion and manifold-stratum asymptotics remain outside the interface, as do shrinking neighborhoods and finite-threshold relative-error claims.。版本 arXiv:2108.07473v1 (17 Aug 2021). published as V. I. Piterbarg, Theory of Probability and Its Applications 69(2) (2024), 294–312, DOI 10.1137/S0040585X97T991921。页码或卷页 17。 [主来源](https://doi.org/10.1137/S0040585X97T991921)
 
 ## 344d4d2458b4 · Perturbed Markov Chains with Damping Component
 
@@ -1066,6 +1096,9 @@
 - 原文位置。pp.1–3 Theorem 1 and Facts 2–4。
 - 当前用法。当前 concentration-chaining 技能只将该文列为 P035 scoped source/reader card。
 - 背景或历史记录。身份一致。本文严格证明等样本 m=n 的 DKWM 阈值 n≥458；不等样本的大部分结果在文中是有限计算/猜想（例如 m<n≤200），不可升级为一般两样本不等式。当前条目未陈述具体不等式。依据。无活动推理依赖。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 32-page extent were recomputed. The reader card checks the archived v2 Theorem 1 and the equal-size proof/computation distinction. The active route retains only the exact reflection tail for two independent equal-size samples from one continuous law and its separately derived finite-n lattice bound. It excludes the sharp C=2 threshold certificate and every unequal-size table or conjecture as a universal theorem.。版本 arXiv:1107.5356v2 (11 Aug 2011). published as F. Wei and R. M. Dudley, Statistics & Probability Letters 82(3) (2012), 636–644, DOI 10.1016/j.spl.2011.11.012。页码或卷页 32。 [主来源](https://doi.org/10.1016/j.spl.2011.11.012)
 
 ## 38d57015a9b4 · A Product of Invariant Random Permutations Has the Same Small Cycle Structure as Uniform
 
@@ -1093,6 +1126,9 @@
 - 原文位置。p.1 abstract; p.2 introduction。
 - 当前用法。当前技能仅记录 Brownian-potential-fractals 的源 PDF；未把 shy-coupling 结论迁移为当前方法结论。
 - 背景或历史记录。题名、作者和 CAT(0) shy-coupling 范围相符；仅有书目用途。依据。该文对度量空间耦合的专门定义与假设。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rehashed the 42-page v4 preprint and rechecked references/sources.md:320–329 and card W08-R015. The active component is Proposition 17's deterministic epsilon/2 capture under the bounded intrinsic CAT(0), exterior-sphere, and interior-cone assumptions. The stochastic no-shy theorems, arbitrary coupling classes, and spectral-tail claims remain outside the admitted scope.。版本 M. Bramson, K. Burdzy and W. S. Kendall, Annals of Probability 41(2) (2013), 744–784, DOI 10.1214/11-AOP723. archived arXiv:1007.3199v4。页码或卷页 42。 [主来源](https://arxiv.org/abs/1007.3199v4)
 
 ## 3b44b82c06ec · Stochastic Optimal Control via Local Occupation Measures
 
@@ -1158,6 +1194,9 @@
 - 原文位置。p.1 abstract; p.2 introduction。
 - 当前用法。当前 Brownian-potential-fractals 仅登记源 PDF，未调用 Neumann 本征函数结论。
 - 背景或历史记录。身份和 lip-domain 专门范围相符；不支持一般 Lipschitz 域反射扩散迁移。依据。平面 lip domain 的几何假设和 Neumann eigenfunction 分析。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rehashed the archived author manuscript and rechecked references/sources.md:341–353. The skill uses only the separately repaired derived unit-disk mirror construction with correct marginals and a predictable orthogonal driver. The original generic-driver display is not adopted, and no lip-domain, spectral, or meeting-tail extension is certified.。版本 R. Atar and K. Burdzy, Journal of the American Mathematical Society 17(2) (2004), 243–265, DOI 10.1090/S0894-0347-04-00453-9. archived 30-page revised author manuscript。页码或卷页 30。 [主来源](https://doi.org/10.1090/S0894-0347-04-00453-9)
 
 ## 42fdb0341e62 · Total Variation Distance and the Erdős–Turán Law for Random Permutations with Polynomially Growing Cycle Weights
 
@@ -1174,6 +1213,9 @@
 - 原文位置。p.1 summary; p.2 introduction。
 - 当前用法。当前 Brownian-potential-fractals 只记录此源文件。
 - 背景或历史记录。身份相符，研究独立三维 Brownian paths 的 non-intersection exponent；没有当前定理调用。依据。该文三维 Brownian 路径与不相交事件的定义。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Rehashed the 18-page PDF and rechecked references/sources.md:56–65 and card M0193. The operative representative component is existence and Brownian/random-walk invariance of the stated exit-ball non-intersection exponent, together with the fixed-time half-exponent relation. It does not compute exponent values or prove a dimension formula, and it does not supply a planar Jordan-arc conclusion.。版本 K. Burdzy and G. F. Lawler, Probability Theory and Related Fields 84 (1990), 393–410, DOI 10.1007/BF01197892. archived 18-page journal-layout PDF。页码或卷页 18。 [主来源](https://doi.org/10.1007/BF01197892)
 
 ## 438ba4f0bae1 · Modified log-Sobolev inequalities for strong-Rayleigh measures
 
@@ -1297,6 +1339,9 @@
 - 原文位置。title/abstract p.1; martingale tail and Bernstein-type developments pp.3–18。
 - 当前用法。Current skill records this as a source identifier only; it does not invoke a particular Freedman inequality.。
 - 背景或历史记录。标题、作者、期刊、页数与本地原件一致。抽查页显示文章确实讨论有界增量鞅、条件方差与 Bernstein/Kolmogorov 型依赖情形尾界。依据。No active proof dependency in the cited current entry.。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 19-page extent were recomputed. The source front page and selected tail-development pages confirm the bounded-increment martingale and conditional-variance setting. The current concentration skill preserves Freedman only as a historical locator. Its active premise ledger is owned by probability-martingale-stopping, and no current concentration-skill theorem, calculation, or proof invokes a particular Freedman inequality.。版本 D. A. Freedman, The Annals of Probability 3(1) (1975), 100–118, DOI 10.1214/aop/1176996452。页码或卷页 19。 [主来源](https://doi.org/10.1214/aop/1176996452)
 
 ## 54dbe827b62f · Conformal restriction: the chordal case
 
@@ -1395,6 +1440,9 @@
 - 原文位置。survey introduction and large-deviation theorem sections。
 - 当前用法。Bibliographic/survey source in the concentration-chaining inventory.。
 - 背景或历史记录。The local object contains both the 2008 journal front matter and arXiv v1 identifier, and is a survey of large-deviation theory. The cited line supplies no particular LDP theorem or hypotheses.。依据。No active theorem dependency at the cited inventory entry.。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 24-page extent were recomputed. The active scope uses the archived survey only for the LDP closed/open-set definition and Laplace or entropy duality orientation. The reader card checks the relevant v1 pages. It does not admit a one-size-fits-all Cramer, Sanov, Markov, small-noise, or hydrodynamic result because a target still needs its own speed, topology, rate, and theorem hypotheses.。版本 arXiv:0804.2330v1 (15 Apr 2008). published as S. R. S. Varadhan, The Annals of Probability 36(2) (2008), 397–419, DOI 10.1214/07-AOP348。页码或卷页 24。 [主来源](https://doi.org/10.1214/07-AOP348)
 
 ## 5c1e1c178abf · Symmetric Nonnegative Forms and Sums of Squares
 
@@ -1455,6 +1503,9 @@
 - 原文位置。Chapter 5 Duality, physical pp.229–286 (printed pp.215–272)。
 - 当前用法。Convex-duality background reference used by the optimization-certificate skill.。
 - 背景或历史记录。The local complete book and the cited Chapter 5 page mapping are consistent. The active citation line is bibliographic/reading-scope metadata rather than a claim that any particular dual has zero gap.。依据。Any applied strong-duality inference still needs its own constraint qualification and function-space checks.。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. The current source register uses the complete Chapter 5 unit, physical pp. 229–286, for weak Lagrangian duality, a checked Slater gate, convex differentiable KKT sufficiency, and one-sided sensitivity. The archived book was reread at pp. 229 and 240 together with the registered Chapter 5 locations. Strong duality or attainment is retained only after the stated convexity, relative-interior strict-feasibility, and affine-equality checks. No nonconvex KKT or automatic primal-attainment claim is imported.。版本 S. Boyd and L. Vandenberghe, Convex Optimization, Cambridge University Press (2004), seventh printing with corrections (2009), DOI 10.1017/CBO9780511804441。页码或卷页 730。 [主来源](https://doi.org/10.1017/CBO9780511804441)
 
 ## 61f38f6c62e9 · An Invariance Principle for Semimartingale Reflecting Brownian Motions in Domains with Piecewise Smooth Boundaries
 
@@ -1567,6 +1618,9 @@
 - 原文位置。p.1 abstract and arXiv masthead.。
 - 当前用法。probability-optimization-certificates sources.md:199 登记作者、2017、arXiv v1、16页和哈希。
 - 背景或历史记录。匹配：p.1 直接给出三位作者、v1 日期和“finite number of semidefinite relaxations”的摘要；现行行没有将该摘要升级为算法复杂度或证书的无条件结论。依据。仅供来源身份/版本记录。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. The current source register uses the local preprint for the compact-simplex KKT lift and finite-order nonnegative SDP lower certificates. The archived preprint was reread at pp. 1, 4, and 13, along with the registered pp. 4–8 and 13–14 route. It retains a proved lower bound, compact-simplex localizers, and the displayed Archimedean identity. Finite hierarchy termination remains conditional on the external KKT-hierarchy theorem and is not promoted from a numerical SDP value.。版本 arXiv:1711.03704v1 (10 Nov 2017). published as J. Nie, Z. Yang, and X. Zhang, SIAM Journal on Optimization 28(4) (2018), DOI 10.1137/17M115308X。页码或卷页 16。 [主来源](https://doi.org/10.1137/17M115308X)
 
 ## 67c9fac291f5 · A Lyapunov view on positive Harris recurrence of multiclass queueing networks
 
@@ -2111,6 +2165,9 @@
 - 原文位置。physical p.1, title/abstract。
 - 当前用法。`probability-optimization-certificates` only records this exact PDF as a source; the cited line imports no conic-duality theorem.。
 - 背景或历史记录。Identity and v3 banner match. The abstract concerns facial reduction and strong duals without constraint qualification, but this source-list line is bibliographic only.。依据。No active theorem dependency at the cited line.。
+- 复核记录。2026-12-01T08:13:35+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:13:35+08:00。dependency-rechecked。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Archive SHA-256 and page count were recomputed. The current source register uses the preprint for finite-dimensional facial reduction and an extended dual on a nice cone. The archived preprint was reread at pp. 1, 10, and 13, with the registered Lemma 1, Theorems 1–3, and Corollary 1 locations. It retains feasible primal, closed-cone, reducing-iteration, and niceness gates. It does not infer attainment for the unreduced ordinary dual, a bound on nonreducing iterations, or an infinite-dimensional transfer.。版本 arXiv:1301.7717v3 (19 Jul 2013). published as G. Pataki, Springer Proceedings in Mathematics & Statistics (2013), 613–634, DOI 10.1007/978-1-4614-7621-4_28。页码或卷页 22。 [主来源](https://doi.org/10.1007/978-1-4614-7621-4_28)
 
 ## 971c19d9f2f2 · Explosion by Killing and Maximum Principle in Symmetric Markov Processes
 

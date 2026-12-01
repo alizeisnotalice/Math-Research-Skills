@@ -1867,6 +1867,9 @@
 - 引用核对。A broad review explaining the large-deviation formulation of equilibrium and nonequilibrium statistical mechanics, including sums, Markov processes and thermodynamic applications.。
 - 适用范围。This is a survey-level locator rather than a verified source for a particular concentration constant, rate function or proof dependency.。
 - 相关技能。[probability-concentration-chaining](../../../../probability-concentration-chaining/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Archive SHA and 95-page extent were recomputed. The historical source index uses this review only as a survey-level locator for the statistical-mechanics formulation of large deviations. Its current cited text names no concentration constant, rate function, theorem, or proof step. The local author-hosted revision is not asserted text-identical to the 2009 journal article.。版本 Hugo Touchette, author-hosted review dated 26 Nov 2024. published as Physics Reports 478 (2009), 1–69, DOI 10.1016/j.physrep.2009.05.002。页码或卷页 95。 [主来源](https://doi.org/10.1016/j.physrep.2009.05.002)
 
 ## Coexistence for Richardson Type Competing Spatial Growth Models
 

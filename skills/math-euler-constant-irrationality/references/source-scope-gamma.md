@@ -163,6 +163,9 @@
 - 本机原文定位。local arXiv:math.NT/0209070v2 pp. 1–3 (definitions and statement), pp. 4–10 (Theorems 1, 4, 5; Lemma 3), pp. 12–14 (combinatorial appendix)
 - 核对范围。For the explicitly defined Beukers-type integral I_n and integer S_n, proves {log S_n}=d_{2n} I_n for one n iff for all sufficiently large n iff γ is rational; Corollary 6 gives the stated infinitely-often fractional-part sufficient condition for irrationality.
 - 依赖与状态。Beukers/Apéry integrals are motivation, not a transferred irrationality theorem. / The local proof evaluates I_n (Theorem 1), uses d_{2n}A_n∈Z and 0&lt;d_{2n}I_n&lt;1 (Lemma 3), then proves the equivalence (Theorems 4–5); the appendix proves the needed combinatorial identity. candidate: exact finite-n criterion/linear-form audit component; it is conditional and does not prove γ irrational without verifying its fractional-part premise.
+- 复核记录。2026-12-01T08:13:34+08:00。adopted-local。component。
+- 已采用构件。Use the finite integer coefficient formula to evaluate normalized valuation moments and the weight of a marked prime power on the actual support. Independently rechecked the coefficient formula. All moments and fits are for explicit finite inputs。 [math-sondow-log-fractional-certificate](../../math-sondow-log-fractional-certificate/references/finite-prime-moments.md)
+- 采用范围。arXiv:math/0209070v2 (2002-10-04), corresponding published article Proc. Amer. Math. Soc. 131 (2003), 3335–3344。物理页 2–3, definitions (2)–(3); 6, Theorem 1。 [主来源](https://arxiv.org/abs/math/0209070v2)
 
 ### 13 · Double Integrals for Euler's Constant and ln(4/Pi) and an Analog of Hadjicostas's Formula
 

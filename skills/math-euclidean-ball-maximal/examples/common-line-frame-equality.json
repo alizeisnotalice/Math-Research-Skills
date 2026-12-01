@@ -1,0 +1,13 @@
+{
+  "dimension": 2,
+  "common_origin": ["1", "-1"],
+  "bessel_cap": "1",
+  "lines": [
+    {"id": "x", "direction": ["1", "0"]},
+    {"id": "y", "direction": ["0", "2"]}
+  ],
+  "atoms": [
+    {"mass": "1", "point": ["4", "-1"], "line": "x"},
+    {"mass": "2", "point": ["1", "5"], "line": "y"}
+  ]
+}

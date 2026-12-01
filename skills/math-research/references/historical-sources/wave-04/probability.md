@@ -776,6 +776,9 @@
 - 引用核对。Fritz proves antisymmetry of the stochastic order for Radon probability measures on arbitrary ordered topological spaces, extending previous special cases.。
 - 适用范围。This is a measure-order result; it neither supplies conditional-increment bounds nor a concentration inequality.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 4-page extent were recomputed. The local preprint proves antisymmetry of stochastic order for Radon measures on ordered topological spaces. I01 has no stochastic-order interface and does not use its proof. This is a citation/background record only.。版本 arXiv:1810.06771v2 (19 Nov 2019). published as Fritz, Analysis and Geometry in Metric Spaces 7 (2019), 250-252, DOI 10.1515/agms-2019-0012。页码或卷页 4。 [主来源](https://arxiv.org/abs/1810.06771)
 
 ## Bernstein-øjeblikket – en kontrafaktisk historie
 
@@ -800,6 +803,9 @@
 - 引用核对。Makogin and Mishura describe Gaussian self-similar fields with strict or mild stationary rectangular increments, giving representations in the strict case and Lamperti/covariance characterizations in the mild case.。
 - 适用范围。The classifications are for Gaussian self-similar fields and rectangular increments; they do not apply to arbitrary increment processes.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 30-page extent were recomputed. The local arXiv text gives spectral and moving-average characterizations of Gaussian self-similar fields with stationary rectangular increments. I01 invokes neither those representations nor a result from this preprint. Stationarity of rectangular increments does not establish its conditional Bernstein hypotheses.。版本 arXiv:1904.00723v1 (1 Apr 2019). revised publication as Makogin and Mishura, Stochastic Models 35 (2019), 391-428, DOI 10.1080/15326349.2019.1610664。页码或卷页 30。 [主来源](https://arxiv.org/abs/1904.00723)
 
 ## Inference for Parameters Identified by Conditional Moment Restrictions Using a Generalized Bierens Maximum Statistic
 
@@ -816,6 +822,9 @@
 - 引用核对。The preprint derives integral equations under stationary independent increments and, after imposing a Poisson condition, recovers standard Poisson-process expressions.。
 - 适用范围。The explicit solution depends on the extra Poisson condition; it does not characterize every stationary counting process with independent increments.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 9-page extent were recomputed. The preprint derives integral equations for stationary counting processes with independent increments and recovers the Poisson case. I01 does not use any of its equations or proof and requires a discrete ordered filtration with a conditional factorial-moment envelope. The source stays citation-only.。版本 arXiv:1811.07262v1 (18 Nov 2018)。页码或卷页 9。 [主来源](https://arxiv.org/abs/1811.07262)
 
 ## Limit Theorems for the Empirical Distribution Function of Scaled Increments of Itô Semimartingales at High Frequencies
 
@@ -832,6 +841,9 @@
 - 引用核对。The authors develop conditional measure theory and use it to represent kernels and conditional distributions by conditional-set measures, extending familiar representation results beyond separable spaces.。
 - 适用范围。It is a foundational conditional-measure framework, not an increment concentration theorem; ordinary kernel representation is discussed under its own measurability assumptions.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 21-page extent were recomputed. The local preprint's abstract and opening section establish a conditional measure theory for kernels and conditional distributions. I01's self-contained conditional Bernstein derivation invokes no theorem, construction, or proof from it. It remains a citation/background record rather than a Bernstein-moment dependency.。版本 arXiv:1701.02661v3 (20 Mar 2018). published as Jamneshan, Kupper and Streckfuss, Set-Valued and Variational Analysis 26(4) (2018), 947-973。页码或卷页 21。 [主来源](https://arxiv.org/abs/1701.02661)
 
 ## On Conditional Correlations
 
@@ -848,6 +860,9 @@
 - 引用核对。Vostrikova derives integro-differential equations for densities of finite- and infinite-horizon exponential functionals of independent-increment processes and gives smooth-density conditions, with simplifications for Lévy processes.。
 - 适用范围。The density conclusions are explicitly subject to additional conditions and the solvable reductions are special Lévy cases; no general closed form is claimed.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 22-page extent were recomputed. The local preprint derives density equations for exponential functionals of processes with independent increments. Its integral exp(-X_s) is not the conditional MGF used by I01, and the skill invokes none of its density equations or proofs. The retained role is citation-only.。版本 arXiv:1804.07069v1 (19 Apr 2018). published as Vostrikova, Modern Stochastics: Theory and Applications 7(3) (2020), 291-313, DOI 10.15559/20-VMSTA159。页码或卷页 22。 [主来源](https://arxiv.org/abs/1804.07069)
 
 ## On the Spatio-Temporal Increments of Nonlinear Parabolic SPDEs and the Open KPZ Equation
 
@@ -864,6 +879,9 @@
 - 引用核对。For partial sums given by a functional of a stationary Markov chain, the authors obtain a t^{-1/2} survival asymptotic under their assumptions and apply it to clustering in specified one-dimensional cellular automata.。
 - 适用范围。The exponent and constant rely on the stated Markov-chain functional-CLT framework; this is not an all-dependent-increment persistence theorem.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 21-page extent were recomputed. The local preprint studies persistence of correlated Markov-chain additive functionals through time reversal and a functional CLT. I01 uses neither this asymptotic persistence argument nor a theorem from the preprint. Correlated increments alone do not supply I01's conditional centering or Bernstein moment hypotheses.。版本 arXiv:1706.08117v2 (1 Sep 2017). published as Lyu and Sivakoff, Stochastic Processes and their Applications 129(4) (2019), 1132-1152, DOI 10.1016/j.spa.2018.04.012。页码或卷页 21。 [主来源](https://arxiv.org/abs/1706.08117)
 
 ## Processes with Block-Associated Increments
 
@@ -888,6 +906,9 @@
 - 引用核对。Safikhani and Xiao give a sufficient equivalence condition for Gaussian measures of stationary-increment random fields in terms of spectral-measure behavior at infinity, including anisotropic space-time models.。
 - 适用范围。The condition is sufficient and is for the specified Gaussian stationary-increment fields; it is not a non-Gaussian or concentration result.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 23-page extent were recomputed. The local preprint concerns equivalence of Gaussian random-field measures under spectral conditions at infinity. I01 does not use a spectral-equivalence theorem or proof. The paper therefore remains citation-only and does not justify an ordered conditional-moment route.。版本 arXiv:1806.04181v1 (11 Jun 2018). published as Safikhani and Xiao, Electronic Journal of Probability 24 (2019), Paper No. 8, 1-19, DOI 10.1214/19-EJP270。页码或卷页 23。 [主来源](https://arxiv.org/abs/1806.04181)
 
 ## Stochastic SIR Lévy Jump Model with Heavy Tailed Increments
 
@@ -920,6 +941,9 @@
 - 引用核对。The manuscript derives weighted Gaussian approximations for empirical and quantile increments ending at a fixed t, uniformly down to a fixed finite-count scale λ/n, by splitting, coupling bridges, and using a Rényi representation.。
 - 适用范围。It is a current preprint whose statements concern uniform empirical/quantile processes and fixed endpoints; it is not a general independent-increment result.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+- 复核记录。2026-12-01T08:13:35+08:00。citation。citation。
+- 复核处置。2026-12-01T08:13:35+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Archive SHA-256 and 38-page extent were recomputed. The current preprint proves weighted Gaussian approximations for empirical and quantile-process increments at a fixed endpoint. I01 invokes none of its Brownian-bridge coupling proof or bounds. Its conditional factorial-moment and predictable-variance assumptions are separate, so this source is citation-only.。版本 arXiv:2606.28222v2 (3 Jul 2026)。页码或卷页 38。 [主来源](https://arxiv.org/abs/2606.28222)
 
 ## A Donsker-Type Theorem for Log-Likelihood Processes
 

@@ -1,4 +1,7 @@
+from hashlib import sha256
+import json
 from pathlib import Path
+import subprocess
 from types import SimpleNamespace
 import sys
 import tempfile
@@ -31,6 +34,42 @@ class ReviewQueueTests(unittest.TestCase):
         action = promotion_gate("citation",[item],["math-b03-generalized-moments"])
         self.assertEqual(action["action"],"audit-routed-citation-role")
         self.assertEqual(promotion_gate("citation",[item],[])["action"],"retain-citation-only")
+
+
+    def test_unindexed_archive_identity_is_a_single_actionable_item(self):
+        repository = Path(__file__).resolve().parents[1]
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp)
+            archive = directory / "library"
+            (archive / "duplicate").mkdir(parents=True)
+            contents = b"%PDF-1.7\x20new-unindexed-source\n"
+            (archive / "new-paper.PDF").write_bytes(contents)
+            (archive / "duplicate/copy.pdf").write_bytes(contents)
+            (archive / "ignore.txt").write_text("unrelated text")
+            inventory = directory / "inventory.json"
+            output = directory / "result.json"
+            subprocess.run([sys.executable, "-B",
+                            repository / "scripts/build_literature_archive_inventory.py",
+                            archive, inventory, "--workers", "2"],
+                           check=True, capture_output=True, text=True)
+            subprocess.run([sys.executable, "-B",
+                            repository / "scripts/build_literature_review_queue.py",
+                            repository, output, "--inventory", inventory],
+                           check=True, capture_output=True, text=True)
+            scans = json.loads(inventory.read_text())
+            for row in scans:
+                self.assertEqual(row["bytes"], len(contents))
+                self.assertEqual(row["sha256"], sha256(contents).hexdigest())
+            report = json.loads(output.read_text())
+            self.assertEqual(report["archive_distinct"], 1)
+            self.assertEqual(report["indexed_archive_identities"], 0)
+            self.assertEqual(report["classified_archive_identities"], 0)
+            self.assertEqual(report["follow_up_counts"], {"identify-unindexed-source": 1})
+            item, = report["follow_up_items"]
+            self.assertEqual(item["sha256"], sha256(contents).hexdigest())
+            self.assertEqual(item["archive_paths"], ["duplicate/copy.pdf", "new-paper.PDF"])
+            self.assertEqual(item["current_state"], "unmatched")
+            self.assertEqual(item["index_records"], [])
 
 
 if __name__ == "__main__":

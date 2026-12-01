@@ -1,0 +1,7 @@
+{
+  "dimension": 2,
+  "common_origin": ["0", "0"],
+  "bessel_cap": "1",
+  "lines": [{"id": "horizontal", "direction": ["1", "0"]}],
+  "atoms": [{"mass": "1", "point": ["0", "1"], "line": "horizontal"}]
+}

@@ -1,0 +1,7 @@
+{
+  "indices": [4],
+  "primes": [2, 3],
+  "marked_prime_powers": [
+    {"n": 4, "prime": 2, "exponent": 4}
+  ]
+}
