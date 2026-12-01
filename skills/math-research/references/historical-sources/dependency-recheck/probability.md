@@ -27,6 +27,10 @@
 - 已采用构件。有限支撑截断的账本已实现。HNP Theorem 8 的包络存在与统一误差率已另行核对，应用仍需明确的系数阵列、余项和起点。[使用说明](../../../../probability-bernoulli-factory/references/finite_debiased_ledger.md)
 - [主来源 1](https://arxiv.org/abs/2510.01941) · [主来源 2](https://arxiv.org/abs/0808.1936v3)
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Conditional debiased [0,1]-estimator/f-coin interface: Theorem 2 needs supplied compatible Bernstein arrays, a verified upper buffer, and sufficiently large start index.。版本 arXiv:2510.01941v2, revised 2026-09-01. local PDF dated 2026-09-02。页码或卷页 10。 [主来源](https://arxiv.org/abs/2510.01941)
+
 ## A nonuniform local limit theorem for Poisson binomial random variables via Stein’s method
 
 - 原件 bcce7e1d8856d6fe309f3218cd50477d928db08813abecce6ec465f6c4ccbb42。Journal of Inequalities and Applications 2024:10, published 24 January 2024; local 18-page PDF。物理页 3, 7, 8, 9, 10, 11, 12, 13, 14, 15。
@@ -56,6 +60,10 @@
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)
 - 其余依赖。If an influence-inequality tool is later created, retain Theorem 1.3's finite-alphabet/minimal-atom conditions and the hypercontractive Proposition 2.7 dependency. No active K05 claim relies on it。
 - [主来源 1](https://arxiv.org/abs/1007.0677)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Finite-product influence-based variance inequality using hypercontractivity. it does not justify K05 convexity, Euclidean-Lipschitz, median/mean, or convex-distance steps.。版本 local arXiv:1007.0677v3. current archival v3 dated 26 Jul 2011 (10 pages)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1007.0677)
 
 ## A proof of the strong Gaussian product inequality conjecture
 
@@ -168,6 +176,10 @@
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)
 - 其余依赖。Any future p-small-cover skill should independently audit Lemma 3.2 and the prior result labelled [Li], then state exactly Theorem 2.1 rather than the still-open Conjecture 1.2. No active K05 claim depends on this preprint。
 - [主来源 1](https://arxiv.org/abs/2609.33644)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Preprint on a discrete p-small/spread-measure two-cover inequality. the active K05 skill does not depend on it, and it is not evidence for convex concentration.。版本 arXiv:2609.33644v1 (27 Sep 2026. 5 pages)。页码或卷页 5。 [主来源](https://arxiv.org/abs/2609.33644)
 
 ## An infinite balls-in-boxes approach to the critical beta-splitting tree: some central limit theorems
 
@@ -322,6 +334,10 @@
 - 其余依赖。Keep only as an adjacent branching-process reference; do not promote its preprint theorem into H02. A dedicated BGW-conditioning tool would require full verification of Theorem 4 and its external local-limit inputs。
 - [主来源 1](https://arxiv.org/abs/2310.12897) · [主来源 2](https://arxiv.org/pdf/2310.12897)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。exact multitype BGW conditioning/critical offspring tilt. no independent-array saddlepoint tail interface。版本 arXiv:2310.12897v1。页码或卷页 18。 [主来源](https://arxiv.org/abs/2310.12897)
+
 ## Cross Modality of the Extended Binomial Sums
 
 - 原件 d3662771c1c4171cefa00fced6ca176a43f96d3fe3a6f52585ffc52381f151ce。arXiv:2408.06477v1 (12 Aug 2024)。物理页 1, 14, 15, 16, 17, 20, 21。
@@ -436,6 +452,10 @@
 - 其余依赖。No active unsound dependency found. Any extension to continuous time or an alternative randomization law needs a separate theorem/proof; E04's separate randomized-stopping warnings remain unaffected。
 - [主来源 1](https://arxiv.org/abs/2102.01533) · [主来源 2](https://doi.org/10.1080/14697688.2023.2223242)
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Finite-grid dual stopping route. citation scope keeps weak versus sure optimality and the auxiliary randomizer hypotheses separate.。版本 arXiv:2102.01533v1 (2021-02-02), published Quant. Finance 23 (2023), 1099-1113。页码或卷页 27。 [主来源](https://doi.org/10.1080/14697688.2023.2223242)
+
 ## Fundamental Limits for Weighted Empirical Approximations of Tilted Distributions
 
 - 原件 b53088de19bb69bf3b7552a99acee5e0214463f3e2add7ce0afe8787cfd0ad24。Local arXiv:2512.23979v1, 84 pages, dated 30 Dec 2025。物理页 1, 5, 7, 29, 43。
@@ -462,6 +482,10 @@
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)
 - 其余依赖。No H02 integration. A future diffusion/tilted-sampling skill would need full theorem/proof checks, including dimension extension and all DDPM assumptions。
 - [主来源 1](https://arxiv.org/abs/2604.03015) · [主来源 2](https://arxiv.org/pdf/2604.03015)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。DDPM sampling from empirically tilted distributions. estimation/TV-Wasserstein guarantees, not saddlepoint asymptotics。版本 arXiv:2604.03015v1。页码或卷页 33。 [主来源](https://arxiv.org/abs/2604.03015)
 
 ## Hypercontractive Inequality for Pseudo-Boolean Functions of Bounded Fourier Width
 
@@ -628,6 +652,10 @@
 - 其余依赖。No active H02 claim depends on this source. Any use must retain the edge-weight support, symmetry, attractive-region, and graph-model assumptions stated in the theorem。
 - [主来源 1](https://arxiv.org/abs/1706.02163)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。edge-weighted ERGM phase-transition study. no tail saddlepoint interface。版本 J. Stat. Phys. 171 (2018), 127–144. archived author manuscript。页码或卷页 21。 [主来源](https://doi.org/10.1007/s10955-018-1991-3)
+
 ## Philosopher and Prophet Inequalities for Divisible Items
 
 - 原件 1af5c4b36bb4e44920e32026ce339b6d875ed7443f0722fbed7764569c20f80b。arXiv:2607.11742v1; local 30-page PDF dated 14 July 2026 and marked 13 July 2026 on arXiv。物理页 1, 3, 7, 8, 12, 13。
@@ -711,6 +739,10 @@
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)
 - 其余依赖。No active H02 claim depends on this source. Any use of its tail approximation must separately verify the reflected/reset diffusion transform, steepness, and the invoked Butler–Wood conditions。
 - [主来源 1](https://link.springer.com/article/10.1007/s11009-026-10345-z)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。diffusion first-passage saddlepoint example requiring its explicit CGF and steepness. no general conditional-array result。版本 Methodol. Comput. Appl. Probab. 28 (2026), article 121. version of record。页码或卷页 30。 [主来源](https://doi.org/10.1007/s11009-026-10345-z)
 
 ## Sharp Concentration Inequalities: Phase Transition and Mixing of Orlicz Tails with Variance
 
@@ -887,6 +919,10 @@
 - 其余依赖。A separate sampling/walk skill would need the precise Section 3–4 kernel hypotheses and convergence-rate proof before adopting the construction; K05 needs no correction because it makes no reliance on this paper。
 - [主来源 1](https://arxiv.org/abs/1312.7061) · [主来源 2](https://journalofconvexanalysis.com/articles/jca24053/)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Finite-direction convex-body accessibility and hit-and-run derandomization. sampling-chain accessibility is not a K05 convex-distance or Gaussian/product concentration result.。版本 local arXiv:1312.7061v2 (18 Sep 2016). published J. Convex Analysis 24 (2017), no. 3, 903-916。页码或卷页 13。 [主来源](https://journalofconvexanalysis.com/articles/jca24053/)
+
 ## The Exit-Time Problem for a Markov Jump Process
 
 - 原件 3ca42b9ac0084b5b4d5312a791970cd6ae84453946be8f6f9bc8ed6bdd2d5f14。Local 15-page EPJ manuscript; its bytes were not matched to the e-print or version of record。物理页 1, 2, 10, 11, 12, 13, 14。
@@ -899,6 +935,10 @@
 - 其余依赖。For use beyond citation level, supply a theorem matching the chosen process, killing convention, exterior data, and kernel domain。
 - 已采用构件。在给定有限保守吸收链上独立推导全时域退出矩与类别概率。原文连续空间体积约束结论仍作限定引用。[使用说明](../../../../math-j03-nonlocal-balayage-exit-measure/references/finite-exit-phase-type.md)
 - [主来源 1](https://arxiv.org/abs/1411.1817) · [主来源 2](https://doi.org/10.1140/epjst/e2014-02331-7)
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。Rechecked finite-range jump-process interface: exit is into an interaction volume, not necessarily the geometric boundary. its forward flux and volume constraint support the skill's nonlocal-boundary gate, but not a general balayage kernel theorem.。版本 arXiv:1411.1817v1 (2014-11-07). published EPJ ST 223 (2014), 3257–3271, doi:10.1140/epjst/e2014-02331-7。页码或卷页 15。 [主来源](https://arxiv.org/abs/1411.1817)
 
 ## The Fourth-Moment Theorem on Hilbert Spaces
 

@@ -13,6 +13,10 @@
 - 其余依赖。No M01 dependency is created; any future bidisk boundary use must cite v2 and retain its added modulus-one hypotheses。
 - [主来源 1](https://arxiv.org/abs/1002.3727) · [主来源 2](https://doi.org/10.1007/s00208-011-0650-7)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:1002.3727v2。页码或卷页 44。 [主来源](https://arxiv.org/abs/1002.3727)
+
 ## A Chern-Class Obstruction to Measurable Eigensections of Analytic Quasi-Periodic Bundle Cocycles
 
 - 原件 8ae694e9cdecb2bf399b7c43b190152335eda74eb87f2c1a1bb0bafee769446c。arXiv:2609.29577v1 (Ahmadreza Azimifard; submitted 27 Aug 2026)。物理页 1, 2, 3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 26, 27。
@@ -24,6 +28,10 @@
 - 其余依赖。None for M04; any cocycle/eigensection tool would need a separate audit of the H2 discharge (Theorems 6.9–7.2 and Lemma 8.3) and of the stated external applications。
 - [主来源 1](https://arxiv.org/abs/2609.29577)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:2609.29577v1。页码或卷页 38。 [主来源](https://arxiv.org/abs/2609.29577)
+
 ## A finite compensation procedure for a certain class of two-dimensional random walks
 
 - 原件 8348e7fdb1bd9a74bc66eb7a456243619ae169ad873d79e8ba0a2e56d721ef20。Local PDF: arXiv:2206.05031v2 (17 Apr 2023)。物理页 1, 6, 8, 9, 10, 16, 19, 23。
@@ -34,6 +42,10 @@
 - 适用范围。Here “compensation” means a balance-equation construction for a constrained quadrant random walk, not a predictable compensator of a counting process/random measure. The formulas need its transition restrictions, A–D, stability, and normalization。
 - 其余依赖。No I02 dependency: retain only as a narrowly cited queueing/random-walk method. Any use requires checking the target walk’s full boundary and interior balance structure。
 - [主来源 1](https://arxiv.org/abs/2206.05031)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:2206.05031v2。页码或卷页 40。 [主来源](https://arxiv.org/abs/2206.05031)
 
 ## A New Application of Hoeffding’s Inequality Can Give Traders Early Warning of Financial Regime Change
 
@@ -74,6 +86,10 @@
 - 其余依赖。None for A01: its installed provenance already classifies this exact SHA as irrelevant. A separate fractional-control skill would need to audit all hypotheses and the publication-version text before reuse。
 - [主来源 1](https://arxiv.org/abs/1805.10838)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:1805.10838v1. published PFDA 5(2) (2019)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1805.10838)
+
 ## Chernoff's Density Is Strongly Log-Concave
 
 - 原件 0e19d2bf7ed3c6ab94480f68941157c50e754cba95a310e0b0deaf8530f75618。Local manuscript dated 22 Jul 2026; local 9-page PDF SHA-256 verified。物理页 1, 2, 3, 4, 5, 6, 7, 8。
@@ -107,6 +123,10 @@
 - 适用范围。Its nonstandard geometric construction assumes finite digital/rational probability representations, and the inspected conditional-entropy discussion is not a proof of a general KL chain identity. It has no reusable active D04 dependency。
 - 其余依赖。No active dependency. A distinct finite-discrete geometric-entropy project would need formalization of the construction and independent checking of each claimed information inequality。
 - [主来源 1](https://arxiv.org/abs/0909.4995)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:0909.4995v1。页码或卷页 28。 [主来源](https://arxiv.org/abs/0909.4995)
 
 ## Hausdorff Dimension and Conformal Dynamics III: Computation of Dimension
 
@@ -144,6 +164,10 @@
 - 其余依赖。None for M04; identify a precise condensed-analytic objective before a targeted theorem audit is warranted。
 - [主来源 1](https://arxiv.org/abs/2605.03655)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。screened background: analytic-geometry lecture notes have no active reusable interface in the installed catalog。版本 arXiv:2605.03655v1。页码或卷页 110。 [主来源](https://arxiv.org/abs/2605.03655)
+
 ## Level 2.5 large deviations and uncertainty relations for self-interacting jump processes: tilting constructions and the emergence of time-scale separation
 
 - 原件 05df01181b017ef335c8e9370427bae9a01aa33fce448732a893360e2b24941d。local manuscript dated 2026-03-23, 19 physical pages。物理页 1, 2, 3, 4, 5, 7, 8, 11。
@@ -154,6 +178,10 @@
 - 适用范围。This does not supply H02’s conditional-independent-array Lugannani–Rice theorem, a scalar cumulant saddlepoint equation, or a Mills-controlled tail approximation. The local derivation explicitly uses a formal tilting/time-rescaling construction and model-specific SIJP constraints; no H02 active claim may be supported by it。
 - 其余依赖。For any future SIJP component, independently verify the required mixing/LDP justification and the change-of-measure domain before using the formal functional。
 - [主来源 1](https://arxiv.org/abs/2603.19411) · [主来源 2](https://doi.org/10.1103/VHV8-TCRS)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。screened background: self-interacting jump-process level-2.5 theory is outside current Markov/finite-tilt routes。版本 arXiv:2603.19411v1。页码或卷页 19。 [主来源](https://arxiv.org/abs/2603.19411)
 
 ## Low-Rank and Lifted Semidefinite Programming for Mixed-Integer Polynomial Power Grid Optimization
 
@@ -182,6 +210,10 @@
 - 适用范围。The local PDF's custom encoding prevents a reliable line-by-line theorem transcription, though the official identity/abstract is recovered. In any event, the topic mismatch means this source cannot support M02's finite-dimensional strict-separation claim or its stated hypotheses。
 - 其余依赖。No M02 dependency is created; use an actual Hahn--Banach/separation source if an infinite-dimensional separation theorem is needed。
 - [主来源 1](https://arxiv.org/abs/0812.2216)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。screened background: Banach--Mazur type classification supplies no active finite-dimensional certificate。版本 arXiv:0812.2216v2. Ulmer Seminare 14 (2009), 317--324。页码或卷页 9。 [主来源](https://arxiv.org/abs/0812.2216)
 
 ## On the boundedness for the bilinear quadratic functional given by arbitrary strips
 
@@ -252,6 +284,10 @@
 - 其余依赖。None for L03. A separate bifurcation/robust-control skill would need the full (R0)–(R5) verification and a certified interval-polynomial implementation before adopting it。
 - [主来源 1](https://arxiv.org/abs/1507.08596) · [主来源 2](https://www.aimsciences.org/article/doi/10.3934/dcds.2017152)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。screened background: interval-system Hopf existence assumptions do not match any installed optimization or probability route。版本 published DCDS 37 (2017)。页码或卷页 22。 [主来源](https://www.aimsciences.org/article/doi/10.3934/dcds.2017152)
+
 ## Symmetric Kahane–Salem–Zygmund Inequalities and the Supremum Norm
 
 - 原件 09dd2ac9904d724996417974c96227a1135d0104925d7c6c103b00c28a2c5a45。arXiv:2609.30663v1 (Daniel M. Pellegrino, Anselmo B. Raposo Jr., Eduardo V. Teixeira; submitted 25 Sep 2026)。物理页 1, 3, 4, 5, 6, 33, 34, 35。
@@ -308,3 +344,7 @@
 - 适用范围。Theorem 1 is an SPDE well-posedness result under its (H0)–(H4) framework, and the numerical conclusions additionally require tamed-function and spatial assumptions. It does not establish the Fan–Grama–Liu martingale tail expansion, its conditional Bernstein condition, or predictable-variance control used by H03。
 - 其余依赖。No H03 dependency: use the separately verified Fan–Grama–Liu source for an H03 expansion; any reuse of this manuscript requires checking all SRDE hypotheses and its cited/adapted existence proof。
 - [主来源 1](https://arxiv.org/abs/2609.16979)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。screened background: superlinear stochastic reaction--diffusion well-posedness and tamed FEM are outside active finite-model routes。版本 arXiv:2609.16979v1。页码或卷页 37。 [主来源](https://arxiv.org/abs/2609.16979)

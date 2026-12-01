@@ -2340,6 +2340,10 @@
 - 适用范围。The frequency model is a bounded Vilenkin system rather than Euclidean Fourier intervals or arbitrary rectangles.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Adjacent context only: bounded multi-parameter Vilenkin product model is not the active scalar real-line/tree claim.。版本 arXiv:2108.13891v3 (2023), archived preprint。页码或卷页 31。 [主来源](https://arxiv.org/abs/2108.13891)
+
 ## On the Littlewood-Paley-Rubio de Francia Inequality for the Bounded Vilenkin Systems
 
 - 原件 f1116e2ed1a8b6dc6415026b90eb9d5060cec7de800519e86eed788e90b2a186。arXiv:2106.00071v2 (28 Jun 2021)。物理页 1, 2, 6, 7, 10, 11。
@@ -2355,6 +2359,10 @@
 - 已有技能。For finite-overlap interval families it proves sparse-domination-based quantitative weighted and endpoint weak-type estimates for the Rubio de Francia square function.。
 - 适用范围。Sharpness is stated only for the indicated p range; it is not an arbitrary multiplier theorem.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Legacy direct-candidate material only: quantitative weighted interval result is not listed in the current operative G04 source binding.。版本 arXiv:1809.02937v2 (7 Oct 2019), archived preprint。页码或卷页 18。 [主来源](https://arxiv.org/abs/1809.02937)
 
 ## Rubio de Francia Extrapolation Theorem for Quasi Non-increasing Sequences
 
@@ -2372,6 +2380,10 @@
 - 适用范围。The result is for Walsh functions and the stated Banach-space geometry, not every vector-valued Fourier LPR problem.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Adjacent context only: vector-valued Walsh LPR setting is not the active scalar real-line claim.。版本 arXiv:2111.07084v1 (13 Nov 2021), archived preprint。页码或卷页 13。 [主来源](https://arxiv.org/abs/2111.07084)
+
 ## Best constants for a family of Carleson sequences
 
 - 原件 1525e1c76bb1a99160227f259bf63781bb0483ee2c30dbc8b7ec163605252407。2014 manuscript; publication identifier not verified from pp. 1–5。物理页 1, 3, 4, 5。
@@ -2388,6 +2400,10 @@
 - 适用范围。The theorem has multi-tree order structure and is not an immediate one-parameter stopping-time estimate.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Multi-tree Hardy-operator embedding scope guard. Rechecked Theorem 1.3 and Theorem 7.3 with its pp.27-28 proof: tensor-product w, n>=2 and the surrogate maximal principle are essential, so it cannot be collapsed to a one-parameter TC-A4 estimate.。版本 arXiv:2001.02373v2 (18 Aug 2020 local 33-page PDF). published Rev. Mat. Iberoam. 38(7) (2022), 2069-2116, DOI 10.4171/RMI/1378。页码或卷页 33。 [主来源](https://arxiv.org/abs/2001.02373)
+
 ## Carleson embeddings with loss for Bergman–Orlicz spaces of the unit ball
 
 - 原件 d67edcd4b69349757351f0a76ffed1d3cfda4c3d5b185d8ac57b80c79aca9823。arXiv:2004.01437v1 (2020)。物理页 1, 2。
@@ -2395,6 +2411,10 @@
 - 已有技能。It proves lower-triangle Carleson embeddings with loss for Bergman–Orlicz spaces on the unit ball.。
 - 适用范围。The loss and the Orlicz/Bergman structure are intrinsic; it is not a direct harmonic-analysis tree embedding.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Lower-triangle Bergman-Orlicz embeddings on the complex unit ball. its analytic/Orlicz loss is not a deterministic tree square-function estimate.。版本 arXiv:2004.01437v1 (3 Apr 2020), 14 pages。页码或卷页 14。 [主来源](https://arxiv.org/abs/2004.01437)
 
 ## Carleson measures on locally finite trees
 
@@ -2404,6 +2424,10 @@
 - 适用范围。The result uses locally finite-tree geometry and its boundary metric; no automatic transfer to the existing directional-capture model is asserted.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Locally finite-tree boundary Poisson-integral characterization. its tree geometry and boundary metric do not identify TC-A4 coefficients or a square function.。版本 arXiv:2405.08358v1 (14 May 2024 local 19-page PDF). published J. Geom. Anal. 34, 368 (2024), DOI 10.1007/s12220-024-01823-2。页码或卷页 19。 [主来源](https://doi.org/10.1007/s12220-024-01823-2)
+
 ## Generalized Carleson Embeddings of Müntz Spaces
 
 - 原件 67239528ca6251d19856b4bb1dacdd27c80de64b0a31d2d9cea31ae23a52207c。arXiv:2403.00395v1 (2024)。物理页 1, 2。
@@ -2411,6 +2435,10 @@
 - 已有技能。It establishes Carleson embeddings of Müntz spaces into weighted Lebesgue spaces, with a measure decay condition near one and a characterization in part of the parameter range.。
 - 适用范围。The result is specific to Müntz spaces on [0,1] and its beta/q/p restrictions cannot be dropped.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Carleson embeddings for quasi-lacunary Muntz spaces on [0,1] with beta/q/p restrictions. outside the TC-A4 tree model.。版本 arXiv:2403.00395v1 (1 Mar 2024. local PDF dated 4 Mar 2024), 25 pages。页码或卷页 25。 [主来源](https://arxiv.org/abs/2403.00395)
 
 ## On Laplace–Carleson embedding theorems
 
@@ -2420,6 +2448,10 @@
 - 适用范围。The results are in weighted Bergman/Laplace settings and are not a universal tree Carleson embedding.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Laplace-transform and weighted-Bergman Carleson embeddings. a different analytic-semigroup/operator setting from the deterministic tree square-function route.。版本 arXiv:1201.1021v2 (10 Oct 2012. local PDF dated 20 Sep 2018), 31 pages。页码或卷页 31。 [主来源](https://arxiv.org/abs/1201.1021)
+
 ## On the boundedness of the Carleson operator near L1
 
 - 原件 775c9aee5692f7c3c05d55a97879a5bbec4db7040000b73296c3093347c4c1d1。arXiv:1112.4573v2 (10 Aug 2012)。物理页 1, 2。
@@ -2427,6 +2459,10 @@
 - 已有技能。Uses a tile-discretized Calderon–Zygmund-type decomposition of the Carleson operator to recover near-L1 almost-everywhere Fourier convergence results without extrapolation.。
 - 适用范围。This is a one-dimensional Carleson-operator decomposition, not a generic Carleson measure box/tent criterion.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Near-L1 one-dimensional Carleson-operator tile decomposition. it is not a Carleson-measure square-function embedding theorem.。版本 arXiv:1112.4573v2 (10 Aug 2012. local PDF dated 17 Oct 2018), 23 pages。页码或卷页 23。 [主来源](https://arxiv.org/abs/1112.4573)
 
 ## On the Carleson duality
 
@@ -2436,6 +2472,10 @@
 - 适用范围。The theorem is formulated over a dyadic filtration and paired Banach spaces; its endpoint and geometric assumptions must be retained.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Dyadic X/Y duality for divergence-form Neumann-problem spaces. its paired Banach-space and geometric setting is not the TC-A4 interface.。版本 arXiv:1104.1960v1 (11 Apr 2011), 15 pages。页码或卷页 15。 [主来源](https://arxiv.org/abs/1104.1960)
+
 ## On weighted norm inequalities for the Carleson and Walsh–Carleson operators
 
 - 原件 647ffbe08c5edf0ac7834a404cd66c04006403cec4f0267be48c5311c3462a5c。arXiv:1312.0833v1 (2013)。物理页 1, 2, 3。
@@ -2443,6 +2483,10 @@
 - 已有技能。It obtains Lp(w) bounds for the Carleson, lacunary Carleson, and Walsh–Carleson operators in terms of A_q characteristics, using local mean oscillation estimates.。
 - 适用范围。These are weighted time-frequency operator estimates, rather than a standalone tree-Carleson square-function criterion.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Weighted Lp(w) estimates for Carleson/Walsh-Carleson time-frequency operators. not an unweighted deterministic tree embedding certificate.。版本 arXiv:1312.0833v1 (3 Dec 2013), 23 pages。页码或卷页 23。 [主来源](https://arxiv.org/abs/1312.0833)
 
 ## The Polynomial Carleson Operator
 
@@ -2452,6 +2496,10 @@
 - 适用范围。The result is explicitly one-dimensional and applies to the source's polynomial phase/kernel class; it is not an unrestricted multidimensional theorem.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。One-dimensional polynomial-Carleson time-frequency/tile decomposition result. not a standalone tree-Carleson square-function criterion.。版本 arXiv:1105.4504v3 (11 Feb 2019), 82 pages。页码或卷页 82。 [主来源](https://arxiv.org/abs/1105.4504)
+
 ## Variational Carleson embeddings into the upper 3-space
 
 - 原件 b790b7591bef9727b0d49f8a90577c500779416629cedee7eec89c5835fb1386。arXiv:1610.07657v1 (2016)。物理页 1, 3, 4。
@@ -2459,6 +2507,10 @@
 - 已有技能。It bounds time-frequency embeddings associated with the Carleson operator and its variational analogue by iterated outer-measure theory, introducing iterated outer Lp spaces.。
 - 适用范围。The construction is tailored to the upper three-space and a stopping sequence; its outer sizes cannot be substituted without checking their definitions.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Iterated outer-Lp time-frequency embeddings in the upper 3-space for Carleson/variational Carleson operators. no direct TC-A4 transfer.。版本 arXiv:1610.07657v1 (24 Oct 2016. local PDF dated 3 Jul 2018), 34 pages。页码或卷页 34。 [主来源](https://arxiv.org/abs/1610.07657)
 
 ## Regular Random Sections of Convex Bodies and the Random Quotient-of-Subspace Theorem
 

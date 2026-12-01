@@ -139,6 +139,16 @@ class ReviewRecordsTests(unittest.TestCase):
                 self.assertEqual(result[0].classification, "installed")
                 self.assertTrue(result[0].adoption_recorded)
 
+    def test_version_relation_retains_version_class_and_no_adoption(self):
+        reviewed = source("archive-version.md",
+                          f"- 复核记录。{FIRST}。version-only。citation。",
+                          f"- 复核处置。{FIRST}。version-relation-reviewed。-。",
+                          collection="gamma")
+        self.assertEqual(reviewed.classification, "version-only")
+        self.assertEqual(reviewed.review_disposition, "version-relation-reviewed")
+        self.assertFalse(reviewed.adoption_recorded)
+        self.assertFalse(reviewed.dependency_rechecked)
+
     def test_review_requires_time_zone(self):
         with self.assertRaisesRegex(ValueError, "requires a time zone"):
             source("invalid.md", "- 复核记录。2026-11-26T12:00:00。citation。citation。")

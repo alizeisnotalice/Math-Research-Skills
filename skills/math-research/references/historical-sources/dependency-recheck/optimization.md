@@ -540,6 +540,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。This source is already an exact warning route in the present A02 skill: A02 distinguishes valid cuts from residual tolerances, requires global master solves, and its provenance/source index directly records this SHA. Physical pp.10–12 confirm the indispensable scope of the finite cycling argument: finite Y, exact OA/ECP cut semantics, and a constraint qualification at optimal fixed-integer subproblems. The source provides no residual-to-separation tolerance.。定位。Physical pp.7–12: approximate-linearization obstruction, Lemmas 5–6, Theorem 7, and the ECP fallback discussion.。全卷 16 页。后续条件。For a solver-facing extension, still supply certified subproblem primal/dual accuracy and a separation test; repeat detection alone does not convert arbitrary approximate gradients into valid OA cuts.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: CQ, exact-NLP-solve, separation, and cycling hazards for convex-MINLP OA. no current A02 rule is sourced from this preprint.。版本 arXiv:2606.26897v1 (2026-06-25)。页码或卷页 16。 [主来源](https://arxiv.org/abs/2606.26897)
+
 ## Solving Stochastic Constraints by Oracle-based Gradient Descent and Interval Arithmetic
 
 - 原件 05f5202493ea0d79313dce16155209e328695bd85d49502ac1d74eb4b65c9cf5。Local 30-page PDF matching the queued SHA; title/source record identifies arXiv:2604.17275v1.。物理页 1, 2, 5, 6, 7, 26。
@@ -593,6 +597,10 @@
 - 已采用构件。限定接口已写入 [math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/references/qi-cui-xu-monic-xsymmetric-gram.md)。
 - 其余依赖。Implement only a syntactically checked monic x-symmetric parser with exact coefficient reconstruction, PSD validation of Q/R or M, and exact/interval verification that extracted bilinear squares reproduce the input.
 - [主来源 1](https://arxiv.org/abs/2601.04965) · [主来源 2](https://www.mdpi.com/2227-7390/14/4/635)
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Active narrow constructor: for monic x-symmetric biquadratic forms, Theorems 2.3/2.5/2.7 give Q,R PSD gates, the Kronecker Gram certificate, factor extraction, and rank(R)+(m-1)rank(Q) bound. reread local pp. 6-16 and 26-27.。版本 local arXiv:2601.04965v3 (2026-01-20). version of record Mathematics 14(4), 635 (2026), DOI 10.3390/math14040635。页码或卷页 32。 [主来源](https://doi.org/10.3390/math14040635)
 
 ## Sum of Squares Decompositions for Structured Biquadratic Forms
 

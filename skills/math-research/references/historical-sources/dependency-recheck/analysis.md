@@ -63,6 +63,10 @@
 - 其余依赖。A future component would need the actual GP-BRANCH interface plus a finite-dimensional kernel inequality or an independently proved link from the sphere concentration model. The paper should remain non-active for F01。
 - [主来源 1](https://arxiv.org/abs/0807.4832) · [主来源 2](https://doi.org/10.1007/s10959-009-0215-9)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。probabilistic concentration of GM/AM ratios. not a pointwise two-winner inequality。版本 arXiv:0807.4832v1 (archived preprint)。页码或卷页 10。 [主来源](https://arxiv.org/abs/0807.4832)
+
 ## Decoupling Inequalities for Quadratic Forms
 
 - 原件 618899b2865aad01cd8d7db6eb4b369b6bbaf16a35442525c5b6f496ad90631c。local PDF matches arXiv:2011.09451v2 (5 Feb 2022; 37 pages)。物理页 1, 4, 5。
@@ -133,6 +137,10 @@
 - 适用范围。This is Gaussian random-projection information theory, not a filtered-process projection or predictable-compensator theorem; no I02 active claim relies on it. I verified the local v1 label and matching bibliographic identity, but did not byte-compare an official PDF。
 - 其余依赖。No dependency should be added to I02. Any geometric-sketch tool would need the Proposition 3.1 supplement proof and its Gaussian/i.i.d. hypotheses reviewed。
 - [主来源 1](https://arxiv.org/abs/2609.02155)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:2609.02155v1。页码或卷页 41。 [主来源](https://arxiv.org/abs/2609.02155)
 
 ## Exponent-one blockers and a Mordell-Weil construction of Euler bricks
 

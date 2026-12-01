@@ -37,6 +37,10 @@
 - 邻近材料。The paper develops a Schwarz lemma and interpolation conditions for the tetrablock arising from a special mu-synthesis problem.。
 - 适用范围。The domain-specific complex-analytic formulation does not instantiate Lagrange/Farkas duality or generic optimization certificates.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。tetrablock Schwarz/interpolation theory for a special mu-synthesis domain, not generic duality or optimization certification。版本 arXiv:0708.0637v3。页码或卷页 32。 [主来源](https://arxiv.org/abs/0708.0637)
+
 ## Almost isometric ideals in Banach spaces
 
 - 原件 3e18fe8fc1830a9e18b9ab7f557b91b70570195b2e829ad2e7ef70cbbfca0493。arXiv:1206.3539v2 (2013-06-20)。物理页 1, 2。
@@ -44,12 +48,20 @@
 - 邻近材料。The source defines almost-isometric ideals through near-isometric Hahn–Banach extension behavior and studies geometric Banach-space consequences.。
 - 适用范围。This is not a finite-dimensional separation certificate and gives no generic Hahn–Banach supporting functional construction for optimization.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Banach-space almost-isometric ideals and geometric inheritance. no finite supporting-functional construction。版本 arXiv:1206.3539v2。页码或卷页 13。 [主来源](https://arxiv.org/abs/1206.3539)
+
 ## Conjugacy classes of automorphisms of the unit ball in a complex Hilbert space
 
 - 原件 abc611f7439cd57b7d439d12b72624fb7cb95db76eca2c46e877f02b4e07554f。arXiv:2401.04951v1 (2024-01-10)。物理页 1, 2。
 - infinite-dimensional complex hyperbolic isometries。Abstract and geometric setup on pp.1–2.。
 - 邻近材料。The paper classifies conjugacy classes and centralizers of holomorphic automorphisms of an infinite-dimensional complex Hilbert ball.。
 - 适用范围。The result is complex-hyperbolic geometry, not a convex-hull/extreme-point method or a generic fixed-point certificate.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。infinite-dimensional complex Hilbert-ball automorphism classification, not the real Euclidean-ball maximal-operator geometry。版本 arXiv:2401.04951v1。页码或卷页 35。 [主来源](https://arxiv.org/abs/2401.04951)
 
 ## Constructing arcs from paths using Zorn's lemma
 
@@ -64,6 +76,10 @@
 - delayed jump SDE numerical stability。Abstract on p.1; stability theorems 5.1–5.3 on pp.19–22.。
 - 邻近材料。The source gives almost-sure exponential stability conditions for a compensated split-step theta discretization of a stochastic pantograph equation with Poisson jumps.。
 - 适用范围。The conclusions depend on its delay map, dissipativity constants, step-size regime and theta range. They do not provide a general compensator or filtration-projection rule.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。stochastic pantograph jump-SDE theta-scheme stability under source delay, dissipativity, step-size and theta gates。版本 arXiv:2607.18327v1 (local archived copy)。页码或卷页 34。 [主来源](https://arxiv.org/abs/2607.18327)
 
 ## Correction to: On Balayage and B-Balayage Operators
 
@@ -86,6 +102,10 @@
 - 邻近材料。This is an applied sensitivity study of occupancy assumptions in hospital-building performance simulations.。
 - 适用范围。It does not furnish an occupation-measure flow LP, stochastic-control theorem or reusable mathematical certificate.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Published building-energy stochastic-occupancy sensitivity study. outside current mathematical proof-tool interfaces.。版本 IBPSA 2025 proceedings version. DOI 10.26868/25222708.2025.11921。页码或卷页 8。 [主来源](https://doi.org/10.26868/25222708.2025.11921)
+
 ## Influence of Proficiency and L2 Experience on Dynamic Spectral Cue Utilization in L2 Vowel Perception and Production
 
 - 原件 2fe715ce3cb6a5756941f5fbaa1adf3327c7bd596ee88b33f769c6c426283e0d。Linda Bakkouche and Brechtje Post, five-page phonetics paper; publication venue not established from inspected pages.。物理页 1, 2。
@@ -100,12 +120,20 @@
 - 邻近材料。The manuscript introduces a McKean anticipative BSDE class for margin models and states existence, uniqueness and numerical-approximation aims under its coefficient assumptions.。
 - 适用范围。Anticipative backward equations are not a shared nonanticipative decision model. No general numerical scheme or error rate was checked from these opening pages.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Published finance-specific McKean anticipative BSDE numerical-model study. no active reusable route in the current catalog.。版本 ESAIM: Proceedings and Surveys 65 (2019), 1-26. DOI 10.1051/proc/201965001。页码或卷页 26。 [主来源](https://doi.org/10.1051/proc/201965001)
+
 ## Optimality of broken extremals
 
 - 原件 ec228374b04e3c0cbd1bea3f6e121e0c124921780152c1179439f9ee41bf7cf3。arXiv:1709.07775v1 (2017-09-21)。物理页 1, 2。
 - time-optimal affine control and broken Pontryagin extremals。Abstract and time-optimal context on pp.1–2.。
 - 邻近材料。The paper proves optimality for stated classes of broken extremals in affine control systems under contact or Lie-algebra hypotheses.。
 - 适用范围。The control-geometric conditions do not yield a generic compactness/concentration argument or a general variational optimality certificate.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Affine-control broken-extremal optimality under its stated contact/Lie-algebra hypotheses. no current control-theory proof route.。版本 arXiv:1709.07775v1。页码或卷页 17。 [主来源](https://arxiv.org/abs/1709.07775v1)
 
 ## Pointwise convergence for the Schrödinger equation
 
@@ -121,12 +149,20 @@
 - 邻近材料。The paper studies equilibria where a shared price is selected by a separate optimization problem and enters every player's objective in a common form.。
 - 适用范围。A shared market price is distinct from one nonanticipative decision across scenarios. The paper does not by itself formulate a shared-decision mixed-integer model.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Price-coupling electricity-market equilibrium model. its game-specific existence statements have no reusable active interface.。版本 arXiv:1901.01927v1。页码或卷页 12。 [主来源](https://arxiv.org/abs/1901.01927v1)
+
 ## Rational weak mixing in infinite measure spaces
 
 - 原件 def4f0be3f514f2df10566381d585bf94b8822c25200924da97baf6963e4fb19。arXiv:1105.3541v4 (2013-07-10)。物理页 1, 2。
 - infinite-measure ergodic theory and rational weak mixing。Abstract and introduction on p.1; stated organization and subsequence-density scope on p.2.。
 - 邻近材料。The source studies a density form of ratio mixing for infinite measure-preserving transformations, with Hopf and Markov-shift examples.。
 - 适用范围。It is not a finite-dimensional free-energy, entropy-duality or probability-tail interface. No transfer to stationary finite-measure mixing is justified by the abstract alone.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Infinite-measure rational weak-mixing theory. no currently routed ergodic-theory component.。版本 arXiv:1105.3541v4。页码或卷页 41。 [主来源](https://arxiv.org/abs/1105.3541v4)
 
 ## Sharp L2 estimate of Schrödinger maximal function in higher dimensions
 
@@ -156,6 +192,10 @@
 - 邻近材料。The manuscript studies boundedness of the Hilbert matrix on analytic tent spaces in the unit disk.。
 - 适用范围。Analytic tent spaces and the Hilbert matrix are distinct from measurable-selection questions. A boundedness result must retain its p,q and analytic-space parameters.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Bounded Hilbert operator on analytic tent spaces in a restricted (p,q) range. no analytic-tent-space interface in the catalog.。版本 arXiv:2603.16826v1。页码或卷页 25。 [主来源](https://arxiv.org/abs/2603.16826v1)
+
 ## The Lp-Busemann-Petty Centroid Inequality
 
 - 原件 93377270288f4616031ec8aab8440186671fe1b01ec9a53a35d1a8f13431e004。S. Campi and P. Gronchi, 11 physical pages; formal publication metadata not established from inspected pages.。物理页 1, 2。
@@ -169,6 +209,10 @@
 - symmetrized bidisc automorphisms and Caratheodory distance。Abstract on p.1 and domain/automorphism notation on p.2.。
 - 邻近材料。The source identifies magic functions for the symmetrized bidisc and derives its automorphisms and a Caratheodory-distance formula.。
 - 适用范围。This domain-specific complex geometry does not provide a finite-dimensional convex extreme-point or general separation routine.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Magic functions and automorphisms of the symmetrised bidisc. no active complex-geometry proof interface.。版本 arXiv:0709.0096v2。页码或卷页 17。 [主来源](https://arxiv.org/abs/0709.0096v2)
 
 ## The Orlicz centroid inequality for star bodies
 

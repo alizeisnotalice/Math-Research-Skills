@@ -41,6 +41,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [旋转轨道的开球质量](references/axial-orbit-ball-mass.md)把固定平面上的位置差和横向球冠分开。退化半径与两点轨道精确处理边界。一般球冠按横向维数选择有理包围或精确多项式积分。 [球冠概率区间](references/spherical-cap-mass-interval.md)
 - [固定查询的全半径包围](references/axial-orbit-maximal-value.md)输出归一化极大值的平方区间和见证半径。横向维数为三时，用[精确半径极值](references/exact-axial-orbit-radius.md)计算有理上确界，并区分实际取到和开球跳跃处的单侧极限。
 - 给定轴向盒与横向环带时，用[接收区域体积证书](references/axial-orbit-receiver-volume.md)对整块统一核对严格水平，合计互不重叠的观察体积并获得弱型比下界。
+- 横向维数为奇数时，用[固定查询的精确阈值判定](references/odd-orbit-radial-threshold.md)处理等阈值和分母不适于直接最大化的情形。对整个接收区域，可用[全半径高度上界](references/axial-orbit-receiver-upper.md)逐半径区间验证，无法判定的区域可细分。
 
 ## 分块支撑与牛顿势
 

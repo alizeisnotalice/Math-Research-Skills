@@ -12,6 +12,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区
 | 已有输入或目标 | 路线 |
 | --- | --- |
 | 需要高精度严格区间或核对特殊级数 | [区间与恒等式](references/finite-gamma-workflows.md)按误差类型分流。高精度独立核对用 [Brent–McMillan B1](references/brent-mcmillan-enclosure.md)。 |
+| 从已认证的有理区间排除小分母 | [最小分母证书](references/minimum-denominator-interval.md)给出区间中分母最小的有理数及 Farey 父分数。可直接接入原始对数已消去的 Gregory 区间。 |
 | 给定有限谐和展开、整数权重和多个尺度 | [Euler–Maclaurin 消对数](references/log-cancelled-em-linear-form.md)核对素数赋值与整数余项。[阶数比较](references/log-cancelled-em-order-grid.md)对给定有限组合比较约分后的 \(\lvert q\gamma-p\rvert\)。 |
 | 给定 Guillera–Sondow 积分上的非负多项式 | [正积分核证书](references/guillera-sondow-positive-kernel.md)输出严格正余项界、精确谐和系数与需要消去的对数。 [Gregory 加权积分](references/guillera-sondow-gregory-enclosure.md)用有限个 Beta 矩收紧余项区间。 |
 | 给定 Sondow 整数向量、对数或分数部分 | [整核与递推路线](references/gamma-arithmetic-workflows.md)先确定整数关系与定号，再处理分母和无穷指标。 |

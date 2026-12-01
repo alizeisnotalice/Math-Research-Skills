@@ -551,6 +551,10 @@
 - 适用范围。The analytic density, nonnegativity, and exact order-statistic identity are essential. This does not provide a general exponential tilt identity.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Sukhatme–Rényi distribution characterization. no change-of-measure tail approximation。版本 arXiv:1412.8401v3。页码或卷页 15。 [主来源](https://arxiv.org/abs/1412.8401)
+
 ## A refined factorization of the exponential law
 
 - 原件 9afd7daa9348e0fff826259e256365fedfee9ce243f9e0be0842d5467e5c8678。Bernoulli 17(2) (2011), 814--826; arXiv:1005.4011v2。物理页 1, 2, 4。
@@ -559,6 +563,10 @@
 - 适用范围。The result uses a subordinator, its Bernstein/Laplace exponent, and Levy-measure monotonicity. It is not a generic factorization of arbitrary exponentially tilted laws.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。subordinator exponential-functional factorization, not a finite-sample tail approximation。版本 Bernoulli 17 (2011), 814–826. archive carries arXiv:1005.4011v2。页码或卷页 14。 [主来源](https://doi.org/10.3150/10-BEJ292)
+
 ## Cosh gradient systems and tilting
 
 - 原件 56ec41a727a7b63f8aa8ccadd1fe7bc902859f587a185cb40c213c2758f67bdb。Archive review manuscript attributed to Peletier and Schlichting (2022 filename); no external identifier visible in consulted pages。物理页 1, 23。
@@ -566,6 +574,10 @@
 - 邻近材料。The review relates cosh-type dissipation potentials to jump-process large deviations, multiscale limits, and tilt-independence of selected gradient systems.。
 - 适用范围。Its use of tilting is variational-gradient-flow terminology, not an immediately interchangeable exponential change of probability measure. Specific theorem hypotheses require a separate section-level audit.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。cosh-gradient-system tilting review. distinct variational/large-deviation setting with no saddlepoint prefactor。版本 Nonlinear Analysis 231 (2023), 113094. version of record。页码或卷页 155。 [主来源](https://doi.org/10.1016/j.na.2022.113094)
 
 ## Critical exponential tiltings for size-conditioned multitype Bienayme--Galton--Watson trees
 
@@ -591,6 +603,10 @@
 - 适用范围。It is a model-specific estimation thesis and does not provide a general exponential-tilting or saddlepoint result.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。three-dimensional offset-distribution estimation thesis. no saddlepoint-tail transfer。版本 arXiv:1505.04647v1。页码或卷页 30。 [主来源](https://arxiv.org/abs/1505.04647)
+
 ## Exact bounds on the truncated-tilted mean, with applications
 
 - 原件 d789eedb143b3a62e7325547c46af1fdd35d0e198b0837b0eb1d1ae26d268a5b。arXiv:1103.3683v2 [math.PR], 23 May 2012。物理页 1, 2, 4。
@@ -606,6 +622,10 @@
 - 邻近材料。For nondegenerate finite-state k-Markov fields on bounded-degree graphs of exponential growth theta, it states a phi-to-psi mixing transfer when lambda exceeds 3 theta, with rate (lambda-3 theta)/9.。
 - 适用范围。This is a spatial Markov-field mixing theorem, not exponential tilting. The graph-growth, nondegeneracy, finite-state, and uniform mixing definitions are mandatory.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。bounded-degree Markov-field mixing-rate implication. lacks an exponential-tilt or saddlepoint conclusion。版本 arXiv:2511.09692v1。页码或卷页 17。 [主来源](https://arxiv.org/abs/2511.09692)
 
 ## Exponential tilting of subweibull distributions
 
@@ -639,6 +659,10 @@
 - 适用范围。The exponential clock is part of a Parisian-ruin control problem, not a probability tilt. Premium principle, admissible retention controls, and HJB comparison hypotheses are essential.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。risk-control HJB/viscosity problem with exponential Parisian clock. not a saddlepoint-tail dependency。版本 SIAM J. Control Optim. 58 (2020), 937–964. archive carries arXiv:2001.08344v2。页码或卷页 34。 [主来源](https://doi.org/10.1137/19M1282714)
+
 ## On a characterization of exponential and double exponential distributions
 
 - 原件 22ce4717f9c2028d02fad388b45639da1ab44959c097069b116d6e02929aced8。arXiv:2203.10495v1 [math.PR], 20 March 2022。物理页 1, 2。
@@ -647,6 +671,10 @@
 - 适用范围。It is a characterization result based on its functional equations, not a method for computing tilted distributions or saddlepoint approximations.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。functional-equation characterization of exponential/Laplace laws, not a tilting or tail approximation。版本 arXiv:2203.10495v1。页码或卷页 4。 [主来源](https://arxiv.org/abs/2203.10495)
+
 ## Poincare inequality and exponential integrability of the hitting times of a Markov process
 
 - 原件 e6376ccb123f2119c57a5affc2ce818030e6db27fc8e82dfdb887d8f56f10bd9。arXiv:1303.1257v1 [math.PR], 6 March 2013。物理页 1, 3, 8。
@@ -654,6 +682,10 @@
 - 邻近材料。The paper derives exponential hitting-time integrability from a Poincare inequality for a regular Markov-process Dirichlet form, with a converse-type criterion for symmetric elliptic diffusions.。
 - 适用范围。This concerns Dirichlet-form spectral structure and hitting times, not a saddlepoint or exponential-tilting calculation. Its regularity, sector, symmetry, and ellipticity assumptions must be preserved.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Poincaré/hitting-time exponential integrability implication. does not supply an L–R tail expansion。版本 Theory Stoch. Process. 17(33) (2011), 71–80. archive carries arXiv:1303.1257v1。页码或卷页 11。 [主来源](https://www.mathnet.ru/eng/thsp53)
 
 ## Saddlepoint Approximation to the Distribution of the Absorption Time of the Diffusion under Resetting and Reflection
 
@@ -671,6 +703,10 @@
 - 适用范围。These are distribution-specific analytic identities, not an exponential-family tilting or saddlepoint interface.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。special-function summations for a parametric Weibull family. no admissible tail expansion。版本 arXiv:1605.06818v1。页码或卷页 6。 [主来源](https://arxiv.org/abs/1605.06818)
+
 ## Super-Exponential Solution in Markovian Supermarket Models: Framework and Challenge
 
 - 原件 3e4e7180e050ccda71ef78467e770f2f9550c483c3e0af677c4df2c6ee5904e5。arXiv:1106.0787v1 [cs.NI], 4 June 2011; manuscript dated 28 January 2011。物理页 1, 3。
@@ -678,6 +714,10 @@
 - 邻近材料。The article presents a framework for Markovian supermarket queues using fraction-measure ODEs and nonlinear fixed-point equations, with examples exhibiting doubly exponential behavior.。
 - 适用范围。The exponential behavior is a queueing mean-field fixed-point phenomenon, not an exponential-change-of-measure or saddlepoint theorem.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Markovian supermarket fixed-point framework. super-exponential refers to solution form, not an exponential change-of-measure tail result。版本 arXiv:1106.0787v1。页码或卷页 33。 [主来源](https://arxiv.org/abs/1106.0787)
 
 ## The secretary problem with non-uniform arrivals via a left-to-right minimum exponentially tilted distribution
 
@@ -1529,6 +1569,10 @@
 - 适用范围。The result is tied to the telegraph-process regimes and Volterra equations; it is not a general CTMC generator identity without its semi-Markov timing structure.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。One-dimensional Markov-modulated jump-telegraph model with memory-dependent velocity/jumps. not an operative generic-generator or nonexplosion theorem.。版本 archive arXiv:1303.2796v1. published Statistics & Probability Letters 83 (2013), 2577–2585, DOI 10.1016/j.spl.2013.06.018。页码或卷页 11。 [主来源](https://doi.org/10.1016/j.spl.2013.06.018)
+
 ## Inverting the Markovian Projection for Pure Jump Processes
 
 - 原件 8c2298dab4e50832fd50eb50e43ea27a1453ecec9834cc16e07e9cb1beb2367c。local manuscript dated 25 November 2025; no archival identifier visible on pp.1–2。物理页 1, 2。
@@ -1545,6 +1589,10 @@
 - 适用范围。The result uses controlled Feller-type assumptions and compact controls; it is not an uncontrolled pure-jump nonexplosion criterion and requires full theorem conditions before formal use.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。Discrete-time nonhomogeneous controlled-Markov Bellman equations. excluded from continuous-time pure-jump intensity/generator assertions.。版本 archive arXiv:2506.15542v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/2506.15542)
+
 ## Multitype branching process with nonhomogeneous Poisson and generalized Polya immigration
 
 - 原件 2c58bb2b0a01fae59a62ef80cbb674f098c6f3aee5ec25d7fcd7e92a43e8eae8。arXiv:1909.03684v2 (7 May 2020)。物理页 1, 2。
@@ -1552,6 +1600,10 @@
 - 已有技能。For multitype branching with nonhomogeneous Poisson or generalized Polya immigration, the source states joint distributional limits for renormalized type counts across subcritical, critical, and supercritical regimes.。
 - 适用范围。The immigration intensities and branching regime determine the normalization; this does not provide a generic limit theorem for arbitrary time-inhomogeneous jump generators.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。Specific multitype branching/immigration asymptotics. no generic time-inhomogeneous Q-function construction is used by J01.。版本 archive arXiv:1909.03684v2. published as Multitype branching process with non-homogeneous Poisson and contagious Poisson immigration, Journal of Applied Probability 58 (2021), 1007–1042, DOI 10.1017/jpr.2021.19。页码或卷页 29。 [主来源](https://doi.org/10.1017/jpr.2021.19)
 
 ## Occupation Times for Stable-Like Processes
 
@@ -1561,6 +1613,10 @@
 - 适用范围。Kernel comparability is mandatory. The source does not validate J05’s private frozen-coordinate contract.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。Stable-like nonlocal operator support/occupation/resolvent results under symmetric kernel comparability. no generic J01 Q-function result is imported.。版本 archive arXiv:1102.5049v1。页码或卷页 17。 [主来源](https://arxiv.org/abs/1102.5049)
+
 ## On Solutions of Kolmogorov’s Equations for Nonhomogeneous Jump Markov Processes
 
 - 原件 64a7ecbfc2a44f938b5d790acc2494cf4ac47eedb8716fee130c608bb6c2a0ad。arXiv:1301.6998v3 (6 Apr 2013)。物理页 1, 2。
@@ -1568,6 +1624,10 @@
 - 已有技能。For a measurable Q-function, Feinberg, Mandava, and Shiryaev show equivalence among construction by point-process compensator and minimal forward/backward Kolmogorov solutions; regularity yields uniqueness.。
 - 适用范围。The uniqueness conclusion needs regularity (no jump accumulation) and the specified measurable intensity framework; it must not be extrapolated to explosive processes.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。Actual J01 construction boundary reread: for stable measurable Q-functions, compensator, backward and forward constructions agree. forward equation is restricted to q-bounded sets and uniqueness requires regularity.。版本 archive arXiv:1301.6998v3. published Journal of Mathematical Analysis and Applications 411 (2014), 261–270, DOI 10.1016/j.jmaa.2013.09.043。页码或卷页 15。 [主来源](https://doi.org/10.1016/j.jmaa.2013.09.043)
 
 ## On the nonexplosion and explosion for nonhomogeneous Markov pure jump processes
 
@@ -1577,6 +1637,10 @@
 - 适用范围。The necessity assertion has extra local compactness/Feller gates, and conservative stable Q-functions cannot be silently replaced by arbitrary time-dependent transition kernels.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。Actual J01 nonexplosion gate: stable conservative Q-functions. Theorem 3.1 equivalence and Theorem 3.2(a) drift sufficiency reread. Necessity in 3.2(b) remains conditional on local compactness, local rate bounds, and weak-Feller hypotheses.。版本 archive arXiv:1511.05011v2. published Journal of Theoretical Probability 31 (2018), 1322–1355, DOI 10.1007/s10959-017-0763-3。页码或卷页 28。 [主来源](https://doi.org/10.1007/s10959-017-0763-3)
+
 ## The Augmented Jump Chain: a sparse representation of time-dependent Markov jump processes
 
 - 原件 674e36bed18cb66c9fc1496deec818ee64016bf5b0ae86ad5db48a6f124f058c。manuscript dated Nov 2020。物理页 1, 2。
@@ -1584,6 +1648,10 @@
 - 已有技能。The source represents non-autonomous jump processes by an autonomous space-time augmented jump chain while retaining generator sparsity, and proposes uses for time-dependent committors and coherent sets.。
 - 适用范围。This is a representation construction rather than a universal numerical error theorem; discretization of time and the embedded-chain/jump-time encoding must be specified.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。Space-time augmented embedded-chain representation and numerical Galerkin context. no transfer to J01's arbitrary measurable Q-function claims.。版本 archive arXiv:2008.04624v2. published Advanced Theory and Simulations 4 (2021), 2000274, DOI 10.1002/adts.202000274。页码或卷页 22。 [主来源](https://doi.org/10.1002/adts.202000274)
 
 ## Exit times densities of Bessel process
 
@@ -1767,6 +1835,10 @@
 - 适用范围。This is analytic alpha-Green potential theory. Mapping it to a particular stochastic exit measure requires matching the process, Green kernel, domain and killing convention.。
 - 相关技能。[math-j03-nonlocal-balayage-exit-measure](../../../../math-j03-nonlocal-balayage-exit-measure/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。Context only: alpha-Green/Riesz balayage of positive Radon measures requires its potential-theoretic setting and is not a probabilistic CTMC exit-measure theorem.。版本 arXiv:2411.01221v1 (2024-11-02)。页码或卷页 16。 [主来源](https://arxiv.org/abs/2411.01221)
+
 ## Law of two-sided exit by a spectrally positive strictly stable process
 
 - 原件 78c571aa8f110f97e7ed31626a2bb014500238aee815925637d3dcc2578b094b。arXiv:1806.07433v1 (2018; PDF dated 2021-08-09)。物理页 1, 2, 3, 4。
@@ -1783,6 +1855,10 @@
 - 适用范围。The equations depend on the CTRW inverse-subordinator construction, tempering/stability parameters and stated smooth bounded domain; they do not give a universal nonlocal Dirichlet formula.。
 - 相关技能。[math-j03-nonlocal-balayage-exit-measure](../../../../math-j03-nonlocal-balayage-exit-measure/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。Context only: tempered-CTRW mean-exit and escape PDEs are model-specific and do not supply the skill's general exit-measure or finite-CTMC certificate.。版本 arXiv:1610.00597v2 (2016-12-12)。页码或卷页 9。 [主来源](https://arxiv.org/abs/1610.00597)
+
 ## Mean exit time for stochastic dynamical systems driven by tempered stable Lévy fluctuations
 
 - 原件 b052893ac0b93e21d6940739bee9711e632ec85ab0c5d0812d2205efc006077a。arXiv:1811.01634v2 (2019)。物理页 1, 2。
@@ -1791,6 +1867,10 @@
 - 适用范围。It is a model- and scheme-specific numerical analysis; numerical experiments do not prove a general nonlocal exit theorem.。
 - 相关技能。[math-j03-nonlocal-balayage-exit-measure](../../../../math-j03-nonlocal-balayage-exit-measure/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。Context only: its one- and two-dimensional tempered-stable numerical mean-exit schemes require specified Levy generators and do not certify general exit distributions.。版本 arXiv:1811.01634v2 (2019-10-21)。页码或卷页 9。 [主来源](https://arxiv.org/abs/1811.01634)
+
 ## Proper two-sided exits of a Lévy process
 
 - 原件 a94dc94995ca25259fdecac085e4c42e42df65fc685157d1a6242f91257d574f。2015 manuscript/PDF version without identifier on inspected title page。物理页 1, 2。
@@ -1798,6 +1878,10 @@
 - 已有技能。Characterizes when two-sided Lévy exits are proper and studies support properties of lower/upper exit times from bounded annuli.。
 - 适用范围。The qualitative result is for Lévy processes and two-sided annular exits; it does not calculate a general exit landing measure or replace process-specific hypotheses.。
 - 相关技能。[math-j03-nonlocal-balayage-exit-measure](../../../../math-j03-nonlocal-balayage-exit-measure/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。Context only: qualitative two-sided exits of one-dimensional Levy processes do not furnish an exit-location measure computation or nonlocal Dirichlet certificate.。版本 arXiv:1511.07755v1 (2015-11-24)。页码或卷页 6。 [主来源](https://arxiv.org/abs/1511.07755)
 
 ## Doubly Damped Stochastic Parallel Translations and Hessian Formulas
 
@@ -2059,6 +2143,10 @@
 - 适用范围。This operator-Banach-space counterexample is not a convex concentration result; its theorem is preprint-only and requires independent proof checking before reliance.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Preprint Walsh-Hadamard operator-cotype counterexample. operator-Banach-space cotype is separate from convex concentration and no active K05 assertion depends on it.。版本 arXiv:2609.19731v1 (17 Sep 2026. 4 pages)。页码或卷页 4。 [主来源](https://arxiv.org/abs/2609.19731)
+
 ## A Note on Faces of Convex Sets
 
 - 原件 b680fe0981e23cc2d849e16da156f65db0722cbf532b91032fee38959e5efca2。author manuscript, 2024 (no arXiv/version identifier on consulted page)。物理页 1, 2。
@@ -2066,6 +2154,10 @@
 - 邻近材料。The article develops relative algebraic interiors and faces of convex sets, including applications to spaces of probability measures, avoiding failures of relative interior in infinite dimensions.。
 - 适用范围。Deterministic convex-geometry facts do not give probabilistic concentration, and no product/Gaussian reference measure or Lipschitz tail conclusion is supplied.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Deterministic relative-algebraic-interior and faces theory, including probability-measure spaces. no probabilistic reference measure or Lipschitz tail conclusion for K05.。版本 local author manuscript (18 pages). published J. Convex Analysis 32 (2025), 901-919, DOI 10.68381/jca32046。页码或卷页 18。 [主来源](https://doi.org/10.68381/jca32046)
 
 ## A Robust Version of Convex Integral Functionals
 
@@ -2083,6 +2175,10 @@
 - 适用范围。These are combinatorial selector and cover results, not direct convex concentration; retain p-smallness, support-size and density conditions.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Selector-process, fractional-cover rounding, and Bernoulli Sudakov-minoration results. no K05 convex-distance/Lipschitz-tail component is used.。版本 25-page local 2024 manuscript. canonical arXiv:2412.03540v2 (6 Sep 2026. full STOC '25 version), not byte-compared。页码或卷页 25。 [主来源](https://arxiv.org/abs/2412.03540)
+
 ## AI’s Solution of Conjecture 9.1
 
 - 原件 1f5865b792fd628dac4e3d5f357bec6b21b55ef8e0917142d116caf1e09e31bd。undated author manuscript, 2026 (no archival identifier on consulted page)。物理页 1, 2。
@@ -2099,6 +2195,10 @@
 - 适用范围。A free transport inequality for spectral measures is distinct from K05’s classical product/Gaussian convex concentration; potential and ensemble assumptions cannot be omitted.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Free transport-entropy inequalities and beta-ensemble concentration under random-matrix-potential conditions. not classical product/Gaussian K05 concentration.。版本 local arXiv:1204.3208v2 (11 Sep 2012. PDF dated 31 Oct 2018). published Probab. Theory Relat. Fields 159 (2014), 329-356。页码或卷页 22。 [主来源](https://arxiv.org/abs/1204.3208)
+
 ## Generalized Talagrand Inequality for Sinkhorn Distance using Entropy Power Inequality
 
 - 原件 1637f742201d6779b442d74c5e5971cf5c5ec1966b5131709ad8ee161782eb51。conference-style manuscript, 2021 (no arXiv/version identifier on consulted page)。物理页 1, 2。
@@ -2106,6 +2206,10 @@
 - 邻近材料。The paper derives HWI-type and Talagrand-type inequalities for entropic optimal transport/Sinkhorn distance using entropy-power arguments, including stated strongly log-concave extensions.。
 - 适用范围。Its entropic transport cost and regularity hypotheses differ from classical W₂ product/Gaussian convex concentration; no direct replacement is justified.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Entropic-OT/Sinkhorn HWI and Talagrand-type inequalities. their regularized transport cost and hypotheses are not K05's classical product/Gaussian convex-concentration interface.。版本 2021 IEEE ITW conference manuscript (6-page local copy). published extension Entropy 24 (2022), 306, DOI 10.3390/e24020306。页码或卷页 6。 [主来源](https://doi.org/10.3390/e24020306)
 
 ## Mean Perimeter and Area of the Convex Hull of a Planar Brownian Motion in the Presence of Resetting
 
@@ -2115,6 +2219,10 @@
 - 适用范围。Geometric Brownian-resetting observables do not provide a convex concentration inequality; the planar/reset-rate model is specific.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Exact planar Brownian-resetting convex-hull observables. this model-specific geometry yields no convex concentration inequality.。版本 arXiv:2011.06668v2. published Phys. Rev. E 103, 022135 (2021)。页码或卷页 16。 [主来源](https://doi.org/10.1103/PhysRevE.103.022135)
+
 ## Model-Independent Upper Bounds for the Prices of Bermudan Options with Convex Payoffs
 
 - 原件 ae54cba29f26d2bb21be8289e45467a3db146bd43ca6a19c3fd34a1c24d1a8fe。author manuscript dated 19 Jun 2026。物理页 1, 2。
@@ -2122,6 +2230,10 @@
 - 邻近材料。Under convex order μ≤cxν and a dispersion assumption on atom-free marginals, the manuscript solves a two-date robust Bermudan upper-bound problem and notes that extra filtration randomization can be necessary.。
 - 适用范围。Convex payoff/model-free martingale pricing is not a concentration inequality; the two-time, dispersion and marginal-law assumptions are central.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Two-date model-free Bermudan pricing under convex order and the Dispersion Assumption. convex payoffs do not furnish a K05 concentration theorem.。版本 arXiv:2503.13328v3 (17 Jun 2026. 55 pages)。页码或卷页 55。 [主来源](https://arxiv.org/abs/2503.13328)
 
 ## Note on a Conjecture of Talagrand: Expectation Thresholds vs. Fractional Expectation Thresholds
 
@@ -2131,6 +2243,10 @@
 - 适用范围。Expectation thresholds and selector covers are combinatorial product-measure questions, not the K05 convex-distance or convex-Lipschitz concentration interface.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Finite-cube expectation-threshold/fractional-threshold reduction via selector processes. distinct from K05 convex-distance and convex-Lipschitz concentration.。版本 arXiv:2412.00917v1 (1 Dec 2024. 3 pages)。页码或卷页 3。 [主来源](https://arxiv.org/abs/2412.00917)
+
 ## On a Conjecture of Talagrand on Selector Processes and a Consequence on Positive Empirical Processes
 
 - 原件 019e08b7720b70776c1c4e338f1b7c4722f26ab2367cf15e26b109175024ce81。author manuscript, 2022 (no arXiv/version identifier on consulted page)。物理页 1, 2。
@@ -2138,6 +2254,10 @@
 - 邻近材料。The paper claims a Bernoulli-p selector-process analogue of a Gaussian half-space covering result and a consequence for general positive empirical processes.。
 - 适用范围。Selector processes are not K05 convex concentration. Any use needs the paper’s nonnegative weights, Bernoulli-p law and its exact cover conclusion.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Bernoulli-p selector-process/positive-empirical-process result. it supplies neither a product/Gaussian convex-distance inequality nor an active K05 dependency.。版本 arXiv:2204.10309v2 (22 Jan 2024). final 22-page version。页码或卷页 22。 [主来源](https://arxiv.org/abs/2204.10309)
 
 ## On Talagrand’s Convexity Conjecture
 
@@ -2170,6 +2290,10 @@
 - 邻近材料。For mean-field Gibbs particle systems associated with flat-convex energy, the note states uniform-in-N log-Sobolev inequalities and consequent long-time concentration, building a Poincaré input into an earlier defective LSI.。
 - 适用范围。Mean-field Gibbs measures are not independent products or standard Gaussians; K05 cannot be applied absent a separately verified concentration transfer and all energy assumptions.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Uniform log-Sobolev/concentration statement for flat-convex mean-field Gibbs particles. dependent Gibbs laws require a separate transfer before any K05 use.。版本 arXiv:2408.03283v2 (12 Aug 2024. 17 pages)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2408.03283)
 
 ## On the Sharp Weak-Type Inequality for Riesz Transforms
 
@@ -2613,6 +2737,10 @@
 - 适用范围。These results distinguish WSF from FSF and impose the stated dimension or vertex-transitive/general-graph conditions. They are not generic induced-subgraph recurrence assertions.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。published source for induced-component graph I_G(H), its WSF/FSF resampling identities, and the boundary that these are not raw-forest statements。版本 Annales de l’Institut Henri Poincaré, Probabilités et Statistiques 56(4) (2020), 2732–2744。页码或卷页 13。 [主来源](https://rdlyons.pages.iu.edu/pdf/induced-pub.pdf)
+
 ## Interlacements and the Wired Uniform Spanning Forest
 
 - 原件 817dafd0a8f0e09534835885af6c87f9fb1263a2c0e2b7e488f8b83f8bf2c948。Tom Hutchcroft manuscript; version/date not visible on the inspected opening pages.。物理页 1, 2。
@@ -2642,6 +2770,10 @@
 - 已有技能。The paper gives combinatorial and algebraic treatments of a minor-determinant identity for graph Laplacians, using all-minors matrix-tree enumeration of rooted spanning forests and discussing electrical-network and self-similar-graph connections.。
 - 适用范围。This is an exact finite-graph determinant identity; it does not establish an infinite-volume UST/USF limit or a random-network recurrence theorem.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。finite rooted-forest all-minors/electrical determinant interface. general reconstruction and higher-terminal identities remain conjectural。版本 DMTCS Proceedings vol. AK, FPSAC 2009, 847–858。页码或卷页 12。 [主来源](https://dmtcs.episciences.org/en/articles/2699)
 
 ## The Component Graph of the Uniform Spanning Forest: Transitions in Dimensions 9, 10, 11, …
 
@@ -2673,6 +2805,10 @@
 - 适用范围。This is a Z^d, d≥3, independence and everywhere-percolating-set result. It does not resolve corresponding arbitrary-Cayley-graph questions or remove the thinning/independence hypotheses.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。preprint dependency for the Z^d (d>=3) everywhere-percolating-base plus independently thinned-WUSF connectivity/transience augmentation, not an arbitrary-Cayley-graph result。版本 arXiv:2311.09183v1, submitted 15 Nov 2023。页码或卷页 10。 [主来源](https://arxiv.org/abs/2311.09183)
+
 ## Uniform Spanning Forests of Planar Graphs
 
 - 原件 b0b28509f05baaa418e00cd0cf8cb58ca16dc5e22ef738a37bcac61bf1fe3f15。Tom Hutchcroft and Asaf Nachmias manuscript dated 24 Jan 2018; publication version not confirmed from inspected pages.。物理页 1, 2。
@@ -2681,6 +2817,10 @@
 - 适用范围。The proper plane embedding, bounded degree/codegree, transience, and hyperbolic-circle-packing metric are essential; this does not yield connectivity for all planar graphs.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。published planar FUSF-connectivity/WUSF-one-endedness context. its proper-plane and bounded local-geometry hypotheses remain non-transferable。版本 Forum of Mathematics, Sigma 7 (2019), e29. local arXiv:1603.07320v2。页码或卷页 39。 [主来源](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/uniform-spanning-forests-of-planar-graphs/D8C780B41C32A6C7DCBC619A8A8CC4B5)
+
 ## Universality of High-Dimensional Spanning Forests and Sandpiles
 
 - 原件 d5a4c15a73698fdf69379688f8a58707b17b852c83225d38b4029f54758afdcf。arXiv:1804.04120v2 (30 May 2019); manuscript dated 31 May 2019.。物理页 1, 2。
@@ -2688,6 +2828,10 @@
 - 已有技能。For a broad class including transitive graphs of at least quintic volume growth and bounded-degree nonamenable graphs, the paper states mean-field WUSF behavior, including spectral/walk dimensions and intrinsic/extrinsic past exponents, with Abelian-sandpile avalanche consequences.。
 - 适用范围。The stated high-dimensional growth or nonamenability hypotheses, the WUSF object, and the definition of a vertex’s past must be preserved; no universal result for lower-dimensional or arbitrary graphs follows.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。WUSF high-dimensional exponent, capacity, and spectral-dimension method with controlled-stationary-measure/bubble/metric hypotheses preserved。版本 arXiv:1804.04120v2 (30 May 2019), accepted author version. Probability Theory and Related Fields 176 (2020), 533–597。页码或卷页 61。 [主来源](https://arxiv.org/abs/1804.04120)
 
 ## Wired Cycle-Breaking Dynamics for Uniform Spanning Forests
 
@@ -3863,6 +4007,10 @@
 - 适用范围。It is restricted to the displayed isotropic, q-range, and projection assumptions, and does not establish all-law weak-to-strong moment comparisons.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。auxiliary Lq-centroid-body scope guard for C153。版本 29-page author-hosted manuscript. published Trans. AMS 367(7) (2015), pp. 4569–4593. equivalence not asserted。页码或卷页 29。 [主来源](https://doi.org/10.1090/S0002-9947-2015-06177-7)
+
 ## Modified Paouris Inequality
 
 - 原件 8ac983f044a2ff4b9642cd4b1ef561340253d0cef851ba17540d6de7bb637ac8。local 12-page paper, title and theorem pages inspected。物理页 1, 3, 4。
@@ -3894,6 +4042,10 @@
 - 已有技能。For the specified negative-concavity parameter r relative to p, it bounds Euclidean moments by the mean and weak moment and states small-ball consequences when centered.。
 - 适用范围。The r, p, centering, and convex-measure assumptions are necessary; it is not a uniform theorem for all log-concave or dependent laws.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。contextual convex-measure moment source, not a general C153/C154 closure。版本 published Electronic Journal of Probability 17 (2012), no. 101. supersedes arXiv:1207.6618。页码或卷页 19。 [主来源](https://doi.org/10.1214/EJP.v17-2150)
 
 ## Moments of Unconditional Logarithmically Concave Vectors
 
@@ -3927,6 +4079,10 @@
 - 适用范围。The general dimension-free concentration problem remains open in the source; preserve the exact Z_p enlargement and beta dependence.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。direct statement and scope source for the C153/C154 open interfaces。版本 2017 Springer conference contribution, Convexity and Concentration, pp. 525–539。页码或卷页 15。 [主来源](https://doi.org/10.1007/978-1-4939-7005-6_16)
+
 ## On the Convex Infimum Convolution Inequality with Optimal Cost Function
 
 - 原件 346b2d3999335d6121390b6103b35cc103e5810da739b7f16443f316eaf33f95。ALEA 14 (2017), published version。物理页 1, 3, 4。
@@ -3947,6 +4103,10 @@
 - 适用范围。The product and measure-class assumptions remain part of the result; it does not supply a universal ICI for arbitrary log-concave measures.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。direct CI-to-norm-deviation interface for C154。版本 Studia Mathematica 189(2) (2008), pp. 147–187。页码或卷页 41。 [主来源](https://doi.org/10.4064/sm189-2-5)
+
 ## On Zp-Norms of Random Vectors
 
 - 原件 197bb329b6356570f0b07e20d62b8812aba1f4b871dbc4dada52ad0a4f3854b9。arXiv:1711.02214v1, 2017-11-06。物理页 1, 3, 4。
@@ -3965,6 +4125,10 @@
 - 已有技能。The paper defines Orlicz centroid bodies and proves the corresponding Busemann--Petty type inequality for its stated convex-body setting.。
 - 适用范围。Its uniform-volume geometric centroid body differs from the probabilistic Z_p(mu) object. It alone does not provide probability concentration enlargement.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。auxiliary geometric Orlicz-centroid scope guard for C154。版本 published Journal of Differential Geometry 84(2) (2010), pp. 365–387。页码或卷页 23。 [主来源](https://doi.org/10.4310/jdg/1274707317)
 
 ## Some inequalities on general Lp-centroid bodies
 
@@ -3996,6 +4160,10 @@
 - 已有技能。Develops tail and order-statistic estimates for projections and sums of independent isotropic log-concave vectors, with matrix applications.。
 - 适用范围。Independence, isotropic normalization, the named norm/projection and the stated tail regime are essential; this is not a general concentration theorem for dependent log-concave vectors.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../../probability-logconcave-moment-geometry/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。auxiliary sum-of-vectors tail-estimate scope guard for C153。版本 local arXiv:1107.4070v1 (2011). later PLMS 108(3) (2014), pp. 600–637。页码或卷页 54。 [主来源](https://doi.org/10.1112/plms/pdt031)
 
 ## Transport inequalities for log-concave measures, quantitative forms and applications
 
@@ -4080,6 +4248,10 @@
 - 适用范围。The claimed constants and extension routes depend on the tree/boundary/model hypotheses; they cannot be imported to a general graph chain.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Retained tree variance-mixing and block-gap criterion under the stated boundary and parameter hypotheses.。版本 arXiv:math/0307336. Commun. Math. Phys. 250 (2004), 301–334。页码或卷页 32。 [主来源](https://arxiv.org/abs/math/0307336)
+
 ## Logarithmic Sobolev inequalities for finite spin systems and applications
 
 - 原件 3fb8a554db60988eaa442252dc614207256007a8bc655160e2da50f8eefe6a92。arXiv:1807.07765v2 (2019); Bernoulli 26(3) (2020), 1863–1890, DOI 10.3150/19-BEJ1172。物理页 1, 2。
@@ -4098,6 +4270,10 @@
 - 已有技能。Uses a dependency matrix norm below one as a sufficient rapid-mixing criterion for random-update and systematic-scan Glauber dynamics.。
 - 适用范围。The matrix must be the source’s dependency matrix and the applicable norm condition must be verified; no arbitrary influence estimate is interchangeable with it.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Retained dependency-matrix sufficient mixing conditions with random-update and full-scan clocks separated.。版本 arXiv:math/0702744v3 (27 Feb 2009). Ann. Appl. Probab. 19(1), 71–107 (2009)。页码或卷页 38。 [主来源](https://arxiv.org/abs/math/0702744)
 
 ## Mixing time for the Ising model: a uniform lower bound for all graphs
 
@@ -4128,6 +4304,10 @@
 - 已有技能。Develops complete spectral independence and field dynamics to bound Glauber spectral gaps for the stated antiferromagnetic two-spin uniqueness regimes.。
 - 适用范围。The tree-uniqueness slack, model parameterization, graph degree range and clock normalization must be retained; spectral independence is not automatic from correlation decay.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Retained spectral-independence and field-dynamics gap-transfer interface for the stated two-spin models.。版本 arXiv:2105.15005v3 (2021). SIAM J. Comput. publication (2023)。页码或卷页 62。 [主来源](https://arxiv.org/abs/2105.15005)
 
 ## Sharp Entrywise Perturbation Bounds for Markov Chains
 
@@ -4170,6 +4350,10 @@
 - 适用范围。An endpoint jump estimate requires the stated interpolation structure and operator hypotheses; a maximal or r-variation inequality alone does not imply it.。
 - 相关技能。[probability-martingale-stopping](../../../../probability-martingale-stopping/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Background on jump and variation inequalities. no current operational route invokes its endpoint theorem.。版本 arXiv:1808.04592 (published Math. Ann. 376, 2020, 797-819)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1808.04592)
+
 ## Disintegration of Gaussian Measures for Sequential Assimilation of Linear Operator Data
 
 - 原件 796f910fa30ea18868f95015ffff60ccc03d739afec5721b17244b399b03abf0。Travelletti and Ginsbourger, arXiv:2207.13581v1 (2022), 28 physical pages。物理页 1, 2。
@@ -4177,6 +4361,10 @@
 - 已有技能。Studies conditional Gaussian measures and sequential assimilation when observations are prescribed linear operators on function-space models.。
 - 适用范围。The source’s separable-Banach, operator-continuity and covariance assumptions are substantive; scalar covariance formulas do not establish the required operator conclusions.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Finite-rank Gaussian disintegration and sequential update under separable Banach, Gaussian, bounded-linear-observation, and finite-rank pushed-covariance assumptions.。版本 arXiv:2207.13581v1 (27 July 2022)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2207.13581)
 
 ## Fatou’s Lemma for Weakly Converging Probabilities
 
@@ -4186,6 +4374,10 @@
 - 适用范围。The joint lower envelope cannot be replaced by the pointwise liminf without added conditions; signed integrands require the paper’s extra lower-bound hypotheses.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Weak-varying-probability Fatou route using the joint index-and-nearby-point lower envelope and its stated signed lower-bound condition.。版本 arXiv:1206.4073v3 (21 November 2013)。页码或卷页 8。 [主来源](https://arxiv.org/abs/1206.4073)
+
 ## Fatou’s Lemma in Its Classical Form and Lebesgue’s Convergence Theorems for Varying Measures with Applications to Markov Decision Processes
 
 - 原件 859fbe2202e2d236b004b13ed039619266c708ec38925800209ce35f561033b4。Theory of Probability and its Applications 65(2) (2020), 270–291。物理页 1, 2。
@@ -4193,6 +4385,10 @@
 - 已有技能。Provides sufficient conditions for classical Fatou and Lebesgue convergence assertions for weakly or setwise converging measures with varying signed integrands.。
 - 适用范围。The required lower semiequicontinuity and negative-tail or envelope hypotheses are not consequences of weak convergence and must be verified separately.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Weak or setwise varying-measure Fatou and Lebesgue convergence criteria with the stated lower-semiconvergence and negative-tail or envelope hypotheses.。版本 Theory of Probability and its Applications 65(2) (2020), 270–291。页码或卷页 22。 [主来源](https://epubs.siam.org/doi/10.1137/S0040585X97T989945)
 
 ## Kantorovich problems and conditional measures depending on a parameter
 
@@ -4224,6 +4420,10 @@
 - 适用范围。It is a short course note. It does not give a general process-level tightness criterion or replace verification of the probability-space assumptions.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Background definitions and elementary concentration consequences of uniform integrability. no current source-specific convergence interface depends on it.。版本 Eric A. Carlen, Rutgers Math 501 notes, 11 October 2014。页码或卷页 6。 [主来源](https://sites.math.rutgers.edu/~carlen/501F14/vitali.pdf)
+
 ## On the Skorokhod topology
 
 - 原件 562aa49cafed1e74e6186928377af733a99163f66c8025a680b7cd2f9f506506。Adam Jakubowski, Annales de l'I.H.P. Probabilités et Statistiques 22(3) (1986), pp. 263–285, 24 physical pages。物理页 1, 2。
@@ -4242,6 +4442,10 @@
 - 已有技能。This identifies a filtration-specific convergence notion that can be checked only after the sigma-fields and conditional-expectation processes are fixed.。
 - 适用范围。It does not equate marginal weak convergence with filtration convergence, and its convergence definition is not a substitute for a coupling argument.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Theorem 1 weak-filtration convergence route on a common space with right-continuous nested filtrations, UI martingale part, and continuous integrable finite-variation part.。版本 Séminaire de probabilités 35 (2001), 306–328。页码或卷页 24。 [主来源](https://www.numdam.org/item/SPS_2001__35__306_0/)
 
 ## Pathwise approximations of processes based on the fine structure of their filtrations
 
@@ -4278,6 +4482,10 @@
 - 适用范围。A representation on an auxiliary probability space is not a pathwise assertion about the original variables. Separability and mapping assumptions remain essential.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Varying-separable-metric-space weak-convergence representation route, limited to the source's Borel maps and a new common probability space.。版本 arXiv:1309.6940v1 (26 September 2013)。页码或卷页 11。 [主来源](https://arxiv.org/abs/1309.6940)
+
 ## The Martingale Problem Method Revisited
 
 - 原件 c16b91ee97ccd0ff62c17e3cca16f165581dde1189f34cd4c678beef85e69da5。arXiv:2108.11930v1 (2021), 38 physical pages。物理页 1, 2。
@@ -4285,6 +4493,10 @@
 - 已有技能。Formulates abstract martingale-problem criteria for convergence and for identifying weak stochastic-process limits beyond Markov and càdlàg settings.。
 - 适用范围。A use requires the selected determining test family, law convergence, continuity and uniform-integrability conditions; weak convergence by itself does not pass the martingale tests.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Control-free weak process-law martingale-problem identification with a determining test family, continuity, joint UI, and vanishing approximate identities.。版本 arXiv:2108.11930v1 (24 August 2021)。页码或卷页 38。 [主来源](https://arxiv.org/abs/2108.11930)
 
 ## Tightness criteria for laws of semimartingales
 
@@ -4305,6 +4517,10 @@
 - 适用范围。The conclusion requires the paper's shift-tightness and convolution structure. It is not a generic criterion for arbitrary random measures.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Random finite-measure tightness through rare integrable modifications and relatively compact expected measures, with the source's Polish-space and total-mass conditions.。版本 Probability and Mathematical Statistics 9(1) (1988), 95–114。页码或卷页 20。 [主来源](https://www.math.uni.wroc.pl/~pms/files/9.1/Article/9.1.6.pdf)
+
 ## Uniform Fatou’s Lemma
 
 - 原件 a3fc746599610cfa08144b61d415f4061bb5b8b2f8b852f94083f01d19ba2e0a。Eugene A. Feinberg, Pavlo O. Kasyanov, Michael Z. Zgurovsky, arXiv:1504.01796v1, 8 April 2015, 14 physical pages。物理页 1, 2。
@@ -4312,6 +4528,10 @@
 - 已有技能。The source supports a scoped uniform-integral inequality when the stated total-variation and well-defined-integral conditions hold.。
 - 适用范围。The abstract itself notes that weakening total variation fails. This cannot be transferred to merely weakly convergent measures.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Uniform-over-measurable-sets Fatou route under total-variation convergence, retaining the theorem's from-below and negative-tail conditions.。版本 arXiv:1504.01796v1 (8 April 2015)。页码或卷页 14。 [主来源](https://arxiv.org/abs/1504.01796)
 
 ## Uniform Integrability Notes
 
@@ -4347,6 +4567,10 @@
 - 已有技能。This is a broad supporting source for the existing weak-convergence skill.。
 - 适用范围。Use requires selecting and verifying the particular metric-space or path-space theorem. The contents page does not constitute a proof audit of each statement.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。General lecture-note background on Portmanteau, mapping, tightness, and representation results. no current source-specific interface is routed to this text.。版本 Serik Sagitov lecture notes, last updated 21 July 2020。页码或卷页 47。 [主来源](https://arxiv.org/abs/2007.10293)
 
 ## A Method of Disaggregation for Bounding Probabilities of Boolean Functions of Events
 
@@ -4956,6 +5180,10 @@
 - 适用范围。The asymptotic recurrences depend on the paper's domain-of-attraction and regular-variation hypotheses. They are not finite-n guarantees for arbitrary IID distributions or nonidentical inputs.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。historical/background source retained for scope and version context. no current theorem interface invoked。版本 arXiv:2602.18756v2。页码或卷页 45。 [主来源](https://arxiv.org/html/2602.18756v2)
+
 ## Non-Adaptive Matroid Prophet Inequalities
 
 - 原件 761aa6034b65d96bbd7843e7aac79c3eb92773c60ea7d0129258cfa1de38e096。arXiv:2011.09406v1, 18 Nov 2020, 14 physical pages。物理页 1, 5, 12。
@@ -4988,6 +5216,10 @@
 - 适用范围。Its constants depend on L, the random-element or standard model, and the listed arrival/correlation assumptions. They cannot be moved to unrelated resource constraints.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。fixed-order rank-L random-element OCRS Theorem 3.2 interface only。版本 2403.05378v3。页码或卷页 67。 [主来源](https://arxiv.org/abs/2403.05378)
+
 ## Online Stochastic Max-Weight Matching: Prophet Inequality for Vertex and Edge Arrival Models
 
 - 原件 40b18f4a8b2c018daf136b5f79bca759d83229d31e944959c191737e18f0528c。local manuscript dated 27 Feb 2020, 29 physical pages。物理页 1, 3, 4, 5。
@@ -5019,6 +5251,10 @@
 - 适用范围。The reduction uses its downward-closed feasibility relaxation and ex-ante benchmark. It does not certify a guarantee for a policy under another relaxation or arrival model.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。same-family and same-arrival-model ex-ante prophet to OCRS bridge only。版本 1806.09251v1。页码或卷页 16。 [主来源](https://arxiv.org/abs/1806.09251)
+
 ## Optimal Stopping and Applications
 
 - 原件 d4c0c58ed653e69069068673f119cfe309b8eb7acb38bcf9526ba4d539cf3434。Thomas S. Ferguson author-hosted complete collection, 155 physical pages; no edition marker。物理页 1, 2。
@@ -5043,6 +5279,10 @@
 - 适用范围。The source requires its polymatroid representation, independent nonnegative values, and its offline optimum equivalence. Its thresholds cannot be reused outside those assumptions.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。historical/background source retained for scope and version context. no current theorem interface invoked。版本 Algorithms—ESA 2015, LNCS 9294, pp. 437–449, DOI 10.1007/978-3-662-48350-3_37。页码或卷页 13。 [主来源](https://doi.org/10.1007/978-3-662-48350-3_37)
+
 ## Posted Price Mechanisms and Optimal Threshold Strategies for Random Arrivals
 
 - 原件 eb8d27610e65b2183a235fd8c7bfe7247900ac44fd6b5c7ea1ab7c3b5598b691。Mathematics of Operations Research 46 (2021), 1452–1478。物理页 1, 4, 5, 8。
@@ -5066,6 +5306,10 @@
 - 已有技能。It gives constant-factor matching prophet inequalities when each independent edge distribution is accessed through one sample and uses a sample-induced greedy threshold construction.。
 - 适用范围。The information model and matching arrival rules are essential. A sample-based guarantee does not yield a known-distribution result or cover dependent edge values.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。rank-tagged single-sample general-graph matching welfare interface only。版本 2104.02050v2。页码或卷页 15。 [主来源](https://arxiv.org/abs/2104.02050)
 
 ## Prophet Inequalities Require Only a Constant Number of Samples
 
@@ -5121,6 +5365,10 @@
 - 适用范围。The 0.688 and matching claims keep their random-order arrival, independence, discrete/tie, and matching-specific conditions. Local draft identity is not independently published here.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。constant-rate single-choice prophet-secretary activation interface only。版本 2411.01191v1。页码或卷页 35。 [主来源](https://arxiv.org/abs/2411.01191)
+
 ## Recent Developments in Prophet Inequalities
 
 - 原件 e51accc23aff4c1ac4dd40110c19b3e3ac6997a3117f261168634d17c1af1ece。local 10-page survey PDF created 2019; no issue metadata visible。物理页 1, 2。
@@ -5161,6 +5409,10 @@
 - 适用范围。The benchmark is the expected sample maximum and the policy permits the paper’s multiple stopping and randomization convention; it is not an OCRS or a general online allocation result.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。finite-horizon k-choice maximum-reward stopping interface with atom guard。版本 Journal of Applied Probability 37(4) (December 2000), pp. 1084–1091. complete institution-hosted journal copy.。页码或卷页 8。 [主来源](https://doi.org/10.1239/jap/1014843085)
+
 ## Splitting Guarantees for Prophet Inequalities via Nonlinear Systems
 
 - 原件 2f16fa163ba67d72e9c5cdf7bcea8b436698e290c60ae6b8c749348a9512dd68。arXiv:2406.17767v2, 17 Apr 2025, 39 physical pages。物理页 1, 2。
@@ -5188,6 +5440,10 @@
 - 已有技能。The paper states tight resource-copy complexity orders for block-threshold and single-threshold policies in the single-choice model.。
 - 适用范围。Copies augment the instance while the comparator remains a single original instance; these rates do not directly become ordinary competitive ratios.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。resource-augmentation/copies route retained as proof-held context。版本 Mathematics of Operations Research 51(1) (2026), pp. 641–665, DOI 10.1287/moor.2024.0684。页码或卷页 33。 [主来源](https://doi.org/10.1287/moor.2024.0684)
 
 ## The Competitive Ratio of Threshold Policies for Online Unit-density Knapsack Problems
 
@@ -5220,6 +5476,10 @@
 - 适用范围。It is a cost-minimizing matching model with its own distributional assumptions, not a reward-maximizing prophet inequality or an arbitrary OCRS.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。historical/background source retained for scope and version context. no current theorem interface invoked。版本 2210.03166v3。页码或卷页 84。 [主来源](https://arxiv.org/abs/2210.03166)
+
 ## Tight Guarantees for Multi-unit Prophet Inequalities and Online Stochastic Knapsack
 
 - 原件 9138080d52517d945006ee2941e9f77d09a7c37a79fc37fcf9b393e298891119。local 66-page manuscript; inspected title and abstract。物理页 1, 2。
@@ -5240,6 +5500,10 @@
 - 适用范围。The guarantee is for static thresholds under random permutation arrival and its stated benchmark, not fixed-order or adaptive-threshold selection.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。random-order static-threshold gamma_k interface and stockout conjecture boundary。版本 Operations Research 71(5) (2023), pp. 1777–1788, DOI 10.1287/opre.2022.2419。页码或卷页 46。 [主来源](https://doi.org/10.1287/opre.2022.2419)
+
 ## Tightness without Counterexamples: A New Approach and New Results for Prophet Inequalities
 
 - 原件 c85b3d02ba8c0e29aad96e6c5c127536a8943eb5a23ac949f1f0dfe01161b0f7。arXiv:2205.00588v5, 13 Mar 2025, 59 physical pages。物理页 1, 2。
@@ -5247,6 +5511,10 @@
 - 已有技能。It proposes a type-coverage optimization/dual route for deriving tight prophet ratios in its designated models.。
 - 适用范围。The optimization formulation is source-model-specific and needs its feasibility and duality hypotheses before reuse as a lower-bound construction.。
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。IID k=1 recurrence/limit and finite-flow LP interfaces only。版本 arXiv:2205.00588v5。页码或卷页 59。 [主来源](https://arxiv.org/html/2205.00588v5)
 
 ## Light-tailed asymptotics of stationary tail probability vectors of Markov chains of M/G/1 type
 
@@ -6031,6 +6299,10 @@
 - 适用范围。This is a continuous-time weakly self-avoiding walk renormalisation-group theorem. It does not establish the corresponding claim for ordinary nearest-neighbour planar SAW.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Small-coupling continuous-time weak-SAW susceptibility/RG method on Z^4 only. it is not a strict SAW or planar SLE result.。版本 Exact artifact arXiv:1403.7422v2 (25 November 2014), 63 pages. published in Communications in Mathematical Physics 337(2), 817–877 (2015), DOI 10.1007/s00220-015-2352-6. journal-file equivalence was not compared.。页码或卷页 63。 [主来源](https://arxiv.org/abs/1403.7422v2)
+
 ## New Lower Bounds on the Self-Avoiding-Walk Connective Constant
 
 - 原件 4bbc701b44c6b5cf3455f0dcb4935b71a3f95db9933ffcc6a96dcccc17059163。local 35-page 1993 manuscript PDF by Hara, Slade and Sokal。物理页 1, 2, 3。
@@ -6049,6 +6321,10 @@
 - 已有技能。For the uniform hexagonal-lattice SAW, the source gives a quantitative high-probability displacement bound and a bridge-height decay input.。
 - 适用范围。The quantitative constants and honeycomb geometry are specific. The result does not identify a scaling limit or apply to Z^d without a separate transfer theorem.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Published honeycomb quantitative sub-ballisticity and critical bridge-tail method, limited to its lattice and integer-threshold formulation. cited scope only.。版本 arXiv:2310.17299v1 (26 October 2023). published in Annals of Probability 54(3), 1109–1125 (2026), DOI 10.1214/24-AOP1730.。页码或卷页 21。 [主来源](https://doi.org/10.1214/24-AOP1730)
 
 ## Quantitative sub-ballisticity of self-avoiding walk on Z^d
 
@@ -6091,6 +6367,10 @@
 - 适用范围。The finite hypercube has a specific critical scale and lambda-dependent definition. It does not prove infinite-lattice connective-constant asymptotics.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Finite high-dimensional hypercube SAW generating-function, Tauberian, and lace-expansion method, limited to the stated dilute finite-graph range.。版本 Exact artifact arXiv:2108.03682v2 (13 May 2022), 45 pages. published in Random Structures & Algorithms, DOI 10.1002/rsa.21117.。页码或卷页 45。 [主来源](https://arxiv.org/abs/2108.03682v2)
+
 ## Self-avoiding walks and amenability
 
 - 原件 37bfbea410ab03d473fb65faa3f4133ead27caa9003e56e7326e2a95dfe1186d。local 27-page PDF by Grimmett and Li。物理页 1, 2, 9。
@@ -6121,6 +6401,10 @@
 - 适用范围。The identities depend on the cubic or bipartite-cubic transformation. They do not define a general SAW graph transformation theorem.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Published Fisher-decoration transformation identities for cubic/colored bipartite graph SAW. cited as scoped transformation context.。版本 arXiv:1208.5019v1 (24 August 2012). published in Electronic Journal of Combinatorics 20(3) (2013), P47, DOI 10.37236/2659.。页码或卷页 15。 [主来源](https://doi.org/10.37236/2659)
+
 ## Strict Inequalities for Connective Constants of Transitive Graphs
 
 - 原件 d6e97e8cc626ab63ff78c9e71341ac334f6c085538c5a6699ae1291a7ba60b70。local 37-page PDF by Grimmett and Li。物理页 1, 2, 8。
@@ -6128,6 +6412,10 @@
 - 已有技能。The source proves strict decreases for stated nontrivial quotient operations and strict increases for stated quasi-transitive edge additions.。
 - 适用范围。The operations, transitivity and quasi-transitivity hypotheses are part of the theorem. It cannot be used for arbitrary graph perturbations.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Published strict-monotonicity methods for transitive-graph connective constants, including the recorded short proof-sketch branch. cited scope only.。版本 arXiv:1301.3091v2 (24 April 2014). published in SIAM Journal on Discrete Mathematics 28(3), 1306–1333 (2014), DOI 10.1137/130926098.。页码或卷页 37。 [主来源](https://doi.org/10.1137/130926098)
 
 ## The connective constant of the honeycomb lattice equals sqrt(2+sqrt(2))
 
@@ -6169,6 +6457,10 @@
 - 已有技能。Under its virtually indicable-group, invariance and weight conditions, the source compares weighted SAW and bridge constants and proves a continuity result.。
 - 适用范围。Unbounded support requires the paper's generalized length condition. The theorem does not cover arbitrary weighted infinite graphs.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Published weighted bridge/connective-constant equality and continuity results under explicit graph/weight hypotheses. cited scope only.。版本 arXiv:1804.05380v2 (5 June 2019). published in Journal of Algebraic Combinatorics 52, 77–102 (2020), DOI 10.1007/s10801-019-00895-6.。页码或卷页 27。 [主来源](https://doi.org/10.1007/s10801-019-00895-6)
 
 ## A probabilistic look at conservative growth-fragmentation equations
 

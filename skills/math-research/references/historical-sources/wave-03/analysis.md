@@ -1470,6 +1470,10 @@
 - 适用范围。Its hypotheses are dyadic, disjoint rectangles and its exponent range; it does not by itself cover arbitrary frequency geometries.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Adjacent context only: bilinear disjoint-dyadic-rectangle theorem does not transfer to G04's scalar route.。版本 arXiv:1808.06534v1 (2018), archived preprint。页码或卷页 29。 [主来源](https://arxiv.org/abs/1808.06534)
+
 ## Bilinear Rubio de Francia inequalities for collections of non-smooth squares
 
 - 原件 7026fa5ae08dbe07e15fed7d85f909bf393ca76c77c1f0b808da453adfeb87f6。arXiv:1712.07983v2 (20 Jun 2018)。物理页 1, 2。
@@ -1477,6 +1481,10 @@
 - 已有技能。For disjoint dyadic frequency squares, states Lp x Lq to Ls bounds for a bilinear Rubio de Francia l^r square operator in the displayed exponent range, uniformly in the collection.。
 - 适用范围。This is bilinear and restricted to disjoint dyadic squares and stated r,p,q,s ranges; it cannot be substituted for a scalar/general-interval Rubio claim.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Adjacent context only: bilinear non-smooth-square operator and exponent range do not provide the scalar G04 route.。版本 arXiv:1712.07983v2 (20 Jun 2018), archived preprint。页码或卷页 23。 [主来源](https://arxiv.org/abs/1712.07983)
 
 ## Borderline weak type estimates for singular integrals and square functions
 
@@ -1486,6 +1494,10 @@
 - 适用范围。The exact Orlicz/maximal expression and weight assumptions are essential; this is not an unweighted L^1 or universal square-function conclusion.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Published endpoint/square-function context only. its weighted weak-type hypotheses are not an operative G04 source.。版本 arXiv:1505.01804v2 (26 May 2015). published Bull. London Math. Soc. 48(1) (2016), 63–73。页码或卷页 13。 [主来源](https://academic.oup.com/blms/article/48/1/63/2849712)
+
 ## Extensions of Rubio de Francia's extrapolation theorem in variable Lebesgue space and application
 
 - 原件 4ac29085b535c5d35963c84df43314ae83cd83db43fbdca2bfaa22e0292fd0bd。arXiv:1407.5216v1 (19 Jul 2014)。物理页 1, 2。
@@ -1493,6 +1505,10 @@
 - 已有技能。Develops a Rubio de Francia extrapolation variant for variable Lebesgue spaces and lists applications to singular, rough-kernel, fractional maximal, spherical, and Bochner–Riesz operators.。
 - 适用范围。The extension relies on variable-exponent assumptions and only supports that specialized extrapolation scope, not an unrestricted Rubio square-function claim.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Context only: variable-exponent extrapolation assumptions are not an operative G04 claim source.。版本 arXiv:1407.5216v1 (19 Jul 2014), archived preprint。页码或卷页 12。 [主来源](https://arxiv.org/abs/1407.5216)
 
 ## Extrapolation and Factorization of Matrix Weights
 
@@ -1510,6 +1526,10 @@
 - 适用范围。The extrapolation is multilinear and off-diagonal; it must not be cited as an unrestricted scalar square-function extrapolation theorem.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Context only: multilinear off-diagonal Hardy-space extrapolation is not an operative G04 source.。版本 arXiv:1903.01593v1 (4 Mar 2019), archived preprint。页码或卷页 17。 [主来源](https://arxiv.org/abs/1903.01593)
+
 ## On the Hörmander classes of bilinear pseudodifferential operators
 
 - 原件 cfee6391ffc4db060e2959f64644900f4e1647daac32568a7bc6ac132fb5d788。arXiv:0909.4734v2 (5 Jan 2010)。物理页 1, 2。
@@ -1526,6 +1546,10 @@
 - 适用范围。Its time-lagged parabolic fractional setting is narrower than a generic scalar extrapolation claim; no transfer to the square-function route is asserted.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Context only: parabolic, time-lagged extrapolation. no operative G04 claim binding uses it.。版本 arXiv:2503.19393v1 (25 Mar 2025), archived preprint。页码或卷页 30。 [主来源](https://arxiv.org/abs/2503.19393)
+
 ## Recent Results on Matrix Weighted Norm Inequalities
 
 - 原件 5249d49b1dd1a654eedcd6c80b48938b1c083a3f7c964cacf38ca158aad1fc71。arXiv:2304.03887 (2025 manuscript copy)。物理页 1, 2。
@@ -1533,6 +1557,10 @@
 - 已有技能。This overview surveys matrix-weighted norm inequalities, with emphasis on convex-body sparse domination, Rubio de Francia extrapolation, and Jones factorization, and compares them with scalar theory.。
 - 适用范围。It is a survey and concerns matrix weights; theorem constants and hypotheses must be taken from the cited primary results, not inferred from this overview.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Context only: matrix-weight survey. no theorem or constant is imported by the operative G04 claim.。版本 arXiv:2304.03887, archived 2025 manuscript copy (local record has no arXiv revision tag)。页码或卷页 30。 [主来源](https://arxiv.org/abs/2304.03887)
 
 ## Rescaled extrapolation for vector-valued functions
 
@@ -1542,6 +1570,10 @@
 - 适用范围。This is an extrapolation theorem under UMD and Muckenhoupt hypotheses; it does not establish a scalar Rubio square-function endpoint outside those assumptions.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Context only: UMD Banach-function-space extrapolation is not an operative G04 claim source.。版本 arXiv:1703.06044v4 (24 Oct 2017), archived preprint。页码或卷页 21。 [主来源](https://arxiv.org/abs/1703.06044)
+
 ## Sharp Weighted Estimates for Classical Operators
 
 - 原件 eee55ceb6feae923be85a3571fcd431e249e86fb920030de67796ec3f811ac05。arXiv:1001.4254v2 (13 Mar 2011)。物理页 1, 2。
@@ -1549,6 +1581,10 @@
 - 已有技能。The paper treats sharp weighted estimates for classical singular operators and related square/maximal/vector-valued operators in Muckenhoupt weight classes.。
 - 适用范围。The inspected pages identify the weighted-operator scope; individual sharp exponents and endpoint hypotheses require theorem-level citation before use.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Context only: broad weighted-operator treatment. no individual exponent or endpoint is imported by G04.。版本 arXiv:1001.4254v2 (13 Mar 2011), archived preprint。页码或卷页 39。 [主来源](https://arxiv.org/abs/1001.4254)
 
 ## The maximal Beurling transform associated with squares
 
@@ -1565,6 +1601,10 @@
 - 已有技能。For a countable Borel collection and a locally finite nonatomic Borel measure, states that nonnegative Carleson and sparse coefficient families are equivalent with the same constants.。
 - 适用范围。Atomlessness, countability, the coefficient formulation, and union/subcollection quantifiers are indispensable; this does not certify an unspecified TC-A4 square-function interface.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Sparse/Carleson coefficient equivalence for countable Borel collections under a locally finite nonatomic measure. it does not define the TC-A4 square function or certify its bound.。版本 arXiv:1709.10457v1 (29 Sep 2017. local PDF dated 17 Oct 2018), 5 pages。页码或卷页 5。 [主来源](https://arxiv.org/abs/1709.10457)
 
 ## Herglotz's Representation and Carathéodory's Approximation
 

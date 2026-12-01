@@ -319,6 +319,10 @@
 - 依赖与状态。Poisson expectation f(λ)=E H(N_λ)−log λ and its exponential error (PDF p. 2) / finite log expansion log(1+a) used with a=1 (PDF p. 7, (3.10)–(3.13)) / formal statement/version check only formal-version-citation-checked; numerical rational approximation only
 - 调用入口。[Poisson 调和区间](poisson-harmonic-enclosures.md)及[几何逼近与有效高度](mixed-log-height-audit.md)
 
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Published identity and cited scope checked. The archived copy's pp. 2, 4, and 7 were reread because the installed Poisson-harmonic enclosure cites the same finite formula: it supplies a finite rational approximation construction, while p. 2 expressly says its geometric speed is insufficient for an irrationality proof. No denominator/height, nonvanishing, or gamma-only irrationality gate is adopted by this version-only receipt.。版本 José A. Adell and Alberto Lekuona, Mathematics of Computation 89(325) (2020), 2553–2561, DOI 10.1090/MCOM/3528. the archived 8-page PDF is a pre-publication typeset copy with Volume 00/XXXX front matter, not the final published PDF.。页码或卷页 8。 [主来源](https://doi.org/10.1090/MCOM/3528)
+
 ### 40 · Rational approximations for the quotient of gamma values
 
 - 版本与身份。Kh. Hessami Pilehrood and T. Hessami Pilehrood, Indagationes Mathematicae (N.S.) 20(4) (2009), 583–601, DOI:10.1016/S0019-3577(09)80027-X; local source is arXiv:1010.0429v2, 2010-12-09, hash-verified (189,901 bytes). SHA-256 为 `66e1b1a2fee570a7e4f7d40543f1f630fc2dba2e40e451a18de3a272202eb437`。
@@ -400,12 +404,20 @@
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source studies finite analogues of Euler's constant in the finite-multiple-zeta setting and says real gamma irrationality remains unknown. The new Gregory links concern classical finite rational enclosures, not a transfer from this finite-ring framework. this remains scoped context.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025), published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281. Both archived copies identify the same 14-page preprint.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
 
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source studies finite analogues of Euler's constant in the finite-multiple-zeta setting and says real gamma irrationality remains unknown. The new Gregory links concern classical finite rational enclosures, not a transfer from this finite-ring framework. this remains scoped context. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025), published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281. Both archived copies identify the same 14-page preprint.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
 - 本机原文定位。local PDF p. 1 abstract; p. 2, Theorems 1–2 and inequalities (1.1)–(1.2)
 - 核对范围。For rational z&gt;0, Theorem 1 gives a simultaneous lower bound for approximation to (γ+log z,G_0(z)); in particular at least one member is irrational. Theorem 2 gives the corresponding disjunctive transcendence statement for algebraic z. At z=1 this concerns the pair (γ,δ=G_0(1)); it does not prove γ irrational/transcendental by itself. The height is H=max(\|p\|,\|q\|,\|r\|) and the exponent is H^(−3−ε), so this joint normalization must be retained.
 - 依赖与状态。Hermite–Padé approximants to 1, exp, and G_α, as identified immediately after Theorem 1 / Nesterenko linear-independence criterion for the quantitative statement / Shidlovskii E-function results for the qualitative joint statement / formal statement/version check only; no γ-only inference adopted formal-version-citation-checked; preserve only its disjunctive γ–G_0(z) scope
+
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Published identity and cited scope checked. Archived pp. 1–2 state only the joint alternatives for (gamma+log z, G_0(z)). at z=1 this is the pair (gamma, Gompertz constant), not a gamma-only statement. The cited Hermite–Pade/E-function framework is not a currently adopted finite skill component, so no preprint proof dependency or new gate is promoted here.。版本 Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI 10.1307/mmj/1339011525. archived PDF is the 16-page prepublication dated 2011-03-05, not the 2012 published version.。页码或卷页 16。 [主来源](https://doi.org/10.1307/mmj/1339011525)
 
 ### 34 · On the Uniqueness of Ein(1) among Linear Combinations of the Euler-Mascheroni and Euler-Gompertz Constants
 

@@ -9,12 +9,20 @@
 - 邻近材料。It gives a direct analytic-symbol construction for weighted Bergman projection asymptotics on a strictly pseudoconvex domain with real-analytic strictly plurisubharmonic weight.。
 - 适用范围。The complex-analytic domain and weight hypotheses do not make it a measurable selection or finite-dimensional supremum method.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Semiclassical analytic Bergman-projection asymptotics for real-analytic strictly plurisubharmonic weights. no current skill has a compatible holomorphic weighted-space interface.。版本 arXiv:2004.14606v1 (2020-04-30)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2004.14606v1)
+
 ## A quantitative version of the idempotent theorem in harmonic analysis
 
 - 原件 b7e31ddb645ac059a14f7d7749238d015e386475e8cb28d85a172eda55afb015。Green and Sanders, Annals of Mathematics 168 (2008), 1025–1054, local 30-page PDF。物理页 1, 2。
 - Quantitative idempotent theorem on locally compact abelian groups。PDF p.1, abstract and theorem context; p.2, introduction of the quantitative coset-ring length claim.。
 - 邻近材料。The paper quantifies the Cohen–Helson–Rudin idempotent theorem for bounded regular measures on locally compact abelian groups.。
 - 适用范围。The present queueing ownership is unrelated. This source provides neither queueing heavy-traffic estimates nor a finite Fourier computation interface from the consulted scope.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Quantitative idempotent theorem for Fourier-Stieltjes transforms on locally compact abelian groups. it is not a finite certificate or a component of a current route.。版本 Annals of Mathematics 168 (2008), 1025–1054. DOI 10.4007/annals.2008.168.1025。页码或卷页 30。 [主来源](https://doi.org/10.4007/annals.2008.168.1025)
 
 ## Affine Isoperimetric Inequalities for Higher-Order Projection and Centroid Bodies
 
@@ -23,12 +31,20 @@
 - 邻近材料。It extends higher-order difference-body ideas to projection, centroid, and radial mean body operators, using affine isoperimetric normalizations.。
 - 适用范围。The source’s convex-body and affine-invariance framework does not provide a measurable supremum selection method. Specific inequalities and equality cases require their later theorem locators.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Higher-order projection/centroid-body affine inequalities for convex bodies and BV functions. no claim supplies the centered-ball maximal weak-type certificate required by current geometry skills.。版本 Mathematische Annalen 393 (2025), 1073–1121. DOI 10.1007/s00208-025-03271-x。页码或卷页 49。 [主来源](https://doi.org/10.1007/s00208-025-03271-x)
+
 ## Averaged decay estimates for Fourier transforms of measures over curves with nonvanishing torsion
 
 - 原件 b68257475d2ab063cffaf5c2a9b1b70780bfeb4f12af688719aa301bd384bb92。arXiv:1509.00957v3 (2016-08-10)。物理页 1, 2。
 - Fourier decay of measures along torsion curves。PDF pp. 1–2, abstract and energy setup.。
 - 邻近材料。It studies averaged Fourier-transform decay for compactly supported measures over curves with nonvanishing torsion, expressed in terms of finite alpha-energy.。
 - 适用范围。Nonvanishing torsion and the stated energy/dimension range are central. It does not yield a free Fourier-decay conclusion for arbitrary measures.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Averaged Fourier decay along curves under nonvanishing torsion. it does not give a reusable unrestricted radial or ball-maximal estimate.。版本 arXiv:1509.00957v3 (2016-08-10)。页码或卷页 26。 [主来源](https://arxiv.org/abs/1509.00957v3)
 
 ## Bilinear Fourier restriction theorems
 
@@ -37,12 +53,20 @@
 - 邻近材料。It presents a scheme for selected bilinear Fourier restriction estimates outside a locally L2 setting, with a lacunary-polygon application.。
 - 适用范围。The multiplier geometry and bilinear exponent hypotheses are essential. It supplies no generic bilinear multiplier theorem.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Bilinear Fourier-restriction scheme for selected restrictions and lacunary polygons. its hypotheses and target estimates are outside the installed finite Fourier/geometry certificate interfaces.。版本 arXiv:1201.2724v1 (2012-01-13)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1201.2724v1)
+
 ## Carleson measure estimates, corona decompositions, and perturbation of elliptic operators without connectivity
 
 - 原件 8a5fb6ecb914acd2df42026408752945ce7fc0ff0c16860f370f986c535dc520。arXiv:2202.06363v1 (2022-02-13)。物理页 1, 2。
 - elliptic measure, Carleson estimates and corona decomposition。PDF pp. 1–2, abstract and introduction.。
 - 邻近材料。The paper studies ADR-boundary open sets with corkscrew geometry and removes a quantitative connectivity assumption in a perturbation problem for real elliptic operators.。
 - 适用范围。The results concern elliptic measure and geometric boundary hypotheses. They are not an unrestricted Carleson embedding or a tree square-function lemma.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Corona decomposition and elliptic-operator perturbation results on ADR boundaries without connectivity. not a transferable Carleson-box test under current skills' stated hypotheses.。版本 arXiv:2202.06363v1 (2022-02-13)。页码或卷页 50。 [主来源](https://arxiv.org/abs/2202.06363v1)
 
 ## Completely contractive projections on operator algebras
 
@@ -51,6 +75,10 @@
 - 邻近材料。This is an operator-algebraic study of completely contractive and bicontractive projections, using real positivity in nonselfadjoint operator algebras.。
 - 适用范围。It is unrelated to measurable supremum selection or Euclidean metric projection unless a separate operator-algebra interface and its complete-contractivity assumptions are supplied.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Operator-algebra structure theorem for completely contractive projections. it is unrelated to the scalar projection and optimization interfaces in the current catalog.。版本 arXiv:1508.01530v2 (2016-01-11)。页码或卷页 29。 [主来源](https://arxiv.org/abs/1508.01530v2)
+
 ## Cotlar Martingale Transforms and Related Singular Integrals
 
 - 原件 0006cee69987c4321ed150770c13f475c8b576834805a3dd738c90e4ea020d75。local 61-page manuscript, title page inspected。物理页 1, 2。
@@ -58,12 +86,20 @@
 - 邻近材料。It develops a Cotlar identity in a martingale-transform setting and applies it to conformal martingales and odd-dimensional Riesz transforms.。
 - 适用范围。The structural identity is tied to the specified martingale/conformal representation. It does not provide a generic singular-integral estimate.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Cotlar identities for martingale transforms, Riesz transforms, and odd-dimensional analytic structure. no explicit finite transfer to a currently installed skill is established.。版本 arXiv:2604.09365 (archived preprint)。页码或卷页 61。 [主来源](https://arxiv.org/abs/2604.09365)
+
 ## Differentiability properties of Riesz potentials of finite measures and non-doubling Calderon-Zygmund theory
 
 - 原件 980e3dc42ebd7ddfefc762b7c4ba4337f33d24336c9ac19bcac2a875a2f8b692。arXiv:1605.03388v3 (2017-06-14)。物理页 1, 2。
 - capacity differentiability of Riesz potentials。PDF pp. 1–2, abstract and introduction.。
 - 邻近材料。It introduces capacity-sense differentiability for Riesz and logarithmic potentials of finite measures and connects it with non-doubling Calderon-Zygmund theory.。
 - 适用范围。The differentiability notion uses the specified Newtonian or Wiener capacity and its dimension hypotheses. It does not automatically give classical pointwise differentiability.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Differentiability of Riesz potentials and non-doubling Calderon–Zygmund theory, with dimension and kernel-specific assumptions not represented by an active route.。版本 arXiv:1605.03388v3 (2017-06-14)。页码或卷页 44。 [主来源](https://arxiv.org/abs/1605.03388v3)
 
 ## Dimension-free estimates for discrete maximal functions over cubes in Z^d
 
@@ -86,6 +122,10 @@
 - 邻近材料。The source uses Fourier analysis to improve counting errors for integers represented by positive definite quadratic forms and obtains conditional gap consequences.。
 - 适用范围。Its arithmetic results depend on the quadratic-form and prime-distribution framework. They are not generic Fourier optimization certificates.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Fourier analysis of representation counts by positive-definite quadratic forms. no existing route calls for its arithmetic error terms or quadratic-form hypotheses.。版本 arXiv:2012.07781v2 (2021-08-04)。页码或卷页 31。 [主来源](https://arxiv.org/abs/2012.07781v2)
+
 ## Fourier transform of vector-valued graph signals
 
 - 原件 a404dc2b29e56805c62928b361abc6fecebd1d09acf138122e959c162472826a。local 39-page manuscript, title page inspected。物理页 1, 2。
@@ -100,12 +140,20 @@
 - 邻近材料。The paper relates Fourier transforms of admissible positive-definite kernels, generalized real Laguerre inequalities, and questions about the Riemann xi-function.。
 - 适用范围。It investigates conditional kernel criteria and open questions. It does not establish a new general zero-location certificate usable without the admissibility checks.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Positive-definite kernel/Fourier-transform criteria studied in relation to the Riemann xi-function. it neither proves nor supplies a certified component for current transcendence routes.。版本 arXiv:1309.0055v2 (2014-02-21)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1309.0055v2)
+
 ## Gradient bounds for radial maximal functions
 
 - 原件 d50427ab095e48d1f726e38735a6ba0c7e69c87dc63910688d8a17c4850f0e39。arXiv:1906.01487v2 (2020-08-16)。物理页 1, 2。
 - endpoint radial heat and Poisson maximal regularity。PDF pp. 1–2, abstract and introduction.。
 - 邻近材料。For radial W^{1,1}(R^d) data, it states weak differentiability and dimension-dependent L^1 gradient bounds for heat and Poisson maximal functions.。
 - 适用范围。The endpoint conclusion requires radial data and these smooth kernels. It is not a centered-cube or arbitrary-kernel endpoint result.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Endpoint Sobolev regularity for heat/Poisson radial convolution maximal operators on radial data. this is not a weak-(1,1) statement for centered Euclidean ball averages.。版本 arXiv:1906.01487v2 (2020-08-16)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1906.01487v2)
 
 ## Isoperimetric problems related to extremal diameter graphs in 3D: theoretical and numerical aspects
 
@@ -128,6 +176,10 @@
 - 邻近材料。The stated scope is H_L^p over the semigroup interval p_-(L)<q<p_+(L), with non-tangential maximal, square and Lusin-area characterizations.。
 - 适用范围。It is tied to complex bounded measurable higher-order elliptic coefficients and its semigroup range. It does not supply a generic maximal-operator Sobolev bound.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Hardy-space maximal characterizations for higher-order divergence-form elliptic operators with complex coefficients. its operator-adapted hypotheses lie outside present maximal-operator certificates.。版本 arXiv:1504.05636v1 (2015-04-22)。页码或卷页 41。 [主来源](https://arxiv.org/abs/1504.05636v1)
+
 ## Mixed volume of infinite-dimensional convex compact sets
 
 - 原件 3e132af16728d620f543cd3696dbf528937c519d4a0d570aac64e229af3b62a7。Local 23-page 2023 manuscript。物理页 1, 2。
@@ -135,12 +187,20 @@
 - 邻近材料。It extends a Gaussian-spectrum representation of intrinsic volumes to mixed volumes of convex compact GB-subsets of a separable Hilbert space.。
 - 适用范围。The GB-subset and isonormal-Gaussian-process hypotheses are specific. This does not give generic chaining or convex-concentration bounds for arbitrary sets.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Mixed volumes of convex compact GB-subsets in separable Hilbert spaces via isonormal Gaussian processes. it is not a finite-dimensional Euclidean-ball maximal construction.。版本 arXiv:2303.15537v1 (2023-03-27)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2303.15537v1)
+
 ## On the regularity of maximal operators
 
 - 原件 1e26a60e91bad6b0ea3e77b18f8d9bf18e0dd616347602335a993f74618d0dc7。arXiv:0809.4044v1 (2008-09-23)。物理页 1, 2。
 - Sobolev regularity of maximal operators。PDF pp. 1–2, abstract and introduction.。
 - 邻近材料。It proves bounded continuous bilinear maximal maps W^{1,p}(R)×W^{1,q}(R) to W^{1,r}(R) for 1<p,q<∞ and r≥1, with a higher-dimensional r>1 statement.。
 - 适用范围。The theorem concerns the bilinear maximal operator and its stated exponent range. It cannot justify endpoint W^{1,1} continuity for centered or arbitrary maximal operators.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Sobolev regularity of bilinear maximal operators, conditional on bilinear inputs and exponents. it is not a direct component of the centered Euclidean ball weak-type problem.。版本 arXiv:0809.4044v1 (2008-09-23)。页码或卷页 10。 [主来源](https://arxiv.org/abs/0809.4044v1)
 
 ## On the variation of maximal operators of convolution type
 
@@ -156,12 +216,20 @@
 - 邻近材料。It proposes finite-dimensional statistical-manifold projections for selected measure-valued evolution equations such as Fokker–Planck equations.。
 - 适用范围。The construction is a model-reduction method and does not establish the probabilistic projection or compensator identities used in stochastic-filtration skills.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Projection-based reduction of Fokker–Planck/filtering evolution equations on statistical manifolds. no current route shares its exponential-family and diffusion assumptions.。版本 arXiv:1601.04189v1 (2016-01-16)。页码或卷页 44。 [主来源](https://arxiv.org/abs/1601.04189v1)
+
 ## Projection Theorems of Divergences and Likelihood Maximization Methods
 
 - 原件 162b8101ac2d2714fa76bf93a9e862ae8dbde6630f76433d34bd4f9b5aeeafad。arXiv:1705.09898v2, 2017-06-16。物理页 1, 2。
 - divergence projections and likelihood。PDF pp. 1–2, abstract and introduction.。
 - 邻近材料。It links reverse divergence projections on selected statistical models to forward projections and likelihood-estimation equations.。
 - 适用范围。The information-geometric divergence models require their named families and divergence conditions. They do not provide conditional expectation projections or compensators in a stochastic filtration.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:1705.09898v2。页码或卷页 28。 [主来源](https://arxiv.org/abs/1705.09898)
 
 ## Quantitative control on the Carleson epsilon-function determines regularity
 
@@ -170,12 +238,20 @@
 - 邻近材料。It relates quantitative decay of the Carleson epsilon-function for Jordan domains to quantitative boundary regularity.。
 - 适用范围。The source is planar Jordan-domain geometry and should not be transferred to abstract Carleson measures or arbitrary tents.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:2410.18422v2。页码或卷页 26。 [主来源](https://arxiv.org/abs/2410.18422)
+
 ## Radial Fourier Multipliers in R3 and R4
 
 - 原件 ba6b11220a41ed09821cb9d039380f9e3209a293925df8b688831d467178af78。arXiv:1610.03201v1 (2016-10-11)。物理页 1, 2。
 - radial Fourier multiplier bounds。PDF pp. 1–2, abstract and theorem setup.。
 - 邻近材料。It gives restricted strong-type and L^p characterizations for compactly supported radial multipliers in dimensions 3 and 4, in the stated p-ranges.。
 - 适用范围。The result is dimension-, radiality-, support-, and exponent-specific. It must not be used as a general multiplier criterion.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:1610.03201v1。页码或卷页 41。 [主来源](https://arxiv.org/abs/1610.03201)
 
 ## Regularity of maximal operators: recent progress and some open problems
 
@@ -190,6 +266,10 @@
 - rough product singular integrals and product Hardy spaces。PDF pp. 1–2, abstract and introduction.。
 - 邻近材料。The stated assumptions are Omega in H^1 on a product sphere with separate cancellation, yielding L^p bounds and product-Hardy characterizations.。
 - 适用范围。The product-kernel cancellation and sphere extension are essential. It does not provide an all-purpose rough singular-integral module.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:2609.33696v1。页码或卷页 49。 [主来源](https://arxiv.org/abs/2609.33696)
 
 ## Sunrise strategy for the continuity of maximal operators
 
@@ -219,6 +299,10 @@
 - 邻近材料。The manuscript constructs analytic Fourier-integral-operator machinery and realizes a Szego-projector parametrix at strongly pseudoconvex analytic boundaries.。
 - 适用范围。This microlocal analytic-regularity construction is far outside the present real-variable Fourier tools. No reusable finite certificate was identified from the inspected source.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:2306.15382v1。页码或卷页 60。 [主来源](https://arxiv.org/abs/2306.15382)
+
 ## Two quantitative versions of the Nonlinear Carleson Conjecture
 
 - 原件 c42da6797de17584a2bc31fc9e8f9fe73541710ee7b6f312fdd35a0005101670。local 8-page manuscript, title page inspected。物理页 1, 2。
@@ -232,6 +316,10 @@
 - metric projections onto isotone cones。PDF pp. 1–3, abstract and coderivative definitions.。
 - 邻近材料。The manuscript develops Fréchet and Mordukhovich coderivatives of Euclidean metric projection mappings onto finite-dimensional isotone projection cones and applies them to local regularity.。
 - 适用范围。Its cone-generating-system and local-reference-point hypotheses are not a generic measurable-supremum or convex projection selection rule. The preprint’s later coderivative formulas remain to be checked before operational use.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。model-restriction。版本 arXiv:2606.08386v1。页码或卷页 26。 [主来源](https://arxiv.org/abs/2606.08386)
 
 ## Dimension free bounds for the Hardy-Littlewood maximal operator associated to convex sets
 
@@ -252,6 +340,10 @@
 - 适用范围。It does not specify the F01 geometric-mean kernel or common-input two-winner condition. The source's planar domain and bilinear exponent restrictions remain indispensable.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。bilinear Bochner-Riesz/Kakeya estimates. distinct multiplier and exponent hypotheses。版本 arXiv:2305.04077v1 (archived preprint)。页码或卷页 35。 [主来源](https://arxiv.org/abs/2305.04077)
+
 ## Concentration of the ratio between the geometric and arithmetic means
 
 - 原件 aa9f44a843a615b40fe673bb6e9d0093cca63f7cd5c75e3694599eea1d3e104e。arXiv:0807.4832v1, 30 Jul 2008, 10 physical pages。物理页 1, 2, 3, 4, 5。
@@ -268,6 +360,10 @@
 - 适用范围。This does not define the F01 geometric-mean kernel or its two-winner branch rules. Euclidean or arbitrary-kernel maximal estimates cannot be inferred from this group-specific theorem.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。Heisenberg spherical sparse bounds. non-Euclidean group and spherical-average setting。版本 arXiv:1812.11926v3 (archived preprint)。页码或卷页 34。 [主来源](https://arxiv.org/abs/1812.11926)
+
 ## The extremal values of the ratio of differences of power mean, arithmetic mean, and geometric mean
 
 - 原件 f3646b3ced117bf363548f05fb59225fe8b8397c6ec9f9d0085f1b1fd443615b。23-page author manuscript; no arXiv/version identifier printed on consulted pages。物理页 1, 2。
@@ -283,6 +379,10 @@
 - 邻近材料。The source studies uncentered fractional maximal functions on BMO/VMO-type spaces formed using dyadic Hausdorff content.。
 - 适用范围。It is a 2025 v1 preprint and does not provide the F01 branch-coupling or geometric-mean kernel assumptions. Its Hausdorff-content normalization must be retained in any later use.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。fractional maximal/BMO-Hausdorff-content setting. unrelated to finite geometric-mean branch audit。版本 arXiv:2506.23206v1 (archived preprint)。页码或卷页 32。 [主来源](https://arxiv.org/abs/2506.23206)
 
 ## Positivity of oscillatory integrals and Hankel transforms
 
@@ -518,6 +618,10 @@
 - 已有技能。This source provides a directional Carleson-sequence framework for square functions. Theorem C assumes an Lp maximal-operator bound over a finite slope family before deriving its logarithmic mass estimate.。
 - 适用范围。Its direction, rectangle and maximal-operator hypotheses are essential. It does not establish a tree-square-function estimate for arbitrary selector or input geometry.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Directional Carleson-sequence/square-function framework. its finite-slope directional maximal hypotheses do not supply the undefined TC-A4 tree interface.。版本 arXiv:2004.06509v2 (25 Jan 2022 local 49-page PDF). published Analysis & PDE 16(7) (2023), 1651-1699, DOI 10.2140/apde.2023.16.1651。页码或卷页 49。 [主来源](https://doi.org/10.2140/apde.2023.16.1651)
 
 ## On the Bourgain-Brezis-Mironescu spaces over Carleson tents
 

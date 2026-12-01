@@ -9,12 +9,20 @@
 - 邻近材料。For three distinct positive fractional powers of self-adjoint operators, the paper proves state well-posedness and identifies the derivative of the control-to-state map through the linearized system.。
 - 适用范围。This is a tumor-model control theorem, not a positive-denominator fractional-program normalization result; its PDE assumptions and tracking functional must be retained.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: fractional tumor PDE control relies on its self-adjoint operators and tracking functional。版本 arXiv:1907.10452v1 (2019-07-24)。页码或卷页 35。 [主来源](https://arxiv.org/abs/1907.10452)
+
 ## A Semidefinite Program for Least Distortion Embeddings of Flat Tori into Hilbert Spaces
 
 - 原件 9b689f486c804a6f30e99fc1aef867e6756ae4eff3dbadad2d86cc35c3eddd75。Heimendahl--Luecke--Vallentin--Zimmermann PDF article, 24 pages; no arXiv/version stamp is displayed on physical page 1.。物理页 1, 2。
 - infinite-dimensional SDP for metric embeddings。Abstract and introduction, physical pp. 1--2.。
 - 邻近材料。The paper derives an infinite-dimensional SDP for least-distortion Hilbert embeddings of flat tori and applies it to finite-dimensional existence, the standard torus, and two-dimensional tori.。
 - 适用范围。This relies on the harmonic/translation structure of flat tori and an infinite-dimensional optimization model; it is not a generic finite SDP lifting or rounding method.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: infinite-dimensional SDP specialised to lattice flat tori。版本 article PDF without version stamp. matches arXiv:2210.11952。页码或卷页 24。 [主来源](https://arxiv.org/abs/2210.11952)
 
 ## A Variational Characterization of a Gibbs Measure Related to the Aviles-Giga Functional
 
@@ -23,12 +31,20 @@
 - 邻近材料。The preprint constructs a variational characterization of a renormalized Gibbs measure for a torus functional involving fourth powers of gradients and a Laplacian. It uses Fourier cutoffs, a Gaussian reference measure, renormalization of the singular term, and limiting free energies.。
 - 适用范围。This is a recent, model-specific renormalized field construction. The informal density with a nonexistent infinite-dimensional Lebesgue measure is explicitly only heuristic; no generic Gibbs-entropy identity should be extracted from it.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: recent Aviles--Giga-related renormalized Gibbs construction. no generic entropy identity。版本 arXiv:2608.01860v1 (2026-08-03)。页码或卷页 39。 [主来源](https://arxiv.org/abs/2608.01860)
+
 ## A Variational Principle for a Non-Integrable Model
 
 - 原件 bd9a2b04be9c3b89406123c9f705e673bfb6784ec948c0c53eaeeb63aa6fcb20。arXiv:1610.08103v3 (19 Mar 2020)。物理页 1, 2。
 - graph homomorphisms to regular trees and Gibbs measures。Abstract, contents, and introduction, PDF pp. 1–2.。
 - 邻近材料。For graph homomorphisms from Z^m to a regular tree, the paper derives a variational principle, using a discrete Kirszbraun theorem and a dynamics-based concentration estimate; it also obtains a continuum of translation-invariant ergodic gradient Gibbs measures.。
 - 适用范围。The entropy/variational conclusions depend on the tree-valued graph-homomorphism model, its boundary data, and the specific concentration construction. They are not a generic nonintegrable Gibbs-model tool.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: regular-tree graph-homomorphism variational principle。版本 arXiv:1610.08103v3 (2020-03-19). published PTRF 177 (2020)。页码或卷页 84。 [主来源](https://arxiv.org/abs/1610.08103)
 
 ## A Weak Formulation of Free Boundary Problems and Its Application to Hydrodynamic Limits of Particle Systems with Selection
 
@@ -37,12 +53,20 @@
 - 邻近材料。The paper replaces a classical free boundary by a density and a selection measure satisfying a second-order parabolic equation plus a complementarity condition. For an injection-branching-selection system on R it characterizes the hydrodynamic limit as the unique weak solution, with uniqueness relying on barriers.。
 - 适用范围。The formulation and barrier proof concern the stated selection model and rate regime. A complementarity equation alone does not supply existence, uniqueness, or a free-boundary recovery result for a different PDE.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: selection-particle hydrodynamic free-boundary formulation with barrier-based uniqueness。版本 arXiv:2011.07535v4. published Ann. Probab. 53 (2025)。页码或卷页 34。 [主来源](https://doi.org/10.1214/24-AOP1751)
+
 ## An equivalent form of Young’s inequality with upper bound
 
 - 原件 89f2e9a31bd59b52241e8761ec232bda1444cf1d4d0e2ed55afddb4b15e99ba8。arXiv:0802.1334v2 (5 Aug 2008)。物理页 1, 2, 3。
 - Young integral inequality and equality cases。p. 1, (1)–(2) and theorem setup; pp. 2–3, Theorem 1.1 and proof。
 - 邻近材料。For inverse continuous increasing functions, the paper augments the nonnegative Young remainder by an upper bound that makes the equality relation transparent.。
 - 适用范围。It is a scalar integral inequality. Neither a finite-dimensional optimization relaxation nor a two-winner kernel audit follows from it.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-background: scalar Young integral-remainder upper bound for inverse increasing functions。版本 arXiv:0802.1334v2 (2008-08-05)。页码或卷页 5。 [主来源](https://arxiv.org/abs/0802.1334)
 
 ## An Interactive Fuzzy Goal Programming Algorithm to Solve Decentralized Bi-Level Multiobjective Fractional Programming Problem
 
@@ -391,6 +415,10 @@
 - 适用范围。The source's nonconvex discussion is algorithmic and benchmark-based, not a generic global proof. Any use needs valid under/over-estimator directions and a verified global spatial B&B/relaxation implementation.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: convexification/domain-reduction OA for MINLP. no current A02 claim relies on its algorithm or experiments.。版本 local preprint dated 2024-07-31。页码或卷页 6。 [主来源](https://arxiv.org/abs/2407.20973)
+
 ## A Linear Outer Approximation of Line Losses for DC-based Optimal Power Flow Problems
 
 - 原件 989bb96d46dc27315aff228c3442723db21527b02d263cbe20055fdc2a86e1b6。2021 conference-paper PDF; no arXiv identifier visible on consulted pages。物理页 1, 2, 3, 5, 7, 9, 11, 13, 15。
@@ -398,6 +426,10 @@
 - 已有技能。It is an application-specific OA implementation: iteratively linearize quadratic line losses for DC-OPF/SCED, with reported large-system accuracy/runtime evidence.。
 - 适用范围。This is not a generic nonlinear OA certificate; fidelity is relative to the DC model and line-loss formulation, and results rely on the power-system assumptions and test cases.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: lazy linear line-loss approximation for DC-OPF. power-flow-specific model accuracy is not an A02 certificate.。版本 local 2021 conference-paper PDF. later article DOI 10.1016/j.epsr.2022.108272。页码或卷页 15。 [主来源](https://doi.org/10.1016/j.epsr.2022.108272)
 
 ## Adaptive Metrics for Norm-Minimization-Based Outer Approximation in Convex Vector Optimization
 
@@ -423,6 +455,10 @@
 - 适用范围。The construction assumes twice differentiability and its feasible-region/separation subproblems; tightness and computational results do not make it a universal global MINLP method.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: quadratic underestimators for deterministic global optimization. no A02 bound direction or error budget is taken from it.。版本 arXiv:2408.13053v1 (2024-08-23)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2408.13053)
+
 ## Distributed Discrete-Time Dynamic Outer Approximation of the Intersection of Ellipsoids
 
 - 原件 d4ea84469f8fa4b64fca500c5d0fac2d23ec9b024a09149f8bede48fe3ee2af3。accepted manuscript; title page gives IEEE Transactions on Automatic Control DOI 10.1109/TAC.2025.3540423。物理页 1, 2, 3, 5, 6。
@@ -430,6 +466,10 @@
 - 已有技能。For a connected network and Assumptions 1–2, Theorem 1 states static finite-time convergence to the centralized outer Löwner–John solution and bounded dynamic tracking behavior. Proposition 1's covariance assertion additionally assumes correlated unbiased Gaussian estimates and the specified weights.。
 - 适用范围。The result is for its distributed ellipsoid program and input-variation assumptions, not a general OA error budget. The downloaded file is an accepted manuscript; citation should use the displayed TAC DOI rather than treating this layout as the version of record.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: distributed dynamic ellipsoid-intersection tracking. published scope verified, with no generic A02 theorem imported.。版本 accepted manuscript. IEEE Transactions on Automatic Control 70(7) (2025), DOI 10.1109/TAC.2025.3540423。页码或卷页 8。 [主来源](https://doi.org/10.1109/TAC.2025.3540423)
 
 ## Distributed Primal Outer Approximation Algorithm for Sparse Convex Programming with Separable Structures
 
@@ -447,6 +487,10 @@
 - 适用范围。The route is restricted to the stated BV/PDE/TV dual formulation. It cannot justify generic OA claims without the domain, state equation, objective regularity, and its regularization limit being re-established.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: BV-control dual regularization plus OA. its regularization limit is not a generic A02 error-budget rule.。版本 local author manuscript dated 2025-01-24. published online 2026, DOI 10.3934/mcrf.2026018。页码或卷页 25。 [主来源](https://doi.org/10.3934/mcrf.2026018)
+
 ## New Outer Approximation Algorithms for Nonsmooth Convex MINLP Problems
 
 - 原件 69909f6afc65e3b2954766721918786782fc880653a9198fb07caea45dc1d34c。arXiv:2602.04122v1 (4 Feb 2026)。物理页 1, 2, 4, 5, 8, 11, 12, 13, 14, 23, 25。
@@ -463,6 +507,10 @@
 - 适用范围。Selection heuristics and local-upper-bound distances do not by themselves prove a target error. The ordering cone, bounded upper image, scalarization direction and stopping definition must be fixed.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: vector-optimization OA using PS scalarization. its vector-order assumptions are not part of A02.。版本 arXiv:2109.07119v4 (2022-12-24)。页码或卷页 34。 [主来源](https://arxiv.org/abs/2109.07119)
+
 ## Outer Approximation Method for Constrained Composite Fixed Point Problems Involving Lipschitz Pseudo-contractive Operators
 
 - 原件 a93acebd548967eda9e90215a9f394d6a4dcfdb40c16f5bf3f24c00dc89d6faa。arXiv:1101.1495v1 (7 Jan 2011)。物理页 1, 2, 3, 5, 7, 8, 10, 11, 13, 14。
@@ -470,6 +518,10 @@
 - 已有技能。It supports an operator-theoretic outer-approximation route: each iterate projects onto a closed half-space containing the constraint set, with convergence under its Lipschitz pseudo-contractive assumptions.。
 - 适用范围。It is not a finite-cut or mixed-integer OA result; the guarantees depend on Hilbert-space fixed-point and operator regularity hypotheses.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Adjacent context only: Hilbert-space fixed-point outer approximation, not a feasible-set relaxation/optimization certificate for A02.。版本 arXiv:1101.1495v1 (2011-01-07)。页码或卷页 14。 [主来源](https://arxiv.org/abs/1101.1495)
 
 ## Outer Approximation Scheme for Weakly Convex Constrained Optimization Problems
 
@@ -479,6 +531,10 @@
 - 适用范围。Each master is a generally nonconvex QCQP and numerical solution is not automatically global. The finite/inexact statements use extra restart and level-set hypotheses, so a residual or a local QCQP solve is not a general objective-error certificate.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: weakly-convex QCQP outer-approximation with quadratic cuts. its hypotheses are not assumed by A02.。版本 local manuscript (2024. no identifier printed on cover)。页码或卷页 22。 [主来源](https://arxiv.org/abs/2409.14895)
+
 ## Parabolic optimal control problems with combinatorial switching constraints Part II: Outer approximation algorithm
 
 - 原件 3f42916de7ee8a8e7e2f516142168083716ef8cd6c4d76737c63771f22cf102e。author manuscript, 2022 (no identifier on reviewed cover)。物理页 1, 2, 5, 7, 12。
@@ -487,6 +543,10 @@
 - 适用范围。This is convergence for the convexified parabolic-control problem, not recovery of a binary global optimum. The combinatorial set, projection constraints and quasi-uniform/nesting hypotheses are essential.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: PDE switching-control outer approximation. its function-space convergence is not transferred to the generic A02 interface.。版本 local author manuscript (2022. no version identifier on cover)。页码或卷页 20。 [主来源](https://arxiv.org/abs/2204.07008)
+
 ## Partially Distributed Outer Approximation
 
 - 原件 c44c4b79edae9d69bc246e78b91d9e432e7e06152ff4a76a162be7d6adf4e102。manuscript PDF; no version identifier visible on consulted pages。物理页 1, 3, 8, 13, 14, 18, 21, 22, 25, 26, 27。
@@ -494,6 +554,10 @@
 - 已有技能。It is a direct source for finite-iteration distributed OA under separable convex objectives, affine coupling, compact domains, and the paper's lower-level-solver conditions.。
 - 适用范围。The result relies on convexity/strong-duality-type lower models and finite/discrete structure; it does not validate nonconvex MINLP or generic ADMM-style methods.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: partially distributed OA for structured MICP. finite global convergence is conditional and not imported into A02.。版本 local manuscript. version identifier absent (published JGO 2021, DOI 10.1007/s10898-021-01015-0)。页码或卷页 27。 [主来源](https://doi.org/10.1007/s10898-021-01015-0)
 
 ## Polyhedral Outer-Approximations for MISOCP: Geometry and Cutting Planes
 
@@ -511,6 +575,10 @@
 - 适用范围。The inclusion direction and sec(θν) factor are essential. A rational polyhedral cone is an outer relaxation, not exact SOC feasibility, and any MISOCP objective bound requires carrying the optimization direction and approximation factor.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: rational polyhedral SOCP outer approximations. current A02 exact support-cut component instead names a different checked source.。版本 arXiv:1912.00256v2 (2021-03-11). published Discrete Optimization 40 (2021) 100643。页码或卷页 26。 [主来源](https://arxiv.org/abs/1912.00256)
+
 ## Refined outer-approximation algorithms for monotonic optimisation
 
 - 原件 2004c934d1c055c87b75e8c77f28178d8a7a2f59bdc960d33b3defa63d77e3f7。2026 preprint; no identifier visible on consulted pages。物理页 1, 2, 5, 6, 8, 10, 11, 12, 13, 19, 20, 21。
@@ -527,6 +595,10 @@
 - 适用范围。The volume procedure converges to stationary points, not asserted global optima; its containment and positive-definiteness hypotheses are essential.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: matrix-ellipsoid Minkowski-sum containment for data-driven control. its LMI-free criteria are not used by A02.。版本 arXiv:2604.15586v1 (2026-04-16)。页码或卷页 8。 [主来源](https://arxiv.org/abs/2604.15586)
+
 ## Separation, Constraint Qualifications, and Cycling in Outer Approximation
 
 - 原件 36c55973344a6d115da3bf8ecac8a7d4256794e82350c5b87d0a8146c9aa64e0。2026 manuscript PDF; no publication/arXiv identifier on consulted title page。物理页 1, 3, 8, 9, 10, 11, 12, 16。
@@ -542,6 +614,10 @@
 - 已有技能。The paper specializes an OA approach to BSDPs obtained from BQCQPs. Its p. 3 restatement of the cited exact reformulation includes the lifted PSD condition and binary variables, while the contribution is a spectral approximation algorithm for that class.。
 - 适用范围。The local PDF is arXiv v1. Exact BQCQP↔BSDP reformulation does not make the subsequent polyhedral/spectral OA exact; the latter needs its own valid cuts, integer coverage, and stopping/bound verification.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../../math-a02-outer-relaxation-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: binary-semidefinite spectral outer-approximation application. no current A02 rule cites or derives from it.。版本 arXiv:2506.18265v1 (2025-06-23)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2506.18265)
 
 ## On the Extremal Points of the Ball of the Benamou--Brenier Energy
 
@@ -567,6 +643,10 @@
 - 适用范围。The consulted material is introductory; its qualifications and the claimed weakening must be checked theorem-by-theorem before importing them into a concrete conic or semi-infinite model.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Published version and cited scope checked only. It compares Fenchel--Lagrange and geometric duality under its own convex-program qualifications. It is contextual to B01, not a source for the installed finite Farkas alternative or an unchecked conic/infinite-dimensional qualification.。版本 Boţ--Grad--Wanka, Journal of Optimization Theory and Applications 129(1) (2006), 33–54, DOI 10.1007/s10957-006-9047-2. local PDF has 30 physical pages。页码或卷页 30。 [主来源](https://doi.org/10.1007/s10957-006-9047-2)
+
 ## Lagrange Duality of Infinite Convex Optimization
 
 - 原件 88789ef17ea85efbf278d59ea71bb1b007251b4bf4471a9872ba0904d75549e3。Advances in Applied Mathematics 15(9) (2026), pp. 125–136; publisher PDF states online publication 16 Sep 2026。物理页 1, 2。
@@ -583,6 +663,10 @@
 - 适用范围。Its strong-duality and multiplier conclusions require the source's Hilbert-space, convexity, and quasi-relative-interior hypotheses; the SVM application does not certify arbitrary infinite-dimensional programs.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Direct Hilbert-space convex-multiplier dependency. Rechecked Theorem 2.5 and its proof (pp. 5–6), then the Slater/KKT derivation (pp. 8–10): continuity of one convex term, subdifferentiability of h at the feasible point, and strict feasibility are indispensable.。版本 arXiv:2501.01082v2 (14 Feb 2026). local PDF has 37 physical pages。页码或卷页 37。 [主来源](https://arxiv.org/abs/2501.01082)
+
 ## On strong duality in linear copositive programming
 
 - 原件 67ec2702124abd938e7c4ebf9a5a845c4beb884fd992b110a73a027ff36c6c7e。arXiv:2004.09865v2 (23 Apr 2020)。物理页 1, 2, 4, 15。
@@ -598,6 +682,10 @@
 - 已有技能。For a partition of first-stage decisions that selects a distribution, dual solutions yield distribution-specific feasibility and optimality cuts, and the finite cut formulation recovers the stated model.。
 - 适用范围。The cuts are conditional on the inducing distribution and the finite-scenario, bounded-recourse assumptions. A cut must not be reused across a different decision-induced distribution.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Decision-dependent-uncertainty L-shaped algorithm context. Distribution-specific feasibility/optimality cuts require its two-stage finite-scenario and bounded-recourse model, so it is not an active B01 Farkas/Lagrange theorem dependency.。版本 arXiv:2506.12753v1 (15 Jun 2025). local PDF has 35 physical pages。页码或卷页 35。 [主来源](https://arxiv.org/abs/2506.12753)
 
 ## Total Lagrange duality for DC infinite optimization problems
 

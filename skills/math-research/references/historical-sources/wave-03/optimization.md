@@ -456,6 +456,10 @@
 - 适用范围。Precision is controlled by the paper's p parameter and reported computational comparisons; the opening pages do not prove an unrestricted exact global method for arbitrary stochastic MIQCQPs.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Two-stage stochastic nonconvex MIQCQP p-branch-and-bound uses a separable Lagrangian relaxation and branches on integrality or nonanticipativity violations. Re-read pp. 16-17: its node bounds and recovery logic are solver-specific, not an input to A04's information-block connectivity criterion.。版本 arXiv:2302.09872v5 (2025-02-19). archived 31-page journal-layout manuscript。页码或卷页 31。 [主来源](https://arxiv.org/abs/2302.09872v5)
+
 ## A Unified Framework for Multistage and Multilevel Mixed Integer Linear Optimization
 
 - 原件 7fef515ae7e56d9bd43d2266e9498e7298eb278564310ae09724cf35e09a84c9。arXiv:2104.09003v1 (2021-04-19)。物理页 1, 2。
@@ -475,6 +479,10 @@
 - 适用范围。A computed deep-RL gap is not an exact control certificate without checking the dual construction and approximations.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Information-relaxation duality and adversarial deep reinforcement learning for bounded Lipschitz stochastic control. Re-read pp. 3-4: the policy-gap construction relaxes policy nonanticipativity but does not certify finite MIP shared-variable constraints without the paper's dual construction and approximation controls.。版本 arXiv:2506.00801v2 (2025-07-02). accepted WSC 2025。页码或卷页 11。 [主来源](https://arxiv.org/abs/2506.00801v2)
+
 ## Dynamic Cournot-Nash Equilibrium: The Non-Potential Case
 
 - 原件 f0f11ce5015356bd8659cd235a26bd878556f6d886d3a07de7a3af55f3a59666。arXiv:2202.13813v1 (28 Feb 2022)。物理页 1, 2。
@@ -482,6 +490,10 @@
 - 已有技能。The paper studies discrete-time dynamic Cournot-Nash games whose actions cannot use future types, proving equilibrium existence and uniqueness under its assumptions and analyzing fixed-point iterations in a quadratic case.。
 - 适用范围。This is a large-population equilibrium model, not a mixed-integer formulation; nonanticipativity is an informational game constraint rather than a reusable integrality certificate.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Dynamic Cournot-Nash equilibrium with causally nonanticipative actions. Re-read pp. 6-7: Theorem 2.1 is a compactness/closedness/fixed-point existence argument under its continuous population and cost assumptions, not a mixed-integer formulation or integrality certificate.。版本 arXiv:2202.13813v1 (2022-02-28)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2202.13813v1)
 
 ## Fused Ultrametric Gromov-Wasserstein for Scenario Tree Generation in Multistage Stochastic Programming
 
@@ -513,6 +525,10 @@
 - 适用范围。Its nonanticipativity is for stopping-time strategy mappings, not automatically a mixed-integer scenario-tree formulation.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Discrete-time zero-sum stopping games with nonanticipative mappings and an auxiliary Dynkin-game relation. Re-read pp. 4-5: its strategy-map notion is not a mixed-integer scenario-tree formulation and is not used by A04.。版本 arXiv:1408.3692v3 (2017-03-27)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1408.3692v3)
+
 ## Value Function of Differential Games without Isaacs Conditions: An Approach with Non-Anticipative Mixed Strategies
 
 - 原件 9c7a5cd92ca5176c5e31df63127765cd461c05deb9db6d6a011d21b5176c7348。arXiv:1202.1443v1 (7 Feb 2012)。物理页 1, 2。
@@ -520,6 +536,10 @@
 - 已有技能。For bounded Lipschitz dynamics, partition-based conditionally independent mixed strategies give a common limiting value without Isaacs' condition, characterized as a viscosity solution.。
 - 适用范围。It concerns the specified two-player ODE/partition framework, not a generic finite MIP construction.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Partition-based conditionally independent mixed strategies for a two-player differential game without Isaacs condition. Re-read pp. 14-15: Theorem 4.1 is a bounded-continuous viscosity-value limit, not a finite scenario-tree MIP equality construction.。版本 arXiv:1202.1443v1 (2012-02-07)。页码或卷页 21。 [主来源](https://arxiv.org/abs/1202.1443v1)
 
 ## Around a Farkas Type Lemma
 
@@ -529,6 +549,10 @@
 - 适用范围。The repair is for the paper's convex-system formulation and stated hypotheses; it does not license a common multiplier or a Farkas conclusion without matching assumptions.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Direct reverse-Farkas repair. Rechecked Theorem 4.1 and its proof chain (pp. 6–8): A intersect dom f must be nonempty, and finite non-asymptotic multipliers additionally require weak-star closedness of epi f* + K. This is the retained gate against applying the repaired conclusion without those hypotheses.。版本 arXiv:2305.18749v1 (30 May 2023). local PDF has 14 physical pages。页码或卷页 14。 [主来源](https://arxiv.org/abs/2305.18749)
+
 ## Primal and Dual Characterizations for Farkas Type Lemmas in Terms of Closedness Criteria
 
 - 原件 411c6d8904296213451d07956551b013b3dea0ed70833fee8eccb8a69e6c536b。arXiv:2503.04226v1 (6 Mar 2025)。物理页 1, 2, 8, 20, 21。
@@ -536,6 +560,10 @@
 - 已有技能。Characterizes selected Farkas implications using primal or dual closedness relative to singleton sets and applies the machinery to perturbational duality.。
 - 适用范围。The equivalences depend on the stated topology, convexity, and closedness assumptions.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Direct locally-convex Farkas/closedness dependency. Rechecked Lemmas 5–8 and Theorem 11 (pp. 8–11), including the required nonempty intersection with dom f and weak-star closedness at the stated point. also checked Proposition 25 proof (pp. 19–20). No unconditional strong-duality or Farkas rule is imported.。版本 arXiv:2503.04226v1 (6 Mar 2025). local PDF has 24 physical pages。页码或卷页 24。 [主来源](https://arxiv.org/abs/2503.04226)
 
 ## Bounded-Error Policy Optimization for Mixed Discrete-Continuous MDPs via Constraint Generation in Nonlinear Programming
 
@@ -701,6 +729,10 @@
 - 适用范围。The minimal-face construction and cone-reducibility hypotheses need exact theorem-page reading before implementation or transfer.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: minimal-face constant-rank CQ for reducible conic programming. scoped theorem/proof read, not used by current B04 steps。版本 arXiv:2304.13881v2 (2024-11-30)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2304.13881)
+
 ## A New Constraint Qualification and Sharp Optimality Conditions for Nonsmooth Mathematical Programming Problems in Terms of Quasidifferentials
 
 - 原件 0adbe9aa88a63b249afd181db9e38b7149c378dbc571613fea0d51838392f223。arXiv:1910.06050v3 (17 Nov 2020)。物理页 1, 2。
@@ -720,6 +752,10 @@
 - 适用范围。Its guarantees depend on the manifold setting and the stated qualifications; they are not a facial-reduction result for arbitrary conic programs.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: Riemannian augmented-Lagrangian CQ/convergence. scoped theorem/proof read, not used by current B04 steps。版本 arXiv:2306.14345v1 (2023-06-25)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2306.14345)
+
 ## Mangasarian-Fromovitz-Type Constraint Qualification and Optimality Conditions for Smooth Infinite Programming Problems
 
 - 原件 fea82a07b750ec3dfc07e955c792732ce9926152cece0f56e7f977cb5dd6ee86。arXiv:2412.19642v1 (27 Dec 2024)。物理页 1, 2, 6, 8, 10, 11。
@@ -727,6 +763,10 @@
 - 已有技能。For Banach-space smooth infinite programs with nonsurjective equality-constraint derivative, the paper introduces GPMFCQ and obtains multiplier existence through a Hurwicz-set or nonlinear Farkas-Minkowski condition.。
 - 适用范围。The multiplier conclusion requires the stated differentiability and qualification framework; it is not a general-purpose CQ for finite nonlinear programs or nonsmooth constraints.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: MFCQ-type condition for smooth Banach-space infinite programming. scoped theorem/proof read, not used by current B04 steps。版本 arXiv:2412.19642v1 (2024-12-27)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2412.19642)
 
 ## Naive constant rank-type constraint qualifications for multifold second-order cone programming and semidefinite programming
 
@@ -759,6 +799,10 @@
 - 适用范围。The stated scope is very general nonsmooth optimization; no blanket strong-duality or finite-dimensional facial-reduction conclusion follows from these opening pages.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: directional asymptotic CQs for set-valued constraints. scoped theorem/proof read, not used by current B04 steps。版本 arXiv:2205.00775v2 (2023-02-09)。页码或卷页 38。 [主来源](https://arxiv.org/abs/2205.00775)
+
 ## Second-Order Necessary Conditions, Constraint Qualifications and Exact Penalty for Mathematical Programs with Switching Constraints
 
 - 原件 b7bcd4d6578a7b567171f8d3e150bdb63570bf4b25a54ca7513bfb9e34bcd7cd。arXiv:2407.17285v2 (26 Jul 2024)。物理页 1, 2。
@@ -778,6 +822,10 @@
 - 已有技能。It introduces sequential constant-rank qualifications for nonlinear SDP and states unified global convergence results for augmented-Lagrangian, SQP, and interior-point classes without multiplier uniqueness or bounded multiplier sets.。
 - 适用范围。The applicability and comparisons with Robinson/nondegeneracy are source-specific; no theorem details beyond the first two pages are certified here.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: sequential constant-rank CQ for nonlinear SDP and algorithmic convergence. scoped theorem/proof read, not used by current B04 steps。版本 arXiv:2106.00775v2 (2021-06-07)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2106.00775)
 
 ## Tilt Stability for Nonlinear Programs under Relaxed Constant Rank Constraint Qualification
 
@@ -1021,6 +1069,10 @@
 - 适用范围。It is an applications survey, so no generic claim about hierarchy convergence, finite termination, or extraction is supported merely by its examples.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: applications survey. individual Lyapunov and moment examples retain their own hypotheses and establish no generic hierarchy convergence or extraction rule.。版本 arXiv:1906.07961 (2019). Proceedings of Symposia in Applied Mathematics 77 (2020)。页码或卷页 36。 [主来源](https://arxiv.org/abs/1906.07961)
+
 ## Explicit Separators for Consecutive Levels of Parrilo’s Sum-of-Squares Hierarchy over the Copositive Cone
 
 - 原件 6ba111b9bb7f139b45c97c39c54ea980007bfbdfdac439f8d48aa18959507d3b。author manuscript, version not displayed on inspected first page。物理页 1, 2。
@@ -1052,6 +1104,10 @@
 - 适用范围。The inspected sufficiency is restricted to its Hermitian/trigonometric quotient setting, not arbitrary real-polynomial SOS.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: Hermitian SOS modulo the quotient (z^N zbar^N-1) and block-Toeplitz positivity are not C03's real-polynomial Gram interface.。版本 arXiv:2012.03450v1 (2020-12-07)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2012.03450)
+
 ## Moments, Sums of Squares, and Tropicalization
 
 - 原件 c69301c3bf0d071de396b80a02cabc4fad6420d74a3bd42f1397542c237334b5。2022 article PDF; no arXiv version marker on consulted pages。物理页 1, 2。
@@ -1059,6 +1115,10 @@
 - 已有技能。The paper tropicalizes dual cones of nonnegative polynomials and SOS approximations on semialgebraic sets, giving combinatorial descriptions and examples separating moment from pseudo-moment behavior.。
 - 适用范围。The explicitly described polyhedral tropicalization is tied to binomial-inequality semialgebraic sets and Hadamard-product closure; it is not asserted for arbitrary semialgebraic moment cones.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: tropical moment/pseudomoment cones distinguish positivity from SOS under specialized binomial-inequality and Hadamard-closure assumptions not used by C03.。版本 arXiv:2203.06291. Journal of the London Mathematical Society 112(4), e70311 (2025), DOI 10.1112/jlms.70311。页码或卷页 38。 [主来源](https://doi.org/10.1112/jlms.70311)
 
 ## On Sum of Squares Representation of Convex Forms and Generalized Cauchy-Schwarz Inequalities
 
@@ -1068,6 +1128,10 @@
 - 适用范围。The SOS conclusion is for convex forms in the specified degree/dimension class; the paper itself treats the ternary-sextic extension conditionally.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: SOS for convex quaternary quartics is a fixed degree/dimension theorem. the ternary-sextic extension is conditional, so neither yields a general C03 rule.。版本 arXiv:1909.07546v1 (2019-09-17)。页码或卷页 24。 [主来源](https://arxiv.org/abs/1909.07546)
+
 ## On Sums of Squares of k-nomials
 
 - 原件 d3b85a5b315d704a59a7d7f951ed1fbb7314d9f91f74ce744f875dbe2e24b715。arXiv:1912.01371v2 (12 Jan 2021)。物理页 1, 2。
@@ -1076,6 +1140,10 @@
 - 适用范围。Restricted-support SOS need not capture all SOS feasibility or polynomial nonnegativity.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: k-nomial/factor-width and SDSOS restrictions are tractable inner approximations, not a general C03 SOS feasibility or moment-recovery procedure.。版本 arXiv:1912.01371v2 (2021-01-12)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1912.01371)
+
 ## Study of the Cone of Sums of Squares Plus Sums of Nonnegative Circuit Forms
 
 - 原件 fdc47fbb31d2f06d82e781cf92b228512f90a9e45e8322bb8cd588250f5f8793。arXiv:2305.14848v2 (2024-12-16)。物理页 1, 2。
@@ -1083,6 +1151,10 @@
 - 已有技能。Studies the geometry of the SOS+SONC cone, including propriety and failures of closure under multiplication or linear variable changes, for homogeneous polynomial nonnegativity certificates.。
 - 适用范围。SOS+SONC is a particular certificate cone; its membership and geometric statements cannot be substituted for a general SOS hierarchy or arbitrary polynomial nonnegativity.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: SOS+SONC cone geometry concerns a distinct nonnegativity cone. its nonclosure properties cannot replace C03's SOS/moment hierarchy assumptions.。版本 arXiv:2305.14848v2 (2024-12-16)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2305.14848)
 
 ## Sum of Squares Decompositions and Rank Bounds for Biquadratic Forms
 
@@ -1099,6 +1171,10 @@
 - 已有技能。It generalizes SOS cone constructions to specified conic sets and derives semidefinite representations/barriers for the associated dual cones used in nonsymmetric interior-point settings.。
 - 适用范围。The results require the paper's lifting maps and conic-set hypotheses; they do not establish an arbitrary polynomial's SOS certificate or moment recovery.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: specialized polynomial cones, liftings, and barriers for specified conic sets. C03 invokes neither its conic lifting hypotheses nor its interior-point results.。版本 arXiv:2103.11499v3 (2022-06-11). version of record, Mathematical Programming, DOI 10.1007/s10107-022-01831-6。页码或卷页 19。 [主来源](https://doi.org/10.1007/s10107-022-01831-6)
 
 ## Sums of Squares and Quadratic Persistence on Real Projective Varieties
 
@@ -1155,6 +1231,10 @@
 - 适用范围。The worked example is a quadratic sphere certificate; it is pedagogical evidence, not a universal exactness theorem for higher-degree SOS relaxations.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: the sphere example is a pedagogical sharp SOS-modulo-ideal lower certificate, not a finite-convergence theorem for C03 hierarchies.。版本 Notices of the American Mathematical Society 68(5), 734-747 (2021). arXiv:2101.05773。页码或卷页 13。 [主来源](https://doi.org/10.1090/noti2280)
+
 ## The structure of Gram matrices of sum of squares polynomials with restricted harmonic support
 
 - 原件 6af7fb337b2164fc5e0252f5c3b4294474733a77e58d6d8d40cac554f6d84068。arXiv:2407.20200v1 (2024-07-29)。物理页 1, 2, 3。
@@ -1175,6 +1255,10 @@
 - 适用范围。Its conclusions concern multi-objective instances and evaluated strategies; this card does not transfer them to scalar global optimization without separate validation.。
 - 相关技能。[math-c04-branch-and-bound](../../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Context only: for multiobjective integer BnB it compares branching and queueing policies under Pareto lower/upper-bound sets. Its tested sequencing conclusions do not transfer to C04 scalar global optimization.。版本 Archived arXiv:2311.05980v1 (2023-11-10).。页码或卷页 6。 [主来源](https://arxiv.org/abs/2311.05980v1)
+
 ## An Abstract Model for Branch and Cut
 
 - 原件 642917e1219e52ae33b989700558c7a00b243bd7103c4d4094607eab74115d6a。arXiv:2111.09907v3 (2023-07-08)。物理页 1, 2。
@@ -1182,6 +1266,10 @@
 - 已有技能。Introduces an abstract branch-and-cut model that jointly accounts for relaxation strength, tree size, and node-processing cost, including the placement and number of cuts.。
 - 适用范围。It is an abstract performance model; these pages do not certify a solver-specific pruning rule or a global convergence claim for arbitrary cuts.。
 - 相关技能。[math-c04-branch-and-bound](../../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Context only: abstract branch-and-cut trees quantify the trade-off among relaxation strengthening, tree size, and node-processing cost. C04 imports neither its cut-placement model nor any solver-specific pruning claim.。版本 Archived arXiv:2111.09907v3 (2023-07-08).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2111.09907v3)
 
 ## Non-linear Multi-objective Optimization with Probabilistic Branch and Bound
 
@@ -1191,6 +1279,10 @@
 - 适用范围。The guarantees are probabilistic/asymptotic and specific to this sampling and multiobjective scheme; they are not deterministic global branch-and-bound termination certificates.。
 - 相关技能。[math-c04-branch-and-bound](../../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Model-specific context: MOPBnB(so) gives a finite-time probability bound for deterministic multiobjective approximation and asymptotic stochastic convergence under its one-observation neighborhood sampling scheme. it is not a deterministic scalar global-BnB termination certificate.。版本 Archived arXiv:2506.04554v1 (2025-06-05). no journal version established in this review.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2506.04554v1)
+
 ## Obtaining Properly Pareto Optimal Solutions of Multiobjective Optimization Problems via the Branch and Bound Method
 
 - 原件 a101e5ef3c9891f81f2a3230d2843cdb08bbc180e5acfb21f4f956f66c554a15。arXiv:2402.18015v1 (28 Feb 2024)。物理页 1, 2, 9, 10, 11, 16。
@@ -1199,6 +1291,10 @@
 - 适用范围。The guarantees require its Lipschitz box-subdivision construction and do not give the entire Pareto front.。
 - 相关技能。[math-c04-branch-and-bound](../../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Context only: Algorithm 3 uses Lipschitz box bounds and epsilon-dominance to retain epsilon-proper Pareto points and certify epsilon-efficiency of midpoint outputs. C04 does not implement its cone-induced multiobjective interface.。版本 Archived arXiv:2402.18015v1 (2024-02-28).。页码或卷页 18。 [主来源](https://arxiv.org/abs/2402.18015v1)
+
 ## Revisiting the upper bounding process in a safe Branch and Bound algorithm
 
 - 原件 ca0d63c86e40ac6ccb2c7f4f2e1ec1055e6e38a75e0fb5373cb52b4487b2ecfd。arXiv:0807.2382v1 (15 Jul 2008)。物理页 1, 2。
@@ -1206,6 +1302,10 @@
 - 已有技能。The visually inspected first page introduces a safe global branch-and-bound upper-bounding strategy: approximate feasible points by Newton iterations for under-constrained equation/inequality systems, using the linear-relaxation optimum to obtain a promising upper bound; Cocunut benchmarks are stated as initial experiments.。
 - 适用范围。The exact safety conditions, Newton verification, and benchmark protocol require the later pages; the native text extraction is glyph-encoded, so this attribution is only what is readable in the rendered page.。
 - 相关技能。[math-c04-branch-and-bound](../../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Context only: the readable rendered material describes safe BnB upper-bounding via Newton-based feasible-point searches and LP relaxation. The archived text layer is glyph-encoded and C04 does not depend on an unreviewed later-page safety theorem.。版本 Archived arXiv:0807.2382v1 (2008-07-15).。页码或卷页 5。 [主来源](https://arxiv.org/abs/0807.2382v1)
 
 ## A Lower Bound for Online Rectangle Packing
 
@@ -1663,6 +1763,10 @@
 - 适用范围。The rhythmic-canon model and finite-period experiments do not establish a generic SAT encoding beyond the stated formulation.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。SAT/ILP encoding for aperiodic rhythmic-canon tiling at selected finite periods is a specialized example, not a general SAT encoding correctness or solver-proof route.。版本 arXiv:2112.05249 (2021). CPAIOR 2022, DOI 10.1007/978-3-031-08011-1_2。页码或卷页 9。 [主来源](https://arxiv.org/abs/2112.05249)
+
 ## An Algebraic Hardness Criterion for Surjective Constraint Satisfaction
 
 - 原件 be9e46c022b0d227d37959312f6a9d010f8033796d0d534c1febaec2811dd6ec。arXiv:1405.4917v2 (2 Jun 2014)。物理页 1, 2。
@@ -1698,6 +1802,10 @@
 - 适用范围。The claim concerns bound consistency for NVALUE and does not by itself establish propagation strength for unrelated SAT/SMT encodings.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。The NVALUE decomposition establishes bound consistency for that global constraint under its stated auxiliary constraints. it is not a current L05 route for arbitrary SAT/SMT encodings.。版本 arXiv:0909.3273v1 (17 Sep 2009)。页码或卷页 15。 [主来源](https://arxiv.org/abs/0909.3273)
+
 ## Enhanced Spreadsheet Computing with Finite-Domain Constraint Satisfaction
 
 - 原件 a9639199e272d22483b73c08bfa18c26d454b15200160cf370ee0cfb38724b5a。International Journal of Programming Languages and Applications 5(2), Apr 2015, DOI 10.5121/ijpla.2015.5201。物理页 1, 2。
@@ -1705,6 +1813,10 @@
 - 已有技能。The article extends spreadsheet computing with finite-domain constraint satisfaction to permit bidirectional constraint solving rather than purely one-way data flow.。
 - 适用范围。It is a spreadsheet-integrated CSP environment, not a proof that a SAT/SMT encoding has a particular propagation or complexity property.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Spreadsheet-integrated finite-domain CSP environment. citation context only, with no L05 claim about propagation or SAT/SMT completeness derived from it.。版本 International Journal of Programming Languages and Applications 5(2) (2015), DOI 10.5121/ijpla.2015.5201。页码或卷页 16。 [主来源](https://doi.org/10.5121/ijpla.2015.5201)
 
 ## Guided Discrete Diffusion for Constraint Satisfaction Problems
 
@@ -1751,3 +1863,7 @@
 - 已有技能。The framework combines path-constraint exterior penalties, time dilation, multiple shooting, exact l1 penalization and prox-linear sequential convex programming to target continuous-time constraint satisfaction on sparse grids.。
 - 适用范围。It is an optimal-control algorithm with stated first-order and modeling assumptions, not a generic CSP/SAT encoding or a proof of feasibility for every discretized trajectory problem.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Continuous-time optimal-control successive convexification with model-specific stationary-point/KKT conditions, not a finite CSP/SAT/SMT encoding or certificate procedure.。版本 archived arXiv:2404.16826 manuscript (2024). later published as Automatica 180 (2025), 112464。页码或卷页 27。 [主来源](https://arxiv.org/abs/2404.16826)

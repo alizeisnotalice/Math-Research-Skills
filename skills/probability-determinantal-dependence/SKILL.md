@@ -13,6 +13,8 @@ Start by naming the law, ground set, kernel, graph/network assumptions, boundary
 
 For A141, keep negative association for increasing events on fixed disjoint coordinate sets separate from BK disjoint occurrence with configuration-dependent witnesses. Lyons's Theorem 6.5 gives the first statement; the paper explicitly leaves the DPP/UST BK case open. Strong-Rayleigh properties also require their own hypotheses and do not by themselves sum over random witness choices.
 
+For a finite bipartite matching law, use the [exact BK comparison](references/bipartite-matching-bk.md) to evaluate increasing events on `B(M)=V(M) symmetric-difference S` with rational masses and disjoint witnesses. Keep the matching law and the chosen colour class in the input.
+
 For G18.03, define a strong-Rayleigh law through a real-stable multiaffine generating polynomial. The Borcea–Brändén–Liggett criterion tests the Rayleigh difference at every real vector; checking only positive coordinates is weaker. Finite Hermitian DPPs with positive-contraction kernels and finite weighted spanning-tree laws provide strong-Rayleigh examples, hence fixed-coordinate negative dependence under the cited finite hypotheses. This gives no BK theorem for random witnesses.
 
 For stationary lattice DPPs `P_f` with measurable symbol `f:T^d→[0,1]`, Lyons–Steif give positive-probability finite-coordinate conditional NA, geometric-mean product-domination thresholds, a distinct harmonic-mean full-domination threshold, and a Bernoulli-shift proof by Fejér finite-dependent approximation. Their strong-K threshold is stated for the one-dimensional shift. These conclusions do not extend automatically to arbitrary DPPs or group actions, and none gives a random-witness BK bound.

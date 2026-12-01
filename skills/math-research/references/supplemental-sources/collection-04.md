@@ -52,6 +52,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint treats generalized Lambert series and arithmetic alternatives for odd zeta values. The current gamma route uses no theorem from it and has no verified compatible auxiliary series. it remains a bibliography citation only.。版本 Archived arXiv:1709.00022v3 (2017), 25 pages. No published-version dependency was used.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1709.00022)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint treats generalized Lambert series and arithmetic alternatives for odd zeta values. The current gamma route uses no theorem from it and has no verified compatible auxiliary series. it remains a bibliography citation only. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:1709.00022v3 (2017), 25 pages. No published-version dependency was used.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1709.00022)
+
 ## P13b · Generalized Lambert series, Raabe's integral and a two-parameter generalization of Ramanujan's formula for $\zeta(2m+1)$
 
 - 原件。arXiv:1801.09181v1（2018-01-28），预印本版本。PDF 物理页 1, 5, 11, 36。SHA-256 72100c825556cf08f1416aa3be5a5fe9dcaa1693d307b185469157b9eb18a357。
@@ -72,6 +76,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint derives generalized Lambert-series and Ramanujan-type formulas for odd zeta values. The current gamma route contains no companion-series construction satisfying its parameter conditions. it remains a bibliography citation only.。版本 Archived arXiv:1801.09181v1 (2018), 48 pages. No published-version dependency was used.。页码或卷页 48。 [主来源](https://arxiv.org/abs/1801.09181)
+
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint derives generalized Lambert-series and Ramanujan-type formulas for odd zeta values. The current gamma route contains no companion-series construction satisfying its parameter conditions. it remains a bibliography citation only. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:1801.09181v1 (2018), 48 pages. No published-version dependency was used.。页码或卷页 48。 [主来源](https://arxiv.org/abs/1801.09181)
 
 ## P24a · The linear independence of 1, ζ(2), and L(2,χ₋₃)
 
@@ -94,6 +102,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint proves a specified linear-independence result for 1, zeta(2), and L(2,chi_{-3}). The current gamma route supplies no matched holonomic or arithmetic family to which its machinery is applied. it remains a bibliography citation only.。版本 Archived arXiv:2408.15403v2 (2024), 218 pages. No published-version dependency was used.。页码或卷页 218。 [主来源](https://arxiv.org/abs/2408.15403)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint proves a specified linear-independence result for 1, zeta(2), and L(2,chi_{-3}). The current gamma route supplies no matched holonomic or arithmetic family to which its machinery is applied. it remains a bibliography citation only. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:2408.15403v2 (2024), 218 pages. No published-version dependency was used.。页码或卷页 218。 [主来源](https://arxiv.org/abs/2408.15403)
+
 ## P24b · Arithmetic holonomy bounds and effective Diophantine approximation
 
 - 原件。arXiv:2510.04156v1（2025-10-05）；本地件标有 SIAM 2026 版权，正式卷期未核验。PDF 物理页 1, 3, 4, 5。SHA-256 5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1。
@@ -108,6 +120,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。This byte-distinct archived copy has the same arithmetic-holonomy context. No current gamma construction, including the Gregory additions, supplies the required holonomy, arithmetic, or asymptotic certificates.。版本 Duplicate archived copy of Calegari, Dimitrov and Tang, arXiv:2510.04156, 20 pages.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
+
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。This byte-distinct archived copy has the same arithmetic-holonomy context. No current gamma construction, including the Gregory additions, supplies the required holonomy, arithmetic, or asymptotic certificates. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Duplicate archived copy of Calegari, Dimitrov and Tang, arXiv:2510.04156, 20 pages.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
 
 ## P25 · On sums involving powers of harmonic numbers
 
@@ -134,6 +150,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint states harmonic-number sum identities and explicitly omits several proofs. The current routed skill neither uses an asserted identity nor receives a converse irrationality criterion from it. it remains a bibliography citation only.。版本 Archived arXiv:2507.03058v1 (2025), 15 pages. No published-version dependency was used.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2507.03058)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint states harmonic-number sum identities and explicitly omits several proofs. The current routed skill neither uses an asserted identity nor receives a converse irrationality criterion from it. it remains a bibliography citation only. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived arXiv:2507.03058v1 (2025), 15 pages. No published-version dependency was used.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2507.03058)
+
 ## P26 · Three notes on Ser's and Hasse's representations for the zeta-functions
 
 - 原件。arXiv:1606.02044v5（2018-03-20）；首页说明为 Integers 18A #A3（2018）期刊版副本。PDF 物理页 1, 3, 9, 28, 29。SHA-256 1269393e15b5007d215087145dda1929cd091190480b3094b4e132cd321c797b。
@@ -154,6 +174,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint develops Ser and Hasse zeta-function representations. The current routed skill uses no stated theorem, identity, or bound from it. it remains a bibliography citation only.。版本 Archived arXiv:1606.02044v5 (2018), 45 pages. No published-version dependency was used.。页码或卷页 45。 [主来源](https://arxiv.org/abs/1606.02044)
+
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint develops Ser and Hasse zeta-function representations. The current routed skill uses no stated theorem, identity, or bound from it. it remains a bibliography citation only. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived arXiv:1606.02044v5 (2018), 45 pages. No published-version dependency was used.。页码或卷页 45。 [主来源](https://arxiv.org/abs/1606.02044)
 
 ## Q03 · An arithmetic criterion for the values of the exponential function
 
@@ -187,6 +211,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。Actual dependency reread: the installed e-value-normalization gate invokes this refined Siegel-Shidlovskii source through Fischler-Rivoal Theorem 6. Corollary 1.4 (physical p. 3) and Theorem 2.1 (physical p. 4) support the stated regular-point/singularity boundary. Application remains conditional on a certified E-function, rational differential system and denominator data, an allowed nonzero algebraic point, and proved relation status. No gamma value is asserted to meet these hypotheses. the additive Gregory enclosure does not discharge any of them.。版本 Beukers, Annals of Mathematics 163(1) (2006), 369-379, DOI 10.4007/annals.2006.163.369. The published 11-page PDF matches the archive.。页码或卷页 11。 [主来源](https://annals.math.princeton.edu/2006/163-1/p08)
+
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。Actual dependency reread: the installed e-value-normalization gate invokes this refined Siegel-Shidlovskii source through Fischler-Rivoal Theorem 6. Corollary 1.4 (physical p. 3) and Theorem 2.1 (physical p. 4) support the stated regular-point/singularity boundary. Application remains conditional on a certified E-function, rational differential system and denominator data, an allowed nonzero algebraic point, and proved relation status. No gamma value is asserted to meet these hypotheses. the additive Gregory enclosure does not discharge any of them. Wave 36 refresh: the staged E-value-normalization gate still cites only the regular-point/singularity boundary. the new Farey interval helper is explicitly constant-agnostic and does not discharge the E-function prerequisites.。版本 Beukers, Annals of Mathematics 163(1) (2006), 369-379, DOI 10.4007/annals.2006.163.369. The published 11-page PDF matches the archive.。页码或卷页 11。 [主来源](https://annals.math.princeton.edu/2006/163-1/p08)
 
 ## Q10 · Periods
 

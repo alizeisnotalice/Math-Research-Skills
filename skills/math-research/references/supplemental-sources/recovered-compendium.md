@@ -107,6 +107,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread volume collects zeta, binomial-coefficient, and harmonic-number series and integrals. The current routed skill does not invoke a particular result from it, so it remains a bibliography citation only.。版本 Archived author manuscript, 179 pages. No published-version dependency was used.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread volume collects zeta, binomial-coefficient, and harmonic-number series and integrals. The current routed skill does not invoke a particular result from it, so it remains a bibliography citation only. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived author manuscript, 179 pages. No published-version dependency was used.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -354,6 +358,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint proposes more expressions for Euler's constant and reports formula-level/numerical observations. The current skill has no certified zero, tail bound, or integer-linear-form consequence from those expressions. it remains scoped context.。版本 Archived arXiv:1904.09855v1 (2019), 11 pages. No published-version dependency was used.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855)
+
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint proposes more expressions for Euler's constant and reports formula-level/numerical observations. The current skill has no certified zero, tail bound, or integer-linear-form consequence from those expressions. it remains scoped context. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:1904.09855v1 (2019), 11 pages. No published-version dependency was used.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855)
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

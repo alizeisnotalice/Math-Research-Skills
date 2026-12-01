@@ -36,6 +36,7 @@ SUPPLEMENTAL_CLASSES = {
 REVIEW_SCOPES = {"component", "statement", "citation", "context", "dependency"}
 REVIEW_OUTCOMES = {
     "citation-only": ("citation", "citation"),
+    "version-relation-reviewed": ("version-only", "citation"),
     "adjacent-reviewed": ("adjacent", "context"),
     "dependency-rechecked": ("scoped-reference", "dependency"),
     "scoped-context-reviewed": ("scoped-reference", "context"),

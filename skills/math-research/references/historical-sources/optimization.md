@@ -9,6 +9,10 @@
 - 邻近材料。The paper gives a scheduling-specific B&B with stated upper/lower bounds, a branch scheme and dominance rules under its stochastic processing-time model.。
 - 适用范围。The bounds and dominance rules require the exact machine, setup-time and uncertainty model. They are not reusable as general robust-optimization certificates.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。screened background: application-specific scheduling bounds and dominance rules do not extend the general C04 certificate。版本 arXiv:1712.00756v1。页码或卷页 18。 [主来源](https://arxiv.org/abs/1712.00756)
+
 ## A New Insight into DC Duality in Evenly Convex Optimization
 
 - 原件 595d8a990c7c2ca00f810d4a5ba5412e4ac91045f6b0f023c2bac97ee8909042。arXiv:2503.20931v1, 2025-03-26。物理页 4, 10。
@@ -23,6 +27,10 @@
 - 邻近材料。Provides a multiplier rule for the stated set-valued convex setting under its interior/qualification condition.。
 - 适用范围。Depends on set-valued convexity and the stated interior hypothesis; no finite-dimensional generic routine follows directly.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。published scope checked: pointed closed convex-process multiplier theory is not a direct finite Farkas or PPS component。版本 JOTA 192 (2022), 1052--1066. archive arXiv:2401.07536v1。页码或卷页 14。 [主来源](https://doi.org/10.1007/s10957-022-02005-2)
+
 ## Abstraction-based branch and bound approach to Q-learning for hybrid optimal control
 
 - 原件 6a8a1d69a6a5086639bb45862acd07c5a464ebb1ad662a147a98d7341dcd4133。arXiv:2011.11029v1, 2020-11-22, 13 physical pages。物理页 1, 2, 3。
@@ -30,12 +38,20 @@
 - 邻近材料。It combines alternating-simulation abstractions, Q-function bounds and Lagrangian refinement for finite-horizon hybrid control.。
 - 适用范围。Transfer requires the source hybrid dynamics, abstraction relation and terminal/Lyapunov conditions. It does not constitute a generic stochastic-control or B&B result.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。published scope checked: hybrid-control Q-learning branch-and-bound needs alternating-simulation hypotheses absent from C04。版本 PMLR 144 (2021), 263--274. archive arXiv:2011.11029v1。页码或卷页 13。 [主来源](https://proceedings.mlr.press/v144/legat21a.html)
+
 ## Asymptotic behavior of Integer Programming and the stability of the Castelnuovo--Mumford regularity
 
 - 原件 54cd3c43f77bc51844019cd68a5cdb1267a5b9f1657523b9121c64932537e206。arXiv:2011.01067v1, 2020-11-02, 33 physical pages。物理页 1, 2, 3。
 - parametric integer programming and commutative algebra。Abstract and parametric-IP setting on p.1; integer-program family on p.2; stated quasi-linear conclusion on p.3.。
 - 邻近材料。It links a specified parameterized integer-program family to eventual quasi-linear behavior and applications to regularity of monomial ideals.。
 - 适用范围。The result depends on finite systems with coefficients affine in n and its semigroup/algebra hypotheses. It is not a generic sensitivity theorem for integer programming.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。published scope checked: eventual quasi-linearity for parametric integer programming is not an active C04 route。版本 Mathematical Programming 193 (2022), 157--194. archive arXiv:2011.01067。页码或卷页 33。 [主来源](https://doi.org/10.1007/s10107-020-01595-x)
 
 ## Augmented Lagrangian Functions for Cone Constrained Optimization
 
@@ -51,6 +67,10 @@
 - 邻近材料。The paper gives a specialized finite subset-search B&B to bracket an adjusted regression coefficient over model extensions.。
 - 适用范围。The bounds depend on the residual/correlation identities and selected covariate family. They do not establish generic regression robustness or arbitrary subset-search guarantees.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。screened background: regression-coefficient stability search is a domain-specific discrete model-selection procedure。版本 arXiv:2408.09634v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/2408.09634)
+
 ## Branch-and-bound algorithm for efficient reliability analysis of general coherent systems
 
 - 原件 1ff127abaef3ffee85e346e64247a74c429fb195d660bd399de754a96335c2c1。journal-style manuscript dated 2024, 39 physical pages。物理页 1, 2, 3。
@@ -65,12 +85,20 @@
 - 邻近材料。States a copositive-characterization viewpoint for the paper's convex-hull-pricing setting and contrasts centralized and decentralized forms.。
 - 适用范围。The short manuscript is model-specific and its global assumptions/duality conditions need fuller audit before extraction.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。unit-commitment convex-hull pricing equivalence under non-degeneracy. not a generic COP oracle。版本 arXiv:2607.11590v1 (local archived copy)。页码或卷页 5。 [主来源](https://arxiv.org/abs/2607.11590)
+
 ## Copositive Duality for Discrete Markets and Games
 
 - 原件 5d76b965dff01abb3e8980ca92e7ea9c329b9e9d0fd6259a771f50437d9631dc。local manuscript, 2021。物理页 1, 8, 13。
 - copositive duality in market and game models。applications (p.1); copositive separation (pp.8--9); pricing theorems (pp.12--13)。
 - 邻近材料。Develops copositive-duality formulations and pricing results for its discrete market/game constructions.。
 - 适用范围。Theorems require strong duality and additional lifted conditions; they are not a generic copositive-duality oracle.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。CP/COP market and game formulations conditional on strong duality and lifted assumptions。版本 arXiv:2101.05379v1 (local archived copy)。页码或卷页 39。 [主来源](https://arxiv.org/abs/2101.05379)
 
 ## DC Duality in Evenly Convex Optimization
 
@@ -79,12 +107,20 @@
 - 邻近材料。Develops e-convex biconjugation and characterizes weak duality through an epigraph containment condition.。
 - 适用范围。Applies only to its evenly-convex framework and stated properness/epigraph hypotheses.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。evenly-convex DC biconjugation and weak-duality criteria restricted to its epigraph/properness hypotheses。版本 arXiv:2403.11248v1。页码或卷页 21。 [主来源](https://arxiv.org/abs/2403.11248)
+
 ## N-fold integer programming in cubic time
 
 - 原件 ec2a6f32ee0c9ebad951dab50e6b6fd8d1ef2ee0b26118fda9e031b633385391。arXiv:1101.3267v1, 2011-01-17, 17 physical pages。物理页 1, 2, 4。
 - n-fold integer programming。Abstract and n-fold model on p.1; prior complexity discussion on p.2; Graver-step lemma/algorithm step on p.4.。
 - 邻近材料。The article gives a fixed-bimatrix n-fold integer-programming framework with a cubic dependence on n and a Graver-best augmentation approach.。
 - 适用范围。The stated complexity hides dependence on the fixed bimatrix and encoding assumptions. It does not create a general MILP routine or a finite B&B certificate.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。fixed-bimatrix n-fold IP Graver augmentation. no general MILP or finite BnB certificate。版本 arXiv:1101.3267v1。页码或卷页 17。 [主来源](https://arxiv.org/abs/1101.3267)
 
 ## On the Robustness and Scalability of Semidefinite Programming Relaxations for Optimal Power Flow
 
@@ -93,12 +129,20 @@
 - 邻近材料。Reports empirical robustness and scalability comparisons for SDP relaxations of selected AC optimal-power-flow instances.。
 - 适用范围。Numerical evidence for modeled benchmarks, not a general relaxation-exactness theorem.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。empirical AC optimal-power-flow SDP relaxation robustness/scalability. not a relaxation-exactness theorem。版本 Journal of Global Optimization, DOI 10.1007/s11081-019-09427-4。页码或卷页 20。 [主来源](https://doi.org/10.1007/s11081-019-09427-4)
+
 ## Parallel Branch and Bound Algorithm for Computing Maximal Structured Singular Value
 
 - 原件 a171e89f663f3d9868fbb69cf03eeb9752d22b46596fd4fb92e860e7ea3c2088。arXiv:0805.1669v1, 2008-05-12, 10 physical pages。物理页 1, 3, 4。
 - structured singular value robust control。Abstract and mu-max problem on p.1; per-frequency epsilon bounds in Algorithm 1 on p.3; cross-frequency pruning discussion on p.4.。
 - 邻近材料。The paper is a robust-control algorithm for a structured singular value over a frequency range, with upper and lower enclosures at sampled frequencies.。
 - 适用范围。It relies on problem-specific mu bounds and frequency-box operations. A finite frequency sample does not certify the continuous supremum without the paper's interval machinery.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。mu-synthesis frequency-box BnB using problem-specific enclosures. sampled frequencies alone do not certify a continuum supremum。版本 arXiv:0805.1669v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/0805.1669)
 
 ## Probabilistic Degenerate Bernstein Polynomials
 
@@ -107,12 +151,20 @@
 - 邻近材料。The manuscript derives formal identities for a specialized family of probabilistic degenerate Bernstein polynomials and examples for selected laws.。
 - 适用范围。It does not provide a Bernoulli-factory construction, a numerical approximation certificate, or a probability inequality merely from the listed generating functions. The MGF-neighborhood assumption must be retained.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。formal probabilistic degenerate-Bernstein generating identities under an MGF-neighborhood assumption, not a tail inequality。版本 arXiv:2410.04464v1。页码或卷页 13。 [主来源](https://arxiv.org/abs/2410.04464)
+
 ## Solving QUBOs with a quantum-amenable branch and bound method
 
 - 原件 ecab669061ed516b2ca42876877efffdee67fdc6d740f16a584889e3ad1e9ae5。2024 manuscript, 25 physical pages。物理页 1, 12, 13。
 - QUBO exact branch and bound。Abstract and QUBO scope on p.1; implementation references on pp.12--13.。
 - 邻近材料。It describes an exact classical B&B solver for QUBOs with inexpensive Ising-type bounds and assesses conditions relevant to a prospective quantum speedup.。
 - 适用范围。The reported solver engineering and bound extrapolation apply to its QUBO/Ising representation. No installed implementation or general proof-certificate API is supplied.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。QUBO/Ising-specific exact BnB engineering and bound extrapolation without a portable certificate API。版本 arXiv:2407.20185v1。页码或卷页 25。 [主来源](https://arxiv.org/abs/2407.20185)
 
 ## Sparse Sub-Gaussian Projections for Semidefinite Programming
 
@@ -121,12 +173,20 @@
 - 邻近材料。Shows how a projected feasible matrix can map back to feasibility under the stated equality setup and analyzes sparse-sub-Gaussian projection errors.。
 - 适用范围。Accuracy is probabilistic and depends on projection distribution, dimensions, and equality-model assumptions.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。probabilistic sparse-sub-Gaussian SDP projection bounds conditional on projection, dimension and equality-model assumptions。版本 Journal of Global Optimization 93 (2025), DOI 10.1007/s10898-025-01559-5。页码或卷页 27。 [主来源](https://doi.org/10.1007/s10898-025-01559-5)
+
 ## The Integrality Gap of the Semidefinite Programming Relaxation for MaxCut in Fixed Dimension
 
 - 原件 6559b62bf4af5e0bc05dd36f15b8d6800deab7172548e05d9d15079443249d16。Discrete Analysis 2020:10; arXiv:1808.02346v3。物理页 4, 6。
 - factor-revealing MaxCut SDP analysis。Theorem 1.1 (p.4); invariant relaxation (p.6)。
 - 邻近材料。Uses a factor-revealing/invariant relaxation to analyze the fixed-dimensional MaxCut SDP integrality gap.。
 - 适用范围。Tailored to MaxCut and fixed-dimensional spherical settings, not a general SDP-lift recipe.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。fixed-dimensional MaxCut SDP integrality-gap analysis via invariant relaxation, not a general SDP-lift recipe。版本 arXiv:1808.02346v3. Discrete Analysis 2020:10。页码或卷页 17。 [主来源](https://arxiv.org/abs/1808.02346)
 
 ## The Unbounded Integrality Gap of a Semidefinite Programming Relaxation of the Traveling Salesman Problem
 
@@ -135,12 +195,20 @@
 - 邻近材料。Constructs a structured family proving an unbounded integrality gap for the analyzed TSP SDP relaxation.。
 - 适用范围。Negative result for a particular relaxation and family; it does not automatically transfer to other TSP SDP formulations.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。negative integrality-gap construction for one TSP SDP relaxation and structured family only。版本 arXiv:1710.08455v1。页码或卷页 36。 [主来源](https://arxiv.org/abs/1710.08455)
+
 ## Universal Quantum Speedup for Branch-and-Bound, Branch-and-Cut, and Tree-Search Algorithms
 
 - 原件 36f66cd67e257dcded20950f99cea6c2bf715a3dfdb3785cdabc34556f535f1e。2022 manuscript, 25 physical pages。物理页 1, 2, 3。
 - quantum tree search。Abstract on p.1; branch-and-cut early-gap setting on p.2; oracle-tree terminology on p.3.。
 - 邻近材料。The manuscript states a quantum query/runtime comparison for a classical search tree of cost Q and depth d, under its branch and cost oracle model.。
 - 适用范围。No quantum execution backend or oracle implementation is available in the local skills. The claimed speedup needs the source query model and does not turn a classical solver run into a certified faster calculation.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。quantum oracle-model tree-search speedup conditional on source cost/branch oracles. no local quantum backend。版本 arXiv:2210.03210 (2022 local manuscript)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2210.03210)
 
 ## Fractional 0–1 Programming and Submodularity
 
@@ -192,6 +260,10 @@
 - 适用范围。Its covering direction, positive-definite matrices and communication assumptions must remain explicit. It is a specialized outer-approximation example, not a generic relaxation-error theorem.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../math-a02-outer-relaxation-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。Context only: distributed outer Loewner-John ellipsoid construction. network-specific convergence is not an A02 rule.。版本 accepted IEEE Control Systems Letters manuscript (2023), DOI 10.1109/LCSYS.2023.3280259。页码或卷页 7。 [主来源](https://doi.org/10.1109/LCSYS.2023.3280259)
+
 ## Some Approximation Problems in Semi-Algebraic Geometry
 
 - 原件 308e8996952d1ae6486c99b0d85a44956fd82b23c495aba1c7ae577f61cc2f8e。arXiv:1412.3178v3, 10 Jan 2016, 16 physical pages。物理页 1, 2, 4, 6, 10。
@@ -207,6 +279,10 @@
 - 邻近材料。The paper presents computations for maximizing a Steklov eigenvalue over planar domains and records degenerating-domain behavior for related eigenvalue problems.。
 - 适用范围。Numerical shape candidates and a cited nonattainment example do not establish compactness or concentration-compactness for A03's general near-extremizer setting.。
 - 相关技能。[math-a03-compactness-concentration](../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。This develops numerical shape optimization for Steklov eigenvalues and reports conjectural optimal-domain structure. It supplies neither a rigorous concentration-compactness theorem nor a reusable A03 attainment certificate.。版本 arXiv:1601.00605v1 (local assigned PDF dated 5 Jan 2016, 14 pages)。页码或卷页 14。 [主来源](https://arxiv.org/abs/1601.00605v1)
 
 ## Lagrangian Dual Decision Rules for Multistage Stochastic Mixed-Integer Programming
 
@@ -235,6 +311,10 @@
 - 适用范围。The penalty threshold and assumptions are essential; no blanket exactness for arbitrary recourse models.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。ReLU Lagrangian cuts for stochastic MIPs. Re-read pp. 9-10: exact local recourse epigraph recovery relies on its ReLU nonanticipativity formulation, strong duality, relatively complete recourse, local lower bound and bounded first-stage feasibility. A04 does not invoke this dual representation or its penalty threshold.。版本 arXiv:2411.01229v2 (2024-11-09)。页码或卷页 48。 [主来源](https://arxiv.org/abs/2411.01229v2)
+
 ## On Farkas Lemma and Dimensional Rigidity of Bar Frameworks
 
 - 原件 d398bdb194c4e744a40e305d7524f7d48a58a0a6c18f95c03fadd3d8c89cf60e。arXiv:1405.2301v1, 9 May 2014; local manuscript dated 6 Jun 2018。物理页 1, 2, 3。
@@ -242,6 +322,10 @@
 - 已有技能。The paper gives a semidefinite Farkas lemma with a rank side condition and applies it to a characterization of dimensional rigidity of bar frameworks.。
 - 适用范围。The rank-side-condition and PSD-framework hypotheses are specialized. It cannot be used as the unconstrained finite-linear-system Farkas alternative in B01.。
 - 相关技能。[math-b01-lagrange-farkas](../../../math-b01-lagrange-farkas/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Semidefinite rank-constrained Farkas application to bar-framework rigidity. Its PSD and rank side conditions are specialized and cannot replace B01's unconstrained finite-linear alternative.。版本 arXiv:1405.2301v1 (9 May 2014. local manuscript dated 6 Jun 2018). local PDF has 19 physical pages。页码或卷页 19。 [主来源](https://arxiv.org/abs/1405.2301)
 
 ## On Lagrange duality theory for dynamics vaccination games
 
@@ -258,6 +342,10 @@
 - 已有技能。The paper treats Closedness, Slater and Boundedness constraint qualifications for conic programs and derives strong-duality and alternative/projection consequences.。
 - 适用范围。Use requires its closed-cone, affine-preimage and named CQ hypotheses. This review did not independently verify the later strong-duality proofs or transfer their conditions to infinite-dimensional problems.。
 - 相关技能。[math-b01-lagrange-farkas](../../../math-b01-lagrange-farkas/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Direct finite-dimensional conic-duality/alternative dependency. Rechecked Theorem 5.1 proof (pp. 14–17) and Theorem 6.1 proof (p. 18): closed convex cones and the stated relative-interior/Slater conditions are required. Almost feasibility is not exact feasibility, and projection may have infinitely many extreme-ray inequalities.。版本 arXiv:2009.06550v3 (16 Nov 2021). local PDF has 21 physical pages。页码或卷页 21。 [主来源](https://arxiv.org/abs/2009.06550)
 
 ## Calmness modulus of linear semi-infinite programs
 
@@ -599,6 +687,10 @@
 - 适用范围。The theorem does not apply to arbitrary polynomial dynamics. Positivity, homogeneity or planar/top-degree conditions and the derivative sign are essential, and degree bounds are not supplied.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: SOS Lyapunov converse statements require the paper's homogeneous, planar, or switched-system hypotheses and do not provide a generic C03 positivity certificate.。版本 local 2017 manuscript. IEEE Transactions on Automatic Control 62(10), 5269-5274 (2017), DOI 10.1109/TAC.2016.2647253。页码或卷页 12。 [主来源](https://doi.org/10.1109/TAC.2016.2647253)
+
 ## Sum of Squares Submodularity
 
 - 原件 22ee0c0eb9f8ca40979a7eee88dbb7d655bda13c4952d974f0946eb29b66439f。local manuscript, 2025。物理页 3, 6, 30。
@@ -642,6 +734,10 @@
 - 适用范围。The finite candidate family and source convexity/feasible-set assumptions are essential. A compact ambiguity set needs its separate cutting-surface/oracle analysis.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Active specialized C04 route: for max_x min_{k in [K]} f_k(x) over a polytope and finite convex candidate family, G2B2 uses piecewise-linear envelopes, LP node bounds, and a convex-maximization separation oracle to prove finite epsilon termination. It does not cover compact ambiguity sets without the separate oracle analysis.。版本 Archived arXiv:1911.08719v1 (2019-11-20).。页码或卷页 23。 [主来源](https://arxiv.org/abs/1911.08719v1)
+
 ## Adaptive Improvements of Multi-Objective Branch and Bound
 
 - 原件 83bd4ae20d216ff0669ff81e9e68edd1770d42f2355374c25c40b8804200a10d。arXiv:2312.12192v1, 2023-12-19, 29 physical pages。物理页 1, 5, 7。
@@ -657,6 +753,10 @@
 - 已有技能。This is an existing direct C04 route. It gives ellipsoidal bisection and an affine underestimate for weakly convex objectives over compact feasible sets.。
 - 适用范围。The lower bound uses the stated weak-convex decomposition and a feasible compact region. An ellipse cover or numerical relaxation alone does not prove the source convergence conclusion.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Active C04 route: on a compact feasible region with weakly convex objective, ellipsoidal bisection and the Theorem 3.1 affine underestimate provide a convex-relaxation lower bound. Its convergence needs the stated shrinking ellipsoid and relaxation assumptions.。版本 Archived arXiv:0912.1673v1 (2009-12-09). published SIAM Journal on Optimization 20(2) (2009), 740-758, DOI 10.1137/080729165.。页码或卷页 19。 [主来源](https://doi.org/10.1137/080729165)
 
 ## Augmenting Bi-objective Branch and Bound by Scalarization-Based Information
 
@@ -690,6 +790,10 @@
 - 适用范围。The formulation assumes a nonempty bounded mixed-integer feasible set. Its implementation and numerical experiments do not certify a generic multiobjective B&B rate or a scalar global-optimization certificate.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Active specialized C04 route: decision-space BnB for bounded BOMILP uses nodewise dual Pareto bounds, fathoming, presolve, and gap measures to enumerate Pareto solutions. It is not a scalar global-optimization certificate or a generic multiobjective rate.。版本 Archived author manuscript dated 2020-10-20 (38 pages). published INFORMS Journal on Computing 34(2) (2022), 909-933, DOI 10.1287/ijoc.2021.1092.。页码或卷页 38。 [主来源](https://doi.org/10.1287/ijoc.2021.1092)
+
 ## Branch-and-Bound Performance Estimation Programming: A Unified Approach
 
 - 原件 6e660372e6874d0a65bf7de46798ddd9ce5def84b747770904b82df2ff6d263a。2022 manuscript, 69 physical pages。物理页 1, 3, 4。
@@ -697,6 +801,10 @@
 - 已有技能。This is already a direct C04 source. It uses tailored spatial B&B to solve nonconvex QCQPs arising in performance-estimation problems.。
 - 适用范围。The certification relies on the exact QCQP encoding, valid relaxations and exhaustive pruning. Reported speedups and custom structure do not generalize to arbitrary solver models.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Active specialized C04 route: BnB-PEP encodes first-order-method design as a nonconvex QCQP and uses customized spatial BnB to certify global optimality, conditional on the exact QCQP encoding and valid relaxations. empirical speedups are not a generic BnB guarantee.。版本 Archived 2022 manuscript (69 pages). published as Mathematical Programming 204 (2024), 567-639, DOI 10.1007/s10107-023-01973-1.。页码或卷页 69。 [主来源](https://doi.org/10.1007/s10107-023-01973-1)
 
 ## Branch-and-Bound Solves Random Binary IPs in Polytime
 
@@ -730,6 +838,10 @@
 - 适用范围。The statement is existential for its constructed family. It does not bound an arbitrary instance or invalidate the dynamic-programming solution method for the same family.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Active C04 complexity-boundary source: Theorem 1 constructs lot-sizing instances requiring exponentially many nodes for general split-disjunction BnB, despite a separate polynomial dynamic-programming solution. it does not give an instancewise stopping bound.。版本 Archived arXiv:2112.03965v1 (2021-12-07).。页码或卷页 6。 [主来源](https://arxiv.org/abs/2112.03965v1)
+
 ## Lower Bounds on the Size of General Branch-and-Bound Trees
 
 - 原件 12964b7ec923eda995af2cb0a6464b5659fd6da4c26cc4b3e62f281fc5004a2f。arXiv:2103.09807v2, 2022-01-19, 20 physical pages。物理页 1, 3, 12。
@@ -737,6 +849,10 @@
 - 已有技能。This is already a C04 direct source for exponential lower-bound families under general integer split disjunctions, including packing, covering and TSP constructions.。
 - 适用范围。The result concerns the defined proof-tree model and constructed instances. It provides no lower bound for cut-enhanced solvers or unrelated branching rules without a model reduction.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Active C04 complexity-boundary source: its proof-tree model with integer split disjunctions yields constructed packing, set-cover, and TSP families with exponential general-BnB size. the reread Proposition 1/Lemma 8 route is existential and does not bound arbitrary solver runs or cut-enhanced models.。版本 Archived arXiv:2103.09807v2 (2022-01-19).。页码或卷页 20。 [主来源](https://arxiv.org/abs/2103.09807v2)
 
 ## On Statistical Learning of Branch and Bound for Vehicle Routing Optimization
 
@@ -769,6 +885,10 @@
 - 已有技能。It is already a direct C04 boundary source. It develops lower bounds for compact integer programs when B&B may use general integer disjunctions.。
 - 适用范围。Its asymptotic constructions and normalization arguments do not yield a finite-instance stopping certificate or a claim about ordinary variable branching alone.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
+- 处置依据。Active C04 complexity-boundary source: for compact ILPs and general disjunction (stabbing-plane) BnB, quasi-feasible monotone interpolation yields a sub-exponential lower bound in encoding length. The reread proof applies to its proof-system model, not ordinary variable-branching runtime certification.。版本 Archived arXiv:2308.04320v2 (2023-09-12).。页码或卷页 22。 [主来源](https://arxiv.org/abs/2308.04320v2)
 
 ## The Hybridization of Branch and Bound with Metaheuristics for Nonconvex Multiobjective Optimization
 

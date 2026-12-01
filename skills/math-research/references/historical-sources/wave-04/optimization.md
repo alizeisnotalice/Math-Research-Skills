@@ -689,6 +689,10 @@
 - 适用范围。Extreme algebraic roots and polynomial stability do not present an A03 variational sequence or a concentration/escape analysis.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。The assigned dissertation's checked opening concerns polynomial-stability-preserver bounds for extreme Eulerian roots. Its asymptotic root-location method has no reusable tightness, concentration, or escape-of-mass certificate for A03.。版本 arXiv:2503.04628v2 (local assigned PDF is a 222-page dissertation)。页码或卷页 222。 [主来源](https://arxiv.org/abs/2503.04628v2)
+
 ## Extremal Controls in the Sub-Riemannian Problem on the Group of Motions of Euclidean Space
 
 - 原件 c1b47bb952528e96fc6494dc0b97f0464d720822ce89dbc303f5cf5be338c2d2。arXiv:1805.08537v1 (22 May 2018)。物理页 1, 2。
@@ -696,6 +700,10 @@
 - 邻近材料。For a special SE(3) sub-Riemannian problem with one fixed initial momentum, the authors give explicit extremal-control formulas.。
 - 适用范围。Explicit controls are unrelated to compactness/concentration of a variational near-extremizer family.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。Explicit extremal controls for a special sub-Riemannian SE(3) problem are model-specific Hamiltonian formulas, not a compactness or concentration tool for A03.。版本 arXiv:1805.08537v1 (22 May 2018. local assigned PDF, 8 pages)。页码或卷页 8。 [主来源](https://arxiv.org/abs/1805.08537v1)
 
 ## Extremal cubics on the circle and the 2-sphere
 
@@ -705,6 +713,10 @@
 - 适用范围。Finite-dimensional facial geometry does not by itself furnish the tightness, escape analysis, or limit-passage conditions in A03.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。The finite-dimensional compact sphere of bounded homogeneous cubics gives a basic attainment setting, but it has no concentration/escape mechanism or transferable certificate for A03's general sequence workflow.。版本 arXiv:2110.07946v1 (local assigned PDF dated 18 Oct 2021, 23 pages)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2110.07946v1)
+
 ## Extremal curves in nilpotent Lie groups
 
 - 原件 a3f9a6ac292864bcc0d5aa04c40b7645059fd903f8ce1e9bc99c7dae990fdb6a。arXiv:1207.3985v2 (19 Jul 2013)。物理页 1, 2。
@@ -712,6 +724,10 @@
 - 邻近材料。The paper classifies extremal curves in free nilpotent Lie groups via explicit integration of the Pontryagin adjoint equation and describes abnormal extremals algebraically.。
 - 适用范围。Control-theoretic extremals do not give a normalized near-extremizer sequence, topology, or tightness/concentration argument for A03.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。This classifies abnormal extremal curves in nilpotent Lie groups by integrating adjoint equations. It has no function-space tightness or near-extremizer limiting argument usable by A03.。版本 arXiv:1207.3985v2 (local assigned PDF dated 17 Jul 2012, 30 pages)。页码或卷页 30。 [主来源](https://arxiv.org/abs/1207.3985v2)
 
 ## Extremal norms for positive linear inclusions
 
@@ -721,6 +737,10 @@
 - 适用范围。Existence of a norm for a positive inclusion is not a concentration-compactness or subsequence-convergence result.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。Cone-irreducibility yields extremal norms for positive linear inclusions and regularity of joint spectral radius. This operator-theoretic existence result is not a compactness/concentration argument for normalized measure or L1 sequences.。版本 arXiv:1306.3814v1 (17 Jun 2013. local assigned PDF dated 16 Aug 2018, 15 pages)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1306.3814v1)
+
 ## Extremal polynomials in stratified groups
 
 - 原件 d009394a70733abfc397000020df2565dc550308934dc21ab4daf5919c34a009。arXiv:1307.5235v1 (19 Jul 2013)。物理页 1, 2。
@@ -728,6 +748,10 @@
 - 邻近材料。This work defines extremal polynomials for stratified Lie algebras and uses their structure relations to integrate adjoint equations for extremal curves.。
 - 适用范围。The use of “extremal” is a Pontryagin-maximum-principle notion, not compactness or concentration of optimizing sequences.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。Extremal polynomials here encode adjoint equations for stratified-group sub-Riemannian curves. They do not address the topology, tails, or semicontinuity needed for A03 compactness analysis.。版本 arXiv:1307.5235v1 (19 Jul 2013. local assigned PDF, 25 pages)。页码或卷页 25。 [主来源](https://arxiv.org/abs/1307.5235v1)
 
 ## Extremal sequences of polynomial complexity
 
@@ -737,6 +761,10 @@
 - 适用范围。These symbolic sequences are not normalized near-extremizers in a topological variational space, so A03 compactness conclusions do not follow.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。The checked abstract and introduction study joint-spectral-radius extremal matrix words and subword complexity. They provide no tightness criterion, concentration profile, or lower-semicontinuity argument for A03.。版本 arXiv:1201.6236v3 (24 Apr 2013. local assigned PDF, 15 pages)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1201.6236v3)
+
 ## Extremality of Convex Sets with Some Applications
 
 - 原件 30e3fdd9132e336e4aabc62f585dad2f439a96977e2cef37e1c45aa5f1484bc5。arXiv:1608.07726v1 (27 Aug 2016)。物理页 1, 2。
@@ -744,6 +772,10 @@
 - 邻近材料。The article gives convex-set extremality/separation conditions and uses them for normal-cone intersection rules and support-function infimal convolution.。
 - 适用范围。These finite-set convex calculus statements are not concentration-compactness or a general convergence theorem for A03.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。The checked preprint develops extremality and normal-cone/intersection calculus for convex sets in locally convex spaces. It is a variational-analysis neighbour, but it supplies no sequential compactness or defect-of-compactness component used by A03.。版本 arXiv:1608.07726v1 (27 Aug 2016. local assigned PDF, 13 pages)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1608.07726v1)
 
 ## Generalized outer linearizations and extremal properties of rotational epi-symmetrizations
 
@@ -753,6 +785,10 @@
 - 适用范围。Its epi-convergence framework could be relevant only after a separately specified A03 sequence, topology, and normalization; none is provided by the active route.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。The paper treats epi-convergence and upper-semicontinuous functionals for coercive convex functions in rotational epi-symmetrization. Its topological hypotheses and optimization object do not yield A03's general tightness, mass-preservation, or concentration-escape certificate.。版本 arXiv:2605.03797v1 (5 May 2026. local assigned PDF, 37 pages)。页码或卷页 37。 [主来源](https://arxiv.org/abs/2605.03797v1)
+
 ## Photon emissions from near-horizon extremal and near-extremal Kerr equatorial emitters
 
 - 原件 96a534011ff16c1fdf963702f1a6d16a9e8b69efec13f0d7faf7cfd4642251c3。2021 PDF article copy; no arXiv/version marker visible on p.1。物理页 1, 2。
@@ -760,6 +796,10 @@
 - 邻近材料。The source studies photon escape probability and maximum observable blueshift for specified near-horizon Kerr geodesic emitters.。
 - 适用范围。Near-extremal black-hole dynamics has no A03 variational compactness or measure-concentration interface.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。This physics preprint computes photon emissions near extremal Kerr equatorial emitters. Its use of near-extremal is a black-hole parameter regime, not a variational near-extremizer sequence or compactness result.。版本 arXiv:2108.09051v2 (local assigned PDF, 28 pages)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2108.09051v2)
 
 ## Rated Extremal Principles for Finite and Infinite Systems
 
@@ -769,6 +809,10 @@
 - 适用范围。Its rate-controlled set extremality is not an A03 compactness result; any use would require a separately defined constraint system and all Asplund/local-closedness assumptions.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。Rated extremal principles provide normal-cone necessary conditions for finite or countable closed-set systems. They do not establish tightness, weak-limit constraint preservation, or semicontinuous attainment for A03 inputs.。版本 arXiv:1102.5304v1 (25 Feb 2011. local assigned PDF, 25 pages)。页码或卷页 25。 [主来源](https://arxiv.org/abs/1102.5304v1)
+
 ## Structural stability for bang–singular–bang extremals in the minimum time problem
 
 - 原件 24c1c6615a144c52d5ca9cf2ff78e578b77c47ae150d8c2de33c982f5305ddb0。arXiv:1305.2773v1 (13 May 2013)。物理页 1, 2。
@@ -776,6 +820,10 @@
 - 邻近材料。For a single-input control-affine minimum-time problem, the source proves local structural stability of a bang–singular–bang extremal under second-variation, regularity, and controllability assumptions.。
 - 适用范围。Structural stability of a specified control arc does not establish concentration compactness or a general limit-extraction procedure.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。This is a finite-dimensional control sensitivity result for bang-singular-bang minimum-time extremals under second-variation and controllability hypotheses, not a compactness/concentration theorem for near-extremizing sequences.。版本 arXiv:1305.2773v1 (13 May 2013. local assigned PDF, 23 pages)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1305.2773v1)
 
 ## Sub-Lorentzian extremals defined by an antinorm
 
@@ -785,6 +833,10 @@
 - 适用范围。The extremals are trajectories of a fixed control system, not an A03 near-extremizing sequence with compactness data.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。The paper derives Hamiltonian systems and causal-type conditions for sub-Lorentzian extremals defined by an antinorm. It is unrelated to the tightness and mass-defect gates in A03.。版本 arXiv:2402.04687v1 (7 Feb 2024. local assigned PDF, 11 pages)。页码或卷页 11。 [主来源](https://arxiv.org/abs/2402.04687v1)
+
 ## Tangential Extremal Principles for Finite and Infinite Systems of Sets, I: Basic Theory
 
 - 原件 f384a1dc88c73f175b1806fcbf0ff8148704a674f857c2f8d1525bf8d146dac3。arXiv:1101.4178v1 (21 Jan 2011)。物理页 1, 2。
@@ -792,6 +844,10 @@
 - 邻近材料。The paper develops tangential extremal principles for finite and infinite convex/nonconvex set systems and studies resulting normal-cone calculus.。
 - 适用范围。Tangential extremality does not supply the compactness, tightness, or lower-semicontinuity data required by A03.。
 - 相关技能。[math-a03-compactness-concentration](../../../../math-a03-compactness-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。Tangential extremal principles yield variational necessary conditions for finite or infinite systems of sets. They have no direct theorem step furnishing A03's sequence tightness, defect classification, or objective limit passage.。版本 arXiv:1101.4178v1 (21 Jan 2011. local assigned PDF, 23 pages)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1101.4178v1)
 
 ## A Node Formulation for Multistage Stochastic Programs with Endogenous Uncertainty
 
@@ -845,6 +901,10 @@
 - 适用范围。Its finite-convergence claims are under the paper's assumptions and are not universal solver certificates.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Distributionally risk-receptive/robust multistage stochastic integer-program algorithms. Re-read pp. 11-12: finite-support cut lower bounds lead to a nonconvex bilinear approximation and paper-specific relaxations, not A04's generic modelling/connectivity method.。版本 arXiv:2406.05256v2 (2024-09)。页码或卷页 44。 [主来源](https://arxiv.org/abs/2406.05256v2)
+
 ## Efficient Sequential and Parallel Algorithms for Multistage Stochastic Integer Programming Using Proximity
 
 - 原件 42307e6f0fdaf92a49b69e6826327c8669c1261cf9939212d80da67b712c3f58。arXiv:2012.11742v1 (2020)。物理页 1, 2。
@@ -863,6 +923,10 @@
 - 已有技能。The conference paper proposes a joint continuous-integer flow approach for mixed-integer linear programming.。
 - 适用范围。Any solver-performance use must retain the learned-model setting and the paper's experimental/training conditions.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Learned joint continuous-integer flow for generating MILP solutions. Re-read method/experimental material: it is a learned inference procedure with training and feasibility conditions, not a correctness certificate for shared decisions or information-block connectivity.。版本 arXiv:2507.23390v3. ICLR 2026 conference version。页码或卷页 21。 [主来源](https://arxiv.org/abs/2507.23390v3)
 
 ## Learning for Online Mixed-Integer Model Predictive Control with Parametric Optimality Certificates
 
@@ -905,6 +969,10 @@
 - 适用范围。It is a set-valued control construction; discretization, measurability, and MIP encoding are separate obligations.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Predicate-unlocking construction of nonanticipating multifunction selections under uncertainty. Re-read pp. 2-3: the fixed-point predicate construction is set-valued/control-theoretic and has no audited discretization, measurability-to-MIP, or equality-graph transfer.。版本 arXiv:1703.10918v1 (2017-03-29)。页码或卷页 8。 [主来源](https://arxiv.org/abs/1703.10918v1)
+
 ## Serkov_2023_On a construction of a partially non-anticipative multiselec
 
 - 原件 ed7c486b17b88c6db984d4ffa58170ed07f5beb324a7bb3ea1aa8dd26c39caa6。arXiv:2305.00306v2, 23 June 2023.。物理页 1, 3, 4, 7, 8。
@@ -912,6 +980,10 @@
 - 已有技能。It formalizes finite-partition feasibility and constructs a partially non-anticipative multiselector through iterated projection-like operations.。
 - 适用范围。The result has its own function-space, finite-partition, and multifunction hypotheses; it is not a generic MILP reformulation.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Finite-partition feasibility and partially nonanticipative multiselector construction. Re-read pp. 9-10: Theorem 1 is conditional on the paper's multifunction/function-space and partition hypotheses. it cannot replace A04's finite equality-graph connectivity check.。版本 arXiv:2305.00306v2 (2023-06-23)。页码或卷页 27。 [主来源](https://arxiv.org/abs/2305.00306v2)
 
 ## Solving Decision Problems with Endogenous Uncertainty and Conditional Information Revelation Using Influence Diagrams
 
@@ -932,6 +1004,10 @@
 - 适用范围。The fixed-number-of-integer-variables restriction is essential; the general problem is stated as strongly NP-hard.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Fixed-integer-dimension polynomial-time arbitrary-accuracy method for a mixed-integer quadratic trust-region problem. The reviewed theorem/proof overview retains the fixed number of integer variables and ellipsoid assumptions, neither of which supplies A04 nonanticipativity equalities or globally minimum edge sets.。版本 arXiv:2402.08827v2 (2024-09-19)。页码或卷页 32。 [主来源](https://arxiv.org/abs/2402.08827v2)
+
 ## Wang_2023_Computing Two-Stage Robust Optimization with Mixed Integer S
 
 - 原件 1e07c1c4cf7177af95319cc420db7c10594c365467cdea4806a6f616f97d387b。Supplied PDF title page gives no arXiv/version identifier; publication identity was not verified in this pass.。物理页 1, 4, 5, 8。
@@ -951,6 +1027,10 @@
 - 适用范围。This is an MDP-specific finite-dimensional application; it does not cover arbitrary convex or infinite-dimensional alternatives.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。MDP reachability application of Farkas certificates and sparse witnesses. The current B01 finite-linear certificate procedure does not use its MDP polytope/witness correspondence, so it remains contextual rather than a transferable generic alternative theorem.。版本 arXiv:1910.10636v2. local PDF has 41 physical pages。页码或卷页 41。 [主来源](https://arxiv.org/abs/1910.10636)
+
 ## Megretski_2010_KYP Lemma for Non-Strict Inequalities and the associated Min
 
 - 原件 78a6e5672c0f18568f2e4b924f13935b026b256975c2fbd157d69ee415e2950f。arXiv:1008.2552v1, 15 August 2010; the supplied document is dated 30 May 2018.。物理页 1, 4, 5, 8。
@@ -958,6 +1038,10 @@
 - 已有技能。It states non-strict KYP variants and associated minimax results, including controllability conditions needed when strict positivity is relaxed.。
 - 适用范围。KYP conclusions are finite-dimensional system/matrix statements; they must retain controllability and frequency-domain hypotheses.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Non-strict KYP/minimax context only. Its frequency-domain, controllability, and matrix-system premises are not inputs to B01 Farkas certificates and cannot be substituted for a generic constraint qualification.。版本 arXiv:1008.2552v1 (15 Aug 2010. supplied manuscript dated 30 May 2018). local PDF has 24 physical pages。页码或卷页 24。 [主来源](https://arxiv.org/abs/1008.2552)
 
 ## Meijer_2024_A Unified Non-Strict Finsler Lemma
 
@@ -967,6 +1051,10 @@
 - 适用范围。It applies to the specified quadratic/matrix conditions, not automatically to arbitrary nonlinear feasibility systems.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Non-strict matrix Finsler lemma context. It concerns quadratic matrix implications and its coupling conditions, not the B01 linear alternative. no reusable general certificate was adopted.。版本 arXiv:2403.10306v2 (18 Jun 2024). local PDF has 6 physical pages。页码或卷页 6。 [主来源](https://arxiv.org/abs/2403.10306)
+
 ## Song_2021_Polyak's convexity theorem, Yuan's lemma and S-lemma_ extens
 
 - 原件 b64cab1b487a01a2a153dfd71c161539e634b1e6ca62caf703cdb1bb71d32a4e。arXiv:2108.08517v1, 19 August 2021.。物理页 1, 3, 4, 5。
@@ -974,6 +1062,10 @@
 - 已有技能。It extends Polyak-type joint-range convexity under a positive-definite-combination condition and derives stated Yuan/S-lemma and strong-duality consequences.。
 - 适用范围。Use is limited to the quadratic forms, rank/generation, and positivity assumptions stated in the source.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Polyak/Yuan/S-lemma context for quadratic forms. Its positive-definite-combination and joint-range conditions do not transfer to finite linear Farkas certificates or general convex duality.。版本 arXiv:2108.08517v1 (19 Aug 2021). local PDF has 16 physical pages。页码或卷页 16。 [主来源](https://arxiv.org/abs/2108.08517)
 
 ## Waarde_2021_A Matrix Finsler's Lemma with Applications to Data-Driven Co
 
@@ -983,6 +1075,10 @@
 - 适用范围。The equivalence uses explicit matrix assumptions (including stated Slater/kernel conditions); it is not a free-form Farkas rule.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Matrix Finsler/data-driven-control context. Its LMI equivalence needs the specified matrix, Slater, and kernel hypotheses and is not an active B01 method dependency.。版本 arXiv:2103.13461v1 (24 Mar 2021). local PDF has 6 physical pages。页码或卷页 6。 [主来源](https://arxiv.org/abs/2103.13461)
+
 ## Yang_2021_Unifying Farkas lemma and S-lemma_ new theory and applicatio
 
 - 原件 781d80f12c51431f27d04c3ac73649f1fb70b6f442b11c572a526acd8d7f7b79。arXiv:2109.03001v1, 7 September 2021.。物理页 1, 3, 4, 5, 6。
@@ -990,6 +1086,10 @@
 - 已有技能。It develops a unified alternative lemma for stated nonhomogeneous nonconvex quadratic systems using joint-range convexity and separation.。
 - 适用范围。The claimed alternative is restricted by its quadratic/convex auxiliary-system conditions; it cannot be generalized by name alone.。
 - 相关技能。[math-b01-lagrange-farkas](../../../../math-b01-lagrange-farkas/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Nonconvex quadratic/generalized Farkas--S-lemma context. Its hidden-convexity and joint-range assumptions are not part of the B01 finite linear workflow. no multiplier conclusion transfers without those assumptions.。版本 arXiv:2109.03001v1 (7 Sep 2021). local PDF has 12 physical pages。页码或卷页 12。 [主来源](https://arxiv.org/abs/2109.03001)
 
 ## Corporative Stochastic Approximation with Random Constraint Sampling for Semi-Infinite Programming
 
@@ -1131,6 +1231,10 @@
 - 适用范围。Its continuous-time setting and asymptotic-KKT definition must be preserved; it is not verified as a general finite-dimensional CQ.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: AKKT-based CQ for continuous-time nonlinear programming. no current B04 operational step cites or uses it。版本 arXiv:2605.29898v1 (2026-05-28)。页码或卷页 24。 [主来源](https://arxiv.org/abs/2605.29898)
+
 ## A New Constraint Qualification for Mixed Constrained Optimal Control
 
 - 原件 7e4210d55770468d060cd726797704dd293c9be3c58d825d236c719ace92c90f。PDF pp. 1--2 show a 2026 manuscript; no verified archival identity.。物理页 1, 2。
@@ -1174,6 +1278,10 @@
 - 已有技能。The source studies constraint qualification for parameterized families of constraints and frames CQs as central to local optimization analysis.。
 - 适用范围。Genericity claims require the paper's parameter topology and transversality conditions; they are not pointwise CQs for arbitrary data.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: generic parameter-family CQ classification. no current B04 operational step cites or uses it。版本 arXiv:2510.02381v1 (2025-09-30)。页码或卷页 53。 [主来源](https://arxiv.org/abs/2510.02381)
 
 ## Constraint Qualifications and Gradient Flows for Block Vanishing Constraint Problems
 
@@ -1263,6 +1371,10 @@
 - 适用范围。An MPEC's complementarity and lower-level regularity cannot be discarded in a generic CQ or minimax application.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: MPEC-specific CQs and bilevel hyperparameter application. no current B04 operational step cites or uses it。版本 arXiv:2508.12850v2 (2026-05-13)。页码或卷页 30。 [主来源](https://arxiv.org/abs/2508.12850)
+
 ## On Constraint Qualifications of a Nonconvex Inequality
 
 - 原件 ea8b905100ab06b58dc0ee2d54c451cf8664631cd9bbef52c4eeeed16c7e8f4b。arXiv:1703.03966v1 (11 Mar 2017)。物理页 1, 2。
@@ -1270,6 +1382,10 @@
 - 已有技能。The paper treats constraint qualifications for a nonconvex inequality using generalized normal cones and subdifferentials.。
 - 适用范围。It cannot be treated as a convex facial-reduction result without its nonconvex hypotheses.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: generalized normal-cone/subdifferential CQs for one nonconvex inequality. scoped theorem/proof read, not used by current B04 steps。版本 arXiv:1703.03966v1 (2017-03-11)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1703.03966)
 
 ## On Strong Second-Order Optimality Conditions under Relaxed Constant Rank Constraint Qualification
 
@@ -1315,6 +1431,10 @@
 - 适用范围。Its elasticity/plasticity operator framework is highly specific and cannot be treated as a general CQ theorem.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: elastoplasticity failures of regularity/Slater-type hypotheses. no current B04 operational step cites or uses it。版本 arXiv:2412.13068v2 (2025-10-14)。页码或卷页 69。 [主来源](https://arxiv.org/abs/2412.13068)
+
 ## Relations between Abs-Normal NLPs and MPCCs. Part 2: Weak Constraint Qualifications
 
 - 原件 2117bb76927eccd0815f95086ff8e7cd9289afbad82881facd02b23c5de86ef7。Journal of Nonsmooth Analysis and Optimization 2 (2021), 10.46298/jnsao-2021-6973, as printed on p. 1.。物理页 1, 2。
@@ -1345,6 +1465,10 @@
 - 已有技能。It revisits CRCQ for second-order cone programs and states connections to strong second-order necessary conditions and Robinson CQ independence.。
 - 适用范围。SOCP cone geometry and the precise constant-rank condition must be retained; no blanket nonlinear-program CQ equivalence follows.。
 - 相关技能。[math-b04-qualification-facial-minimax](../../../../math-b04-qualification-facial-minimax/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
+- 处置依据。context only: CRCQ in linear second-order cone programs. no current B04 operational step cites or uses it。版本 arXiv:2604.00365v1 (2026-04-01)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2604.00365)
 
 ## Tight error bounds for log-determinant cones without constraint qualifications
 
@@ -1546,6 +1670,10 @@
 - 适用范围。The inspected result is dimension/moment restricted and is not a general Hermitian-SOS certificate.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: noncommutative Hermitian-SOS trace arguments establish selected BMV coefficient cases (m<=13), not a general Hermitian or commutative SOS certificate.。版本 arXiv:0710.1074v4 (2008-08-08)。页码或卷页 21。 [主来源](https://arxiv.org/abs/0710.1074)
+
 ## Sums of Squares over Totally Real Fields are Rational Sums of Squares
 
 - 原件 29d9cc78afbc0a9065d9008734e848ea57d2d1532605e49cb1ceb4b7b78345da。arXiv:0704.2824v4 (29 Aug 2008)。物理页 1, 2。
@@ -1564,6 +1692,10 @@
 - 已有技能。The source uses symmetry in flag-algebra SDP/SOS certificates for extremal graph and hypergraph density inequalities.。
 - 适用范围。It is a combinatorial flag-algebra method, not a generic polynomial SOS reduction.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: symmetry-adapted flag-algebra SOS certificates are for Turan graph/hypergraph density problems and do not reduce to C03's general polynomial Gram workflow.。版本 arXiv:1507.03059v3 (2017-08-28)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1507.03059)
 
 ## Two-Person Additively-Separable Sum Games
 
@@ -1737,6 +1869,10 @@
 - 适用范围。The claimed equivalence is satisfiability-level and depends on the stated auxiliary-variable encoding; compression alone is not a solver or an UNSAT certificate.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Closed-itemset/Tseitin compression for extensional n-ary table CSPs is satisfiability-equivalent only. it is not used by the current L05 certificate workflow.。版本 arXiv:1305.3321v1 (14 May 2013)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1305.3321)
+
 ## Adapting Stochastic Search For Real-time Dynamic Weighted Constraint Satisfaction
 
 - 原件 7e8de8a7f1803422fb1b3ac19d409a4f9b11acee7039c1b8969cf2e13fb416b5。Master's thesis (2010), mirrored as arXiv:1507; verified 187-page PDF.。物理页 1, 2。
@@ -1755,6 +1891,10 @@
 - 已有技能。The paper treats maximum-workload constraints in preemptive jobshop scheduling through an iterative constraint-programming approach.。
 - 适用范围。This is a scheduling-specific encoding/search application, not a continuous semi-infinite optimization or generic feasibility proof.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Iterative MaxW constraint activation for preemptive jobshop scheduling is a scheduling-specific heuristic/modeling route, not a generic finite encoding completeness or UNSAT-certificate result.。版本 archived 2026 manuscript. later CP 2026 short paper, DOI 10.4230/LIPIcs.CP.2026.64。页码或卷页 11。 [主来源](https://doi.org/10.4230/LIPIcs.CP.2026.64)
 
 ## Asynchronous Partial Overlay: A New Algorithm for Solving Distributed Constraint Satisfaction Problems
 
@@ -1797,6 +1937,10 @@
 - 适用范围。The model is a concrete finite encoding; it does not by itself certify claimed runtime or produce a general optimization proof.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Finite integer-CSP formulation and construction for magic squares is an instance model only. reported construction speed is not a general L05 algorithmic certificate.。版本 archived 2025 manuscript. later Computational and Applied Mathematics 45 (2026), Article 332, DOI 10.1007/s40314-026-03731-3。页码或卷页 25。 [主来源](https://doi.org/10.1007/s40314-026-03731-3)
+
 ## CP-WSP: A Declarative CP-SAT Framework for Configurable Multi-Constraint Workforce Scheduling
 
 - 原件 6cb88368142b68ea06afd88f14c1a1975f0f28a60a7cb6f55bbae62f0d555148。2026 manuscript; PDF front matter has no verified venue。物理页 1, 2。
@@ -1827,6 +1971,10 @@
 - 适用范围。Implementation claims are specific to this global constraint and cost filtering; a general CP model must separately preserve cardinality and cost semantics.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Cost-GCC arc-consistency filtering with landmark shortest-path bounds is specific to multiplicity and total-cost semantics, absent from the current general L05 procedure.。版本 arXiv:2502.02688v1 (4 Feb 2025). later CP 2024 publication, DOI 10.4230/LIPIcs.CP.2024.27。页码或卷页 15。 [主来源](https://arxiv.org/abs/2502.02688)
+
 ## Learning to Solve Constraint Satisfaction Problems with Recurrent Transformer
 
 - 原件 c68f0ce26e8318414801dcb893722253a37e2ce07e21399e06d58eedd53b1dc3。ICLR 2023 conference paper。物理页 1, 2。
@@ -1834,6 +1982,10 @@
 - 已有技能。It presents a recurrent Transformer trained end-to-end for CSP solving and reports applications including visual constraint reasoning.。
 - 适用范围。A learned solver’s predicted assignment must still be substituted into the original constraints; the reviewed pages do not provide an UNSAT or optimality certificate.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Recurrent-Transformer learned CSP solver provides predicted assignments that must be checked against original constraints. it supplies no generic UNSAT or optimality certificate.。版本 ICLR 2023 conference paper. arXiv:2307.04895。页码或卷页 22。 [主来源](https://arxiv.org/abs/2307.04895)
 
 ## Phase Transition of Tractability in Constraint Satisfaction and Bayesian Network Inference
 
@@ -1865,6 +2017,10 @@
 - 适用范围。Dominance adds a preference layer; hard constraints, domain semantics, and a checkable optimality/dominance witness remain separate obligations.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Constraint-dominance preorder and dominance-nogood framework adds preferences over feasible CSP solutions. it supplies neither an L05 hard-constraint encoding nor independently checkable optimality proof.。版本 arXiv:1812.09207v1 (2018) / archived 17-page manuscript。页码或卷页 17。 [主来源](https://arxiv.org/abs/1812.09207)
+
 ## Solving Set Constraint Satisfaction Problems using ROBDDs
 
 - 原件 ebc52940200f2d3a79bb4c1dc7f28ce0af0279eaf328dae1980678b1a45efb34。Journal of Artificial Intelligence Research 24 (2005), pp. 109–156; verified 48-page PDF.。物理页 1, 2。
@@ -1873,6 +2029,10 @@
 - 适用范围。ROBDD correctness applies to the precisely encoded finite set constraints; a different encoding or omitted domain constraint invalidates transfer.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Existing L05 finite-set CSP branch: membership-bit encoding, ROBDD constraints, existential projection and propagation. Valid only for precisely encoded finite set constraints and with variable-order sensitivity retained.。版本 Journal of Artificial Intelligence Research 24 (2005), pp. 109-156。页码或卷页 48。 [主来源](https://jair.org/index.php/jair/article/view/10615)
+
 ## Solving Weighted Constraint Satisfaction Problems with Memetic/Exact Hybrid Algorithms
 
 - 原件 fc2faa13469b4753a7d927bc692b982e56ed377890b480ad0d7f33fd534821b4。Journal of Artificial Intelligence Research 35 (2009), pp. 533–555; verified 23-page PDF.。物理页 1, 2。
@@ -1880,6 +2040,10 @@
 - 已有技能。The published article studies hybrid algorithms combining memetic search with exact methods for weighted constraint satisfaction.。
 - 适用范围。A hybrid algorithm's output needs a complete assignment and objective/optimality evidence before it can serve as a CSP certificate.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Memetic/exact hybrid methods for weighted CSP require separate full assignments and certified objective bounds. they are not an L05 feasibility or UNSAT-certificate mechanism.。版本 Journal of Artificial Intelligence Research 35 (2009), pp. 533-555. archived author preprint arXiv:1401.3477。页码或卷页 23。 [主来源](https://jair.org/index.php/jair/article/view/10615)
 
 ## Streamlining Variational Inference for Constraint Satisfaction Problems
 

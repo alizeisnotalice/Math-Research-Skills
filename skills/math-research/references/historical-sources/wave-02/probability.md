@@ -712,6 +712,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current probability-martingale-stopping reference `finite_inverse_moment_type_ii.md` already keeps the useful finite scope: conditionally valid e-variables with a supplied negative-moment bound yield a fixed-horizon Type-II bound, with an exact rational independent-binary audit subcase. The original manuscript's Theorem 3.7 varies the testing problem and design, while Remark 3.12 and Theorem 4.9 supply the lower-tail/conditional-Hölder direction; the existing reference preserves that quantifier boundary and does not falsely derive finite Type-II control from e-power alone.。定位。Theorem 3.7, physical pp. 3 and 12--15; Remark 3.12, physical p. 15; conditional Hölder Theorem 4.9, physical pp. 18--19; live route probability-martingale-stopping/references/finite_inverse_moment_type_ii.md.。全卷 47 页。后续条件。Use the existing route only after specifying the filtration, conditional e-variable property, horizon, rejection convention, and a verified conditional negative-moment bound.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Method source for the finite-horizon Type-II/e-power boundary. Construction 3.2 and Theorem 3.7 are used with their varying-model quantifier.。版本 arXiv:2609.27765v1 (2026-08-19)。页码或卷页 47。 [主来源](https://arxiv.org/abs/2609.27765)
+
 ## The Variational Principle for a Marked Gibbs Point Process with Infinite-Range Multibody Interactions
 
 - 原件 5f61f605a4065e01bc59f93b46b540f9ed71debe4e22a77ec2d3fa951a500df3。undated manuscript PDF, version/date not displayed on pp.1-2。物理页 1, 2。
@@ -1747,6 +1751,10 @@
 - 适用范围。The method uses resampling and a compact tilt set, not merely a one-shot saddlepoint identity. Its efficiency conclusion requires the source conditions and does not validate generic rare-event simulation.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。rare-event SMC with model-specific importance weights. no Lugannani–Rice error theorem。版本 Ann. Appl. Probab. 21 (2011), 2315–2342. archive also carries arXiv:1202.4582v1。页码或卷页 29。 [主来源](https://doi.org/10.1214/10-AAP758)
+
 ## Phase transitions in edge-weighted exponential random graphs: Near-degeneracy and universality
 
 - 原件 151a6887b0bec45379e4e50e8972c37e2d49b8d77c1477f77c4a7a5c0e3a74b8。local Journal of Statistical Physics manuscript; received/accepted fields unset。物理页 1, 2, 3。
@@ -2221,6 +2229,10 @@
 - 适用范围。The inspected statement is asymptotic, not a finite-time guarantee; it requires the bounded-support model and the particular KL projection.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。bounded-support per-arm KL asymptotic-regret baseline, not cross-arm RKHS structure。版本 COLT 2010, pp. 67–79 local conference edition。页码或卷页 13。 [主来源](https://www.learningtheory.org/colt2010/conference-website/papers/29honda.pdf)
+
 ## Bandit Algorithms
 
 - 原件 b71acb03034d73ca0ea148c9c6a91c34a88dd8c7ab8471af38035b34399bad9f。Lattimore and Szepesvári, free online edition (content stated equivalent to the Cambridge print edition with minor typo corrections)。物理页 1, 2。
@@ -2229,6 +2241,10 @@
 - 适用范围。The online edition warns that its pagination differs from print; any theorem citation must name its edition, theorem and local assumptions rather than cite the book generically.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。selected Bernoulli-KL, lower-bound, and pure-exploration reference chapters only。版本 Cambridge University Press free online edition。页码或卷页 597。 [主来源](https://banditalgs.com/)
+
 ## Best Arm Identification in Generalized Linear Bandits
 
 - 原件 f643c26032295dcb9c30dfea167a252f059d6febd53513e3814e40f8e33bc3a7。arXiv:1905.08224v1 (2019-05-20)。物理页 1, 2。
@@ -2236,6 +2252,10 @@
 - 已有技能。The manuscript formulates pure-exploration best-arm identification with shared GLM parameters and announces an algorithm with accuracy and sampling-efficiency guarantees.。
 - 适用范围。The inspected pages do not state the exact confidence/sample-complexity theorem or its regularity assumptions, so no bound or optimality claim is imported.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。GLM fixed-confidence allocation analogue with link and estimator-domain separation。版本 arXiv:1905.08224v1。页码或卷页 26。 [主来源](https://arxiv.org/abs/1905.08224)
 
 ## Best Arm Identification in Linear Bandits with Linear Dimension Dependency
 
@@ -2292,6 +2312,10 @@
 - 适用范围。This is a cumulative-regret contextual-bandit result, not a best-arm certificate; the displayed rate is only the authors' scoped overview and theorem conditions were not checked.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。KernelUCB effective-dimension finite-time cumulative-regret analogue under additive feedback。版本 UAI 2013 / PMLR R11。页码或卷页 10。 [主来源](https://proceedings.mlr.press/r11/munos13a.html)
+
 ## Finite-time Analysis of the Multiarmed Bandit Problem
 
 - 原件 d1a6d11109e334e220b3dd5a608e7c8b6ae6409326adb603282d7a21b478ce22。Machine Learning 47 (2002), 235–256。物理页 1, 2, 3。
@@ -2299,6 +2323,10 @@
 - 已有技能。For independent stochastic arm rewards, it introduces UCB1 and gives distribution-free finite-time logarithmic regret bounds for rewards supported in [0,1].。
 - 适用范围。This is cumulative-regret analysis under independent stationary arms; it is not a fixed-budget identification theorem or a guarantee for unbounded/heavy-tailed rewards.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。classical bounded-support independent-arm UCB finite-time regret background。版本 Machine Learning 47 (2002), 235–256。页码或卷页 22。 [主来源](https://link.springer.com/article/10.1023/A:1013689704352)
 
 ## Fundamental Limitations of Fixed-Budget Best-Arm Identification
 
@@ -2320,6 +2348,10 @@
 - 适用范围。The rates depend on the selected kernel, noise and domain assumptions; Bayesian-GP and deterministic RKHS interpretations must not be conflated.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。GP-UCB information-gain and RKHS confidence baseline under bounded-noise assumptions。版本 arXiv v4 / ICML 2010 long version。页码或卷页 17。 [主来源](https://arxiv.org/abs/0912.3995)
+
 ## Generalized Kernelized Bandits: A Novel Self-Normalized Bernstein-Like Dimension-Free Inequality and Regret Bounds
 
 - 原件 c60da6b27aa16e3abbcfea1f6d1cd254db84e5f8fa57e68423c42e072d637cb1。supplied manuscript; version/date not displayed on pp. 1–2。物理页 1, 2。
@@ -2327,6 +2359,10 @@
 - 已有技能。It considers an RKHS-valued unknown function with exponential-family rewards and nonlinear mean link, states a dimension-free self-normalized Bernstein-like inequality, and analyzes optimistic GKB-UCB regret.。
 - 适用范围。The supplied first pages do not establish a publication identity; use only after checking the manuscript's RKHS norm, exponential-family and link-regularity assumptions and its actual theorem proof.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。adjacent generalized-kernelized exponential-family UCB context, absent from current route proof protocol。版本 arXiv:2508.01681v2, 11 Dec 2025。页码或卷页 35。 [主来源](https://arxiv.org/abs/2508.01681)
 
 ## Improved Confidence Bounds for the Linear Logistic Model and Applications to Bandits
 
@@ -2391,6 +2427,10 @@
 - 适用范围。The source explicitly focuses on cumulative regret and leaves pure-exploration extension for future work; it should not be cited as a fixed-confidence identification theorem.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。additive-noise Matérn RKHS instance-dependent regret comparison with preserved proof limits。版本 ICML 2022 / PMLR 162。页码或卷页 26。 [主来源](https://proceedings.mlr.press/v162/shekhar22a.html)
+
 ## Instance-Wise Minimax-Optimal Algorithms for Logistic Bandits
 
 - 原件 27cccb28f0a796f1181265fc06f322b0a9b19b0536959bd0f112cf1e0c485f1d。2021 conference-paper version (supplied 41-page PDF)。物理页 1, 2, 3。
@@ -2433,6 +2473,10 @@
 - 适用范围。The results are lower bounds under the specific RKHS, kernel, dimension and noisy-feedback conditions; they are not Bayesian posterior guarantees merely because Gaussian-process terminology is used.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。localized RKHS bump and Gaussian-KL minimax lower-bound construction, not a Bernoulli transfer。版本 AISTATS 2017 / PMLR 65。页码或卷页 20。 [主来源](https://proceedings.mlr.press/v65/scarlett17a.html)
+
 ## Minimal Exploration in Structured Stochastic Bandits
 
 - 原件 f717266867cb793472cab31d9b5eaf4778f1925f6273e61d19de1ebcf85486de。conference manuscript; version/date not stated on consulted pages。物理页 1, 2。
@@ -2440,6 +2484,10 @@
 - 已有技能。The paper defines a compact structured bandit model and presents OSSB, designed to track minimal suboptimal-arm exploration rates associated with an instance-specific asymptotic regret lower bound.。
 - 适用范围。The claims are asymptotic-regret claims under the specified finite-arm structural model, not a universal finite-time confidence guarantee.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。structured Bernoulli KL allocation and OSSB candidate transfer subject to explicit interfaces。版本 NeurIPS 2017, local arXiv v1 text。页码或卷页 13。 [主来源](https://arxiv.org/abs/1711.00400)
 
 ## On Best-Arm Identification with a Fixed Budget in Non-Parametric Multi-Armed Bandits
 
@@ -2483,6 +2531,10 @@
 - 适用范围。The abstract itself distinguishes fixed-budget from fixed-confidence complexity; do not transfer a bound or algorithm between those objectives without the paper's stated model and error criterion.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。stopped change-of-measure and distinct fixed-confidence versus fixed-budget BAI regimes。版本 JMLR 17 (2016), local arXiv v2 text。页码或卷页 42。 [主来源](https://www.jmlr.org/papers/v17/14-086.html)
+
 ## On the Existence of a Complexity in Fixed Budget Bandit Identification
 
 - 原件 d82888f837f1076c5ab5de38748f40f2e48c799bb19e764ab3bd61665639b502。arXiv:2303.09468v2 / COLT PMLR 195 (2023)。物理页 1, 2。
@@ -2490,6 +2542,10 @@
 - 已有技能。The source formalizes fixed-budget identification and shows that several tasks, including two-arm Bernoulli best-arm identification, lack a single algorithm attaining the best exponential error rate everywhere.。
 - 适用范围。The statement concerns the paper's definition of a complexity and fixed-budget error exponents; it does not rule out task-specific or restricted-family guarantees.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。fixed-budget difficulty-ratio and no-universal-oracle context, not a regret or fixed-confidence theorem。版本 COLT 2023 / PMLR 195, local arXiv v2 text。页码或卷页 24。 [主来源](https://proceedings.mlr.press/v195/degenne23a.html)
 
 ## On Universally Optimal Algorithms for A/B Testing
 
@@ -2530,6 +2586,10 @@
 - 已有技能。The preprint announces a tracking-based sampling rule for fixed-confidence linear best-arm identification that asymptotically matches known instance-specific lower bounds, and separately treats a unit-sphere arm set.。
 - 适用范围。Only the introductory claims were checked; the exact assumptions, stopping rule proof and status of the preprint versus any later version require separate verification.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。linear-Gaussian fixed-confidence allocation and tracking analogue, not Bernoulli-RKHS regret。版本 arXiv:2006.16073v1。页码或卷页 37。 [主来源](https://arxiv.org/abs/2006.16073)
 
 ## Pure Exploration in Finitely-Armed and Continuous-Armed Bandits
 
@@ -2910,6 +2970,10 @@
 - 适用范围。The mechanism-design reduction has oracle/model and polynomial-size assumptions; exact coin simulation is not by itself a generic incentive-compatibility repair.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Exact categorical Bernoulli and exponential race source under its bounded sample and positive-total-weight assumptions.。版本 arXiv:1703.04143v2, dated 2020-11-07. full version of STOC 2017 work, DOI 10.1145/3055399.3055492。页码或卷页 31。 [主来源](https://arxiv.org/abs/1703.04143)
+
 ## Bernoulli factories and duality in Wright–Fisher and Allen–Cahn models of population genetics
 
 - 原件 19685270a25f329ce6cdb11b7a264cdcb42546279f5d59175a346eb04eeb6c11。Theoretical Population Biology 156 (2024), 40–45。物理页 1, 2。
@@ -2928,6 +2992,10 @@
 - 已有技能。Given coin biases satisfying flow constraints, the preprint gives explicit exact samplers for paths and develops factories for integral flows/circulations; p. 2 proves the elementary path marginal argument by induction.。
 - 适用范围。The path rejection sampler does not by itself solve the higher-flow/circulation cases; their claimed construction relies on later algebraic-combinatorial material not reviewed here.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Flow-polytope polynomial-weight identities for a separate exact Bernstein race. literal Algorithm 1 remains excluded by the recorded normalization counterexample.。版本 arXiv:2207.08965v1, submitted 2022-07-18。页码或卷页 18。 [主来源](https://arxiv.org/abs/2207.08965)
 
 ## Bernoulli Race Particle Filters
 
@@ -2981,6 +3049,10 @@
 - 适用范围。Use requires the paper's geometric-ergodicity and rejection-sampling setup. It does not make an arbitrary MCMC run exact or give a generic factory cost bound.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Published smooth-concave dyadic-envelope interface with an explicitly unresolved iteration-versus-prefix-index tail conversion.。版本 arXiv:1012.3768v2 (2012-03-08). Electronic Journal of Statistics 6 (2012), 10-37, DOI 10.1214/11-EJS663。页码或卷页 28。 [主来源](https://doi.org/10.1214/11-EJS663)
+
 ## Fast Simulation of New Coins from Old
 
 - 原件 81e80e4f098af71409a0d6f682e739db0a1e8b4fcc7ee0c279df71ffbfdd17e2。arXiv:math/0309222v5; Annals of Applied Probability 15(1A) (2005)。物理页 1, 2。
@@ -3011,6 +3083,10 @@
 - 适用范围。The criterion uses the paper’s almost-sure observability definition; it gives neither a universal finite-mean-cost construction nor a finite-depth Bernstein representation.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Fixed-depth coin-flipping polynomial/integer-coefficient and finite-maximal-depth boundary source, not an effective degree bound.。版本 Author manuscript, May 1999. no journal publication verified。页码或卷页 22。 [主来源](https://www.math.chalmers.se/~wastlund/coinFlip.pdf)
+
 ## Improvement of a Theorem of Lorentz (1963) and its Generalization to the Multivariate Case
 
 - 原件 69131cc796cffec14eb78f0a47d00d2d01d1a1ff6b8e1cbd6d72ad3faa61670a。arXiv:1610.01448v2 (29 Nov 2016), 7 pages。物理页 1, 3, 4。
@@ -3038,6 +3114,10 @@
 - 适用范围。The characterization is for scalar p on [0,1] with the paper's auxiliary fair-coin model and stated smoothness/tail metric; it is not a finite-expected-cost guarantee at all endpoints.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Compatible Bernstein-envelope existence/rate interface. Theorem 8 is used only through its stated conditions and sufficiency construction.。版本 arXiv:0808.1936v3, revised 2010-01-25. Constructive Approximation 33 (2011), 331-363, DOI 10.1007/s00365-010-9108-5。页码或卷页 29。 [主来源](https://arxiv.org/abs/0808.1936)
+
 ## New Coins from Old: Computing with Unknown Bias
 
 - 原件 b35f5f26fb529d3b055ce2c50e8b3c8b7229f91a3fd5e5bd89e84622553d25db。arXiv:math/0304143v1; manuscript dated 2018-10-24。物理页 1, 2。
@@ -3046,6 +3126,10 @@
 - 适用范围。These are computability-class statements, not unrestricted Bernoulli-factory existence criteria; the title-page dating and arXiv version should be retained separately.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Finite-automaton rationality and exact block-representation boundary. pushdown algebraicity remains necessary only.。版本 arXiv:math/0304143v1. Combinatorica 25(6), 707-724 (2005), DOI 10.1007/s00493-005-0043-1。页码或卷页 19。 [主来源](https://arxiv.org/abs/math/0304143)
+
 ## On Buffon Machines and Numbers
 
 - 原件 a5bd58299f438bcd6b242119efec30d2e0c0aa913b9fe984687c7794d8e467a8。12-page article/preprint (supplied PDF; publication line not displayed on checked pages)。物理页 1, 2, 3, 4, 5, 6。
@@ -3053,6 +3137,10 @@
 - 已有技能。It defines weak/strong realizability from Bernoulli input coins, records rational polynomial/rational-function simulation results, and gives concrete strong Poisson/logarithmic constructions.。
 - 适用范围。Cost must remain the paper’s input-flip/random-stopping clock; theorem hypotheses concern functions mapping (0,1) into (0,1), and constructions do not cover arbitrary target functions or endpoints automatically.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Buffon-machine realizability and permutation/Poisson construction source. costs exclude or distinguish auxiliary-generator calls as stated.。版本 arXiv:0906.5560v2, revised 2010-12-09. SODA 2011, pp. 172-183。页码或卷页 12。 [主来源](https://arxiv.org/abs/0906.5560)
 
 ## On Nonnegative Unbiased Estimators
 
@@ -3448,6 +3536,10 @@
 - 适用范围。The theorem's joint convergence and asymptotic orthogonality hypotheses are substantive; a convergent bracket alone neither provides independence nor a functional CLT.。
 - 相关技能。[probability-martingale-stopping](../../../../probability-martingale-stopping/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Published functional martingale-CLT context. no current method section imports a theorem from this copy.。版本 arXiv:2301.07267v3 (2024-01-18), published Electron. J. Probab. 29 (2024), Article 47。页码或卷页 18。 [主来源](https://doi.org/10.1214/24-EJP1105)
+
 ## Martingale inequalities of type Dzhaparidze and van Zanten
 
 - 原件 8dfcc8ef6c48f47ef7071c1a091563d6ff9c1fc9ec03985826a984862d1ca076。arXiv:1404.4776v2 (28 Nov 2015; journal manuscript dated 28 Jul 2018)。物理页 1, 2。
@@ -3455,6 +3547,10 @@
 - 已有技能。For discrete-time supermartingale differences, the paper refines the Dzhaparidze–van Zanten budget H_k^y to G_k^y, retaining the maximum-over-k tail event. It recovers Freedman only under the stated one-sided bounded-increment condition.。
 - 适用范围。G_k^y is a mixed predictable/realized truncated budget, not simply ⟨S⟩. The result cannot be applied from an unconditional variance estimate or to arbitrary stopping rules.。
 - 相关技能。[probability-martingale-stopping](../../../../probability-martingale-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。One-sided positive-jump truncation and beta-moment maximal-inequality interface. its budget is kept distinct from the other Fan--Grama--Liu sources.。版本 arXiv:1404.4776v2 (2015-11-28), later published in Statistics。页码或卷页 15。 [主来源](https://arxiv.org/abs/1404.4776)
 
 ## On the compensator in the Doob–Meyer decomposition of the Snell envelope
 
@@ -3464,6 +3560,10 @@
 - 适用范围。The generator, dual-control, and smooth-fit consequences add their stated Markov/right-process or diffusion hypotheses; this is not a generic optional-stopping rule.。
 - 相关技能。[probability-martingale-stopping](../../../../probability-martingale-stopping/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Snell-envelope compensator route. Theorem 3.3 is cited only with the S^1 and H^1_loc hypotheses and dA<=dD^- conclusion.。版本 arXiv:1703.08413v4 (2018-12-01), published SIAM J. Control Optim. 57(3) (2019), 1869-1889。页码或卷页 27。 [主来源](https://doi.org/10.1137/18M1180931)
+
 ## Sharp supremum and Hölder bounds for stochastic integrals indexed by a parameter
 
 - 原件 dcda9e5b9edd61942aad3df1849da2d079b14c81aac79e25e2cb0ff85f73b0cf。arXiv:2409.13615v1 (20 Sep 2024)。物理页 1, 2, 7, 8。
@@ -3471,6 +3571,10 @@
 - 已有技能。Theorem 3.1 gives a √(p+log j)-weighted Lp supremum bound for countable stochastic convolutions, assuming progressive γ(H,X)-valued integrands, contractive C0 semigroups, and a (2,D)-smooth Banach space.。
 - 适用范围。It is a version-1 preprint and its constants/geometry do not transfer to arbitrary Banach spaces, noncontractive semigroups, or a raw parameter supremum without its chaining hypotheses.。
 - 相关技能。[probability-martingale-stopping](../../../../probability-martingale-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Method source for countable stochastic-convolution and conditionally symmetric martingale maxima. Theorems 3.1 and 3.6 retain their separate constants and hypotheses.。版本 arXiv:2409.13615v1 (2024-09-20)。页码或卷页 29。 [主来源](https://arxiv.org/abs/2409.13615)
 
 ## A sharp leading order asymptotic of the diameter of a long range percolation graph
 
@@ -3575,6 +3679,10 @@
 - 已有技能。The source proves simple-path and topological-tree properties for planar subsequential limits, then gives a Loewner/Brownian construction conditional on conformal invariance.。
 - 适用范围。The conformal-invariance portion is explicitly conditional in this version. Do not cite it as an unconditional proof of the LERW scaling limit or identify it with later SLE theorems without a version check.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。LERW/UST scaling-limit background only. the historical conditional conformal-invariance discussion is not an active SAW-to-SLE proof dependency.。版本 Archived artifact is arXiv:math/9904022v2 (18 April 1999), 64 pages. later published chapter identity is DOI 10.1007/978-1-4419-9675-6_27. The current staged record remains downloaded-not-fulltext-read.。页码或卷页 64。 [主来源](https://arxiv.org/abs/math/9904022v2)
 
 ## Asymptotic Behaviour in the Time Synchronization Model
 

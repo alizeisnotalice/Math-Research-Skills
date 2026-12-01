@@ -9,12 +9,20 @@
 - 邻近材料。For the narrowly defined proper ψ-Sturmian construction, the paper computes simultaneous and degree-two algebraic approximation exponents from the determinant-growth parameter δ and slope parameter σ. It supplies no linear form in Euler's constant or an irrationality certificate for an externally supplied constant.。
 - 适用范围。Applying the formulae requires the admissible integer matrix recurrence, projective convergence to (1,ξ,ξ^2), bounded contents and the stated multiplicative/determinant growth. It cannot estimate an arbitrary continued fraction or transfer to γ from numerical data.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:2107.05618v1。页码或卷页 28。 [主来源](https://arxiv.org/abs/2107.05618)
+
 ## Irrationality Exponent, Hausdorff Dimension and Effectivization
 
 - 原件 a65fe8708116a939a29bf570f1846b234836070831a565f5bfbe4098a39050c4。Verónica Becher, Jan Reimann and Theodore A. Slaman, arXiv:1601.00153v2, 6 September 2017, manuscript dated 23 March 2018, 20 pages.。物理页 1, 3, 4, 5, 13, 14, 18。
 - Cantor constructions prescribing irrationality exponents and Hausdorff/effective dimensions.。PDF p. 3 states Theorem 1; p. 4 states Theorem 2; pp. 5–12 define the interval constructions; pp. 13–18 prove the classical and effective-dimension assertions.。
 - 邻近材料。The source constructs Cantor-like sets for a prescribed exponent a>=2 and dimension b in [0,2/a], with almost-everywhere exponent a under its uniform measure. The effective theorem additionally controls effective Hausdorff dimension.。
 - 适用范围。These are existence and measure results relying on chosen fast-growing interval/prime parameters. They do not give a finite rational approximation certificate for a concrete number and do not bound the irrationality exponent of γ.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:1601.00153v2。页码或卷页 20。 [主来源](https://arxiv.org/abs/1601.00153)
 
 ## Modular Forms, Deformation of Punctured Spheres, and Extensions of Symmetric Tensor Representations
 
@@ -23,12 +31,20 @@
 - 邻近材料。For an n-punctured sphere H/Γ with n≥4, the paper identifies each deformation with the first Rankin–Cohen bracket [g, h-tilde]_1, for a weight-four cusp form h and its Eichler integral. It also gives a vector-valued modular-form realization.。
 - 适用范围。This requires the uniformizing Fuchsian group, a Hauptmodul, the chosen accessory-parameter family, and the stated cusp-form basis. It is unrelated to the finite tensor-Fourier positivity interface currently owned by math-f02, so no general deformation or tensor claim is admitted.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:2004.04716v2。页码或卷页 15。 [主来源](https://arxiv.org/abs/2004.04716)
+
 ## The Irrationality Exponents of Computable Numbers
 
 - 原件 aad4bb9c7befbf14c9bc3a3a45840cbf9d62542e379d7fb5c2bf676d25dd858e。Verónica Becher, Yann Bugeaud and Theodore A. Slaman, arXiv:1410.1017v1, 4 October 2014, manuscript dated 21 August 2014, 12 pages.。物理页 1, 2, 3, 5, 8, 12。
 - Computability classification of attainable irrationality exponents and Cantor constructions.。PDF p. 1 states Theorem 1; pp. 2–3 give the computability/0' characterization and Corollaries 2–3; p. 5 gives the lacunary-series truncation mechanism; pp. 8–12 construct the computable point.。
 - 邻近材料。Theorem 1 characterizes exponents of computable reals as limsups of computable rational sequences. The paper gives a computability-theoretic existence construction, including a base-b lacunary mechanism for suitable prescribed exponents.。
 - 适用范围。The statement depends on computable-sequence and 0' notions. It cannot turn numerical approximations to a specified constant into a computable irrationality exponent, and it gives no γ-specific arithmetic information.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。background。版本 arXiv:1410.1017v1。页码或卷页 12。 [主来源](https://arxiv.org/abs/1410.1017)
 
 ## Transcendence and measures via the refined Diophantine exponent
 

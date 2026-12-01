@@ -23,6 +23,10 @@
 - 邻近材料。For radial two-dimensional Schrödinger data, the paper states a sharpened Strichartz inequality with a negative remainder measuring distance to Gaussian extremizers.。
 - 适用范围。The conclusion is tied to the stated Schrödinger exponents, radial data, and Gaussian-extremizer metric. It is not a generic radial Hilbert--Schmidt or maximal estimate.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Radial two-dimensional Schrödinger Strichartz near-extremizer stability. it does not supply the kernel/layer hypotheses required by F03 or Euclidean-ball tools.。版本 arXiv:1709.08100v2。页码或卷页 19。 [主来源](https://arxiv.org/abs/1709.08100v2)
+
 ## A Unified Geometric Perspective on Zygmund's Maximal Function Conjecture and Related Questions for the Stein Hilbert Transform
 
 - 原件 bce4ac3721845ee0574b5f2e57a00e24fa5ed327cf6f52004bcf087579dbf0ea。manuscript dated 3 Sep 2026 (PDF p. 1)。物理页 1。
@@ -58,6 +62,10 @@
 - 邻近材料。The paper presents an algorithm for coefficients in asymptotic expansions of integral means by solving B(A(x))=C(x), with examples involving gamma and digamma functions.。
 - 适用范围。Its gamma terminology concerns asymptotic special-function ratios, not a Gamma mixing distribution or Poisson semigroup. Error hypotheses and the relevant asymptotic regime must be supplied before reuse.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Asymptotic gamma-function-ratio/integral-mean expansions. it gives neither an Euler--Mascheroni integer linear form nor a denominator/vanishing certificate.。版本 arXiv:1312.1500v1。页码或卷页 17。 [主来源](https://arxiv.org/abs/1312.1500v1)
+
 ## Asymptotic limits of transient patterns in a continuous-space interacting particle system
 
 - 原件 b6327aaa70050f392a9ee9f805ab49c3da77d1c3aeac003ea96d3a7fd68506c8。Local manuscript dated 1 Oct 2024。物理页 1, 5, 6。
@@ -78,6 +86,10 @@
 - signed-digit representations; multi-exponentiation algorithms。abstract p. 1; Theorem 1 p. 5。
 - 邻近材料。The paper corrects earlier analyses of a complement-plus-nonadjacent-form multi-exponentiation algorithm and concludes that the complement step has no significant performance effect.。
 - 适用范围。Algorithmic digit-expansion cost analysis is not evidence for asymptotically Gaussian random fields or geometric projection methods.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Signed-digit multi-exponentiation complexity correction. no current arithmetic-algorithm route depends on it.。版本 arXiv:0804.0733v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/0804.0733v1)
 
 ## Decoupling for surfaces with radial symmetry
 
@@ -291,6 +303,10 @@
 - 邻近材料。For a random unit-vector combination of weight-k cusp forms, the paper states compact-domain expected supremum order comparable to sqrt(log k), concentration around the median, and different cusp-driven global growth.。
 - 适用范围。This is a random automorphic-form ensemble with k-dependent geometry; it does not provide a deterministic Fourier-kernel or square-envelope bound.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Random modular cusp-form supremum and concentration result. its automorphic ensemble is outside current maximum-process tool scopes.。版本 arXiv:2508.16813v1。页码或卷页 23。 [主来源](https://arxiv.org/abs/2508.16813v1)
+
 ## On Tightness of Mutual Dependence Upperbound for Secret-Key Capacity of Multiple Terminals
 
 - 原件 1dc8e6f81bb01c018bc2cda73e8834bc476aa92279a3a089ad7db4b9d4ab0b67。arXiv:0805.3200v2 (16 Jun 2008)。物理页 1, 2。
@@ -304,6 +320,10 @@
 - threshold diffusions; likelihood estimation。abstract p. 1; main-results roadmap pp. 3–5。
 - 邻近材料。For a self-exciting threshold CKLS diffusion with piecewise coefficients, the paper studies maximum and quasi-maximum likelihood drift estimation under continuous and high-frequency discrete observations.。
 - 适用范围。Despite the author/model name, this is not a Chan–Lai excursion-field result; estimation requires the specified diffusion, threshold, observation, and ergodicity assumptions.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Published threshold-CKLS parameter-estimation paper. its diffusion-specific asymptotics have no active current route.。版本 Scandinavian Journal of Statistics 52(4) (2025), 1670-1707. DOI 10.1111/sjos.70005。页码或卷页 34。 [主来源](https://doi.org/10.1111/sjos.70005)
 
 ## Positive sparse domination of variational Carleson operators
 
@@ -326,12 +346,20 @@
 - 邻近材料。The authors extend a convex radial boundary representation to a nonconvex setting using radial uniform upper semicontinuity, with an application to relaxed integral functionals under gradient constraints.。
 - 适用范围。Here radial means a segment from an interior point in a topological vector space, not spatial radial symmetry. The result has no direct kernel/square-function applicability.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Radial lower-semicontinuous-envelope representation under ru-usc and constrained variational hypotheses. no current matching relaxation interface.。版本 arXiv:1211.6504v2。页码或卷页 17。 [主来源](https://arxiv.org/abs/1211.6504v2)
+
 ## Rough pseudodifferential operators on Hardy spaces for Fourier integral operators II
 
 - 原件 186eaf5447f261f2964bf555c3ebeadef8d575954fd8951f05c9ce7b455bb35b。arXiv:2103.13378v4 (29 Sep 2022)。物理页 1。
 - rough pseudodifferential operators on Hardy spaces for FIOs。p. 1, abstract and introduction through (1.3)。
 - 邻近材料。The manuscript studies Cr_* S^m_{1,delta} symbols acting between FIO-adapted Hardy--Sobolev spaces and states boundedness near p=2 in the order-zero, delta=1/2 regime.。
 - 适用范围。The FIO Hardy-space construction, symbol regularity, and p-window are essential. This is not a result about tensor positivity, radial layers, or a general Lp multiplier.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Rough pseudodifferential boundedness on FIO Hardy/Sobolev spaces. no current route has its symbol-class and FIO-space hypotheses.。版本 arXiv:2103.13378v4。页码或卷页 22。 [主来源](https://arxiv.org/abs/2103.13378v4)
 
 ## Sections of convex bodies through their centroid
 
@@ -354,12 +382,20 @@
 - 邻近材料。The published paper studies the minimum bias between two elements under a uniform random linear extension and proves bounds for thick and large Young-diagram posets.。
 - 适用范围。Its poset-specific asymptotics do not instantiate an asymptotically Gaussian field without a separately proved random-field encoding.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-background: Young-diagram poset sorting asymptotics. not a reusable current tool component。版本 Discrete Analysis 2021:24 (published 2021-11-30)。页码或卷页 57。 [主来源](https://doi.org/10.19086/da.30071)
+
 ## Sparse Averages of Partial Sums of Fourier Series
 
 - 原件 1172f773839f7d2855a4db5a02058aa5850a30d7e35886ba823f374972a5d5c4。author manuscript (no date/version marker visible on inspected pages)。物理页 1, 2, 5。
 - sparse Fourier-series averages。PDF physical pp. 1--2, 5 (abstract; formulation; Theorem 1).。
 - 邻近材料。For continuous periodic functions, proves uniform convergence of sparse partial-sum averages when n_k=pk; the same manuscript labels quadratic/cubic and randomized cases as experimental evidence and exponential behavior as divergence evidence.。
 - 适用范围。Only the linear-sequence theorem is a proof in the inspected text; all numerical experiments must remain numerical evidence and do not support a general sparse-average convergence skill.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: only the linear sparse-sequence convergence claim is proved in the inspected manuscript。版本 author manuscript. local copy has no visible version marker (arXiv:1807.07636)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1807.07636)
 
 ## Spherical harmonics with maximal Lp norm growth
 
@@ -389,6 +425,10 @@
 - 邻近材料。The paper gives a spherical-harmonic-series characterization of strict positive definiteness for continuous kernels on S^2 without imposing radial or axial symmetry, plus block-coefficient sufficient conditions.。
 - 适用范围。The result is sphere-specific and concerns strict positive definiteness, not the F03 Hilbert--Schmidt radial-layer interface. The consulted corpus copy has no arXiv identifier on p. 1.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-background: S^2 non-isotropic strict-positive-definiteness criterion. no current route or generic kernel transfer。版本 manuscript dated 2020-05-07 (arXiv:2005.02798v1)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2005.02798)
+
 ## Success Exponent of Wiretapper: A Tradeoff between Secrecy and Reliability
 
 - 原件 e416f09dbc08da01b27e31d1bc12c3aebb36a0c713272633c3b5639bac84bf11。arXiv:0805.3605v4 (31 May 2008)。物理页 1, 2, 11。
@@ -396,12 +436,20 @@
 - 邻近材料。The paper defines a wiretapper success exponent and gives an inner bound for achievable secrecy/reliability/guessing exponent triples.。
 - 适用范围。Coding-theoretic exponent tradeoffs do not establish a geometric or Gaussian-extremes method; no current mathematics-tool route was identified.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-background: wiretap secrecy/reliability exponent inner-bound model。版本 arXiv:0805.3605v4 (2008-05-31)。页码或卷页 16。 [主来源](https://arxiv.org/abs/0805.3605)
+
 ## Supersymmetric Quantum mechanics on the radial lines
 
 - 原件 7e3c8fdf4cf73f677009261de4c166732a7432dfde5c068d350057dd43fd60e7。arXiv:1811.02151v1 (6 Nov 2018)。物理页 1。
 - Dunkl-type supersymmetric quantum mechanics on radial lines。p. 1, abstract and equations (1.1)--(1.4)。
 - 邻近材料。The paper constructs Hermite-type orthogonal polynomials on finitely many radial lines and analyzes a supersymmetric oscillator whose eigenfunctions arise from them.。
 - 适用范围。The word radial refers to a Dunkl/reflection quantum model. It supplies no Hilbert--Schmidt layer estimate or radial maximal-function argument.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-background: Dunkl/reflection oscillator on finitely many radial lines。版本 arXiv:1811.02151v1 (2018-11-06)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1811.02151)
 
 ## The Exit Time Finite State Projection Scheme: Bounding Exit Distributions and Occupation Measures of Continuous-Time Markov Chains
 
@@ -413,6 +461,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current math-j03-nonlocal-balayage-exit-measure ETFSP finite certificate already separates physical exit from truncation loss and uses this source's finite-time lower-bound boundary without overstating the countable-state convergence theorem.。定位。Theorem overview p.2; definitions and Theorem 1.1 p.4; error, monotonicity, and convergence clauses pp.4--5.。全卷 26 页。后续条件。For Theorem 1.1 convergence, verify a minimal stable conservative countable CTMC, initial rate integrability, exhaustive truncations, time horizon conditions, and the additional occupation integrability condition.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。Actual ETFSP dependency: for a minimal time-homogeneous countable CTMC with stable conservative Q and summable initial exit rate, Theorem 1.1 gives monotone lower exit/occupation measures. occupation-TV convergence additionally needs E[tau wedge T_infty]<infinity.。版本 arXiv:1801.09507v3 (2019-01-25). published SIAM J. Sci. Comput. 41 (2019), A748–A769, doi:10.1137/18M1168261。页码或卷页 26。 [主来源](https://arxiv.org/abs/1801.09507)
+
 ## The Geometric Approach to the Classification of Signals via a Maximal Set of Signals
 
 - 原件 87aeacc11edcae54fab9d70d303223be9fc10df4be49a32b9bf2e5b4dceba417。arXiv:2305.13255v1 (22 May 2023)。物理页 1。
@@ -420,12 +472,20 @@
 - 邻近材料。The authors study one-dimensional scale-space convolution, zero-crossing curves, and associated classification trees for a family of kernels.。
 - 适用范围。Its signal-classification and topological-tree setting does not establish a harmonic-analysis maximal inequality or a two-winner estimate.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-background: one-dimensional scale-space signal-classification trees。版本 arXiv:2305.13255v1 (2023-05-22)。页码或卷页 37。 [主来源](https://arxiv.org/abs/2305.13255)
+
 ## The Lp-norms of the Beurling-Ahlfors transform on radial functions
 
 - 原件 02962c6e5dbaa3db31e394c6466687e0195dfbf700178c15a78ccfc612e6b8b2。arXiv:1511.07861v1 (24 Nov 2015)。物理页 1。
 - Beurling--Ahlfors transforms restricted to radial functions。p. 1, abstract and opening representation formula。
 - 邻近材料。The paper computes norms of operators arising from the Beurling--Ahlfors transform on radial subspaces and states the p>2 radial norm result via a Hardy-operator representation.。
 - 适用范围。The restriction to radial functions is crucial and the full Iwaniec norm conjecture remains distinct. This is not a Hilbert--Schmidt radial-layer summation result.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: radial-subspace Beurling--Ahlfors norm result, not a full-transform bound。版本 arXiv:1511.07861v1 (2015-11-24). later published in Ann. Fenn. Math. 42 (2017)。页码或卷页 19。 [主来源](https://arxiv.org/abs/1511.07861)
 
 ## The multilinear strong maximal function
 
@@ -448,12 +508,20 @@
 - 邻近材料。The note gives a shorter proof that the periodic sinc-power sum f_r has its global minimum at 1/2 for r>=1, in the historical discussion of Euclidean-versus-torus Fourier-type constants.。
 - 适用范围。The result is a scalar minimisation used in Banach-valued Fourier transference. It does not state tensor-kernel Fourier positivity or a maximal/square-function inequality.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-background: scalar sinc-power minimisation in Banach-valued Fourier transference。版本 arXiv:2601.15454v2 (2026-10-02)。页码或卷页 7。 [主来源](https://arxiv.org/abs/2601.15454)
+
 ## The Radial Lemma of Strauss in the Context of Morrey Spaces
 
 - 原件 56cd2100351634ea3ba4a2830a4f55bae30cd17cd1a1f66474d2252d1019ff6e。arXiv:1303.4851v2 (29 Jan 2014)。物理页 1。
 - decay and representatives of radial Morrey-smoothness functions。p. 1, abstract and recalled Strauss radial lemma (1.1)。
 - 邻近材料。The work generalizes Strauss-type continuity, decay at infinity, and controlled origin behavior for radial functions in Sobolev--Morrey, Besov-type, and Besov--Morrey settings.。
 - 适用范围。The estimates are pointwise regularity/decay results in specified Morrey-related spaces, not operator Hilbert--Schmidt estimates or square-function bounds.。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: pointwise radial Morrey smoothness/decay under specified space parameters。版本 arXiv:1303.4851v2 (2014-01-29). published Ann. Acad. Sci. Fenn. Math. 39 (2014)。页码或卷页 30。 [主来源](https://arxiv.org/abs/1303.4851)
 
 ## Tight Asymptotic of Probability of Singularity of n x n Random Matrix with Uniform Distributed ±1 Entries
 
@@ -483,6 +551,10 @@
 - 邻近材料。The paper studies continuity and compactness of embeddings for radial Besov and Triebel--Lizorkin spaces with A_infinity weights, using radial-adapted almost-orthogonal wavelet discretisation.。
 - 适用范围。The embedding assertions depend on the stated smoothness indices and weight class. They do not give F03's kernel Hilbert--Schmidt identity or a maximal estimate.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-model restriction: weighted radial Besov/Triebel--Lizorkin embedding with A-infinity and index hypotheses。版本 arXiv:1406.0542v2 (2015-04-06). published Studia Math. 233 (2016)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1406.0542)
+
 ## A geometric proof of Bourgain's L2 estimate of maximal operators along analytic vector fields
 
 - 原件 01454bb085a78e79adbc9fdbbd207e49d8e5caab2c6094322945328bc23b869a。arXiv:1506.08633v2 (20 Jul 2015; PDF dated 27 Nov 2024)。物理页 1, 2。
@@ -491,6 +563,10 @@
 - 适用范围。This is a directional-vector-field/time-frequency result. It defines neither the GP-BRANCH kernel nor its two-winner coverage, so it supplies no branch or common-input estimate for F01.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。analytic vector-field maximal operator. requires its own geometric sublevel condition, not GP-BRANCH。版本 arXiv:1506.08633v2 (archived preprint)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1506.08633)
+
 ## An alternative proof of a sharp generalization of an integral inequality for the dyadic maximal operator and applications
 
 - 原件 9d81dae19503beb69834b6aa713cb25397c272fbe82f606a9e2782b3f12615ce。arXiv:1604.02789v1 (11 Apr 2016)。物理页 1, 2, 3, 5, 7, 11。
@@ -498,6 +574,10 @@
 - 邻近材料。For a T-good nonnegative function on a nonatomic tree, Theorem 1 states a sharp q-parameter integral inequality for the dyadic maximal operator; the later symmetrization is used to recover a two-variable Bellman value.。
 - 适用范围。The result is tied to the dyadic/tree maximal operator, T-goodness, and its integral constraints. It has no two-winner kernel selection or F01 branch-coverage statement; it should not be used as a generic maximal-function transfer.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。dyadic maximal Bellman inequality. its tree and moment constraints are absent from GP-BRANCH。版本 arXiv:1604.02789v1 (archived preprint)。页码或卷页 17。 [主来源](https://arxiv.org/abs/1604.02789)
 
 ## An Arithmetic and Geometric Mean Invariant
 
@@ -515,6 +595,10 @@
 - 适用范围。The Lyapunov/forward-backward estimates concern a fixed delayed SDE and are only sufficient. They do not concern geometric-mean kernels, a maximal operator, or F01's private branch interface.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。delayed stochastic geometric Brownian motion. no deterministic kernel or winner-selection component。版本 arXiv:2005.03752v2 (archived preprint)。页码或卷页 9。 [主来源](https://arxiv.org/abs/2005.03752)
+
 ## Integral representations of the weighted geometric mean and the logarithmic mean
 
 - 原件 7e278af83c58ffd5fe8ac7c9232a785bb0159c983c3dd444ebc8afdfd9fcad5c。arXiv:1303.3122v1 (2013-03-13)。物理页 1, 2。
@@ -522,6 +606,10 @@
 - 邻近材料。The authors announce Cauchy-integral representations and Bernstein-function properties for weighted geometric and logarithmic means, after fixing completely monotone and Stieltjes-function terminology.。
 - 适用范围。The consulted material is a scalar positive-variable complex-analysis framework; it does not verify F01's required kernel normalization, zero convention, or branch selection.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。weighted positive geometric/logarithmic means. complex-branch and positivity restrictions retained。版本 arXiv:1303.3122v1 (archived preprint)。页码或卷页 12。 [主来源](https://arxiv.org/abs/1303.3122)
 
 ## Maximal estimates for a generalized spherical mean Radon transform acting on radial functions
 
@@ -531,6 +619,10 @@
 - 适用范围。Its radial and power-weight hypotheses concern a PDE/maximal-operator model; it gives neither a geometric-mean kernel nor the private two-winner branch coverage required by F01.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。radial generalized spherical means with weighted Lp conditions. radial/Fourier-Bessel setting is separate。版本 arXiv:1811.01246v2 (archived preprint)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1811.01246)
+
 ## Noncommutative Stein's maximal spherical means
 
 - 原件 62dff923aaf8188beb9d9c6be534881a00e5d732e82dc10b5c736991d313f820。arXiv:2310.14150v1 (2023-10-22)。物理页 1, 2。
@@ -538,6 +630,10 @@
 - 邻近材料。Under a stated hypothesis on noncommutative Fourier integral operators, the article announces strong-type (p,p) bounds for operator-valued Stein spherical maximal means for 2≤p≤∞.。
 - 适用范围。The conclusion is conditional and in noncommutative Lp spaces; it has no geometric-mean kernel or F01 branch rule, so it cannot be transplanted as an F01 estimate.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。operator-valued spherical means under a noncommutative FIO hypothesis. no scalar GP-BRANCH transfer。版本 arXiv:2310.14150v1 (archived preprint)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2310.14150)
 
 ## On a mixed arithmetic-geometric mean inequality
 
@@ -555,6 +651,10 @@
 - 适用范围。Its input is a curve, density, and two functions in a bilinear average; no relation to a finite geometric-mean kernel or F01's branch interface is established.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。corner-type bilinear smoothing. its curve-complexity and Sobolev assumptions do not define GP-BRANCH。版本 arXiv:2410.15791v2 (archived preprint)。页码或卷页 81。 [主来源](https://arxiv.org/abs/2410.15791)
+
 ## Solyanik estimates and local Hölder continuity of halo functions of geometric maximal operators
 
 - 原件 93c870c8ce3d7657f00b342a4b64759cf559cdfd5b99c939bf9448b37ed7176b。arXiv:1409.3811v2 (2015-07-10)。物理页 1, 2。
@@ -562,6 +662,10 @@
 - 邻近材料。For a homothecy-invariant convex basis, the paper states that a near-one Solyanik estimate for the halo function implies local Hölder regularity, and records applications to Hardy–Littlewood and strong maximal bases.。
 - 适用范围。The result controls Tauberian halo functions of specified bases; it does not define F01's geometric-mean input kernel or prove a two-winner selection inequality.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。halo functions for homothecy-invariant convex bases. needs a separate maximal-basis input。版本 arXiv:1409.3811v2 (archived preprint)。页码或卷页 19。 [主来源](https://arxiv.org/abs/1409.3811)
 
 ## Some Bernstein functions and integral representations concerning harmonic and geometric means
 
@@ -579,6 +683,10 @@
 - 适用范围。This sparse domination requires its operator, Dini kernel, cancellation, and compact-support hypotheses. It is not a geometric-mean or two-winner theorem and cannot fill F01's unspecified interface.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。Dini Calderon-Zygmund sparse domination by oscillations. no GP-BRANCH transfer without a CZ operator。版本 arXiv:2605.25919v3 (archived preprint)。页码或卷页 10。 [主来源](https://arxiv.org/abs/2605.25919)
+
 ## The geometric mean is a Bernstein function
 
 - 原件 775977ee3e316f2b1e70eae417fcbd0a57f6289c8fcc8872a3dd51dc0f2c5075。arXiv:1301.6848v1 (29 Jan 2013)。物理页 1, 2, 4, 6。
@@ -587,6 +695,10 @@
 - 适用范围。Its positivity and complex-analytic representation require positive scalar inputs and the paper's branch/order conventions. It does not define a location-dependent F01 kernel or prove a two-winner partition; scalar AM–GM alone is only an adjacent component.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。positive finite-number geometric mean and Bernstein representation. cannot supply missing winner map or coverage。版本 arXiv:1301.6848v1 (archived preprint)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1301.6848)
+
 ## The mean value property (corrected version)
 
 - 原件 0085246b06a9805379c17a795f3008f09c3869846e0572f451dc4fbeb45718a5。arXiv:2502.17471v1 (13 Feb 2025)。物理页 1, 2。
@@ -594,6 +706,10 @@
 - 邻近材料。The corrected exposition begins with discrete and continuous mean-value problems, including the assertion that a bounded continuous planar function equal to its radius-one circle average is constant.。
 - 适用范围。This is a problem-oriented account of harmonic/mean-value phenomena; its correction explicitly warns that an earlier connection claim was wrong. It contains no verified geometric-mean kernel or F01 branch estimate.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。mean-value-property background. no geometric-mean kernel or two-winner branch interface。版本 arXiv:2502.17471v1 (archived corrected preprint)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2502.17471)
 
 ## Variance and the Inequality of Arithmetic and Geometric Means
 

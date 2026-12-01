@@ -36,6 +36,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint searches parameter choices in modified Beukers integrals. The current gamma route has no selected integral, denominator normalization, or certified decay estimate from this source. it remains a bibliography citation only.。版本 Archived arXiv:2101.08308v1 (2021), 21 pages. No published-version dependency was used.。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint searches parameter choices in modified Beukers integrals. The current gamma route has no selected integral, denominator normalization, or certified decay estimate from this source. it remains a bibliography citation only. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:2101.08308v1 (2021), 21 pages. No published-version dependency was used.。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308)
+
 ## EXT-0013 · Irrationality Measures, Irrationality Bases, and a Theorem of Jarnik
 
 - 原件。arXiv:math/0406300v1。PDF 物理页 1, 4, 5, 6, 8, 9, 10。SHA-256 537c120ed1ce44e5bf5fd65e7bbc4084707198970dbf95773e229ec920adaf3c。
@@ -179,6 +183,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。Connection and Stokes constants of E-operators are characterized through E/G-function and Gamma-derivative values. The Gregory additions supply no E-operator, connection, or Stokes data, so this remains scoped context.。版本 Fischler and Rivoal, arXiv:1406.5995, published in Journal de l'École polytechnique — Mathématiques 3 (2016), 31–83. The archived preprint has 31 pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1406.5995)
+
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。Connection and Stokes constants of E-operators are characterized through E/G-function and Gamma-derivative values. The Gregory additions supply no E-operator, connection, or Stokes data, so this remains scoped context. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Fischler and Rivoal, arXiv:1406.5995, published in Journal de l'École polytechnique — Mathématiques 3 (2016), 31–83. The archived preprint has 31 pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1406.5995)
 
 ## EXT-0041 · Essential singularities of Euler products
 
@@ -1798,6 +1806,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The paper studies Siegel's problem and conditional E/G-function consequences. No gamma-specific E-function, verified differential system, or finite linear form follows from the Gregory enclosures, so this remains scoped context.。版本 Fischler and Rivoal, arXiv:1910.06817v3 (2020), published in Rendiconti del Seminario Matematico della Università di Padova 145 (2021), 251–280. The archived preprint has 27 pages.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1910.06817)
 
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The paper studies Siegel's problem and conditional E/G-function consequences. No gamma-specific E-function, verified differential system, or finite linear form follows from the Gregory enclosures, so this remains scoped context. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Fischler and Rivoal, arXiv:1910.06817v3 (2020), published in Rendiconti del Seminario Matematico della Università di Padova 145 (2021), 251–280. The archived preprint has 27 pages.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1910.06817)
+
 ## EXT-0218 · On the singularities of differential equations satisfied by E-functions
 
 - 原件。arXiv:2604.20332v1 (title page)。PDF 物理页 1, 2, 3。SHA-256 6bc1905029fddd975004f55ca88ac31c05f5532defb4d1f392978252ea1b9728。
@@ -1947,6 +1959,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The article exhibits a non-hypergeometric E-function through E-operator and differential-Galois arguments. It is structural context only: no gamma route supplies the irreducible order-three operator or Fourier-transform singularity data, and the Gregory companion supplies neither prerequisite.。版本 Fresán and Jossen, arXiv:2012.11005v2 (2021), published in Annals of Mathematics 194(3) (2021), 659-683. The archived preprint has 35 pages.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2012.11005)
 
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The article exhibits a non-hypergeometric E-function through E-operator and differential-Galois arguments. It is structural context only: no gamma route supplies the irreducible order-three operator or Fourier-transform singularity data, and the Gregory companion supplies neither prerequisite. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Fresán and Jossen, arXiv:2012.11005v2 (2021), published in Annals of Mathematics 194(3) (2021), 659-683. The archived preprint has 35 pages.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2012.11005)
+
 ## EXT-0234 · Zilber-Pink in a product of modular curves assuming multiplicative degeneration
 
 - 原件。arXiv:2208.06338v4（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 954b5f34892e9e0fdafe908ef1212468c3b3718fd66720329a6056b0632072ce。
@@ -2014,6 +2030,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The local preprint transfers E-function or Mq-function value relations to functional relations. The Gregory additions are finite rational-enclosure tools and do not supply an Euler-constant E/Mq-function at a nonzero algebraic point. this remains adjacent context.。版本 Archived arXiv:2303.05997v1 (2023), 25 pages. Published as Adamczewski and Faverjon, Comptes Rendus Mathématique 362 (2024), 1215–1241, DOI 10.5802/crmath.634.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2303.05997)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The local preprint transfers E-function or Mq-function value relations to functional relations. The Gregory additions are finite rational-enclosure tools and do not supply an Euler-constant E/Mq-function at a nonzero algebraic point. this remains adjacent context. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived arXiv:2303.05997v1 (2023), 25 pages. Published as Adamczewski and Faverjon, Comptes Rendus Mathématique 362 (2024), 1215–1241, DOI 10.5802/crmath.634.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2303.05997)
+
 ## EXT-0239 · Second moment of incomplete Eisenstein series revisited
 
 - 原件。arXiv:2611.05764v1（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 5eb4e5867a357ecfb0e363b0c4682dea2ab4e8d70006d7182a3964dc57434cdb。
@@ -2039,6 +2059,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。This G-function, motive, and unlikely-intersection survey supplies background and pointers to primary theorems, not a gamma construction, decay bound, or denominator-clearing certificate. The added Gregory enclosure does not convert a survey citation into a theorem dependency.。版本 André, arXiv:2501.09867v1 (2025), 11 pages. The archive is the stated survey preprint.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2501.09867)
+
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。This G-function, motive, and unlikely-intersection survey supplies background and pointers to primary theorems, not a gamma construction, decay bound, or denominator-clearing certificate. The added Gregory enclosure does not convert a survey citation into a theorem dependency. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 André, arXiv:2501.09867v1 (2025), 11 pages. The archive is the stated survey preprint.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2501.09867)
 
 ## EXT-0242 · Algebraic Independence Measures for Values of E-functions and M-functions
 
@@ -2069,6 +2093,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The preprint constructs non-hypergeometric rank-two G-functions via geometric local systems and monodromy. It supplies no Euler-constant representation, rational approximation, or integer linear-form method. the additive Gregory interval companion changes none of these absent links.。版本 Archived arXiv:2502.02147v1 (2025), 24 pages.。页码或卷页 24。 [主来源](https://arxiv.org/abs/2502.02147)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The preprint constructs non-hypergeometric rank-two G-functions via geometric local systems and monodromy. It supplies no Euler-constant representation, rational approximation, or integer linear-form method. the additive Gregory interval companion changes none of these absent links. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Archived arXiv:2502.02147v1 (2025), 24 pages.。页码或卷页 24。 [主来源](https://arxiv.org/abs/2502.02147)
+
 ## EXT-0244 · On the Algebraic Independence of $E$- and $G$-Functions, II: An Effective Version
 
 - 原件。arXiv:2507.20429v2（目录记录；首页无版本行）。PDF 物理页 1, 2, 3, 4, 8。SHA-256 6bbef87c06d100893eb616f335499852ff5e27233e60bb79da99e5a9eb51c37c。
@@ -2089,6 +2117,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The local preprint studies algebraic independence for MF(K) series with strong Frobenius structure and MOM at zero. The Gregory additions do not establish Frobenius-field, strong-Frobenius, or MOM hypotheses for a gamma series. this remains adjacent context.。版本 Archived arXiv:2507.20429v2 (2026), 42 pages. Current arXiv record identifies v2 as the 2026 revision.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2507.20429)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The local preprint studies algebraic independence for MF(K) series with strong Frobenius structure and MOM at zero. The Gregory additions do not establish Frobenius-field, strong-Frobenius, or MOM hypotheses for a gamma series. this remains adjacent context. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived arXiv:2507.20429v2 (2026), 42 pages. Current arXiv record identifies v2 as the 2026 revision.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2507.20429)
 
 ## EXT-0245 · New approximations for the higher order coefficients in an asymptotic expansion for the Barnes $G$-function
 
@@ -2167,6 +2199,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source characterizes G-values and G-approximations, including an Apery-style framework. It does not prove gamma belongs to the needed G-value class or provide an input-level finite approximation certificate. Gregory-weighted integral bounds do not bridge that classification gap.。版本 Archived arXiv:1103.6022v2 (2011), 22 pages. Published as Fischler and Rivoal, Commentarii Mathematici Helvetici 89(2) (2014), 313-341, DOI 10.4171/CMH/321.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1103.6022)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source characterizes G-values and G-approximations, including an Apery-style framework. It does not prove gamma belongs to the needed G-value class or provide an input-level finite approximation certificate. Gregory-weighted integral bounds do not bridge that classification gap. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Archived arXiv:1103.6022v2 (2011), 22 pages. Published as Fischler and Rivoal, Commentarii Mathematici Helvetici 89(2) (2014), 313-341, DOI 10.4171/CMH/321.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1103.6022)
+
 ## EXT-0252 · Some new cases of Zilber-Pink in $Y(1)^3$
 
 - 原件。arXiv:2510.09603v2（首页核对）。PDF 物理页 1, 4, 5。SHA-256 1f3c9ede599dfb35d95ce192df68e88b60feb020e2b5b435db35fbe1d443e90e。
@@ -2212,6 +2248,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source gives second-kind Pade approximants for a rational-parameter G-function family and p-adic/restricted-real estimates. The current gamma route supplies neither an embedding into that family nor its parameter, evaluation, denominator, and error certificates. the added Gregory enclosure is a finite Beta-moment interval refinement and supplies none of those missing inputs.。版本 Archived arXiv:1807.10011v1 (2018), 16 pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1807.10011)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source gives second-kind Pade approximants for a rational-parameter G-function family and p-adic/restricted-real estimates. The current gamma route supplies neither an embedding into that family nor its parameter, evaluation, denominator, and error certificates. the added Gregory enclosure is a finite Beta-moment interval refinement and supplies none of those missing inputs. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:1807.10011v1 (2018), 16 pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1807.10011)
 
 ## EXT-0255 · Multiplicative convolution and double shuffle relations
 
@@ -2345,6 +2385,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source describes a perturbed radix-orbit mechanism and its limitation for normality. The new Gregory enclosure links do not yield normality, irrationality, an integer linear form, or a height/remainder certificate. this remains adjacent context.。版本 Archived arXiv:math/0101055v2 (2002), 21 pages. Published as Lagarias, Experimental Mathematics 10(3) (2001), 355–368.。页码或卷页 21。 [主来源](https://arxiv.org/abs/math/0101055)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source describes a perturbed radix-orbit mechanism and its limitation for normality. The new Gregory enclosure links do not yield normality, irrationality, an integer linear form, or a height/remainder certificate. this remains adjacent context. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:math/0101055v2 (2002), 21 pages. Published as Lagarias, Experimental Mathematics 10(3) (2001), 355–368.。页码或卷页 21。 [主来源](https://arxiv.org/abs/math/0101055)
 
 ## EXT-0267 · On the linear independence of values of $G$-functions
 
@@ -4633,6 +4677,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。This published paper's Euler-Mascheroni constant is non-Archimedean. Its p-adic Euler-product and zeta constructions have no checked bridge to the real gamma approximation or integer-form routes, including the added Gregory weighted-integral enclosure.。版本 Delbourgo, Proceedings of the Edinburgh Mathematical Society 52 (2009), 583-606, DOI 10.1017/S0013091507000636. The published 24-page PDF matches the archive.。页码或卷页 24。 [主来源](https://doi.org/10.1017/S0013091507000636)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。This published paper's Euler-Mascheroni constant is non-Archimedean. Its p-adic Euler-product and zeta constructions have no checked bridge to the real gamma approximation or integer-form routes, including the added Gregory weighted-integral enclosure. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Delbourgo, Proceedings of the Edinburgh Mathematical Society 52 (2009), 583-606, DOI 10.1017/S0013091507000636. The published 24-page PDF matches the archive.。页码或卷页 24。 [主来源](https://doi.org/10.1017/S0013091507000636)
+
 ## EXT-0530 · On the Extremal Theory of Continued Fractions
 
 - 原件。Journal of Mathematical Sciences 194 (2014), DOI 10.1007/s10959-014-0577-5。PDF 物理页 1, 3, 11。SHA-256 9a75d67705fd43d8513b9f72a76ea65e6a61212ab97664796cd4f1e505a04117。
@@ -4740,6 +4788,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source's gamma-related consequence remains conditional on stated independence assumptions, and neither the existing route nor the Gregory additions invokes it. It remains a bibliography citation only.。版本 Gun, Murty and Rath, Canadian Journal of Mathematics 63 (2011), 136–152, DOI 10.4153/CJM-2010-078-9. The published PDF matches the archived 17-page copy.。页码或卷页 17。 [主来源](https://doi.org/10.4153/CJM-2010-078-9)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source's gamma-related consequence remains conditional on stated independence assumptions, and neither the existing route nor the Gregory additions invokes it. It remains a bibliography citation only. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Gun, Murty and Rath, Canadian Journal of Mathematics 63 (2011), 136–152, DOI 10.4153/CJM-2010-078-9. The published PDF matches the archived 17-page copy.。页码或卷页 17。 [主来源](https://doi.org/10.4153/CJM-2010-078-9)
+
 ## EXT-0580 · Report on some recent advances in Diophantine approximation
 
 - 原件。HAL hal-00407199v1, 24 Jul 2009。PDF 物理页 1, 2, 6, 7, 20。SHA-256 a8e5c6a7c4b6c4b886e7ce81c6695d22c27b6a8052ec50befb02167513b14b11。
@@ -4809,6 +4861,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread published paper supplies explicit estimates for linear forms in values of a class of E-functions. The current gamma route gives no qualifying E-function, non-singular algebraic evaluation, or instantiated form meeting its hypotheses, so this remains scoped context.。版本 André, published in Bulletin of the Australian Mathematical Society 25 (1982), 37–69, DOI 10.1017/S0004972700005037. The archived scan has 33 physical PDF pages.。页码或卷页 33。 [主来源](https://doi.org/10.1017/S0004972700005037)
 
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread published paper supplies explicit estimates for linear forms in values of a class of E-functions. The current gamma route gives no qualifying E-function, non-singular algebraic evaluation, or instantiated form meeting its hypotheses, so this remains scoped context. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 André, published in Bulletin of the Australian Mathematical Society 25 (1982), 37–69, DOI 10.1017/S0004972700005037. The archived scan has 33 physical PDF pages.。页码或卷页 33。 [主来源](https://doi.org/10.1017/S0004972700005037)
+
 ## EXT-0598 · New Problems in the Theory of Transcendental Polyadic Numbers
 
 - 原件。Doklady Mathematics 106(1) (2022), 265–267, DOI 10.1134/S106456242204007X。PDF 物理页 1, 2, 3。SHA-256 cb9d33c7ca7d89fd222248c5f96ed4f0c7f79a0c84537e8fa08ced784dea0c96。
@@ -4831,6 +4887,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint studies Siegel's problem for E-functions of order 2. The current gamma route does not exhibit a gamma-specific E-function of the required order, a suitable value point, or a certified linear form, so this remains scoped context.。版本 Archived HAL hal-03327786v1 (2021), 15 pages. No published-version dependency was used.。页码或卷页 15。 [主来源](https://hal.science/hal-03327786)
 
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint studies Siegel's problem for E-functions of order 2. The current gamma route does not exhibit a gamma-specific E-function of the required order, a suitable value point, or a certified linear form, so this remains scoped context. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Archived HAL hal-03327786v1 (2021), 15 pages. No published-version dependency was used.。页码或卷页 15。 [主来源](https://hal.science/hal-03327786)
+
 ## EXT-0605 · Arithmetic properties of the values of some hypergeometric F-series
 
 - 原件。Chebyshevskii Sbornik 22(2) (2021), DOI 10.22405/2226-8383-2021-22-2-519-527。PDF 物理页 1, 2, 8。SHA-256 ccfdcaf5e2b535e8f407f63bbe18a9af882945fef99d8aed228ab6908130e1ba。
@@ -4850,6 +4910,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The paper studies parameter-specific p-adic lower estimates for hypergeometric F-series and imports prior approximation results. The installed gamma skill has no matching F-series family or gamma integer linear form. its Gregory companion is an interval tool, not that missing family and certificate.。版本 Munos Vaskes, Chebyshevskii Sbornik 22(2) (2021), 519-527, DOI 10.22405/2226-8383-2021-22-2-519-527. The published 9-page article matches the archive.。页码或卷页 9。 [主来源](https://www.mathnet.ru/eng/cheb1051)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The paper studies parameter-specific p-adic lower estimates for hypergeometric F-series and imports prior approximation results. The installed gamma skill has no matching F-series family or gamma integer linear form. its Gregory companion is an interval tool, not that missing family and certificate. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Munos Vaskes, Chebyshevskii Sbornik 22(2) (2021), 519-527, DOI 10.22405/2226-8383-2021-22-2-519-527. The published 9-page article matches the archive.。页码或卷页 9。 [主来源](https://www.mathnet.ru/eng/cheb1051)
+
 ## EXT-0609 · Les E-fonctions et G-fonctions de Siegel
 
 - 原件。HAL hal-03807479v1 (2022); cited X-UPS/Éditions de l’École Polytechnique edition (2024)。PDF 物理页 1, 9, 20, 40, 69。SHA-256 e072003ca2ea2ab6a42bd1fe802d48806fb5662e8954bf11933c80f9e0457c35。
@@ -4868,6 +4932,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。This is broad E/G-function and Pade background whose particular theorems are attributed to primary sources. The current Euler-constant skill does not invoke it as a theorem dependency, and the Gregory interval addition leaves that status unchanged.。版本 Rivoal, HAL hal-03807479v1 (2022), published in Journées mathématiques X-UPS, Périodes et transcendance (2024), DOI 10.5802/xups.2019-03. The archived 78-page lecture text matches the HAL version.。页码或卷页 78。 [主来源](https://numdam.org/articles/10.5802/xups.2019-03/)
+
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。This is broad E/G-function and Pade background whose particular theorems are attributed to primary sources. The current Euler-constant skill does not invoke it as a theorem dependency, and the Gregory interval addition leaves that status unchanged. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Rivoal, HAL hal-03807479v1 (2022), published in Journées mathématiques X-UPS, Périodes et transcendance (2024), DOI 10.5802/xups.2019-03. The archived 78-page lecture text matches the HAL version.。页码或卷页 78。 [主来源](https://numdam.org/articles/10.5802/xups.2019-03/)
 
 ## EXT-0613 · Unearthing the Visions of a Master: Harmonic Maass Forms and Number Theory
 
@@ -4988,3 +5056,7 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The non-holonomic arguments require a specified generating function, positive convergence radius, Abelian asymptotics, and a relevant holonomic structure theorem. Gregory finite enclosures do not certify any such candidate. this remains scoped context.。版本 Flajolet, Gerhold and Salvy, Electronic Journal of Combinatorics 12 (2005), R03. The published 16-page PDF matches the archive.。页码或卷页 16。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v12i1r3)
+
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The non-holonomic arguments require a specified generating function, positive convergence radius, Abelian asymptotics, and a relevant holonomic structure theorem. Gregory finite enclosures do not certify any such candidate. this remains scoped context. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Flajolet, Gerhold and Salvy, Electronic Journal of Combinatorics 12 (2005), R03. The published 16-page PDF matches the archive.。页码或卷页 16。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v12i1r3)

@@ -1,0 +1,6 @@
+{
+  "basis": "bernstein",
+  "coefficients": [0, 2, 4, 3],
+  "gregory_terms": 128,
+  "require_original_log_cancellation": true
+}

@@ -1,0 +1,18 @@
+{
+  "left_vertices": ["a", "b"],
+  "right_vertices": ["c", "d"],
+  "edges": [
+    {"id": "ac", "left": "a", "right": "c", "weight": "1"},
+    {"id": "ad", "left": "a", "right": "d", "weight": "2"},
+    {"id": "bc", "left": "b", "right": "c", "weight": "3"},
+    {"id": "bd", "left": "b", "right": "d", "weight": "5"}
+  ],
+  "mode": "maximum-cardinality",
+  "distinguished_part": "left",
+  "event_a": {"minimal_witnesses": [["a"]]},
+  "event_c": {"minimal_witnesses": [["c"]]},
+  "expected": {
+    "exit": 2,
+    "reason": "Theorem 1.6 proves the uniform maximum-size law, not a nonuniform weighted maximum-matching law."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "axial_dimension": 1,
+  "transverse_dimension": 3,
+  "atoms": [
+    {"axial": ["0"], "transverse_radius": "3", "mass": "1"}
+  ],
+  "tau": "1",
+  "radius_squared_cutoff": "7",
+  "subdivisions": 3,
+  "cap_precision_bits": 48,
+  "blocks": [
+    {"axial_lower": ["1"], "axial_upper": ["1"], "radial_lower": "2", "radial_upper": "3"}
+  ]
+}

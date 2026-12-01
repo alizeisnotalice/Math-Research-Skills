@@ -16,6 +16,10 @@
 - 邻近材料。The paper states existence and uniqueness for deterministic-terminal-time BDSDEs with p-integrable data and monotonicity conditions.。
 - 适用范围。This is not a random Carleson-occupancy or jump-compensation source. Its backward-double-noise filtration, generator and deterministic terminal-time hypotheses must not be silently transferred to those skills.。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。-。
+- 处置依据。Lp-solution theorem for backward doubly stochastic differential equations. no current BDSDE route or matching assumptions.。版本 arXiv:0907.1983v1。页码或卷页 15。 [主来源](https://arxiv.org/abs/0907.1983v1)
+
 ## Unidentified AEP markdown-preview export
 
 - 原件 7408225f4f1f9fa7cc4c37b0e1857cbc1bcdeee86dd8b8e5ae30aa5c002d8b07。17-page PDF whose inspected pages render metadata labels and formula fragments, not a paper title, author or source version。物理页 1, 2。
@@ -597,6 +601,10 @@
 - 适用范围。It concerns the algorithm's stationary distribution under its smooth strongly log-concave target and step-size hypotheses. It is not Talagrand product-measure concentration and gives no concentration statement before stationarity or for arbitrary discretizations.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Langevin-discretization stationary-law concentration under convex/strongly-convex target and step-size hypotheses. not a K05 reference-measure convex-concentration input.。版本 arXiv:2212.12629v2 (21 Oct 2024. 14-page local copy)。页码或卷页 14。 [主来源](https://arxiv.org/abs/2212.12629)
+
 ## Gaussian concentration and uniqueness of equilibrium states
 
 - 原件 b5df8baf7f22979127903d2a987e9c1f1e0f1fdb7ca396d665a64ab870536c7f。2020 local manuscript, 24 pp.。物理页 1, 3, 10。
@@ -604,6 +612,10 @@
 - 邻近材料。The paper studies shift-invariant Gibbs/equilibrium states and shows how a Gaussian concentration bound interacts with ergodicity and uniqueness in that setting.。
 - 适用范围。Its symbolic-dynamical Gibbs specifications and concentration definition are not a general product-space Talagrand inequality. No transfer to arbitrary dependent laws is recorded.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../math-k05-talagrand-convex-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Gaussian-concentration-implies-uniqueness result for lattice Gibbs equilibrium states. it neither proves nor transfers the product/Gaussian K05 hypothesis.。版本 arXiv:2006.05320v2 (15 Oct 2020. 24 pages). published J. Stat. Phys., DOI 10.1007/s10955-020-02658-1。页码或卷页 24。 [主来源](https://arxiv.org/abs/2006.05320)
 
 ## A different approach to endpoint weak-type estimates for Calderón–Zygmund operators
 
@@ -763,6 +775,10 @@
 - 适用范围。The framework needs iid input coins with one fixed unknown parameter and a target function in the stated shape classes. It does not make every computable function a Bernoulli factory.。
 - 相关技能。[probability-bernoulli-factory](../../../probability-bernoulli-factory/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Explicit-word affine and envelope-cascade implementation source. claimed bounds remain pointwise and construction-specific.。版本 arXiv:1106.2508v3 (arXiv revised 2012-04-17. local title page dated 2018-10-29)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1106.2508)
+
 ## Iterating von Neumann’s Procedure for Extracting Random Bits
 
 - 原件 02c91cf4edbe8db922df67459f9017561dac730944c73ce9e85876fee7d442a7。Yuval Peres, Annals of Statistics 20(1), 1992, pp. 590–597。物理页 1, 2。
@@ -792,6 +808,10 @@
 - 已有技能。The article studies tree algorithms producing unbiased output from a biased coin.。
 - 适用范围。The entry establishes identity and topic. A callable exact-coin procedure needs the source’s input bias domain, stopping rule and exact-output proof.。
 - 相关技能。[probability-bernoulli-factory](../../../probability-bernoulli-factory/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Auxiliary fair-bit tree and expected-input comparison source. it is not a general scalar-factory or stopping-moment theorem.。版本 Annals of Probability 12(1), 212-222 (1984), published JSTOR scan。页码或卷页 12。 [主来源](https://projecteuclid.org/journals/annals-of-probability/volume-12/issue-1/Tree-Algorithms-for-Unbiased-Coin-Tossing-with-a-Biased-Coin/10.1214/aop/1176993379.full)
 
 ## A Brief Introduction to Fourier Analysis on the Boolean Cube
 
@@ -1269,6 +1289,10 @@
 - 适用范围。Its conclusion is for the paper’s symmetric one-dimensional class and tensor products. It does not certify concentration for arbitrary log-concave laws or nonconvex events.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../probability-logconcave-moment-geometry/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。auxiliary product convex-ICI route and scope guard for C153/C154。版本 local arXiv:1505.00240v1. later Bernoulli 24(1) (2018), pp. 257–270。页码或卷页 12。 [主来源](https://doi.org/10.3150/16-bej875)
+
 ## A reverse entropy power inequality for log-concave random vectors
 
 - 原件 1ad33e88061a999f6dfa5e257bf8503fe0db6c3c6633c06de51fb3ed1e9089a4。Ball–Nayar–Tkocz, Studia Mathematica 235(1) (2016), 14 pp.。物理页 1, 2。
@@ -1320,6 +1344,10 @@
 - 适用范围。Absolute continuity and log-concavity of the joint density are required. The result does not assert independence of coordinates or generic entropy concentration.。
 - 相关技能。[probability-logconcave-moment-geometry](../../../probability-logconcave-moment-geometry/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。auxiliary information-density concentration scope guard for C153/C154。版本 published Annals of Probability 39(4) (2011), pp. 1528–1543。页码或卷页 16。 [主来源](https://doi.org/10.1214/10-aop592)
+
 ## Hadamard products and moments of random vectors
 
 - 原件 bfb344c8b93adeb3a9522fdf4bf6fa43e9a1ec5a9d75ee9b10a29c3f93285e3c。Rafał Latała and Piotr Nayar, arXiv:1907.09812v1, 23 Jul 2019, 9 physical pages.。物理页 1, 2, 3, 6, 7。
@@ -1344,6 +1372,10 @@
 - 适用范围。The shown proposition is for the stated P2/C3 specialization and time parameter. It should not be promoted to monotonicity on arbitrary finite graphs without the paper’s separate hypotheses.。
 - 相关技能。[probability-markov-spectral-mixing](../../../probability-markov-spectral-mixing/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Retained narrow fixed-time spin-expectation monotonicity boundary on the stated path example.。版本 Proc. Japan Acad. Ser. A Math. Sci. 86(2) (2010), 33–37。页码或卷页 6。 [主来源](https://doi.org/10.3792/pjaa.86.33)
+
 ## A Spectral Condition for Spectral Gap: Fast Mixing in High-Temperature Ising Models
 
 - 原件 ba6d2d463da33ba14bec6ad551c92456c7c0f52c6e8b795bf10eba72e82e8336。Eldan–Koehler–Zeitouni, arXiv:2007.08200v2 (2021), 15 pp.。物理页 1, 2, 8, 10。
@@ -1351,6 +1383,10 @@
 - 已有技能。For the paper’s Ising model, the operator-norm condition on the interaction matrix gives a Poincaré/spectral-gap conclusion, then a finite-state total-variation mixing estimate with an explicit minimum-mass term.。
 - 适用范围。The source is for the specified zero-diagonal quadratic Ising interaction and its Glauber Dirichlet form. The spectral-norm threshold and finite-state stationary measure cannot be dropped.。
 - 相关技能。[probability-markov-spectral-mixing](../../../probability-markov-spectral-mixing/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Retained PSD-Ising Poincaré and spectral-gap lower bound for the conditional-variance heat-bath form.。版本 arXiv:2007.08200v2 (2021). Probab. Theory Relat. Fields 182 (2022)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2007.08200)
 
 ## Concentration inequalities for Markov chains by Marton couplings and spectral methods
 
@@ -1387,6 +1423,10 @@
 - 适用范围。The integral representation, rate kernel and L2 driver assumptions are essential. The feedback conclusion is only for the displayed controlled jump kernel and selected minimizer.。
 - 相关技能。[probability-martingale-stopping](../../../probability-martingale-stopping/SKILL.md)。
 
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Background on BSDEs for jump Markov processes. not an active general martingale-stopping method source.。版本 arXiv:1302.0679v1 (2013-02-04)。页码或卷页 24。 [主来源](https://arxiv.org/abs/1302.0679)
+
 ## Burkholder Inequalities for Submartingales, Bessel Processes and Conformal Martingales
 
 - 原件 ad74e8359a64941a0b679f776873f9e6ba565d825f7e8f55fdd219b9cb04f637。local 20-page research paper, author/title page consulted。物理页 1, 2, 3, 4。
@@ -1394,6 +1434,10 @@
 - 已有技能。The paper gives sharp Lp comparisons under differential subordination, then sharper constants for its conformal and Bessel submartingale settings.。
 - 适用范围。The constants require the stated continuous-path, subordination, conformality or Bessel hypotheses and p/d ranges. The existing martingale-stopping skill already carries these gates, so this is not a separate general-purpose inequality.。
 - 相关技能。[probability-martingale-stopping](../../../probability-martingale-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Background on conformal martingale and Bessel-process inequalities. the active differential-subordination route cites a different source.。版本 arXiv:1112.0551 (2011-12-02)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1112.0551)
 
 ## Convergence Theorems for Martingales
 
@@ -1426,6 +1470,10 @@
 - 已有技能。The manuscript characterizes the zero event for the Doléans exponential of a right-continuous local martingale using the continuous bracket, jump measure and compensator.。
 - 适用范围。It assumes the usual filtration and Delta M at least minus one on its stochastic interval. The result concerns the stated exponential zero event and does not itself give uniform integrability or a change-of-measure theorem.。
 - 相关技能。[probability-martingale-stopping](../../../probability-martingale-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。context。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。probability-martingale-stopping@98f23e61205dd12624c6f9835d594011a1669ed2b3549ea0b9b2b2ae0741b778。
+- 处置依据。Background on right-continuous stochastic exponentials with jumps. not an active method dependency.。版本 arXiv:2203.03628v1 (2022-03-06)。页码或卷页 7。 [主来源](https://arxiv.org/abs/2203.03628)
 
 ## Solutions of Backward Stochastic Differential Equations on Markov Chains
 
@@ -1653,6 +1701,10 @@
 - 已有技能。Classical prophet inequalities are transferred to independent pairs (X_i,Z_i) when only Z_i is observable and the joint distributions are known.。
 - 适用范围。The transfer uses independence of the pairs and known joint distributions. It does not cover arbitrary dependent rewards/noises or learned observation laws without a separate analysis.。
 - 相关技能。[probability-prophet-online-selection](../../../probability-prophet-online-selection/SKILL.md)。
+
+- 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。statistical-prophet conditional-reward reduction interface only。版本 Final Annals of Statistics article, 26(3) (1998), pp. 1190–1197. 8 physical pages.。页码或卷页 8。 [主来源](https://doi.org/10.1214/aos/1024691094)
 
 ## A Survey of Prophet Inequalities in Optimal Stopping Theory
 

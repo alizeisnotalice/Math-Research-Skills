@@ -203,3 +203,310 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T09:58:09+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
 - 处置依据。physical p. 6, Lemma 3.1: Neumann-cell occupancy lower bound for bounded nonnegative radial finite-range nonzero potential.。版本 OpenAI current preprint, pinned openai/math commit 3344da59991ed94f9ba711217b29c1d760badfa6 (September 27 2026)。页码或卷页 42。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-density-uniform-condensate-bound-for-dilute-Bose-gases-September-27-2026/paper.pdf)
+## Numerical semiampleness of nef adjoint classes on compact Kähler manifolds
+
+- 原件。SHA-256 2f19b2f37c05dcf943a3ef1b859cb71c9e6692ca9bb0f794590ac6bd16a6ca88。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。Lemma 2.1, p. 5: zero-real-Chern rational lines, Pic^0 pullback, and descent of supplied semiampleness across a smooth modification. the Kähler/klt and nef data remain external.。版本 OpenAI manuscript dated October 6, 2026. archive PDF rehashed。页码或卷页 52。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Numerical-semiampleness-of-nef-adjoint-classes-on-compact-Kahler-manifolds-October-6-2026/numerical-generalized-abundance.pdf)
+
+## A Complete Local Domain without a Small Cohen–Macaulay Module
+
+- 原件。SHA-256 370f49638a5305de053dac3dc3a82a6757cc49efb70a3e2d80912cbf3ca0ed2f。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 7, 10, 14–15: the surface-specific slope/Chern-character obstruction for an already supplied completed-cone model and MCM candidate. not a decision procedure for arbitrary local domains.。版本 OpenAI manuscript dated September 23, 2026. archive PDF rehashed。页码或卷页 17。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-Complete-Local-Domain-Without-a-Small-Cohen-Macaulay-Module-September-23-2026/paper.pdf)
+
+## Log abundance for compact Kähler spaces under logarithmic Iitaka subadditivity
+
+- 原件。SHA-256 46adc5be1070213b3a553dbd691b61daffcb734e5616b627e26a573a39e44dd8。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 7–10: stated negative-part identities and canonical-section transport for a supplied pseudo-effective class and rational decomposition. currents, minimal multiplicities, and Kähler MMP remain external.。版本 OpenAI manuscript dated October 6, 2026. archive PDF rehashed。页码或卷页 157。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Log-abundance-for-compact-Kahler-spaces-under-logarithmic-Iitaka-subadditivity-October-6-2026/main.pdf)
+
+## The reverse logarithmic Kodaira inequality and additivity
+
+- 原件。SHA-256 499df173e9f8ba2d88b644514c4ea3a797d5c00de4148bac246f7a4c857094f9。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 5, 14, 20, 25, 37, 43, 46, 49–50: conditional logarithmic section-lattice and additivity interface for the stated reduced-SNC fibration. period/Hodge and pseudoeffectivity hypotheses remain external.。版本 OpenAI manuscript dated September 26, 2026. archive PDF rehashed。页码或卷页 51。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-reverse-logarithmic-Kodaira-inequality-and-additivity-September-26-2026/paper.pdf)
+
+## Irrational cubic fourfolds with geometric K3 categories
+
+- 原件。SHA-256 4f870a96114f1ac89a5fe55b4eb13f17a2690446f82ff28aa7829199a7832952。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 9, 12: finite divisorial additivity under weak factorization and conditional relative-degeneration accounting. factorization and virtual-class hypotheses are external.。版本 OpenAI manuscript dated September 24, 2026. archive PDF rehashed。页码或卷页 62。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Irrational-cubic-fourfolds-with-geometric-K3-categories-September-24-2026/Irrational-cubic-fourfolds-with-geometric-K3-categories-September-24-2026.pdf)
+
+## Abundance in numerical dimension one for terminal threefolds in positive characteristic
+
+- 原件。SHA-256 5e170f2c29b7026e53d167ee18a5fde3f6102de99b5e1484cd4633d03f73e26e。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。p. 16: Frobenius-connection slope contradiction after smooth/perfect-field, saturation and semistability data are supplied. not a finite Frobenius calculator.。版本 OpenAI manuscript dated September 24, 2026. archive PDF rehashed。页码或卷页 46。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Abundance-in-numerical-dimension-one-for-terminal-threefolds-in-positive-characteristic-September-24-2026/paper.pdf)
+
+## Minimal models in numerical dimension one
+
+- 原件。SHA-256 6fe4b337ba8c912889b0495f65c298d03abbee61c1f1641bd5a99113adf8b624。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 5–7: common-resolution negativity/discrepancy coefficients and the specified dyadic perturbation setup. canonical-step geometry and termination are external.。版本 OpenAI manuscript dated September 24, 2026. archive PDF rehashed。页码或卷页 14。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Minimal-models-in-numerical-dimension-one-September-24-2026/paper.pdf)
+
+## Log abundance in characteristic zero
+
+- 原件。SHA-256 87b191f75e8c852683847be18fb99e2a226e11e55967624c8d2bbba41c509be0。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 8–9: common-resolution effective exceptional discrepancy comparison, reusable only with supplied models, pullbacks and nefness.。版本 OpenAI manuscript dated September 24, 2026. archive PDF rehashed。页码或卷页 85。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Log-abundance-in-characteristic-zero-September-24-2026/paper.pdf)
+
+## Abundance after nonvanishing for compact Kähler fourfolds
+
+- 原件。SHA-256 89b5dd1a939cd7a67bbc90c83fe34ac5398d08f9103aa1cf8351bb3825e09273。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 10, 15–16: finite null-locus/conormal-layer interface for the stated Kähler setting. the contraction and analytic hypotheses are not certified by the ledger.。版本 OpenAI manuscript dated September 27, 2026. archive PDF rehashed。页码或卷页 92。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Abundance-after-nonvanishing-for-compact-Kahler-fourfolds-September-27-2026/paper.pdf)
+
+## Uniform Cartier sections for Fano type contractions
+
+- 原件。SHA-256 8d97ba60373419ba60890f3a130a854481596ac206dc2902f299ac542e4f761b。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 2–3, 102–103: finite rational affine coefficient-system substep in the Cartier-section reduction. Fano-type, lc threshold, descent and complement construction remain external.。版本 OpenAI manuscript dated September 25, 2026. archive PDF rehashed。页码或卷页 106。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Uniform-Cartier-sections-for-Fano-type-contractions-September-25-2026/Uniform-Cartier-sections-for-Fano-type-contractions-September-25-2026.pdf)
+
+## Logarithmic Kodaira dimension and whole-fiber variation
+
+- 原件。SHA-256 9b1b750b309e5c5a37fa1b472836f98c8eeffe69e4e7604452de18128a479e4a。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 2, 6, 14–15, 52–53, 59: whole-fibre logarithmic variation and section/root-cover bookkeeping with the stated smooth quasi-projective fibration hypotheses. no field-of-definition computation is supplied.。版本 OpenAI manuscript dated September 26, 2026. archive PDF rehashed。页码或卷页 75。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Logarithmic-Kodaira-dimension-and-whole-fiber-variation-September-26-2026/paper.pdf)
+
+## Bloch’s conjecture for surfaces with p_g=0
+
+- 原件。SHA-256 afb7bf56f8d97111983646a0791ef45c85cfa64dbc1fb3b2ebd7cff24170a0aa。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 5–6: integral CH_0 push–pull through a point blowup of a smooth projective complex surface. point-center and blowup-formula hypotheses are retained.。版本 OpenAI manuscript dated September 24, 2026. archive PDF rehashed。页码或卷页 45。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Blochs-Conjecture-for-Surfaces-with-pg-equals-q-equals-0-September-24-2026/paper.pdf)
+
+## Orbifold and logarithmic Iitaka subadditivity
+
+- 原件。SHA-256 b143366cc99615e19783fa075caafd8c9565e7bf5a554a612e086657c2aeeb79。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 17, 20, 31, 39–40: orbifold Iitaka subadditivity and common-divisible section/convex-divisor bookkeeping conditional on the source resolution, multiplicity and positivity hypotheses.。版本 OpenAI manuscript dated September 26, 2026. archive PDF rehashed。页码或卷页 55。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026/paper.pdf)
+
+## Finite ordinary minimal model programs on compact Kähler fourfolds
+
+- 原件。SHA-256 b1b9511572d6c717db55176347c5fdb90013f93df7b20fa95dd8801c86b19172。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。pp. 1, 3–4, 23, 50: endpoint ledger for an already supplied ordinary negative-ray program of the stated Kähler fourfold pair. it neither constructs contractions nor proves abundance.。版本 OpenAI manuscript dated October 6, 2026. archive PDF rehashed。页码或卷页 89。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-October-6-2026/paper.pdf)
+
+## Minimal metrics and interior injectivity for nef adjoints
+
+- 原件。SHA-256 b2a7d738f44a3d34e5d22e0a7fb8a8d38e97b6e2858f6c77d70cb9b03193fbd6。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。p. 5: inverse-Hermitian rank-one inequality after supplied positivity/curvature data. not a complete-Kähler L2 or metric-construction routine.。版本 OpenAI manuscript dated September 27, 2026. archive PDF rehashed。页码或卷页 21。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Minimal-metrics-and-interior-injectivity-for-nef-adjoints-September-27-2026/paper.pdf)
+
+## Scale and conformal symmetry in four-dimensional operational quantum field theory
+
+- 原件。SHA-256 485a44682f95ef0dd756e73644dc348f86a6e51b859ef8442b90b4abd378b89b。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Conditional local conformal-improvement interface. no finite operator-algebra certificate imports its bounded-net, Ward, or domain hypotheses.。版本 OpenAI preprint, 26 September 2026。页码或卷页 112。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/main.pdf)
+
+## Parabolic intersections in Artin groups
+
+- 原件。SHA-256 4cd7fa316371447c2cb8a99d36bf9f48934c2366550609917210574e3f4f7e2e。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Context for finite spherical-label and unfolding data. arbitrary Artin-group parabolic-intersection conclusion remains outside the certificate scope.。版本 OpenAI preprint, 23 September 2026。页码或卷页 55。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Parabolic-intersections-in-Artin-groups-September-23-2026/paper.pdf)
+
+## The Deligne-Drinfeld conjecture
+
+- 原件。SHA-256 5ae63f326803a634e7c6dc5684ce7062ea0ac6940a88a75c7052875382dbc762。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Active source for the bounded-weight ordinary free-Lie lattice/PBW and last-strand free-fiber interface. excludes the global Deligne--Drinfeld conclusion.。版本 OpenAI preprint, 23 September 2026。页码或卷页 41。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf)
+
+## The unique threshold bound state of the SU(N) BFSS model
+
+- 原件。SHA-256 7a4b12bd2a7e8902c19fbda1fd0a9e73c063d8a7a0353667bceaf4194bffadef。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Active conditional dependency for the BFSS finite transverse oscillator cutoff. rank induction, charge bounds, massive comparison, and infinite-dimensional conclusion remain external gates.。版本 OpenAI preprint, 24 September 2026。页码或卷页 48。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/paper.pdf)
+
+## A boundary-field gap for the spin-one Heisenberg chain
+
+- 原件。SHA-256 7fb53ff5eb7f82060d746192174c1165fa4d5b994ffbcb5e489b4f2534ccc1a7。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Active conditional source for the finite-volume spin-one boundary-field propagation interface. it does not certify a changed boundary condition or an infinite-volume gap.。版本 OpenAI preprint, 24 September 2026。页码或卷页 28。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-boundary-field-gap-for-the-spin-one-Heisenberg-chain-September-24-2026/paper.pdf)
+
+## Equivariant Jiang–Su Stability for Amenable Actions in the Unital Stably Finite Case
+
+- 原件。SHA-256 99c6295ef166983a4d8f5213c49a0fc83a761d6e11996fd327bda41eed7971c4。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Conditional equivariant Jiang--Su absorption context. no amenability, nuclearity, stable-finiteness, or central-sequence hypothesis is inferred by a finite certificate.。版本 OpenAI preprint, 5 October 2026。页码或卷页 16。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Equivariant-Jiang-Su-Stability-for-Amenable-Actions-in-the-Unital-Stably-Finite-Case-October-5-2026/paper.pdf)
+
+## The Kirchberg–Rørdam character criterion
+
+- 原件。SHA-256 a0e2d22982358ba17e10b17f35b88bd5b99667cbec11356d8f7400e2239fc5ea。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Active source for the finite dimension-drop-map interface in the Kirchberg--Rordam criterion. it is not a finite-power Jiang--Su-absorption certificate.。版本 OpenAI preprint, 25 September 2026。页码或卷页 21。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Kirchberg-Rordam-character-criterion-September-25-2026/paper.pdf)
+
+## Ample rank-two bundles on the quadric surface without Griffiths-positive metrics
+
+- 原件。SHA-256 af1c052828ec09138c76a64edeed05edd429e4634bf61a4fecdda9d86fd1eb9b。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Active source for the supplied-matrix two-generator invariant-measure obstruction. it does not construct a bundle or establish its Griffiths-positivity conclusion.。版本 OpenAI preprint, 24 September 2026。页码或卷页 18。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/ample-rank-two-bundles-on-the-quadric-surface-without-griffiths-positive-metrics-September-24-2026/paper.pdf)
+
+## Expected amenable subalgebras preserving core commutants
+
+- 原件。SHA-256 af9a34e4fa4d0b23d115634d27d413f1013261dbe02b82802c3127c3b0efdb82。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Amenable-core dependency map only. relative-bicentralizer and weak-Dixmier inputs are retained rather than promoted to a finite algorithm.。版本 OpenAI preprint, 23 September 2026。页码或卷页 19。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026/Expected-amenable-subalgebras-preserving-core-commutants-September-23-2026.pdf)
+
+## Strong Ulam Stability Characterizes Amenability
+
+- 原件。SHA-256 b28d280b0c673c6904f2459168a8a5dba32ff7363158f7dc101abb1ed3cb3911。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Active source for the block-polar subspace repair lemma. the retained strict norm gates t<1/2 and e<=1/2 are independently replayable.。版本 OpenAI preprint, 5 October 2026。页码或卷页 19。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strong-Ulam-Stability-Characterizes-Amenability-October-5-2026/strong-ulam-stability.pdf)
+
+## Ramanujan-Arthur Decompositions of Cuspidal Functions at Full Finite Level
+
+- 原件。SHA-256 b4b0cfe23007d159e20a561d64584a5704b3701639fdba7a0f33204433bcb4e9。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:16:52+08:00。dependency-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Active source for the supplied-data rational Satake-orbit decomposition ledger. it is not a constructive algorithm for automorphic representations.。版本 OpenAI preprint, 24 September 2026。页码或卷页 64。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Ramanujan-Arthur-Decompositions-of-Cuspidal-Functions-at-Full-Finite-Level-September-24-2026/paper.pdf)
+
+## The arithmetic category and stable recovery of lattice factors
+
+- 原件。SHA-256 b5a2107e608fdff7b8ccbab94cb652f474e156c9fb933a2b385d9edba8403ade。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Conditional stable-recovery/correspondence-calculus context. the companion Arithmetic Exhaustion Theorem remains an explicit required input.。版本 OpenAI preprint, archived September 2026 version。页码或卷页 25。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-arithmetic-category-and-stable-recovery-of-lattice-factors-September-23-2026/paper.pdf)
+
+## Strongly rational unitary vertex operator algebras and conformal nets
+
+- 原件。SHA-256 b5f09142bda3ec3d351fe0e35483c07905de6a0f8573681cb5c191cbd3e43d2e。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Conditional VOA/conformal-net route retained as context. full VOA, smooth-domain, locality, and module hypotheses are not discharged here.。版本 OpenAI preprint, 25 September 2026。页码或卷页 47。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strongly-rational-unitary-vertex-operator-algebras-and-conformal-nets-September-25-2026/paper.pdf)
+
+## A finitely generated counterexample to the Eilenberg–Ganea conjecture
+
+- 原件。SHA-256 bbc781ac6f1739388fb537680e6597ddcfdce94978578b2e413666e592d1875d。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Conditional finite-word SU(2) presentation comparison context. it does not transfer the global Eilenberg--Ganea conclusion.。版本 OpenAI preprint, 23 September 2026。页码或卷页 25。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-finitely-generated-counterexample-to-the-Eilenberg-Ganea-conjecture-September-23-2026/paper.pdf)
+
+## An isomorphism of the free group factors
+
+- 原件。SHA-256 e2000710ef969c50802cf398c64928bdfe92ea4925ce8bd9fb7a5b6bc4a232e1。
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。Free-group-factor moment and amplification route retained as conditional context. no interpolated-factor isomorphism is inferred by this skill.。版本 OpenAI preprint, 23 September 2026。页码或卷页 23。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf)
+
+## Ergodicity of triangular billiards with an irrational angle
+
+- 原件。SHA-256 200dd093e6de75c66f774cccabb1f2176c800c697752a88aa63ab63b73f0e0cc。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity retained solely for its recorded companion/dependency relation. No installed method routes to this SHA. no separate adoption.。版本 Pinned OpenAI math manuscript dated 2026-09-25. the archived 12-page PDF matches the fixed official source. It is a companion dependency of a later weak-mixing paper, not a supersession claim.。页码或卷页 12。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026/Ergodicity-of-triangular-billiards-with-an-irrational-angle-September-25-2026.pdf)
+
+## Asymptotically minimal maxima of real Littlewood polynomials
+
+- 原件。SHA-256 3f6f94e6343c03b7a85c25f9fe8a8dd2f50c57f4a49cd073dc92c2fa3d54bfa2。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed historical Family 076 identity. The installed off-band route cites 639fe69dbb6e in math-n03-oscillation-and-geometric-remainder, not this SHA. no separate adoption.。版本 Pinned OpenAI math manuscript dated 2026-09-23, 26 pages. The later Family 076 identities 639fe69dbb6e (Nearly minimal maxima and positive minima, 2026-10-05) and 89e4fd2beb7f (Ultraflat real Littlewood polynomials, 2026-10-05) are separately catalogued. this older upper-envelope source is not the installed route.。页码或卷页 26。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Asymptotically-minimal-maxima-of-real-Littlewood-polynomials-September-23-2026/paper.pdf)
+
+## Finite ordinary minimal model programs on compact Kähler fourfolds
+
+- 原件。SHA-256 4aa0d0c5f7298f8e05371abf686297181c82df885d316bf96073bb47641dbe12。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed earlier same-title edition. The later b1b9511572d6c route is scoped to math-ag-divisor-intersection-ledger. this SHA has no installed route and needs no separate adoption.。版本 Pinned 2026-09-24, 35-page edition. Same-title 2026-10-06 89-page edition b1b9511572d6c717db55176347c5fdb90013f93df7b20fa95dd8801c86b19172 is independently catalogued and is the later scoped reference.。页码或卷页 35。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Finite-ordinary-minimal-model-programs-on-compact-Kahler-fourfolds-September-24-2026/paper.pdf)
+
+## Essential Singularity of the Correlation Length in the Planar XY Model
+
+- 原件。SHA-256 5630748347a3657af3940a9429b440b420fcc31b6fdc96beedb348ae0b68f5a2。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity kept at citation scope: the paper's physical initialization and correlation-length identification remain source-specific. No installed method uses this SHA. no adoption.。版本 Pinned OpenAI math manuscript dated 2026-10-05. archived 54-page PDF matches the fixed official source. No second edition/source identity is asserted.。页码或卷页 54。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Essential-Singularity-of-the-Correlation-Length-in-the-Planar-XY-Model-October-5-2026/paper.pdf)
+
+## Sharp one-dimensional Lieb–Thirring constants
+
+- 原件。SHA-256 58446aaaaebf0ed0beca386eef559b48fee5f5cd8a4f97304e79a81f7613b23e。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed historical scalar Family 262 identity. math-f08-matrix-trace-energy uses the later matrix sources, not this SHA. no separate adoption.。版本 Pinned 2026-09-23, 21-page scalar source. Later distinct Family 262 matrix identities cca7663c4920 and e88f3118d513 (both dated 2026-10-05) are separately catalogued. their broader scope does not make this a same-title revision.。页码或卷页 21。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Sharp-One-Dimensional-Lieb-Thirring-Constants-September-23-2026/paper.pdf)
+
+## Critical local smoothing for the three-dimensional wave equation
+
+- 原件。SHA-256 79299093c07ea305c5d094e58ab10d76cc299624b7af6c7e4a1d459435f3b614。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity. Its packet-accounting observation is already covered by general Hilbert/Carleson interfaces. no installed method uses this SHA and no adoption follows.。版本 Pinned OpenAI math manuscript dated 2026-09-24. archived 165-page PDF matches the fixed official source. No later identity is asserted.。页码或卷页 165。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Critical-local-smoothing-for-the-three-dimensional-wave-equation-September-24-2026/paper.pdf)
+
+## Spacetime Penrose inequalities: enclosing area, charge, and rigidity
+
+- 原件。SHA-256 794bf524061c4b36d238e5fd7a60165b275476010425528d5a2a4e18c8bf6886。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone omnibus identity. No installed method uses this SHA and no distinct reusable component was identified. no adoption.。版本 Pinned OpenAI math manuscript dated 2026-10-05. archived 262-page PDF matches the fixed official source. It is an omnibus family record, without a singled-out successor relation.。页码或卷页 262。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Spacetime-Penrose-inequalities-enclosing-area-charge-and-rigidity-October-5-2026/paper.pdf)
+
+## Equidistribution of Prime-Degree Torus Packets with Arbitrary Local Type
+
+- 原件。SHA-256 7e6a0188abd45ae4520d4592c773d264e029751e3ef6fb2623388aee8b0f56c0。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity retained for its fixed-prime-degree/fixed-local-type scope. No installed method uses this SHA. no adoption.。版本 Pinned OpenAI math manuscript dated 2026-09-24. archived 16-page PDF matches the fixed official source. No second edition/source identity is asserted.。页码或卷页 16。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Equidistribution-of-Prime-Degree-Torus-Packets-with-Arbitrary-Local-Type-September-24-2026/paper.pdf)
+
+## An explicit failure of complex affine-space cancellation
+
+- 原件。SHA-256 91a1a2f28c960cba25dd268e0f5515f0cff31463e4342098bbd89f857dd82023。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity. math-l19-coordinate-ring-certificates records it only as source tracking and does not route a method to this SHA. no separate adoption.。版本 Pinned OpenAI math manuscript dated 2026-09-23. archived 29-page PDF matches the fixed official source. No second edition/source identity is asserted.。页码或卷页 29。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-explicit-failure-of-complex-affine-space-cancellation-September-23-2026/paper.pdf)
+
+## The critical Liouville quantum sphere and geometric limits of FK maps at q=4
+
+- 原件。SHA-256 9b9236021eab20eb8a10c738b4089275f9b3b07e293e59f0e8c91410acae8857。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity. The critical-GMC/FK result remains an inseparable source-specific chain. no installed method uses this SHA and no adoption.。版本 Pinned OpenAI math manuscript dated 2026-09-24. archived 217-page PDF matches the fixed official source. No second edition/source identity is asserted.。页码或卷页 217。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-critical-Liouville-quantum-sphere-and-geometric-limits-of-FK-maps-at-q-equals-4-September-24-2026/main.pdf)
+
+## Row&#8211;column symmetry and contraction of coordinate sweeps
+
+- 原件。SHA-256 d27697f3427868fdda8bfad6c2540fb5daec635fa2eeb69aa0bac0bd2deb7de0。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity. The coordinate-sweep theorem is source-specific and no installed method routes to this SHA. no adoption.。版本 Pinned OpenAI math manuscript dated 2026-09-26. archived 38-page PDF matches the fixed official source. No second edition/source identity is asserted.。页码或卷页 38。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Row-column-symmetry-and-contraction-of-coordinate-sweeps-September-26-2026/paper.pdf)
+
+## A Conditional Reduction for Algebraic Kuga–Satake Correspondences
+
+- 原件。SHA-256 e59953bdc640de5f69ef85650dfe1118ec8a68848867497d332e94ba385024d8。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone conditional-reduction source identity. The required correspondence/surface-cover existence remains external. no installed method uses this SHA and no adoption.。版本 Pinned OpenAI math manuscript dated 2026-09-10. archived 25-page PDF matches the fixed official source. No second edition/source identity is asserted.。页码或卷页 25。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-Conditional-Reduction-for-Algebraic-Kuga-Satake-Correspondences-September-10-2026/paper.pdf)
+
+## Uniform marked-polygon estimates and sharp finite bridge moments
+
+- 原件。SHA-256 e9b7a0252f329287bc2cd0360c7602a65f1a99aec92328ba2a755825b980c5e5。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed standalone source identity. A potential restricted bridge interface still needs an independent audit of physical pairing, saturation, and sewing. no installed method uses this SHA and no candidate is adopted.。版本 Pinned OpenAI math manuscript dated 2026-09-26. archived 109-page PDF matches the fixed official source. No second edition/source identity is asserted.。页码或卷页 109。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Uniform-marked-polygon-estimates-and-sharp-finite-bridge-moments-September-26-2026/main.pdf)
+
+## Boundedness and persistence of weakly reversible mass-action systems
+
+- 原件。SHA-256 f953bd681c2ddb7d2f502f4712841e48e044f1a73ff2e4d00f875338b4ade507。
+- 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
+- 处置依据。Confirmed earlier Family 149 provenance identity. The later 69edba6a route is scoped to math-e02-nonlocal-hjb-supersolution. this SHA has no installed route and needs no separate adoption.。版本 Pinned 2026-09-25, 16-page edition. Later distinct Family 149 source 69edba6a8946a5517aae4b2add648ff9782069abe6409f7ecd31a82428853f07 (Uniform Permanence, 2026-10-05) is independently catalogued and is the scoped route.。页码或卷页 16。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Boundedness-and-persistence-of-weakly-reversible-mass-action-systems-September-25-2026/paper.pdf)

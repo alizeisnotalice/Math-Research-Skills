@@ -126,6 +126,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source proves hypergeometric 3F2 transformations and contiguous-relation families. The Gregory additions supply no matched gamma integral, arithmetic denominator bound, or nonzero shrinking linear form, so this remains scoped context.。版本 Krattenthaler and Rivoal, arXiv:math/0502276v1 (2005), 26 pages. No final version was used for a dependency.。页码或卷页 26。 [主来源](https://arxiv.org/abs/math/0502276)
 
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source proves hypergeometric 3F2 transformations and contiguous-relation families. The Gregory additions supply no matched gamma integral, arithmetic denominator bound, or nonzero shrinking linear form, so this remains scoped context. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Krattenthaler and Rivoal, arXiv:math/0502276v1 (2005), 26 pages. No final version was used for a dependency.。页码或卷页 26。 [主来源](https://arxiv.org/abs/math/0502276)
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -198,6 +202,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source gives arithmetic-holonomy methods for Apéry-limit constructions and selected algebraic targets. The Gregory additions provide no gamma holonomy certificate, denominator control, or admissible remainder estimate, so this remains scoped context.。版本 Calegari, Dimitrov and Tang, arXiv:2510.04156, later ICM 2026 proceedings, 20-page archived ICM-style copy.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
+
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source gives arithmetic-holonomy methods for Apéry-limit constructions and selected algebraic targets. The Gregory additions provide no gamma holonomy certificate, denominator control, or admissible remainder estimate, so this remains scoped context. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Calegari, Dimitrov and Tang, arXiv:2510.04156, later ICM 2026 proceedings, 20-page archived ICM-style copy.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -284,6 +292,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。citation。citation。
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The reread preprint concerns special values of L-series derivatives and generalized Stieltjes constants under its own hypotheses. No installed gamma route invokes its conditional formulas or estimates. it remains a bibliography citation only.。版本 Archived arXiv:1809.06921v1 (2018), 11 pages. No published-version dependency was used.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1809.06921)
+
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The reread preprint concerns special values of L-series derivatives and generalized Stieltjes constants under its own hypotheses. No installed gamma route invokes its conditional formulas or estimates. it remains a bibliography citation only. Wave 36 route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived arXiv:1809.06921v1 (2018), 11 pages. No published-version dependency was used.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1809.06921)
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -503,6 +515,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec,math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。Mahler-value specialization needs a homogeneous Mahler equation, a regular algebraic evaluation point, and orbit nonsingularity. It remains background beside the installed narrower Mahler admission, with no gamma realization supplied. the Gregory interval companion satisfies none of this conditional transfer gate.。版本 Adamczewski and Faverjon, arXiv:1508.07158v2 (2016), 46 pages. The archived tutorial preprint was read.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1508.07158)
 
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57,math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。Mahler-value specialization needs a homogeneous Mahler equation, a regular algebraic evaluation point, and orbit nonsingularity. It remains background beside the installed narrower Mahler admission, with no gamma realization supplied. the Gregory interval companion satisfies none of this conditional transfer gate. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Adamczewski and Faverjon, arXiv:1508.07158v2 (2016), 46 pages. The archived tutorial preprint was read.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1508.07158)
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -531,6 +547,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。citation-only。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The local survey makes its period-Galois consequences conditional on Grothendieck's period conjecture and gives no Euler–Mascheroni realization or integer linear form. The Gregory additions do not change that role. it remains a bibliography citation only.。版本 André, arXiv:0805.2569v1 (2008), 13 pages. No refereed replacement was used for a mathematical claim.。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
 
+- 复核记录。2026-12-01T10:16:52+08:00。citation。citation。
+- 复核处置。2026-12-01T10:16:52+08:00。citation-only。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The local survey makes its period-Galois consequences conditional on Grothendieck's period conjecture and gives no Euler–Mascheroni realization or integer linear form. The Gregory additions do not change that role. it remains a bibliography citation only. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 André, arXiv:0805.2569v1 (2008), 13 pages. No refereed replacement was used for a mathematical claim.。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -550,6 +570,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The source concerns periods of algebraic differential 1-forms and their linear relations. Gregory finite enclosures provide neither a covered 1-period representation nor an integer-linear-form construction, so this remains adjacent context.。版本 Archived arXiv:1805.10104v8 (2022), 237 pages. Final draft near the published monograph Huber and Wüstholz, Cambridge Tracts in Mathematics 227 (2022), DOI 10.1017/9781009019729.。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
 
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The source concerns periods of algebraic differential 1-forms and their linear relations. Gregory finite enclosures provide neither a covered 1-period representation nor an integer-linear-form construction, so this remains adjacent context. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Archived arXiv:1805.10104v8 (2022), 237 pages. Final draft near the published monograph Huber and Wüstholz, Cambridge Tracts in Mathematics 227 (2022), DOI 10.1017/9781009019729.。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -565,6 +589,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。adjacent。context。
 - 复核处置。2026-12-01T09:58:09+08:00。adjacent-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。Theorem 0.1 and Theorem 12.4 classify exponential-period notions only. No verified exponential-period representation of gamma, denominator mechanism, or small integer linear form is present. the newly added Gregory enclosure is independent finite-interval machinery and does not satisfy those arithmetic gates.。版本 Archived arXiv:2007.08280v4 (2025), 72 pages. The arXiv record states that the article is to appear in Annales de l'Institut Fourier.。页码或卷页 72。 [主来源](https://arxiv.org/abs/2007.08280)
+
+- 复核记录。2026-12-01T10:16:52+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:16:52+08:00。adjacent-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。Theorem 0.1 and Theorem 12.4 classify exponential-period notions only. No verified exponential-period representation of gamma, denominator mechanism, or small integer linear form is present. the newly added Gregory enclosure is independent finite-interval machinery and does not satisfy those arithmetic gates. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Archived arXiv:2007.08280v4 (2025), 72 pages. The arXiv record states that the article is to appear in Annales de l'Institut Fourier.。页码或卷页 72。 [主来源](https://arxiv.org/abs/2007.08280)
 
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
@@ -687,3 +715,7 @@
 - 复核记录。2026-12-01T09:58:09+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T09:58:09+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6c99b182b14e1895b92cd6a298735831951bdad698e70a85a92e837919d4b5ec。
 - 处置依据。The report studies arithmetic-holonomy bounds for 1, zeta(2), and L(2, chi_-3), while relying on underlying arithmetic-holonomy work. It has no gamma-specific construction. the Gregory companion does not supply the required Apery data, continuation, or independence hypotheses.。版本 Oberwolfach Report 14/2026, DOI 10.4171/OWR/2026/14, 70 pages. The archived report is the workshop exposition.。页码或卷页 70。 [主来源](https://doi.org/10.4171/OWR/2026/14)
+
+- 复核记录。2026-12-01T10:16:52+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
+- 处置依据。The report studies arithmetic-holonomy bounds for 1, zeta(2), and L(2, chi_-3), while relying on underlying arithmetic-holonomy work. It has no gamma-specific construction. the Gregory companion does not supply the required Apery data, continuation, or independence hypotheses. Wave 36 refresh: the added Farey/Stern--Brocot helper is a finite, constant-agnostic denominator certificate and neither adopts nor changes this source use.。版本 Oberwolfach Report 14/2026, DOI 10.4171/OWR/2026/14, 70 pages. The archived report is the workshop exposition.。页码或卷页 70。 [主来源](https://doi.org/10.4171/OWR/2026/14)

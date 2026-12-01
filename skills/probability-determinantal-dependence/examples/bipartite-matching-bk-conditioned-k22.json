@@ -1,0 +1,21 @@
+{
+  "left_vertices": ["a", "b"],
+  "right_vertices": ["c", "d"],
+  "edges": [
+    {"id": "ac", "left": "a", "right": "c", "weight": "1"},
+    {"id": "ad", "left": "a", "right": "d", "weight": "2"},
+    {"id": "bc", "left": "b", "right": "c", "weight": "3"},
+    {"id": "bd", "left": "b", "right": "d", "weight": "5"}
+  ],
+  "mode": "all-matchings",
+  "distinguished_part": "left",
+  "condition": {"absent_vertices": ["c"]},
+  "event_a": {"minimal_witnesses": [["a"], ["b"]]},
+  "event_c": {"minimal_witnesses": [["d"]]},
+  "expected": {
+    "A": "1",
+    "C": "7/8",
+    "A_disjoint_C": "7/8",
+    "A_times_C": "7/8"
+  }
+}

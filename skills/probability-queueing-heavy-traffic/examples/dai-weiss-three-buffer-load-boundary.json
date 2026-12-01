@@ -1,0 +1,19 @@
+{
+  "model": {
+    "route": [1, 2, 3],
+    "station_of_buffer": [1, 2, 1],
+    "single_deterministic_route": true,
+    "infinite_buffers": true,
+    "work_conserving": true,
+    "unit_station_capacity": true
+  },
+  "arrival_rate": "1",
+  "mean_service_times": ["1/2", "3/4", "1/2"],
+  "stochastic_transfer": {
+    "primitive_vectors_iid_across_customers": true,
+    "finite_means": true,
+    "unbounded_interarrivals": true,
+    "spread_out_interarrivals": true,
+    "state_includes_residual_arrival_service_and_discipline": true
+  }
+}
