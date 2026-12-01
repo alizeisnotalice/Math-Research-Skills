@@ -124,6 +124,10 @@
 - 复核处置。2026-12-01T16:29:23+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@3027de218128ca753a6b6733284b3f455679109afff1b3269d4154e57ddcb680。
 - 处置依据。补入稳定 Faltings 高度的正式引用、归一化及条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:09:43+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T17:09:43+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@2e74d76760ff2167983b926b45607704fab96f14ed90387c478cc943c9fe7a1a。
+- 处置依据。补入稳定 Faltings 高度的正式引用、归一化及条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 
 - 来源与本机版本。Sahibzada Allahyar。Zenodo v1。27 页。SHA-256 为 `293d28a3c6be4c42ace6060d0d43ca1b43d7f3be24525b00a99787ddcae03fa1`。 [登记版本](https://doi.org/10.5281/zenodo.24430590) · [固定源码 PDF](https://github.com/sahibzada-allahyar/math/blob/98dd9c9b95b22913916f6be0934da25e0c1773df/preprint/kloosterman-fourier/finite_exceptional_fourier_bound.pdf)

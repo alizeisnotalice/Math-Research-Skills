@@ -21,6 +21,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 远端调和窗口、保持逆矩的修正或奇数乘数优化 | 依次查[远端支撑](../math-euler-constant-irrationality/references/harmonic-bulk-output.md)、[逆矩修正格](../math-euler-constant-irrationality/references/harmonic-inverse-grid.md)和[精确奇数乘数](../math-euler-constant-irrationality/references/harmonic-odd-minimum.md)，保留余项与算术条件。 |
 | 标准几何调和滤子、实逆幂与二进正幂消去 | 用[标准几何滤子](../math-euler-constant-irrationality/references/harmonic-two-place-filters.md)核对余项和既约分母。另加整数修正时单独核对新的实位移。 |
 | Hasse–Jacobi 消对数短平移与非零余项 | 用[短平移证书](../math-euler-constant-irrationality/references/hasse-jacobi-finite-shift-block.md)核对全部素数、相邻调和方程及精确变号根数。 |
+| Sondow 有理输出逐素数消元或奇偶位检查 | [张量正修正](../math-euler-constant-irrationality/references/sondow-tensor-rounding.md)验算最小正步长及最后分母，另用[可变深度奇偶位](../math-euler-constant-irrationality/references/sondow-binary-witness.md)检验指定次数的整数条件。 |
 | 平方型 Sondow 核、带符号单元或最小正误差上界 | 分别用[平方核间隙](../math-euler-constant-irrationality/references/sondow-gram-gap.md)、[单元插值与 Todd 修正](../math-euler-constant-irrationality/references/sondow-cell-todd-corrections.md)及[单侧全局最优](../math-euler-constant-irrationality/references/sondow-one-sided-optimum.md)。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[局部到整体的格子证书](../math-l21-local-to-global-lattice-certificates/SKILL.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 从整数多项式核查谐和项的素数幂分母 | 用[素数幂余数](../math-euler-constant-irrationality/references/harmonic-denominator-prime-power.md)筛查约分后的深度。最高层消去时逐步提升模数。 |
@@ -55,6 +56,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 中心球见证中的小直径质量核 | 用[锐直径阈值](../math-euclidean-ball-maximal/references/diameter-threshold-weak-one.md)核对常数 1 的适用门槛。单团相对半径不超过 1/2 时，可直接接到局部覆盖预算。 |
 | 中心球见证的局部小团覆盖与全半径上界 | 用[局部覆盖预算](../math-euclidean-ball-maximal/references/all-scale-local-cover-budget.md)计算给定团数、相对半径及捕获比例下的弱型比上界。 |
 | 加权有限欧式格点支撑与间距收缩 | [加权格点门槛](../math-euclidean-ball-maximal/references/weighted-lattice-thresholds.md)用最大单原子临界半径归一化，并核对固定间距或临界常数 8 的渐近范围。 |
+| 中心欧式球的删点积支撑和任意正权重 | 用[加权分离积](../math-euclidean-ball-maximal/references/weighted-deleted-product-support.md)核对逐坐标分离、质量归一化及全半径界的渐近门槛。 |
 | 中心欧式球的等权格点临界间距 | [近邻窗口](../math-euclidean-ball-maximal/references/lattice-critical-window-budget.md)核对格点边数、主项符号和适用余量。固定等权输入及单原子单位球阈值。 |
 | 欧式球列表的辅助测度刺穿或相交图的局部预算 | 全列表用[分数刺穿](../math-euclidean-ball-maximal/references/fractional-piercing-budget.md)，按开来源球相交做局部分组时用[图邻域预算](../math-euclidean-ball-maximal/references/graph-local-piercing.md)。 |
 | 严格嵌套的单原子临界球 | 用[临界球森林](../math-euclidean-ball-maximal/references/critical-ball-forest.md)重建祖先关系，精确计算交叠二阶矩、子球体积比例与密节点深度。 |

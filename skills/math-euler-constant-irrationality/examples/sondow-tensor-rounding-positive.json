@@ -1,0 +1,10 @@
+{
+  "tensor_m": [1, 16, 63, 192, 1024],
+  "compression": {
+    "T": "1",
+    "A": "1/11",
+    "H": 8,
+    "target_minus_A_lower": "1/100",
+    "target_minus_A_upper": "1/50"
+  }
+}

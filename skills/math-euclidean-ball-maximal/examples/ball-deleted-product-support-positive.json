@@ -1,0 +1,19 @@
+{
+  "coordinate_positions": [
+    ["0", "3", "6"],
+    ["0", "3"],
+    ["0", "3"],
+    ["0", "3"]
+  ],
+  "spacing": "3",
+  "atoms": [
+    {"index": [0, 0, 0, 0], "normalized_mass": "1"},
+    {"index": [2, 1, 0, 1], "normalized_mass": "1/64"},
+    {"index": [1, 0, 1, 1], "normalized_mass": "5/16"}
+  ],
+  "directional_budget": {
+    "reference_radii": ["3/2", "2"],
+    "epsilon": "1/100",
+    "exponential_series_order": 12
+  }
+}

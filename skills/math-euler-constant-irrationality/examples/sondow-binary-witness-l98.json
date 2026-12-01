@@ -1,0 +1,14 @@
+{
+  "mode": "sondow_binary_witness",
+  "method": "r80_todd_scaled_binary_v1",
+  "degree": 98,
+  "start": 1440,
+  "bit_depth": "auto",
+  "expected": {
+    "block_has_odd_bit": true,
+    "odd_positions": [1],
+    "effective_depth": 1,
+    "strict_positive_error": true,
+    "scaled_value_nonintegral_certificate": true
+  }
+}

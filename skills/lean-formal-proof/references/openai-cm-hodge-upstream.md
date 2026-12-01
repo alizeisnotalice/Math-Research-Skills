@@ -96,3 +96,5 @@ Mathlib module files, up from 2,006, and two root-library modules.
 The target Solution file had yet to be produced. The axiom, Comparator,
 and target kernel reports remain pending. Resume the same module facet
 from those artifacts to retain the completed work.
+
+The later incremental replay retained 4,749 Mathlib and 586 project module files before the bounded run stopped. The fixed environment successfully imported `OAI.AlgebraicGeometry.ComplexMultiplication.Definitions` and printed the type of `HasComplexMultiplication`. The definition takes an integral smooth complex scheme and returns a proposition. Its reported transitive axioms were `propext`, `Classical.choice`, and `Quot.sound`. The actual Comparator Solution module and the kernel check of the target theorem are still pending.

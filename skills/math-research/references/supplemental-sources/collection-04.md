@@ -120,6 +120,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
 - 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:09:43+08:00。citation。citation。
+- 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
+- 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P13b · Generalized Lambert series, Raabe's integral and a two-parameter generalization of Ramanujan's formula for $\zeta(2m+1)$
 
 - 原件。arXiv:1801.09181v1（2018-01-28），预印本版本。PDF 物理页 1, 5, 11, 36。SHA-256 72100c825556cf08f1416aa3be5a5fe9dcaa1693d307b185469157b9eb18a357。
@@ -204,6 +208,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
 - 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
 - 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:09:43+08:00。citation。citation。
+- 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
+- 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## P24a · The linear independence of 1, ζ(2), and L(2,χ₋₃)
 
@@ -290,6 +298,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
 - 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:09:43+08:00。citation。citation。
+- 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
+- 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P24b · Arithmetic holonomy bounds and effective Diophantine approximation
 
 - 原件。arXiv:2510.04156v1（2025-10-05）；本地件标有 SIAM 2026 版权，正式卷期未核验。PDF 物理页 1, 3, 4, 5。SHA-256 5f403f337fed8bfd776348a04aaaec7d57ca6f90c31dd871ed793bf24239c8f1。
@@ -368,6 +380,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T16:47:48+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
 - 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:09:43+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T17:09:43+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
+- 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## P25 · On sums involving powers of harmonic numbers
 
@@ -458,6 +474,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
 - 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:09:43+08:00。citation。citation。
+- 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
+- 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P26 · Three notes on Ser's and Hasse's representations for the zeta-functions
 
 - 原件。arXiv:1606.02044v5（2018-03-20）；首页说明为 Integers 18A #A3（2018）期刊版副本。PDF 物理页 1, 3, 9, 28, 29。SHA-256 1269393e15b5007d215087145dda1929cd091190480b3094b4e132cd321c797b。
@@ -542,6 +562,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。citation。citation。
 - 复核处置。2026-12-01T16:47:48+08:00。citation-only。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
 - 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:09:43+08:00。citation。citation。
+- 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
+- 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## Q03 · An arithmetic criterion for the values of the exponential function
 
@@ -647,6 +671,10 @@
 - 复核记录。2026-12-01T16:47:48+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T16:47:48+08:00。dependency-rechecked。math-euler-constant-irrationality@f16aded472c097ef85052b26e51f60c8c89f1c5a8773586fa8074685abb87e35。
 - 处置依据。补入 Gregory 公分母的区间判据，保留平移插值和既有指数判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:09:43+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T17:09:43+08:00。dependency-rechecked。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
+- 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## Q10 · Periods
 

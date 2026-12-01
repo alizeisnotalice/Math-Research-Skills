@@ -58,6 +58,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 若三维的两个原子质量相等，用[全间距最优化证书](references/equal-two-atom-separation-optimizer-3d.md)查归一化的唯一最优间距，并用有理区间核对最高弱型比。一般给定双原子仍用开球并集。
 - 平面圆盘的端点 Sobolev 正则性用[有符号半径带局部化](../math-centered-cube-endpoint-budget/references/signed-band-localization.md)核对有限带输入、局部可积性与绝对连续梯度。适用对象是二维中心圆盘的平均。
 - 实轴有理原子用[精确严格超水平集](references/exact-line-atomic-superlevel.md)枚举全部连续原子块，保留仅在端点相接的开区间孔洞，复算完整测度。
+- 有坐标分离的乘积位置集，允许删点并用任意相关正权重时，查[加权删点积支撑](references/weighted-deleted-product-support.md)。固定阈值和最大原子的临界半径，分清全半径一致有界、等权盒和渐近趋 1 的不同门槛。
 - 格点质量不等时，用[加权格点间距门槛](references/weighted-lattice-thresholds.md)按最大单原子临界半径归一化，判断固定间距、超临界或亚临界小质量条件。检查器给渐近假设，有限维体积仍需独立证书。
 - 等权有限格点且阈值固定为单原子单位球时，用[临界近邻窗口](references/lattice-critical-window-budget.md)分离最近邻边主项和多点配置误差。保留有限间距与高维主项符号的区别。
 - 给定多维原子子集，用[最小包围半径证书](references/atomic-capture-radius.md)判断其质量能否独立产生严格开球见证，区分直径门槛和多点几何。

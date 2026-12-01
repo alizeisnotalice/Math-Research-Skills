@@ -946,6 +946,10 @@
 - 复核处置。2026-12-01T16:47:48+08:00。dependency-rechecked。math-euclidean-ball-maximal@41b583decd4745bd9d89f16a50471c4ac0f3b50298ace19bd3140e9cabccce57。
 - 处置依据。补入选定半径和加权格点的几何条件，保留全部既有定理的取值范围。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:09:43+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T17:09:43+08:00。dependency-rechecked。math-euclidean-ball-maximal@efd34d9ef421ada3cb8639bf7b58563ae5c1b3c8c5cd430ee420a3602f4b0036。
+- 处置依据。补入删点带权分离积支撑的全半径条件，保留既有几何假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。
