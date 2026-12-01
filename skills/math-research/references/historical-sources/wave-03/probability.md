@@ -4294,6 +4294,14 @@
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: retain the Main Theorem only for standard (d,f)-regular Euclidean/Poincare tessellations with its degree-normalized edge and source-defined face constants. face-ball ratios are limiting witnesses, not outer-neighbour or finite-minimizer claims.。版本 Interdisciplinary Information Sciences 9 (2003), 221-228. DOI 10.4036/iis.2003.221. local J-STAGE journal PDF.。页码或卷页 8。 [主来源](https://doi.org/10.4036/iis.2003.221)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Isoperimetric Constants of Infinite Plane Graphs
 
 - 原件 2413a92d920b972a562cae22235c1554d4d0cb09e8bfa1066a4876efc26b58f1。Discrete & Computational Geometry 28 (2002), pp.313–330, DOI 10.1007/s00454-002-0694-2。物理页 1, 2。
@@ -4304,6 +4312,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: the active use is the finite-face perimeter = dual edge-cut identification and the restricted polygon/lens lower-bound mechanism for one-ended plane cell complexes. it does not transfer to outside-neighbour boundary or assert a sharp universal equality.。版本 Discrete & Computational Geometry 28(3) (2002), 313-330. DOI 10.1007/s00454-002-0694-2. local Springer published PDF.。页码或卷页 18。 [主来源](https://doi.org/10.1007/s00454-002-0694-2)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Isoperimetric Inequalities on Hexagonal Grids
 
@@ -4317,6 +4333,14 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Hexagonal-grid isoperimetric inequalities. no verified boundary-convention transfer into the installed planar-isoperimetry ledger.。版本 Grußien, arXiv:1201.0697v1 (2012. local 2020 revision).。页码或卷页 12。 [主来源](https://arxiv.org/abs/1201.0697)
 
+- 复核记录。2026-12-01T18:53:03+08:00。adjacent。context。
+- 复核处置。2026-12-01T18:53:03+08:00。adjacent-reviewed。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:06:55+08:00。adjacent-reviewed。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Isoperimetry in Integer Lattices
 
 - 原件 0cee07fa92517c8a8999a05cf8c97d3057ebcb584870a5d1aeb35e2c2aeee815。Discrete Analysis 2018:7。物理页 1, 2。
@@ -4328,6 +4352,14 @@
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Method rechecked: the current ledger uses only the planar symmetric-generator edge-boundary asymptotic, zonotope upper family, and arbitrary-cardinality removal step (the preprint's edge-isoperimetry/proof route). it retains the imported Ruzsa and Ehrhart inputs and excludes exact finite profiles and outside-vertex transfer.。版本 arXiv:1707.04411v2 (19 Apr 2018), later Discrete Analysis 2018:7. local object is the 16-page v2 preprint.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1707.04411)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## On isoperimetrically optimal polyforms
 
 - 原件 112bc4c1c06838cd6595b6e469a1305118a7d7bcca9bcb642b1f93737714e025。Theoretical Computer Science 406 (2008), 146–159。物理页 1, 3。
@@ -4338,6 +4370,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: use is confined to the X4 numeric Pareto area--distinct-outside-neighbour frontier and explicit diagonal-box witnesses. the ledger keeps the corrected legal ranges and excludes the source's full shape classification and all-cardinality profile claims.。版本 Theoretical Computer Science 406 (2008), 146-159. DOI 10.1016/j.tcs.2008.06.043. local published typeset PDF.。页码或卷页 14。 [主来源](https://doi.org/10.1016/j.tcs.2008.06.043)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Adaptivity Gaps for Stochastic Probing with Subadditive Functions
 

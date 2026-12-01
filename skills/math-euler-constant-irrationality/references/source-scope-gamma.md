@@ -580,6 +580,10 @@
 - 复核处置。2026-12-01T18:29:48+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f368b543adefbc8217cbe72bd1565cbe2f89a08b27339e96c6ff1ca036daf886。
 - 处置依据。补入任选素数清除和 Bessel 截断尾段，保留已有整数形式的命题范围。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T18:53:03+08:00。scoped-context-reviewed。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
+- 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
@@ -835,3 +839,7 @@
 - 复核记录。2026-12-01T18:29:48+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T18:29:48+08:00。dependency-rechecked。math-euler-constant-irrationality@f368b543adefbc8217cbe72bd1565cbe2f89a08b27339e96c6ff1ca036daf886。
 - 处置依据。补入任选素数清除和 Bessel 截断尾段，保留已有整数形式的命题范围。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。dependency-rechecked。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
+- 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。

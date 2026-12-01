@@ -109,6 +109,8 @@
 
 ## 近期复核
 
+[双侧 Bessel 区间、见证费用与离散 Neumann 核验](project-priority-bessel-brackets-and-witness-costs-2026-12-01.md)记录本轮专题、来源条件和验收结果。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。

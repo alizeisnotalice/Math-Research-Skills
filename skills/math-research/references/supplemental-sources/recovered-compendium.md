@@ -219,6 +219,10 @@
 - 复核处置。2026-12-01T18:29:48+08:00。citation-only。math-euler-constant-irrationality@f368b543adefbc8217cbe72bd1565cbe2f89a08b27339e96c6ff1ca036daf886。
 - 处置依据。补入任选素数清除和 Bessel 截断尾段，保留已有整数形式的命题范围。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T18:53:03+08:00。citation。citation。
+- 复核处置。2026-12-01T18:53:03+08:00。citation-only。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
+- 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -614,6 +618,10 @@
 - 复核记录。2026-12-01T18:29:48+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T18:29:48+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f368b543adefbc8217cbe72bd1565cbe2f89a08b27339e96c6ff1ca036daf886。
 - 处置依据。补入任选素数清除和 Bessel 截断尾段，保留已有整数形式的命题范围。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T18:53:03+08:00。scoped-context-reviewed。math-euler-constant-irrationality@731e8d863f3ea739b49a59537bd80fdec0d70dcea7b2109cc4e6d63614634d52。
+- 处置依据。加入双侧 Bessel 区间与固定中心的分离，保留已有整数形式适用的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

@@ -23,8 +23,15 @@ the release record is
 The finite sparse-SOS replay specified for that pin has 175 variables, 147
 rows, 3196 expanded-polynomial terms, and separately pinned input hashes; see
 [`sparse-quartic-sum-of-squares.md`](sparse-quartic-sum-of-squares.md).
-That release-level input is not bundled by this skill, so this note does not
-claim to have replayed it.
+The two release data files remain separately hash-pinned. On 2026-12-01
+CPython 3.13.18 replayed the full data pair, returned zero coefficient
+differences, and verified the primitive-content, full-coordinate-support and
+coordinate-1 normalization checks. The 856-page manuscript at the printed
+digest gives the expanded-data digest on PDF p. 33, and this digest matches
+the replay input byte for byte. PDF p. 20 names `X=x_1` and `C=331^{21}`.
+The finite identity leaves the forward point supply and the global gluing
+premises in effect. Use the digests and exact command in
+[sparse quartic SOS](sparse-quartic-sum-of-squares.md) for a repeat of the same test.
 
 The two-point example is indexed to Bhargava--Burungale, arXiv:2611.16130v2,
 physical p. 5: `j=7`, `k=113`, `n=21`, with `(28,98)` on `E_21` and

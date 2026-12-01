@@ -28,6 +28,8 @@ Do not convert statistics by visual analogy. Prove every conversion, retaining d
 4. **Cheeger or spectral question.** Fix whether the denominator is vertices, degree-volume, faces, or a weighted measure; verify the domain and generator/scaling before a spectral conversion. Read [G17.05](references/source-ledger.md#g1705).
 5. **Regular hyperbolic tessellation.** Fix the exact $\{p,q\}$ and parameter range, keep vertex degree and face length separate, and count only in that tessellation. Read [G17.06](references/source-ledger.md#g1706).
 
+6. **Weighted discrete Neumann boundary conditions.** For supplied rational data, use [boundary gluing](references/discrete-neumann-boundary-gluing.md) to check component flux, oriented incidences, interior potential and exterior contacts. For a sharp isoperimetric constant, verify the graph embedding and dual-cell geometry separately.
+
 ## Operational checks
 
 - Specify whether $S$ is arbitrary, connected, induced-connected, hole-free, edge-connected, or a named ball/polygon. Check singletons, bridges, holes, disconnected sets, and terminal layers.

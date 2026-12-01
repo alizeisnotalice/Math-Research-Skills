@@ -84,6 +84,7 @@
 - 有限式子。对固定提交中 147 条二次残差独立求平方和，逐项核对 3,196 项、175 个坐标及首坐标规范。 独立解析固定 TeX 的 147 个标记行，核对行号、行名和每个系数与机器输入一致。 [稀疏证书](../../math-l21-local-to-global-lattice-certificates/references/sparse-quartic-sum-of-squares.md)
 - 形式化范围。上游固定合同是较早的大多项式条件存在命题。175 变量显式式子需要自己的定理声明和回放对象。 [发布证据与本机 Lean 局部验收](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-release-evidence.md)
 - 已验收构件。147 条二次残差的有限平方和、给定局部输入的点到极点换元、投影接触、共同赋值槽、缩放 Lucas 同余及常数比较。
+- 原件与发布数据复验。已从本机文献库重算 856 页 PDF 的完整哈希，并对固定发布的两个独立数据文件重放 175 变量、147 条残差和 3,196 项的精确展开。输出为零项不一致，首坐标规范和原始内容检查通过。完整整数刻画与该恒等式的使用仍依赖下列全局条件。
 - 全局链的局部接口。已核对投影接触形式、共同赋值槽、缩放 Lucas 同余和 32 组常数比较。高度、正规模性以及素数和点的存在输入分列在依赖复核。 [依赖复核](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)
 - 本轮依赖复核。已核对实际素数供应器的固定数据应用，以及已发表 Tao–Ziegler Theorem 15 在平方自由转移中的假设。H4 所引用的两个私有原版只可见精选摘录，Brox v17 的模高度结论要求实际子群包含 \(-1\) 且正亏格。 [复核记录](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)
 - 审阅状态。candidate。完整整数刻画的全局证明与显式 175 变量目标的端到端 Lean 证明保留待核。
@@ -131,6 +132,10 @@
 - 复核记录。2026-12-01T17:55:33+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T17:55:33+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@92a1fb225840cb53ad7feb76f0ea7125cdc99a9403fd010fd4a668f14fb297c8。
 - 处置依据。整理有限有理四次流程，保持 V22 全局依赖的原有范围。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T18:53:03+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@5f5a3351397e66d9c887b30b565a21f20838da43fcb70d1ed78b7cd9415a31d8。
+- 处置依据。复验 V22 原件标识及整套固定稀疏展开，既有局部方法和全局依赖范围一致。此条沿用该来源既有版本、定位及数学用途。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 

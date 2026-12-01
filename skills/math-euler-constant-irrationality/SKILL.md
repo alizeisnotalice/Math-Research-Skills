@@ -37,6 +37,8 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 用移动中点逼近清除用户指定的素数幂 | 用[选择性素数幂清除](references/sondow-selective-prime-clearing.md)计算剩余分母与实际缩放误差，核对有限证书和渐近选择范围。 |
 | 给定双尺度 Bessel 截断或需要覆盖所有后续截断 | 用[Bessel 无对数上逼近与尾段](references/bessel-log-free-rational-tails.md)核对严格误差、Farey 分母门槛和适用中心。 |
 | 固定 Bessel 中心并要求排除给定分母上界 | 用[Bessel 尾段极限的取值](references/bessel-tail-limit-special-values.md)比较逐中心 Farey 终止条件和微分伽罗瓦证明依赖。 |
+| 用同一 Bessel 构造严格夹住 \(\gamma\) 或算区间最小分母 | 用[最小项有理双侧区间](references/bessel-minimal-term-brackets.md)，先核对端点方向，再接 Farey 分母证书。 |
+| 固定 Bessel 中心寻找分母增长的量化条件 | 用[固定中心的有理分离](references/bessel-fixed-centre-separation.md)核对八维系统、取值定理和常数的参数依赖。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 

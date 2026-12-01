@@ -1,0 +1,24 @@
+{
+  "h": 1,
+  "K": 16,
+  "rounding_bits": 60,
+  "source": {
+    "construction": "R93 least-term Bessel bracket, source revision 98f01cf"
+  },
+  "expected": {
+    "status": "finite_r93_bessel_minimal_term_bracket",
+    "h": 1,
+    "m": 2,
+    "K": 16,
+    "required_rounding_bits": 60,
+    "bracket_width_log2_floor": -23,
+    "farey_parents_q_a": {
+      "left": [395, 228],
+      "right": [4468, 2579],
+      "determinant": 1
+    },
+    "interval_minimum_denominator": 4863,
+    "positive_integer_form_upper_log2_floor": -13,
+    "uses_gamma_digits": false
+  }
+}

@@ -2065,6 +2065,14 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。deterministic triangular/hexagonal tessellation edge isoperimetry. not random planar isoperimetry。版本 published article, Ars Combinatoria 61 (2001), 47–63。页码或卷页 17。 [主来源](https://combinatorialpress.com/ars-articles/volume-061-ars-articles/the-edge-isoperimetric-problem-for-regular-planar-tesselations/)
 
+- 复核记录。2026-12-01T18:53:03+08:00。adjacent。context。
+- 复核处置。2026-12-01T18:53:03+08:00。adjacent-reviewed。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。adjacent。context。
+- 复核处置。2026-12-01T19:06:55+08:00。adjacent-reviewed。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Enumerative Combinatorics, Volume 1, second edition
 
 - 原件 f669d7b0d78730b7c812794a437fb6a78e0c182c10dfd520bc26d627cf45a1d5。Richard P. Stanley, 2011 edition。物理页 1, 2。

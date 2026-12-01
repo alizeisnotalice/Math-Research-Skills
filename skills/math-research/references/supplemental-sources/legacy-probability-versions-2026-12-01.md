@@ -412,6 +412,14 @@
 - 相关技能。[probability-planar-isoperimetry](../../../probability-planar-isoperimetry/SKILL.md)。
 - 复核处置。2026-12-01T17:08:58+08:00。citation-only。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 
+- 复核记录。2026-12-01T18:53:03+08:00。citation。citation。
+- 复核处置。2026-12-01T18:53:03+08:00。citation-only。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。citation。citation。
+- 复核处置。2026-12-01T19:06:55+08:00。citation-only。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ### R055 · The Zero Forcing Number of Graphs
 
 - 原件。Thomas Kalinowski, Nina Kamčev, and Benny Sudakov, SIAM Journal on Discrete Mathematics 33(1) (2019), 95–115, DOI 10.1137/17M1133051. 本机版本。21-page SIAM journal PDF; accepted in revised form 17 October 2018. SHA-256 678a390b998c55c4b005c137b6b863e87f7338dbd898193823fcd38c708dd6f0。 [主来源](https://doi.org/10.1137/17M1133051)
@@ -471,11 +479,11 @@
 ### R089 · Sharp Discrete Isoperimetric Inequalities in Periodic Graphs via Discrete PDE and Semidiscrete Optimal Transport
 
 - 原件。Preprint; no refereed final publication was confirmed in this audit. 本机版本。arXiv:2012.11039v1, 20 Dec 2020; 35 pages. SHA-256 bc9b15ea5f9c0b0b2b8a8923c7abf0e536d23b6ec717987301f73fc7ee16187b。 [主来源](https://arxiv.org/abs/2012.11039)
-- 核对来源。 [主来源](https://arxiv.org/html/2012.11039v1#S4.Thm4)
-- 定位。arXiv:2012.11039v1, 35-page exact local copy, §4.2 Theorem 4.4 and §5 examples.
-- 构件候选。Oriented weighted boundary and discrete Neumann criterion with reciprocal equal-volume tessellation in the equality case.
-- 复核记录。2026-12-01T17:53:25+08:00。candidate。dependency。
-- 本次依据。The local v1 matches the current archive version. Applying the theorem requires checking the embedded-graph, local convexity, PDE and weight conditions and proving the target statistic agrees with that oriented edge cut.
+- 定位。arXiv:2012.11039v1, physical pp. 12–13, Lemma 2.5 and (2.9)–(2.12).
+- 已采用方法。Finite weighted Neumann splitting and shared-exterior gluing. Check component-wise incidence compatibility, exact internal potential and at least one tight incoming contact for each exterior vertex.
+- 复核记录。2026-12-01T18:51:51+08:00。adopted-local。component。
+- 本次依据。The exact v1 hash and proof locator were checked. The finite certificate rederives the boundary-copy and contact idea with reciprocal conductance and an outward upper bound. That convention requires a minimum, whereas the proof on PDF p. 13 prints a maximum. Theorem 4.4's geometry and full-edge sign remain outside the adopted derivation.
+- 相关技能。[probability-planar-isoperimetry](../../../probability-planar-isoperimetry/SKILL.md)。 [本地检验方法](../../../probability-planar-isoperimetry/references/discrete-neumann-boundary-gluing.md)
 
 ### R093 · Seed Thresholds and Degree Variance in Heterogeneous Bootstrap Percolation with Growing Degrees
 
@@ -536,6 +544,14 @@
 - 本次依据。The input SHA is exact, but the installed G17 route binds a different exact local arXiv:0903.4793v3 file and restricts its theorem use to a detailed source card. No byte/text equivalence between this v1 copy and the bound version or journal version was established.
 - 相关技能。[probability-planar-isoperimetry](../../../probability-planar-isoperimetry/SKILL.md)。
 - 复核处置。2026-12-01T17:08:58+08:00。version-relation-reviewed。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+
+- 复核记录。2026-12-01T18:53:03+08:00。version-only。citation。
+- 复核处置。2026-12-01T18:53:03+08:00。version-relation-reviewed。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。version-only。citation。
+- 复核处置。2026-12-01T19:06:55+08:00。version-relation-reviewed。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ### R025 · On Differentiating Eigenvalues and Eigenvectors
 

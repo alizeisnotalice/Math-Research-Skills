@@ -5911,6 +5911,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。published context for asymptotic crossing-edge anisotropic limiting shapes. no finite optimizer or boundary-convention transfer。版本 Electronic Journal of Combinatorics 24(1) (2017), P1.26. local 22-page version of record。页码或卷页 22。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i1p26)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。context。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-context-reviewed。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。context。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-context-reviewed。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## An analogue of the Descartes-Euler formula for infinite graphs and Higuchi's conjecture
 
 - 原件 63e8932d2989973089b7742ce499cd0de1af62c12fdc7a8b89d3a4155b898a51。author manuscript corresponding to Trans. AMS (2007)。物理页 1, 2, 7。
@@ -5921,6 +5929,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: the active material is confined to the finite compact-front Descartes--Euler identity with its explicit inner-boundary curvature term. The manuscript's global classification/discharging branches are not used or promoted.。版本 Transactions of the American Mathematical Society 359 (2007), 3287-3300. DOI 10.1090/S0002-9947-07-04125-6. local 18-page author-hosted manuscript, not asserted byte-equivalent to the publisher version.。页码或卷页 18。 [主来源](https://doi.org/10.1090/S0002-9947-07-04125-6)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## An Isoperimetric Inequality and Pursuit-Evasion Games on Triangular Grid Graphs
 
@@ -5934,6 +5950,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。finite triangular-grid cardinality-preserving neighborhood-monotone compression route only, retaining the current guards and excluding game transfers。版本 arXiv:2312.12110v1 (19 Dec 2023). local 19-page preprint。页码或卷页 19。 [主来源](https://arxiv.org/abs/2312.12110)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## An isoperimetric inequality for planar triangulations
 
 - 原件 80d8a7496b2b60677b8e14ac19081d862998f4a1934994718e708ae317e57c2e。arXiv:1604.05863v1, 20 Apr 2016。物理页 1, 2, 3。
@@ -5946,6 +5970,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。disc-triangulation Euler/face-pairing count and stripped-boundary decrement under its internal-degree hypotheses。版本 arXiv:1604.05863v1 (20 Apr 2016). local 8-page preprint dated 9 Jul 2018。页码或卷页 8。 [主来源](https://arxiv.org/abs/1604.05863)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Cheeger Constants, Growth and Spectrum of Locally Tessellating Planar Graphs
 
 - 原件 5f81aaba61be5f7bc0962c228af520a6ad139dabae4b9c5bb9aed77a28e26ffd。arXiv:0903.4793v3, 30 Jul 2009。物理页 1, 2, 7。
@@ -5956,6 +5988,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。The preprint's definition/Euler-polygon/Theorem 1 route and regular sphere-counting section were individually checked for the current use: only the guarded curvature-to-crossing-edge Cheeger estimate and qualified regular-tessellation recurrence are active. Singleton, tree, spectral, and exact-profile claims remain excluded.。版本 arXiv:0903.4793v3 (2009), later Mathematische Zeitschrift 268 (2011). DOI 10.1007/s00209-010-0699-0. local object is the 18-page v3 preprint.。页码或卷页 18。 [主来源](https://arxiv.org/abs/0903.4793)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Curvature, Geometry and Spectral Properties of Planar Graphs
 
@@ -5969,6 +6009,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。curvature-to-local-tessellation and finite induced-region Euler/Gauss--Bonnet interface, with no outer-vertex-profile transfer。版本 arXiv:1101.2970v1 (15 Jan 2011). local 29-page preprint。页码或卷页 29。 [主来源](https://arxiv.org/abs/1101.2970)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Duality properties of strong isoperimetric inequalities on a planar graph and combinatorial curvatures
 
 - 原件 aba6f08d2edd69debd2df26ef00af1f1ba36de051fb84dbe7d22c51df79c80d3。arXiv:1307.8033v1, 30 Jul 2013。物理页 1, 2, 8。
@@ -5980,6 +6028,14 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。proper-plane inner-boundary duality and curvature-sign criterion with regularity guard. not a pointwise outer-boundary theorem。版本 arXiv:1307.8033v1 (30 Jul 2013). local 22-page preprint。页码或卷页 22。 [主来源](https://arxiv.org/abs/1307.8033)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Explicit isoperimetric constants and phase transitions in the random-cluster model
 
@@ -5993,6 +6049,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。regular planar primal-dual Euler/filling relation and edge-cut-per-vertex constant only. quarantined random-cluster logarithmic-condition branch excluded。版本 arXiv:math/0008191v2 (17 Apr 2001), later Annals of Probability 30 (2002). local 28-page preprint。页码或卷页 28。 [主来源](https://arxiv.org/abs/math/0008191)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Extremal {p,q}-Animals
 
 - 原件 5db9c997ea993a03d535ce7e58548cf45992b2e179f8d1b72a05e5214911adfe。arXiv:2109.05331v1, 11 Sep 2021。物理页 1, 2, 9。
@@ -6003,6 +6067,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Preprint sections on complete layers/spirals, Theorem 1.5, and the weak-dual descent were individually checked for the current fixed-regular-tessellation tile-edge use. The ledger retains the same-tessellation C(T) repair and explicitly keeps the broad printed lemma, Corollary 7.2, and classification claims out of scope.。版本 arXiv:2109.05331v1 (11 Sep 2021), later Discrete Mathematics 346 (2023). DOI 10.1007/s00026-022-00631-1. local object is the 28-page v1 preprint.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2109.05331)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Isoperimetric Formulas for Hyperbolic Animals
 
@@ -6015,6 +6087,14 @@
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: active use is the stated n>n2 fixed-{p,q} tile-edge formula through its boundary-word/spiral route, together with the separately labelled O(1) repair. False initial endpoints and any all-n, outer-neighbour, or uniqueness assertion remain excluded.。版本 Graphs and Combinatorics (2025). DOI 10.1007/s00373-025-02900-1. local 23-page Springer version of record.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s00373-025-02900-1)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Isoperimetric numbers and spectral radius of some infinite planar graphs
 
 - 原件 355d181d08c8e9b81ed3cc11c34a186a9dca9406e3a74f904132ca1c024ed68d。Mathematica Slovaca 42 (1992), 411–425。物理页 2, 3, 9。
@@ -6025,6 +6105,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: active use is the Sections 3--4 Euler/degree/boundary incidence reduction and safe Theorem 6.1 coarse raw dual edge-Cheeger bound. The unrestricted fixed-q statement and non-source repair remain excluded, so no unresolved claim is promoted.。版本 Mathematica Slovaca 42(4) (1992), 411-425. local 16-page DML scan (terms cover plus article).。页码或卷页 16。 [主来源](https://www.dml.cz/handle/10338.dmlcz/128596)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Isoperimetrically Optimal Polygons in the Triangular Grid with Jordan-type Neighbourhood on the Boundary
 
@@ -6038,6 +6126,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。fixed site-perimeter capacity context for hole-free triangular-cell animals, with one-sided inverse information only。版本 author-accepted manuscript posted 15 Oct 2012. International Journal of Computer Mathematics 90(1) (2013). local 23 pages。页码或卷页 23。 [主来源](https://doi.org/10.1080/00207160.2012.737914)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。context。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-context-reviewed。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。context。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-context-reviewed。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Isoperimetry in two-dimensional percolation
 
 - 原件 32de53c3ce49f0e39f21d5229c1087eb8842e1a234e72b748185d96282ecd873。arXiv:1211.0745v2, 14 Jan 2015。物理页 1, 2, 10。
@@ -6048,6 +6144,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Preprint sections on right-most paths/circuits and the proof of the contour correspondence were individually checked against the current use: only the finite connected open-cluster outer-medial contour encoding and the two stated boundary inequalities are active. Profile, concentration, and literal local-bound repairs remain excluded/pending.。版本 arXiv:1211.0745v2 (14 Jan 2015), published in Communications on Pure and Applied Mathematics 68 (2015). local object is the 40-page v2 preprint.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1211.0745)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Limit of the Wulff crystal when approaching criticality for isoperimetry in 2D percolation
 
@@ -6061,6 +6165,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。near-critical triangular-site-percolation boundary-norm and FPP variational comparison only. imported stochastic inputs remain explicit。版本 arXiv:2303.04401v2 (22 Nov 2023). local 20-page typeset preprint。页码或卷页 20。 [主来源](https://arxiv.org/abs/2303.04401)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Planar lattice subsets with minimal vertex boundary
 
 - 原件 6442b4e85c9dd1448af5384c04bafa238642cdb7fad621dae638bb6ab8c323c9。Electronic Journal of Combinatorics 28(3) (2021), P3.57。物理页 1, 2, 10。
@@ -6072,6 +6184,14 @@
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: active use is restricted to the Z^2 l1 distinct-outside-neighbour canonical diagonal-box equality/excess characterization and its guarded saturation support. Cone, hyperbolic, edge/face/tile, and global-minimal-set-graph claims remain excluded.。版本 Electronic Journal of Combinatorics 28(3) (2021), P3.57. DOI 10.37236/10055. local published 32-page PDF.。页码或卷页 32。 [主来源](https://doi.org/10.37236/10055)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Polyiamonds and Polyhexes with Minimum Site-Perimeter and Achievement Games
 
 - 原件 348d4438584cca846c449c28a71e8cd90de06e5c24d2e49ede588f25fbad6e72。Electronic Journal of Combinatorics 17(1) (2010), R65。物理页 1, 2, 4。
@@ -6082,6 +6202,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: retain only the fixed distinct outside-cell site-perimeter capacity formulas and their one-sided inverse bounds for connected triangular/hexagonal animals, with the ledger's stated corrections and hole/duality guards. no all-size inverse or edge-cut substitution is active.。版本 Electronic Journal of Combinatorics 17(1) (2010), R65. DOI 10.37236/337. local version of record.。页码或卷页 14。 [主来源](https://doi.org/10.37236/337)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sharp isoperimetric inequalities for infinite plane graphs with bounded vertex and face degrees
 
@@ -6095,6 +6223,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。separate Gauss--Bonnet boundary identities, depth bounds, and triangulation-only outside-neighbour result. no general q>3 profile claim。版本 arXiv:2009.04394v2 (19 Aug 2024). local 33-page preprint。页码或卷页 33。 [主来源](https://arxiv.org/abs/2009.04394)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sharp N^{3/4} Law for the Minimizers of the Edge-Isoperimetric Problem on the Triangular Lattice
 
 - 原件 4694dcfa0be4fdc9460c2d6fa698c6208a45ce133a33f036ddab105da1a8e2ba。Journal of Nonlinear Science 27 (2017), 627–660。物理页 1, 2, 7。
@@ -6105,6 +6241,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: retain the connected triangular-lattice bond/triangle/Euler auxiliary inequalities only, with the imported theta_n dependency explicit and the h=0 reverse-equality guard. The sharp N^(3/4), Wulff, and global minimizer branches remain outside active use.。版本 Journal of Nonlinear Science 27 (2017), 627-660. DOI 10.1007/s00332-016-9346-1. local Springer version of record.。页码或卷页 34。 [主来源](https://doi.org/10.1007/s00332-016-9346-1)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Site percolation and isoperimetric inequalities for plane graphs
 
@@ -6118,6 +6262,14 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。published context for all-finite-set outer-neighbour lower bounds and separately conditional percolation applications。版本 Random Structures & Algorithms 58(1) (2021), 150--163. local 14-page version of record。页码或卷页 14。 [主来源](https://doi.org/10.1002/rsa.20946)
 
+- 复核记录。2026-12-01T18:53:03+08:00。existing。context。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-context-reviewed。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。context。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-context-reviewed。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Tilings and isoperimetrical shapes I: Square lattice
 
 - 原件 3dbef813a4f3b8d7f8b3563c5ea4fe640e37d73dbacd4f00b26358ae255c0d5b。Acta Universitatis Palackianae Olomucensis Mathematica 40 (2001), 63–77。物理页 2, 3, 8。
@@ -6128,6 +6280,14 @@
 - 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
 - 处置依据。Citation/version and current interface rechecked: current use is only the numeric occupied/internal square-cell boundary capacity and attained inverse after the separately recorded Gupta-based erosion audit. source shape, connectedness, exterior, and density branches are not promoted.。版本 Acta Universitatis Palackianae Olomucensis, Mathematica 40(1) (2001), 63-77. local 16-page DML scan (terms cover plus article).。页码或卷页 16。 [主来源](https://www.dml.cz/handle/10338.dmlcz/120441)
+
+- 复核记录。2026-12-01T18:53:03+08:00。existing。dependency。
+- 复核处置。2026-12-01T18:53:03+08:00。existing-method-rechecked。probability-planar-isoperimetry@e13284e772c63ce4c8441bf4634be8f8bd814c35d96d6fc38479549099b73d4b。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T19:06:55+08:00。existing。dependency。
+- 复核处置。2026-12-01T19:06:55+08:00。existing-method-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。核对有向加权边、内部拉普拉斯和边界通量，既有平面等周方法各自保留边界定义与假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Matroid Prophet Inequalities
 

@@ -25,6 +25,9 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 
 - **比较多尺度小团簇的预算。** 已有合格见证、小团簇及其包含关系时，查[小团簇树预算](references/small-cluster-tree-budgets.md)。共享来源跨尺度重复时，查[跨尺度来源打包](references/cross-scale-source-packing.md)，按每个来源的实际质量核对总费用。
 
+- 在同一仿射支撑上比较有限原子的捕获窗口时，用[质量窗和同心截面](references/affine-mass-window-slices.md)核对真实并集、交集以及新增截面体积。
+- 给定共同半径的连续来源或全维拉普拉斯测度时，用[变差与局部见证费用](references/local-laplacian-maximal-budget.md)验证正则性、阈值归一化和可用的局部半径证据。
+
 ## 从几何输入到新证书
 
 - [固定归属的分数分配求解](references/finite-fixed-assignment-search.md)接受已给的原子、归属、支撑与松弛，输出供原核验器重放的精确分配。最优性和不可行性各需对应的证书。

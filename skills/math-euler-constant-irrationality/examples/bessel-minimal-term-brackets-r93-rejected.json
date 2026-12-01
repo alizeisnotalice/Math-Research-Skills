@@ -1,0 +1,8 @@
+{
+  "h": 1,
+  "K": 16,
+  "rounding_bits": 59,
+  "source": {
+    "construction": "negative control: one bit below the R93 outward-rounding requirement"
+  }
+}
