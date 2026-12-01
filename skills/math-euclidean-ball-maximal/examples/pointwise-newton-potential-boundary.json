@@ -1,0 +1,15 @@
+{
+  "dimension": 3,
+  "alpha_omega_n": "1",
+  "query": ["0", "0", "0"],
+  "witness_radius": "2",
+  "blocks": [
+    {
+      "id": "boundary-block",
+      "center": ["1", "0", "0"],
+      "support_radius": "0",
+      "margin": "1",
+      "atoms": [{"id": "boundary-atom", "point": ["1", "0", "0"], "mass": "9"}]
+    }
+  ]
+}

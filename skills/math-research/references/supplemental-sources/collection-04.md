@@ -133,6 +133,9 @@
 - 版本与引用。转移前须证明候选函数确属 E 函数、给出微分系统和分母 T，并核对评价点条件；含对数的 γ 生成函数不能不经扩展 E-框架直接套用。 正式版主定理已核对；没有证明任何 γ 逼近满足普通 E 函数假设。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第五批定向筛选。no_new_component。Published identity is verified (Beukers, Ann. Math. 163(1) (2006), 369–379); its E-function specialization is not currently matched by the gamma-related generating functions or an explicit rational differential system satisfying the theorem's requirements. 后续条件。Establish E-function status, a first-order rational differential system, denominator data, and a permitted nonzero algebraic evaluation point.
+- 复核记录。2026-12-01T08:58:10+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。dependency-rechecked。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
+- 处置依据。Actual installed dependency rechecked: e-value-normalization-gate.md invokes the refined Siegel–Shidlovskii specialization only as an E-function admission boundary. Local physical pp. 3–5 provide Corollary 1.4 and Theorem 2.1 used for the non-singular/singularity gate. The skill explicitly stops before applying this to gamma unless gamma is independently proved to be an E-value. no gamma irrationality claim is transferred.。版本 Frits Beukers, Annals of Mathematics 163(1) (2006), 369–379, DOI 10.4007/annals.2006.163.369. published version matches the archived PDF.。页码或卷页 11。 [主来源](https://annals.math.princeton.edu/2006/163-1/p08)
 
 ## Q10 · Periods
 

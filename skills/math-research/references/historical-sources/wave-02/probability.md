@@ -1798,6 +1798,9 @@
 - 已有技能。The paper defines a local predictor via predictable compensators of discretizations on refining partitions. It states that fBm with H>1/2 equals this predictor, whereas H<1/2 admits none; the construction assumes the usual filtration conditions, adapted càdlàg/regular paths, and integrability (square integrability for its variational discussion).。
 - 适用范围。This is not ordinary predictable measurability, and it does not provide a compensator for every continuous process. Partition regime and the paper’s convergence notion are indispensable.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: PDF pp.1–2 define a partition-based local predictor for fBm. I02 invokes no local-predictor result. Covered restriction: it is not ordinary predictable measurability and does not produce a compensator for every continuous process.。版本 arXiv:0907.1618v1 (2009-07-09. manuscript dated 2021-09-07)。页码或卷页 9。 [主来源](https://arxiv.org/abs/0907.1618)
 
 ## Characterisation of honest times and optional semimartingales of class-(Σ)
 
@@ -1806,6 +1809,9 @@
 - 已有技能。The source characterizes finite honest times through Azéma optional supermartingales represented by drawdowns/relative drawdowns of nonnegative local optional supermartingales with continuous running supremum and a zero-at-infinity requirement; it then enlarges class-(Σ) to allow jumps in finite variation.。
 - 适用范围。The representation is for finite honest times and the stated optional-supermartingale class. It does not establish a projection or enlargement theorem for arbitrary stopping times or semimartingales.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: PDF pp.1–2 establish a finite-honest-time/optional-semimartingale representation. I02 invokes no such representation. Covered restriction: never extend it to arbitrary stopping times, semimartingales, or random-measure compensators.。版本 arXiv:1801.03873v5 (2021-12-21)。页码或卷页 26。 [主来源](https://arxiv.org/abs/1801.03873)
 
 ## Filtration Shrinkage, Strict Local Martingales and the Föllmer Measure
 
@@ -1814,6 +1820,9 @@
 - 已有技能。It shows that projecting a strict local martingale onto a smaller filtration can create a finite-variation term, tied to a measure-extension problem for the Föllmer measure.。
 - 适用范围。The phenomenon depends on a non-adapted strict local martingale and the particular extension framework; it is not a blanket claim that optional projection preserves local-martingale structure.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Method guard only: published PDF pp.1–2 verifies the active I02 warning that a strict local martingale projected to a smaller filtration can lose its local-martingale property and acquire finite variation. Covered restriction: this is tied to the stated Föllmer-measure extension framework, not a universal projection law.。版本 Annals of Applied Probability 24(4) (2014), 1739–1766. arXiv:1111.7218v4。页码或卷页 29。 [主来源](https://doi.org/10.1214/13-AAP961)
 
 ## On minimal predictable intensity of point processes
 
@@ -1830,6 +1839,9 @@
 - 已有技能。For a nonatomic probability space and discrete filtrations, the paper characterizes when stated X(ell^r)-norm inequalities for optional or predictable projections hold, with separate necessary-and-sufficient results by r and process class.。
 - 适用范围。This supports the I02 projection interface only after matching the discrete-time, nonatomic-space, rearrangement-invariant/quasi-Banach function-space hypotheses. It is not a generic continuous-time compensator inequality.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Published identity/citation checked. PDF pp.1–2 give discrete-time projection inequalities on a nonatomic space, while I02 invokes none of these norm inequalities. Covered restriction: do not transfer to continuous time, general compensators, or unmatched function-space hypotheses.。版本 Annales Mathématiques Blaise Pascal 29 (2022), 149–185, DOI 10.5802/ambp.409。页码或卷页 38。 [主来源](https://doi.org/10.5802/ambp.409)
 
 ## Optimal switching problem for marked point process and systems of reflected BSDE
 
@@ -1846,6 +1858,9 @@
 - 已有技能。The source develops existence/uniqueness results for optional and predictable projections of integrands and convex-valued processes, including convex dual/epigraph correspondences.。
 - 适用范围。Its results require the source’s measurability and integrability conditions; they do not turn an arbitrary adapted process into a predictable projection or identify a compensator without the relevant filtration.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Method support only for the I02 optional/predictable-projection gate: PDF pp.1–3 and existing exact-SHA full read establish conditional existence/uniqueness for normal integrands and convex-valued processes. Covered restriction: require its discrete-density, integrability, class-(C)/(C_p), convexity/continuity or selector hypotheses. it supplies neither a general compensator nor Doob–Meyer theorem.。版本 arXiv:1508.02176v2 (2016-07-21. local title page 2022-05-03)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1508.02176)
 
 ## Optional Decomposition for Continuous Semimartingales under Arbitrary Filtrations
 
@@ -1854,6 +1869,9 @@
 - 已有技能。It gives an optional-decomposition treatment for continuous semimartingales under arbitrary filtrations assuming strictly positive local-martingale deflators rather than equivalent local-martingale measures.。
 - 适用范围。The result is for its continuous semimartingale financial setup and deflator assumptions; it does not automatically extend to jumps, arbitrary projections, or a Doob–Meyer decomposition without conditions.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: PDF pp.1–2 give an optional-decomposition theorem for continuous financial semimartingales with positive local-martingale deflators. I02 invokes no such theorem. Covered restriction: it does not extend automatically to jumps, arbitrary projections, or unconstrained Doob–Meyer decompositions.。版本 arXiv:1501.04274v2 (2015-02-04)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1501.04274)
 
 ## Proving existence results in martingale theory using a subsequence principle
 
@@ -2363,6 +2381,9 @@
 - 已有技能。The paper treats necessary/sufficient second-order-dominance conditions for particular weighted combinations of two dependent Bernoulli variables, parameterizing dependence rather than assuming independence.。
 - 适用范围。It is a two-variable, coefficient-ordered result. The current route retains a corrected endpoint test because the paper's printed Proposition 3.1 condition is not safe to reuse verbatim.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual partial G05.02 dependency with a correction gate. The active notes use the independently derived four-undivided-endpoint increasing-concave/integrated-CDF test for two weighted Bernoulli-pair laws and reject the paper's literal Proposition 3.1 C_print. It is not generic convex order, n-coordinate majorization, or a dependence-free claim.。版本 Local file rehashed as the 10-page University of A Coruna repository manuscript corresponding to Communications in Statistics - Theory and Methods 52(10) (2023), 3354-3360, DOI 10.1080/03610926.2021.1971248.。页码或卷页 10。 [主来源](https://doi.org/10.1080/03610926.2021.1971248)
 
 ## A Proof of the Shepp–Olkin Entropy Concavity Conjecture
 
@@ -2395,6 +2416,9 @@
 - 已有技能。It proves a Rasa-type Bernstein-polynomial inequality for convex functions using stochastic convex order, and states extensions and binomial convex-concentration comparisons.。
 - 适用范围。Convex-order conclusions test convex functions and require the paper's binomial parameters; they do not entail monotone-tail or stochastic-precedence order.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual partial G05.02 dependency. The current source notes use Theorem 2.4 only: equal-length independent parameter vectors with equal sums and parameter majorization yield the stated convex-order direction. This is a stop-loss/convex-objective route, not a pointwise-tail order. unproved Theorem 2.9 and the separate 2017 work stay excluded.。版本 Local file rehashed as the published Mathematical Inequalities & Applications 21(4) (2018), 1125-1133, DOI 10.7153/mia-2018-21-77, 9 physical pages. an earlier arXiv:1801.02247v1 title variant exists but is not the acquired object.。页码或卷页 9。 [主来源](https://doi.org/10.7153/mia-2018-21-77)
 
 ## A Three-Parameter Binomial Approximation
 
@@ -2403,6 +2427,9 @@
 - 已有技能。For sums of independent non-identically distributed Bernoulli variables, the manuscript uses a shifted binomial law matching three moments and gives a total-variation error bound via Stein's method.。
 - 适用范围。The source contains an arXiv-v1 header together with a later PDF version date, so its bibliographic version must be resolved before formal citation; the approximation requires independent Bernoulli summands and is not an extremal-order theorem.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual restricted target-construction dependency. I re-read the preprint's abstract and Theorem 2.1: the active route keeps only construction of a valid rounded shifted-binomial target after the formal three-moment equations, followed by finite exact comparison. The analytic TV/local-error theorem, signed Lemma 3.1 branch, and erroneous lower-tail term remain held and are not dependencies.。版本 Local file rehashed as arXiv:0906.2855v1 (16 Jun 2009), 18 physical pages. the related published version is Journal of Applied Probability 46(4) (2009), 1073-1085, DOI 10.1239/jap/1261670689.。页码或卷页 18。 [主来源](https://arxiv.org/abs/0906.2855)
 
 ## An Approximation Theorem for the Poisson Binomial Distribution
 
@@ -2411,6 +2438,9 @@
 - 已有技能。Le Cam studies total-variation approximation of a sum of independent Bernoulli variables by a Poisson law and states absolute-constant bounds in terms of the maximal success probability and summed powers.。
 - 适用范围。The scanned typography is imperfect and the precise constants/normalization should be transcribed from the original theorem before computational use; no modern sharpness claim is inferred.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual approximation-error dependency. The active notes use Le Cam's operator/Fourier comparison in its stated norm and only with an explicit remaining-event-error margin. The route keeps it distinct from Stein-Chen and does not infer a tail extremum, order theorem, or Palm conclusion.。版本 Local file rehashed as the published Pacific Journal of Mathematics 10(4) (1960), 1181-1197, 21 physical pages.。页码或卷页 21。 [主来源](https://doi.org/10.2140/pjm.1960.10.1181)
 
 ## Bernoulli Sums: The Only Random Variables That Count
 
@@ -2443,6 +2473,9 @@
 - 已有技能。For standardized Bernoulli variables with asymmetry parameter p, the paper states sharp generalized-moment comparisons under monotonicity/convexity conditions on f, with applications to bounded-asymmetry martingale tails and maximal inequalities.。
 - 适用范围。The displayed comparison assumes i.i.d. standardized Bernoulli variables, nonnegative coefficients and the stated sharp m threshold; it is not a blanket bound for arbitrary asymmetric independent sums.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual auxiliary restricted-moment dependency. I re-read local Theorem 2.2: it applies to iid standardized Bernoulli variables, nonnegative weights, f in F^3_+, and m at least m*(p), with its exact power-mean normalization. The active notes preserve these gates and the no-free-reflection warning. no general convex-order, martingale, or tail result is imported.。版本 Local file rehashed as arXiv:math/0602556v2 (24 May 2006), 41 physical pages. arXiv links the published Probability Theory and Related Fields 139(3-4) (2007), 605-635, DOI 10.1007/s00440-007-0055-4.。页码或卷页 41。 [主来源](https://arxiv.org/abs/math/0602556)
 
 ## Exactly computing the tail of the Poisson-Binomial Distribution
 
@@ -2451,6 +2484,9 @@
 - 已有技能。It proposes ShiftConvolvePoibin: exponential tilting moves an extreme Poisson-binomial tail into a numerically favorable region before FFT-style convolution, targeting O(N(log N)^2) runtime and improved practical relative accuracy.。
 - 适用范围。The inspected pages motivate numerical stability through analysis and experiments, not a universal machine-precision certificate; it requires independent Bernoulli inputs and careful shift/underflow handling.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual G05.03 exact-tail dependency. I re-read the local preprint's abstract and exponential-shift/DFT method section: the active route uses only the exact finite tilt/convolution recovery identity, deterministic-endpoint reduction, correctly padded linear convolutions, and a fixed DFT convention. It does not adopt the printed Algorithms 1/3, a software benchmark, or a rigorous floating relative-error claim.。版本 Local file rehashed as arXiv:2004.07429v1 (16 Apr 2020), 31 physical pages. the matching published version is ACM Transactions on Mathematical Software 47(4) (2021), Article 35, DOI 10.1145/3460774.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2004.07429)
 
 ## Explicit constants in the nonuniform local limit theorem for Poisson binomial random variables
 
@@ -2467,6 +2503,9 @@
 - 已有技能。With the first r power sums of Bernoulli parameters fixed, an extremizer of a symmetric separately affine objective can be chosen with at most r distinct interior parameter levels, yielding a shifted convolution of few binomials.。
 - 适用范围。The reduction preserves all imposed moment constraints and endpoints/multiplicities; it does not solve the remaining finite optimization or establish general convex-order claims.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual G05.01 fixed-moment extremal-reduction dependency. I re-read local Theorem 1.1: for a nonempty finite Bernoulli parameter slice fixing the first r cumulants, an extremizer of any g on {0,...,n} exists with at most r distinct interior parameter values, with endpoints/multiplicities retained. The active route does not claim every optimizer, a general convex order, or Newton-inequality consequences.。版本 Local file rehashed as arXiv:2204.06040v1 (12 Apr 2022), 7 physical pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/2204.06040)
 
 ## High dimensional Bernoulli distributions: algebraic representation and applications
 
@@ -2483,6 +2522,9 @@
 - 已有技能。The preprint gives a sufficient condition for convex stochastic-order relations, proves a Muirhead-type inequality for convolution polynomials of probability distributions, and connects the binomial case to Raşa's Bernstein-polynomial inequality.。
 - 适用范围。The result concerns convex test functions and the stated convolution-polynomial/binomial structure; it is not a general likelihood-ratio or ordinary stochastic-order criterion.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual partial G05.02 dependency. I re-read local Theorem 3.6: it concerns permutation-averaged independent convolutions of pairwise usual-stochastically comparable laws, with integer exponent vectors in the Muirhead condition. The active notes preserve the averaging, finite-first-moment, and independence gates. neither arbitrary dependence nor an unaveraged convolution comparison is adopted.。版本 Local file rehashed as arXiv:1703.10634v2 (25 Aug 2017), 10 physical pages. the matching published version is Journal of Mathematical Analysis and Applications 458(1) (2018), 821-830, DOI 10.1016/j.jmaa.2017.09.047.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1703.10634)
 
 ## On Computing the Distribution Function for the Sum of Independent and Non-identical Random Indicators
 
@@ -2491,6 +2533,9 @@
 - 已有技能。It derives an exact Poisson-binomial CDF formula from the characteristic function and discrete Fourier transform, then describes an efficient implementation and numerical comparisons with approximations.。
 - 适用范围。“Exact” is algebraic, not a guarantee of stable floating-point relative error in extreme tails; it assumes independent non-identical Bernoulli indicators.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual G05.03 computation dependency. The current source notes retain Hong's finite independent-PBD DFT/closed-CDF interface: n+1 samples, the zero-frequency CDF factor k+1, and direct handling of zero CF factors before logs. RF1 is the accepted alternative. The local report identity, page extent, and source scope were rechecked. It is not a floating-FFT error or tiny-tail certificate.。版本 Local object rehashed as the 5 April 2011 Virginia Tech Technical Report 11-2, 17 physical pages. It is the earlier report version of Hong's 2013 Computational Statistics & Data Analysis 59, 41-51 article, DOI 10.1016/j.csda.2012.10.006. this report/article pair remains one work family.。页码或卷页 17。 [主来源](https://doi.org/10.1016/j.csda.2012.10.006)
 
 ## On the Convolution of Heterogeneous Bernoulli Random Variables
 
@@ -2579,6 +2624,9 @@
 - 已有技能。It develops necessary and sufficient conditions for comparing counts found by stratified versus simple random sampling in stochastic precedence order, including Bernoulli-sum and binomial applications.。
 - 适用范围。Its criterion compares the explicitly independent sampling constructions in the paper; stochastic precedence is not automatically transitive or interchangeable with convex, usual, or mean order.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual narrowly gated auxiliary dependency. The active source notes retain the independent-strata versus independent Bin(n,theta) stochastic-precedence threshold and its geometric bracket, while explicitly restoring the comparator-independence condition omitted in the source's Theorem 2 sentence. It is a strict-win-minus-loss joint-law tool, not ordinary stochastic order or convex order.。版本 Local file rehashed as the published Journal of Applied Probability 41(1) (2004), 73-82, DOI 10.1239/jap/1077134668, 10 physical pages.。页码或卷页 10。 [主来源](https://doi.org/10.1239/jap/1077134668)
 
 ## Why Distance Two Is Exceptional for Poisson–Binomial Point Probabilities
 
@@ -2774,6 +2822,9 @@
 - 已有技能。For integer-valued f:F_2^n→Z with Fourier spectral norm at most M, it gives a signed subspace-indicator decomposition using at most exp(M^(3+o(1))) terms.。
 - 适用范围。This is Fourier l1 structure on F_2^n, not Fourier-support l0, influence, or a Gaussian invariance statement; retain the integer-valued and ambient-group hypotheses.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Sanders, arXiv:1804.04050v3 (2019). local accepted manuscript。页码或卷页 11。 [主来源](https://arxiv.org/abs/1804.04050v3)
 
 ## Bounded Independence Fools Degree-2 Threshold Functions
 
@@ -2790,6 +2841,9 @@
 - 已有技能。For Boolean halfspaces on {−1,+1}^n, the paper states that k-wise independence fools every halfspace with error ε for k=O(ε^−2 log^2(1/ε)), yielding explicit PRGs with the corresponding seed length.。
 - 适用范围。The theorem concerns linear threshold functions on the Boolean cube and bounded-independence distributions; it does not by itself cover polynomial thresholds, Gaussian inputs, or arbitrary low-influence functions.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Diakonikolas--Gopalan--Jaiswal--Servedio--Viola, SIAM Journal on Computing (2010). local author manuscript。页码或卷页 27。 [主来源](https://doi.org/10.1137/100783030)
 
 ## Bounding the Sensitivity of Polynomial Threshold Functions
 
@@ -2822,6 +2876,9 @@
 - 已有技能。For fixed degree d it states that k=O_d(ε^{-2^{O(d)}}) independent Gaussians suffice to fool degree-d polynomial threshold functions to O(ε), with a multilinear reduction and structural decomposition route.。
 - 适用范围。The dependence is degree-specific and the target is the Gaussian product law; it does not automatically yield Boolean-cube or arbitrary-distribution pseudorandomness.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。dependency。版本 Kane, arXiv:1012.1614v3 (2011)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1012.1614v3)
 
 ## Noise Sensitivity of Boolean Functions and Applications to Percolation
 
@@ -2862,6 +2919,9 @@
 - 已有技能。For a Boolean function depending on n variables it lower-bounds exact real degree by log_2 n−O(log log n), and relates exact degree and decision-tree complexity by deg(f)≤D(f)<16 deg(f)^8.。
 - 适用范围。These degree/decision-tree comparisons do not imply a lower bound on Fourier support or a small-influence/invariance conclusion.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Nisan--Szegedy, Computational Complexity 4 (1994), 301--313. local publisher PDF。页码或卷页 13。 [主来源](https://doi.org/10.1007/BF01263419)
 
 ## On the Structure of Boolean Functions with Small Spectral Norm
 
@@ -2878,6 +2938,9 @@
 - 已有技能。The manuscript studies low-degree polynomial threshold functions, gives approximation limitations for functions with many influential variables, and advances bounded-independence pseudorandomness for PTFs representable through few halfspaces.。
 - 适用范围。The supplied header/version date and title-page date are inconsistent and need bibliographic resolution; the stated PRG result is only for the paper's restricted low-degree PTF representation, not all PTFs.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Ben-Eliezer--Lovett--Yadin, arXiv:0911.3473v3 (2009). local PDF retains a later printed date。页码或卷页 30。 [主来源](https://arxiv.org/abs/0911.3473v3)
 
 ## Pseudorandom Generators for Polynomial Threshold Functions
 
@@ -2886,6 +2949,9 @@
 - 已有技能。The paper gives an explicit PRG for degree-d PTFs with the stated seed-length/error tradeoff and an improved halfspace result, using invariance-principle ideas and monotone read-once branching programs.。
 - 适用范围。The stated construction is for Boolean-hypercube PTFs (with a separately mentioned spherical halfspace case); it is not a generic Gaussian-polynomial approximation result.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Meka--Zuckerman, arXiv:0910.4122v5 (2011). journal-version revision。页码或卷页 28。 [主来源](https://arxiv.org/abs/0910.4122v5)
 
 ## Real Analysis in Computer Science: A Collection of Open Problems
 

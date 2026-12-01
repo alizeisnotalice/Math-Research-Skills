@@ -103,6 +103,8 @@
 
 ## 近期复核
 
+[Aptekarev 阶乘归一化与欧式球分块牛顿势](source-distillation-wave-32-2026-12-01.md)登记两条精确工具路线及 138 条逐篇复核。
+
 [Aptekarev 约分赋值与欧式球完整原子水平集](source-distillation-wave-31-2026-12-01.md)登记两条精确工具路线与 63 条逐篇复核。
 
 [欧拉常数的有限素数拟合与欧式球的方向谱证书](source-distillation-wave-30-2026-12-01.md)登记两个项目的精确新工具与 42 条原件用途复核。

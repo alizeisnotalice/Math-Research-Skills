@@ -776,6 +776,9 @@
 - 已有技能。The source reformulates copositivity of homogeneous polynomials over the positive-semidefinite cone as a matrix optimization problem and proposes an SDP hierarchy that either returns a certificate or a refuting vector in finitely many iterations.。
 - 适用范围。Finite termination is claimed for the paper's homogeneous-polynomial and PSD-cone setting (and its stated product extension); it cannot be assumed for generic copositive or SDP hierarchies.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: finite termination is for homogeneous-polynomial copositivity over a PSD cone or its product with an orthant. the current C02 routine has no verified transfer to its matrix COP membership or moment hierarchy。版本 Huang--Xie, arXiv:2601.06648v1 (2026). local v1 preprint PDF。页码或卷页 29。 [主来源](https://arxiv.org/abs/2601.06648v1)
 
 ## Approximation hierarchies for copositive cone over symmetric cone and their comparison
 
@@ -784,6 +787,9 @@
 - 已有技能。It develops an SOS-described inner hierarchy for copositive cones over symmetric cones and compares finite-SDP inner/outer hierarchies in specified cone families.。
 - 适用范围。The hierarchy is tied to Euclidean-Jordan/symmetric-cone structure and stated product-cone cases; this source does not justify finite-level equality for arbitrary COP programs.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: SOS and SDP approximation hierarchies over symmetric cones are not the active C02 orthant Exp(1) moment hierarchy, whose only external theorem dependency remains separately pinned。版本 Nishijima--Nakata, arXiv:2211.12753v3 (2023). local v3 preprint PDF。页码或卷页 50。 [主来源](https://arxiv.org/abs/2211.12753v3)
 
 ## Completely Positive Factorization by a Riemannian Smoothing Method
 
@@ -824,6 +830,9 @@
 - 已有技能。Compares facial reduction with immobile-index regularization to obtain equivalent copositive formulations satisfying Slater-type regularity and strong duality.。
 - 适用范围。The algorithms exploit specific copositive feasible-set structure and do not transfer unchanged to arbitrary cones.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: immobile-index and facial-reduction regularization for linear copositive programming is not implemented or invoked by the current C02 procedure。版本 Kostyukova--Tchemisova, arXiv:2109.00080v1 (2021). local v1 preprint PDF。页码或卷页 18。 [主来源](https://arxiv.org/abs/2109.00080v1)
 
 ## Facial structure of copositive and completely positive cones over a second-order cone
 
@@ -872,6 +881,9 @@
 - 已有技能。For a compact set it defines two kernel-based inner hierarchies and states their inclusion in the copositive-kernel cone and coverage of its interior; under strict feasibility it gives descending packing-graph bounds.。
 - 适用范围。This is an infinite-dimensional compact-kernel/packing-graph result, not a finite COP-matrix finite-level-exactness theorem.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: the convergent inner approximations for infinite-dimensional copositive kernels and kissing-number bounds are not transferred to finite matrix C02 claims。版本 Kuryatnikova--Vera, arXiv:1812.00274v1 (2018). local v1 preprint PDF。页码或卷页 29。 [主来源](https://arxiv.org/abs/1812.00274v1)
 
 ## Properties of the Complementarity Set for the Cone of Copositive Matrices
 
@@ -896,6 +908,9 @@
 - 已有技能。Gives quantitative separation between positive and completely positive matrix maps and an algorithmic construction of positive non-completely-positive maps, using real-algebraic-geometric techniques.。
 - 适用范围。Matrix-map positivity is not the same object as copositive-matrix membership; any transfer to a cone program needs an explicit encoding.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: its completely positive objects are positive linear maps under ampliation, not the completely positive matrix cone dual to COP, so it cannot support a C02 method。版本 Klep--McCullough--Sivic--Zalar, arXiv:1611.02838v2 (2017). local v2 preprint PDF。页码或卷页 47。 [主来源](https://arxiv.org/abs/1611.02838v2)
 
 ## Engineering and Business Applications of Sum of Squares Polynomials
 

@@ -17,8 +17,7 @@ from pathlib import Path
 import sys
 from typing import Any
 
-from aptekarev_reduced_prime_audit import is_prime
-from check_aptekarev_mixed_forms import integer_sequence, original_coefficients
+from check_aptekarev_mixed_forms import integer_sequence, is_prime, original_coefficients
 
 
 def determinant(matrix: list[list[int]]) -> int:

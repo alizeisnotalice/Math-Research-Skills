@@ -1,0 +1,22 @@
+{
+  "dimension": 3,
+  "alpha_omega_n": "5",
+  "query": ["0", "0", "0"],
+  "witness_radius": "2",
+  "blocks": [
+    {
+      "id": "east",
+      "center": ["3/2", "0", "0"],
+      "support_radius": "0",
+      "margin": "1",
+      "atoms": [{"id": "east-atom", "point": ["3/2", "0", "0"], "mass": "9"}]
+    },
+    {
+      "id": "west",
+      "center": ["-3/2", "0", "0"],
+      "support_radius": "0",
+      "margin": "1",
+      "atoms": [{"id": "west-atom", "point": ["-3/2", "0", "0"], "mass": "9"}]
+    }
+  ]
+}

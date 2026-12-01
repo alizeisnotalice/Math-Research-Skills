@@ -19,6 +19,8 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 
 若输入是 Aptekarev 的递推近似，先用[约分前后的素数赋值](references/aptekarev-reduced-prime-valuations.md)核对留在分母里的素数。比较不同指标或诊断模素数递推时，用[三指标评价矩阵](references/aptekarev-three-shift-rank.md)分别验证有理秩、有限域秩和不可逆的前导系数。出现模素数退化后，再回到同一指标核对实际约分。
 
+要解释同一个素数为何在约分前后有不同阶数，用[阶乘归一化](references/aptekarev-factorial-normalized-pair.md)核对整数对及比值分解，再用[有限位素数进消去](references/aptekarev-padic-cancellation.md)比较两个有理项的单位留数。全部所选位消去时，有限位结论保留为未判定，另记精确约分的结果。
+
 ## 按输入路由
 
 - **Sondow 分数部分或对数线性形式：** 用 [Sondow 证书](../math-sondow-log-fractional-certificate/SKILL.md)；有限 \(n\) 只排除列明的有理分母，门槛必须在无穷子列上证明。

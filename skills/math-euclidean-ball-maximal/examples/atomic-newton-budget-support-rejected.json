@@ -1,0 +1,16 @@
+{
+  "dimension": 3,
+  "alpha_omega_n": "1",
+  "claimed_normalized_budget": "2",
+  "blocks": [
+    {
+      "id": "bad-support",
+      "center": ["0", "0", "0"],
+      "support_radius": "1",
+      "margin": "1",
+      "atoms": [
+        {"id": "outside", "point": ["2", "0", "0"], "mass": "1"}
+      ]
+    }
+  ]
+}

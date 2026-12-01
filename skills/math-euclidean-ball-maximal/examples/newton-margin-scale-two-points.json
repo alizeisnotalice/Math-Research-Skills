@@ -1,0 +1,10 @@
+{
+  "dimension": 3,
+  "alpha_omega_n": "1",
+  "blocks": [
+    {"id": "left", "center": ["-2", "0", "0"], "support_radius": "0", "margin": "1",
+     "atoms": [{"id": "a", "point": ["-2", "0", "0"], "mass": "1"}]},
+    {"id": "right", "center": ["2", "0", "0"], "support_radius": "0", "margin": "1",
+     "atoms": [{"id": "b", "point": ["2", "0", "0"], "mass": "1"}]}
+  ]
+}

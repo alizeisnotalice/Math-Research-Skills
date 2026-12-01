@@ -325,6 +325,9 @@
 - 已有技能。Provides sufficient conditions for monotonicity of a stopping boundary where time inhomogeneity may enter both the reward and the drift of a one-dimensional SDE, using comparison and martingale arguments.。
 - 适用范围。These are sufficient, not necessary, conditions and the setting is one-dimensional; no multidimensional monotonicity is implied.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Context only. Rehashed the archived preprint and re-read the historical locator pp. 1--2: it gives sufficient conditions for monotonicity of a stopping boundary for a one-dimensional time-inhomogeneous SDE, using comparison and martingale arguments. E04 does not invoke its boundary theorem, SDE comparison hypotheses, or free-boundary route. no general Snell-envelope claim is imported.。版本 Archived arXiv:2301.05458v1 (13 Jan 2023. 16 physical pages).。页码或卷页 16。 [主来源](https://arxiv.org/abs/2301.05458)
 
 ## Optimal Stopping of BSDEs with Constrained Jumps and Related Double Obstacle PDEs
 
@@ -333,6 +336,9 @@
 - 已有技能。Links a nonlinear Snell envelope for stopped BSDEs with constrained jumps to viscosity solutions of double-obstacle PDEs, starting with a local-driver Feynman–Kac representation.。
 - 适用范围。The representation separates local and nonlocal-driver stages and depends on jump constraints and obstacle regularity; it is not a blanket BSDE–PDE equivalence.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Context only. Rehashed the archived preprint and re-read the historical locator pp. 1--2: its nonlinear Snell envelope is built from stopped BSDEs with constrained jumps and is tied to a double-obstacle PDE/viscosity framework. E04 imports neither its BSDE constraint, PDE representation, nor its existence/uniqueness conclusions. ordinary finite discrete recursion cannot inherit those results.。版本 Archived arXiv:2402.17541v2 (3 Sep 2024. 26 physical pages). published Perninge, Applied Mathematics & Optimization (2025), doi:10.1007/s00030-025-01026-w.。页码或卷页 26。 [主来源](https://doi.org/10.1007/s00030-025-01026-w)
 
 ## Optimal Stopping of Expected Profit and Cost Yields in an Investment under Uncertainty
 
@@ -341,6 +347,9 @@
 - 已有技能。Models a finite-horizon profit-versus-cost stopping problem through mutually obstructing Snell envelopes and related reflected BSDEs, with approximation-based minimal/maximal solutions.。
 - 适用范围。The model concerns its specific cash-flow system; uniqueness is not automatic and depends on the assumptions identified in the later source.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Context only. Rehashed the archived preprint and re-read the historical locator pp. 1--2: it formulates a finite-horizon investment trade-off through an interacting system of profit/cost Snell envelopes and reflected BSDEs. E04 has no interacting-obstacle or reflected-BSDE construction and imports no result from this paper.。版本 Archived arXiv:1001.3289v1 (19 Jan 2010. 19 physical pages).。页码或卷页 19。 [主来源](https://arxiv.org/abs/1001.3289)
 
 ## Optimal Stopping Time on Semi-Markov Processes with Finite Horizon
 
@@ -365,6 +374,9 @@
 - 已有技能。Builds a nonlinear Snell envelope for bounded cadlag rewards under a supremum over a weakly compact nondominated family of measures and identifies its supermartingale/martingale behavior up to first hitting.。
 - 适用范围。Positive-jump, canonical-path, boundedness, and weak-compactness conditions are part of the theorem and cannot be dropped.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Context only. Rehashed the archived preprint and re-read the historical locator pp. 1--2: it studies a bounded cadlag reward with positive jumps under a weakly compact nondominated family and proves a nonlinear-envelope statement subject to added uniform continuity. The live E04 guide does not rely on that theorem and expressly requires separate conditions before any continuous-time extension. the paper therefore supplies no active dependency.。版本 Archived arXiv:1209.6601v2 (8 Feb 2013. 36 physical pages).。页码或卷页 36。 [主来源](https://arxiv.org/abs/1209.6601)
 
 ## Optimal Stopping with Expectation Constraints
 
@@ -373,6 +385,9 @@
 - 已有技能。Treats non-Markovian stopping with equality and inequality expectation constraints, relating the problem to a weak formulation over joint laws on an enlarged canonical space.。
 - 适用范围。The weak-formulation equivalence and martingale-problem characterization retain the paper’s admissibility and integrability conditions.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Published-version identity and citation checked. The historical locator pp. 1--2 treats equality/inequality expectation constraints via an enlarged canonical space, martingale-problem formulation, measurable selection, and a constrained DPP. None of those is used by E04's ordinary finite discrete Snell construction, so it is context only.。版本 Archived arXiv:2011.04886v4 (9 Feb 2023. 35 physical pages). published Bayraktar--Yao, Annals of Applied Probability 34(1B) (2024), 917--959, doi:10.1214/23-AAP1980.。页码或卷页 35。 [主来源](https://doi.org/10.1214/23-AAP1980)
 
 ## Optimal Stopping without Snell Envelopes
 
@@ -389,6 +404,9 @@
 - 已有技能。Defines a Snell-envelope notion for generalized Bermudan-type strategies under nonlinear evaluation operators and states a dynamic programming principle and martingale optimality criterion.。
 - 适用范围。The framework depends on the paper’s assumptions on the nonlinear evaluations and strategy family; ordinary continuous-time stopping is not recovered automatically.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Published-version identity and citation checked. The historical locator pp. 1--2 is a nonlinear-evaluation problem over Bermudan-type strategies and its own (rho,Theta)-Snell envelope/DPP. The live E04 skill does not invoke this restricted strategy class or nonlinear-evaluation theorem, so it remains contextual.。版本 Archived arXiv:2301.11102v1 (26 Jan 2023. 38 physical pages). published Grigorova--Quenez--Yuan, Electronic Journal of Probability 29 (2024), 1--29, doi:10.1214/24-EJP1164.。页码或卷页 38。 [主来源](https://doi.org/10.1214/24-EJP1164)
 
 ## Optimally Stopped Optimization
 
@@ -429,6 +447,9 @@
 - 已有技能。Extends expectation-constrained stopping to joint diffusion control and stopping in a non-Markovian framework, with a weak-law formulation and controlled-SDE martingale-problem description.。
 - 适用范围。It does not give an unconstrained Snell-envelope recipe; constraints and weak-admissibility hypotheses are essential.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Context only. Rehashed the archived preprint and re-read the historical locator pp. 1--2: it develops a weak-formulation DPP for controlled stopping with equality/inequality expectation constraints, using enlarged canonical spaces and measurable selection. The E04 guide uses none of its constrained-control machinery. it supplies no unchecked method gate for ordinary Snell stopping.。版本 Archived arXiv:2305.18664v1 (30 May 2023. 48 physical pages).。页码或卷页 48。 [主来源](https://arxiv.org/abs/2305.18664)
 
 ## Time-Inconsistent Mean-Field Optimal Stopping: A Limit Approach
 
@@ -968,6 +989,9 @@
 - 已有技能。Hong gives Andô–Douglas-type characterizations for generalized conditional expectation operators and for optional and predictable projections, connecting their operator properties to stochastic-process theory.。
 - 适用范围。The characterizations have the paper’s operator-domain and projection assumptions; they do not replace checking optional/predictable measurability in a concrete filtration.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: PDF pp.1–2 identify operator characterizations of generalized conditional expectations and optional/predictable projections. I02 uses no Andô–Douglas operator characterization. Covered restriction: concrete filtration measurability and integrability checks remain necessary.。版本 arXiv:1402.1155v2 (2014-03-24)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1402.1155)
 
 ## Density-Valued Solutions for the Boltzmann-Enskog Process
 
@@ -1024,6 +1048,9 @@
 - 已有技能。For its incomplete-information default model with an unobservable first-hitting time, it establishes an absolutely continuous compensator and links it to nonlinear filtering equations.。
 - 适用范围。The density formula is tied to the specified Markov signal, observation filtration, and first-passage default construction; it does not apply to arbitrary default times.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: PDF pp.1,5–7 are an incomplete-information first-passage default model with an absolutely continuous compensator. I02 invokes no default-filtering formula. Covered restriction: the density cannot be used outside its Markov signal, observation filtration, and default construction.。版本 arXiv:1205.1154v1 (2012-05-05. manuscript dated 2018-11-10)。页码或卷页 34。 [主来源](https://arxiv.org/abs/1205.1154)
 
 ## On Explicit Solutions to a Class of Quadratic BSDEJs Driven by Affine Volterra Processes with Jumps and Applications
 
@@ -1040,6 +1067,9 @@
 - 已有技能。It gives iterative representations of jump sets for optional regulated processes and defines associated jump measures, extending the cadlag adapted-process construction.。
 - 适用范围。Regulated path and optional/adapted hypotheses matter; the source constructs jump measures but does not by itself provide a predictable compensator or a private frozen-coordinate interface.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context only: PDF pp.1–2 (and the existing full-read card) concern jump measures of optional regulated processes. I02 invokes no jump-set representation. Covered restriction: this is not a projection theorem or a generic predictable-compensator construction.。版本 arXiv:1508.01973v1 (2015-08-09)。页码或卷页 11。 [主来源](https://arxiv.org/abs/1508.01973)
 
 ## Probability Tilting of Compensated Fragmentations
 
@@ -1056,6 +1086,9 @@
 - 已有技能。Using a coupling argument, it gives power-law renewal convergence rates for spread-out interarrivals and derives convergence in distribution for recurrence times and the renewal-counting compensator.。
 - 适用范围。Rates require its spread-out/moment assumptions and concern the renewal process in its stated filtration; they are not generic compensator convergence rates.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context/example only: PDF pp.1–3 treats renewal convergence and a renewal-counting compensator. I02 invokes no renewal rate or coupling theorem. Covered restriction: retain the stated spread-out and moment assumptions and natural-filtration setting.。版本 arXiv:2308.13145v1 (2023-08-25)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2308.13145)
 
 ## Second-Order BSDEs with Jumps: Formulation and Uniqueness
 
@@ -1080,6 +1113,9 @@
 - 已有技能。For the defined discrete-time Hawkes process and its assumptions, it studies the compensator and proves a stated law-of-large-numbers limit for the count process.。
 - 适用范围。Discrete-time Hawkes intensities depend on the full specified past and kernel assumptions; no continuous-time Hawkes or general point-process conclusion follows automatically.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Context/example only: PDF pp.1,4–5 give the discrete Hawkes decomposition in its natural filtration. I02 uses no Hawkes LLN or model formula. Covered restriction: do not transfer this discrete model-specific compensator to continuous-time or arbitrary point processes.。版本 arXiv:2409.14405v1 (2024-09-22)。页码或卷页 13。 [主来源](https://arxiv.org/abs/2409.14405)
 
 ## Tamed Euler Schemes for Singular SDEs with Multiplicative Levy Noise
 
@@ -2016,6 +2052,9 @@
 - 已有技能。Shows that a Boolean function with Fourier sparsity s has Fourier dimension O(sqrt(s) log s), via an equivalence with non-adaptive parity decision-tree complexity.。
 - 适用范围。The statement is for Boolean functions and the displayed logarithmic loss remains; it is not an exact sparsity-to-dimension identity.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Sanyal, ECCC TR14-088 revision 1 (2014)。页码或卷页 9。 [主来源](https://eccc.weizmann.ac.il/report/2014/088/)
 
 ## On parity decision trees for Fourier-sparse Boolean functions
 
@@ -2024,6 +2063,9 @@
 - 已有技能。Studies Fourier-sparse Boolean functions through parity decision trees and states a probabilistic-method depth O(sqrt(k)) construction for Fourier sparsity k.。
 - 适用范围。The result is for the paper's Boolean/XOR setting and existence construction; it should not be read as a uniform algorithmic parity-tree guarantee without its construction conditions.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Mande--Sanyal, arXiv:2008.00266v1 (2020)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2008.00266v1)
 
 ## On the Fourier spectrum of functions on Boolean cubes
 
@@ -2056,6 +2098,9 @@
 - 已有技能。Bounds the least degree of a nonzero Fourier coefficient of a nonlinear symmetric Boolean function using the maximal gap between consecutive primes, with a symmetric-junta learning consequence.。
 - 适用范围。The theorem is specialized to nonlinear symmetric Boolean functions and carries the prime-gap quantity; it is not a general Fourier-degree bound.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Shpilka--Tal, author-hosted preprint, On the Minimal Fourier Degree of Symmetric Boolean Functions。页码或卷页 15。 [主来源](https://www.cs.tau.ac.il/~shpilka/publications/ShpilkaTal10.pdf)
 
 ## Testing Fourier Dimensionality and Sparsity
 
@@ -2080,6 +2125,9 @@
 - 已有技能。Bounds the number of k-Fourier-sparse Boolean functions within a prescribed Hamming distance of an arbitrary target and obtains sample/query consequences.。
 - 适用范围。The count and corollaries depend on k, distance, and cube dimension; they do not assert robust recovery under arbitrary noise models.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。context。版本 Haviv--Regev, arXiv:1504.01649v1 / CCC 2015 local paper。页码或卷页 14。 [主来源](https://arxiv.org/abs/1504.01649v1)
 
 ## The Dimension of the Planar Brownian Frontier is 4/3
 
@@ -2371,6 +2419,9 @@
 - 已有技能。The source studies a specified Gaussian, Wiener-chaos, polynomial-threshold, or Gaussian-matrix approximation question using its stated assumptions.。
 - 适用范围。Do not transfer its bounds or universality conclusion without matching degree, independence, covariance, norm, and asymptotic regime.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Actual installed W18-X024 card use: universality/invariance for symmetric diagonal-free homogeneous sums under the stated moments and, for quantitative replacement, individual low influence. It is conditional background and does not control arbitrary Gaussian polynomials or the B167 sharp constant.。版本 Actual local preprint arXiv:0904.1153v2 (2010-11-05), 40 pp.. published Annals of Probability 38(5) (2010), 1947–1985, DOI 10.1214/10-AOP531。页码或卷页 40。 [主来源](https://doi.org/10.1214/10-AOP531)
 
 ## Moments of Gaussian chaoses in Banach spaces
 
@@ -2379,6 +2430,9 @@
 - 已有技能。The source studies a specified Gaussian, Wiener-chaos, polynomial-threshold, or Gaussian-matrix approximation question using its stated assumptions.。
 - 适用范围。Do not transfer its bounds or universality conclusion without matching degree, independence, covariance, norm, and asymptotic regime.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Actual installed M0247 use is canonical Theorem 2.1 for Banach-valued homogeneous Gaussian chaos with coefficient-array, independent decoupled-slot, p>=1, and order-dependent-constant hypotheses. The local 36-page published file is identity/citation checked only. it is not asserted page-equivalent to the independently read 38-page preprint, and yields no B167 reduction.。版本 Local published Electronic Journal of Probability 26 (2021), Article 11, 1–36, DOI 10.1214/20-EJP567. actual canonical dependency separately checked as arXiv:2002.01790v1 (38 pp., SHA-256 ed59e260666c23b0b563afa9a31df4c933ad4bf707f16741cd78cc5e387f0896)。页码或卷页 36。 [主来源](https://doi.org/10.1214/20-EJP567)
 
 ## Moments of Gaussian chaoses in Banach spaces
 
@@ -2419,6 +2473,9 @@
 - 已有技能。The source studies a specified Gaussian, Wiener-chaos, polynomial-threshold, or Gaussian-matrix approximation question using its stated assumptions.。
 - 适用范围。Do not transfer its bounds or universality conclusion without matching degree, independence, covariance, norm, and asymptotic regime.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Actual installed M0241 card use: Gaussian correlation inequality only for closed symmetric convex events under a centered Gaussian measure. The local theorem wording omits convexity, but the abstract/proof require it. no polynomial-degree or B167 sign-distance estimate follows.。版本 Local 10-page University of Warsaw author manuscript. published in GAFA, Lecture Notes in Mathematics 2169 (2017), 265–275, DOI 10.1007/978-3-319-45282-1_17. no page-for-page equivalence claimed。页码或卷页 10。 [主来源](https://doi.org/10.1007/978-3-319-45282-1_17)
 
 ## Small Covers for Near-Zero Sets of Polynomials and Learning Latent Variable Models
 
@@ -2435,6 +2492,9 @@
 - 已有技能。The source studies a specified Gaussian, Wiener-chaos, polynomial-threshold, or Gaussian-matrix approximation question using its stated assumptions.。
 - 适用范围。Do not transfer its bounds or universality conclusion without matching degree, independence, covariance, norm, and asymptotic regime.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Actual installed W18-X022 card use: fixed-chaos normal/centered-Gamma approximation under its Malliavin, normalization, and (where needed) absolute-continuity hypotheses. Its Theorem 4.1 is a scalar Kolmogorov bound for a specific fractional-Brownian Hermite-increment sequence, not a multivariate Wasserstein or B167 theorem.。版本 Actual local preprint arXiv:0712.2940v5 (2008-05-10), 39 pp.. published Probability Theory and Related Fields 145 (2009), 75–118, DOI 10.1007/s00440-008-0162-x。页码或卷页 39。 [主来源](https://doi.org/10.1007/s00440-008-0162-x)
 
 ## Tail and moment estimates for chaoses generated by symmetric random variables with logarithmically concave tails
 
@@ -2451,6 +2511,9 @@
 - 已有技能。The source studies a specified Gaussian, Wiener-chaos, polynomial-threshold, or Gaussian-matrix approximation question using its stated assumptions.。
 - 适用范围。Do not transfer its bounds or universality conclusion without matching degree, independence, covariance, norm, and asymptotic regime.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Historical-index context only, not a current installed source card/claimed method dependency. It bounds average sensitivity of degree-d Boolean PTFs via regularity, invariance, and anti-concentration under its Boolean/Gaussian interfaces. it does not establish an arbitrary Gaussian-polynomial approximation or B167 objective result.。版本 Actual local preprint arXiv:1210.1283v1 (2012-10-04), 16 pp.. published Computational Complexity 23(2) (2014), 151–175, DOI 10.1007/s00037-014-0086-z (CCC 2013 preliminary version DOI 10.1109/CCC.2013.15)。页码或卷页 16。 [主来源](https://doi.org/10.1007/s00037-014-0086-z)
 
 ## The Gaussian Surface Area and Noise Sensitivity of Degree-d Polynomial Threshold Functions
 
@@ -2467,6 +2530,9 @@
 - 已有技能。Gives a kernel-method route from specified dominant singularity data to tails for a nearest-neighbor quarter-plane walk.。
 - 适用范围。It needs that quarter-plane kernel and singularity hypotheses; it is not a general two-dimensional queue or arbitrary generating-function method.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, narrowly gated dependency. Re-read §2.2, local pp. 5–6, Eq. (2.1), and the §4 boundary-zero construction. The route uses only the source-specific quarter-plane FE and necessary boundary-zero/resultant interface. Dominant-singularity, Δ-continuation, tail and fixed-strip claims are not admitted without their stated hypotheses and proof checks.。版本 Archived arXiv:1505.04425v1 (2015-05-17), 48 physical pages.。页码或卷页 48。 [主来源](https://arxiv.org/abs/1505.04425)
 
 ## A tandem queueing model with coupled processors
 
@@ -2483,6 +2549,9 @@
 - 已有技能。The source treats a specified queueing or polling model through generating functions, compensation, kernel, or boundary-value analysis.。
 - 适用范围。Its balance equations and boundary construction are model-specific; no general queueing result follows without matching arrivals, service discipline, stability, and boundary conditions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, narrowly gated dependency. Re-read local pp. 3–9: the absorbing-chain setup, conditional visit PGFs and finite-cap recurrences. The route admits only these source-specific relations. The general-k matrix expression, boundary Cauchy evaluation, Eq. (52) and outer iteration remain unproved here. it does not solve the mixed gated/1-limited equation.。版本 Archived arXiv:0910.0702v1 (2009-10-05), 22 physical pages.。页码或卷页 22。 [主来源](https://arxiv.org/abs/0910.0702)
 
 ## Boxma_Groenendijk_1987_CWI_OS-R8712_Two_Queues_Alternating_Service__6b157bc9eba9efc3
 
@@ -2499,6 +2568,9 @@
 - 已有技能。The source treats a specified queueing or polling model through generating functions, compensation, kernel, or boundary-value analysis.。
 - 适用范围。Its balance equations and boundary construction are model-specific; no general queueing result follows without matching arrivals, service discipline, stability, and boundary conditions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, narrowly gated dependency. The card permits only the asymmetric discrete-switch projection-property marginals and finite initial compensation pair. Its scalar BVP/map, uniformization and infinite-series convergence are excluded. the documented reciprocal pole-sequence discrepancy remains a source-literal hold.。版本 Archived COSOR 9228 report (1992), corresponding to Boxma, van Houtum and van der Wal, Probability in the Engineering and Informational Sciences 7(4) (1993), 471–493, DOI 10.1017/S0269964800003089. 28 physical pages.。页码或卷页 28。 [主来源](https://doi.org/10.1017/S0269964800003089)
 
 ## Brzdek_Elhady_ForgRob_Lesniak_2016_LAN_Gateway_Functional_Equation__05e3a46d00590311
 
@@ -2507,6 +2579,9 @@
 - 已有技能。The source treats a specified queueing or polling model through generating functions, compensation, kernel, or boundary-value analysis.。
 - 适用范围。Its balance equations and boundary construction are model-specific; no general queueing result follows without matching arrivals, service discipline, stability, and boundary conditions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Context only. Rehashed the publisher PDF and checked its analytic-bidisc LAN-gateway FE. The installed route adopts no theorem, contour construction, or PGF reconstruction step from this article. It is a model-specific analytic-FE example, not support for an A006 or general boundary-value solution. those transfers remain unproved.。版本 Archived publisher PDF: Brzdęk, El-hady, Förg-Rob and Leśniak, Aequationes Mathematicae 90 (2016), 671–681, DOI 10.1007/s00010-016-0421-3. 11 physical pages.。页码或卷页 11。 [主来源](https://doi.org/10.1007/s00010-016-0421-3)
 
 ## Chen_Boucherie_Goseling_2020_Necessary_Compensation_Conditions_Twente_VOR__ad2421e5b348c566
 
@@ -2523,6 +2598,9 @@
 - 已有技能。The source treats a specified queueing or polling model through generating functions, compensation, kernel, or boundary-value analysis.。
 - 适用范围。Its balance equations and boundary construction are model-specific; no general queueing result follows without matching arrivals, service discipline, stability, and boundary conditions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, narrowly gated dependency. The operational card confines use to the stationary symmetric-shortest-queue sector PGF Eq. (2.3), its undivided necessary kernel trace, and local Vieta/Eq. (2.12) derivative. Appendix contour and growth arguments, residue extraction and full state reconstruction remain held. no coefficientwise-PGF theorem is transferred.。版本 Archived CWI report BS-R9602 (Cohen, 1996), 23 physical pages.。页码或卷页 23。 [主来源](https://ir.cwi.nl/pub/2149)
 
 ## Dai_Kong_Song_2017_Two_Stage_Queue_Kernel_Method__ea8a117450c37dc7
 
@@ -2571,6 +2649,9 @@
 - 已有技能。The source treats a specified queueing or polling model through generating functions, compensation, kernel, or boundary-value analysis.。
 - 适用范围。Its balance equations and boundary construction are model-specific; no general queueing result follows without matching arrivals, service discipline, stability, and boundary conditions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active negative gate only. The route records the report's randomly alternating-service boundary-value setting as model-specific and keeps its stationary displays under a source-literal hold. No contour normalization, general RH solution, or transfer to the mixed gated/1-limited PGF is admitted. those proof obligations remain pending.。版本 Archived CWI report OS-N8601: W. P. Groenendijk, The M/G/1 queue with randomly alternating services (1986), 86 physical pages.。页码或卷页 86。 [主来源](https://ir.cwi.nl/pub/6291)
 
 ## Guillemin_vanLeeuwaarden_2011_Rare_Event_Asymptotics_Quarter_Plane_Springer_VOR__8d8eb5c1a9c5c826
 
@@ -2595,6 +2676,9 @@
 - 已有技能。The source treats a specified queueing or polling model through generating functions, compensation, kernel, or boundary-value analysis.。
 - 适用范围。Its balance equations and boundary construction are model-specific; no general queueing result follows without matching arrivals, service discipline, stability, and boundary conditions.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, narrowly gated dependency. Re-read local pp. 4–7: the stationary ODEs, uneliminated mixed transform equation, and quadratic kernel algebra. The route admits only that interface for c≥2, Re(alpha)<0 and |z|≤1. Hatted elimination, drift/continuation, boundary-pole and tail assertions remain held, and this LST is not a lattice PGF.。版本 Archived arXiv:1807.02824v1 (2018-07-08), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1807.02824)
 
 ## Waiting Times in a Two-Queue Model with Exhaustive and Bernoulli Service
 
@@ -2603,6 +2687,9 @@
 - 已有技能。Derives waiting-time LSTs through an iteration for one exhaustive and one Bernoulli service queue.。
 - 适用范围。The result does not transfer to arbitrary polling disciplines or non-Poisson input.。
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Context only. The published article identifies an exhaustive/Bernoulli two-queue polling model and an LST iteration for waiting times. The installed PGF-boundary route does not invoke that iteration or a theorem from it. It cannot supply a mixed gated/1-limited queue law or a general PGF boundary solve. those transfers remain open.。版本 Archived author copy: Weststrate and van der Mei, Mathematical Methods of Operations Research 40 (1994), 289–303. 15 physical pages.。页码或卷页 15。 [主来源](https://www.few.vu.nl/~mei/articles/1994/ZOR.pdf)
 
 ## A relation between dimension of the harmonic measure, entropy and drift for a random walk on a hyperbolic space
 
@@ -3444,6 +3531,9 @@
 - 已有技能。States cutoff for continuous-time lattice Ising Glauber dynamics in the strong-spatial-mixing regime.。
 - 适用范围。The result is for the stated periodic lattice model and SSM regime with its clock normalization; it is not a general cutoff theorem for arbitrary finite spin systems.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Active auxiliary lattice-cutoff source. Rechecked its rate-one-per-site periodic-torus theorem: zero-field 2D β<βc and, in any dimension/field, the stated strong-spatial-mixing regime. It locates cutoff through the infinite-volume gap and does not transfer to arbitrary boundary conditions or prove parameterwise gap monotonicity.。版本 Local file rehashed as arXiv:0909.4320, 34 physical pages. published Inventiones Mathematicae 191 (2013), 719–755.。页码或卷页 34。 [主来源](https://arxiv.org/abs/0909.4320)
 
 ## Glauber Dynamics on the Cycle is Monotone
 
@@ -3452,6 +3542,9 @@
 - 已有技能。Proves monotonicity of the relaxation time in positive couplings for heat-bath Glauber dynamics of the zero-field ferromagnetic Ising cycle.。
 - 适用范围。It uses a cycle, zero external field and the stated discrete-time heat-bath convention; it does not establish monotonicity on arbitrary graphs or with fields.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Active direct special-case method. Rechecked the zero-field ferromagnetic finite-cycle theorem with positive edge couplings and random-site discrete heat-bath: Perron reduction identifies the relevant second eigenvalue and the stated relaxation-time monotonicity. Its cycle geometry, zero field and clock normalization are essential. it does not settle arbitrary finite graphs.。版本 Local file rehashed as arXiv:math/0305056, 10 physical pages. published Probability Theory and Related Fields 127(2) (2003), 177–185, DOI 10.1007/s00440-003-0279-x.。页码或卷页 10。 [主来源](https://arxiv.org/abs/math/0305056)
 
 ## Glauber Dynamics on Trees: Boundary Conditions and Mixing Time
 
@@ -3468,6 +3561,9 @@
 - 已有技能。Derives sufficient weak-dependence conditions for modified and ordinary log-Sobolev inequalities, with mixing and concentration applications.。
 - 适用范围。Each functional inequality requires the source’s conditional tensorization and coordinate-probability hypotheses; an entropy estimate alone does not certify the chain’s mixing bound.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Active auxiliary finite-spin method. Rechecked Theorems 4.1/2.2 and Corollary 2.3: entropy tensorization and random-site Glauber mLSI/mixing require both the all-partial-conditionals lower bound and interdependence operator norm below one, with the source’s total-rate-one clock. It is not a blanket Ising theorem or a two-coupling comparison.。版本 Local file rehashed as arXiv:1807.07765v2 (26 Feb 2019), 23 physical pages. published Bernoulli 26(3) (2020), 1863–1890, DOI 10.3150/19-BEJ1172.。页码或卷页 23。 [主来源](https://arxiv.org/abs/1807.07765)
 
 ## Matrix Norms and Rapid Mixing for Spin Systems
 
@@ -3484,6 +3580,9 @@
 - 已有技能。States a uniform asymptotic lower bound for discrete-time ferromagnetic Ising Glauber dynamics on n-vertex graphs.。
 - 适用范围。It is a lower-bound result for the stated ferromagnetic Ising heat-bath chain and clock convention, not an upper bound or generic mixing certificate.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Active auxiliary Ising lower-bound source. Rechecked the v2 theorem/proof: zero-field ferromagnetic Ising with nonnegative couplings and random-site discrete heat-bath has the stated uniform all-plus mixing lower bound. FKG/GHS/censoring are used under that scope only, not as a proof of arbitrary edgewise spectral-gap monotonicity.。版本 Local file rehashed as arXiv:0909.5162v2 (last revised 25 Sep 2013), 12 physical pages. published Annales de l’Institut Henri Poincaré, Probabilités et Statistiques 47(4) (2011), 1020–1028, DOI 10.1214/10-AIHP402.。页码或卷页 12。 [主来源](https://arxiv.org/abs/0909.5162)
 
 ## Optimal Hoeffding Bounds for Discrete Reversible Markov Chains
 
@@ -3492,6 +3591,9 @@
 - 已有技能。Obtains exponential deviation bounds for bounded additive functionals of finite reversible chains using the stationary mean and second eigenvalue.。
 - 适用范围。Finite-state reversibility, bounded observable normalization and the relevant eigenvalue convention are required; this is not an iid Hoeffding bound.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Historical Hoeffding-bounds context. Its finite reversible-chain large-deviation result depends on the stationary mean, support endpoints and second eigenvalue, but the current finite Chernoff certificate proves its supplied finite rational tilted-operator inequality directly and contains no active León–Perron theorem invocation.。版本 Local file rehashed as arXiv:math/0405296v1 (14 May 2004), 14 physical pages. published Annals of Applied Probability 14(2) (2004), 958–970, DOI 10.1214/105051604000000170.。页码或卷页 14。 [主来源](https://arxiv.org/abs/math/0405296)
 
 ## Rapid Mixing of Glauber Dynamics via Spectral Independence for All Degrees
 
@@ -3508,6 +3610,9 @@
 - 已有技能。Provides sharp entrywise perturbation bounds for invariant distributions and interprets their sensitivities by hitting times.。
 - 适用范围。The conclusion concerns the source’s finite transition-matrix and invariant-law setting; perturbation entries and irreducibility assumptions must be checked before use.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Historical perturbation-bounds context only. The preprint concerns entrywise sensitivity of invariant distributions under transition-matrix perturbations. no current skill file, accepted source mapping, or operational theorem invokes it for the fixed reversible-chain spectral/mixing workflow.。版本 Local file rehashed as arXiv:1410.1431v2 (9 Oct 2015), 25 physical pages. the official arXiv record checked lists no formal journal publication.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1410.1431)
 
 ## Spectral Independence, Coupling with the Stationary Distribution, and the Spectral Gap of the Glauber Dynamics
 
@@ -3516,6 +3621,9 @@
 - 已有技能。Gives a spectral-gap route for spectrally independent q-spin systems and specific coloring/two-spin applications.。
 - 适用范围。The conclusion depends on the stated spectral-independence and coupling conditions and on each model’s parameter regime; it does not cover arbitrary Gibbs distributions.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Active auxiliary high-temperature/gap method. Rechecked the local preprint’s q-spin spectral-independence lower-gap theorem and its graph maximum-degree hypotheses. it supplies only a fixed model under those stated hypotheses, not edgewise monotonicity of an arbitrary-graph Ising gap.。版本 Local file rehashed as arXiv:2105.01201v1 (3 May 2021), 19 physical pages. published as "Spectral independence, coupling, and the spectral gap of the Glauber dynamics," Information Processing Letters 177 (2022), article 106268, DOI 10.1016/j.ipl.2022.106268.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2105.01201)
 
 ## The Mixing Time Evolution of Glauber Dynamics for the Mean-Field Ising Model
 
@@ -3524,6 +3632,9 @@
 - 已有技能。Characterizes mean-field Ising Glauber mixing as inverse temperature approaches the critical point, including the critical scaling window.。
 - 适用范围。The result is for the complete-graph Curie–Weiss model and its update convention; it cannot be treated as a general graph critical-mixing theorem.。
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Historical mean-field Ising source. Rechecked its Curie–Weiss cutoff/gap regimes and the local v2 identity. the current accepted source-to-method mapping has no operational row invoking this complete-graph phase-diagram theorem, so it is not an arbitrary-graph or active fixed-chain interface.。版本 Local file rehashed as arXiv:0806.1906v2 (12 Jun 2008), 43 physical pages. published Communications in Mathematical Physics 289 (2009), 725–764, DOI 10.1007/s00220-009-0781-9.。页码或卷页 43。 [主来源](https://arxiv.org/abs/0806.1906)
 
 ## Jump inequalities via real interpolation
 
@@ -3564,6 +3675,9 @@
 - 已有技能。Establishes measurable dependence for conditional measures, transports and costs under its completely regular Souslin-space assumptions.。
 - 适用范围。The basic result yields the stated generated sigma-algebra measurability; jointly Borel versions require the source’s separate selection/right-inverse conditions.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Operational parameterized-disintegration/measurable-selection route. proper fiber support is only on attainable pairs, while joint Borel versions require the stated right-inverse conditions.。版本 arXiv:1904.03642v2 (2019-07-03), 29-page author manuscript. published JMAA 486(1) (2020), article 123883, DOI 10.1016/j.jmaa.2020.123883.。页码或卷页 29。 [主来源](https://doi.org/10.1016/j.jmaa.2020.123883)
 
 ## Lecture Notes on Measure Theory
 
@@ -3572,6 +3686,9 @@
 - 已有技能。This is background for the existing probability-measure-convergence workflow: it supplies standard measure and convergence definitions used before invoking a specialized weak-convergence theorem.。
 - 适用范围。The inspected contents do not certify any project-specific Skorokhod, tightness, or stochastic-process limit theorem.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Background definitions for measure construction, pushforwards and convergence. no current source-specific tightness, Skorokhod, or process-limit theorem depends on this note.。版本 Gautam Iyer, Lecture Notes on Measure Theory, Carnegie Mellon University, Fall 2020. checked 39-page course-note version.。页码或卷页 39。 [主来源](https://www.math.cmu.edu/~gautam/sj/teaching/2020-21/720-measure/pdfs/measure.pdf)
 
 ## Notes on Uniform Integrability for Math 501
 
@@ -3588,6 +3705,9 @@
 - 已有技能。The source is a version-identified reference for the existing route when its state space and chosen Skorokhod topology meet the article's hypotheses.。
 - 适用范围。It concerns a topology on càdlàg paths. It does not by itself yield tightness or weak convergence for arbitrary process families.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Operational E-valued Skorokhod-topology/tightness interface only under the article's completely regular state-space and path-topology hypotheses.。版本 Annales de l'I.H.P. Probabilités et Statistiques 22(3) (1986), 263–285. checked complete 24-page Numdam archive scan.。页码或卷页 24。 [主来源](https://www.numdam.org/item/AIHPB_1986__22_3_263_0/)
 
 ## On weak convergence of filtrations
 
@@ -3620,6 +3740,9 @@
 - 已有技能。The note is a standard background source for discrete-time probabilistic convergence and conditional-expectation interfaces.。
 - 适用范围。It does not establish a new source-specific criterion beyond the theorem whose hypotheses a caller selects.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Background for conditional expectations, martingales and discrete-time convergence. no current source-specific convergence criterion depends on it.。版本 Dirk Becherer, Stochastic Processes in Discrete Time – Stochastik II, Humboldt-Universität zu Berlin, 2018-02-12. checked 48-page course-note version.。页码或卷页 48。 [主来源](https://www2.mathematik.hu-berlin.de/~becherer/outline_stoch2_ws1718.pdf)
 
 ## Strong Representation of Weak Convergence
 
@@ -3644,6 +3767,9 @@
 - 已有技能。This provides a source-specific tightness route for semimartingale laws under the article's weaker path topology.。
 - 适用范围。Its topology is weaker than J1. It does not certify J1 tightness or apply to processes without the required semimartingale structure.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Operational pseudo-path tightness and quasimartingale/semimartingale closure only under the source's weaker path-law topology and its conditional-variation or localization hypotheses.。版本 Annales de l'I.H.P. Probabilités et Statistiques 20(4) (1984), 353–372. checked Numdam full-text publication.。页码或卷页 21。 [主来源](https://www.numdam.org/item/AIHPB_1984__20_4_353_0/)
 
 ## Tightness criteria for random measures with application to the principle of conditioning in Hilbert spaces
 
@@ -3684,6 +3810,9 @@
 - 已有技能。The paper gives a source-specific compactness and finite-dimensional-distribution route in the stated abstract Skorohod setting.。
 - 适用范围。It does not automatically apply to arbitrary path-space topologies or to a process whose values have not been shown to lie in that D-valued space.。
 - 相关技能。[probability-measure-convergence](../../../../probability-measure-convergence/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Operational specialized tightness and finite-dimensional-distribution route only for the stated iterated Skorohod space D([0,1];D).。版本 arXiv:1907.10522v1 (2019-07-24), checked complete 21-page preprint.。页码或卷页 21。 [主来源](https://arxiv.org/abs/1907.10522)
 
 ## Weak Convergence of Probability Measures
 
@@ -4496,6 +4625,9 @@
 - 已有技能。It relates stability-index calculations for coupled oscillator fixed points to a first-homology calculation and treats one- and two-loop examples.。
 - 适用范围。The reduction is tied to the stated weighted graph Laplacian and equilibrium linearization, and does not certify nonlinear global synchronization.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Active nondegenerate cycle-space inertia method. Rehashed the archived v1 and re-read pp. 4 and 12-17: the covering-tree/Haynsworth proof needs the stated nonsingularity restrictions. The installed card correctly quarantines the literal singular-boundary Theorem 2.6 display and bridge-edge line. only independently checked nondegenerate index uses remain available.。版本 Archived arXiv:1508.01507v1 (2015-08-06. 18 physical pages). published Bronski, DeVille, Ferguson, SIAM Journal on Applied Mathematics 76(3) (2016), 1126-1151, doi:10.1137/15M1034258.。页码或卷页 18。 [主来源](https://doi.org/10.1137/15M1034258)
 
 ## Graph Partitions and Cluster Synchronization in Networks of Oscillators
 
@@ -4512,6 +4644,9 @@
 - 已有技能。It states high-probability spontaneous synchronization for a specified random geometric graph model on the sphere.。
 - 适用范围。The graph geometry, growing dimension and homogeneous Kuramoto normalization are part of the theorem and cannot be replaced by an arbitrary random graph model.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Active high-dimensional positive-RGG route. Rehashed the archived v2 and re-read pp. 6-12: Theorem 3 combines an ER sandwich, adjacency/degree concentration and a deterministic spectral landscape criterion. Theorem 4 has its separate explicit sparse regime. The installed guide keeps the dependent-edge geometric law, dimension/degree conditions, and positive symmetric scope, with no low-dimensional or signed transfer.。版本 Archived arXiv:2208.12246v2 (2024-02-15. 14 physical pages). published Abdalla, Bandeira, Invernizzi, SIAM Journal on Applied Dynamical Systems 23(1) (2024), 779-790, doi:10.1137/23M1559270.。页码或卷页 14。 [主来源](https://doi.org/10.1137/23M1559270)
 
 ## Kuramoto Networks with Infinitely Many Stable Equilibria
 
@@ -4528,6 +4663,9 @@
 - 已有技能。It relates phase-locked solutions on locally coupled loop networks to discrete winding numbers and loop currents.。
 - 适用范围。The result concerns the stated antisymmetric coupling and loop topology; it does not classify all graph-coupled oscillator equilibria.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Active cycle/winding method. Rehashed the archived v2 and re-read its existing proof locator pp. 6-12: the incidence/cycle-space conservation argument, winding quantization, and the principal-branch/linear-stability exclusion are for a positive, symmetric single loop with balanced injections. The installed method guide invokes it only with those restrictions and preserves the finite-capacity large-gap boundary. it is not a general signed or arbitrary-graph certificate.。版本 Archived arXiv:1512.04266v2 (2016. 25 physical pages). published Delabays, Coletta, Jacquod, Journal of Mathematical Physics 57 (2016), 032701, doi:10.1063/1.4943296.。页码或卷页 25。 [主来源](https://doi.org/10.1063/1.4943296)
 
 ## Multistability of Phase-Locking in Equal-Frequency Kuramoto Models on Planar Graphs
 
@@ -4544,6 +4682,9 @@
 - 已有技能。It distinguishes synchronization notions and surveys necessary and sufficient critical-coupling conditions, including a finite-dimensional condition under its assumptions.。
 - 适用范围。A survey maps sources and model distinctions; it does not replace the cited primary proofs or make a single criterion universal.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Active complete-positive-graph boundary method. Rehashed the archived v2 and re-read pp. 10-15: Theorem 4.1 uses the Dini derivative of arc diameter and a positive complete-graph consensus Laplacian to prove the universal frequency-width threshold. The guide correctly retains its all-to-all, positive-coupling and universal-quantifier hypotheses. it is not used as a random/signed energy-landscape theorem.。版本 Archived arXiv:1011.3878v2 (2011-05-05. 27 physical pages). published Dörfler, Bullo, SIAM Journal on Control and Optimization 50(3) (2012), 1616-1642, doi:10.1137/10081530X.。页码或卷页 27。 [主来源](https://doi.org/10.1137/10081530X)
 
 ## On the Stability of the Kuramoto Model of Coupled Nonlinear Oscillators
 
@@ -4560,6 +4701,9 @@
 - 已有技能。It relates generic complex root counts to adjacency-polytope volume and gives conditions for strictness and infinitely many equilibria.。
 - 适用范围。Complex algebraic root counts and genericity do not determine real stable equilibria or dynamic basins.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Active generic-complex-root/exceptional-coupling method. Rehashed the archived v3 and re-read pp. 3-17: the adjacency-polytope/BKK count concerns generic isolated C-star roots. the facial circulation and balance tests concern fixed symmetric nonzero couplings. The guide retains the necessary separation from unit-torus minima, stability, and discrete signed-ensemble probability claims.。版本 Archived arXiv:2210.00784v3 (2024-09-25. 30 physical pages). subsequently Chen, Korchevskaia, Lindberg, SIAM Journal on Applied Algebra and Geometry 10(2) (2026), 412-449.。页码或卷页 30。 [主来源](https://arxiv.org/abs/2210.00784v3)
 
 ## Order Parameter Allows Classification of Planar Graphs Based on Balanced Fixed Points in the Kuramoto Model
 
@@ -4568,6 +4712,9 @@
 - 已有技能。It studies phase-balanced fixed points with vanishing order parameter and graph patterns admitting them.。
 - 适用范围。Balanced-state statements have different quantifiers from synchronization and use the paper’s planar and oscillator constraints.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Context only. Rehashed the archived PDF and checked the published identity. Its balanced-state/basin-stability classification of special planar constructions is not linked by any installed SKILL, method-guide, or source-card operational step. it cannot be silently substituted for the fixed-graph landscape, signed, or random-graph routes.。版本 Archived arXiv:1809.10000 author PDF (15 physical pages). published Kaiser, Alim, Physical Review E 99 (2019), 052308, doi:10.1103/PhysRevE.99.052308.。页码或卷页 15。 [主来源](https://doi.org/10.1103/PhysRevE.99.052308)
 
 ## Phase Synchronization in Random Geometric Graphs on the 2D Sphere
 
@@ -4584,6 +4731,9 @@
 - 已有技能。It reports nonsynchronized attracting phase-locked solutions on typical 3-regular graph networks and studies their basins.。
 - 适用范围。The result is specific to 3-regular sparse graphs and its phase-locking stability setting; it does not give global synchronization.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Context only. Rehashed the archived PDF and checked the publication identity. Its attracting-pattern and basin observations for cubic graphs are not an installed method-guide/card dependency. in particular they are not a proof for uniformly random 3-regular graphs, a signed ensemble, or every-SOSP energy-landscape claims.。版本 Archived arXiv:1512.06140 author PDF (11 physical pages). published DeVille, Ermentrout, Chaos 26 (2016), 063110, doi:10.1063/1.4961064.。页码或卷页 11。 [主来源](https://doi.org/10.1063/1.4961064)
 
 ## Stability of twisted states in the continuum Kuramoto model
 
@@ -4616,6 +4766,9 @@
 - 已有技能。The paper frames dense-network synchronization through the graph-dependent cosine energy and studies the absence of non-synchronous stable states in its stated density regime.。
 - 适用范围。It concerns the explicitly defined symmetric adjacency energy. It does not establish the same landscape for sparse, signed, directed, or randomly weighted graphs.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Active dense positive-undirected landscape method. Rehashed the archived v2 and re-read pp. 2-12: the 0.7889 minimum-degree conclusion uses the Hessian condition, order-parameter lower bound, good-vertex/two-cone decomposition and a cone-separating test vector. The installed guide preserves positive symmetric edges and marks the paper's Mathematica parameter margins as source-reported rather than an independent interval certificate.。版本 Archived arXiv:1911.12336v2 (2020-04-17. 13 physical pages). published Lu, Steinerberger, Nonlinearity 33(11) (2020), 5905-5918, doi:10.1088/1361-6544/ab9baa.。页码或卷页 13。 [主来源](https://doi.org/10.1088/1361-6544/ab9baa)
 
 ## The energy landscape of the Kuramoto model in random geometric graphs in a circle
 
@@ -4632,6 +4785,9 @@
 - 已有技能。The paper separates oriented acyclic networks and oriented cycles as basic directed building blocks and analyzes synchronization phenomena for signed and weighted interactions.。
 - 适用范围。Symmetric positive-coupling energy arguments cannot be imported into this directed/signed setting without the paper's separate hypotheses.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Typed nonpotential background, not an operational method-source. Rehashed the archived v2 and re-read pp. 5-13: its DAG proof needs the oriented signed model, residual-outgoing-weight margin, and imported asymptotically-autonomous input. the cycle Lyapunov argument proves frequency synchronization rather than a symmetric energy landscape. The installed guide uses it only to block invalid directed/signed Hessian transfers, and retains the recorded signed-cycle counterexample boundary.。版本 Archived arXiv:1807.11410v2 (2019-01-22. 20 physical pages). published Delabays, Jacquod, Dörfler, SIAM Journal on Applied Dynamical Systems 18(1) (2019), 458-480, doi:10.1137/18M1203055.。页码或卷页 20。 [主来源](https://doi.org/10.1137/18M1203055)
 
 ## The Kuramoto Model on the Sierpinski Gasket II: Twisted States
 
@@ -4664,6 +4820,9 @@
 - 已有技能。The source isolates graph structure as the varying parameter in an identical-oscillator model and investigates global stability of synchronization in sparse networks.。
 - 适用范围。The source's graph-family assumptions and its global-stability notion must be checked before transfer. No universal sparse-graph criterion is recorded here.。
 - 相关技能。[probability-random-graph-energy-landscapes](../../../../probability-random-graph-energy-landscapes/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-graph-energy-landscapes@1ab9a13577c456af0db1c0c937e2d5c083f101a46e0527381e2470ddc6cde786。
+- 处置依据。Active only for the narrow local weighted-Laplacian certificate. Rehashed the archived v2 and re-read pp. 6-10: Ansatz 1 and the ensuing global-search/existence route are explicitly unproved, whereas Eq. (9) gives a conditional exact-equilibrium stability test when all effective cosines are strictly positive and the graph is connected. The installed guide preserves that division and excludes the finite-sample experiments from whp use.。版本 Archived arXiv:1812.08153v2 (2019-11-07. 23 physical pages). published Sokolov, Ermentrout, Physica A 533 (2019), 122070, doi:10.1016/j.physa.2019.122070.。页码或卷页 23。 [主来源](https://doi.org/10.1016/j.physa.2019.122070)
 
 ## Moment and exponential tail estimations for norms of random variables and random operators in mixed (anisotropic) Lebesgue-Riesz spaces
 
@@ -4736,6 +4895,9 @@
 - 已有技能。The paper studies growing fringe trees in random plane trees conditioned by degree statistics and distinguishes exact-shape, degree-statistic, and size counts.。
 - 适用范围。Its conditioned plane-tree and growing-target hypotheses do not transfer to recursive, binary-search, or preferential-attachment trees without a model-specific reduction.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: the exact size-aggregated first-moment identity for degree-conditioned plane trees, Eq. (5.3) on physical p. 21. The literal Eq. (5.4) prefactor, proposed repairs and downstream Poisson/LLT claims are excluded by the recorded defect hold.。版本 arXiv:2604.06012v2, revised 3 November 2026. complete 36-page preprint, with no refereed publication claimed.。页码或卷页 36。 [主来源](https://arxiv.org/abs/2604.06012)
 
 ## Limit Laws for Functions of Fringe Trees for Binary Search Trees and Recursive Trees
 
@@ -4752,6 +4914,9 @@
 - 已有技能。The paper proves multivariate normal limit laws for specified finite families of fringe-subtree counts in its m-ary-search and preferential-attachment models.。
 - 适用范围。The covariance and centering depend on the exact urn/tree construction. They do not establish a limit law for arbitrary recursively grown trees.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: finite linear-preferential-attachment urn aggregation and activity/spectral gates, retaining A1/A1′ and A2–A7 (Theorem 4.1 and application construction. PDF pp. 6–13 and 21). It does not upgrade arbitrary m-ary or infinite-type CLTs.。版本 Electronic Journal of Combinatorics 24(2) (2017), P2.51, DOI 10.37236/6374. complete 49-page journal PDF. arXiv:1603.08125 is a related manuscript.。页码或卷页 49。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v24i2p51)
 
 ## Profiles of Random Trees: Correlation and Width of Random Recursive Trees and Binary Search Trees
 
@@ -4760,6 +4925,9 @@
 - 已有技能。The source studies correlations of level sizes and expected width for random recursive and binary search trees using uniform asymptotic estimates.。
 - 适用范围。Level-profile observables and the specified RRT/BST conventions are not interchangeable with fringe statistics or arbitrary branching-tree profiles.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: the RRT two-index depth-profile covariance recurrence and its low-depth/noncritical correlation normalization (source Eq. (1.5), Theorem 1.1. PDF pp. 3–4, 9–12). It is a model-specific analytic template, not an A127 cyclic-gap result.。版本 Advances in Applied Probability 37(2) (2005), 321–341, DOI 10.1239/aap/1118858628. identity-verified 28-page author-site PDF, with no distinct preprint asserted.。页码或卷页 28。 [主来源](https://www.cambridge.org/core/journals/advances-in-applied-probability/article/profiles-of-random-trees-correlation-and-width-of-random-recursive-trees-and-binary-search-trees/4459C73D3E0D07B810A77B47D3E56147)
 
 ## Protected Nodes and Fringe Subtrees in Some Random Trees
 
@@ -4768,6 +4936,9 @@
 - 已有技能。The paper places protected-node statistics into the fringe-subtree framework for simply generated, binary-search, and random-recursive trees.。
 - 适用范围。Protected-node definitions and offspring/growth assumptions must match. The source does not give a universal result for every rooted random tree.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: annealed/quenched sampled-fringe local-event method and protected-root recursion for simply generated, BST and RRT models (complete §§1–7). It is not a two-point or growing-protection-depth covariance theorem.。版本 Electronic Communications in Probability 19 (2014), paper 6, pp. 1–10, DOI 10.1214/ECP.v19-3048. local complete author PDF has 11 physical pages. related arXiv:1310.0665.。页码或卷页 11。 [主来源](https://doi.org/10.1214/ECP.v19-3048)
 
 ## Random Recursive Trees and Preferential Attachment Trees are Random Split Trees
 
@@ -4832,6 +5003,9 @@
 - 已有技能。The paper studies all-pairs distance profiles under its critical conditioned Galton–Watson and variance hypotheses, matching the skill’s profile/limit-law dispatch.。
 - 适用范围。It does not cover arbitrary recursive trees or a prescribed pair-sampling rule without checking the offspring and conditioning assumptions.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: conditioned-GW empirical pair-distance/profile conversion through contour interpolation and the Appendix-A uniform-integrability gate (Theorem 1.4, Lemma 10.1 and Appendix A. physical pp. 2, 20–22 and 42–43). No fixed circular-separation transfer is admitted.。版本 Combinatorics, Probability and Computing 31(3) (2022), 368–410, DOI 10.1017/S0963548321000304. 43-page Cambridge publisher PDF, first online 18 August 2021.。页码或卷页 43。 [主来源](https://doi.org/10.1017/S0963548321000304)
 
 ## The Harmonic Descent Chain
 
@@ -4864,6 +5038,9 @@
 - 已有技能。It provides sampled-distance criteria and model-specific limits for conditioned GW, split, and CMJ trees.。
 - 适用范围。The constant-limit criterion still requires the exact sampling measure and the source model hypotheses; it gives no circular beta-splitting fixed-gap result.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: sampled-distance constant-limit criterion, annealed/quenched equivalence and the depth-minus-LCA bridge (Theorems 3.13, 8.2 and 12.2. physical pp. 7–8, 16–17 and 27). It is not a GHP or prescribed cyclic-gap theorem.。版本 Combinatorics, Probability and Computing 30(6) (2021), 849–893, DOI 10.1017/S0963548321000055. 45-page Cambridge open-access publisher article.。页码或卷页 45。 [主来源](https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/tree-limits-and-limits-of-random-trees/79B2934A78D3B54A0077E178688FEE56)
 
 ## Improper Poisson Line Process as SIRSN in Any Dimension
 

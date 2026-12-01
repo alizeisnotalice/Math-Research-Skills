@@ -932,6 +932,9 @@
 - 已有技能。For n>=5 and a prescribed circulant family of zero supports, it gives a semidefinite description of the associated copositive face and distinguishes extremality behavior for minimal versus non-minimal circulant zero supports.。
 - 适用范围。The classification is conditional on the stated cyclic support construction and exceptional forms. It is not a general SDP representation of the full copositive cone.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: the circulant-zero-support face and extremality results are not called by the current C02 procedure, whose active hierarchy dependency is separately pinned to Lasserre arXiv:1009.0125v1。版本 Hildebrand, arXiv:1603.05111v2 (2016). local v2 preprint PDF。页码或卷页 32。 [主来源](https://arxiv.org/abs/1603.05111v2)
 
 ## Extremal Copositive Matrices with Minimal Zero Supports of Cardinality Two
 
@@ -940,6 +943,9 @@
 - 已有技能。It proves that an extremal copositive matrix whose minimal zeros all have two-element support is exactly a positive diagonal scaling of a unit-diagonal extremal matrix with entries in {-1,0,1}.。
 - 适用范围。The equivalence is conditional on extremality and on every minimal zero having support cardinality two; it is not a general copositivity test or a finite cone approximation.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: the cardinality-two minimal-zero characterization concerns extremal rays and is not an active C02 certificate or assumption。版本 Hildebrand, arXiv:1707.08862v1 (2017). local v1 preprint PDF。页码或卷页 4。 [主来源](https://arxiv.org/abs/1707.08862v1)
 
 ## On the structure of the 6 × 6 copositive cone
 
@@ -956,6 +962,9 @@
 - 已有技能。Assuming a copositive matrix, the paper constructs normalized minimal zeros from subsets satisfying its linear-system conditions and represents all normalized zeros through convex hulls linked to maximal cliques of a graph built from minimal zeros.。
 - 适用范围。The algorithmic claims assume copositivity and availability/validity of the required minimal-zero data; they are not a stand-alone certificate that an arbitrary input matrix is copositive.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: the maximal-clique description and algorithm for minimal and normalized zeros are not called by the current C02 procedure。版本 Kostyukova--Tchemisova, arXiv:2410.08066v1 (2024). local v1 preprint PDF。页码或卷页 18。 [主来源](https://arxiv.org/abs/2410.08066v1)
 
 ## Approximating Nonnegative Polynomials via Spectral Sparsification
 

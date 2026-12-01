@@ -329,6 +329,8 @@
 - 已采用构件。Use the Euler-constant recurrence and its explicit finite numerator and denominator formulas to audit prime valuations before and after a displayed gcd reduction. It records finite divisibility only, never an irrationality or asymptotic claim。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/aptekarev-reduced-prime-valuations.md)
 - 采用范围。arXiv:1010.0429v2 (2010-12-09); Indagationes Mathematicae 20(4) (2009), 583-601。物理页 arXiv physical pp. 5, 14, Theorem 1, Theorem 2 and Corollary 4。 [主来源](https://arxiv.org/abs/1010.0429)
 
+- 有限归一化与约分定位。物理页 8 的 Corollary 4 写出显式和，物理页 14 给出其特化推导。复用该归档构件以精确核对有限阶乘归一化及素数进消去。 [阶乘归一化](aptekarev-factorial-normalized-pair.md) · [有限位诊断](aptekarev-padic-cancellation.md)
+
 ### 41 · Rational approximations for values of derivatives of the Gamma function
 
 - 版本与身份。Formal primary version checked against AMS metadata; the local 37-page PDF is the published paper text dated 2009-01-13. SHA-256 为 `4244ef49d4eccbb0ec9d91338b6e904ae7bd602e60909617102f9b846301acf3`。

@@ -21,7 +21,8 @@ from pathlib import Path
 import sys
 from typing import Any
 
-from check_aptekarev_mixed_forms import integer_sequence
+from aptekarev_factorial_normalized import direct_raw_pair as direct_pair, harmonic_prefix
+from check_aptekarev_mixed_forms import is_prime, recurrence_pairs
 
 
 def qtext(value: int) -> str:
@@ -34,19 +35,6 @@ def positive_integer(value: Any, name: str, lower: int = 0) -> int:
     return value
 
 
-def is_prime(value: int) -> bool:
-    if value < 2:
-        return False
-    if value % 2 == 0:
-        return value == 2
-    divisor = 3
-    while divisor * divisor <= value:
-        if value % divisor == 0:
-            return False
-        divisor += 2
-    return True
-
-
 def valuation(value: int, prime: int) -> int | None:
     """Return v_prime(value), with ``None`` denoting v_prime(0)=infinity."""
     if value == 0:
@@ -57,29 +45,6 @@ def valuation(value: int, prime: int) -> int | None:
         value //= prime
         exponent += 1
     return exponent
-
-
-def recurrence_pairs(last: int) -> list[tuple[int, int]]:
-    """Return the integer Aptekarev pairs at indices 0 through last."""
-    return list(zip(integer_sequence((0, 2, 31), last),
-                    integer_sequence((1, 3, 50), last), strict=True))
-
-
-def direct_pair(n: int) -> tuple[int, int]:
-    """Independent finite-sum implementation of the source's Corollary 4."""
-    from math import comb, factorial
-
-    harmonics = [Fraction()]
-    for index in range(1, 2 * n + 1):
-        harmonics.append(harmonics[-1] + Fraction(1, index))
-    numerator = denominator = 0
-    for k in range(n + 1):
-        weight = comb(n, k) ** 2 * factorial(n + k)
-        denominator += weight
-        numerator += weight * (harmonics[n + k] + 2 * harmonics[n - k] - 2 * harmonics[k])
-    if numerator.denominator != 1:
-        raise ArithmeticError("the finite numerator should be integral")
-    return numerator.numerator, denominator
 
 
 def parse(path: Path) -> tuple[list[int], list[int], int]:
@@ -104,8 +69,9 @@ def audit(path: Path) -> dict[str, Any]:
     indices, primes, direct_through = parse(path)
     pairs = recurrence_pairs(max(max(indices), direct_through))
     checks = []
+    check_harmonics = harmonic_prefix(2 * direct_through)
     for n in range(direct_through + 1):
-        checks.append(direct_pair(n) == pairs[n])
+        checks.append(direct_pair(n, check_harmonics) == pairs[n])
     if not all(checks):
         raise ArithmeticError("recurrence and independent finite sum disagree")
 

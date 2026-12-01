@@ -101,9 +101,12 @@
 - 结论位置。Local PDF pp. 3-7: Theorem 1 and scalar factorisation/resolvent proof; pp. 13-14: separate matrix lift and Golden--Thompson reduction.
 - 适用范围。This is not a new general Bernstein rule, not a result for nonstationary chains, and not a verified tensor/matrix transfer. The matrix pages additionally invoke a multi-matrix Golden--Thompson inequality and a lifted finite-rank Schur-complement step.
 - 相关技能。[probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/SKILL.md)
-- 已采用构件。限定接口已写入 [probability-markov-spectral-mixing](../../../../probability-markov-spectral-mixing/references/finite-markov-chernoff.md)。
+- 历史路由。曾登记为已采用构件。现行有限、平稳、可逆链证书使用独立二次型推导，本文保留为算子分解的出处。 [现行有限证书](../../../../probability-markov-spectral-mixing/references/finite-markov-chernoff.md)
 - 其余依赖。Before adding a Markov-chain branch, pin Fan et al.'s primary theorem and independently verify every lifted multi-matrix Golden--Thompson hypothesis; retain only the scalar finite operator template until then.
 - [主来源 1](https://arxiv.org/abs/2609.23098) · [主来源 2](https://arxiv.org/abs/1802.00211)
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Checked preprint context for the finite Markov-Chernoff interface. Its §2 gives a general-state L²-gap operator MGF proof. the installed interface explicitly uses a separate finite stationary reversible rational quadratic-form certificate for a supplied tilt, so it does not import the preprint’s general nonreversible, time-varying or matrix conclusions.。版本 Local file rehashed as arXiv:2609.23098v1 (19 Sep 2026), 16 physical pages. no formal publication is listed in the official arXiv record checked.。页码或卷页 16。 [主来源](https://arxiv.org/abs/2609.23098)
 
 ## A Structure Theorem for Poorly Anticoncentrated Gaussian Chaoses and Applications to the Study of Polynomial Threshold Functions
 
@@ -366,6 +369,9 @@
 - 适用范围。Equality-critical and frozen decorated-PPP branches require their separately stated hypotheses and are not cleared here. Even the confirmed all-q-subset result uses exchangeable paintbox labels and does not identify the target’s designated cyclicly shifted pair, covariance, or product-uniform-integrability transfer。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2609.14325v2)
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted G23.02 interface: strict-prethreshold all-q-set conditional PPP, ranked gaps and clade-count dynamics (Theorem 1.1(i), Proposition 3.3, Corollary 1.2 and Theorem 1.3(i). PDF pp. 5–8 and 15–22). Equality-critical and frozen branches remain excluded.。版本 arXiv:2609.14325v2, revised 16 September 2026. complete 37-page local PDF.。页码或卷页 37。 [主来源](https://arxiv.org/abs/2609.14325)
 
 ## Fredholm and Sturm–Liouville Type Characterizations of the Limit Measure for the Kac Killing Penalization for Lévy Processes
 

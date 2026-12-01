@@ -252,6 +252,9 @@
 - 已采用构件。采用均匀二元线性码行的低阶边缘判据。谱定理另核。[使用说明](../../../../probability-boolean-fourier-invariance/references/binary-code-marginals.md)
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current probability-boolean-fourier-invariance binary-code-marginals.md already proves and implements the finite low-order uniform-marginal/dual-distance test. It correctly does not promote the manuscript's random-matrix spectral theorems.。定位。Uniform code-row model and main spectral-statistics setup pp.1--5; existing skill only adopts the finite linear-algebra marginal interface.。全卷 34 页。后续条件。Any spectral-statistics use needs the exact code ensemble, sampling rule, aspect-ratio regime, dual-distance threshold, and an independently checked random-matrix theorem.。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。dependency。版本 Chan, arXiv:2607.05418v1 (2026). local v1 PDF。页码或卷页 34。 [主来源](https://arxiv.org/abs/2607.05418v1)
 
 ## On the Hardy--Littlewood maximal function for the cube
 

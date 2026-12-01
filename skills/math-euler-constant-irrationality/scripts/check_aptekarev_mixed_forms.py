@@ -48,6 +48,25 @@ def integer_sequence(initial: tuple[int, int, int], last: int) -> list[int]:
     return values
 
 
+def is_prime(value: int) -> bool:
+    if value < 2:
+        return False
+    if value % 2 == 0:
+        return value == 2
+    divisor = 3
+    while divisor * divisor <= value:
+        if value % divisor == 0:
+            return False
+        divisor += 2
+    return True
+
+
+def recurrence_pairs(last: int) -> list[tuple[int, int]]:
+    """Return the integer Aptekarev pairs at indices 0 through last."""
+    return list(zip(integer_sequence((0, 2, 31), last),
+                    integer_sequence((1, 3, 50), last), strict=True))
+
+
 def delta(a, b, n):
     return a[n + 1] * b[n] - a[n] * b[n + 1]
 

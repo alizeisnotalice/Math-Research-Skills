@@ -1983,6 +1983,9 @@
 - 版本与引用。综述性材料，依赖 Chudnovsky、Bombieri–Dwork、period conjectures 等外部结果。 不是可独立部署的证明；仅作 G-function 适用边界与引文线索。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。citation。This is a survey of G-functions, motives, and unlikely intersections; it gives motivation and bibliographic pointers, not a self-contained deployable arithmetic criterion. 定位。Introduction and survey sections 1--3 (physical pp. 1--9)。全卷 11 页。 后续条件。Use a primary theorem after fixing the particular differential operator and its geometric/arithmetic hypotheses.
+- 复核记录。2026-12-01T08:58:10+08:00。citation。citation。
+- 复核处置。2026-12-01T08:58:10+08:00。citation-only。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
+- 处置依据。Checked the archived arXiv v1 and its official later publication identity. This is a G-function/motives survey. no current Euler-constant passage imports a theorem, and it supplies neither a target representation nor an approximation interface. It therefore remains citation only.。版本 Yves André, arXiv:2501.09867v1 (2025), archived preprint. later published as Rendiconti Lincei Matematica e Applicazioni 36 (2025), 381–392, DOI 10.4171/RLM/1075.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2501.09867)
 
 ## EXT-0242 · Algebraic Independence Measures for Values of E-functions and M-functions
 
@@ -4481,6 +4484,9 @@
 - 条件或证据待查。The construction is tied to Kubota–Leopoldt p-adic zeta/Iwasawa functions and a nonstandard topology; it is not an archimedean gamma approximation. Keep p-adic and classical Euler constants separate; formula/proof details and normalization remain unadopted.
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。citation。The published Proceedings of the Edinburgh Mathematical Society 52 (2009), 583-606 article constructs a nonstandard shadow-function topology for p-adic Euler products. Its non-Archimedean Euler-Mascheroni quantity is not an archimedean gamma approximation and no existing target uses this topology. 定位。section 2 and worked construction, physical pp. 1, 3, 15, 21。全卷 24 页。 后续条件。Any adoption requires a specified prime, character and Iwasawa-function normalization satisfying Hypothesis 2.1, plus an implementation of the shadow topology rather than ordinary p-adic convergence.
+- 复核记录。2026-12-01T08:58:10+08:00。citation。citation。
+- 复核处置。2026-12-01T08:58:10+08:00。citation-only。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
+- 处置依据。Checked the published p-adic Euler-product article and its non-Archimedean Euler–Mascheroni quantity. The installed skill concerns the classical archimedean constant and contains no shadow-topology or p-adic transfer. this is a disambiguating citation, not a callable dependency.。版本 Daniel Delbourgo, Proceedings of the Edinburgh Mathematical Society 52(3) (2009), 583–606, DOI 10.1017/S0013091507000636. published version matches the archived PDF.。页码或卷页 24。 [主来源](https://doi.org/10.1017/S0013091507000636)
 
 ## EXT-0530 · On the Extremal Theory of Continued Fractions
 
@@ -4573,6 +4579,9 @@
 - 条件或证据待查。Conditional statements require the named conjectures; unconditional formulas also require the stated parity/eigenform/nonvanishing hypotheses. Do not convert results about digamma/L-function combinations into an irrationality result for Euler's constant.
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。citation。The published Canadian Journal of Mathematics 63 (2011), 136-152 paper has an exact L'/L identity for specified eigenforms but its gamma-related transcendence corollary assumes Schanuel. It neither proves irrationality of ordinary gamma nor adds an unconditioned approximation route. 定位。Theorems 1.1, 1.3, 1.4, 1.6 and Corollary 4.4, physical pp. 1, 2, 3, 10。全卷 17 页。 后续条件。For use, verify normalized eigenform, weight, level and L(k,f) nonvanishing; retain the stated Schanuel or gamma-value-independence hypothesis for transcendence consequences.
+- 复核记录。2026-12-01T08:58:10+08:00。citation。citation。
+- 复核处置。2026-12-01T08:58:10+08:00。citation-only。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
+- 处置依据。Checked the published article's stated L-value and derivative scope (including the conditional gamma-related consequence). The current Euler-constant skill does not invoke any theorem or construction from it: it is contextual citation only, and cannot be promoted to an unconditional approximation or irrationality route.。版本 Gun, Murty, Rath, Canadian Journal of Mathematics 63(1) (2011), 136–152, DOI 10.4153/CJM-2010-078-9. published version matches the archived PDF.。页码或卷页 17。 [主来源](https://doi.org/10.4153/CJM-2010-078-9)
 
 ## EXT-0580 · Report on some recent advances in Diophantine approximation
 
@@ -4658,6 +4667,9 @@
 - 版本与引用。具体断言依赖特定参数和作者引用的先前逼近结果；没有给出 γ 的独立整数线性形式。 未逐项审计外部逼近定理。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第五批定向筛选。no_transfer。Published hypergeometric F-series lower estimates depend on parameter conditions and earlier approximation theorems; no independent gamma integer linear form is supplied. 定位。physical pp. 1--4, Theorem 2 后续条件。Translate the stated parameter family and cited approximation bounds into a verified integer-linear-form contract.
+- 复核记录。2026-12-01T08:58:10+08:00。citation。citation。
+- 复核处置。2026-12-01T08:58:10+08:00。citation-only。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
+- 处置依据。Checked the article's F-series and p-adic lower-estimate scope. The current Euler-constant skill has no parameterized F-series construction, verified approximation theorem, or gamma integer linear form from this source. it remains citation only.。版本 A. Kh. Munos Vaskes, Chebyshevskii Sbornik 22(2) (2021), 519–527, DOI 10.22405/2226-8383-2021-22-2-519-527. published article matches the archived PDF.。页码或卷页 9。 [主来源](https://www.mathnet.ru/eng/cheb1051)
 
 ## EXT-0609 · Les E-fonctions et G-fonctions de Siegel
 
@@ -4666,6 +4678,9 @@
 - 版本与引用。下载件为讲义预印本；作为背景资料而非可直接调用定理，具体结论须回到定理原始来源。 未对讲义所汇集的外部定理逐条复核。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。citation。SHA and 78 physical pages match HAL hal-03807479v1, a lecture-text precursor to the 2024 X-UPS edition. It is broad background on E/G functions and Pade methods; its individual theorems are sourced elsewhere and are not a new certified interface. 定位。Physical pp.1, 9, 20, 40 and 69; lecture-text structure and source attributions.。全卷 78 页。 后续条件。Cite the original theorem source and audit its hypotheses before transferring a particular E/G-function claim.
+- 复核记录。2026-12-01T08:58:10+08:00。citation。citation。
+- 复核处置。2026-12-01T08:58:10+08:00。citation-only。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
+- 处置依据。Checked the local lecture-text identity against its official publication record. It is broad E/G-function and Padé background whose individual theorems are attributed to primary sources. the installed Euler-constant skill does not use this text as a certified theorem dependency.。版本 Tanguy Rivoal, HAL hal-03807479v1 (2022), archived lecture-text preprint. published as Journées mathématiques X-UPS, Périodes et transcendance (2019), 197–298, DOI 10.5802/xups.2019-03 (posted online 2024).。页码或卷页 78。 [主来源](https://numdam.org/articles/10.5802/xups.2019-03/)
 
 ## EXT-0613 · Unearthing the Visions of a Master: Harmonic Maass Forms and Number Theory
 

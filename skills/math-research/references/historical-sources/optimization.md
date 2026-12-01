@@ -437,6 +437,9 @@
 - 已有技能。For the specified compact topological packing-graph setting, the stability number equals an infinite-dimensional copositive program.。
 - 适用范围。Relies on compactness/topological assumptions and is not a finite SDP algorithm by itself.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: infinite-graph copositive kernels and completely positive measures are an application-specific duality theory, not a current C02 dependency。版本 Dobre--Duer--Frerick--Vallentin, arXiv:1305.1819v3 (2015). local v3 preprint PDF。页码或卷页 16。 [主来源](https://arxiv.org/abs/1305.1819v3)
 
 ## A New Look at Nonnegativity on Closed Sets and Polynomial Optimization
 

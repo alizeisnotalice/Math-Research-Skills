@@ -168,6 +168,9 @@
 - 已有技能。For the finite-dimensional atomic terminal-law approximation, the value is characterized as the concave envelope of the payoff in the atom weights and as a viscosity solution of the stated obstacle problem. The finite posterior barycentre identity supports the accepted tree-only exact checker.。
 - 适用范围。The source’s finite-support terminal law, bounded continuous payoff, simplex boundary conditions, and control/stopping formulation are indispensable. It does not yield static Kantorovich duality for arbitrary marginals.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Published-version identity and citation checked. The historical source card links this martingale-optimal-transport/controller-stopper paper only as nearby context. Its bounded-continuous cost and terminal-law constrained transport formulation is not cited or used by the live E04 finite Snell recursion, so it is not an active method dependency.。版本 Archived arXiv:1701.06231v4 (22 Nov 2017. 18 physical pages). published Bayraktar--Cox--Stoev, SIAM Journal on Control and Optimization 56(1) (2018), 417--433, doi:10.1137/17M1114065.。页码或卷页 18。 [主来源](https://doi.org/10.1137/17M1114065)
 
 ## On the Optimal Stopping Problem for Diffusions and an Approximation Result for Stopping Times
 
@@ -685,6 +688,9 @@
 - 已有技能。The abstract describes variance ordering under homogenization, unimodality, Poisson theorems and a total-variation Poisson bound for independent Bernoulli successes.。
 - 适用范围。A source-level summary does not establish a universal extremal order. Concrete applications must identify which probability-vector order and which stated bound are being used.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../probability-bernoulli-extremal-orders/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Actual partial G05.01/G05.03 dependency. The active notes use the fixed-mean doubly-stochastic variance-smoothing result and the independent-PBD ordinary log-concavity inequality. They expressly exclude a full Hoeffding convex-order transfer, normalized Newton hierarchy, dependence extensions, and the source's other classifications.。版本 Local file rehashed as the published Statistica Sinica 3(2) (1993), 295-312, 18 physical pages.。页码或卷页 18。 [主来源](https://www3.stat.sinica.edu.tw/statistica/j3n2/j3n213/j3n213.htm)
 
 ## On the Rate of Poisson Convergence
 
@@ -976,6 +982,9 @@
 - 已有技能。Theorem 1.1 gives a dimension-free but degree-dependent small-ball estimate for a degree-d Gaussian polynomial normalized by variance. Theorem 1.2 replaces Gaussian input by a distribution whose difference law satisfies the stated PSD quadratic anti-concentration property.。
 - 适用范围。The exponent and constant depend sharply on degree and the input is a product law. It does not yield a Gaussian-max Levy concentration bound, an arbitrary-centre result under a different normalization, or a statement for dependent coordinates.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Actual installed W18-X015 card use: interval anti-concentration for variance-one degree-d Gaussian polynomials, with the report's weaker degree-dependent exponent and its separate PSD-difference extension. It is not a replacement for Carbery–Wright and gives no B167 residual estimate.。版本 Actual local ECCC Technical Report TR10-182 (2010-11-25), 14 pp.。页码或卷页 14。 [主来源](https://eccc.weizmann.ac.il/report/2010/182/)
 
 ## Banach-Mazur distances and projections on random subgaussian polytopes
 
@@ -1008,6 +1017,9 @@
 - 已有技能。The source develops moment and tail estimates for smooth functions under a logarithmic-Sobolev-type concentration premise, with derivative tensor norms controlling the bounds.。
 - 适用范围。The distributional functional inequality and differentiability/derivative-norm assumptions must be verified. It does not reduce arbitrary non-Lipschitz functions to a Gaussian polynomial argument.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Actual installed M0240 card use: Theorem 1.3 gives degree-dependent two-sided centered Gaussian-polynomial moment/tail comparisons for p>=2. It is conditional background only: |p| is not generally a polynomial, so it supplies neither the B167 residual bound nor its sharp constant.。版本 Published Probability Theory and Related Fields 162 (2015), 531–586, DOI 10.1007/s00440-014-0579-3. local Springer PDF。页码或卷页 56。 [主来源](https://doi.org/10.1007/s00440-014-0579-3)
 
 ## Distributional and Lq norm inequalities for polynomials over convex bodies in Rn
 
@@ -1024,6 +1036,9 @@
 - 已有技能。The article gives moment and tail estimates, up to universal constants, for specified chaoses and decoupled versions under logarithmically concave-tail assumptions.。
 - 适用范围。It does not certify Gaussian polynomial approximations without the stated independence, symmetry, tail-convexity and chaos structure. Constants and theorem form remain to be checked for a concrete call.。
 - 相关技能。[probability-gaussian-polynomial-approximation](../../../probability-gaussian-polynomial-approximation/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-gaussian-polynomial-approximation@ac540be75dec3f916b78be2b2284ae567390ce6ab156ba4b215e5643d8e6aa19。
+- 处置依据。Actual installed M0229 card use: order-dependent moment/tail gauges for symmetric independent variables with log-concave tails, with its printed normalization. It is not a standard-Gaussian sharp sign-distance result.。版本 Studia Mathematica 135(1) (1999), 39–53, DOI 10.4064/sm-135-1-39-53. local scan has eight two-page-spread sheets。页码或卷页 8。 [主来源](https://doi.org/10.4064/sm-135-1-39-53)
 
 ## A compensation approach for queueing problems
 
@@ -1032,6 +1047,9 @@
 - 已有技能。The monograph develops product-form compensation for two-dimensional equilibrium equations, alternating boundary corrections and convergence questions. The current generating-function skill already routes this material through its reviewed source inventory.。
 - 适用范围。The compensation series needs the model’s interior kernel, boundary transitions, admissible initial product term and convergence proof. It is not a universal method for arbitrary two-dimensional queues.。
 - 相关技能。[probability-generating-function-boundaries](../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active method-boundary source. The installed compensation branch uses only the requirement that an interior kernel, boundary-cancelling roots, residual-axis closure, convergence and normalization be established in the specified stationary-mass model. The monograph is not a universal PGF theorem: signed product-form weights are not atom probabilities and a model-specific convergence proof remains required.。版本 Archived CWI Tract 104: I. J. B. F. Adan, A compensation approach for queueing problems (CWI, 1994), 194 physical pages.。页码或卷页 194。 [主来源](https://research.tue.nl/p/en/research-outputs/a-compensation-approach-for-queueing-problems)
 
 ## Asymptotic analysis of a queueing system with a two-dimensional state space
 
@@ -1040,6 +1058,9 @@
 - 已有技能。The article obtains time-dependent two-queue transforms using a Riemann–Hilbert boundary value problem and conformal mapping. Existing method notes retain it as a tightly specified paired-service example.。
 - 适用范围。Its relaxation classification is for the stated equal-type paired-service queue. It is not a generic Riemann–Hilbert solution procedure for two-dimensional chains.。
 - 相关技能。[probability-generating-function-boundaries](../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active, source-specific RH example. The route uses the paired-service departure-transform FE, its conjugate-kernel contour, coupled two-axis Hilbert condition and Theorem 1 Cauchy representation only under the article's model assumptions. The relaxation classification and any general RH, polling, or coefficientwise-admissibility transfer remain unproved.。版本 Archived published article: J. P. C. Blanc, Journal of Applied Probability 21(4) (1984), 870–886, DOI 10.2307/3213703. 17 physical pages.。页码或卷页 17。 [主来源](https://doi.org/10.2307/3213703)
 
 ## Queueing models with multiple waiting lines
 
@@ -1048,6 +1069,9 @@
 - 已有技能。The survey records compensation, boundary-value and uniformization methods for selected multiple-waiting-line models. Existing method notes already impose its same-visit replacement and kernel restrictions.。
 - 适用范围。The 2×2 switch formulas require their stated discrete-time routing and stability condition. They do not establish a result for 1-limited, gated or general coupled queues.。
 - 相关技能。[probability-generating-function-boundaries](../../../probability-generating-function-boundaries/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Active method-selection dependency. The route retains only the source's same-visit iid replacement boundary, its specific symmetric 2×2-switch FE/kernel-zero construction, and the general two-trace limitation. Its workload LST/Wiener–Hopf locator and cited BVP/Fredholm material do not establish a transferable PGF solution, especially not for 1-limited or gated polling.。版本 Archived SPOR Report 200003 (2000), corresponding to Adan, Boxma and Resing, Queueing Systems 37(1–3) (2001), 65–98, DOI 10.1023/A:1011040100856. 36 physical pages.。页码或卷页 36。 [主来源](https://doi.org/10.1023/A:1011040100856)
 
 ## Time dependent analysis of a queueing model by formulating a boundary value problem
 
@@ -1219,6 +1243,9 @@
 - 已有技能。Theorem 3.11 gives a Bernstein-type inequality for a stationary nonreversible chain using pseudo spectral gap, bounded centered observable and the stated variance term.。
 - 适用范围。Stationarity, pseudo spectral gap, L2 variance and uniform observable bound are all required. It is not a concentration result for an arbitrary dependent sequence.。
 - 相关技能。[probability-markov-spectral-mixing](../../../probability-markov-spectral-mixing/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-markov-spectral-mixing@2f6318d075a291dc10e794c3e638232d68a66bf1163002a54f6613e415ce0475。
+- 处置依据。Active auxiliary fixed-chain method. Rechecked v5 Theorem 3.5 and (3.14)/(3.16): stationary finite reversible observations use the ordinary gap for a fixed observable and absolute gap for varying observables. The later v5 correction is retained. Marton/Bernstein claims and comparison of two Ising coupling vectors are outside the admitted interface.。版本 Local file rehashed as arXiv:1212.2015v5 (13 Nov 2018), 42 physical pages. published Electronic Journal of Probability 20 (2015), no. 79, 1–32, DOI 10.1214/EJP.v20-4039.。页码或卷页 42。 [主来源](https://arxiv.org/abs/1212.2015)
 
 ## Geometric Bounds for Eigenvalues of Markov Chains
 
@@ -1299,6 +1326,9 @@
 - 已有技能。The paper introduces the nonmetrizable S topology on real-valued càdlàg paths and records sequential probabilistic properties that differ from the J1 and M1 Skorohod topologies.。
 - 适用范围。A statement in this source requires its S-topology definitions and sequential formulation. It does not turn ordinary weak convergence in J1, M1, or uniform topology into an equivalent assertion.。
 - 相关技能。[probability-measure-convergence](../../../probability-measure-convergence/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-measure-convergence@6c45bbbabb5bd7ec2280b5732c66d18b79c88191f5241976c4371502523dc72e。
+- 处置依据。Operational S-topology compactness/process-law route only for real càdlàg paths in the source's sequential nonmetrizable topology, not J₁ or M₁.。版本 Electronic Journal of Probability 2 (1997), Paper 4, 1–21, DOI 10.1214/EJP.v2-18. checked complete 21-page article.。页码或卷页 21。 [主来源](https://doi.org/10.1214/EJP.v2-18)
 
 ## A Self-Contained Proof of the Portmanteau Theorem
 
@@ -1606,6 +1636,9 @@
 - 已有技能。The source gives asymptotic mean, variance and normality machinery for additive functionals of independent-string tries, with fringe-tree applications.。
 - 适用范围。The Poissonized/de-Poissonized trie model, bounded toll hypotheses and its extra regularity condition remain required. It does not give a generic recursive-tree CLT.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: exact Poissonized trie prefix-additivity and the renewal/Mellin mean route with singleton and periodicity gates (§§2–3 and Appendix A. especially PDF pp. 14–15). Variance, deconditioning and blanket CLT transfer are excluded.。版本 arXiv:2003.02725v1, submitted 5 March 2020, 74-page local manuscript. published as Electronic Journal of Probability 27 (2022), paper 47, DOI 10.1214/22-EJP776. No page-equivalence claim.。页码或卷页 74。 [主来源](https://doi.org/10.1214/22-EJP776)
 
 ## Central Limit Theorems for Additive Tree Parameters with Small Toll Functions
 
@@ -1614,6 +1647,9 @@
 - 已有技能。For simply generated families, Theorem 2 requires an exponentially small average toll and yields linear mean and variance formulas before the stated normal limit conclusion.。
 - 适用范围。It is a tree-family-specific analytic-combinatorics theorem. The toll condition and nonzero limiting variance cannot be inferred from an arbitrary recursive statistic.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted interface: RRT small-averaged-toll EGF mean/variance and analytic quasi-power CLT route (Theorem 5 and §§4.1–4.2). It applies only under the stated RRT and bounded/small-average toll gates, not to arbitrary recursive trees or A127 pairs.。版本 23-page author manuscript dated 13 March 2013. published as Combinatorics, Probability and Computing 24(S1) (2015), 329–353, DOI 10.1017/S0963548314000443. No page-by-page version equivalence asserted.。页码或卷页 23。 [主来源](https://doi.org/10.1017/S0963548314000443)
 
 ## Convergence of genealogies through spinal decomposition with an application to population genetics
 
@@ -1622,6 +1658,9 @@
 - 已有技能。The existing tree skill uses this only for marked k-spine and many-to-few identities under its type-dependent branching, factorial-moment and normalizer hypotheses.。
 - 适用范围。The source does not supply a verified representation of the critical beta-splitting target. Its Gromov-weak conclusion cannot be transferred without matching the full spine construction.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted G23.01/G23.02 interface: exact marked k-spine/many-to-few representation with its Delta_k factors, factorial normalizers and uniform permutation (Proposition 2 and proof. physical pp. 14–15 and 19–21). It does not construct the CTCS prescribed-gap representation.。版本 Probability Theory and Related Fields 187 (2023), 697–751, DOI 10.1007/s00440-023-01223-7. complete 55-page version-of-record PDF.。页码或卷页 55。 [主来源](https://link.springer.com/article/10.1007/s00440-023-01223-7)
 
 ## Critical beta-splitting, via contraction
 
@@ -1630,6 +1669,9 @@
 - 已有技能。This is the existing skill's scoped source for a uniform-leaf critical-beta-splitting contraction comparison and normal approximation under its precise recurrence, moment and forcing-rate conditions.。
 - 适用范围。It studies a one-lineage random-leaf statistic with its exact child-index law. It provides no fixed-circular-separation pair covariance theorem.。
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../probability-random-recursive-trees-asymptotics/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Direct restricted G23.03 interface: the critical-beta uniform-leaf harmonic descent and Claim 3.5 weighted recursive comparison (physical pp. 9–10). The inspected claim gives O(log^(-1/2+epsilon)n) from the stated O(log^(-5/2)n) forcing. unaccepted CTCS adaptation is excluded.。版本 Electronic Communications in Probability 30 (2025), paper 10, pp. 1–14, DOI 10.1214/25-ECP658. complete official 14-page article.。页码或卷页 14。 [主来源](https://doi.org/10.1214/25-ECP658)
 
 ## Extremal separation times and clade-count dynamics in fragmentation trees: a freezing transition
 

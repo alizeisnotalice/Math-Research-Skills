@@ -488,6 +488,9 @@
 - 第六批定向筛选。candidate。The motive-period discussion makes the stated algebraic-independence consequences explicitly conditional on Grothendieck's period conjecture. It treats rational Gamma values, logarithms, and odd zeta values, but gives no realization of Euler's constant as a covered period or any integer linear form for it. 定位。Grothendieck period conjecture, physical p. 7; Gamma/log/zeta consequences, physical p. 10.。全卷 13 页。 后续条件。A proved realization of Euler's constant in the relevant motivic period category plus an unconditional theorem covering it.
 - 复核记录。2026-11-26T18:35:59+08:00。citation。citation。
 - 本次依据。This survey explicitly presents its period-Galois consequences under Grothendieck's period conjecture and gives no Euler--Mascheroni realization or integer linear form. It is contextual, not an unconditional callable theorem.。定位。physical pp. 7-9 (period torsor and conjecture); p. 10 (Gamma-value examples and conditional consequences)。全卷 13 页。后续条件。Require a proved motivic realization of the target plus an unconditional period theorem; do not route an Euler-constant question through the conjectural discussion.。
+- 复核记录。2026-12-01T08:58:10+08:00。citation。citation。
+- 复核处置。2026-12-01T08:58:10+08:00。citation-only。math-euler-constant-irrationality@acb93ae46ff0c5ca468d7308827383e3d283273d0b1f94cefb39aa1f2e25b75b。
+- 处置依据。Checked arXiv v1 and the local pp. 7–10: its period-Galois consequences are explicitly conjectural and give neither an Euler–Mascheroni realization nor an integer linear form. No installed skill passage invokes it as a theorem, so it remains contextual citation only.。版本 Yves André, arXiv:0805.2569v1 (2008), the archived preprint version.。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
 
 ## P18 · Transcendence and linear relations of 1-Periods
 

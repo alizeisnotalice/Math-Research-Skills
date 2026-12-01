@@ -36,6 +36,12 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [共点线族的谱证书](references/common-line-frame-gate.md)核对原子落在指定直线上，并用精确 Schur 递推认证方向投影之和的谱上界。对等号和不正交方向都沿同一接口核验。
 - [球面边缘的偶次矩](references/spherical-marginal-even-moments.md)给出任意单位方向在指定角度的命中概率上界。将该有理上界和方向谱上界交给[球面多方向命中数](references/spherical-cap-chernoff.md)，检验指定阈值的概率预算。把计数估计用于极大函数还需要证明质量分层、半径和真实捕获之间的关系。
 
+## 分块支撑与牛顿势
+
+- 在闭支撑球已给定时，用[严格见证的点态牛顿势](references/pointwise-newton-potential-transfer.md)检验开排除球之外的查询。一个固定的分块加权测度处理不同查询和不同见证半径。
+- 用[牛顿势体积预算](references/atomic-newton-volume-budget.md)合计排除球体积与外部势层集。共享的分块输入须满足每块的支撑和实际质量。
+- 用户给定相对边缘宽度时，用[精确尺度搜索](references/newton-margin-scale.md)把候选尺度和证明区间交回体积检查器。尺度最优性限于给定分块和相对宽度。
+
 ## 证据范围
 
 一般弱型用 \(\alpha|\{M_B^c\mu>\alpha\}|/\mu(\mathbb R^d)\)。限制弱型只比较特征函数的相应比值。原子证书与小支撑的光滑化余量可转成有限 \(L^1\) 下界，特征函数模型另需构造。强 \(L^p\) 和离散格点球的结论须核对底空间与指数再引用。

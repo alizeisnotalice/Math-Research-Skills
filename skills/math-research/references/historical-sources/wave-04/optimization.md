@@ -1263,6 +1263,9 @@
 - 已有技能。Introduces feasibility-preserving convex relaxations of nonconvex quadratic programs and identifies conditions under which the copositive relaxation yields the convex envelope.。
 - 适用范围。The exactness conclusion assumes the stated recession/no-negative-curvature condition and is not universal for nonconvex quadratic programs.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: feasibility-preserving copositive and DNN relaxations for nonconvex QPs are not a theorem or routine invoked by the current C02 generic cone-duality or moment-hierarchy steps。版本 Yildirim, arXiv:2006.00301v1 (2020). local v1 preprint PDF。页码或卷页 26。 [主来源](https://arxiv.org/abs/2006.00301v1)
 
 ## Classification of Facial Exposedness of Completely Positive Cones over Symmetric Cones
 
@@ -1271,6 +1274,9 @@
 - 已有技能。The manuscript classifies facial exposedness partly by Euclidean-Jordan-algebra rank, with exceptional intermediate ranks.。
 - 适用范围。It is a future-dated manuscript; rank statements need independent theorem/version verification before research use.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: the facial-exposedness classification for CP cones over symmetric cones is distinct from the current C02 Jordan-frame restriction and does not supply a presently invoked result。版本 Nishijima, arXiv:2608.27062v1 (2026). local v1 preprint PDF。页码或卷页 25。 [主来源](https://arxiv.org/abs/2608.27062v1)
 
 ## Computational complexity of sum-of-squares bounds for copositive programs
 
@@ -1327,6 +1333,9 @@
 - 已有技能。The article constructs maximal-length face chains for a broad class of closed convex cones, including CP and copositive cones.。
 - 适用范围。The result is facial-structure background, not by itself a CP membership algorithm.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+- 复核记录。2026-12-01T08:58:10+08:00。existing。context。
+- 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。context: maximal face-chain length and distance-to-polyhedrality bounds are not used by the C02 duality, hierarchy, or finite-certificate guards。版本 Nishijima, arXiv:2305.13640v2 (2024). local v2 preprint PDF。页码或卷页 13。 [主来源](https://arxiv.org/abs/2305.13640v2)
 
 ## SPN graphs: when copositive equals SPN
 
