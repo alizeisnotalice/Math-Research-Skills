@@ -30,6 +30,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 有限二分匹配的 BK 不等式 | 用[精确匹配枚举](../probability-determinantal-dependence/references/bipartite-matching-bk.md)检查离散见证和指定范围内的概率比较。 |
 | 三缓冲再入生产线负荷 | 用 [Dai–Weiss 有理门槛](../probability-queueing-heavy-traffic/references/dai-weiss-three-buffer-load.md)核对站点分配、严格负荷与流体定理的输入。 |
 | 有理安全值、单色矩形分割树、边卡组反演、静态价格 LP、有限群关系与平方根见证 | 按 [Google Cogentic 构件索引](../math-research/references/google-cogentic-2026-11-25.md) 选择精确算术或枚举脚本。 |
+| Sondow 的相邻 Todd 短移位及逐素数幂清除 | 用[相邻短移位](../math-euler-constant-irrationality/references/sondow-adjacent-short-shifts.md)核对模关系和误差。用[素数幂清除](../math-euler-constant-irrationality/references/sondow-prime-power-clearing.md)核对实际剩余分母。 |
 | Diophantine 逼近的精确有限证书 | 目标为 γ 时先用欧拉常数入口隔离 γ 和核对真实分母。其他目标用 [整数线性形式](../math-integer-linear-form-rates/SKILL.md) 转换已证高度与余项界，用 [Hankel–Padé](../math-hankel-pade-certificates/SKILL.md) 审查有限系数和正矩投影下界，用 [交错倒数连分数](../math-alternating-reciprocal-criteria/SKILL.md) 核对分母增长与截断。 |
 | 单比值子模性、有限 Markov 桥、树度量输运 | 分别用 [单比值判据](../math-a01-fractional-normalization/references/han-2020-submodularity.md)、[终点桥](../math-h02-exponential-tilting-saddlepoint/references/aguilar-gatto-finite-bridge.md) 和 [树输运](../math-d01-kantorovich-duality/references/tree-metric-transport.md) 生成精确证书。 |
 | 有限原子后验树的停止证书 | 用 [后验树与停止见证](../math-e04-snell-envelope-optimal-stopping/references/finite-atomic-posterior-tree.md) 校验精确重心、停止后验和树内 Snell 值。 |
@@ -58,6 +59,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 加权有限欧式格点支撑与间距收缩 | [加权格点门槛](../math-euclidean-ball-maximal/references/weighted-lattice-thresholds.md)用最大单原子临界半径归一化，并核对固定间距或临界常数 8 的渐近范围。 |
 | 中心欧式球的删点积支撑和任意正权重 | 用[加权分离积](../math-euclidean-ball-maximal/references/weighted-deleted-product-support.md)核对逐坐标分离、质量归一化及全半径界的渐近门槛。 |
 | 中心欧式球的等权格点临界间距 | [近邻窗口](../math-euclidean-ball-maximal/references/lattice-critical-window-budget.md)核对格点边数、主项符号和适用余量。固定等权输入及单原子单位球阈值。 |
+| 中心欧式球的小团簇树或跨尺度共享来源 | 有合格小团簇见证时用[小团簇树预算](../math-euclidean-ball-maximal/references/small-cluster-tree-budgets.md)。需要逐项去重时用[跨尺度来源打包](../math-euclidean-ball-maximal/references/cross-scale-source-packing.md)。 |
 | 欧式球列表的辅助测度刺穿或相交图的局部预算 | 全列表用[分数刺穿](../math-euclidean-ball-maximal/references/fractional-piercing-budget.md)，按开来源球相交做局部分组时用[图邻域预算](../math-euclidean-ball-maximal/references/graph-local-piercing.md)。 |
 | 严格嵌套的单原子临界球 | 用[临界球森林](../math-euclidean-ball-maximal/references/critical-ball-forest.md)重建祖先关系，精确计算交叠二阶矩、子球体积比例与密节点深度。 |
 | 一维原子严格超水平集、指定多维原子开球捕获 | 用[一维精确并集](../math-euclidean-ball-maximal/references/exact-line-atomic-superlevel.md)或[最小包围半径](../math-euclidean-ball-maximal/references/atomic-capture-radius.md)比较严格阈值。 |

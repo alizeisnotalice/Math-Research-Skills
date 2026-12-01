@@ -1,0 +1,14 @@
+{
+  "mode": "sondow_prime_power_clearing",
+  "method": "r83_squarefree_tail_v1",
+  "degree": 256,
+  "start": 9830,
+  "expected": {
+    "remaining_denominator_squarefree": true,
+    "least_remaining_prime": 47,
+    "remaining_distinct_primes": 1222,
+    "corrected_error_log2_floors": [-22, -11],
+    "strict_error_upper_lt_one_over_1024": true,
+    "shared_harmonic_one_residues": 537
+  }
+}

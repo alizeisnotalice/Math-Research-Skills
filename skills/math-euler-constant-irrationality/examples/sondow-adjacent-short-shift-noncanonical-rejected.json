@@ -1,0 +1,8 @@
+{
+  "mode": "sondow_adjacent_short_shift",
+  "method": "r81_short_harmonic_shift_r82_guidance_v1",
+  "degree": 96,
+  "start": 1382,
+  "next_start": 1411,
+  "asserted_prior_circular_residue": "-1/2"
+}

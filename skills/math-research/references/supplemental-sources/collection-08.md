@@ -202,6 +202,10 @@
 - 复核处置。2026-12-01T17:09:43+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:34:30+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T17:34:30+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -275,6 +279,10 @@
 - 复核记录。2026-12-01T17:09:43+08:00。citation。citation。
 - 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-tool-router@30b778b20460637b484ab4bab44d68fb992aafecafbd293d2d5d78f7e9832df2。
 - 处置依据。加入分母消元、奇偶位和任意权重积支撑，原有技能调用和适用条件一致。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:34:30+08:00。citation。citation。
+- 复核处置。2026-12-01T17:34:30+08:00。citation-only。math-tool-router@99c0a83ba93f6a23746fa4e3845becddbebfa0af85b67c478e50fe1e715b5493。
+- 处置依据。加入相邻短移位、小团簇及来源打包，保留既有路由及适用条件。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -387,6 +395,10 @@
 - 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-research@b793e09cd7544fa5bcd13ccdc9b2b630439400d77a5cfd282ffcde318e08d801。
 - 处置依据。新增已核对散存文献索引并更正历史题录。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:34:30+08:00。citation。citation。
+- 复核处置。2026-12-01T17:34:30+08:00。citation-only。math-research@6ac8a9737870db3c0288da0b58076c89028304f28619fc33d8c9b6390f922e6e。
+- 处置依据。更新旧项目候选的精确版本与采用范围，保留旧有已核对的条目。此条沿用该来源既有版本、定位及数学用途。
+
 ## G39 · Transcendence of values of logarithms of E-functions
 
 - 原件。Mathematische Annalen 394 (2026), accepted 2025-11-12; local article PDF。PDF 物理页 1, 2。SHA-256 86669c0103d2a589c9a45970734a9ebac47c737382c015fa026b546960c0301d。
@@ -490,6 +502,10 @@
 - 复核记录。2026-12-01T17:09:43+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T17:09:43+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:34:30+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T17:34:30+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -644,6 +660,10 @@
 - 复核记录。2026-12-01T17:09:43+08:00。citation。citation。
 - 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:34:30+08:00。citation。citation。
+- 复核处置。2026-12-01T17:34:30+08:00。citation-only。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -955,6 +975,10 @@
 - 复核处置。2026-12-01T17:09:43+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:34:30+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T17:34:30+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -1055,6 +1079,10 @@
 - 复核处置。2026-12-01T17:09:43+08:00。citation-only。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:34:30+08:00。citation。citation。
+- 复核处置。2026-12-01T17:34:30+08:00。citation-only。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1142,6 +1170,10 @@
 - 复核处置。2026-12-01T17:09:43+08:00。adjacent-reviewed。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:34:30+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:34:30+08:00。adjacent-reviewed。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1225,6 +1257,10 @@
 - 复核记录。2026-12-01T17:09:43+08:00。adjacent。context。
 - 复核处置。2026-12-01T17:09:43+08:00。adjacent-reviewed。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:34:30+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:34:30+08:00。adjacent-reviewed。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
@@ -1443,3 +1479,7 @@
 - 复核记录。2026-12-01T17:09:43+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T17:09:43+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dd2a6a72bc1a8a389cb8a3a1c1060995953db5f77ab74d6be7fdf4180a8a5264。
 - 处置依据。补入最小正质量积分和变位数二进判据，保留平移插值和既有判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:34:30+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T17:34:30+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
+- 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。

@@ -1,0 +1,11 @@
+{
+  "ambient_dimension": 1,
+  "alpha_omega": "1",
+  "delta": "1/64",
+  "root": "root",
+  "nodes": [
+    {"id": "root", "mass": "1", "children": ["left", "right"], "scale": "1"},
+    {"id": "left", "mass": "1/2", "center": ["0"], "support_radius": "0"},
+    {"id": "right", "mass": "1/2", "center": ["1/2"], "support_radius": "0"}
+  ]
+}

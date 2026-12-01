@@ -1,0 +1,6 @@
+{
+  "mode": "sondow_prime_power_clearing",
+  "method": "r83_squarefree_tail_v1",
+  "degree": true,
+  "start": 9830
+}

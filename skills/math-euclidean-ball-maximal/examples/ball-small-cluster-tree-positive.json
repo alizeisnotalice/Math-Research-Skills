@@ -1,0 +1,13 @@
+{
+  "ambient_dimension": 1,
+  "alpha_omega": "1",
+  "delta": "1/64",
+  "root": "root",
+  "nodes": [
+    {"id": "root", "mass": "2", "children": ["heavy", "light"], "scale": "4", "t_upper": "2", "local_count_cap": 2},
+    {"id": "heavy", "mass": "31/16", "center": ["-2"], "support_radius": "0"},
+    {"id": "light", "mass": "1/16", "center": ["2"], "support_radius": "1/16", "children": ["light_left", "light_right"], "scale": "1/16", "t_upper": "1/2", "local_count_cap": 2},
+    {"id": "light_left", "mass": "1/32", "center": ["63/32"], "support_radius": "0"},
+    {"id": "light_right", "mass": "1/32", "center": ["65/32"], "support_radius": "0"}
+  ]
+}

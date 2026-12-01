@@ -109,6 +109,8 @@
 
 ## 近期复核
 
+[逐素数幂清除、相邻 Todd 移位与跨尺度来源预算](project-priority-prime-powers-and-cluster-packing-2026-12-01.md)记录欧拉常数与中心欧式球的专项工具、证据和适用范围。
+
 [正积分、可变深度奇偶位与删点积支撑](project-priority-binary-and-deleted-support-2026-12-01.md)记录工具、旧项目版本及 Lean 构建。
 
 [Gregory 公分母、加权格点与补取文献](project-priority-todd-and-weighted-lattice-2026-12-01.md)记录本轮工具及更正。

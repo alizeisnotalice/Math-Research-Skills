@@ -143,6 +143,10 @@
 - 复核处置。2026-12-01T17:09:43+08:00。adjacent-reviewed。math-euclidean-ball-maximal@efd34d9ef421ada3cb8639bf7b58563ae5c1b3c8c5cd430ee420a3602f4b0036。
 - 处置依据。补入删点带权分离积支撑的全半径条件，保留既有几何假设。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:34:30+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:34:30+08:00。adjacent-reviewed。math-euclidean-ball-maximal@52e6fcc3078922001b4494af1e9fea4751d84ed7847e8f415e86800a305ae891。
+- 处置依据。补入多尺度小团簇和来源打包，保留既有条件界的几何假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列

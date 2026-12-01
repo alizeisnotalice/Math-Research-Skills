@@ -38,11 +38,12 @@
 ### R049 · The Prophet Inequality Can Be Solved Optimally with a Single Set of Samples
 
 - 原件。Jack Wang, arXiv:1812.10563v1 (2018); no journal version verified. 本机版本。arXiv:1812.10563v1 [cs.DS], 26 December 2018; 7 physical PDF pages. SHA-256 5c91aed8a90e7ae6364d8ecb523f560c154d10ecd48eee5a8baa8530ceb41f90。 [主来源](https://arxiv.org/abs/1812.10563)
-- 定位。Physical PDF p. 1 (abstract and model); the single-sample algorithm/proof is in pp. 2–7.
-- 构件候选。Candidate relation to the installed prophet/online-selection route: a 1/2 guarantee with one sample per independent nonnegative distribution under adversarial ordering. This exact preprint is not an admitted consumed proof there.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。T hash and arXiv v1 identity rechecked; route relation is topical only, so the preprint is not treated as callable.
+- 定位。physical p. 1 (title/author/model); local copy is arXiv:1812.10563v1, 7 PDF pages.
+- 版本与引用。Citation/version-only: the exact local arXiv preprint is not a consumed proof slice in the installed route, so no theorem, algorithm, or proof is adopted. The official arXiv record identifies Jack Wang's v1 preprint (submitted 2018-12-26); this audit independently found no journal version.
+- 复核记录。2026-12-01T17:29:17+08:00。citation。citation。
+- 本次依据。Frozen input legacy56-110-rows.json SHA-256 2ddd8e0a9281753b0f5467cd7ba823ee9215812a006326b516c79a1810d4417c lists this T path and SHA; the T original was rehashed and matches. Adjacent legacy56 batch-04 review and the current route ledger establish that it is topical but unconsumed; consequently no preprint proof slice was checked.
 - 相关技能。[probability-prophet-online-selection](../../../probability-prophet-online-selection/SKILL.md)。
+- 复核处置。2026-12-01T17:29:17+08:00。citation-only。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
 
 ### R095 · The Existence of Optimal Stopping Rules
 
@@ -56,11 +57,12 @@
 ### R099 · Prophet Inequality on I.I.D. Distributions: Beating 1-1/e with a Single Query
 
 - 原件。arXiv:2205.05519; conference version in WINE 2023 本机版本。arXiv v2, 23 August 2023 SHA-256 cd0335ec69c835bb61bf15df7c6b70e88348777c9c13ed70d6b8e50783cd2026。 [主来源](https://arxiv.org/abs/2205.05519)
-- 定位。PDF p. 1: title, authors, abstract and single-query threshold model.
-- 构件候选。Single-choice i.i.d. prophet inequality with quantile-query access; it proves particular two-threshold and observe-and-accept competitive ratios, not a generic online-selection transfer.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。Rehashed exact T PDF (631559 bytes). The current callable prophet skill has no source card or accepted proof slice for this SHA/arXiv work, so topical overlap is not an adopted-local use.
+- 定位。physical p. 1 (title/authors/abstract); local copy is arXiv:2205.05519v2, 32 PDF pages.
+- 版本与引用。Citation/version-only: the exact local arXiv preprint is not a consumed proof slice in the installed route, so no theorem, algorithm, or proof is adopted. The official arXiv record identifies the Li--Wu--Wu v2 preprint (updated 2023-08-22); an asserted WINE-2023 relation was not independently resolved here and is not relied on.
+- 复核记录。2026-12-01T17:29:17+08:00。citation。citation。
+- 本次依据。Frozen input legacy56-110-rows.json SHA-256 2ddd8e0a9281753b0f5467cd7ba823ee9215812a006326b516c79a1810d4417c lists this T path and SHA; the T original was rehashed and matches. Adjacent legacy56 batch-08 review and the current route ledger establish that it is topical but unconsumed; consequently no preprint proof slice was checked.
 - 相关技能。[probability-prophet-online-selection](../../../probability-prophet-online-selection/SKILL.md)。
+- 复核处置。2026-12-01T17:29:17+08:00。citation-only。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
 
 ## 其他方法与版本
 
@@ -173,10 +175,13 @@
 ### R053 · Local Characteristics, Entropy and Limit Theorems for Spanning Trees and Domino Tilings Via Transfer-Impedances
 
 - 原件。Robert Burton and Robin Pemantle, Annals of Probability 21(3) (1993), 1329–1371, DOI 10.1214/aop/1176989120. 本机版本。44-page JSTOR journal scan; its front matter identifies the 1993 Annals publication. SHA-256 650dd997fb187adfaf5ed0363f0b90b2f80258ded950904ba739ab045b37bdfe。 [主来源](https://doi.org/10.1214/aop/1176989120)
+- 核对来源。 [主来源](https://doi.org/10.1214/aop/1176989121)
 - 定位。Physical PDF p. 1 (JSTOR front matter); article begins after front matter and runs through the scan.
-- 构件候选。Candidate relation to transfer-impedance/determinantal spanning-tree routes. The installed callable proof uses a separately read 50-page arXiv:math/0404048v1 author version, and equivalence to this 44-page journal scan was not verified.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。T hash and journal identity rechecked. Because the existing callable theorem depends on a different preprint version without a verified proof-equivalence audit, this scan is not adopted.
+- 版本与引用。Published journal edition of the spanning-forest work. The callable proof slice retains the separately reviewed arXiv version.
+- 复核记录。2026-12-01T17:29:17+08:00。version-only。citation。
+- 本次依据。The 663086-byte journal scan was rehashed. The published article uses DOI 10.1214/aop/1176989121. Exact text equivalence with the reviewed arXiv version was not established.
+- 相关技能。[probability-forests-electrical-networks](../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核处置。2026-12-01T17:29:17+08:00。version-relation-reviewed。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
 
 ### R060 · A Note on the Compact Uniform Integrability in Metric Spaces
 
@@ -200,10 +205,10 @@
 ### R079 · Arithmetic Progressions in a Random Binary Subset-Sum Set
 
 - 原件。Norbert Hegyvári, Thang Pham, and Boqing Xue, arXiv:2609.33067v1 (2026); no journal version was verified. 本机版本。14-page arXiv v1 PDF, dated 27 September 2026. SHA-256 a915fdeb5f71269cf3e4a51d681004056f0da2caa552440731c6c178c4feaf75。 [主来源](https://arxiv.org/abs/2609.33067)
-- 定位。physical PDF pp. 1–14
-- 构件候选。No present skill use: the source studies arithmetic-progressions in subset sums of the binary recurrence X_(n+1)=2X_n+u_n, which does not by itself instantiate the existing random-permutation subset-sum interfaces.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。SHA-256 and 14-page count were recomputed; local metadata and first page agree with the arXiv v1 record. Next gate: read and check the lower-bound and almost-sure upper-bound proofs, then define a reusable recurrence/subset-sum input contract before creating a route.
+- 定位。Local arXiv:2609.33067v1 PDF: metadata identifies the title/authors and 14 pages; the prior exact review locates the record across physical pp. 1–14.
+- 构件候选。Candidate only: arithmetic progressions in subset sums generated by the specified random binary recurrence; no reusable recurrence/subset-sum input contract is installed.
+- 复核记录。2026-12-01T17:29:17+08:00。candidate。dependency。
+- 本次依据。Recomputed the frozen-manifest SHA-256 on the exact T PDF. The item remains a v1 preprint with no verified journal relation, and no proof slice is consumed by an installed route.
 
 ### R080 · Menger’s Theorem
 
@@ -263,20 +268,19 @@
 ### R103 · Sets with Few Subset Sums
 
 - 原件。arXiv:2605.05498 本机版本。arXiv v2 SHA-256 e1f2e63f37042ad5ee964997854c0279ca164720b53e1c8359bfbcfe67d995a7。 [主来源](https://arxiv.org/abs/2605.05498)
-- 定位。PDF p. 1: title, authors and arXiv-v2 identifier.
-- 构件候选。Additive-combinatorial structure of sets with few subset sums; no transfer to the installed permutation subset-sum model is established.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。Rehashed exact T PDF (447619 bytes). No canonical source card, accepted proof slice, or version-equivalence record for this preprint was found.
+- 定位。Local arXiv:2605.05498v2 PDF: metadata identifies the title/authors and 24 pages; the prior exact review locates title, authors, and version on physical p. 1.
+- 构件候选。Candidate only: additive-combinatorial structure of sets with few subset sums. No transfer to the installed random-permutation subset-sum model is established.
+- 复核记录。2026-12-01T17:29:17+08:00。candidate。dependency。
+- 本次依据。Recomputed the frozen-manifest SHA-256 on the exact T PDF. No canonical source card, accepted proof slice, or version-equivalence record connects this preprint to the installed route, so no result is adopted.
 - 相关技能。[probability-permutation-subset-sums](../../../probability-permutation-subset-sums/SKILL.md)。
 
 ### R105 · A Natural Extension of the BK Inequality
 
 - 原件。arXiv:1905.02883 本机版本。arXiv v1, 8 May 2019 SHA-256 e668fd8a1ff82e50b9c0f5c829886edc68c9ff5a3a40eb90cd415eee5716b613。 [主来源](https://arxiv.org/abs/1905.02883)
 - 定位。PDF p. 1: arXiv header, title, authors and abstract.
-- 构件候选。An extension of disjoint occurrence to the maximum number of disjointly occurring events in a product probability space; it does not automatically supply a determinantal-dependence statement.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。Rehashed exact T PDF (103069 bytes). No accepted canonical BK source card or proof-slice review was found for this exact v1 preprint.
-- 相关技能。[probability-determinantal-dependence](../../../probability-determinantal-dependence/SKILL.md)。
+- 构件候选。Maximum disjoint occurrence over product probability spaces. The installed determinantal and spanning-tree routes require separate transfer hypotheses.
+- 复核记录。2026-12-01T17:29:17+08:00。candidate。dependency。
+- 本次依据。The exact 103069-byte arXiv v1 file was rehashed. No actual source-specific proof slice has been admitted by the installed dependent-event route.
 
 ### R106 · Erratum to: Wireless three-hop networks with stealing II: exact solutions through boundary value problems
 
@@ -373,10 +377,10 @@
 ### R044 · Necklaces, subset sums, and cyclic permutations
 
 - 原件。Robert Dougherty-Bliss and Sergi Elizalde, arXiv:2603.15830v2 (2026); no journal version verified. 本机版本。arXiv:2603.15830v2 [math.CO], 21 April 2026; 26 physical PDF pages. SHA-256 5176d4eb2256d32d39a7e94029df64f43caeab02b8f4d2b176109148786c3153。 [主来源](https://arxiv.org/abs/2603.15830)
-- 定位。Physical PDF p. 1 (title, abstract, introduction); formulas and proofs are within pp. 2–26.
-- 构件候选。Candidate combinatorial enumeration result: congruence-restricted subset sums, necklaces, cyclic permutations, and q-ary extensions. No existing callable route consumes a proof from this preprint.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。T hash rechecked; arXiv version line and title page read. Preprint-only status retained because no formal published version or exact consumed proof was verified.
+- 定位。Local arXiv:2603.15830v2 PDF: metadata identifies the title/authors and 26 pages; prior exact review locates title and abstract on physical p. 1.
+- 构件候选。Candidate only: congruence-restricted subset-sum enumeration involving necklaces and cyclic permutations; no installed route has an actual source-specific proof use.
+- 复核记录。2026-12-01T17:29:17+08:00。candidate。dependency。
+- 本次依据。Recomputed the frozen-manifest SHA-256 on the exact T PDF. This is an arXiv v2 preprint; no published-version relation or accepted local proof slice was established, so no theorem is adopted.
 
 ### R045 · Vertex Isoperimetric Inequalities for a Family of Graphs on Z^k
 
@@ -472,11 +476,13 @@
 ### R101 · Local probabilities for random permutations without long cycles
 
 - 原件。Electronic Journal of Combinatorics 23(1) (2016), #P1.58, DOI 10.37236/4758 本机版本。Published EJC article SHA-256 d4f34e1df64c4685d5a8681744c859e2beda5ff0ad1340d590732315e5a57506。 [主来源](https://doi.org/10.37236/4758)
-- 定位。PDF p. 1: authors, submitted/accepted/published dates and journal imprint.
-- 构件候选。Asymptotics for the probability that a uniform permutation has no cycle longer than r, in stated n/r regimes, via saddle-point/Dickman-function analysis.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。Rehashed exact T PDF (344758 bytes) and verified the published EJC identity. The installed permutation skill records a distinct 2015 Manstavičius--Petuchovas work as proof-pending/zero-credit; it has no accepted source card or checked proof slice for this 2016 article.
+- 核对来源。 [主来源](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v23i1p58)
+- 定位。Published EJC PDF, 25 pages; prior exact review identifies the authors, submission/acceptance/publication information, journal imprint, and DOI on physical p. 1.
+- 版本与引用。Published citation for local probabilities of uniform permutations with no cycle longer than a specified bound.
+- 复核记录。2026-12-01T17:29:17+08:00。citation。citation。
+- 本次依据。Exact local journal edition agrees with the publisher item in title, authors, volume and article number. The route does not consume a theorem from this particular article.
 - 相关技能。[probability-permutation-subset-sums](../../../probability-permutation-subset-sums/SKILL.md)。
+- 复核处置。2026-12-01T17:29:17+08:00。citation-only。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
 
 ### R107 · An Extremal Graph Problem on a Grid and an Isoperimetric Problem for Polyominoes
 
@@ -521,9 +527,11 @@
 
 - 原件。Jan R. Magnus, Econometric Theory 1(2) (1985), 179–191, doi:10.1017/S0266466600011129. 本机版本。Journal-style PDF, 13 physical pages. SHA-256 2d6ffada7fb5c8c703e4c962fec5a88a5c0502c83eacab9b3762d3150c76dd36。 [主来源](https://doi.org/10.1017/S0266466600011129)
 - 定位。PDF pp. 1–2 (simple-eigenvalue differentiability setup); no proof slice is consumed.
-- 构件候选。Citation for local perturbation formulae at a normalized simple eigenpair only.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。SHA and bibliographic identity were verified, but no exact-hash installed source binding or reviewed theorem-to-tool interface was found. Multiple/defective eigenvalues and numerical conditioning are not covered by this candidate record.
+- 版本与引用。Published reference on matrix differentiation. The current simple-eigenpair derivative tool has its own stricter interface.
+- 复核记录。2026-12-01T17:29:17+08:00。citation。citation。
+- 本次依据。The local 758359-byte text was rehashed and matches the frozen copy. No installed method uses this exact source.
+- 相关技能。[probability-spectral-perturbation-certificates](../../../probability-spectral-perturbation-certificates/SKILL.md)。
+- 复核处置。2026-12-01T17:29:17+08:00。citation-only。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
 
 ### R051 · The Spectral Variation of Pencils of Matrices
 
@@ -864,10 +872,11 @@
 ### R017 · The Markov Renewal Theorem and Related Results
 
 - 原件。Gerold Alsmeyer, Markov Processes and Related Fields 3 (1997), 103–127. 本机版本。Author manuscript, 22 physical pages. SHA-256 18ba5fdd197d4a007d7b4f50b4f4570f7a169fdf2e12682c19dd89d708e326cd。 [主来源](https://www.uni-muenster.de/Stochastik/Arbeitsgruppen/Alsmeyer/)
-- 定位。PDF pp. 1–2 (abstract and hypotheses); theorem/proof not consumed by an installed route.
-- 构件候选。Potential Markov-renewal convergence and coupling route, conditional on its exact drift, recurrence, and nonlattice hypotheses.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。The T file SHA is exact. The installed renewal skill expressly leaves the Markov-renewal-kernel route without an accepted portable interface, and no exact-hash source binding was found; the abstract cannot authorize adoption.
+- 定位。Local author manuscript, physical pp. 1–2: abstract and Markov-renewal setup; 22 physical pages. SHA-256 rechecked against the frozen R017 row.
+- 构件候选。Potential Markov-renewal convergence route: a Markov random walk with positive drift and a Harris-recurrent driving chain is treated through ladder variables, stationary delay, and coupling. This is not a portable theorem for an arbitrary renewal or queue model.
+- 复核记录。2026-12-01T17:29:17+08:00。candidate。dependency。
+- 本次依据。The current installed skill explicitly marks G10.05 as a zero-source gap, and its accepted-scope index/evidence index contains no Alsmeyer binding. The PDF is an author manuscript rather than a publisher copy; the inherited MPRF 3 (1997), 103–127 citation has not been text-matched to an official publication copy in this audit. Therefore no theorem interface, citation use, or publication-equivalence claim is adopted. Blocker: exact modulating state, transition kernel, drift/recurrence/nonlattice hypotheses, and theorem conclusion must be bound to a reviewed source slice before use.
+- 相关技能。[probability-renewal-palm-coupling](../../../probability-renewal-palm-coupling/SKILL.md)。
 
 ### R019 · Two Queues with Alternating Service and Switching Times
 
@@ -882,10 +891,12 @@
 ### R022 · On Coupling Epoch for Renewal Times
 
 - 原件。Galina A. Zverkina, arXiv:2110.08609v1, 2021. 本机版本。arXiv:2110.08609v1, 10 physical pages. SHA-256 25fe9fe2551a890c1c63e3ea5ffbab7f89ef711f98b5690a50846d8a18cbf112。 [主来源](https://arxiv.org/abs/2110.08609)
-- 定位。PDF pp. 1–2 (renewal-process setup and proposed coupling objective).
-- 构件候选。Prospective renewal-time coupling construction; exact moment and coupling hypotheses remain to be audited.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。The source PDF and SHA were verified. No installed source binding or reviewed proof slice was found, so the abstract-level description does not support the renewal/Palm skill's exact-convergence claims.
+- 核对来源。 [主来源](https://arxiv.org/abs/2110.08609v1)
+- 定位。arXiv:2110.08609v1, physical pp. 1–2: setup, total-variation target, and stated positive-density/two-moment assumptions; 10 physical pages. SHA-256 rechecked against the frozen R022 row.
+- 构件候选。Potential coupling-epoch construction for two absolutely continuous renewal processes; the local paper assumes positive density and at least two finite gap moments. Its claimed regenerative-process transfer remains source-specific and unreviewed here.
+- 复核记录。2026-12-01T17:29:17+08:00。candidate。dependency。
+- 本次依据。Official arXiv metadata identifies only v1 (16 Oct 2021, 10 pages). No exact-hash source card, accepted-scope entry, or current method interface cites this preprint; the installed skill's admitted G12.03 is a different exact-sampling construction. Thus no proof slice was consumed. Blocker: audit the coupling-time construction and all conditions needed for any weak/TV transfer, then bind the resulting precise statement to a reviewed source card.
+- 相关技能。[probability-renewal-palm-coupling](../../../probability-renewal-palm-coupling/SKILL.md)。
 
 ### R023 · Correction: SDEs with Oblique Reflections on Nonsmooth Domains
 
@@ -901,9 +912,10 @@
 
 - 原件。R. Arratia, L. Goldstein, and L. Gordon, Annals of Probability 17(1) (1989), 9–25, doi:10.1214/aop/1176991491. 本机版本。Journal reprint, 17 physical pages. SHA-256 2e6b4c8ae61ddd723ec3ffe6d196bd89159dc056da6519cd79f2f8a05fc7f7a8。 [主来源](https://doi.org/10.1214/aop/1176991491)
 - 定位。PDF pp. 1–2 (abstract and dependent-event Poisson-approximation scope); no proof slice is consumed.
-- 构件候选。Potential Chen–Stein total-variation bounds for a declared dependency structure.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。The local SHA and formal identity were checked. Existing skills may cite related Poisson methods, but none binds this exact PDF with an audited theorem interface; first/second moments alone are not a transferable certificate without the paper's dependency hypotheses.
+- 版本与引用。Published reference on Chen–Stein Poisson approximation for dependent indicators.
+- 复核记录。2026-12-01T17:29:17+08:00。citation。citation。
+- 本次依据。The local 1224312-byte text was rehashed and matches the frozen copy. No current tool binds the three Chen–Stein approximation quantities to this source.
+- 复核处置。2026-12-01T17:29:17+08:00。citation-only。-。
 
 ### R028 · Polling Models: From Theory to Traffic Intersections
 
@@ -926,10 +938,12 @@
 ### R054 · Lorden's Inequality and Coupling Method for Backward Renewal Process
 
 - 原件。G. A. Zverkina, arXiv:1706.00922v1 (2017); no journal version verified. 本机版本。arXiv:1706.00922v1 [math.PR], stamped 3 June 2017; title page dated 21 June 2021; 11 physical PDF pages. SHA-256 676720ee8076890834ffa11786b1bc8f6e706d01b6db99983321442faea895a0。 [主来源](https://arxiv.org/abs/1706.00922)
-- 定位。Physical PDF p. 1 (abstract and regenerative-process setup); coupling construction and bounds continue through p. 11.
-- 构件候选。Candidate renewal-coupling bound for total-variation convergence of backward renewal processes; no installed route consumes an exact proof from this preprint.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。T hash, arXiv version line, and the anomalous title-page date were independently recorded; preprint remains non-callable.
+- 核对来源。 [主来源](https://arxiv.org/abs/1706.00922v1)
+- 定位。arXiv:1706.00922v1, physical pp. 1–2: abstract, regenerative setup, and the displayed Lorden bound; PDF header is 3 Jun 2017 while its title page says 21 Jun 2021; 11 physical pages. SHA-256 rechecked against the frozen R054 row.
+- 构件候选。Potential Lorden-bound/coupling route for total-variation convergence of a backward-renewal process and related regenerative models; it is distinct from the separately documented 1704.04808 Zverkina non-entry.
+- 复核记录。2026-12-01T17:29:17+08:00。candidate。dependency。
+- 本次依据。Official arXiv metadata identifies only v1 (3 Jun 2017, 11 pages), with no journal reference. The current skill has no exact-hash binding to this work and excludes a different Zverkina preprint from positive use; that scoped finding neither validates nor invalidates this paper. No proof slice was consumed. Blocker: independently audit the stated coupling, moment/density hypotheses, and rate claim before a source-specific interface can be admitted.
+- 相关技能。[probability-renewal-palm-coupling](../../../probability-renewal-palm-coupling/SKILL.md)。
 
 ### R057 · Hammersley's Process with Sources and Sinks
 
@@ -1026,11 +1040,13 @@
 ### R104 · Stable transports between stationary random measures
 
 - 原件。Electronic Journal of Probability 21 (2016), DOI 10.1214/16-EJP4237; preprint arXiv:1504.02965 本机版本。arXiv:1504.02965v2 SHA-256 e502e09949f2f4c13b7b938af7340a1907e0d9baac5247a50fece8376c00ba40。 [主来源](https://arxiv.org/abs/1504.02965)
-- 定位。PDF p. 1: title, authors, abstract and stable constrained-density setup.
-- 构件候选。Translation-invariant transport kernels between ergodic stationary random measures of equal intensity, with the paper's stability and constrained-density assumptions.
-- 复核记录。2026-12-01T17:08:58+08:00。candidate。dependency。
-- 本次依据。Rehashed exact T PDF (2960107 bytes). The local item is a preprint; no accepted current source card establishes its proof slice or equivalence to the cited journal edition for a callable route.
+- 核对来源。 [主来源](https://arxiv.org/abs/1504.02965v2)
+- 定位。Local EJP-formatted PDF, physical pp. 1–2: title/abstract, arXiv:1504.02965v2, and stated Theorems 4.8–4.9; 25 physical pages. SHA-256 rechecked against the frozen R104 row.
+- 版本与引用。Same-work metadata only: for jointly stationary ergodic random measures of equal finite positive intensity, the paper develops stable constrained transport densities and a translation-covariant transport construction yielding a Palm shift-coupling. It is not an adopted general Palm or renewal interface.
+- 复核记录。2026-12-01T17:29:17+08:00。version-only。citation。
+- 本次依据。Official arXiv metadata matches the local v2 identity and records the journal reference Electron. J. Probab. 21 (2016), paper 51, 25 pp., DOI 10.1214/16-EJP4237; the local PDF says it supersedes arXiv v2. This establishes bibliographic same-work metadata only. The installed skill instead cites a Holroyd–Peres unit-intensity extra-head result for its accepted Palm route and has no Haji-Mirsadeghi–Khezeli source card or accepted interface. No proof slice was consumed; applicability beyond the exact stationary/ergodic/equal-intensity framework remains open.
 - 相关技能。[probability-renewal-palm-coupling](../../../probability-renewal-palm-coupling/SKILL.md)。
+- 复核处置。2026-12-01T17:29:17+08:00。version-relation-reviewed。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 
 ### R109 · On the Markov Renewal Theorem
 

@@ -638,7 +638,7 @@
     {
       "name": "math-euclidean-ball-maximal",
       "title": "中心欧式球极大算子",
-      "description": "研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及低方差、临界近邻或球面大质量见证的完整观察并集。对有限原子可核对原子数、仿射分支和正交盒支撑。给定有限来源球列表时，可复核分数刺穿、来源开球相交图及局部预算。",
+      "description": "研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及低方差、临界近邻或球面大质量见证的完整观察并集。对有限原子可核对原子数、仿射分支和正交盒支撑。给定有限来源球列表时，可复核分数刺穿、来源开球相交图、多尺度小团簇与来源质量预算。",
       "category": "research-specialists",
       "path": "skills/math-euclidean-ball-maximal/SKILL.md",
       "specialty": "analysis-geometry-pde",
@@ -650,7 +650,7 @@
     {
       "name": "math-euler-constant-irrationality",
       "title": "欧拉常数无理性",
-      "description": "研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、素数单元与 Farey 零输出，也处理 Padé、调和输出格、逆矩保持、奇数乘数和特殊函数取值转移。",
+      "description": "研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、素数单元与 Farey 零输出，也处理相邻 Todd 短移位、局部素数幂清除、Padé、调和输出格、逆矩保持、奇数乘数和特殊函数取值转移。",
       "category": "research-specialists",
       "path": "skills/math-euler-constant-irrationality/SKILL.md",
       "specialty": "euler-gamma-pade",
