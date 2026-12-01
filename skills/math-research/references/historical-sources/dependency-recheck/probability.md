@@ -103,6 +103,10 @@
 - 其余依赖。No missing dependency for the stated H05 exchangeable-Hoeffding interface; any extension to Bernstein, tensor/matrix, different centering, or general dependence needs a separate proof。
 - [主来源 1](https://arxiv.org/abs/2608.04900)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Scoped preprint proof reread: the permutation/Hamming-slice reduction and hypergeometric martingale establish the stated finite-population weighted MGF bound only for exchangeable X_i in [-1,1] centered by the population mean. no Bernstein extension follows therefrom.。版本 arXiv:2608.04900v2 (29 Sep 2026)。页码或卷页 14。 [主来源](https://arxiv.org/abs/2608.04900)
+
 ## A short operator proof of Hoeffding inequalities for Markov chains
 
 - 原件 728e0a8fa8c27bffc107612988c991770cf36861734152025fb5a6f299dc9beb。arXiv:2609.23098v1 (2026-09-19; 16 local PDF pages)。物理页 1, 3, 4, 5, 6, 7, 13, 14。
@@ -715,6 +719,10 @@
 - 已采用构件。偶数阶、相邻成对基的可行权重反射和精确系数。 [probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/references/even-count-moment-reflection.md)
 - 其余依赖。For use beyond the primitive, prove the target basis is dual feasible and establish any requested ordering/connectedness or endpoint claim independently; do not infer equality of reflected objective values.
 - [主来源 1](https://arxiv.org/abs/2609.25595) · [主来源 2](https://doi.org/10.48550/arXiv.2609.25595) · [主来源 3](https://doi.org/10.1007/s10959-026-01487-4)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Direct interior even-k adjacent-pair support-basis reflection. reread pp.1-3/Theorem 1 proof, retaining the positive fractional weight factor rather than objective-value symmetry.。版本 arXiv:2609.25595v1 (2026-09-22), 4-page preprint。页码或卷页 4。 [主来源](https://arxiv.org/abs/2609.25595v1)
 
 ## Remarks on Viscosity Super-Solutions of Quasi-Variational Inequalities
 

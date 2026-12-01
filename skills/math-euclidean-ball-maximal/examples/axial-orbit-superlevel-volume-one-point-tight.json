@@ -1,0 +1,21 @@
+{
+  "axial_dimension": 0,
+  "transverse_dimension": 3,
+  "atoms": [
+    {
+      "axial": [],
+      "transverse_radius": 0,
+      "mass": 1
+    }
+  ],
+  "tau": 1,
+  "whole_space_radius_bound": 1,
+  "radius_squared_cutoff": 1,
+  "cap_precision_bits": 32,
+  "upper_subdivisions": 12,
+  "max_leaf_blocks": 32,
+  "inside_witness_squared_radii": [
+    "1/16",
+    "1046529/1048576"
+  ]
+}

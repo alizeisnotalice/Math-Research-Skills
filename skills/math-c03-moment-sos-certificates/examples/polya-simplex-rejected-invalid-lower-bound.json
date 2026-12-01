@@ -1,0 +1,14 @@
+{
+  "variables": 2,
+  "terms": [
+    {"exponents": [2, 0], "coefficient": "1"},
+    {"exponents": [1, 1], "coefficient": "-1"},
+    {"exponents": [0, 2], "coefficient": "1"}
+  ],
+  "multiplier_exponent": 3,
+  "coefficient_requirement": "strict_positive",
+  "lower_bound_certificate": {
+    "lambda": "1/4",
+    "multiplier_exponent": 5
+  }
+}

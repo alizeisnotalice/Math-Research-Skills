@@ -47,6 +47,8 @@ description: 构建或核验矩与 SOS 层级，检查正多项式证书、截�
 
 ## 文献复核采用的构件
 
+对单纯形上的齐次有理多项式可用 [Pólya 系数证书](references/polya-simplex-coefficients.md)验证乘子展开。若要调用 Powers–Reznick 的定量门槛，先用有限证书给出严格正下界。
+
 - [Exact SDP for piecewise SOS-convex moment optimization](references/piecewise-sos-convex-moment-sdp.md)
 
 - [Robust-PMI flat-extension gate](references/robust-pmi-flat-extension.md)：仅在已解的鲁棒 PMI 松弛上，用有理矩阵精确核对 Theorem 4.11 的 FEC、阶数和已证明假设；不能由秩相等代替 SDP、局部化约束或原子提取。

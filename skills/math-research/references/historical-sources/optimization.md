@@ -20,6 +20,10 @@
 - 邻近材料。Refines the e-convex DC-duality framework using its delta/epigraph construction.。
 - 适用范围。Scope remains designated evenly-convex classes and qualifications; no finite generic routine was extracted.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context-only。版本 arXiv:2503.20931v1。页码或卷页 25。 [主来源](https://arxiv.org/abs/2503.20931)
+
 ## A Set-Valued Convex Multiplier Rule
 
 - 原件 e85ae062c3d6f43b3bc572319fff7f1b1790117bb29e86b1f9c1fd54a5fa4c32。arXiv:2401.07536v1, 2024-01-15。物理页 6。
@@ -517,6 +521,10 @@
 - 适用范围。The source-specific vector/linear-inequality certificate must be constructed and verified. Objective exactness must not be reported as rank-one recovery or unique combinatorial solution.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued QAP exactness context. no operative C01 theorem or proof step depends on it.。版本 arXiv:2409.08802v2 (15 Oct 2024)。页码或卷页 26。 [主来源](https://arxiv.org/abs/2409.08802)
+
 ## Invariant semidefinite programs
 
 - 原件 65e42f19d2b8451270b09f138be11488921252c2b8eb3dc0c7171c1ff018a9ef。arXiv:1007.2905v2, 22 November 2010, 51 physical pages。物理页 1, 2。
@@ -556,6 +564,10 @@
 - 已有技能。The proposed relaxation deliberately drops selected equality constraints from chordal conversion, so it can be cheaper and potentially weaker than the parent SDP.。
 - 适用范围。Reported numerical agreement in power-flow instances is not exactness proof. The graph sparsity, retained constraints and OPF model determine the bound direction.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued adjacent OPF chordal-conversion context. no operative C01 theorem or proof step depends on it.。版本 arXiv:1308.6718v2 (6 Dec 2013). published IEEE Transactions on Power Systems 29(4) (2014), 1855-1863, DOI 10.1109/TPWRS.2013.2294479。页码或卷页 17。 [主来源](https://doi.org/10.1109/TPWRS.2013.2294479)
 
 ## A Copositive Formulation of the Stability Number of Infinite Graphs
 
@@ -632,6 +644,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. Its numerical data-interpolation algorithm has coercivity and strict-convexity conclusions under the univariate Lukacs representation, while multivariate output is approximate after perturbation. C03 has no interpolation-data solver and does not rely on these numerical convergence claims.。版本 Archived arXiv:1812.02444v5 (2020-03-16), 23 physical pages. Published as Despres and Herda, SIAM Journal on Numerical Analysis, doi:10.1137/19M1273955.。页码或卷页 23。 [主来源](https://doi.org/10.1137/19M1273955)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. Its numerical data-interpolation algorithm has coercivity and strict-convexity conclusions under the univariate Lukacs representation, while multivariate output is approximate after perturbation. C03 has no interpolation-data solver and does not rely on these numerical convergence claims.。版本 Archived arXiv:1812.02444v5 (2020-03-16), 23 physical pages. Published as Despres and Herda, SIAM Journal on Numerical Analysis, doi:10.1137/19M1273955.。页码或卷页 23。 [主来源](https://doi.org/10.1137/19M1273955)
+
 ## Disjunctive Sum of Squares
 
 - 原件 6e6581b0fab0b52347c7ec6e7bc00a2ee8cad7f51cc79a383625bde81ae81c4c。2026 manuscript, 45 physical pages。物理页 1, 8, 14, 25, 26, 29。
@@ -650,6 +666,10 @@
 
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3 and the stated minimal-degree theorem. Its low-rank conclusion assumes a nondegenerate irreducible real projective variety of minimal degree with dense real points. C03 has no projective-variety or minimal-degree route and does not use this theorem.。版本 Archived arXiv:1606.04387v2 (2017-03-04), 16 physical pages. Published as Blekherman, Plaumann, Sinn and Vinzant, International Mathematics Research Notices 2019(1), 33-54, doi:10.1093/imrn/rnx113.。页码或卷页 16。 [主来源](https://doi.org/10.1093/imrn/rnx113)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3 and the stated minimal-degree theorem. Its low-rank conclusion assumes a nondegenerate irreducible real projective variety of minimal degree with dense real points. C03 has no projective-variety or minimal-degree route and does not use this theorem.。版本 Archived arXiv:1606.04387v2 (2017-03-04), 16 physical pages. Published as Blekherman, Plaumann, Sinn and Vinzant, International Mathematics Research Notices 2019(1), 33-54, doi:10.1093/imrn/rnx113.。页码或卷页 16。 [主来源](https://doi.org/10.1093/imrn/rnx113)
 
 ## Positive Semidefinite and Sum of Squares Biquadratic Polynomials
@@ -679,6 +699,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only. Re-read local pp. 1-2 and 7-8: basis-updated DSOS/SDSOS LP/SOCP bounds are monotone, while strict improvement needs the theorem's positive-definite iterate and strict-gap hypotheses and finite convergence is not established. C03 has no basis-pursuit LP/SOCP routine or invocation of these claims.。版本 Local arXiv:1510.01597v2 (2016-01-29. 26 physical pages), A. A. Ahmadi and G. Hall, Sum of Squares Basis Pursuit with Linear and Second Order Cone Programming, Contemporary Mathematics 685 (2017), 27-53.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1510.01597)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only. Re-read local pp. 1-2 and 7-8: basis-updated DSOS/SDSOS LP/SOCP bounds are monotone, while strict improvement needs the theorem's positive-definite iterate and strict-gap hypotheses and finite convergence is not established. C03 has no basis-pursuit LP/SOCP routine or invocation of these claims.。版本 Local arXiv:1510.01597v2 (2016-01-29. 26 physical pages), A. A. Ahmadi and G. Hall, Sum of Squares Basis Pursuit with Linear and Second Order Cone Programming, Contemporary Mathematics 685 (2017), 27-53.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1510.01597)
+
 ## Sum of squares certificates for stability of planar, homogeneous, and switched systems
 
 - 原件 ab2f4957bd31b1b1e3e984b7482db643c21c93c6ed8864487ca27c586d1f0787。2017 manuscript, 12 physical pages。物理页 1, 4, 5, 6。
@@ -689,6 +713,10 @@
 
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: SOS Lyapunov converse statements require the paper's homogeneous, planar, or switched-system hypotheses and do not provide a generic C03 positivity certificate.。版本 local 2017 manuscript. IEEE Transactions on Automatic Control 62(10), 5269-5274 (2017), DOI 10.1109/TAC.2016.2647253。页码或卷页 12。 [主来源](https://doi.org/10.1109/TAC.2016.2647253)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: SOS Lyapunov converse statements require the paper's homogeneous, planar, or switched-system hypotheses and do not provide a generic C03 positivity certificate.。版本 local 2017 manuscript. IEEE Transactions on Automatic Control 62(10), 5269-5274 (2017), DOI 10.1109/TAC.2016.2647253。页码或卷页 12。 [主来源](https://doi.org/10.1109/TAC.2016.2647253)
 
 ## Sum of Squares Submodularity
@@ -718,6 +746,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only. Re-read local pp. 4-6: TH1 exactness is ideal/level dependent and the moment-matrix representation requires quotient-basis and truncation hypotheses. C03 contains no linked component or operational step that invokes this source. The archive paper has four authors, and the earlier heading for this SHA has been corrected to its binary-matroid and cuts title.。版本 Local arXiv:0907.4518v2 (2010-10-15. 23 physical pages): J. Gouveia, M. Laurent, P. A. Parrilo, R. Thomas, A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs, Mathematical Programming 133 (2012), doi:10.1007/s10107-010-0425-z.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s10107-010-0425-z)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only. Re-read local pp. 4-6: TH1 exactness is ideal/level dependent and the moment-matrix representation requires quotient-basis and truncation hypotheses. C03 contains no linked component or operational step that invokes this source. The archive paper has four authors, and the earlier heading for this SHA has been corrected to its binary-matroid and cuts title.。版本 Local arXiv:0907.4518v2 (2010-10-15. 23 physical pages): J. Gouveia, M. Laurent, P. A. Parrilo, R. Thomas, A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs, Mathematical Programming 133 (2012), doi:10.1007/s10107-010-0425-z.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s10107-010-0425-z)
+
 ## A Branch and Bound Algorithm for Multiobjective Optimization Problems Using General Ordering Cones
 
 - 原件 4734890e4114b7ab7d48510597280942c3e5bc243634d0550d55606119e3e9a2。Undated manuscript, 23 physical pages; received/accepted fields are blank。物理页 1, 2。
@@ -738,6 +770,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Active specialized C04 route: for max_x min_{k in [K]} f_k(x) over a polytope and finite convex candidate family, G2B2 uses piecewise-linear envelopes, LP node bounds, and a convex-maximization separation oracle to prove finite epsilon termination. It does not cover compact ambiguity sets without the separate oracle analysis.。版本 Archived arXiv:1911.08719v1 (2019-11-20).。页码或卷页 23。 [主来源](https://arxiv.org/abs/1911.08719v1)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Active specialized C04 route: reread local p.1 abstract. For a polytope and finite convex candidate family, G2B2 uses piecewise-linear envelopes, LP node bounds, and a convex-maximization separation oracle for finite epsilon termination. compact ambiguity sets need separate oracle analysis.。版本 Archived arXiv:1911.08719v1 (2019-11-20).。页码或卷页 23。 [主来源](https://arxiv.org/abs/1911.08719v1)
+
 ## Adaptive Improvements of Multi-Objective Branch and Bound
 
 - 原件 83bd4ae20d216ff0669ff81e9e68edd1770d42f2355374c25c40b8804200a10d。arXiv:2312.12192v1, 2023-12-19, 29 physical pages。物理页 1, 5, 7。
@@ -757,6 +793,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Active C04 route: on a compact feasible region with weakly convex objective, ellipsoidal bisection and the Theorem 3.1 affine underestimate provide a convex-relaxation lower bound. Its convergence needs the stated shrinking ellipsoid and relaxation assumptions.。版本 Archived arXiv:0912.1673v1 (2009-12-09). published SIAM Journal on Optimization 20(2) (2009), 740-758, DOI 10.1137/080729165.。页码或卷页 19。 [主来源](https://doi.org/10.1137/080729165)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Active C04 route: reread local pp.1 and 3. On a compact feasible region with weakly convex objective, ellipsoidal bisection and Theorem 3.1's affine underestimate provide a convex-relaxation lower bound. convergence needs the stated shrinking-ellipsoid and relaxation assumptions.。版本 Archived arXiv:0912.1673v1 (2009-12-09). version of record SIAM Journal on Optimization 20(2) (2009), 740-758, DOI 10.1137/080729165.。页码或卷页 19。 [主来源](https://doi.org/10.1137/080729165)
 
 ## Augmenting Bi-objective Branch and Bound by Scalarization-Based Information
 
@@ -794,6 +834,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Active specialized C04 route: decision-space BnB for bounded BOMILP uses nodewise dual Pareto bounds, fathoming, presolve, and gap measures to enumerate Pareto solutions. It is not a scalar global-optimization certificate or a generic multiobjective rate.。版本 Archived author manuscript dated 2020-10-20 (38 pages). published INFORMS Journal on Computing 34(2) (2022), 909-933, DOI 10.1287/ijoc.2021.1092.。页码或卷页 38。 [主来源](https://doi.org/10.1287/ijoc.2021.1092)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Active specialized C04 route: reread local pp.1 and 7. Decision-space BnB for bounded BOMILP uses nodewise dual Pareto bounds, fathoming, presolve, and gap measures to enumerate Pareto solutions. it is not a scalar global-optimization certificate or generic rate.。版本 Archived author manuscript dated 2020-10-20 (38 pages). version of record INFORMS Journal on Computing 34(2) (2022), 909-933, DOI 10.1287/ijoc.2021.1092.。页码或卷页 38。 [主来源](https://doi.org/10.1287/ijoc.2021.1092)
+
 ## Branch-and-Bound Performance Estimation Programming: A Unified Approach
 
 - 原件 6e660372e6874d0a65bf7de46798ddd9ce5def84b747770904b82df2ff6d263a。2022 manuscript, 69 physical pages。物理页 1, 3, 4。
@@ -805,6 +849,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Active specialized C04 route: BnB-PEP encodes first-order-method design as a nonconvex QCQP and uses customized spatial BnB to certify global optimality, conditional on the exact QCQP encoding and valid relaxations. empirical speedups are not a generic BnB guarantee.。版本 Archived 2022 manuscript (69 pages). published as Mathematical Programming 204 (2024), 567-639, DOI 10.1007/s10107-023-01973-1.。页码或卷页 69。 [主来源](https://doi.org/10.1007/s10107-023-01973-1)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Active specialized C04 route: reread local p.1 abstract. BnB-PEP encodes method design as a nonconvex QCQP and claims certified global optimality only under its exact QCQP encoding and valid customized relaxations. empirical speedups are not a generic BnB guarantee.。版本 Archived 2022 manuscript (69 pages). version of record Mathematical Programming 204 (2024), 567-639, DOI 10.1007/s10107-023-01973-1.。页码或卷页 69。 [主来源](https://doi.org/10.1007/s10107-023-01973-1)
 
 ## Branch-and-Bound Solves Random Binary IPs in Polytime
 
@@ -842,6 +890,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Active C04 complexity-boundary source: Theorem 1 constructs lot-sizing instances requiring exponentially many nodes for general split-disjunction BnB, despite a separate polynomial dynamic-programming solution. it does not give an instancewise stopping bound.。版本 Archived arXiv:2112.03965v1 (2021-12-07).。页码或卷页 6。 [主来源](https://arxiv.org/abs/2112.03965v1)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Active C04 complexity-boundary source: reread local p.3, Theorem 1. Its specified lot-sizing family requires at least 2^(n/2)-1 leaves for general split-disjunction BnB, despite the separate dynamic-programming solution. it is not an instancewise stopping bound.。版本 Archived arXiv:2112.03965v1 (2021-12-07).。页码或卷页 6。 [主来源](https://arxiv.org/abs/2112.03965v1)
+
 ## Lower Bounds on the Size of General Branch-and-Bound Trees
 
 - 原件 12964b7ec923eda995af2cb0a6464b5659fd6da4c26cc4b3e62f281fc5004a2f。arXiv:2103.09807v2, 2022-01-19, 20 physical pages。物理页 1, 3, 12。
@@ -853,6 +905,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Active C04 complexity-boundary source: its proof-tree model with integer split disjunctions yields constructed packing, set-cover, and TSP families with exponential general-BnB size. the reread Proposition 1/Lemma 8 route is existential and does not bound arbitrary solver runs or cut-enhanced models.。版本 Archived arXiv:2103.09807v2 (2022-01-19).。页码或卷页 20。 [主来源](https://arxiv.org/abs/2103.09807v2)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Active C04 complexity-boundary source: reread local p.12, Proposition 1 and Lemma 8. The general integer-split proof-tree model has constructed packing instances with exponential lower bounds. this is existential and does not bound arbitrary solver runs or cut-enhanced models.。版本 Archived arXiv:2103.09807v2 (2022-01-19).。页码或卷页 20。 [主来源](https://arxiv.org/abs/2103.09807v2)
 
 ## On Statistical Learning of Branch and Bound for Vehicle Routing Optimization
 
@@ -889,6 +945,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Active C04 complexity-boundary source: for compact ILPs and general disjunction (stabbing-plane) BnB, quasi-feasible monotone interpolation yields a sub-exponential lower bound in encoding length. The reread proof applies to its proof-system model, not ordinary variable-branching runtime certification.。版本 Archived arXiv:2308.04320v2 (2023-09-12).。页码或卷页 22。 [主来源](https://arxiv.org/abs/2308.04320v2)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Active C04 complexity-boundary source: reread local p.1 abstract. For compact integer programs with general-disjunction (stabbing-plane) BnB, quasi-feasible monotone interpolation yields a sub-exponential lower bound in encoding length. it is a proof-system result, not ordinary variable-branching runtime certification.。版本 Archived arXiv:2308.04320v2 (2023-09-12).。页码或卷页 22。 [主来源](https://arxiv.org/abs/2308.04320v2)
 
 ## The Hybridization of Branch and Bound with Metaheuristics for Nonconvex Multiobjective Optimization
 
@@ -1069,6 +1129,10 @@
 - 已有技能。A reusable exact method candidate is greedy feasible augmentation along a supplied Graver basis for separable convex integer objectives. For a fixed bimatrix A, the source asserts polynomial-time construction of G(A^(n)) and then polynomial solution of linear, separable-convex, distance, and stated weighted variants. The improvement proof uses a conformal decomposition and a best feasible integer line search. The bounded integer checker implements the exact line-search and conditional certificate interface.。
 - 适用范围。The polynomial guarantee fixes the bimatrix before n varies and assumes exact integer data, a valid finite feasible set or the source's separate unboundedness handling, the actual Graver basis construction, and a separable convex oracle. It does not license generic mixed-integer solver augmentation or a claim that a finite enumerated subset of directions is complete.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Actual source of graver-augmentation.md: pp.16–23 verify conformal decomposition/greedy augmentation/Theorem 3.11. pp.28–32 verify fixed-bimatrix n-fold restriction/Theorem 3.20.。版本 arXiv:0911.4191v2 [math.OC], 3 Dec 2009. Mixed Integer Nonlinear Programming (2012), pp. 559–593。页码或卷页 36。 [主来源](https://arxiv.org/abs/0911.4191v2)
 
 ## A Predictive Modular Approach to Constraint Satisfaction under Uncertainty, with Application to Glycosylation in Continuous Monoclonal Antibody Biosimilar Production
 

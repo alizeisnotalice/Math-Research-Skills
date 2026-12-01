@@ -1,0 +1,14 @@
+{
+  "axial_dimension": 0,
+  "transverse_dimension": 1,
+  "atoms": [
+    {"axial": [], "transverse_radius": "0", "mass": "1"}
+  ],
+  "tau": "1",
+  "inside_witness_squared_radii": ["1"],
+  "radius_squared_cutoff": "1",
+  "upper_subdivisions": 1,
+  "cap_precision_bits": 16,
+  "max_leaf_blocks": 1,
+  "domain": {"axial_lower": [], "axial_upper": [], "radial_lower": "1", "radial_upper": "2"}
+}

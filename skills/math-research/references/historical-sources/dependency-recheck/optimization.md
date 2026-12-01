@@ -63,6 +63,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The present math-l04-mathematical-programming-workflow contains an explicit Graver-augmentation certificate; the source's matrix-specific MIP augmentation is already tracked as P-d9b756f8eea5f023. Its Lemma 8/Theorem 9 require basis-path and universal-direction inputs rather than providing a black-box finite direction oracle.。定位。physical pp. 2--3, 10, 20--22; model scope, double-set warning, Lemma 8 and Theorem 9。全卷 25 页。后续条件。For a new use, certify the integer matrix, feasible basic path, universal MIP-Graver premise and all exact improving/feasible steps; do not infer a finite direction list merely from a finite double test set.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Proof reread: Lemma 2, Theorems 3 and 9. their finite test-set claims are not current L04 dependencies.。版本 arXiv:2507.08525v2 [math.OC], 29 Sep 2025。页码或卷页 25。 [主来源](https://arxiv.org/abs/2507.08525)
+
 ## Benders Decomposition with Partial Non-Anticipativity Relaxation for Multi-Stage Stochastic Clean Energy Transition Planning
 
 - 原件 17fc1b8f863c4b37e06857824ca506b7bcecf7674c71cc5439d8c5ecb5480708。Local 30-page PDF has no embedded arXiv version line; SHA-256 and page count were verified. Its title, authors, and abstract match the checked canonical arXiv v1; byte equality to the official PDF was not tested。物理页 1, 5, 7, 8, 16, 17, 30。
@@ -602,6 +606,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Active narrow constructor: for monic x-symmetric biquadratic forms, Theorems 2.3/2.5/2.7 give Q,R PSD gates, the Kronecker Gram certificate, factor extraction, and rank(R)+(m-1)rank(Q) bound. reread local pp. 6-16 and 26-27.。版本 local arXiv:2601.04965v3 (2026-01-20). version of record Mathematics 14(4), 635 (2026), DOI 10.3390/math14040635。页码或卷页 32。 [主来源](https://doi.org/10.3390/math14040635)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Active narrow constructor: for monic x-symmetric biquadratic forms, Theorems 2.3/2.5/2.7 give Q,R PSD gates, the Kronecker Gram certificate, factor extraction, and rank(R)+(m-1)rank(Q) bound. reread local pp. 10-14 and 26-27.。版本 local arXiv:2601.04965v3 (2026-01-21). version of record Mathematics 14(4), 635 (2026), DOI 10.3390/math14040635。页码或卷页 32。 [主来源](https://doi.org/10.3390/math14040635)
+
 ## Sum of Squares Decompositions for Structured Biquadratic Forms
 
 - 原件 0866821532b1970e753a4228b30402966ff9a495bb954c2fbecf01d728c1c1ab。arXiv:2512.02734v2, 13 physical pages; local bytes and page count rechecked.。物理页 3, 4, 5。
@@ -616,6 +624,10 @@
 - [主来源 1](https://arxiv.org/abs/2512.02734) · [主来源 2](https://arxiv.org/pdf/2512.02734v2)
 - 复核记录。2026-12-01T08:40:21+08:00。existing。dependency。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Active source. Re-read Theorem 2.1 and proof on local pp. 3-4 and the p. 5 conjecture boundary: the exact diagonally-dominant Gram-to-bilinear-SOS construction is the one explicitly distilled in C03 references/biquadratic-dd-sos.md. symmetric M- and B0-biquadratic extensions are excluded conjectures. Corrected the skill attribution to the three authors of the checked v2 and the version of record.。版本 Local arXiv:2512.02734v2 (2025-12-11. 13 physical pages), superseded by the version of record: Yi Xu, Chunfeng Cui, Liqun Qi, Commun. Appl. Math. Comput. (2026), doi:10.1007/s42967-026-00586-7.。页码或卷页 13。 [主来源](https://doi.org/10.1007/s42967-026-00586-7)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Active source. Re-read Theorem 2.1 and proof on local pp. 3-4 and the p. 5 conjecture boundary: the exact diagonally-dominant Gram-to-bilinear-SOS construction is the one explicitly distilled in C03 references/biquadratic-dd-sos.md. symmetric M- and B0-biquadratic extensions are excluded conjectures. Corrected the skill attribution to the three authors of the checked v2 and the version of record.。版本 Local arXiv:2512.02734v2 (2025-12-11. 13 physical pages), superseded by the version of record: Yi Xu, Chunfeng Cui, Liqun Qi, Commun. Appl. Math. Comput. (2026), doi:10.1007/s42967-026-00586-7.。页码或卷页 13。 [主来源](https://doi.org/10.1007/s42967-026-00586-7)
 
 ## Sum of Squares Submodularity

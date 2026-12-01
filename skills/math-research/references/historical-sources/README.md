@@ -49,3 +49,5 @@
 [第 29 批已核验构件](verified-components-wave29.md)登记 1 份原件的工具和适用条件。
 
 [第 36 批已核验构件](verified-components-wave36.md)登记 2 份原件的工具和适用条件。
+
+[第 37 批已核验构件](verified-components-wave37.md)登记 2 份原件的工具和适用条件。

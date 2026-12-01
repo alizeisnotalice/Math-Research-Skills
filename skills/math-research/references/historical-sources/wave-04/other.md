@@ -212,6 +212,10 @@
 - 引用核对。This is a 324-page textbook source for definitions and background in entropy and information theory.。
 - 适用范围。No chapter-level theorem was checked here, so it supplies no new executable capacity, renewal, or expansion interface.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Bibliographic background for entropy and information theory only. the stage catalog assigns no chapter-level theorem or installed route.。版本 Robert M. Gray, first edition corrected, local 26 Jun 2023 PDF. matches the author's final corrected first-edition release.。页码或卷页 324。 [主来源](https://ee.stanford.edu/~gray/it.html)
+
 ## Exact Closed-Form Formulae for Linear and Circular Continuous Scan Statistics
 
 - 原件 2a030406d5bb0a3b9de27c3f16eb69bd422cf43d275c21bb46747d238d182ddb。arXiv:2604.25360v1 (2026)。物理页 1, 2。
@@ -289,6 +293,10 @@
 - 引用核对。The article considers triangular mixtures whose small mixing weight represents a heavy-tailed impurity and reports a wider family of extreme-value limits than the classical fixed-mixture setting.。
 - 适用范围。The triangular-array scaling and component-tail assumptions are decisive; no ordinary iid mixture conclusion follows automatically.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for triangular mixture arrays with heavy-tailed impurity. no reusable route is assigned because its scaling and tail assumptions are model-specific.。版本 Local 17 Mar 2021 manuscript. published as Morozova--Panov, Mathematics 9(18):2208 (2021), DOI 10.3390/math9182208.。页码或卷页 25。 [主来源](https://doi.org/10.3390/math9182208)
+
 ## Extreme Values
 
 - 原件 c8a24d696b0849cf0e1dd9bcbba02fc800ce038670da8208d22e3d9bd6bc47a8。Richard L. Smith and Ishay Weissman, lecture/book chapter manuscript。物理页 1, 2, 3。
@@ -331,6 +339,10 @@
 - 引用核对。Conditional on critical-point assumptions for a real function, the paper states a frozen 1-RSB conclusion: typical satisfying assignments are isolated with high probability and other solutions have linear Hamming separation.。
 - 适用范围。The key critical-point assumption and the exact symmetric perceptron model are essential; this does not establish general RSB structure for spin glasses or other CSPs.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for a frozen-1RSB result under its symmetric-perceptron and critical-point hypotheses. no CSP/spin-glass route is installed.。版本 Local 11 Feb 2021 manuscript corresponding to arXiv:2102.05163. later published in Random Structures & Algorithms 64 (2024), 856--877, DOI 10.1002/rsa.21202.。页码或卷页 23。 [主来源](https://doi.org/10.1002/rsa.21202)
+
 ## Greedy Dynamic Matching
 
 - 原件 6a395c9ba96b83509dc184fb61705704ae8b5c2d1bd3468d931ea080a05d8e35。arXiv:2507.04551v2, 44 physical pages。物理页 1, 3, 4。
@@ -344,6 +356,10 @@
 - heavy-tailed spherical spin glasses。PDF pp. 1–2 abstract and introduction.。
 - 引用核对。For mixed spherical p-spin couplings with tail exponent α<2, the manuscript claims explicit dominance thresholds at which a single monomial controls free energy and Gibbs measure, causing failures of ultrametricity and the Parisi formula.。
 - 适用范围。This recent manuscript is limited to the stated heavy-tailed model and threshold event; it does not revise classical light-tailed spin-glass results.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only record for the recent heavy-tailed spherical p-spin manuscript. no theorem is imported into an installed skill.。版本 Supplied 30 Jul 2025 preprint version of arXiv:2506.23987.。页码或卷页 43。 [主来源](https://arxiv.org/abs/2506.23987)
 
 ## Height and contour processes of Crump-Mode-Jagers forests (I): general distribution and scaling limits in the case of short edges
 
@@ -415,6 +431,10 @@
 - 引用核对。The paper studies limit laws in a random-energy-model generalization with alloy-type structure.。
 - 适用范围。No reusable theorem was extracted from the consulted pages; model definition, scaling, and limiting regime must be checked before use.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for alloy-type random-energy-model limits only. the model, normalization, and regime have no extracted callable interface.。版本 Supplied 2018 manuscript corresponding to arXiv:1802.05071.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1802.05071)
+
 ## Local entropy averages and projections of fractal measures
 
 - 原件 ffe34e1b8d1959fa81cf2beb3643a849f2b3c6ae0280bc15af97ea4be4f2611e。Annals of Mathematics 175 (2012), 1001–1059, DOI 10.4007/annals.2012.175.3.1; local PDF 59 pages。物理页 1, 2。
@@ -456,6 +476,10 @@
 - Gumbel-domain maximum approximations。PDF pp. 1–2 abstract and introduction.。
 - 引用核对。For iid maxima in the Gumbel domain, the authors propose accompanying laws giving exponential-power convergence in situations where the limiting Gumbel law converges only logarithmically.。
 - 适用范围。The improved approximation is a source-specific accompanying sequence, not the Gumbel limit itself; domain-of-attraction and distribution-class assumptions remain necessary.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for Gumbel-domain accompanying-law asymptotics only. no maximum-approximation dependency is installed.。版本 Local arXiv:2010.10972v1 (21 Oct 2020). published under the expanded B. V. Gnedenko title in Theory of Probability and its Applications 67(1) (2022), 44--61, DOI 10.1137/S0040585X97T990745.。页码或卷页 20。 [主来源](https://doi.org/10.1137/S0040585X97T990745)
 
 ## On an Identity of Ky Fan
 
@@ -513,6 +537,10 @@
 - 引用核对。It gives sufficient recurrence and conservativeness conditions for symmetric jump-diffusions in terms of volume growth and jump-kernel behavior, with disconnected-state-space examples.。
 - 适用范围。The results are sufficient conditions for the specific symmetric form; they do not characterize general nonsymmetric or arbitrary jump processes.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for sufficient conservativeness and recurrence criteria of symmetric jump-diffusions. no general jump-process route is installed.。版本 Local arXiv:1204.6378v1 (28 Apr 2012) preprint.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1204.6378)
+
 ## On the last exit times for spectrally negative Lévy processes
 
 - 原件 268aa2be4cd28e4bbf0be3e059e6051485208e1b7f7f047eac83040f92908979。arXiv:1606.04622v1 (2016)。物理页 1, 2。
@@ -555,6 +583,10 @@
 - 引用核对。The manuscript states that a parabolic Harnack inequality yields existence of a jump kernel for the stated symmetric pure-jump process, using a Lévy-system formula and near-diagonal heat-kernel lower bound.。
 - 适用范围。The implication is tied to the source's Dirichlet-form/process hypotheses. It is not a general regularity statement for arbitrary nonlocal operators.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for the Dirichlet-form parabolic-Harnack-to-jump-kernel implication only. no arbitrary nonlocal-operator route is installed.。版本 Local arXiv:2005.12450v1 (26 May 2020). published in Potential Analysis 57 (2022), 155--166, DOI 10.1007/s11118-021-09909-0.。页码或卷页 11。 [主来源](https://doi.org/10.1007/s11118-021-09909-0)
+
 ## Parabolic-hyperbolic splitting in support propagation for stochastic porous media equations
 
 - 原件 7fae18380b1e05d7036ed9b33a1691bcff364bf719321bc3598adc975d5ca1c8。manuscript dated 2026 (no archival identifier on inspected pages)。物理页 1, 2。
@@ -583,6 +615,10 @@
 - 引用核对。The local copy is a dissertation relevant to conserving interacting particle systems.。
 - 适用范围。No theorem is adopted here because the dissertation contains multiple model-specific regimes and the intended claim was not identified.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only dissertation record for model-specific nonequilibrium particle systems. no intended theorem or regime is identified for a skill route.。版本 Stefan Grosskinsky, TU München PhD dissertation (2004), supplied 138-page PDF.。页码或卷页 138。 [主来源](https://stefangrosskinsky.com/publications/)
+
 ## Picking Up the Partial Sums of the Möbius Function Problem with Probabilistic Number Theory
 
 - 原件 1dfc27758a5c7459f86cc68437b2ebbb4ed8335b8620dd6c91ce9709a720ea57。arXiv:2604.23517v1 (2026-04-26)。物理页 1, 2。
@@ -604,6 +640,10 @@
 - 引用核对。This PDF is a proceedings volume containing multiple independent contributions rather than one identified theorem source.。
 - 适用范围。No chapter, author, theorem or page range was assigned in the input record. It cannot be used as a single mathematical-method citation without selecting and reviewing a contribution.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation to a multi-author proceedings volume only. no chapter, theorem, or page range is designated for an installed route.。版本 Clay Mathematics Proceedings 15 (2012), 481-page proceedings volume edited by Ellwood, Newman, Sidoravicius, and Werner.。页码或卷页 481。 [主来源](https://www.claymath.org/resource/probability-and-statistical-physics-in-two-and-more-dimensions/)
+
 ## Probability distributions on cladograms
 
 - 原件 e100126d88b6abadd23d3060ef4ba6a2adbddadfc14aa0d8813436115fc94272。local 20-page PDF has corrupted first-page text extraction and no verified readable version identity。物理页 1。
@@ -617,6 +657,10 @@
 - probability on networks。Title and edition pages, physical PDF pp. 1–2.。
 - 引用核对。The inspected pages identify the Lyons–Peres book and its 19 Aug 2026 corrected edition, describing coverage of percolation, isoperimetry, random walks, uniform spanning forests, mass transport, and related network topics.。
 - 适用范围。Only identity/edition pages were consulted from this 716-page book; no chapter, theorem, or proof dependency is certified by this card.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only book identity record. only edition pages were inspected and no chapter-level theorem supports a route.。版本 Lyons--Peres, corrected and updated paperback edition, local version dated 19 Aug 2026 (716 PDF pages). original Cambridge book published 2016.。页码或卷页 716。 [主来源](https://rdlyons.pages.iu.edu/prbtree/prbtree.html)
 
 ## Prophet Inequalities over Time
 
@@ -681,6 +725,10 @@
 - 引用核对。The source proposes series representations for a bivariate model built from time-changed Brownian components and dependence of subordinators encoded by a Lévy copula.。
 - 适用范围。The representation is tied to the selected Lévy-copula/subordination construction, not a generic bivariate Lévy-process simulator.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for a selected bivariate time-changed Lévy construction. no generic Lévy simulator route is installed.。版本 Supplied 19 Mar 2018 manuscript corresponding to Panov--Sirotkin, arXiv:1503.02214v1.。页码或卷页 24。 [主来源](https://arxiv.org/abs/1503.02214)
+
 ## Shephard Type Problems for L_p-Centroid Bodies
 
 - 原件 18f16a91ef1e4b2f6a6970eb1b353b2eeee907c42fba01b72797b08ae23fde7d。local one-page partial PDF carrying journal abstract and references。物理页 1。
@@ -701,6 +749,10 @@
 - fractional Cox-Ingersoll-Ross processes。PDF pp. 1–2 abstract and SDE setup.。
 - 引用核对。For Hurst parameter above 2/3, the article relates the pathwise fractional CIR equation to the square of a fractional Ornstein–Uhlenbeck process up to first hitting zero.。
 - 适用范围。The stochastic integral is pathwise/Riemann–Stieltjes and the result has a stopping-time boundary; it is not an Itô CIR formula or a result for all H.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for the stopped pathwise fractional-CIR/fractional-OU representation. no Itô-CIR or all-Hurst route is installed.。版本 Local arXiv:1708.02712v1 (9 Aug 2017). published in Theory of Probability and Mathematical Statistics 97 (2018), 157--170.。页码或卷页 14。 [主来源](https://arxiv.org/abs/1708.02712)
 
 ## Stochastic Representations for Solutions to Parabolic Dirichlet Problems for Nonlocal Bellman Equations
 
@@ -737,6 +789,10 @@
 - 引用核对。The paper develops density-based tail analysis for skew-elliptical distributions, motivated by multivariate classes with asymmetry and varied tail behavior.。
 - 适用范围。A tail-density conclusion depends on the chosen skew-elliptical family and density regularity; it is not a generic multivariate-tail formula.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for tail densities under stated skew-elliptical density assumptions. no generic multivariate-tail route is installed.。版本 Local arXiv:1901.06038v1 (18 Jan 2019). published in Journal of Multivariate Analysis 171 (2019), 421--435, DOI 10.1016/j.jmva.2019.01.009.。页码或卷页 22。 [主来源](https://doi.org/10.1016/j.jmva.2019.01.009)
+
 ## The Bellman Equation for Power Utility Maximization with Semimartingales
 
 - 原件 fd8f82a244de089239449694cdbcb10235fe976dae43a41ab250b5aabb99f816。Annals of Applied Probability 22 (2012), 363–406; arXiv:0912.1883v3。物理页 1, 2。
@@ -758,6 +814,10 @@
 - 引用核对。It claims a proof of the frozen-corner determinant conjecture for every size and freezing parameter by connecting integral and determinant representations.。
 - 适用范围。This is specialized enumerative combinatorics, not a probability-method interface; theorem and cited determinant identities were not independently audited.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only record for a specialized frozen-corner ASM determinant claim. determinant identities and formalization are not adopted as a tool route.。版本 Supplied 17-page 2026 preprint corresponding to arXiv:2609.14351.。页码或卷页 17。 [主来源](https://arxiv.org/abs/2609.14351)
+
 ## The Complexity of Divisibility
 
 - 原件 40ba42a4c86e3385f67c7f24f683694b0d30a78b3d83e2d6551eff31dd1d74e2。local 50-page paper, title and abstract inspected。物理页 1, 2。
@@ -771,6 +831,10 @@
 - Gaussian multi-bubble isoperimetry。PDF pp. 1–2 abstract and introduction.。
 - 引用核对。The manuscript states the Gaussian multi-bubble minimization result for 2≤q≤n+1 and uniqueness of simplicial clusters, including the double-bubble case q=3.。
 - 适用范围。This is a geometric Gaussian-perimeter theorem with prescribed positive cell measures; it is not a general probabilistic partition principle.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation for the Gaussian multi-bubble theorem under prescribed measures and q≤n+1. no general partition principle is installed.。版本 Local arXiv:1805.10961v3 (30 Nov 2021). published in Annals of Mathematics 195(1) (2022), 89--206, DOI 10.4007/annals.2022.195.1.2.。页码或卷页 89。 [主来源](https://doi.org/10.4007/annals.2022.195.1.2)
 
 ## The Gaussian Double-Bubble Conjecture
 
@@ -813,6 +877,10 @@
 - probabilistic-method reference identity。Physical pp. 1–2 are a copyrighted contents excerpt listing methods such as expectation, alterations, second moment, and local lemma.。
 - 引用核对。The excerpt identifies the book and its broad chapter structure.。
 - 适用范围。No theorem statement or proof page was inspected, so this card is not a callable mathematical source.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only book-identity record. the local excerpt contains no reviewed theorem statement or proof usable as a route.。版本 Alon--Spencer, The Probabilistic Method, fourth edition (Wiley, 2015). local file is a six-page copyrighted contents excerpt.。页码或卷页 6。 [主来源](https://www.wiley.com/en-gb/the-probabilistic-method-4th-edition-p-9781119062073)
 
 ## The Shape Theorem for Route-lengths in Connected Spatial Networks on Random Points
 

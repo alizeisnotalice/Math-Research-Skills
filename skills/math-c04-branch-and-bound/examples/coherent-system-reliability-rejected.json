@@ -1,0 +1,12 @@
+{
+  "components": ["a", "b"],
+  "component_up_probabilities": {
+    "a": "1/2",
+    "b": "1/2"
+  },
+  "minimal_pathsets": [
+    ["a"],
+    ["a", "b"]
+  ],
+  "max_splits": 1
+}

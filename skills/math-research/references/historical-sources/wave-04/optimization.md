@@ -86,6 +86,10 @@
 - 引用核对。It proposes combining LLM-generated lexical domains with CP search: the LLM handles word/meaning generation while CP enforces structural constraints.。
 - 适用范围。The LLM’s candidate generation is not a proof of semantic correctness, and the reviewed pages do not supply a verifiable solver trace.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only CP-plus-LLM text-generation study. no active installed-skill route treats its experiments as a solver certificate.。版本 15-page manuscript corresponding to CP 2024, LIPIcs 307, Article 25 (published 29 Aug 2024)。页码或卷页 15。 [主来源](https://doi.org/10.4230/LIPIcs.CP.2024.25)
+
 ## Conformal Mixed-Integer Constraint Learning with Feasibility Guarantees
 
 - 原件 9c813f2beca012d278665542049dc8f9ac5d61347edb73da7ac315425bb101da。arXiv:2506.03531v1 (4 Jun 2025)。物理页 1, 2。
@@ -212,12 +216,20 @@
 - 引用核对。The manuscript proposes DCSAT, a unified integer-programming and reinforcement-learning framework for MaxSAT, weighted MaxSAT and related variants by changing objective coefficients.。
 - 适用范围。A learned solution procedure does not itself certify feasibility or optimality; the underlying integer encoding must still be checked instance by instance.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only SAT-learning manuscript. no active installed-skill route accepts learned output as feasibility or optimality certification.。版本 arXiv:2312.16423 manuscript (submitted 27 Dec 2023)。页码或卷页 34。 [主来源](https://arxiv.org/abs/2312.16423)
+
 ## Graph Neural Networks for Maximum Constraint Satisfaction
 
 - 原件 ceccb6e3cfec68c2302b7ee2c84d249f60b0d03f2650bbfda12ccb66cc5ee10f。manuscript dated 12 Feb 2020; publication identity unverified。物理页 1, 2。
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 引用核对。It introduces an unsupervised graph-neural-network architecture for binary maximum-CSP instances and reports generalization from smaller to larger experimental instances.。
 - 适用范围。Experimental approximation performance does not establish feasibility, optimality, or a transferable exact encoding guarantee.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only GNN Max-CSP study. no active installed-skill route treats benchmark performance as an exact CSP certificate.。版本 Author manuscript corresponding to arXiv:1909.08387. published Frontiers in Artificial Intelligence 3 (2020/2021), Article 580607。页码或卷页 26。 [主来源](https://doi.org/10.3389/frai.2020.580607)
 
 ## Grimmer_2021_Radial Duality Part II_ Applications and Algorithms
 
@@ -239,6 +251,10 @@
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 引用核对。For specified planted random CSP ensembles such as graph coloring, it studies when quantitative properties match the usual random ensemble and discusses phase transitions and average complexity.。
 - 适用范围。This is an average-case statistical-physics model, not a finite-instance satisfiability encoding method.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only planted-CSP phase-transition result. no active installed-skill route imports its ensemble-specific claims.。版本 arXiv:0901.2130v2. published Physical Review Letters 102, 238701 (2009)。页码或卷页 4。 [主来源](https://doi.org/10.1103/PhysRevLett.102.238701)
 
 ## High-dimensional mixed-categorical Gaussian processes with application to multidisciplinary design optimization for a green aircraft
 
@@ -324,6 +340,10 @@
 - 引用核对。The paper introduces a framework for incorporating logical constraints as learning losses while avoiding vacuous shortcut satisfaction.。
 - 适用范围。Constraint-loss satisfaction in a learned model is not an exact finite satisfiability certificate; the reviewed pages do not identify a transferable solver proof object.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only neuro-symbolic learning paper. logical-loss satisfaction is not an exact finite satisfiability certificate for an installed route.。版本 ICLR 2023 conference paper. later author preprint arXiv:2403.00329。页码或卷页 24。 [主来源](https://openreview.net/forum?id=M2unceRvqhh)
+
 ## Lower Bounds for the Bandwidth Problem
 
 - 原件 f296bd04b929dc6195555559bb4fc13d557f4c46814ad7b26ca81a4390852cf0。2019 manuscript; publication identity not verified from consulted pages。物理页 1, 2。
@@ -358,6 +378,10 @@
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 引用核对。It combines continuous local search with belief propagation on compact binary decision diagrams and describes gradient computation for Boolean, symmetric, and small-coefficient pseudo-Boolean constraints.。
 - 适用范围。The approach is heuristic/experimental on the reviewed pages; neither convergence nor SAT/UNSAT certification is established.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only GradSAT/BDD local-search manuscript. no active installed-skill route promotes its experimental solver behavior to a proof object.。版本 arXiv:2012.07983 manuscript (submitted 14 Dec 2020)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2012.07983)
 
 ## On the Multi-Stage Shortest Path Problem under Distributional Uncertainty
 
@@ -484,6 +508,10 @@
 - Separable under- and over-estimators for factorable global optimization。pp. 1–2 (aim), pp. 4–5 (interval-box and separable-estimator definitions), pp. 6–7 (propagation rules and Proposition 2)。
 - 引用核对。The article defines superposition under/over-estimators on compact interval boxes, with a range enclosure obtained by summing coordinatewise extrema; it develops propagation rules for affine, product, and composition operations.。
 - 适用范围。This is a promising relaxation framework, but no new skill is proposed here: a reusable route must retain its compact-box, factorability, and estimator-construction hypotheses and separately audit any implementation.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only superposition-relaxation manuscript. no active installed-skill route has adopted its arithmetic or numerical comparisons.。版本 arXiv:2605.10854 manuscript (submitted 11 May 2026)。页码或卷页 44。 [主来源](https://arxiv.org/abs/2605.10854)
 
 ## Saman_2023_AN ε-CONSTRAINT METHOD WITH ADAPTIVE MODE ELIMINATION SCHEME
 
@@ -624,6 +652,10 @@
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 引用核对。The manuscript studies learned stochastic-local-search SAT solvers and frames recent efficient guarantees as depending on instance-specific distribution-sampling oracles.。
 - 适用范围。The reviewed first pages do not establish the advertised performance bounds or a proof-page dependency, so it is retained only as a citation lead.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only learned stochastic-local-search SAT study. no active installed-skill route treats its reported bounds as a general SAT certificate.。版本 Author manuscript corresponding to arXiv:2309.11452. published Machine Learning: Science and Technology 7 (2026), 025057。页码或卷页 24。 [主来源](https://doi.org/10.1088/2632-2153/ae5b23)
 
 ## Variational Reformulation of Generalized Nash Equilibrium Problems with Non-ordered Preferences
 
@@ -1603,6 +1635,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The source constructs a degree-four convex form in 272 variables that is not SOS and gives a counterexample boundary for SOS-based optimization. C03 retains the general nonnegative-versus-SOS distinction and contains no octonionic construction or claimed convex-to-SOS implication.。版本 Archived arXiv:2105.08432v2 (2021-06-11), 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2105.08432v2)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The source constructs a degree-four convex form in 272 variables that is not SOS and gives a counterexample boundary for SOS-based optimization. C03 retains the general nonnegative-versus-SOS distinction and contains no octonionic construction or claimed convex-to-SOS implication.。版本 Archived arXiv:2105.08432v2 (2021-06-11), 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2105.08432v2)
+
 ## Best ℓ1-Approximation of Nonnegative Polynomials by Sums of Squares
 
 - 原件 916bf62c1502285e52c80d07e9e8d59faa7b23167a7da4bf0abc1965ab856040。arXiv:1012.3271v1 (15 Dec 2010)。物理页 1, 2。
@@ -1613,6 +1649,10 @@
 
 - 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read Theorem 2.1 and its proof on physical pp. 3-4. For f in R[x] and 2d at least deg f, the best coefficient-l1 approximation by an SOS polynomial of degree at most 2d has the stated nonnegative constant and pure-power correction. The proof uses the finite-degree SDP, compact dual feasible set and strict Gaussian moment sequence to establish Slater duality. C03 invokes exactly this theorem only as a boundary on coefficient-l1 approximation and retains its degree and norm conditions.。版本 Archived arXiv:1012.3271v1 (2010-12-15), 4 physical pages.。页码或卷页 4。 [主来源](https://arxiv.org/abs/1012.3271v1)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read Theorem 2.1 and its proof on physical pp. 3-4. For f in R[x] and 2d at least deg f, the best coefficient-l1 approximation by an SOS polynomial of degree at most 2d has the stated nonnegative constant and pure-power correction. The proof uses the finite-degree SDP, compact dual feasible set and strict Gaussian moment sequence to establish Slater duality. C03 invokes exactly this theorem only as a boundary on coefficient-l1 approximation and retains its degree and norm conditions.。版本 Archived arXiv:1012.3271v1 (2010-12-15), 4 physical pages.。页码或卷页 4。 [主来源](https://arxiv.org/abs/1012.3271v1)
 
 ## Second Order Conditions to Decompose Smooth Functions as Sum of Squares
@@ -1627,6 +1667,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The theorem gives differentiable square decompositions for regular nonnegative functions under local quadratic growth transverse to the zero set, including manifolds. C03 handles polynomial Gram and truncated moment certificates and does not apply this smooth-function result.。版本 Archived arXiv:2202.13729v1 (2022-02-28), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2202.13729v1)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The theorem gives differentiable square decompositions for regular nonnegative functions under local quadratic growth transverse to the zero set, including manifolds. C03 handles polynomial Gram and truncated moment certificates and does not apply this smooth-function result.。版本 Archived arXiv:2202.13729v1 (2022-02-28), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2202.13729v1)
+
 ## Simplification Methods for Sum-of-Squares Programs
 
 - 原件 74199b6aa25ecff5de556a30b3f0ad7fc0dae7fc2cb0152ab8925c0f4355e013。arXiv:1303.0714v2 (6 Mar 2013)。物理页 1, 2。
@@ -1639,6 +1683,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The source prunes monomials from a selected SOS formulation with Newton-polytope and zero-diagonal tests. C03 neither runs this preprocessing algorithm nor treats a smaller formulation as a proof that a polynomial is SOS.。版本 Archived arXiv:1303.0714v2 (2013-03-06), 7 physical pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1303.0714v2)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The source prunes monomials from a selected SOS formulation with Newton-polytope and zero-diagonal tests. C03 neither runs this preprocessing algorithm nor treats a smaller formulation as a proof that a polynomial is SOS.。版本 Archived arXiv:1303.0714v2 (2013-03-06), 7 physical pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1303.0714v2)
+
 ## Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups
 
 - 原件 2b3c6a1335269acdbe9ec9f6d23493693b84e358adbcb21ad8ddbd95acddcca7。PDF supplied without a preprint identifier on inspected pages。物理页 1, 2。
@@ -1648,6 +1696,10 @@
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 1-2: the sparse SOHS hierarchy and closed-form relaxation live in the finite group algebra C[G], with its involution and representation-theoretic nonnegativity. C03 supplies commutative polynomial/moment workflows only and invokes no finite-group-algebra result from this paper.。版本 Local arXiv:2207.08076v4 (2026-08-21. 25 physical pages), Jianting Yang, Ke Ye, Lihong Zhi, Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups. the checked manuscript is marked to appear in Foundations of Computational Mathematics.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2207.08076)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. Re-read local pp. 1-2: the sparse SOHS hierarchy and closed-form relaxation live in the finite group algebra C[G], with its involution and representation-theoretic nonnegativity. C03 supplies commutative polynomial/moment workflows only and invokes no finite-group-algebra result from this paper.。版本 Local arXiv:2207.08076v4 (2026-08-21. 25 physical pages), Jianting Yang, Ke Ye, Lihong Zhi, Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups. the checked manuscript is marked to appear in Foundations of Computational Mathematics.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2207.08076)
 
 ## Strong Nonnegativity and Sums of Squares on Real Varieties
@@ -1662,6 +1714,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. Strong nonnegativity is a scheme-theoretic condition that agrees locally with nonnegativity on nonsingular real varieties and yields obstructions for singular theta-body hierarchies. C03 has no real-variety or theta-body interface and does not invoke this result.。版本 Archived arXiv:1101.0826v2 (2011-10-16), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1101.0826v2)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. Strong nonnegativity is a scheme-theoretic condition that agrees locally with nonnegativity on nonsingular real varieties and yields obstructions for singular theta-body hierarchies. C03 has no real-variety or theta-body interface and does not invoke this result.。版本 Archived arXiv:1101.0826v2 (2011-10-16), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1101.0826v2)
+
 ## Sums of Hermitian Squares and the BMV Conjecture
 
 - 原件 e4d2a984707159349d116511f72ca2b71fd3da5205961af799c6f971b220f55e。arXiv:0710.1074v4 (8 Aug 2008)。物理页 1, 2。
@@ -1672,6 +1728,10 @@
 
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: noncommutative Hermitian-SOS trace arguments establish selected BMV coefficient cases (m<=13), not a general Hermitian or commutative SOS certificate.。版本 arXiv:0710.1074v4 (2008-08-08)。页码或卷页 21。 [主来源](https://arxiv.org/abs/0710.1074)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: noncommutative Hermitian-SOS trace arguments establish selected BMV coefficient cases (m<=13), not a general Hermitian or commutative SOS certificate.。版本 arXiv:0710.1074v4 (2008-08-08)。页码或卷页 21。 [主来源](https://arxiv.org/abs/0710.1074)
 
 ## Sums of Squares over Totally Real Fields are Rational Sums of Squares
@@ -1685,6 +1745,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only. Re-read local pp. 1-2: rational descent is conditional on a totally real coefficient field (and the stated number-of-squares bound). it is not a general rational Gram-matrix theorem. C03 has no linked exact-descent component and does not invoke this result.。版本 Local arXiv:0704.2824v4 (2008-08-29. 10 physical pages), C. J. Hillar, Sums of squares over totally real fields are rational sums of squares, Proceedings of the American Mathematical Society 137(3) (2009), 921-930, doi:10.1090/S0002-9939-08-09641-X.。页码或卷页 10。 [主来源](https://doi.org/10.1090/S0002-9939-08-09641-X)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only. Re-read local pp. 1-2: rational descent is conditional on a totally real coefficient field (and the stated number-of-squares bound). it is not a general rational Gram-matrix theorem. C03 has no linked exact-descent component and does not invoke this result.。版本 Local arXiv:0704.2824v4 (2008-08-29. 10 physical pages), C. J. Hillar, Sums of squares over totally real fields are rational sums of squares, Proceedings of the American Mathematical Society 137(3) (2009), 921-930, doi:10.1090/S0002-9939-08-09641-X.。页码或卷页 10。 [主来源](https://doi.org/10.1090/S0002-9939-08-09641-X)
+
 ## Symmetry in Turán Sums of Squares Polynomials from Flag Algebras
 
 - 原件 d9f1a7db242218f57846664dce9b1ad65cb144505f92b89e28c3fea3562926ad。arXiv:1507.03059v3 (28 Aug 2017)。物理页 1, 2。
@@ -1695,6 +1759,10 @@
 
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: symmetry-adapted flag-algebra SOS certificates are for Turan graph/hypergraph density problems and do not reduce to C03's general polynomial Gram workflow.。版本 arXiv:1507.03059v3 (2017-08-28)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1507.03059)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: symmetry-adapted flag-algebra SOS certificates are for Turan graph/hypergraph density problems and do not reduce to C03's general polynomial Gram workflow.。版本 arXiv:1507.03059v3 (2017-08-28)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1507.03059)
 
 ## Two-Person Additively-Separable Sum Games
@@ -1853,6 +1921,10 @@
 - 适用范围。An MPEC reformulation does not remove nonconvexity or establish that a numerical local solution is globally optimal; L04 verification remains necessary.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Context-only binary-MPEC record. no L04 method rule is derived from it.。版本 arXiv:1608.04425v4 [math.OC], 6 Dec 2017。页码或卷页 16。 [主来源](https://arxiv.org/abs/1608.04425)
+
 ## CCOpt: an Open-Source Solver for Large-Scale Mathematical Programs with Complementarity Constraints
 
 - 原件 aa39aabc6e3794e52d9850d9837c388949d21284810f45f8ff2f6fe73c7de5d7。2026 manuscript; verified 51-page PDF.。物理页 1, 2。
@@ -1860,6 +1932,10 @@
 - 已有技能。The manuscript presents CCOpt as an open-source solver for large-scale mathematical programs with complementarity constraints.。
 - 适用范围。Solver capability is model- and tolerance-dependent; a reported solve status is not an independently certified optimum under L04.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Context-only CCOpt/MPCC solver record. no L04 rule is sourced from it.。版本 arXiv:2604.18726v2 [math.OC], 22 Apr 2026。页码或卷页 51。 [主来源](https://arxiv.org/abs/2604.18726)
 
 ## A Mining-Based Compression Approach for Constraint Satisfaction Problems
 

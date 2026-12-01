@@ -12,7 +12,9 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | Lean 4 形式化、证明修复或模块重放 | 用 [Lean 4 形式化证明](../lean-formal-proof/SKILL.md) 核对工具链、构建目标和证明。 |
 | 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立目标命题、显式等价桥接及各自的公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
-| 欧拉常数的有理区间、连分数和对数线性形式 | 按所给输入选择 [欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)，运行相应的精确 Python 脚本。固定素数集的赋值矩和加权拟合走 Sondow 分支。给定非负核时用 Beta 矩收紧积分余项并核对精确对数系数。 对严格区间用 Farey 证书排除指定范围的小分母。递推近似走 Aptekarev 分支。有限谐和展开的余项和消对数阶数比较走 Euler–Maclaurin 分支。 |
+| 欧拉常数的有理区间、连分数和对数线性形式 | 按所给输入选择 [欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)，运行相应的精确 Python 脚本。固定素数集的赋值矩和加权拟合走 Sondow 分支。给定非负核时用 Beta 矩收紧积分余项并核对精确对数系数。 对严格区间用 Farey 证书排除指定范围的小分母。 带符号核使用两侧余项。递推近似走 Aptekarev 分支。有限谐和展开的余项和消对数阶数比较走 Euler–Maclaurin 分支。 |
+| 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
+| 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |
 | 有限二分匹配的 BK 不等式 | 用[精确匹配枚举](../probability-determinantal-dependence/references/bipartite-matching-bk.md)检查离散见证和指定范围内的概率比较。 |
 | 三缓冲再入生产线负荷 | 用 [Dai–Weiss 有理门槛](../probability-queueing-heavy-traffic/references/dai-weiss-three-buffer-load.md)核对站点分配、严格负荷与流体定理的输入。 |
 | 有理安全值、单色矩形分割树、边卡组反演、静态价格 LP、有限群关系与平方根见证 | 按 [Google Cogentic 构件索引](../math-research/references/google-cogentic-2026-11-25.md) 选择精确算术或枚举脚本。 |
@@ -31,7 +33,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 有理多项式在有理区间上的严格定号 | 用[精确 Bernstein 系数](../math-l03-rational-and-interval-certificates/references/rational-polynomial-sign.md)核对显式分割及开闭端点。 |
 | 有限边连通概率、符号约束的区间及算术幂级数 | 给定独立边和接线规则用[精确连通概率](../probability-percolation-renormalization/references/openai-wave3.md)。核验严格上界记录用[有理区间](../math-l03-rational-and-interval-certificates/references/openai-semidecidable-bracketing.md)。核验有限 Taylor 前缀用[Mahler 的有限 Hankel 阶](../math-hankel-pade-certificates/references/mahler-function-transcendence-admission.md)。 |
 | 两个实轴有限概率律的 Wasserstein–1 | 用[单调耦合与 1-Lipschitz 势函数证书](../math-d01-kantorovich-duality/references/finite-scalar-wasserstein.md)精确比较有理原子律。 |
-| 中心欧式球极大算子的严格水平集或条件上界 | 用 [欧式球精确证书](../math-euclidean-ball-maximal/SKILL.md)核对距离、开球阈值、接收体积及来源质量。共点线族可检查方向谱和球面命中概率。有限原子完整水平集可用直径端点夹逼。给定分块时可检查共同牛顿势。图面来源可检查同半径捕获和变换体积。有限旋转轨道混合可核对开球质量、固定查询的全半径极值或阈值，以及指定接收区域的弱型下界与点态高度上界。 |
+| 中心欧式球极大算子的严格水平集或条件上界 | 用 [欧式球精确证书](../math-euclidean-ball-maximal/SKILL.md)核对距离、开球阈值、接收体积及来源质量。共点线族可检查方向谱和球面命中概率。有限原子完整水平集可用直径端点夹逼。给定分块时可检查共同牛顿势。图面来源可检查同半径捕获和变换体积。有限旋转轨道混合可核对开球质量、固定查询的全半径极值或阈值，以及指定接收区域的弱型下界与点态高度上界，或包围完整水平集体积。 |
 | 给定有限偏序的先决关系和精确线性扩张计数 | 用 [有限偏序理想计数](../probability-poset-counting-sampling/references/finite-poset-ideal-count.md) 验证有向无环约束并精确计数。 |
 | 用有理级数核对欧拉常数区间 | [欧拉常数的 Gregory 系数区间](../math-euler-constant-irrationality/SKILL.md#gregory-系数的严格有理区间)计算指定项数的精确系数及尾界。 [任意整数底的 Addison 区间](../math-euler-constant-irrationality/references/base-b-addison-gamma-enclosure.md)按底数和截断块数计算严格有理区间。 |
 | 条件层匹配或有限路径因果输运 | 用[信息约束输运](../math-d01-kantorovich-duality/references/finite-information-transport.md)编译等式并核验有理原始和对偶见证。 |

@@ -9,6 +9,10 @@
 - 引用核对。States 2-log-concavity of every Boros–Moll polynomial family and a further log-concavity property for a derived coefficient sequence.。
 - 适用范围。The result is specialized to Boros–Moll coefficients and does not furnish a general marginal inequality.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for Boros–Moll polynomial 2-log-concavity. it supplies no general marginal-inequality skill dependency.。版本 arXiv:1010.0416v1 (3 Oct 2010). archived PDF is the cited preprint.。页码或卷页 24。 [主来源](https://arxiv.org/abs/1010.0416v1)
+
 ## A Calderon-Zygmund Decomposition for Multiple Frequencies and an Application to an Extension of a Lemma of Bourgain
 
 - 原件 9ec742b6d1d58d4f3e80f6495b55396d94d63916ffdd94c59a2a91ca1abd5f0a。arXiv:0912.3010v1 (15 Dec 2009)。物理页 1, 2。
@@ -22,6 +26,10 @@
 - log-concave-marginal-inequalities。Abstract and main-results setup, pp. 1–2。
 - 引用核对。Proves sub- and super-additivity statements for log Mittag–Leffler functions and states log-concavity or log-convexity for E_alpha(x^alpha) in the corresponding alpha ranges.。
 - 适用范围。It is a special-function theorem with stated alpha restrictions, not a generic log-concave marginal inequality.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for special-function Mittag–Leffler log-convexity/log-concavity statements. it is not a generic log-concavity route.。版本 arXiv:2111.02747v2 (15 Dec 2021). archived PDF is the cited preprint.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2111.02747v2)
 
 ## A Counterexample to a Strengthening of a Question of Milman
 
@@ -163,12 +171,20 @@
 - 引用核对。For rational exponents, the manuscript states semi-algebraicity and hence algebraicity of classical and quiver Brascamp–Lieb constants on feasible data, and supplies a capacity-one argument for geometric data.。
 - 适用范围。The manuscript's 2026 version and downstream citation status require independent verification; no marginal-log-concavity consequence is established on the consulted pages.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records the algebraicity/semi-algebraicity result for Brascamp--Lieb constants. no active installed skill invokes it as a theorem dependency.。版本 arXiv:2603.09057v2, Calin Chindris and Harm Derksen。页码或卷页 14。 [主来源](https://arxiv.org/abs/2603.09057v2)
+
 ## An Algebraic Brascamp–Lieb Inequality
 
 - 原件 9c8e1b00c07fe2cc838d613d21fc60c84f95957a9404f968f55079038fb21400。Manuscript dated 15 Dec 2020; version/publication locator not identified on consulted pages。物理页 1, 2, 3, 4。
 - log-concave-marginal-inequalities。Theorem 1.5 and setup, pp. 2–4。
 - 引用核对。States a global nonlinear weighted Brascamp–Lieb inequality for quasialgebraic maps on algebraic varieties, where the weight is the inverse local Brascamp–Lieb constant and the bound depends on degrees.。
 - 适用范围。The theorem requires the paper's quasialgebraic extension and scaling hypotheses; it is not a global inequality for arbitrary smooth maps.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records a global nonlinear algebraic Brascamp--Lieb inequality for its stated map class. no active installed skill uses that result.。版本 arXiv:2001.03141v5, Jennifer Duncan. published in Journal of Geometric Analysis 31 (2021), 10136--10163。页码或卷页 20。 [主来源](https://arxiv.org/abs/2001.03141v5)
 
 ## An analytic approach to the ubiquity of geometric Brascamp-Lieb data
 
@@ -267,6 +283,10 @@
 - log-concave-marginal-inequalities。Abstract and introduction, pp. 1–2。
 - 引用核对。For positive-coefficient polynomials with sufficiently strong log-concavity, gives root-sector conclusions and a sharp threshold function extending a Kurtz-type real-root criterion.。
 - 适用范围。This is a zero-location criterion for polynomials, not a continuous measure or marginal statement.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records root-sector statements for highly log-concave polynomials. no installed route depends on the paper's coefficient hypotheses or proof.。版本 arXiv:1009.6022v1, David Handelman。页码或卷页 21。 [主来源](https://arxiv.org/abs/1009.6022v1)
 
 ## Arov–Krein entropy functionals and indefinite interpolation problems
 
@@ -485,6 +505,10 @@
 - 引用核对。For integer polynomial maps satisfying stated differential submersion and rank conditions at an integer point, Theorem 1.1 gives an algorithmically determined exceptional integer and local lattice Hölder–Brascamp–Lieb bounds away from its prime divisors.。
 - 适用范围。The conclusion is local to a congruence class and needs exact derivative/rank checks; it is not a global nonlinear inequality. Version/publication status must be checked.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records a local discrete nonlinear Holder--Brascamp--Lieb approach. no active installed skill adopts its discrete setting or theorem as a dependency.。版本 arXiv:2607.21864v1, Ben Johnsrude。页码或卷页 70。 [主来源](https://arxiv.org/abs/2607.21864v1)
+
 ## Doubling (Dual) Hahn Polynomials: Classification and Applications
 
 - 原件 2ff7ada189c8e63cd06011f8ab631db37cb36d26b2c6b6e1fd7056f6aa67b158。SIGMA 12 (2016), 003。物理页 1, 2。
@@ -579,6 +603,10 @@
 - 引用核对。Extends forward and reverse Euclidean Brascamp–Lieb theory, stating Gaussian saturation, a best-constant duality principle, and finiteness/structure/extremizability results in that setting.。
 - 适用范围。The paper is a finite-dimensional Euclidean Brascamp–Lieb result; application to a particular marginal inequality must verify its datum.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records finiteness, structure, and extremal results for Euclidean forward-reverse Brascamp--Lieb inequalities. no installed route uses that framework.。版本 arXiv:1907.12723v2, Thomas A. Courtade and Jingbo Liu。页码或卷页 37。 [主来源](https://arxiv.org/abs/1907.12723v2)
+
 ## Euler summability method of sequences of fuzzy numbers and a Tauberian theorem
 
 - 原件 721d11d5a7c0001fb21762be69573f4b86395d9ff1ae527cb1d0727ccd06576f。arXiv:1610.01411v4 (23 Nov 2017); final publication DOI 10.3233/JIFS-161429。物理页 1, 2。
@@ -613,6 +641,10 @@
 - log-concave-marginal-inequalities。Theorem/Corollary and proof setup, pp. 1–4。
 - 引用核对。Establishes a sharpened Gaussian exponential-integrability bound and extends it to densities e^{-u} with Hess u bounded below, with a stated sharpness feature for the gradient correction.。
 - 适用范围。The log-concave extension on the consulted pages assumes strong uniform convexity via Hess u >= R I, not arbitrary log-concavity.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records exponential-integrability estimates for log-concave measures and a dyadic-square-function application. no active installed skill invokes those estimates.。版本 arXiv:2004.09704v2, Paata Ivanisvili and Ryan Russell. Analysis & PDE 16 (2023), 1271--1288。页码或卷页 15。 [主来源](https://arxiv.org/abs/2004.09704v2)
 
 ## Extremal Length and Duality
 
@@ -810,6 +842,10 @@
 - 引用核对。Studies multilinear generalized Radon transforms on the Heisenberg group and states necessary and sufficient Lp boundedness conditions in certain special cases.。
 - 适用范围。These are noncommutative Heisenberg-group inequalities; in general its necessary and sufficient conditions differ, so Euclidean transfer is unwarranted.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records Heisenberg-group Brascamp--Lieb-type bounds for specified generalized Radon transforms. no installed route uses that non-Euclidean setting.。版本 arXiv:2401.02510v2, Kaiyi Huang and Betsy Stovall。页码或卷页 13。 [主来源](https://arxiv.org/abs/2401.02510v2)
+
 ## Infinite Derivatives of the Takagi-Van der Waerden Functions
 
 - 原件 4a35fde7da82c6cb775a3d62c9382e0fe49b10b3223c2c095417772c6cc298f3。arXiv:1903.11631v2 (29 Mar 2019)。物理页 1, 2。
@@ -830,6 +866,10 @@
 - log-concave-marginal-inequalities。Abstract and introduction, pp. 1–2。
 - 引用核对。Introduces interlacing log-concavity for positive-coefficient polynomial sequences and establishes it for the Boros–Moll polynomials, with a sufficient criterion for other families.。
 - 适用范围。Its interlacing condition is a discrete polynomial-sequence notion; transfer to log-concave measures needs separate proof.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records interlacing log-concavity of Boros--Moll polynomials. no current installed skill depends on its polynomial-sequence criterion.。版本 arXiv:1008.0310v1, William Y. C. Chen, Larry X. W. Wang, and Ernest X. W. Xia。页码或卷页 10。 [主来源](https://arxiv.org/abs/1008.0310v1)
 
 ## Interpolation for Analytic Families of Multilinear Operators on Metric Measure Spaces
 
@@ -999,6 +1039,10 @@
 - 引用核对。Uses integral representations, Meijer G-function properties, and series coefficients to establish stated log-convexity/log-concavity and Turán-type results under simultaneous parameter shifts.。
 - 适用范围。All conclusions depend on the hypergeometric parameter configurations and do not supply a general probability-measure log-concavity criterion.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records log-concavity and Turan-type results for generalized hypergeometric functions. no active installed route adopts its parameter-shift hypotheses.。版本 arXiv:1611.06724v1, S. I. Kalmykov and D. B. Karp。页码或卷页 10。 [主来源](https://arxiv.org/abs/1611.06724v1)
+
 ## Log-concavity for Series in Reciprocal Gamma Functions and Applications
 
 - 原件 fcf37a2828b328c377296e867131dc7d48787cfb41273cc940f5ab6400da9d81。arXiv:1206.4814v1 (21 Jun 2012)。物理页 1, 2。
@@ -1006,12 +1050,20 @@
 - 引用核对。Provides sufficient coefficient conditions under which reciprocal-gamma series are log-concave or discretely Wright log-concave, with special-function applications.。
 - 适用范围。The results are coefficient-condition dependent and include a conjectural strengthening; they do not establish broad preservation under summation.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records reciprocal-gamma-series log-concavity results. no installed skill uses its coefficient conditions or special-function consequences.。版本 arXiv:1206.4814v1, S. I. Kalmykov and D. B. Karp. Integral Transforms and Special Functions 24 (2013), 859--872。页码或卷页 14。 [主来源](https://arxiv.org/abs/1206.4814v1)
+
 ## Log-concavity of P-recursive Sequences
 
 - 原件 6f710f8b5bbc4bc235d7177afe50b8f47ae3346350d8c42a709427a1f9f174b8。arXiv:2008.05604v3 (7 May 2021)。物理页 1, 2。
 - log-concave-marginal-inequalities。Abstract and introduction, pp. 1–2。
 - 引用核对。Provides asymptotic sufficient conditions for higher Turán inequalities and eventual ell-log-concavity of P-recursive sequences, together with a method to find an eventual threshold.。
 - 适用范围。The conclusion is eventual and relies on a specified asymptotic expansion; it is not a nonasymptotic generic log-concavity test.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records eventual higher Turan and r-log-concavity tests for P-recursive sequences. no installed route uses the asymptotic-ratio framework.。版本 arXiv:2008.05604v3, Q. H. Hou and G. J. Li。页码或卷页 20。 [主来源](https://arxiv.org/abs/2008.05604v3)
 
 ## Log-concavity results for a biparametric and an elliptic extension of the q-binomial coefficients
 
@@ -1034,6 +1086,10 @@
 - 引用核对。Develops q-logarithmic concavity/convexity notions for gamma-ratio series and states several associated theorems with hypergeometric applications.。
 - 适用范围。These parameterized special-function results are not a generic marginal inequality and require the respective gamma-ratio hypotheses.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records gamma-ratio-series log-convexity and log-concavity results. no active installed skill is routed to those theorems.。版本 arXiv:1211.2882v2, S. I. Kalmykov and D. B. Karp. Journal of Mathematical Analysis and Applications 406 (2013), 400--418。页码或卷页 24。 [主来源](https://arxiv.org/abs/1211.2882v2)
+
 ## Log-convexity and Log-concavity of Hypergeometric-like Functions
 
 - 原件 afbb78654a98d786674df7433aa93b26f5ccf5872ab8adbeacb6d5816ff883c4。arXiv:0902.3073v1 (18 Feb 2009)。物理页 1, 2。
@@ -1041,12 +1097,20 @@
 - 引用核对。Gives sufficient conditions for log-convexity/log-concavity of several parameterized series families and derives Turán-type inequalities for confluent, Gauss, and generalized hypergeometric functions.。
 - 适用范围。It supplies sufficient conditions in special-function families, with an additional stated conjecture; it is not an unconditional general theorem.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records hypergeometric-like-function log-convexity, log-concavity, and Turan inequalities. no installed route takes it as an operational dependency.。版本 arXiv:0902.3073v1, D. Karp and S. M. Sitnik. Journal of Mathematical Analysis and Applications 364 (2010), 384--394。页码或卷页 14。 [主来源](https://arxiv.org/abs/0902.3073v1)
+
 ## Log-convexity and Log-concavity of Noncentral Gamma Sums and Differences
 
 - 原件 b44a39ff8a8c96a2b136f9b9d3a6d04694711fcd6175eb91f9ebc6c7e27cb9ae。2026 PDF manuscript; version/publication locator not identified on consulted pages。物理页 1, 2。
 - log-concave-marginal-inequalities。Abstract and introductory setup, pp. 1–2。
 - 引用核对。Gives stated classifications and sharp criteria for log-convexity/log-concavity of densities of selected sums and differences of noncentral gamma variables, with variance-gamma and related consequences.。
 - 适用范围。The classifications are distribution-family and parameter specific; the unpublished/version status needs verification before dependence.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records classifications for log-convexity/log-concavity of noncentral-gamma sums and differences. no active installed skill uses its distribution-specific criteria.。版本 arXiv:2607.09499v1, Robert E. Gaunt and Frederic Ouimet。页码或卷页 12。 [主来源](https://arxiv.org/abs/2607.09499v1)
 
 ## Lower Bounds for Kolmogorov Widths of Classes of Poisson Integrals
 
@@ -1132,6 +1196,10 @@
 - 引用核对。Introduces measurable bounded cohomology for measured groupoids and states comparison and invariance results for actions and amenable groupoids.。
 - 适用范围。It is a bounded-cohomology construction, not a measurable supremum-selection theorem; no selection claim is inferred.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records measurable bounded cohomology for measured groupoids. no installed route invokes its groupoid construction or invariance results.。版本 arXiv:2304.07765v2, Filippo Sarti and Alessio Savini。页码或卷页 50。 [主来源](https://arxiv.org/abs/2304.07765v2)
+
 ## Measurable Bundles of Banach Algebras
 
 - 原件 ac330d68984d313330aeb036f7a02a007bb8830b013bfdfe09d476d6e722533e。arXiv:1404.3345v1。物理页 1, 2。
@@ -1152,6 +1220,10 @@
 - analysis。pp. 1–2, abstract and introduction。
 - 引用核对。Shows that Borel-measurable maps into a topological model of a Lawvere theory inherit the corresponding set-theoretic algebraic operations.。
 - 适用范围。This closure-under-operations statement does not construct measurable selectors or measurable suprema.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records measurable-function models of topological algebra/Lawvere theories. no active installed skill uses this categorical-measurability result.。版本 arXiv:2308.15017v1, Geoff Vooys。页码或卷页 12。 [主来源](https://arxiv.org/abs/2308.15017v1)
 
 ## Measurable Versions of the LS Category on Laminations
 
@@ -1174,12 +1246,20 @@
 - 引用核对。The consulted pages identify a 726-page learner-oriented measure-theory/integration textbook and its arXiv version.。
 - 适用范围。No theorem is attributed from bibliographic front matter; this is a broad text, not a source-specific convex-hull method.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation only: records learner-oriented measure-theory and integration material. it is pedagogical background, not an installed-skill theorem or procedure dependency.。版本 arXiv:1711.04625v2, Gane Samb Lo and Aladji Babacar Niang。页码或卷页 726。 [主来源](https://arxiv.org/abs/1711.04625v2)
+
 ## Measures and All That — A Tutorial
 
 - 原件 43b4f5a93102cd1bd06bce67a1e7939db1385b0f2113f987e37e9dfe05e70a42。arXiv:1409.2662v3 (12 Nov 2014)。物理页 1, 2。
 - measure theory tutorial including measurable selections。Abstract and introductory scope, PDF pp. 1–2。
 - 引用核对。This 154-page tutorial explicitly includes Polish and analytic spaces, finite positive measures, integration, products, projective systems, and measurable selections.。
 - 适用范围。The consulted pages establish only tutorial scope, not the hypotheses or proof of a particular measurable maximum/selection theorem; it is a locator, not a certified M04 dependency.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only measure-theory tutorial. the historical record has no active installed-skill route.。版本 arXiv:1409.2662v3 (12 Nov 2014)。页码或卷页 154。 [主来源](https://arxiv.org/abs/1409.2662)
 
 ## Mixed-norm Brascamp-Lieb inequalities
 
@@ -1405,6 +1485,10 @@
 - 引用核对。The source improves stated distribution exponents for the ternary divisor function in arithmetic progressions to prime moduli, using deep finite-field input.。
 - 适用范围。It is an application-specific arithmetic exponential-sum result; all moduli, residue-class, and parent estimates must be retained rather than imported as a generic N03 bound.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only arithmetic distribution result. no active installed-skill route imports its finite-field estimates.。版本 arXiv:1304.3199v2. published in Mathematika 61 (2015), 121–144。页码或卷页 20。 [主来源](https://doi.org/10.1112/S0025579314000096)
+
 ## On the family of singular Brascamp-Lieb inequalities with dimension datum (1,2,2,1)
 
 - 原件 993e3406998476e383bd6b2de54503bde88d63c0cdf553d351af2ebbcf0e5ad8。arXiv:2212.11066v2 (2023)。物理页 1, 2。
@@ -1425,6 +1509,10 @@
 - log-concave-marginal-inequalities。Abstract and definition, pp. 1–2。
 - 引用核对。Studies log-concavity of probabilistic Wright functions, resolves stated parameter regimes including a Mittag–Leffler case, and records unimodality and multiplicative strong unimodality criteria.。
 - 适用范围。The conclusions are for this special-function family and parameter ranges, not a general preservation theorem for log-concave marginals.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only special-function log-concavity result. no active installed-skill route adopts its parameter-specific conclusions.。版本 Author manuscript corresponding to arXiv:2212.07974. published Constructive Approximation 60(2) (2024), 309–338。页码或卷页 25。 [主来源](https://doi.org/10.1007/s00365-023-09666-w)
 
 ## On the Weak Uniform Diophantine Exponent of a Real Number
 
@@ -1538,6 +1626,10 @@
 - 引用核对。Proves positivity of designated Maclaurin coefficients for rising-factorial polynomials built from log-concave sequences and records further zero/coefficient conjectures for higher-order Toeplitz constructions.。
 - 适用范围。Several stronger statements are explicitly conjectural and only numerically supported; do not promote them to established inequalities.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only rising-factorial Toeplitz-positivity paper. no active installed-skill route relies on its conjectures or coefficients.。版本 arXiv:1203.1482v1. published Zapiski Nauchnykh Seminarov POMI 404 (2012), 184–198。页码或卷页 11。 [主来源](https://arxiv.org/abs/1203.1482)
+
 ## Proper Analytic Free Maps
 
 - 原件 8e2edf2f91a241366d890a4e063f25b896baf56cc9c0d2e4a5a610c1592a6a22。arXiv:1004.1381v2。物理页 1, 2。
@@ -1572,6 +1664,10 @@
 - log-concave-marginal-inequalities。Classical and quiver formulations, pp. 2–4。
 - 引用核对。Formulates analytic quiver Brascamp–Lieb inequalities, gives necessary and sufficient conditions in its setting, and notes examples where Gaussian saturation fails.。
 - 适用范围。The non-Gaussian quiver setting has altered exponents/multiplicities; it cannot be replaced by the classical Brascamp–Lieb criterion without checking the exact datum.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only quiver Brascamp–Lieb result. no active installed-skill route imports its altered datum or saturation statements.。版本 arXiv:2402.14291v2. published Pacific Journal of Mathematics 333(1) (2024), 115–140。页码或卷页 11。 [主来源](https://doi.org/10.2140/pjm.2024.333.115)
 
 ## Random Fibonacci Words via Clone Schur Functions
 
@@ -1663,6 +1759,10 @@
 - log-concave-marginal-inequalities。Abstract and opening framework, pp. 1–2。
 - 引用核对。Surveys multilinear singular integrals through the Brascamp–Lieb formalism, beginning from invariant multilinear forms represented by tempered distributions.。
 - 适用范围。It is explicitly a survey and the opening framework does not certify any particular singular inequality's hypotheses.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only survey of singular Brascamp–Lieb theory. no active installed-skill route uses a survey assertion as a dependency.。版本 arXiv:1904.08844v1. published as a chapter in Geometric Aspects of Harmonic Analysis (Springer INdAM 45, 2021)。页码或卷页 21。 [主来源](https://arxiv.org/abs/1904.08844)
 
 ## Sobolev Spaces with Non-Isotropic Dilations and Square Functions of Marcinkiewicz Type
 
@@ -1874,6 +1974,10 @@
 - 引用核对。For bipartite quiver data, relates positivity of an associated completely positive-operator capacity to semistability, gives a character formula in the polystable case, and recovers classical Brascamp–Lieb constants for the m-subspace quiver.。
 - 适用范围。These finite-dimensional algebraic capacity criteria are not themselves a log-concave marginal theorem.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only quiver-capacity paper. no active installed-skill route relies on its Brascamp–Lieb capacity formulas.。版本 arXiv:1905.04783v3. published International Mathematics Research Notices 2022(24), 19399–19430。页码或卷页 24。 [主来源](https://doi.org/10.1093/imrn/rnab064)
+
 ## The Chebyshev Exponent
 
 - 原件 3404ee29a8aff2796147a24ab2076749feb726897f44a13f259587b39bc6d67a。arXiv:1209.2760v1 (13 Sep 2012)。物理页 1, 2。
@@ -1957,6 +2061,10 @@
 - log-concave-marginal-inequalities。Abstract and definitions, pp. 1–2。
 - 引用核对。Proves reverse ultra log-concavity for Boros–Moll polynomials and states an inequality implying log-concavity of a factorially weighted coefficient sequence.。
 - 适用范围。These are coefficient-sequence assertions for a special polynomial family, not log-concavity of continuous marginal measures.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only Boros–Moll polynomial result. no active installed-skill route applies its sequence inequalities.。版本 arXiv:0809.0127v2. published Proceedings of the AMS 137(12) (2009), 3991–3998。页码或卷页 9。 [主来源](https://doi.org/10.1090/S0002-9939-09-09976-6)
 
 ## The Squeezing Function on Doubly-Connected Domains via the Loewner Differential Equation
 
@@ -2055,6 +2163,10 @@
 - log-concave-marginal-inequalities。Abstract and derivative recurrence, pp. 1–2。
 - 引用核对。Shows positivity, log-concavity, and unimodality of coefficient sequences in derivative polynomials for the positive Lambert W branch, yielding that branch as a Bernstein function.。
 - 适用范围。The Bernstein conclusion is for the positive real Lambert W branch through its specific derivative recurrence.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Citation-only Lambert-W Bernstein-function result. no active installed-skill route imports the derivative-polynomial argument.。版本 arXiv:1011.5940v1. published Mathematical Reports of the Academy of Science of the Royal Society of Canada 33(2) (2011)。页码或卷页 6。 [主来源](https://arxiv.org/abs/1011.5940)
 
 ## Valadier-like Formulas for the Supremum Function I
 
@@ -2556,6 +2668,10 @@
 - 适用范围。The local topology and lattice hypotheses matter; no proof beyond the opening statement was audited.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Preprint on local separation in topological vector spaces. its local topology and lattice hypotheses are not adopted.。版本 arXiv:1809.01795v1 (2018-09-06)。页码或卷页 7。 [主来源](https://arxiv.org/abs/1809.01795)
+
 ## A New Form of the Hahn--Banach Theorem
 
 - 原件 3b5a0e7e8956ddb7c320bdbdf024d3573c91a841d94b7003c5dfd5b3190e64c9。arXiv:2004.08678v1 (18 Apr 2020)。物理页 1, 2。
@@ -2563,6 +2679,10 @@
 - 已有技能。Presents a reformulation of Hahn--Banach in terms of subadditive convex functions.。
 - 适用范围。The novelty and assumptions require theorem-level checking before reuse.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Preprint reformulating Hahn--Banach extension through subadditive convex functions. it is not an adopted support-certificate dependency.。版本 arXiv:2004.08678v1 (2020-04-18)。页码或卷页 7。 [主来源](https://arxiv.org/abs/2004.08678)
 
 ## A Note on Causality in Banach Spaces
 
@@ -2588,6 +2708,10 @@
 - 适用范围。Its nonstandard topology is essential; it must not be substituted for the classical theorem.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Published nonstandard nearly-topological separation analogue. its topology is not the classical finite-dimensional certificate route.。版本 Ural Mathematical Journal 7(1) (2021), 81--86. DOI 10.15826/umj.2021.1.006。页码或卷页 6。 [主来源](https://doi.org/10.15826/umj.2021.1.006)
+
 ## Another Proof of the Analytic Hahn--Banach Theorem
 
 - 原件 6b0ff624293d543c902f8764932f7e21fda2673a0da98be347065b19cba05573。arXiv:2003.08114v1 (18 Mar 2020)。物理页 1, 2。
@@ -2595,6 +2719,10 @@
 - 已有技能。Gives another analytic Hahn--Banach proof framed with convex functionals.。
 - 适用范围。It is a proof variant, not evidence for a stronger support-certificate conclusion.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Preprint proof variant for analytic Hahn--Banach via convex functionals. not an adopted certificate dependency.。版本 arXiv:2003.08114v1 (2020-03-18)。页码或卷页 5。 [主来源](https://arxiv.org/abs/2003.08114)
 
 ## Banach Spaces Whose Algebras of Operators Are Dedekind-Finite but They Do Not Have Stable Rank One
 
@@ -2680,6 +2808,10 @@
 - 适用范围。This concerns computability of extension, not a constructive finite separation certificate.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Preprint on computability of separable Hahn--Banach extension. it supplies no adopted finite separation certificate.。版本 arXiv:0808.1663v3 (2009-01-20)。页码或卷页 32。 [主来源](https://arxiv.org/abs/0808.1663)
+
 ## Isometric Embeddings of Separable Banach Spaces into (ell-infinity minus c) union {0}
 
 - 原件 c6c00016e1104043b0f462b5471182cf7a34bb218333538a4584c0b86cba3fce。manuscript; no archival identifier/date visible on pp. 1--2。物理页 1, 2。
@@ -2739,6 +2871,10 @@
 - 已有技能。Uses a special geometric Hahn–Banach separation theorem to prove Farkas-type results, positive-coefficient quadrature existence, and best-approximation cone characterizations.。
 - 适用范围。Each application requires its own closed-convex/cone hypotheses; the source does not turn separation into a universal computational certificate.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Direct source: rechecked the closed-cone separation, weak-star closure, Farkas alternative, and linear-inequality certificate proof portions (PDF pp. 4, 5, 10, 11).。版本 arXiv:1712.10250v1 (2017-12-29. manuscript dated 2018-01-01)。页码或卷页 26。 [主来源](https://arxiv.org/abs/1712.10250)
 
 ## Some Inequalities for Continuous Algebra-Multiplications on a Banach Space
 
@@ -2821,6 +2957,10 @@
 - 适用范围。The Lipschitz conclusion is only on a dense meager set in the stated generality and needs convex/hemicontinuity hypotheses.。
 - 相关技能。[math-m04-measurable-supremum-selection](../../../../math-m04-measurable-supremum-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。continuous pointwise-Lipschitz selection under stronger geometric hypotheses. boundary/context, not general measurable selection。版本 arXiv:1611.08435v2, dated 2017-08-23。页码或卷页 16。 [主来源](https://arxiv.org/abs/1611.08435)
+
 ## A Selection Theorem for Banach Bundles and Applications
 
 - 原件 eb2baa16d9a45a59143fa5db4eef825a699bb59a3125a56648b0ccdc94b41534。arXiv:1603.06198v2。物理页 1, 2, 3。
@@ -2829,6 +2969,10 @@
 - 适用范围。Use requires its paracompactness, bundle, lower-semicontinuity, and closed-fiber assumptions.。
 - 相关技能。[math-m04-measurable-supremum-selection](../../../../math-m04-measurable-supremum-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。Banach-bundle continuous selection source. context boundary rather than measurable argmax method。版本 published J. Math. Anal. Appl. 462(1), 448-470 (2018), DOI 10.1016/j.jmaa.2018.02.008. archive identifies arXiv:1603.06198。页码或卷页 34。 [主来源](https://doi.org/10.1016/j.jmaa.2018.02.008)
+
 ## Continuous Selections of the Inverse Numerical Range Map
 
 - 原件 39f3329d4bf5f7c167d89666b22e6e344241445b42c6264648530dc24834ec25。arXiv:1502.00955v1。物理页 1, 3, 4, 5。
@@ -2836,6 +2980,10 @@
 - 已有技能。Relates continuity failures of the inverse numerical-range map to eigenvalue-function splitting and constructs boundary selections when weak continuity holds.。
 - 适用范围。It is matrix-specific and excludes the identified weak-continuity failures.。
 - 相关技能。[math-m04-measurable-supremum-selection](../../../../math-m04-measurable-supremum-selection/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。continuous inverse-numerical-range selection. context only, not a measurable supremum/argmax theorem。版本 published Linear and Multilinear Algebra 64(1), 87-99 (2016), DOI 10.1080/03081087.2015.1043717. archive identifies arXiv:1502.00955。页码或卷页 12。 [主来源](https://doi.org/10.1080/03081087.2015.1043717)
 
 ## Directional Differentiability of the Metric Projection in Bochner Spaces
 
@@ -2893,6 +3041,10 @@
 - 适用范围。It is a framework/survey source; each claimed selection theorem retains its own measurability, compactness, and integrability conditions.。
 - 相关技能。[math-m04-measurable-supremum-selection](../../../../math-m04-measurable-supremum-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。scalar-measurable integrable multifunction selections. Theorem 4.3 statement and proof scope reread on pp.8-9。版本 arXiv:2507.19460v1, dated 2025-07-28。页码或卷页 24。 [主来源](https://arxiv.org/abs/2507.19460)
+
 ## Smooth Selection for Infinite Sets
 
 - 原件 ebebf139cb16295288709680489f4c8902451970659059bee87efb0c3d2b5cee。arXiv:2109.04905v2。物理页 1, 4, 5。
@@ -2900,6 +3052,10 @@
 - 已有技能。Extends smooth-selection/Whitney-extension finiteness machinery to infinite sets using iterated Glaeser refinement of closed convex fibers.。
 - 适用范围。The conclusion depends on its jet-bundle, convex-fiber, and finite-refinement hypotheses; it is not arbitrary measurable selection.。
 - 相关技能。[math-m04-measurable-supremum-selection](../../../../math-m04-measurable-supremum-selection/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。smooth-selection/Glaeser-refinement source. context only。版本 arXiv:2109.04905v2 (2022-01-01)。页码或卷页 59。 [主来源](https://arxiv.org/abs/2109.04905)
 
 ## Weighted Minkowski's Existence Theorem and Projection Bodies
 

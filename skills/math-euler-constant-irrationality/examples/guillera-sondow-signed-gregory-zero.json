@@ -1,0 +1,5 @@
+{
+  "basis": "bernstein",
+  "coefficients": ["0", "0", "0"],
+  "gregory_terms": 8
+}

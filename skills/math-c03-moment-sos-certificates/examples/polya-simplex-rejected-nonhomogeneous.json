@@ -1,0 +1,9 @@
+{
+  "variables": 2,
+  "terms": [
+    {"exponents": [2, 0], "coefficient": "1"},
+    {"exponents": [0, 1], "coefficient": "1"}
+  ],
+  "multiplier_exponent": 2,
+  "coefficient_requirement": "strict_positive"
+}

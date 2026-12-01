@@ -262,6 +262,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current math-h02-exponential-tilting-saddlepoint Aguilar--Gatto finite bridge reference provides an exact rational finite-state Doob-transform certificate, support-direction checks, and a boundary rejection case, using this source with its formal publication record.。定位。Tilt/saddlepoint setup p.9; bridge terminal-law conditions p.16; executable source algorithms SM1.1--SM1.3 pp.32--33.。全卷 35 页。后续条件。For use, provide a finite row-stochastic kernel, horizon, initial law, nonzero target probability, and the needed absolute-continuity direction. Continuous/infinite-state and efficiency claims require separate analysis.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Fixed-horizon discrete-Markov exponential-tilt and backward-bridge likelihood-ratio construction. H02 uses only the finite-state certificate with reachability and absolute-continuity checks.。版本 Phys. Rev. E 109, 034113 (2024), DOI 10.1103/PhysRevE.109.034113. archived submitted/revised manuscript is 35 pp.。页码或卷页 35。 [主来源](https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.034113)
+
 ## Level 2.5 large deviations and uncertainty relations for self-interacting diffusions
 
 - 原件 05df01181b017ef335c8e9370427bae9a01aa33fce448732a893360e2b24941d。2026 local preprint, 19 pp.。物理页 1, 2。
@@ -285,6 +289,10 @@
 - 已有技能。The source derives deviation, moment and Fuk--Nagaev-type estimates for separately Lipschitz observables through a martingale decomposition of a contractive infinite-memory process.。
 - 适用范围。Its contraction coefficients, dominating innovations and separately Lipschitz observable are prerequisites. It does not promote an arbitrary dependent process to a martingale-Bernstein setting.。
 - 相关技能。[math-h03-fan-grama-liu-martingale-expansion](../../../math-h03-fan-grama-liu-martingale-expansion/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-h03-fan-grama-liu-martingale-expansion@c490cab2e3405054f8696d59ed9493f96e49258ace6cb5ce07ee031fe5ce4c57。
+- 处置依据。Context only: martingale-decomposition deviation inequalities for separately Lipschitz observables of contractive infinite-memory processes, not a conditional-Cramer H03 theorem.。版本 arXiv:2408.11719v2, 1 Mar 2025. 27 PDF pages.。页码或卷页 27。 [主来源](https://arxiv.org/abs/2408.11719v2)
 
 ## Nonstandard Large and Moderate Deviations for the Laguerre Ensemble
 
@@ -341,6 +349,10 @@
 - 已有技能。Theorem 1.1 is a stationary random-walk matrix/tensor-expander tail statement under Hermitian bounded summands, centering and a graph spectral parameter.。
 - 适用范围。Its dependent-walk model and tensor/matrix norm conventions are essential. It does not furnish a Chernoff inequality for independent scalar variables by omission of those assumptions.。
 - 相关技能。[math-h05-chernoff-hoeffding-bernstein](../../../math-h05-chernoff-hoeffding-bernstein/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Version and cited scope checked: tensor/Ky-Fan expander-walk concentration is conditional on its tensor, graph, norm, and spectral assumptions. retain solely as non-scalar context.。版本 arXiv:2105.06471v2 (17 May 2021)。页码或卷页 30。 [主来源](https://arxiv.org/abs/2105.06471)
 
 ## The method of Chernoff approximation
 
@@ -905,6 +917,10 @@
 - 适用范围。It assumes an iid sample from one distribution and bounds the displayed one-sided empirical process. The local version depends on the image of the chosen interval under F and is not an arbitrary uniform empirical-process theorem.。
 - 相关技能。[probability-concentration-chaining](../../../probability-concentration-chaining/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。The local Theorem 1 and reverse-martingale proof were reread. this is a one-sided iid, interval-local empirical-CDF result and is not the active two-sample DKW P035 interface.。版本 arXiv:2403.16651v1 (2024)。页码或卷页 11。 [主来源](https://arxiv.org/abs/2403.16651)
+
 ## An Introduction to Large Deviations
 
 - 原件 9cb23d788d46832907683f88736b16c991f080a5f6c6254b5171e9bc3caf3bb3。Course notes dated 16 Feb 2021, 51 physical pages。物理页 1, 2, 3, 4, 5。
@@ -929,6 +945,10 @@
 - 适用范围。The metric, product probability space and measurable-set hypotheses must be retained. The scan is not used as a blanket concentration certificate for dependent processes.。
 - 相关技能。[probability-concentration-chaining](../../../probability-concentration-chaining/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Published product-space concentration reference checked for identity and cited scope only. current product-measure use is bound to the separately scoped P009 interface.。版本 Publ. Math. IHÉS 81 (1995), 73–205. NUMDAM scan。页码或卷页 134。 [主来源](https://www.numdam.org/item/PMIHES_1995__81__73_0/)
+
 ## High-Dimensional Probability: An Introduction with Applications in Data Science
 
 - 原件 681b6f3d947f71c023f3d1090e7aa33fd7e302647a6dfb6e69bd272363b6f462。Roman Vershynin, first-edition book PDF dated 20 May 2024, 301 physical pages.。物理页 1, 2。
@@ -945,6 +965,10 @@
 - 适用范围。The first pages contain no rate-function theorem or hypotheses for a particular process. It is a source locator and background entry until a requested route is checked against the named chapter.。
 - 相关技能。[probability-concentration-chaining](../../../probability-concentration-chaining/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Incomplete-book identity and chapter locator only. the scan has no audited model-specific rate-function theorem, while the active survey reference is separately scoped P016.。版本 Frank den Hollander, Fields Institute Monographs 14 (2000). archived partial 68-page scan。页码或卷页 68。 [主来源](https://bookstore.ams.org/fim-14/)
+
 ## On the boundedness of Bernoulli processes
 
 - 原件 d86793731168370cf066d4569c7180adf4ef11f5d788a261dd3ab326ee38fb3c。Witold Bednorz and Rafał Latała, 38-page manuscript; published metadata not established from inspected pages.。物理页 1, 3, 4, 5, 6。
@@ -960,6 +984,10 @@
 - 已有技能。The paper derives upper bounds for deviations of sums of independent bounded summands and records extensions to U-statistics and sampling without replacement.。
 - 适用范围。This scan establishes identity and subject only. A particular Hoeffding-type inequality, endpoint convention, variance refinement, or dependent extension requires the relevant theorem page and its assumptions.。
 - 相关技能。[probability-concentration-chaining](../../../probability-concentration-chaining/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Published identity/citation background for bounded independent sums. the operative current scalar interface is separately scoped to P005, so this scan is not promoted as an active theorem row.。版本 JASA 58(301) (1963), 13–30. archived 19-page scan。页码或卷页 19。 [主来源](https://doi.org/10.1080/01621459.1963.10500830)
 
 ## 50 years of first-passage percolation
 
@@ -1765,6 +1793,10 @@
 - 适用范围。The spectral theorem needs the source's symmetric Brownian-integral model and quadratic variation. It does not state a discrete martingale, arbitrary filtration, or Orlicz endpoint result.。
 - 相关技能。[probability-random-matrix-tensor](../../../probability-random-matrix-tensor/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。W12-027 is matrix-Brownian context. Its finite-dimensional continuous-time BDG/Freedman bounds do not supply the tensor type-2 estimate or the general discrete noncommutative Orlicz martingale interfaces used by this skill.。版本 arXiv:2505.07389v2 (2 March 2026)。页码或卷页 9。 [主来源](https://arxiv.org/abs/2505.07389)
+
 ## A Proof of the Strong Gaussian Product Inequality Conjecture
 
 - 原件 498a05e746649bd16e866638bc0de5e4ce8b13a860d25814c0fd48eec982be9d。Ouimet–Greaves, 17-page manuscript; formal publication identity was not established from the consulted pages.。物理页 1, 2, 8, 10。
@@ -2007,6 +2039,10 @@
 - 已有技能。The note identifies the stationary queueing relation H=λG with the basic Palm transformation for stationary marked point processes.。
 - 适用范围。Use requires a stationary marked point process and the source’s Palm/queueing definitions. The notation cannot be imported into a nonstationary renewal or arbitrary point-process model.。
 - 相关技能。[probability-stationary-law-interfaces](../../../probability-stationary-law-interfaces/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-stationary-law-interfaces@00107e81e814b0a48a0d8e9f8a82959fb2aa0f2a23ddbce69b2296f51726effd。
+- 处置依据。Published Palm-transform equivalence retained as stationary marked-point-process context only. it presupposes the stationary object and does not establish its existence.。版本 Advances in Applied Probability 24 (1992), 755–758。页码或卷页 4。 [主来源](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B167F982482DB3377E4E4E5D9E69EF70/S0001867800024502a.pdf)
 
 ## Stationary Distributions for Jump Processes with Memory
 

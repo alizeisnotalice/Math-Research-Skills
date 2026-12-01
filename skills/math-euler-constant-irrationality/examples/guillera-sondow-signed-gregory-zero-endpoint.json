@@ -1,0 +1,5 @@
+{
+  "basis": "power",
+  "coefficients": [1, -1],
+  "gregory_terms": 32
+}

@@ -44,6 +44,10 @@
 - 引用核对。The consulted opening pages identify the work and its arXiv revision, without an abstract or theorem statement in the receipt.。
 - 适用范围。No method is attributed because only bibliographic front matter was consulted.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Bibliographic reference for almost-periodic entropy only: the indexed review records title/version front matter (pp. 1–2) and expressly attributes no method.。版本 arXiv:2507.08909v3 (24 Sep 2026. title page 25 Sep 2026), Tim Austin。页码或卷页 175。 [主来源](https://arxiv.org/abs/2507.08909v3)
+
 ## Approximating the Little Grothendieck Problem over the Orthogonal and Unitary Groups
 
 - 原件 be84558b32a777c1f65f680780b354fbcf5424269cd9c641b2c39152d3c68ec6。manuscript dated 8 Oct 2015。物理页 1, 2。
@@ -92,6 +96,10 @@
 - formalized Farkas alternatives。PDF pp. 1-2, abstract and Theorems 1.1-1.2.。
 - 引用核对。Published Lean 4 development formalizing equality/inequality Farkas alternatives over linearly ordered fields and selected extended-real duality.。
 - 适用范围。It is a theorem formalization reference, not an executable certificate for a particular LP instance.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Published Lean/Farkas-formalization reference only. the indexed scope explicitly excludes treating it as an executable certificate for a specific LP instance.。版本 Annals of Formalized Mathematics 2 (2026), 1–37. arXiv:2409.08119v3, Martin Dvorak and Vladimir Kolmogorov。页码或卷页 37。 [主来源](https://doi.org/10.46298/afm.14253)
 
 ## Dynamic Interval Scheduling with Random Start and End Times
 
@@ -176,6 +184,10 @@
 - idempotent and tropical mathematics proceedings。Cover and bibliographic front matter, PDF pp. 1–2。
 - 引用核对。The file is Volume I of proceedings for the 25–30 August 2007 Moscow workshop on idempotent and tropical mathematics and mathematical physics.。
 - 适用范围。Consulted pages are front matter only and identify no individual theorem, method, or interval-system result suitable for skill transfer.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Workshop-proceedings bibliographic reference only: the indexed review examined cover/front matter and identifies no individual theorem or transferable method.。版本 arXiv:0710.0377v1 (1 Oct 2007), G. L. Litvinov, V. P. Maslov, and S. N. Sergeev (eds.)。页码或卷页 104。 [主来源](https://arxiv.org/abs/0710.0377v1)
 
 ## Identifying Job Satisfaction Parameters among the Employees in Higher Educational Institutions: A Mathematical Model
 
@@ -858,6 +870,10 @@
 - 适用范围。The claimed equivalence and cut validity are not independently proven by this card; parameters and assumptions must be taken from the theorem pages.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued direct low-rank lifting context. no operative C01 theorem or proof step depends on it.。版本 arXiv:2603.20228v2 (20 May 2026)。页码或卷页 33。 [主来源](https://arxiv.org/abs/2603.20228)
+
 ## Lieb's Concavity Theorem, Matrix Geometric Means, and Semidefinite Optimization
 
 - 原件 cb8e06d9cb6a933c03d3834f82d986b132b8325b6fa432f3b8f52943cc42cfce。arXiv:1512.03401v3 (13 Apr 2020)。物理页 1, 2。
@@ -877,6 +893,10 @@
 - 已有技能。It connects association schemes to analyses of Lovász–Schrijver SDP lift-and-project relaxations, deriving graph clique/stability bounds and identifying deeply vertex-transitive graphs in that framework.。
 - 适用范围。The card supports hierarchy-analysis context only; precise bounds and conditions remain on later theorem pages.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued LS+ lift-and-project context. no operative C01 theorem or proof step depends on it.。版本 arXiv:2008.08628v4 (20 Aug 2025). published Discrete Mathematics 349(2) (2026), 114767, DOI 10.1016/j.disc.2025.114767。页码或卷页 39。 [主来源](https://doi.org/10.1016/j.disc.2025.114767)
 
 ## Solution to the Inverse Wulff Problem by Means of the Enhanced Semidefinite Relaxation Method
 
@@ -1073,6 +1093,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only: applications survey. individual Lyapunov and moment examples retain their own hypotheses and establish no generic hierarchy convergence or extraction rule.。版本 arXiv:1906.07961 (2019). Proceedings of Symposia in Applied Mathematics 77 (2020)。页码或卷页 36。 [主来源](https://arxiv.org/abs/1906.07961)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only: applications survey. individual Lyapunov and moment examples retain their own hypotheses and establish no generic hierarchy convergence or extraction rule.。版本 arXiv:1906.07961 (2019). Proceedings of Symposia in Applied Mathematics 77 (2020)。页码或卷页 36。 [主来源](https://arxiv.org/abs/1906.07961)
+
 ## Explicit Separators for Consecutive Levels of Parrilo’s Sum-of-Squares Hierarchy over the Copositive Cone
 
 - 原件 6ba111b9bb7f139b45c97c39c54ea980007bfbdfdac439f8d48aa18959507d3b。author manuscript, version not displayed on inspected first page。物理页 1, 2。
@@ -1085,6 +1109,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The paper supplies explicit rational separators for consecutive Parrilo hierarchy levels inside the copositive cone. C03 does not encode copositive-cone membership, the K_n^(r) hierarchy, or these witness matrices.。版本 Archived arXiv:2608.27743v1 (2026-08-27), 42 physical pages.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2608.27743v1)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The paper supplies explicit rational separators for consecutive Parrilo hierarchy levels inside the copositive cone. C03 does not encode copositive-cone membership, the K_n^(r) hierarchy, or these witness matrices.。版本 Archived arXiv:2608.27743v1 (2026-08-27), 42 physical pages.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2608.27743v1)
+
 ## Facial reduction for exact polynomial sum of squares decompositions
 
 - 原件 16abe5892e4a956822689a45d60bd821b7d2f91a17521c12542ea2ac9ab2e5ac。arXiv:1810.04215v1 (2018-10-09)。物理页 1, 2, 4, 6。
@@ -1094,6 +1122,10 @@
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. The checked source's facial-reduction route requires symbolic real-zero/kernel information before exact reconstruction. a floating Gram approximation alone is not certified. C03 advises rational/exact checking in general but has no linked facial-reduction component or source-specific invocation, so this paper is not an active method dependency.。版本 Local arXiv:1810.04215v1 (2018-10-09. 19 physical pages), S. Laplagne, Facial reduction for exact polynomial sum of squares decomposition, Mathematics of Computation 89(322) (2020), 859-877, doi:10.1090/mcom/3476.。页码或卷页 19。 [主来源](https://doi.org/10.1090/mcom/3476)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. The checked source's facial-reduction route requires symbolic real-zero/kernel information before exact reconstruction. a floating Gram approximation alone is not certified. C03 advises rational/exact checking in general but has no linked facial-reduction component or source-specific invocation, so this paper is not an active method dependency.。版本 Local arXiv:1810.04215v1 (2018-10-09. 19 physical pages), S. Laplagne, Facial reduction for exact polynomial sum of squares decomposition, Mathematics of Computation 89(322) (2020), 859-877, doi:10.1090/mcom/3476.。页码或卷页 19。 [主来源](https://doi.org/10.1090/mcom/3476)
 
 ## Hermitian Sums of Squares Modulo Hermitian Ideals
@@ -1108,6 +1140,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only: Hermitian SOS modulo the quotient (z^N zbar^N-1) and block-Toeplitz positivity are not C03's real-polynomial Gram interface.。版本 arXiv:2012.03450v1 (2020-12-07)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2012.03450)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only: Hermitian SOS modulo the quotient (z^N zbar^N-1) and block-Toeplitz positivity are not C03's real-polynomial Gram interface.。版本 arXiv:2012.03450v1 (2020-12-07)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2012.03450)
+
 ## Moments, Sums of Squares, and Tropicalization
 
 - 原件 c69301c3bf0d071de396b80a02cabc4fad6420d74a3bd42f1397542c237334b5。2022 article PDF; no arXiv version marker on consulted pages。物理页 1, 2。
@@ -1118,6 +1154,10 @@
 
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: tropical moment/pseudomoment cones distinguish positivity from SOS under specialized binomial-inequality and Hadamard-closure assumptions not used by C03.。版本 arXiv:2203.06291. Journal of the London Mathematical Society 112(4), e70311 (2025), DOI 10.1112/jlms.70311。页码或卷页 38。 [主来源](https://doi.org/10.1112/jlms.70311)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: tropical moment/pseudomoment cones distinguish positivity from SOS under specialized binomial-inequality and Hadamard-closure assumptions not used by C03.。版本 arXiv:2203.06291. Journal of the London Mathematical Society 112(4), e70311 (2025), DOI 10.1112/jlms.70311。页码或卷页 38。 [主来源](https://doi.org/10.1112/jlms.70311)
 
 ## On Sum of Squares Representation of Convex Forms and Generalized Cauchy-Schwarz Inequalities
@@ -1132,6 +1172,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only: SOS for convex quaternary quartics is a fixed degree/dimension theorem. the ternary-sextic extension is conditional, so neither yields a general C03 rule.。版本 arXiv:1909.07546v1 (2019-09-17)。页码或卷页 24。 [主来源](https://arxiv.org/abs/1909.07546)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only: SOS for convex quaternary quartics is a fixed degree/dimension theorem. the ternary-sextic extension is conditional, so neither yields a general C03 rule.。版本 arXiv:1909.07546v1 (2019-09-17)。页码或卷页 24。 [主来源](https://arxiv.org/abs/1909.07546)
+
 ## On Sums of Squares of k-nomials
 
 - 原件 d3b85a5b315d704a59a7d7f951ed1fbb7314d9f91f74ce744f875dbe2e24b715。arXiv:1912.01371v2 (12 Jan 2021)。物理页 1, 2。
@@ -1144,6 +1188,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only: k-nomial/factor-width and SDSOS restrictions are tractable inner approximations, not a general C03 SOS feasibility or moment-recovery procedure.。版本 arXiv:1912.01371v2 (2021-01-12)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1912.01371)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only: k-nomial/factor-width and SDSOS restrictions are tractable inner approximations, not a general C03 SOS feasibility or moment-recovery procedure.。版本 arXiv:1912.01371v2 (2021-01-12)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1912.01371)
+
 ## Study of the Cone of Sums of Squares Plus Sums of Nonnegative Circuit Forms
 
 - 原件 fdc47fbb31d2f06d82e781cf92b228512f90a9e45e8322bb8cd588250f5f8793。arXiv:2305.14848v2 (2024-12-16)。物理页 1, 2。
@@ -1154,6 +1202,10 @@
 
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: SOS+SONC cone geometry concerns a distinct nonnegativity cone. its nonclosure properties cannot replace C03's SOS/moment hierarchy assumptions.。版本 arXiv:2305.14848v2 (2024-12-16)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2305.14848)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: SOS+SONC cone geometry concerns a distinct nonnegativity cone. its nonclosure properties cannot replace C03's SOS/moment hierarchy assumptions.。版本 arXiv:2305.14848v2 (2024-12-16)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2305.14848)
 
 ## Sum of Squares Decompositions and Rank Bounds for Biquadratic Forms
@@ -1176,6 +1228,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only: specialized polynomial cones, liftings, and barriers for specified conic sets. C03 invokes neither its conic lifting hypotheses nor its interior-point results.。版本 arXiv:2103.11499v3 (2022-06-11). version of record, Mathematical Programming, DOI 10.1007/s10107-022-01831-6。页码或卷页 19。 [主来源](https://doi.org/10.1007/s10107-022-01831-6)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only: specialized polynomial cones, liftings, and barriers for specified conic sets. C03 invokes neither its conic lifting hypotheses nor its interior-point results.。版本 arXiv:2103.11499v3 (2022-06-11). version of record, Mathematical Programming, DOI 10.1007/s10107-022-01831-6。页码或卷页 19。 [主来源](https://doi.org/10.1007/s10107-022-01831-6)
+
 ## Sums of Squares and Quadratic Persistence on Real Projective Varieties
 
 - 原件 39f6f3c9f81684a08011e86a927dffcc36e9de0c2f8f5591ae9752ac9f51ac37。2019 article PDF; no arXiv version marker on the consulted pages。物理页 1, 2。
@@ -1185,6 +1241,10 @@
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only. Re-read local pp. 1-2: its Pythagoras-number bounds and quadratic-persistence conclusions require the stated real-projective/totally-real/nondegeneracy hypotheses. C03 has no projective-variety component and no operational claim based on this source.。版本 Local arXiv:1902.02754v2 (2020-04-14. 33 physical pages), G. Blekherman, R. Sinn, G. G. Smith, M. Velasco, Sums of squares and quadratic persistence on real projective varieties, Journal of the European Mathematical Society 24 (2022), 925-965, doi:10.4171/JEMS/1108.。页码或卷页 33。 [主来源](https://doi.org/10.4171/JEMS/1108)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. Re-read local pp. 1-2: its Pythagoras-number bounds and quadratic-persistence conclusions require the stated real-projective/totally-real/nondegeneracy hypotheses. C03 has no projective-variety component and no operational claim based on this source.。版本 Local arXiv:1902.02754v2 (2020-04-14. 33 physical pages), G. Blekherman, R. Sinn, G. G. Smith, M. Velasco, Sums of squares and quadratic persistence on real projective varieties, Journal of the European Mathematical Society 24 (2022), 925-965, doi:10.4171/JEMS/1108.。页码或卷页 33。 [主来源](https://doi.org/10.4171/JEMS/1108)
 
 ## Sums of Squares in Macaulay2
@@ -1199,6 +1259,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The paper documents a Macaulay2 package, SDP-backed Gram matrices and a rationalization workflow. C03 requires an exact rational or interval check after any numerical Gram candidate but has no Macaulay2 dependency or package-specific procedure.。版本 Archived arXiv:1812.05475v2 (2020-01-12), 8 physical pages. Published as Cifuentes, Kahle and Parrilo, Journal of Software for Algebra and Geometry 10 (2020), 17-24, doi:10.2140/jsag.2020.10.17.。页码或卷页 8。 [主来源](https://doi.org/10.2140/jsag.2020.10.17)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The paper documents a Macaulay2 package, SDP-backed Gram matrices and a rationalization workflow. C03 requires an exact rational or interval check after any numerical Gram candidate but has no Macaulay2 dependency or package-specific procedure.。版本 Archived arXiv:1812.05475v2 (2020-01-12), 8 physical pages. Published as Cifuentes, Kahle and Parrilo, Journal of Software for Algebra and Geometry 10 (2020), 17-24, doi:10.2140/jsag.2020.10.17.。页码或卷页 8。 [主来源](https://doi.org/10.2140/jsag.2020.10.17)
+
 ## Sums of Squares in Polynomial Time
 
 - 原件 3ed63c5366958e6869a801012d374988572684ce6ab14dc3ffe94d8ef0602348。arXiv:2606.25118v1 (23 Jun 2026)。物理页 1, 2, 10, 11, 12。
@@ -1209,6 +1273,10 @@
 
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3 and Theorem 1.1. Its polynomial-time result concerns weak membership and epsilon-relaxed nearest-SOS in a rational bit model. C03 supplies exact Gram and moment certificate checks and invokes no weak-membership algorithm or complexity bound.。版本 Archived arXiv:2606.25118v1 (2026-06-23), 15 physical pages. The checked preprint is the current cited version.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2606.25118v1)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3 and Theorem 1.1. Its polynomial-time result concerns weak membership and epsilon-relaxed nearest-SOS in a rational bit model. C03 supplies exact Gram and moment certificate checks and invokes no weak-membership algorithm or complexity bound.。版本 Archived arXiv:2606.25118v1 (2026-06-23), 15 physical pages. The checked preprint is the current cited version.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2606.25118v1)
 
 ## Sums of Squares on the Hypercube
@@ -1223,6 +1291,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The degree bounds and lower bounds are for rational SOS modulo the vanishing ideal of finite sets, especially the hypercube. C03 does not supply a finite-set quotient-ring input or use these degree bounds for its generic moment-SOS workflow.。版本 Archived arXiv:1402.4199v1 (2014-02-18), 13 physical pages.。页码或卷页 13。 [主来源](https://arxiv.org/abs/1402.4199v1)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The degree bounds and lower bounds are for rational SOS modulo the vanishing ideal of finite sets, especially the hypercube. C03 does not supply a finite-set quotient-ring input or use these degree bounds for its generic moment-SOS workflow.。版本 Archived arXiv:1402.4199v1 (2014-02-18), 13 physical pages.。页码或卷页 13。 [主来源](https://arxiv.org/abs/1402.4199v1)
+
 ## Sums of Squares: A Real Projective Story
 
 - 原件 c094abf5ecebdbb2b6cc682be22cc12a60a0a1101b59fe5c00129e53aeec7ffd。2021 expository article PDF; no arXiv version marker on consulted pages。物理页 1, 2。
@@ -1233,6 +1305,10 @@
 
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Context only: the sphere example is a pedagogical sharp SOS-modulo-ideal lower certificate, not a finite-convergence theorem for C03 hierarchies.。版本 Notices of the American Mathematical Society 68(5), 734-747 (2021). arXiv:2101.05773。页码或卷页 13。 [主来源](https://doi.org/10.1090/noti2280)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: the sphere example is a pedagogical sharp SOS-modulo-ideal lower certificate, not a finite-convergence theorem for C03 hierarchies.。版本 Notices of the American Mathematical Society 68(5), 734-747 (2021). arXiv:2101.05773。页码或卷页 13。 [主来源](https://doi.org/10.1090/noti2280)
 
 ## The structure of Gram matrices of sum of squares polynomials with restricted harmonic support
@@ -1247,6 +1323,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The claimed Gram structure is tied to selected SO(2)-invariant harmonic-support subspaces and the SL(2) correspondence. C03 has no representation-theoretic support input or symmetry reduction route.。版本 Archived arXiv:2407.20200v1 (2024-07-29), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2407.20200v1)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The claimed Gram structure is tied to selected SO(2)-invariant harmonic-support subspaces and the SL(2) correspondence. C03 has no representation-theoretic support input or symmetry reduction route.。版本 Archived arXiv:2407.20200v1 (2024-07-29), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2407.20200v1)
+
 ## Adapting Branching and Queuing for Multi-objective Branch and Bound
 
 - 原件 7775bcfc546bbbc149aa5f64ee85d11f92035c2b4152ab978cae0361a1375e94。arXiv:2311.05980v1 (10 Nov 2023)。物理页 1, 2。
@@ -1258,6 +1338,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Context only: for multiobjective integer BnB it compares branching and queueing policies under Pareto lower/upper-bound sets. Its tested sequencing conclusions do not transfer to C04 scalar global optimization.。版本 Archived arXiv:2311.05980v1 (2023-11-10).。页码或卷页 6。 [主来源](https://arxiv.org/abs/2311.05980v1)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Context only after current-use check: it compares branching and queueing under Pareto lower and upper-bound sets for multiobjective integer BnB. Its tested sequencing conclusions do not transfer to C04 scalar global optimization.。版本 Archived arXiv:2311.05980v1 (2023-11-10).。页码或卷页 6。 [主来源](https://arxiv.org/abs/2311.05980v1)
 
 ## An Abstract Model for Branch and Cut
 
@@ -1271,6 +1355,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Context only: abstract branch-and-cut trees quantify the trade-off among relaxation strengthening, tree size, and node-processing cost. C04 imports neither its cut-placement model nor any solver-specific pruning claim.。版本 Archived arXiv:2111.09907v3 (2023-07-08).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2111.09907v3)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Context only after current-use check: the abstract branch-and-cut model trades relaxation strength, tree size, and node-processing cost. C04 imports neither its cut-placement model nor a solver-specific pruning claim.。版本 Archived arXiv:2111.09907v3 (2023-07-08).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2111.09907v3)
+
 ## Non-linear Multi-objective Optimization with Probabilistic Branch and Bound
 
 - 原件 07a73c50d2215d3fe8012ff4d07daa3f1595b72f1a64212fba859ec06bf345ff。arXiv:2506.04554v1 (5 Jun 2025)。物理页 1, 2, 8, 10, 11, 24。
@@ -1282,6 +1370,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Model-specific context: MOPBnB(so) gives a finite-time probability bound for deterministic multiobjective approximation and asymptotic stochastic convergence under its one-observation neighborhood sampling scheme. it is not a deterministic scalar global-BnB termination certificate.。版本 Archived arXiv:2506.04554v1 (2025-06-05). no journal version established in this review.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2506.04554v1)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Context only after current-use check: MOPBnB(so) has a deterministic multiobjective probability bound and stochastic asymptotic claim under its one-observation neighborhood sampling scheme. it is not a deterministic scalar global-BnB termination certificate.。版本 Archived arXiv:2506.04554v1 (2025-06-05). no journal version established in this review.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2506.04554v1)
 
 ## Obtaining Properly Pareto Optimal Solutions of Multiobjective Optimization Problems via the Branch and Bound Method
 
@@ -1295,6 +1387,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Context only: Algorithm 3 uses Lipschitz box bounds and epsilon-dominance to retain epsilon-proper Pareto points and certify epsilon-efficiency of midpoint outputs. C04 does not implement its cone-induced multiobjective interface.。版本 Archived arXiv:2402.18015v1 (2024-02-28).。页码或卷页 18。 [主来源](https://arxiv.org/abs/2402.18015v1)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Context only after current-use check: Algorithm 3 uses Lipschitz box bounds and epsilon-dominance for epsilon-proper Pareto points and midpoint epsilon-efficiency. C04 does not implement its cone-induced multiobjective interface.。版本 Archived arXiv:2402.18015v1 (2024-02-28).。页码或卷页 18。 [主来源](https://arxiv.org/abs/2402.18015v1)
+
 ## Revisiting the upper bounding process in a safe Branch and Bound algorithm
 
 - 原件 ca0d63c86e40ac6ccb2c7f4f2e1ec1055e6e38a75e0fb5373cb52b4487b2ecfd。arXiv:0807.2382v1 (15 Jul 2008)。物理页 1, 2。
@@ -1306,6 +1402,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-c04-branch-and-bound@06666be85b62a04474fe92e824cd5f5b66bc5d57ea5c85a3e9444a50b6b63e86。
 - 处置依据。Context only: the readable rendered material describes safe BnB upper-bounding via Newton-based feasible-point searches and LP relaxation. The archived text layer is glyph-encoded and C04 does not depend on an unreviewed later-page safety theorem.。版本 Archived arXiv:0807.2382v1 (2008-07-15).。页码或卷页 5。 [主来源](https://arxiv.org/abs/0807.2382v1)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Context only: the archived native text is glyph-encoded. The readable rendered first-page material concerns safe upper bounding through Newton feasible-point searches and LP relaxation, but C04 does not depend on any unreviewed later-page safety theorem.。版本 Archived arXiv:0807.2382v1 (2008-07-15).。页码或卷页 5。 [主来源](https://arxiv.org/abs/0807.2382v1)
 
 ## A Lower Bound for Online Rectangle Packing
 
@@ -1635,6 +1735,10 @@
 - 适用范围。The formulation is tied to that discretization and cost, not arbitrary optimal transport.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Context-only DOT/SOCP implementation record. no L04 workflow rule is derived from it.。版本 arXiv:2505.05424v3 [math.OC], 20 May 2026. published as Mathematical Programming Computation (2026), DOI 10.1007/s12532-026-00329-y。页码或卷页 28。 [主来源](https://arxiv.org/abs/2505.05424)
+
 ## Fix and Bound: An Efficient Approach for Solving Large-scale Quadratic Programming Problems with Box Constraints
 
 - 原件 d0be0641c39ba52fbb7e8416d35a9fed453cbc15bbd7a351e476e575221bae5b。2022 manuscript。物理页 1, 2。
@@ -1642,6 +1746,10 @@
 - 已有技能。The proposed branch-and-bound method combines SDP bounds, valid inequalities and optimality-based cuts that fix variables, thereby reducing subsequent SDP dimensions for BoxQP.。
 - 适用范围。The claim is tailored to box-constrained quadratic programs and reported experiments; it is not a general-purpose proof that variable fixing improves every mathematical program.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Context-only BoxQP branch-and-bound record. no L04 workflow rule is derived from it.。版本 arXiv:2211.08911v2 [math.OC], 2 Oct 2024。页码或卷页 31。 [主来源](https://arxiv.org/abs/2211.08911)
 
 ## Learning to Configure Mathematical Programming Solvers by Mathematical Programming
 
@@ -1678,6 +1786,10 @@
 - 已有技能。MPAX implements JAX-native first-order LP/QP methods (r2HPDHG and rAPDHG) with preconditioning, restarts, adaptive updates, infeasibility detection and polishing, emphasizing accelerator and batch use.。
 - 适用范围。It is an implementation and numerical-performance source for LP and convex QP; it does not establish a solver guarantee for general nonlinear or nonconvex programs.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Context-only MPAX software record. no L04 rule depends on this preprint.。版本 arXiv:2412.09734v3 [math.OC], 18 Jan 2026。页码或卷页 22。 [主来源](https://arxiv.org/abs/2412.09734)
 
 ## On the Solution Existence and Stability of Polynomial Optimization Problems
 
@@ -1742,6 +1854,10 @@
 - 已有技能。The paper describes SageMath tooling for cut-generating functions in the one-row Gomory--Johnson model, framed through validity of linear inequalities and minimal valid functions.。
 - 适用范围。It documents specialized integer-programming software, not a general-purpose LP/MIP workflow or a guarantee for arbitrary cut generation.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Context-only SageMath cut-generation software note. not an L04 dependency.。版本 arXiv:1605.00197v1 [math.OC], 1 May 2016。页码或卷页 8。 [主来源](https://arxiv.org/abs/1605.00197)
 
 ## ZERO: Playing Mathematical Programming Games
 

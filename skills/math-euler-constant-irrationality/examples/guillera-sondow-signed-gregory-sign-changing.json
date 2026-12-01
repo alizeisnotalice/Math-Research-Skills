@@ -1,0 +1,11 @@
+{
+  "basis": "power",
+  "coefficients": [
+    -1,
+    6,
+    0,
+    -3
+  ],
+  "gregory_terms": 64,
+  "require_original_log_cancellation": true
+}

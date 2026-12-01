@@ -510,3 +510,177 @@
 - 复核记录。2026-12-01T10:16:52+08:00。version-only。citation。
 - 复核处置。2026-12-01T10:16:52+08:00。version-relation-reviewed。-。
 - 处置依据。Confirmed earlier Family 149 provenance identity. The later 69edba6a route is scoped to math-e02-nonlocal-hjb-supersolution. this SHA has no installed route and needs no separate adoption.。版本 Pinned 2026-09-25, 16-page edition. Later distinct Family 149 source 69edba6a8946a5517aae4b2add648ff9782069abe6409f7ecd31a82428853f07 (Uniform Permanence, 2026-10-05) is independently catalogued and is the scoped route.。页码或卷页 16。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Boundedness-and-persistence-of-weakly-reversible-mass-action-systems-September-25-2026/paper.pdf)
+## The generalized Mukai conjecture
+
+- 原件。SHA-256 0273a9c7907eb9d1ab3b3f99ff5668503c4db51764545764e91b03389e267317。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-24)。页码或卷页 19。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Generalized-Mukai-Conjecture-September-24-2026/article.pdf)
+
+## Stable self-similar blowup for a supercritical defocusing Schrödinger equation on the torus
+
+- 原件。SHA-256 09887025fcf6735415f357bf2bc3f92e2cb0f86c01ac5f59ac255406e58eee4b。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-24)。页码或卷页 56。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Stable-Self-Similar-Blowup-for-a-Supercritical-Defocusing-Schrodinger-Equation-on-the-Torus-September-24-2026/paper.pdf)
+
+## A singular normal affine surface with free tangent sheaf
+
+- 原件。SHA-256 48b1a74d3131e97b2cb8ed8f5c1d29458e8f2e92b6446d5d9d0161c4ab3612db。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-23)。页码或卷页 37。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-singular-normal-affine-surface-with-free-tangent-sheaf-September-23-2026/paper.pdf)
+
+## Milne's rationality conjecture for abelian varieties
+
+- 原件。SHA-256 640701a0ea8d8026d2f019e571e052f2d106cad3f5216cf6f7fca0d643873234。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-10-07)。页码或卷页 36。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Milnes-rationality-conjecture-for-abelian-varieties-October-7-2026/paper.pdf)
+
+## A Three-Dimensional Counterexample to Integer-Degree Harmonic Dimension Comparison
+
+- 原件。SHA-256 6c7b86f0f59fcdb9da790ae15c943dc881e1ca4f758033611e84eca8dd93e4a2。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-26)。页码或卷页 39。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-Three-Dimensional-Counterexample-to-Integer-Degree-Harmonic-Dimension-Comparison-September-26-2026/paper.pdf)
+
+## Constructible tame Hecke eigensheaves in positive characteristic
+
+- 原件。SHA-256 73db2ee4a6d9f8adf7236ba7ab8cf4891a899aa74fe9a822c9d53bbf60ab1ece。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-10-05)。页码或卷页 46。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Constructible-tame-Hecke-eigensheaves-in-positive-characteristic-October-5-2026/constructible-tame-hecke-eigensheaves-positive-characteristic.pdf)
+
+## The equivariant cohomological Hikita conjecture for arbitrary quivers
+
+- 原件。SHA-256 9f66ad939e0e51ecbe116ea72084ecef9f1121c6fea1cc733c7dde6d70b3e47b。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-24)。页码或卷页 41。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-equivariant-cohomological-Hikita-conjecture-for-arbitrary-quivers-September-24-2026/main.pdf)
+
+## Contact Fano manifolds and the LeBrun–Salamon conjecture
+
+- 原件。SHA-256 c7ef1ec44ffd8d7aa71952e4a231d60a449a5f9f2ad18fcfa897df888b829e7c。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-23)。页码或卷页 40。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Contact-Fano-manifolds-and-the-LeBrun-Salamon-conjecture-September-23-2026/paper.pdf)
+
+## A high-arity counterexample to Pixton completeness in Chow
+
+- 原件。SHA-256 e52ae0e71ab4c7b5edb9bf47269fc79c674a93161bb1709920990dceccf33a53。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-24)。页码或卷页 61。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-high-arity-counterexample-to-Pixton-completeness-in-Chow-September-24-2026/paper.pdf)
+
+## Rationality of the Canonical Unramified Arthur Filtration
+
+- 原件。SHA-256 eaf8e38720714e2319c52a2c62e33e11f4383614e894012624d6580c4d3af850。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-24)。页码或卷页 43。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Rationality-of-the-Canonical-Unramified-Arthur-Filtration-September-24-2026/paper.pdf)
+
+## A Gepner stability condition on every smooth quintic threefold
+
+- 原件。SHA-256 f70b73596fffb0689874c768d3975cb8e16cbdede231c21baef0707ab1898f49。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-l17-filtered-linear-algebra-certificates@b5644ee6342003b3d1a08a35fd186c67d9f1fb7ef42029ce2b6e3ccd425ee6b7。
+- 处置依据。preprint-skill-dependency。版本 OpenAI current preprint, pinned openai/math@3344da59991ed94f9ba711217b29c1d760badfa6 (2026-09-24)。页码或卷页 22。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-Gepner-stability-condition-on-every-smooth-quintic-threefold-September-24-2026/paper.pdf)
+
+## The Penrose inequality for maximal asymptotically hyperbolic initial data
+
+- 原件。SHA-256 641d4aa3892adbca1c14c7bca0f165edc6b508e88f6b18880e3494a5495c39c2。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。conditional AH boundary-identity and mass interface (Lemmas 3.2–3.5)。版本 OpenAI current preprint archived 2026-10-05。页码或卷页 88。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Penrose-inequality-for-maximal-asymptotically-hyperbolic-initial-data-October-5-2026/paper.pdf)
+
+## A positive resolution of De Giorgi's conjecture in dimension eight
+
+- 原件。SHA-256 6c92e90f31e12f32514f9366d101aa8edbc16007ca3147cfc193919abfff0e3f。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。weighted block-barrier and exponential-comparison subroutine (Proposition 8.5. Lemma 8.6)。版本 OpenAI current preprint archived 2026-09-26。页码或卷页 97。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/De-Giorgis-conjecture-in-dimension-eight-September-26-2026/article.pdf)
+
+## Generic C1 Future Inextendibility Near Rotating Subextremal Kerr Spacetimes
+
+- 原件。SHA-256 702eacef09cb61650fbd1733c826160c548ca6c09202f4a937e58875b7738763。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。positive-observer-metric finite-witness interface (Lemmas 3.1–3.3)。版本 OpenAI current preprint archived 2026-09-23。页码或卷页 68。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Generic-C1-Future-Inextendibility-Near-Rotating-Subextremal-Kerr-Spacetimes-September-23-2026/paper.pdf)
+
+## Quantum Depletion for Fixed Bounded Repulsive Potentials
+
+- 原件。SHA-256 808cf0e274a8852cd16dd3048da2cdbb62feeacaca6c2d332140ea6a95d6e0a9。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。bounded-repulsive-potential depletion route with constrained positive-remainder box (Proposition 3.1)。版本 OpenAI current preprint archived 2026-10-05。页码或卷页 49。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quantum-Depletion-for-Fixed-Bounded-Repulsive-Potentials-October-5-2026/fixed-repulsion-quantum-depletion.pdf)
+
+## Strong diffeomorphic approximation in three dimensions for p&gt;2
+
+- 原件。SHA-256 824a96588feb42d52c6573fcbe7d30e4ffab0397d1830248e95fa9be94d90435。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。regular-point and relative thickening interface for W^{1,p}, p>2 (Lemma 2.1)。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 130。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Strong-diffeomorphic-approximation-in-three-dimensions-for-p-gt-2-September-24-2026/main.pdf)
+
+## Prescribed large-volume charges on threefolds with trivial canonical bundle
+
+- 原件。SHA-256 84ce978a670157043e5a8bc24583d2eb290cecf379a9f1ec495b6084e8c3f3f2。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。fixed-apex zero-tilt residual certificate under branch/discriminant hypotheses。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 49。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Prescribed-large-volume-charges-on-threefolds-with-trivial-canonical-bundle-September-24-2026/paper.pdf)
+
+## Entropy equality and local symmetry in negative curvature
+
+- 原件。SHA-256 8658ab8209a8aa0c0f472b6793ecb738a30ffeec74821915e82d08a185b0ca97。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。coefficient-induction and Anosov formal-to-smooth interface (8.5. Theorem 8.8)。版本 OpenAI current preprint archived 2026-09-23。页码或卷页 66。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Entropy-equality-and-local-symmetry-in-negative-curvature-September-23-2026/paper.pdf)
+
+## Uniform bounds for planar polynomial limit cycles
+
+- 原件。SHA-256 8ff8e55372a94e4f494f3412539a3dfb05cb7f36b66e7b94d9be8f99603fbe89。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。finite flags and exact graph enlargement (Lemmas 2.2 and 11.7)。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 160。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf)
+
+## Bounded scalar curvature and smooth extension of four-dimensional Ricci flow
+
+- 原件。SHA-256 95655c4053c94f2bf129eddfda0c10b9d2c007f45a10548a02cd1c5624567bca。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。source-specific Ricci-flow analytic-family, concentration, and smooth-extension interface。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 58。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Bounded-scalar-curvature-and-smooth-extension-of-four-dimensional-Ricci-flow-September-24-2026/paper.pdf)
+
+## The nonmaximal anti-de Sitter Penrose Inequality and original-data rigidity
+
+- 原件。SHA-256 9e2b9ba2768918dcc5b8abd44ad47e4662fe0b62662c9b049e014ffc09861065。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。nonmaximal AdS Penrose deformation and mass-interface route。版本 OpenAI current preprint archived 2026-10-05。页码或卷页 153。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-nonmaximal-anti-de-Sitter-Penrose-Inequality-and-original-data-rigidity-October-5-2026/paper.pdf)
+
+## Quantum Depletion and Momentum Distribution in the Dilute Hard-Sphere Bose Gas
+
+- 原件。SHA-256 9e8a9907a3ac08117a26db2543c06ee2d1a232319ad4d12ae579f4fd46396133。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。hard-sphere energy/occupation/deletion pipeline with ordered limits。版本 OpenAI current preprint archived 2026-10-05。页码或卷页 79。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Quantum-Depletion-and-Momentum-Distribution-in-the-Dilute-Hard-Sphere-Bose-Gas-October-5-2026/Quantum-Depletion-in-the-Dilute-Hard-Sphere-Bose-Gas.pdf)
+
+## Path selection and an elliptic inequality on degenerating Ricci-flat trees
+
+- 原件。SHA-256 a49f3dc92b22b888e356c7d8e02620683b9e1c00ca1b28212cf800dd4d692327。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。fixed-tree analytic-tail path selection and elliptic contradiction (Theorem 3.2. Corollary 3.3)。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 40。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Path-selection-and-an-elliptic-inequality-on-degenerating-Ricci-flat-trees-September-24-2026/paper.pdf)
+
+## The Subcritical Hénon–Lane–Emden Conjecture
+
+- 原件。SHA-256 bb18015a30854675bec22e3183996625dac9be5046f81838c0bf9fbfa88806dc。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。localized virial interval-pair identity (4.2), retaining cutoff and tail hypotheses。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 20。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/paper.pdf)
+
+## Quasi-isometric recognition of virtually polycyclic groups
+
+- 原件。SHA-256 c7261a742d7ca88303c7c38071e7e69fc2a53d953a1d7890fbcc5aeb04d137b2。
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
+- 处置依据。proposed-only weighted Cartan-box calculus. no installed executable claim。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 73。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026/paper.pdf)

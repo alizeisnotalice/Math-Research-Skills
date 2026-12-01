@@ -42,6 +42,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - [固定查询的全半径包围](references/axial-orbit-maximal-value.md)输出归一化极大值的平方区间和见证半径。横向维数为三时，用[精确半径极值](references/exact-axial-orbit-radius.md)计算有理上确界，并区分实际取到和开球跳跃处的单侧极限。
 - 给定轴向盒与横向环带时，用[接收区域体积证书](references/axial-orbit-receiver-volume.md)对整块统一核对严格水平，合计互不重叠的观察体积并获得弱型比下界。
 - 横向维数为奇数时，用[固定查询的精确阈值判定](references/odd-orbit-radial-threshold.md)处理等阈值和分母不适于直接最大化的情形。对整个接收区域，可用[全半径高度上界](references/axial-orbit-receiver-upper.md)逐半径区间验证，无法判定的区域可细分。
+- [自适应全空间水平集包围](references/axial-orbit-superlevel-volume.md)为有限旋转轨道混合先构造全空间外包，再按接收区域的上下证书分类子块，输出体积区间和未判定体积。
 
 ## 分块支撑与牛顿势
 

@@ -229,6 +229,10 @@
 - 其余依赖。Add a finite simplex/barycentric verifier to M04 only if callers provide the local simplex, selected graph points, and convex-graph certificate. Add measurability only with a separate finite-patching proof.
 - [主来源 1](https://arxiv.org/abs/1611.02584)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。local affine selector certificate anchor. Lemma 3 and finite-dimensional Theorem 4 reread on PDF p.3。版本 arXiv:1611.02584v1 (2016-11-08)。页码或卷页 5。 [主来源](https://arxiv.org/abs/1611.02584)
+
 ## Nondegeneracy and regularity of polynomial pushforwards
 
 - 原件 4201117f4cb6954de0e4930c9905b396d4a20240f89d612effd26b5533d50101。arXiv:2608.01516v1, submitted 2 August 2026。物理页 1, 2, 4, 5, 19, 20, 21, 22, 23, 24。

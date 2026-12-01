@@ -9,6 +9,10 @@
 - 引用核对。The manuscript announces Pontryagin-type necessary conditions for optimal controls with a measure-valued relaxed component and a singular component in nonlinear SDEs, without requiring a convex control domain.。
 - 适用范围。It gives necessary conditions for the stated mixed relaxed-singular model, not a generic dynamic-programming or HJB comparison result.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for mixed relaxed-singular stochastic control. the recorded scope confines it to its model-specific Pontryagin conditions and no installed-skill theorem dependency is claimed.。版本 arXiv:0801.4669v4 (28 Aug 2008. PDF dated 18 Aug 2021), Seid Bahlali。页码或卷页 16。 [主来源](https://arxiv.org/abs/0801.4669v4)
+
 ## A multi-dimensional version of Lamperti’s relation and the Matsumoto-Yor processes
 
 - 原件 cf022f495a45ff819d5bea98886b370d9b80dbb5b998b7cdeb2724daff6da2ea。arXiv:2306.02158v1 (3 Jun 2023)。物理页 1, 2。
@@ -44,6 +48,10 @@
 - 引用核对。The source proposes a spectral-compensated numerical treatment of functionals of space-parameter Poisson noise and advertises error and complexity estimates.。
 - 适用范围。It does not, on inspected pages, specify an optional/predictable projection or Doob–Meyer compensator under a stated filtration; it cannot certify I02's general checklist.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for a spectral-compensated Poisson-noise numerical scheme. the indexed scope says its opening material supplies no filtration/predictable-projection basis for a general compensator checklist.。版本 arXiv:2607.27657v1, Yun-Ching Chang。页码或卷页 24。 [主来源](https://arxiv.org/abs/2607.27657v1)
+
 ## An integral representation of dilatively stable processes with independent increments
 
 - 原件 71d66d529aa61df46f667d66d3e90cba01618d0a374dfd0a4786336a8a9ed369。arXiv:1603.03569v1 (11 Mar 2016; manuscript dated 27 Nov 2024)。物理页 1, 2。
@@ -57,6 +65,10 @@
 - processes。Abstract and model setup, pp. 1–2。
 - 引用核对。For American put options under jump diffusions, the authors state continuous differentiability of the exercise boundary away from maturity without a prior drift-condition restriction, and higher smoothness under a jump-distribution regularity assumption.。
 - 适用范围。The result is for the stated option-pricing jump-diffusion/free-boundary model; the opening pages do not license use as a generic Snell-envelope theorem.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for an American-option jump-diffusion exercise boundary. its stated model-specific free-boundary regularity does not support a general jump-process tool route.。版本 arXiv:0712.3323v6 (26 Nov 2008), Erhan Bayraktar and Hao Xing。页码或卷页 32。 [主来源](https://arxiv.org/abs/0712.3323v6)
 
 ## Dimensional properties of the harmonic measure for a random walk on a hyperbolic group
 
@@ -72,6 +84,10 @@
 - 引用核对。The manuscript considers uniformly sampled size-s coupon packages from n coupon types and announces expected collection-time asymptotics for fixed s, s proportional to n, and s close to n.。
 - 适用范围。It concerns expectation asymptotics for this coupon-collector variant; results and version need independent verification before use in uniform moderate-deviation or Gaussian-field work.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for uniform group-drawing coupon-collector asymptotics. the indexed scope excludes transfer to the unrelated harmonic-measure skill.。版本 arXiv:2605.06953v1 (11 May 2026), Daniel Berend and Tomer Sher。页码或卷页 14。 [主来源](https://arxiv.org/abs/2605.06953v1)
+
 ## Atypical exit events near a repelling equilibrium
 
 - 原件 7511e17f9b174fe73799b508161f1d6a4b3ca0099ca2f376ce54e605e4406ea2。arXiv:1911.06437v2 (14 Dec 2020)。物理页 1, 2。
@@ -86,6 +102,10 @@
 - 引用核对。The paper identifies a censored fractional Bernstein derivative on the positive half-line as the generator of a censored decreasing subordinator, and states finite lifetime and distributional consequences.。
 - 适用范围。It treats the paper's one-sided censored-subordinator construction and does not by itself establish functional inequalities or a general nonlocal-generator calculus.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for censored fractional Bernstein derivatives. the documented scope is a decreasing-subordinator construction, not a reusable general-purpose route.。版本 arXiv:2511.01760v1, David Berger, Cailing Li, and Rene L. Schilling。页码或卷页 34。 [主来源](https://arxiv.org/abs/2511.01760v1)
+
 ## Berry-Esseen bounds for Chernoff-type non-standard asymptotics in isotonic regression
 
 - 原件 487307f644c676dad798c88511e025b71835469a7bba1f85633f2c2f6eaadf86。2019 manuscript/PDF version without identifier on inspected title page。物理页 1, 2。
@@ -99,6 +119,10 @@
 - processes。Abstract and introduction, pp. 1–2。
 - 引用核对。The paper states a boundary Harnack inequality for jump-type Markov processes on metric-measure spaces under jump-kernel comparability and generator-domain assumptions, with examples including Lévy and censored-stable processes.。
 - 适用范围。The conclusion needs the paper's comparability and Urysohn-type hypotheses and is not a free boundary estimate for every jump process.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Published boundary-Harnack reference only. its jump-kernel and Urysohn-domain hypotheses are not a general exit-measure or compensation interface.。版本 Transactions of the American Mathematical Society 367(1) (2015), 477–517. arXiv:1207.3160v2, Krzysztof Bogdan, Takashi Kumagai, and Mateusz Kwasnicki。页码或卷页 37。 [主来源](https://doi.org/10.1090/s0002-9947-2014-06127-8)
 
 ## Boundary rules and breaking of self-organized criticality in 2D frozen percolation
 
@@ -170,6 +194,10 @@
 - 引用核对。Under symmetric iid random stochastic matrices, the article states an exact exponential convergence-in-probability rate for matrix products and describes a min-cut computation for gossip and link-failure models.。
 - 适用范围。The claim is tied to symmetric iid matrix products and the named network models; it is not a martingale deviation theorem or a result for arbitrary dependent stochastic matrices.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for an exact consensus-rate result under symmetric iid stochastic matrices. no route uses its min-cut calculation as a current dependency.。版本 arXiv:1202.6389v1 (28 Feb 2012), Dragana Bajovic, Joao Xavier, Jose M. F. Moura, and Bruno Sinopoli。页码或卷页 31。 [主来源](https://arxiv.org/abs/1202.6389v1)
+
 ## Convergence rates of maximal deviation distribution for projection estimates of Lévy densities
 
 - 原件 a817c1a87e32e4f33d4b4a54569a89be1f04d89b52fd8aae3cea9783c57fd13c。arXiv:1411.4750v3 (15 Jan 2016; PDF revision dated Mar 2022)。物理页 1, 2。
@@ -197,6 +225,10 @@
 - processes。PDF pp. 1–2, abstract and introduction。
 - 引用核对。The paper compares independent walkers with attractive inclusion and repulsive exclusion systems, deriving correlation inequalities through duality and also treating related heat-conduction diffusions.。
 - 适用范围。Duality/correlation inequalities are not an anti-concentration or empirical-process bound, nor a killed-process first-jump decomposition; no route transfer is justified.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for correlation inequalities in specified dual interacting-particle systems. there is no active skill dependency or certified transfer beyond those models.。版本 arXiv:0906.4664v3 (18 May 2010), C. Giardina, F. Redig, and K. Vafayi。页码或卷页 24。 [主来源](https://arxiv.org/abs/0906.4664v3)
 
 ## Counting Equilibria of the Kuramoto Model Using Birationally Invariant Intersection Index
 
@@ -232,6 +264,10 @@
 - processes。Abstract and context, pp. 1–2。
 - 引用核对。For Feller processes killed on exiting a relatively compact set, the paper states conditions for existence of quasi-stationary distributions, and additional conditions for uniqueness and exponential convergence, including degenerate examples.。
 - 适用范围。The paper's conclusions require its potential-theoretic/Feller hypotheses and permit nonuniqueness in the first result; no universal killed-process conclusion follows from the abstract.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for quasi-stationarity of killed degenerate processes. its model-dependent assumptions are not a reusable killed-process interface.。版本 arXiv:2103.08534v4 (20 Aug 2024), Michel Benaim, Nicolas Champagnat, W. Oçafrain, and Denis Villemonais。页码或卷页 49。 [主来源](https://arxiv.org/abs/2103.08534v4)
 
 ## Density estimates for jump diffusion processes
 
@@ -275,6 +311,10 @@
 - 引用核对。The paper studies volatility inference from discrete jump-diffusion observations via a deliberately misspecified no-jump Bayesian model and describes corrections intended to recover asymptotic efficiency.。
 - 适用范围。It is statistical inference for one jump-diffusion parameter, not a derivation of a time-inhomogeneous jump generator; no theorem transfer to J01 is warranted.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for misspecification-corrected volatility inference in one jump-diffusion model. the indexed scope explicitly rules out a generic time-inhomogeneous jump-generator transfer.。版本 arXiv:1608.06663v2 (21 Feb 2017), Ryan Martin, Cheng Ouyang, and Francois Domagni。页码或卷页 14。 [主来源](https://arxiv.org/abs/1608.06663v2)
+
 ## Exact rate of convergence of the mean Wasserstein distance between the empirical and true Gaussian distribution
 
 - 原件 124bb2123e8d5689d65ca922086113402e76dd581f3b1cfe6eba13170f19fadd。arXiv:2001.09817v1 (27 Jan 2020)。物理页 1, 2。
@@ -310,6 +350,10 @@
 - 引用核对。For nonlocal Dirichlet forms with either finite-range or large jumps, the article states explicit sharp criteria for Poincaré-type inequalities and reports failure of a super-Poincaré inequality for the large-jump form.。
 - 适用范围。The criteria are tied to the specified kernels and measure e^{-V(x)}dx; they are not an all-purpose interface rule for frozen-coordinate jump compensation.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for Poincare-type criteria for specified nonlocal finite-/large-jump forms. it is not an all-purpose compensation-interface rule.。版本 arXiv:1212.6100v2 (8 Jul 2013), Xin Chen and Jian Wang。页码或卷页 30。 [主来源](https://arxiv.org/abs/1212.6100v2)
+
 ## Gaussian approximation of moments of sums of independent symmetric random variables with logarithmically concave tails
 
 - 原件 1f7325378ac0070943dc8f1c58bf093c42dcb3405f963379e45bdef052ce07bd。IMS Collections 5 (2009), pp. 37–42。物理页 1, 2。
@@ -330,6 +374,10 @@
 - processes。pp. 1–2, abstract and opening example。
 - 引用核对。Explains the appearance of a Gumbel limit in small-noise diffusion exit-time problems by relating it to extreme-value behavior.。
 - 适用范围。The accessible pages give motivation rather than a reusable nonlocal-exit theorem; scaling, drift, and boundary hypotheses require checking in the full result before citation.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for Gumbel limits in small-noise diffusion exits. the indexed review identifies it as motivation rather than a reusable nonlocal-exit theorem.。版本 arXiv:1307.7060v2 (6 Dec 2013), Yuri Bakhtin。页码或卷页 8。 [主来源](https://arxiv.org/abs/1307.7060v2)
 
 ## Heat kernel lower bound estimates for symmetric pure jump processes via averaged jump kernels
 
@@ -394,6 +442,10 @@
 - 引用核对。These lecture notes cover several random-graph models and probabilistic-combinatorial tools; the consulted later page illustrates a model-specific Poisson-approximation argument for degree-sequence graphs.。
 - 适用范围。This is an unfinished set of notes, not a single stable theorem interface. Any use must cite the particular section, hypotheses, and completed proof rather than treating the table of contents as coverage.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Bibliographic reference to unfinished random-graph lecture notes: the indexed review requires any future use to cite a particular completed section, hypotheses, and proof.。版本 draft in construction (8 Apr 2016), Charles Bordenave。页码或卷页 99。 [主来源](https://www.math.univ-toulouse.fr/~bordenave/coursRG.pdf)
+
 ## Limit theorems for a class of stationary increments Lévy driven moving averages
 
 - 原件 fda7c6c6cff4a12899e0c0646e88280d590a8d778fd048549b3b2a6d8cb2d676。arXiv:1603.07382v1 (23 Mar 2016; manuscript dated 18 Aug 2018)。物理页 1, 2。
@@ -407,6 +459,10 @@
 - processes。Abstract and introduction, pp. 1–2。
 - 引用核对。For power variations of kth-order increments of stationary-increment Lévy-driven moving averages under infill sampling, the paper separates regimes determined by increment order, power, Lévy Blumenthal–Getoor index, and kernel behavior at zero, and announces first- and second-order limits.。
 - 适用范围。The results depend on the stated moving-average kernel and Lévy assumptions; they do not yield a general conditional Bernstein bound.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Reference for infill power-variation limits of stationary-increment Levy moving averages. its kernel and Levy assumptions do not yield a general conditional-Bernstein bound.。版本 arXiv:1506.06679v1 (22 Jun 2015), Andreas Basse-O'Connor, Raphael Lachieze-Rey, and Mark Podolskij。页码或卷页 53。 [主来源](https://arxiv.org/abs/1506.06679v1)
 
 ## Limit theorems for sums of random variables with mixture distribution
 
@@ -429,6 +485,10 @@
 - 引用核对。For a one-dimensional smooth vector field near an unstable equilibrium with small noise, the paper states precise small-noise asymptotics for exit-time tails and for the conditional exit distribution on atypically long exits, using Malliavin-calculus tools.。
 - 适用范围。This opening statement is local, one-dimensional, and concerns a specified long-exit regime; it is not a general killed-process or exit-measure construction.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for one-dimensional small-noise unstable-equilibrium exit tails. the staged catalogue records no installed skill route or adopted exit-time theorem.。版本 arXiv:1710.03293v4 (2 Jul 2019). archived PDF matches the cited preprint identity.。页码或卷页 21。 [主来源](https://arxiv.org/abs/1710.03293v4)
+
 ## Matérn Cluster Process with Holes at the Cluster Centers
 
 - 原件 e65c716d7a51237ab78b63b692fada1985baaaaeed8954254e89d6d62f34dc5d。2022 manuscript PDF; no arXiv identifier visible on p. 1。物理页 1, 2。
@@ -442,6 +502,10 @@
 - processes。Abstract and introduction, pp. 1–2。
 - 引用核对。For consumption and investment in a market with one risky asset whose price has stochastic volatility, the paper formulates and solves a stochastic-control problem minimizing lifetime-bankruptcy probability.。
 - 适用范围。The work is a financial-control model with its asset and consumption assumptions; it does not supply a general random-occupancy or Carleson argument.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for a stochastic-volatility lifetime-ruin control model. it supplies no active generic control or probability-skill dependency.。版本 arXiv:1003.4216. published in Insurance: Mathematics and Economics 47 (2010), 400–410. Archived copy retained as this work's citation record.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1003.4216)
 
 ## Moderate deviations for recursive stochastic algorithms
 
@@ -513,12 +577,20 @@
 - 引用核对。The source states variational existence and uniqueness for degenerate linear stochastic evolution equations with jump noise and applies this to degenerate parabolic stochastic integro-differential equations.。
 - 适用范围。The inspected setup does not establish a jump-compensation/Fubini/exit-settlement rule; its Hilbert-scale variational framework must not be collapsed into J04.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for Hilbert-scale variational jump-driven stochastic evolution equations. it is not an adopted jump-compensation or exit-settlement interface.。版本 arXiv:1406.4541v3 (23 Apr 2015). the archive copy identifies the same preprint.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1406.4541v3)
+
 ## On Exceedance Times for Some Processes with Dependent Increments
 
 - 原件 88bf6f69c496f78821b0e6d9c1dd0873cdf0d1433141bcc4502d84f52911663c。arXiv:1205.5793v2 (7 Mar 2013; manuscript dated 2018)。物理页 1, 2。
 - processes。pp. 1–2, abstract and regenerative-process setup。
 - 引用核对。Extends conditional exceedance-time asymptotics for negative-drift heavy-tailed random walks to regenerative and dependent-increment models, including Markov-modulated and fluid examples.。
 - 适用范围。The accessible formulation is heavy-tail and regenerative, rather than a conditional Bernstein inequality; rate conditions and limiting laws were not checked in the theorem sections.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for regenerative/dependent-increment exceedance-time asymptotics. no theorem from it is routed into an installed skill.。版本 arXiv:1205.5793v2 (7 Mar 2013). archived manuscript bears the cited identity.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1205.5793v2)
 
 ## On the fourth moment of a random determinant
 
@@ -534,6 +606,10 @@
 - 引用核对。For independent Lévy processes and an independent exponential killing time, derives generator-based distributional and density equations for the associated killed exponential functional.。
 - 适用范围。The focus is stationary laws and exponential functionals of Lévy processes, not a saddlepoint construction; detailed density assumptions and equations need full-text verification before reuse.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for killed Lévy exponential-functionals and their distributional equations. no density equation is an installed dependency.。版本 arXiv:2003.02073v1 (4 Mar 2020). archived copy is the v1 preprint.。页码或卷页 37。 [主来源](https://arxiv.org/abs/2003.02073v1)
+
 ## On the number of Hadamard matrices via anti-concentration
 
 - 原件 5f9376c9f747bf0da00e8e97d99da2f6e6c862f71a3070c5531bec834e902191。arXiv:1808.07222v1 (22 Aug 2018)。物理页 1, 2, 3。
@@ -547,6 +623,10 @@
 - processes。PDF pp. 1–2, abstract and SDE (1.1)。
 - 引用核对。The paper studies weak-Euler convergence rates for possibly degenerate Levy-driven SDEs with Holder coefficients and also treats approximation of noise increments and jump-adapted schemes.。
 - 适用范围。This numerical-analysis result does not derive a time-inhomogeneous jump generator or an exit/compensation identity; using it for J01/J04/J05 would require separate assumptions and proof.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for weak Euler convergence of Lévy-driven SDEs. it is not a dependency for the installed jump-generator or compensation skills.。版本 arXiv:1110.2473v5 (11 May 2012). archived copy is the cited preprint version.。页码或卷页 30。 [主来源](https://arxiv.org/abs/1110.2473v5)
 
 ## On the spectral radius of a random matrix: an upper bound without fourth moment
 
@@ -576,6 +656,10 @@
 - 引用核对。Studies open-loop control whose coefficients depend on state-control joint laws and introduces a modified value function for a dynamic-programming and master-Bellman viscosity-solution formulation.。
 - 适用范围。The mean-field law dependence is materially different from the tree Bellman cross-layer budget setting; only formulation pages were reviewed.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for generalized mean-field-control Master Bellman viscosity formulation. no active skill adopts its law-dependent assumptions or theorem.。版本 arXiv:2408.08046v1 (15 Aug 2024). archived copy matches the initial preprint.。页码或卷页 37。 [主来源](https://arxiv.org/abs/2408.08046v1)
+
 ## Optimal Estimation of Generic Dynamics by Path-Dependent Neural Jump ODEs
 
 - 原件 72c8c79169a88cc92330ed34a315ee664515fb1524ec3130147e9c1467da79bc。arXiv:2206.14284v7; published in Stochastic Processes and their Applications。物理页 1, 2。
@@ -590,6 +674,10 @@
 - 引用核对。The article studies continuous-time stopping evaluated by a dynamic convex risk measure and states an equivalent zero-sum control-and-stopping game with a saddle point under its assumptions.。
 - 适用范围。The statement is for bounded adapted rewards and the manuscript's dynamic-risk-measure framework; it does not establish a generic convex-concentration or ordinary optimal-stopping result.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for optimal stopping under a dynamic convex risk measure. its bounded-reward risk-measure framework is not an installed generic stopping route.。版本 arXiv:0909.4948v3 (23 Nov 2009). archived copy is the cited preprint.。页码或卷页 28。 [主来源](https://arxiv.org/abs/0909.4948v3)
+
 ## Random continued fractions: Lévy constant and Chernoff-type estimate
 
 - 原件 652c856e200cb3e4235d80dbcc7213917069baf6089601805f1eaca1a56ad350。arXiv:1601.02205v1 (10 Jan 2016)。物理页 1, 2, 3。
@@ -603,6 +691,10 @@
 - processes。Abstract and introduction, pp. 1–2。
 - 引用核对。The paper models a large system of weakly interacting strategic servers with critically loaded buffers and states convergence of finite-player Nash-equilibrium values to a mean-field game involving reflected diffusions.。
 - 适用范围。This is a heavy-traffic strategic-server model with symmetric empirical-measure dependence, not an exact rate-function theorem for arbitrary variance strata.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for heavy-traffic strategic-server mean-field games. no arbitrary rate-function or variance-stratum result is imported into skills.。版本 arXiv:1605.09010v4 (18 Sep 2017). archived copy is the cited preprint.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1605.09010v4)
 
 ## Sample path large deviations for random walks on regular trees
 
@@ -660,6 +752,10 @@
 - 引用核对。The inspected source identifies itself as a 133-page set of Bonn stochastic-process lecture notes by Anton Bovier.。
 - 适用范围。The consulted pages contain no table of contents or theorem statement; no specific probabilistic result, edition status, or reusable dependency has been verified from this record.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical lecture-note citation only: no particular theorem, edition-dependent statement, or installed skill dependency was selected from it.。版本 Anton Bovier, Bonn Stochastic Processes lecture notes, Summer Term 2013, dated 17 Nov 2013. archived PDF matches the 133-page Bonn version.。页码或卷页 133。 [主来源](https://wt.iam.uni-bonn.de/fileadmin/WT/Inhalt/people/Patrik_Ferrari/Lectures/SS16StochProc/wt2-new.pdf)
+
 ## Study of almost everywhere convergence of series by means of martingale methods
 
 - 原件 cd30b6c33c482320097200ab1ed2a3b6e928e9225d7bd307ef5e6a98a4066d0c。arXiv:1511.08586v1 (27 Nov 2015)。物理页 1, 2。
@@ -667,12 +763,20 @@
 - 引用核对。The paper uses martingale methods to obtain almost-everywhere convergence results for general function series, with applications to ergodic, dilated, and lacunary/Riesz-product series.。
 - 适用范围。It is a convergence-of-series framework, not automatically a quantitative Fan–Grama–Liu martingale expansion; specific coefficient and function hypotheses must be read before transfer.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for martingale methods in almost-everywhere convergence of series. no quantitative martingale expansion is routed into skills.。版本 arXiv:1511.08586v1 (27 Nov 2015). archived PDF matches the cited preprint.。页码或卷页 29。 [主来源](https://arxiv.org/abs/1511.08586v1)
+
 ## Tails of exit times from unstable equilibria on the line
 
 - 原件 245d7e306520c051ab0d8fc145e8923bbb6ac589e9d433ec93b530b3ede716c4。Manuscript dated 7 Aug 2019; version identifier not visible。物理页 1, 2。
 - processes。Abstract and introduction, pp. 1–2。
 - 引用核对。For a one-dimensional smooth field near an unstable equilibrium under small noise, this paper gives an elementary route to precise tail and conditional-exit asymptotics; it explicitly positions itself as reproving a prior Malliavin-calculus result.。
 - 适用范围。It is a one-dimensional local small-noise statement and a companion/reproof relationship must not be counted as an independent general exit-time method.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for the one-dimensional elementary reproof of unstable-equilibrium exit tails. no general exit-time route is installed from it.。版本 arXiv:1810.05341 (archived manuscript dated 7 Aug 2019). published Journal of Applied Probability 57(2) (2020), 477–496.。页码或卷页 21。 [主来源](https://doi.org/10.1017/jpr.2020.16)
 
 ## The Critical 2d Stochastic Heat Flow and Related Models
 
@@ -737,6 +841,10 @@
 - 引用核对。Within an information process formed from a Brownian bridge of random length, the paper states sufficient conditions for the default time to be totally inaccessible and for an explicit compensator calculation.。
 - 适用范围。The conclusion is conditioned on the special information-based Brownian-bridge model and its hypotheses; it is not a compensator theorem for arbitrary stopping times.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for a special information-based Brownian-bridge default model. its compensator result is not a general installed stopping-time rule.。版本 arXiv:1611.02952v1 (9 Nov 2016). archived copy is the cited preprint.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1611.02952v1)
+
 ## Unreadable retained PDF (metadata title ch-bounds.dvi)
 
 - 原件 28f62572ba531d5cf47eef69e769f2eb1dc536d1f7387b080beb7047e6a2933d。PDF metadata /Title=ch-bounds.dvi; no recoverable scholarly version from inspected pages。物理页 1, 2。
@@ -751,12 +859,20 @@
 - 引用核对。The paper proposes a viscosity notion for fully nonlinear second-order path-dependent HJB equations on a process space with drift and volatility controls, and states existence and comparison under Lipschitz/Hölder assumptions.。
 - 适用范围。The comparison claim belongs to the paper's process-space test-function framework, including its singular component; it is not automatically applicable to every nonlocal HJB equation.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for process-space path-dependent HJB viscosity solutions. its singular test-function framework is not adopted by an installed HJB skill.。版本 arXiv:2401.04920. archived 2024 manuscript precedes the currently available v2 author copy (22 Jul 2025).。页码或卷页 60。 [主来源](https://arxiv.org/abs/2401.04920)
+
 ## Yet Another Distributional Bellman Equation
 
 - 原件 e8a86a6bb378d60a7cef36f3cc2250798c6bd71ba432910a8703eb3a500be5dd。Manuscript dated 16 Oct 2025; version identifier not visible。物理页 1, 2。
 - processes。Abstract and introduction, pp. 1–2。
 - 引用核对。For finite-state, compact-action nonstandard MDPs whose objective is a functional of terminal state and accumulated reward, the paper states a lifted distribution-space MDP and its Bellman equation.。
 - 适用范围。The construction assumes the specified finite-state/compact-action setting and distributional target functional; it is not a general Bellman principle for arbitrary non-Markovian processes.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation for a finite-state compact-action distributional Bellman construction. no general Bellman principle is installed from it.。版本 arXiv:2505.21098 (archived manuscript dated 16 Oct 2025). published European Journal of Operational Research 334(2) (2026), 392–403, DOI 10.1016/j.ejor.2026.03.010.。页码或卷页 26。 [主来源](https://doi.org/10.1016/j.ejor.2026.03.010)
 
 ## A saddle-point approach to the Monge-Kantorovich optimal transport problem
 
@@ -1089,6 +1205,10 @@
 - 适用范围。The efficiency statement is tailored to the lognormal left-tail setting; it is not a plug-in guarantee for arbitrary exponential tilts or dependence structures.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Model-specific lognormal-sum left-tail saddlepoint and importance-sampling analysis. not a general H02 transfer theorem.。版本 arXiv:1403.4689v1 (2014-03-19)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1403.4689v1)
+
 ## On Some Connections Between Esscher’s Tilting, Saddlepoint Approximations, and Optimal Transportation: A Statistical Perspective
 
 - 原件 c427abac64f05d117e0a683dd1eb9af233f9e39bb2f906b35f4c417d4ca8a599。Statistical Science 38(1) (2023), 30–51; DOI 10.1214/21-STS847。物理页 1, 2。
@@ -1096,6 +1216,10 @@
 - 已有技能。A published review connecting Esscher tilting, the cumulant-generating-function Legendre transform, saddlepoint approximation, and dual Kantorovich transport for sample means/statistics.。
 - 适用范围。It is an expository connection paper and does not prove a new universal saddlepoint error bound.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Published expository connection among Esscher tilting, Legendre transforms, saddlepoint approximations, and transport. not an error-bound source.。版本 Statistical Science 38(1) (2023), 30-51, DOI 10.1214/21-STS847。页码或卷页 22。 [主来源](https://doi.org/10.1214/21-STS847)
 
 ## Representations of Max-Stable Processes via Exponential Tilting
 
@@ -1115,6 +1239,10 @@
 - 已有技能。For recursively compounded processes, including branching and compound-Poisson-type examples, the paper states an identity factorizing a multivariate sample-path saddlepoint approximation into conditional one-step approximations.。
 - 适用范围。The stated identity concerns its recursively compounded class; it does not supply a general tail relative-error theorem or replace H02's saddlepoint and tilt hypothesis checks.。
 - 相关技能。[math-h02-exponential-tilting-saddlepoint](../../../../math-h02-exponential-tilting-saddlepoint/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Recursively-compounded-process sample-path saddlepoint-density factorization. no general H02 tail relative-error claim is imported.。版本 arXiv:2406.13182v1 (2024-06-19)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2406.13182v1)
 
 ## A Functional Hungarian Construction for Sums of Independent Random Variables
 
@@ -1140,6 +1268,10 @@
 - 适用范围。The bound is for bounded infinite exchangeable sequences and its de Finetti concentration set, not for arbitrary dependence or a deterministic population mean without the stated mixing-law conditions.。
 - 相关技能。[math-h05-chernoff-hoeffding-bernstein](../../../../math-h05-chernoff-hoeffding-bernstein/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Version and cited scope checked: bounded infinitely exchangeable empirical means concentrate around the de Finetti component-mean set (or random de Finetti limit), not automatically around the unconditional marginal mean.。版本 arXiv:2603.10190v3 (10 Aug 2026)。页码或卷页 12。 [主来源](https://arxiv.org/abs/2603.10190)
+
 ## Invertibility of Random Submatrices via Tail-Decoupling and a Matrix Chernoff Inequality
 
 - 原件 7516b738a413305e4d618292f7c831f3e9fe485cbd28c20095c76a0820466ba7。arXiv:1103.3063v3 (19 Mar 2012)。物理页 1, 2。
@@ -1147,6 +1279,10 @@
 - 已有技能。Bounds failure of quasi-isometry for uniformly column-sampled submatrices using tail decoupling and a noncommutative Chernoff inequality, under coherence and operator-norm controls.。
 - 适用范围。It addresses random column submatrices with normalized columns; it is not a scalar independent-sum Chernoff statement.。
 - 相关技能。[math-h05-chernoff-hoeffding-bernstein](../../../../math-h05-chernoff-hoeffding-bernstein/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Scoped preprint proof reread: pp.4–9 condition on selectors and invoke the cited matrix Chernoff inequality for PSD matrices in a decoupling proof. it remains an adjacent matrix route, not scalar or arbitrary-dependence Hoeffding support.。版本 arXiv:1103.3063v3 (19 Mar 2012)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1103.3063)
 
 ## Loewner Theory for Bernstein Functions I: Evolution Families and Differential Equations
 
@@ -1163,6 +1299,10 @@
 - 已有技能。The paper presents proposed Hoeffding-type tail refinements incorporating higher-order moments and discusses Hoeffding–Azuma and Chernoff-style applications.。
 - 适用范围。Only the statement-level introduction was inspected; the claimed refinement, its independence or martingale hypotheses, constants, and proof must be checked before it is used as a tail certificate.。
 - 相关技能。[math-h05-chernoff-hoeffding-bernstein](../../../../math-h05-chernoff-hoeffding-bernstein/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Scoped preprint proof reread: its multipoint convex-MGF calculation yields the displayed prefactor/exponent trade-off for independent centered bounded summands. both range orientation and the prefactor must remain in any use.。版本 arXiv:2101.00360v1 (2 Jan 2021)。页码或卷页 8。 [主来源](https://arxiv.org/abs/2101.00360)
 
 ## Monotone and Convex Stochastic Orders for Processes with Independent Increments
 
@@ -1290,6 +1430,10 @@
 - 已有技能。States a fractional-Carleson-measure characterization of BMO^alpha martingale spaces and derives boundedness of martingale transforms and square functions in that setting.。
 - 适用范围。It is a filtration/BMO^alpha theorem with its own atom and integrability hypotheses; it does not certify random occupancy bounds without a proved translation.。
 - 相关技能。[math-i04-random-carleson-occupancy-llogl](../../../../math-i04-random-carleson-occupancy-llogl/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-i04-random-carleson-occupancy-llogl@f5610af55b0f6fee4e8eb2fb789c13a889581ec56bddde8962f1fa4b4c9744a6。
+- 处置依据。Finite martingale BMO-alpha/fractional-Carleson characterization context. it does not prove the routed random-occupancy L2 or LlogL conclusion.。版本 arXiv:1404.7721v2 (2014)。页码或卷页 7。 [主来源](https://arxiv.org/abs/1404.7721)
 
 ## Small ball probabilities for the stochastic heat equation with colored noise
 
@@ -2007,6 +2151,10 @@
 - 适用范围。The reverse direction is not a generic chaining theorem: its distributional moment/hypercontractive assumptions and geometric index-set conditions must be checked. The archive lacks stable bibliographic metadata.。
 - 相关技能。[probability-concentration-chaining](../../../../probability-concentration-chaining/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。The convex-hull upper bound and its restricted reverse arguments were reread. they require the stated moment/hypercontractive and index-set conditions and are not the current generic-chaining interface.。版本 author-hosted revised manuscript. arXiv:2204.09463. archived 18-page copy。页码或卷页 18。 [主来源](https://arxiv.org/abs/2204.09463)
+
 ## Moment inequalities for functions of independent random variables
 
 - 原件 4fcf7d4b85942062bb9b05e997e270752769707a28fcdd26739a773b0f68cc62。Annals of Probability 33 (2005), 514–560; arXiv:math/0503651v1。物理页 1, 2。
@@ -2014,6 +2162,10 @@
 - 已有技能。Presents an entropy/tensorization-based framework for moment inequalities of functions of independent inputs, with applications to empirical-process suprema, chaoses and U-statistics.。
 - 适用范围。Use requires the paper's independence and functional hypotheses; this front-matter review does not certify any particular corollary or its constants for a new model.。
 - 相关技能。[probability-concentration-chaining](../../../../probability-concentration-chaining/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。The local text’s Theorems 1–2 and empirical-process application were reread. it is an independence/entropy-moment background source, not the current P003 scoped coordinate-replacement interface.。版本 arXiv:math/0503651v1 / Ann. Probab. 33(2) (2005), 514–560。页码或卷页 48。 [主来源](https://doi.org/10.1214/009117904000000856)
 
 ## On the boundedness of Bernoulli processes over thin sets
 
@@ -2023,6 +2175,10 @@
 - 适用范围。The displayed theorem depends on conditions (1)–(5), the Fj decomposition and fixed constants; it does not establish the unrestricted Bernoulli conjecture or a queueing result.。
 - 相关技能。[probability-concentration-chaining](../../../../probability-concentration-chaining/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Published thin-set Bernoulli decomposition context. the reread Theorem 1 retains its thin-projection and partition hypotheses and is not an operative unrestricted route.。版本 Electronic Communications in Probability 13 (2008), 175–186。页码或卷页 12。 [主来源](https://doi.org/10.1214/ECP.v13-1364)
+
 ## On the Suprema of Bernoulli Processes
 
 - 原件 9978fae18674266d9b5c9ee2a76677b887db2eeef52006079a1b176aa9e29944。C. R. Acad. Sci. Paris, Ser. I 351 (2013), 131–134。物理页 1, 2, 3。
@@ -2030,6 +2186,10 @@
 - 已有技能。The note states the Bernoulli-process decomposition: bounded expected supremum yields a Minkowski decomposition into an ℓ1-controlled part and a Gaussian/chaining-controlled part, up to universal constants.。
 - 适用范围。This is a short announcement; applying the result requires the full theorem's separability/measurability conventions and does not supply numerical constants or an arbitrary-process tail bound.。
 - 相关技能。[probability-concentration-chaining](../../../../probability-concentration-chaining/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Published announcement of the Bernoulli-conjecture decomposition. it is historical context and does not replace the separately identified 2014 boundedness result or furnish a tail theorem.。版本 C. R. Acad. Sci. Paris Ser. I 351 (2013), 131–134。页码或卷页 4。 [主来源](https://doi.org/10.1016/j.crma.2013.02.013)
 
 ## The Large Deviation Approach to Statistical Mechanics
 
@@ -2050,6 +2210,10 @@
 - 适用范围。The claim is model- and initial-condition-dependent; it should not be promoted to universal coexistence for all competing growth rates or graphs.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。Active competition-growth source: reread Theorem 2 and the Busemann/ergodic-theorem plus finite-energy perturbation proof (physical pp. 4–9). its 'good' stationary-measure hypotheses are retained.。版本 arXiv:math/0405377v1 (2004-05-19). local title page dated 2018-09-22。页码或卷页 10。 [主来源](https://arxiv.org/abs/math/0405377)
+
 ## Dimension Improvement in Dhar's Refutation of the Eden Conjecture
 
 - 原件 bf6e56f65c7a614ee5c307bc3cfc78f816eb798655a0bbe992d720d8cd2d05f5。arXiv:1705.08143v2 (2018-01-31)。物理页 1, 2。
@@ -2057,6 +2221,10 @@
 - 已有技能。Using an extension of Dhar's finite-state computation, the manuscript compares axial and diagonal time constants and reports μ_axis^22<μ_diag^22, hence non-Euclidean Eden limit shape in dimension 22.。
 - 适用范围。The conclusion is tied to exponential edge passage times on the hypercubic lattice and to certified numerical bounds in the stated dimension; it does not settle lower dimensions or general FPP laws.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。Active exact-model source: version and restricted d=22 axis/diagonal scope checked (Theorem 1, physical p. 2). source-reported finite recursion/table checked only as published scope (physical p. 9).。版本 arXiv:1705.08143v2 (2018-01-31). DOI 10.1016/j.physleta.2018.01.025。页码或卷页 11。 [主来源](https://arxiv.org/abs/1705.08143)
 
 ## Geodesics and the Competition Interface for the Corner Growth Model
 
@@ -2076,6 +2244,10 @@
 - 已有技能。For lattice FPP, the source identifies a point-to-point lower-tail rate and gives a speed-n LDP for the rescaled random metric under SubC plus StrongShape/Moment hypotheses, with rate representations through metric gradients and highway networks.。
 - 适用范围。This is a lower-tail metric LDP under its stated moment/shape gates; the paper itself separates the upper-tail regime and does not license transfer to arbitrary weighted graphs or continuum models.。
 - 相关技能。[probability-first-passage-growth](../../../../probability-first-passage-growth/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-first-passage-growth@06141c4ed37ee5142fe85d7b551fa08798e58e78b85733718105e5a4df9c38f0。
+- 处置依据。Legacy adjacent FPP metric-LDP candidate. identity, version, page count and route checked, but it is not an imported current skill method and was not promoted.。版本 arXiv:2412.03320v1 (2024-12-04)。页码或卷页 42。 [主来源](https://arxiv.org/abs/2412.03320)
 
 ## Large deviation principle at speed n^d for the random metric in first-passage percolation
 
@@ -2545,6 +2717,10 @@
 - 适用范围。These are nonlinear tree-potential-theory phenomena under the paper's averaging/ellipticity assumptions, not statements about ordinary linear harmonic measure in Euclidean domains.。
 - 相关技能。[probability-harmonic-measure-coding](../../../../probability-harmonic-measure-coding/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-harmonic-measure-coding@f7fa227180fda2590798613eb15265061ddc8c4e1ac1e1ed6f83aba87253c075。
+- 处置依据。active negative-scope comparator: nonlinear F-harmonic set function need not be a probability。版本 Annales Academiae Scientiarum Fennicae Mathematica 28 (2003), 279-302。页码或卷页 24。 [主来源](https://www.kurims.kyoto-u.ac.jp/EMIS/journals/AASF/Vol28/kaufman.pdf)
+
 ## Simultaneous Multifractal Analysis of the Branching and Visibility Measure on a Galton–Watson Tree
 
 - 原件 13fbec7a861f433d623f97aa9fe01726d6d4f9bce74acfac76edeb2e44207491。Advances in Applied Probability 42 (2010), pp. 226–245。物理页 1, 2。
@@ -2729,6 +2905,10 @@
 - 适用范围。The reviewed scope is finite integer/cyclic-group tiling. Heuristic enumeration of non-periodic tilings is not a general decision guarantee.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。Retained conditional cyclotomic algorithmic interface for a finite-set translational-tiling instance. the source supplies no unrestricted factorization or fill-out-enumeration complexity guarantee.。版本 arXiv:0810.4338v1, header dated 2008-10-23. complete 13-page local manuscript。页码或卷页 13。 [主来源](https://arxiv.org/abs/0810.4338)
+
 ## Combinatorial and harmonic-analytic methods for integer tilings
 
 - 原件 dfbc92b27747c10f63b731e0d46393e5d5fa6c58c9353aad347e8d2a3b59dbc5。Forum of Mathematics, Pi 10 (2022), e8。物理页 1, 2。
@@ -2736,6 +2916,10 @@
 - 已有技能。For finite A⊂Z that tiles through A⊕B=Z_M, the paper develops box products, multiscale cuboids, and saturating sets to obtain tiling and cyclotomic-divisibility criteria and reductions.。
 - 适用范围。The methods concern finite integer/cyclic tilings and their mask polynomials; they do not by themselves prove factorization statements for arbitrary probability generating functions.。
 - 相关技能。[probability-integer-polynomial-factorization](../../../../probability-integer-polynomial-factorization/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-integer-polynomial-factorization@1d3a0fee5b490d3303cd77278997c9136e87953206e9b75f455563c29472dd70。
+- 处置依据。Retained conditional finite-cyclic integer-tiling methods: divisor exclusion, box/Fourier/cuboid tests, and slab/fiber reductions after their stated mask and period hypotheses are independently established.。版本 Forum of Mathematics, Pi 10:e8 (2022), 1–46. published version of record。页码或卷页 46。 [主来源](https://doi.org/10.1017/fmp.2022.3)
 
 ## Computational Progress on the Unfair 0-1 Polynomial Conjecture
 
@@ -3623,6 +3807,10 @@
 - 适用范围。The formula is only for two disjoint principal minors under the paper’s Wishart parameterization; it does not establish a general Gaussian product inequality.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。W12-029, an actual C205 two-block method dependency. Re-read the matrix-beta and hypergeometric proof on pp. 6–10: it proves the positive real-exponent moment inequality for exactly two disjoint principal blocks. Grouping or iteration does not certify the arbitrary-block target.。版本 arXiv:2409.14512v1. Proc. Amer. Math. Soc. 153 (2025), 1299–1311。页码或卷页 14。 [主来源](https://arxiv.org/abs/2409.14512)
+
 ## Chevet-type inequalities for subexponential Weibull variables and estimates for norms of random matrices
 
 - 原件 09edf2f71e5ec7f605f074a7a16b109b44e2ec443c0ba3e24a88f0e011e2df13。Electron. J. Probab. 29 (2024), article 97, 1–19, DOI 10.1214/24-EJP1151。物理页 1, 2, 3。
@@ -3642,6 +3830,10 @@
 - 适用范围。It is explicitly noncommutative and positivity/conditional-expectation dependent; it should not be substituted for scalar matrix-martingale concentration without checking the model and norm.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。W12-019 is noncommutative Doob-factorization background. Its p>1 maximal factorization and dual positive-sequence inequality do not produce the one row/column decomposition with simultaneous weak-Phi threshold control or the B172 cross-2 Phi-moment statement.。版本 arXiv:math/0206062v1 (6 June 2002)。页码或卷页 49。 [主来源](https://arxiv.org/abs/math/0206062)
+
 ## Freedman's Inequality for Matrix Martingales
 
 - 原件 ff9729a5c3dc499e6641c84edd1d6cdb99ed08cf77a09c8c43c5b50a63265ff6。arXiv:1101.3039v1 (16 Jan 2011)。物理页 1, 2。
@@ -3649,6 +3841,10 @@
 - 已有技能。Presents a Lieb-theorem-based proof of matrix Freedman inequalities, controlling matrix-martingale deviations through predictable quadratic variation and a uniform increment bound.。
 - 适用范围。Matrix self-adjointness/dimension and bounded-difference hypotheses must be checked in the matrix theorem; the displayed p.2 formula is explicitly the scalar precursor.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。W12-014 is finite-dimensional matrix-martingale concentration context. The bounded-increment Freedman tail proof controls predictable quadratic variation but does not yield a deterministic tensor type-2 estimate or an Orlicz endpoint decomposition.。版本 arXiv:1101.3039v1 (16 January 2011)。页码或卷页 8。 [主来源](https://arxiv.org/abs/1101.3039)
 
 ## Injective Norm of Random Tensors with Independent Entries
 
@@ -3680,6 +3876,10 @@
 - 适用范围。The bounds are spectral and model-specific; use requires the stated self-adjointness/dilation convention and parameters sigma, v, sigma-star, and R, rather than a scalar Bernstein substitution.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。W12-009 is sharp Gaussian matrix spectral context. Its one-sided free-spectrum comparison and separate Schatten-moment statement apply to matrices and do not identify a general-order or non-Euclidean injective tensor norm with the C120 target.。版本 arXiv:2108.06312v2 (1 March 2023). Invent. Math. 234 (2023), 419–487。页码或卷页 56。 [主来源](https://arxiv.org/abs/2108.06312)
+
 ## Matrix Concentration Inequalities and Free Probability II: Two-Sided Bounds and Applications
 
 - 原件 7b739cdea752e52967a010953e648d4b536be170446c53c720f8aad7b4bf95ed。arXiv:2406.11453v2 (11 Nov 2025)。物理页 1, 2, 8, 9, 26。
@@ -3707,6 +3907,10 @@
 - 适用范围。The norm class, Rademacher model, and finite-series hypotheses govern the conclusion; it is not directly an independent-entry random-matrix spectral-norm result.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。W12-017 is a published foundational noncommutative Khintchine/Paley reference. Identity and scope were checked: its row/column Rademacher theory is background and is not a proof of the target tensor or Orlicz endpoint claims.。版本 Arkiv för Matematik 29 (1991), 241–260. DOI 10.1007/BF02384340。页码或卷页 20。 [主来源](https://doi.org/10.1007/BF02384340)
+
 ## Non-commutative martingale inequalities
 
 - 原件 5f15a5a8e5651880a03693ee5f936950bca0c70e074c0620c0a66d476d22f605。arXiv:math/9704209v1 (4 Apr 1997).。物理页 1, 2。
@@ -3725,6 +3929,10 @@
 - 已有技能。Gives Φ-moment versions of noncommutative Burkholder and Rosenthal inequalities when the Matuzewska–Orlicz indices are both below 2 or both above 2.。
 - 适用范围。Requires the stated convex Orlicz-index ranges and noncommutative martingale framework; it is not a scalar all-Orlicz inequality.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。W12-021, an actual B172 method dependency. Re-read pp. 18–25: the low-index proof uses simultaneous decomposition and K/J-functional conversion, while the high-index duality proof proves the displayed diagonal plus column plus row Phi-moment form only when the indices are wholly above 2. It does not establish the cross-2 extension.。版本 arXiv:1506.04134v1 (12 June 2015)。页码或卷页 32。 [主来源](https://arxiv.org/abs/1506.04134)
 
 ## On the Gaussian Product Inequality Conjecture for Disjoint Principal Minors of Wishart Random Matrices
 

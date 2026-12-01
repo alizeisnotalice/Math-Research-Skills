@@ -235,6 +235,10 @@
 - 引用核对。This is Lindemann’s historical paper on π, identified by its original German first page.。
 - 适用范围。It is not an Euler–Mascheroni source and its historical notation has not been translated or proof-checked here. It remains a bibliographic provenance record.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。historical pi-transcendence provenance. neither Euler-gamma source nor active route。版本 Ferdinand von Lindemann, Mathematische Annalen 20 (1882), 213-225。页码或卷页 13。 [主来源](https://doi.org/10.1007/BF01446511)
+
 ## Communication is bounded by root of rank
 
 - 原件 5ce453490368b1f133a29c910c25bf0b13de15cd9f70a203cf976e3372fd76d5。Shachar Lovett, arXiv:1306.1877v2 dated 8 Oct 2013; manuscript dated 29 Oct 2018, 10 physical pages.。物理页 1, 2, 4。

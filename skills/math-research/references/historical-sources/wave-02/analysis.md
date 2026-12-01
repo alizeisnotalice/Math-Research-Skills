@@ -16,6 +16,10 @@
 - 引用核对。The paper proposes CARA designs intended to reduce allocation variability and bases its asymptotic analysis on convergence of conditional treatment-allocation probabilities.。
 - 适用范围。This is sequential clinical-trial design theory with a specified allocation rule and response/covariate model; neither its efficiency comparison nor its asymptotics transfer to arbitrary online allocation.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。CARA clinical-trial design citation. no generic online-allocation route。版本 arXiv:0812.3691v1 (Li-Xin Zhang, Feifang Hu. 2008-12-19)。页码或卷页 22。 [主来源](https://arxiv.org/abs/0812.3691v1)
+
 ## A sharpened Strichartz inequality for radial functions
 
 - 原件 b37b5b315f2b15eeb226ffa11b84e0338caab28e948a1fb013013dfdd5d608ac。arXiv:1709.08100v2 (25 Jul 2018)。物理页 1。
@@ -34,12 +38,20 @@
 - 引用核对。The manuscript claims an L2 criterion based on logarithmic-polynomial angular decay for a vector-field maximal operator, and also claims weak type (1,1) for an adapted non-centered rectangular maximal operator.。
 - 适用范围。These are manuscript claims in a non-translation-invariant vector-field setting. No proof pages were reviewed here, and neither result is a direct replacement for the existing generic geometric-mean route.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。vector-field geometric-maximal manuscript. no current generic geometric-mean route。版本 arXiv:2605.04394v3 (Lingxiao Zhang. 2026-09-02)。页码或卷页 10。 [主来源](https://arxiv.org/abs/2605.04394v3)
+
 ## Application of Perron Trees to Geometric Maximal Operators
 
 - 原件 350ffac33b8961f1a99ebcf7bea0ecb39fa0ad4ee5e9643efdd47c9bae715f0b。author manuscript dated 7 Apr 2022。物理页 1, 3, 4。
 - directional/geometric maximal operators。PDF physical pp. 1, 3--4 (definition, Theorem 7, Perron-tree badness criterion).。
 - 引用核对。For planar rectangle bases with eccentricity/orientation (n^{-a}, pi/(4n^b)), it states the sharp dichotomy: M_{a,b} is good when a<b and bad otherwise, via generalized Perron trees.。
 - 适用范围。This is a very specific planar parameterized basis; “bad” is demonstrated through unboundedness of that associated maximal operator and is not a generic rectangle-maximal conclusion.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。specific planar parameterized-basis result. no existing geometric-maximal skill route。版本 arXiv:2204.02640v1 (Anthony Gauvan. 2022-04-06). Colloquium Mathematicum (2023)。页码或卷页 12。 [主来源](https://arxiv.org/abs/2204.02640v1)
 
 ## Asymptotic Arbitrage in the Heston Model
 
@@ -48,12 +60,20 @@
 - 引用核对。The paper frames a relation between equivalent martingale measures, ergodicity of the Heston variance process, and asymptotic arbitrage in the authors' long-time setting.。
 - 适用范围。Any use needs the exact Heston dynamics, measure change, horizon regime, and arbitrage definition from the paper; it is not a statement about arbitrary stochastic-volatility models.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Heston-model asymptotic-arbitrage context. no general stochastic-volatility route。版本 arXiv:1302.6491v2 (Fatma Haba, Antoine Jacquier. 2014-04-03). IJTAF 18(08) (2015)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1302.6491v2)
+
 ## Asymptotic behaviour of the noisy voter model density process
 
 - 原件 eed820f3745b7f627a39cef7b387341b222dc832a62d908cbcb8167f9b2c5128。arXiv:2112.01478v2 (1 Oct 2024), submitted to Annals of Applied Probability。物理页 1, 3, 5。
 - noisy voter model; density-process limits。abstract p. 1; Theorem 1 p. 5。
 - 引用核对。For noisy voter models on finite graphs, the source identifies regimes in which normalized stationary density is asymptotically Gaussian or tends to Bernoulli, with graph-specific critical noise scales.。
 - 适用范围。The convergence criteria are for the voter-model density and its graph/transition-matrix assumptions; they are not a black-box rare-event approximation for general random fields.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。noisy-voter density-process context. no generic random-field approximation route。版本 arXiv:2112.01478v2 (Richard Pymar, Nicolás Rivera. 2024-10-01)。页码或卷页 41。 [主来源](https://arxiv.org/abs/2112.01478v2)
 
 ## Asymptotic expansions of integral means and applications to the ratio of gamma functions
 
@@ -73,12 +93,20 @@
 - 引用核对。The paper reformulates an actin-turnover particle model using inter-particle distances, derives characteristic-function recurrences, and describes a large-population asymptotic distribution with computable moments.。
 - 适用范围。The result is model-specific and does not supply a Chan–Lai local-excursion approximation; no direct existing-tool route was identified.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。continuous-space particle-model context. no direct existing-tool route。版本 arXiv:2409.19175v1 (Cecilia González-Tokman, Dietmar B. Oelz. 2024-09-27). Proc. R. Soc. A 480 (2024) 20230754。页码或卷页 22。 [主来源](https://arxiv.org/abs/2409.19175v1)
+
 ## Asymptotic Properties of Covariate-Adjusted Adaptive Designs
 
 - 原件 fe420081c0c85b4cb71b5555321c7b9a816dcfede150f9cea7269c5a88b31274。arXiv:math/0610518v1 (17 Oct 2006)。物理页 1, 2, 7, 8。
 - asymptotics of covariate-adjusted response-adaptive clinical-trial designs。PDF p. 1, abstract; pp. 7–8, Theorem 2.1.。
 - 引用核对。Under its Condition A and estimator expansion (2.4), Theorem 2.1 gives allocation convergence, almost-sure rates, and joint asymptotic normality for a general CARA framework.。
 - 适用范围。The result is tied to its sequential allocation mechanism, covariate distribution, estimator expansion, and conditional allocation probabilities; it is not a generic martingale CLT for arbitrary adaptive experiments.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。CARA asymptotic framework. no generic martingale-CLT route。版本 arXiv:math/0610518v1 (Li-Xin Zhang, Feifang Hu, Siu Hung Cheung, Wai Sum Chan. 2006-10-17). Ann. Stat. 35 (2007)。页码或卷页 22。 [主来源](https://arxiv.org/abs/math/0610518v1)
 
 ## Complements and signed digit representations: Analysis of a multi-exponentiation-algorithm of Wu, Lou, Lai and Chang
 
@@ -98,6 +126,10 @@
 - 引用核对。The paper states sharp decoupling results for surfaces of revolution generated by smooth surfaces in R^3 and for graphs of trivariate homogeneous smooth functions of nonzero degree.。
 - 适用范围。The two stated surface classes and their curvature/iteration hypotheses matter. No proof section was checked, and the result is not a ready-made radial square-envelope bound.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。radially symmetric surface decoupling context. no radial square-envelope route。版本 arXiv:2504.17100v2 (Jianhui Li, Tongou Yang. 2025-07-07)。页码或卷页 43。 [主来源](https://arxiv.org/abs/2504.17100v2)
+
 ## Dimension-free estimates for discrete Hardy-Littlewood averaging operators over the cubes in Z^d
 
 - 原件 10977fcb1855454933b2eabccbb884d70081d2262cdf28daf73e2c44af0bd4f3。arXiv:1804.07679v2 (17 Apr 2019)。物理页 1。
@@ -105,12 +137,20 @@
 - 引用核对。The paper announces dimension-free maximal and r-variational bounds on ell^p(Z^d) for cube averages, and also a symmetric-convex-body counterexample to blanket dimension-free maximal estimates.。
 - 适用范围。Its discrete lattice averages and stated p/r regimes must be retained. It does not certify a continuous cube estimate, tensor Fourier positivity, or any generic soft-supremum reduction.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。discrete cube maximal/variation context. no continuous-cube or soft-supremum route。版本 arXiv:1804.07679v2 (Jean Bourgain, Mariusz Mirek, Elias M. Stein, Błażej Wróbel. 2019-04-17)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1804.07679v2)
+
 ## Discrete Fourier analysis on fundamental domain of A_d lattice and on simplex in d variables
 
 - 原件 203094ba50b4455f1126ba66711eb5b7a79dd4003667c357e4887944cec01978。author manuscript / publication identity not verified from inspected PDF。物理页 1, 4, 5, 6。
 - lattice Fourier analysis and cubature。PDF physical pp. 1, 4--6 (abstract; lattice spectral-set theorem and sampling formula).。
 - 引用核对。Builds discrete Fourier analysis on A_d lattice fundamental domains and simplex symmetries, including interpolation and cubature constructions; p. 4 states the lattice spectral-set/orthonormal-basis criterion.。
 - 适用范围。The constructions use homogeneous-coordinate A_d geometry and prescribed lattices; they are not a general high-dimensional Fourier interpolation theorem.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。A_d lattice Fourier/cubature context. no generic high-dimensional interpolation route。版本 arXiv:0809.1079v1 (Huiyuan Li, Yuan Xu. 2008-09-05). JFAA 16 (2010), 383-433。页码或卷页 38。 [主来源](https://arxiv.org/abs/0809.1079v1)
 
 ## Equality Conditions for Correlation Inequalities
 
@@ -133,6 +173,10 @@
 - 引用核对。This is a 548-page foundational manuscript with chapters including product integration/Fubini and a central limit theorem, rather than a single bounded technique paper.。
 - 适用范围。No method is distilled from its table of contents alone; any constructive reformulation must cite a specific theorem and its constructive hypotheses after targeted reading.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。constructive-probability foundation. no theorem-specific skill route has been reread。版本 arXiv:1906.01803v2 (Yuen-Kwok Chan. 2019-07-29)。页码或卷页 548。 [主来源](https://arxiv.org/abs/1906.01803v2)
+
 ## Fourier decay in parabolic C^{1+alpha} systems with overlaps
 
 - 原件 cc140dcd0b2bb495d75f99fe00ba823929d4d06b20f6b4f34251f1b3c5389009。author manuscript (version marker absent on inspected PDF)。物理页 1, 2, 3, 29。
@@ -146,6 +190,10 @@
 - semiclassical numerical approximation in periodic media。PDF p. 1, abstract and equation (1.1); p. 2, announced convergence result and Bloch setup.。
 - 引用核对。The manuscript derives a frozen-Gaussian approximation for a semiclassical Schrodinger equation with microscopic periodic and macroscopic smooth potentials and announces convergence to the true solution.。
 - 适用范围。The approximation is tied to its periodic Bloch decomposition, scale separation, and regularity assumptions. No numerical-algorithm or convergence-proof details were certified in this card.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。periodic-media frozen-Gaussian approximation context. no certified numerical route。版本 arXiv:1504.08051v3 (2016-06-05)。页码或卷页 18。 [主来源](https://arxiv.org/abs/1504.08051v3)
 
 ## Geometric properties of infinite graphs and the Hardy-Littlewood maximal operator
 
@@ -164,12 +212,20 @@
 - 引用核对。For a hyperbolic rational map of degree at least two whose Julia set is not contained in a circle, proves polynomial Fourier decay for equilibrium measures associated with C^1 potentials, hence positive Fourier dimension.。
 - 适用范围。The theorem’s hyperbolicity, non-circular Julia-set condition, and equilibrium-measure class are indispensable; it is not an arbitrary fractal-measure decay criterion.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。hyperbolic-Julia Fourier-decay theorem context. no arbitrary-fractal route。版本 arXiv:2112.00701v2 (2022-07-19)。页码或卷页 35。 [主来源](https://arxiv.org/abs/2112.00701v2)
+
 ## L^p estimates for multilinear maximal Bochner--Riesz means and square function
 
 - 原件 981b5897cf554e78f61da9f747c1ad713c877bc2ab0361cecaab35b3424ca535。arXiv:2408.17069v1 (30 Aug 2024)。物理页 1, 3, 4。
 - multilinear Bochner--Riesz / square functions。PDF physical pp. 1, 3--4 (abstract; Theorems 1.1--1.2 and 2.1 setup).。
 - 引用核对。Treats m>=3 multilinear maximal Bochner--Riesz means and associated square functions, giving stated trilinear/multilinear L^p ranges with alpha thresholds.。
 - 适用范围。It builds on cited bilinear results and its ranges distinguish n=1 from n>=2; no endpoint or all-exponent assertion follows.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。multilinear Bochner--Riesz context. no endpoint or generic square-function route。版本 arXiv:2408.17069v1 (2024-08-30)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2408.17069v1)
 
 ## Localization Lengths for Two-Dimensional Random Band Matrices: Stretched-Exponential Lower Bounds
 
@@ -178,12 +234,20 @@
 - 引用核对。For a two-dimensional torus Gaussian band matrix, the stated result gives bulk-eigenvector delocalization with high probability when the bandwidth is at least a specified logarithmic power, yielding a stretched-exponential localization-length lower bound.。
 - 适用范围。The theorem is for the stated Gaussian band model and bandwidth regime; it cannot be treated as a generic random-matrix localization theorem or as a Gaussian-field extreme-value input.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。two-dimensional Gaussian random-band-matrix context. no generic localization route。版本 arXiv:2609.24426v1 (Xujie Lai, Fan Yang. 2026-09-21)。页码或卷页 57。 [主来源](https://arxiv.org/abs/2609.24426v1)
+
 ## Lower estimate on square function of an indicator set
 
 - 原件 3aa3d9c4904b8964830eb408e18ac416ef6a7b02d2630397370392bda0bb3b5d。arXiv:2307.05692v1 (11 Jul 2023)。物理页 1。
 - martingale and wavelet square functions of indicators。p. 1, abstract and Theorem 2.1。
 - 引用核对。For a discrete martingale square function, the paper proves a universal positive lower bound for E[1_V(S1_V)^2] in terms of P(V), and states a wavelet extension.。
 - 适用范围。This is a lower estimate for indicators under a discrete filtration. It does not identify Hilbert--Schmidt kernels, orthogonal radial layers, or an upper square-function envelope.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。indicator martingale/wavelet lower square-function estimate. no F03 route。版本 arXiv:2307.05692v1 (2023-07-11)。页码或卷页 9。 [主来源](https://arxiv.org/abs/2307.05692v1)
 
 ## Maximal estimates for bilinear Bochner--Riesz means
 
@@ -192,12 +256,20 @@
 - 引用核对。Obtains improved maximal L^p estimates for bilinear Bochner--Riesz means through a multiplier decomposition and frequency-localized square functions; the paper identifies exponent-dependent alpha thresholds.。
 - 适用范围。Bounds depend sharply on dimension and (p_1,p_2,p); the inspected claims do not support a generic Bochner--Riesz or square-function rule.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。bilinear Bochner--Riesz context. no generic square-function route。版本 arXiv:2010.06843v1 (Jotsaroop Kaur, Saurabh Shrivastava. 2020-10-14). Adv. Math. 395 (2022), 108100。页码或卷页 29。 [主来源](https://arxiv.org/abs/2010.06843v1)
+
 ## Maximal inequalities for derivatives of spherical means
 
 - 原件 0196be4c94e04de516178d8b35824406f12e324bdf521001e03feb7afe6cdf7e。arXiv:2606.02952v1 (1 Jun 2026)。物理页 1。
 - dimension-free spherical maximal inequalities。p. 1, abstract and Theorem I。
 - 引用核对。The stated theorem bounds the maximal operator formed from the kth radial derivative of spherical averages on Lp(R^d), for integer k, d>=2k+3, and the displayed open p-range, with a constant independent of d.。
 - 适用范围。The theorem concerns spherical averages and a restricted p-range. It neither proves a cube/graph maximal bound nor furnishes the unspecified F01 geometric-kernel interface.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。derivative spherical-average theorem context. no cube or F01 geometric-kernel route。版本 arXiv:2606.02952v1 (2026-06-01)。页码或卷页 8。 [主来源](https://arxiv.org/abs/2606.02952v1)
 
 ## Maximal operators of Vilenkin--Nörlund means
 
@@ -206,12 +278,20 @@
 - 引用核对。For bounded Vilenkin groups and monotone Nörlund coefficients, establishes H_{1/2} to weak-L^{1/2} maximal control and stated sharp counterexamples below the endpoint.。
 - 适用范围。All conclusions rely on the particular martingale Hardy spaces, coefficient monotonicity/growth hypotheses, and Vilenkin setting.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Vilenkin--Norlund Hardy-space result. no current skill route。版本 arXiv:1503.05396v1 (2015-01-26)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1503.05396v1)
+
 ## On derivatives, Riesz transforms and Sobolev spaces for Fourier--Bessel expansions
 
 - 原件 9d07ad98b6473ec56d4a8707901129075f8e14c1fa80b2b957a0c1c7060062c8。arXiv:2010.10376v2 (27 May 2021)。物理页 1, 17, 22, 28。
 - Fourier--Bessel Riesz transforms。PDF physical pp. 1, 17, 22, 28 (abstract; Theorems 6.1, 6.5, 7.9).。
 - 引用核对。In the essential-measure discrete Fourier--Bessel framework, proves parameter-uniform L^p Riesz-transform bounds (1<p<infty), a multidimensional vector version, and heat-semigroup maximal estimates.。
 - 适用范围。The derivative, measure d eta_nu, discrete system, and p range are structural; this does not transfer automatically to continuous Fourier--Bessel transforms or generic Sobolev spaces.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。discrete Fourier--Bessel Riesz-transform context. no continuous Fourier--Bessel route。版本 arXiv:2010.10376v2 (2021-05-27)。页码或卷页 37。 [主来源](https://arxiv.org/abs/2010.10376v2)
 
 ## On Fourier transforms of radial functions and distributions
 
@@ -220,12 +300,20 @@
 - 引用核对。Provides the dimension-raising identity F_{n+2}(f)(r)=-(2pi r)^{-1} d/dr F_n(f)(r), with stated integrability assumptions, and extensions to radial tempered distributions.。
 - 适用范围。The formula is radial and requires the paper’s distributional/integrability interpretation; it does not establish the Hilbert--Schmidt radial-layer or square-envelope hypotheses of F03.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。radial Fourier dimension-raising identity context. no F03 square-envelope route。版本 arXiv:1112.5469v4 (Loukas Grafakos, Gerald Teschl. 2013-02-18)。页码或卷页 12。 [主来源](https://arxiv.org/abs/1112.5469v4)
+
 ## On spectral Cantor-Moran measures and a variant of Bourgain's sum of sine problem
 
 - 原件 071521b1e03e6a97a25215531215c5970ec4e110a886900c2372df2cccc89091。arXiv:1901.09328v1 (27 Jan 2019)。物理页 1, 3, 4。
 - spectral Cantor-Moran measures; Hadamard triples。abstract p. 1; main-result setup pp. 3–4。
 - 引用核对。The paper studies when Cantor-Moran measures built from Hadamard triples admit exponential orthonormal bases; its completeness condition is formulated through equi-positivity of pulled-back tail measures.。
 - 适用范围。This spectral-measure construction is not a Chan–Lai high-excursion argument; no transfer to Gaussian-field asymptotics is supported.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Cantor--Moran spectral-measure context. no Gaussian-excursion route。版本 arXiv:1901.09328v1 (2019-01-27)。页码或卷页 33。 [主来源](https://arxiv.org/abs/1901.09328v1)
 
 ## On the existence of certain singular integrals
 
@@ -241,12 +329,20 @@
 - 引用核对。Shows power Fourier decay of the multiplicative convolution of measures on [-1,1] under scale-delta energy hypotheses with sum_j s_j>1; also states quantitative exponent consequences.。
 - 适用范围。This is a finite-scale energy theorem for one-dimensional multiplicative convolution; the frequency window and small-delta hypotheses cannot be omitted.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。one-dimensional multiplicative-convolution Fourier-decay context. no active route。版本 arXiv:2309.03068v2 (2024-02-27)。页码或卷页 26。 [主来源](https://arxiv.org/abs/2309.03068v2)
+
 ## On the Fourier dimension of (d,k)-sets and Kakeya sets with restricted directions
 
 - 原件 a83271b921ca77ce88c4a34b3a3953f03580c8e964183b4403c1706f4ff3a157。arXiv:2105.11414v2 (27 Sep 2021)。物理页 1, 3。
 - Fourier dimension / Kakeya geometry。PDF physical pp. 1, 3 (abstract and start of results section).。
 - 引用核对。Derives Fourier-dimension estimates for compact (d,k)-sets, including restricted orientation families, from a beta-scaling condition and discusses cones/Kakeya applications.。
 - 适用范围。The conclusions concern Fourier dimension of the specified sets and depend on orientation-family dimension/scaling assumptions; they are not Fourier-positivity estimates for arbitrary tensors.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。restricted-direction Kakeya Fourier-dimension context. no tensor-positivity route。版本 arXiv:2105.11414v2 (2021-09-27)。页码或卷页 13。 [主来源](https://arxiv.org/abs/2105.11414v2)
 
 ## On the Fourier transform of the symmetric decreasing rearrangement
 
@@ -275,12 +371,20 @@
 - 引用核对。Proves dimension-free L^p bounds, p>1, for the Hardy--Littlewood maximal operator associated with cubes in R^n, extending earlier p>3/2 coverage.。
 - 适用范围。It does not provide a weak-(1,1) dimension-free bound and applies to the continuous cube dilation maximal operator, not arbitrary convex bodies or discrete cubes.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。continuous cube Lp maximal theorem (p>1). no weak-(1,1) or current skill route。版本 arXiv:1212.2661v1 (Jean Bourgain. 2012-12-11)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1212.2661v1)
+
 ## On the harmonic and geometric maximal operators
 
 - 原件 143c5def8df1e2c46ab28001ae03fa8bd9aeaf17c254127230f239a648552ac4。arXiv:1604.06791v2 (11 Jan 2017)。物理页 1, 2, 3。
 - harmonic and geometric maximal operators。PDF physical pp. 1--3 (definitions; stated one-dimensional two-weight theorem).。
 - 引用核对。Studies M_{-1} and M_0 over cube/general open-set bases and supplies two-weight harmonic-maximal bounds under testing or bumped conditions.。
 - 适用范围。The equivalence on p. 2 is cited for the stated one-weight setting; higher-dimensional/general-basis conclusions retain the paper’s testing and basis conditions.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。harmonic/geometric maximal two-weight setting. no unconditional general-basis route。版本 arXiv:1604.06791v2 (2017-01-11)。页码或卷页 24。 [主来源](https://arxiv.org/abs/1604.06791v2)
 
 ## On the maximal operators of Vilenkin--Fejér means on Hardy spaces
 
@@ -289,12 +393,20 @@
 - 引用核对。For 0<p<1/2, proves the normalized maximal Fejér operator sup_n |sigma_n f|/(n+1)^{1/p-2} maps Vilenkin martingale H_p to L_p, and gives a sharp weak-L_p failure criterion for larger normalizations.。
 - 适用范围。The result is tied to bounded Vilenkin systems and exactly this normalization; it is not a classical Fourier-series result on arbitrary bases.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of the bounded-Vilenkin Fejér H_p maximal-operator theorem. rehash, cited scope, and SKILL.md routing check show no active tool dependency.。版本 arXiv:1410.7204v1 (2014-10-05. George Tephnadze)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1410.7204)
+
 ## On the maximal operators of Walsh--Kaczmarz--Nörlund means
 
 - 原件 fd6791860e36a2f213ca5e259de4ddd86db248c4f9f9ca33f3b338db5b8f2cce。arXiv:1410.7976v2 (25 Dec 2014)。物理页 1, 5, 6。
 - Walsh--Kaczmarz Nörlund means。PDF physical pp. 1, 5--6 (abstract; Theorems 1--2 and corollaries).。
 - 引用核对。Gives weak Hardy-space maximal inequalities and sharp lower-p counterexamples for Walsh--Kaczmarz Nörlund means under separate monotone-coefficient conditions.。
 - 适用范围。The endpoint p=1/2 and the alpha-dependent result require the displayed q_k/Q_n assumptions; they cannot be collapsed into one unrestricted Nörlund rule.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of Walsh--Kaczmarz--Nörlund weak Hardy-space results under coefficient hypotheses. no active tool dependency.。版本 arXiv:1410.7976v2 (2014-12-25. George Tephnadze)。页码或卷页 11。 [主来源](https://arxiv.org/abs/1410.7976)
 
 ## On the supremum of random cusp forms
 
@@ -314,6 +426,10 @@
 - 引用核对。The abstract attributes a tight mutual-dependence upper bound to the all-active-terminal case and records a six-terminal counterexample when only three terminals are active.。
 - 适用范围。The claim is for the stated correlated discrete memoryless-source and active-user settings; it is not an unrestricted information-theoretic correlation inequality.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of all-active-terminal secret-key capacity tightness and its stated counterexample. no active tool dependency.。版本 arXiv:0805.3200v2 (2008-06-16. Chung Chan)。页码或卷页 5。 [主来源](https://arxiv.org/abs/0805.3200)
+
 ## Parameters estimation of a Threshold Chan-Karolyi-Longstaff-Sanders process from continuous and discrete observations
 
 - 原件 406ff1d93f94c39633d60b321ed31c68d03a66c13b1015e5b496b755742aa2c6。Local manuscript dated 15 Apr 2025。物理页 1, 3, 5。
@@ -332,12 +448,20 @@
 - 引用核对。For variation exponent r>2, the paper gives positive sparse-form domination for the r-variation Carleson operator in its admissible exponent range, yielding quantified weighted consequences.。
 - 适用范围。It is a real-line variational Fourier operator result; it does not license a generic sparse bound, the r=2 endpoint, or a transfer to the unrelated outer-relaxation skill.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Published-paper citation for real-line r-variation Carleson sparse domination. cited scope excludes generic sparse transfer and no active tool dependency exists.。版本 Ann. Sc. Norm. Super. Pisa XVIII(4) (2018), 1443--1458. Di Plinio, Do, Uraltsev。页码或卷页 16。 [主来源](https://doi.org/10.2422/2036-2145.201612_009)
+
 ## Radial projection theorems in finite spaces
 
 - 原件 82f9c047c24acdc56f4206e22872b1d8f64db9e8b4d4b69d4fa37aea61c3d76c。arXiv:2205.07431v2 (1 Aug 2022)。物理页 1, 2, 3。
 - finite-field radial projections; Falconer-type incidence geometry。abstract p. 1; Theorem 1.1 p. 2。
 - 引用核对。This is a finite-field radial-projection paper: projections are lines through a centre, and its first theorem is stated for a large subset of a finite vector space with a parameter M.。
 - 适用范围。Finite-field cardinality/dimension analogues do not automatically transfer to Euclidean radial projections, Hilbert–Schmidt layer estimates, or continuous Frostman-energy statements.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of finite-field radial-projection theorems. cited scope is explicitly non-Euclidean and no active tool dependency.。版本 arXiv:2205.07431v2 (2022-08-01. Lund, Pham, Thu)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2205.07431)
 
 ## Radial representation of lower semicontinuous envelope
 
@@ -375,6 +499,10 @@
 - 引用核对。Compares continuous and discrete optimal constants and proves dimension-free ell^p bounds for q-ball averages only after stated large-scale restrictions; it also identifies cube weak-(1,1) growth.。
 - 适用范围。The continuous-to-discrete comparison does not erase the small-scale obstruction, and q/p/range restrictions remain essential.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of restricted-scale discrete Hardy--Littlewood maximal estimates. no active tool dependency and no unrestricted transfer.。版本 arXiv:2010.07379v2 (2021-08-30. Kosz, Mirek, Plewa, Wróbel)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2010.07379)
+
 ## Sorting Probability for Large Young Diagrams
 
 - 原件 77205fa6348dff265b733f44becbe51f4de44e32fc161acf376cae04b40ebdc7。Discrete Analysis 2021:24 (published 30 Nov 2021)。物理页 1, 2, 3。
@@ -404,6 +532,10 @@
 - 引用核对。For each p>2 the manuscript states that one can choose orthonormal bases on S^n attaining the sharp Sogge-order Lp growth, using one construction below and another above the critical exponent 2(n+1)/(n-1).。
 - 适用范围。This is an eigenfunction-basis existence statement on the round sphere, not a radial Hilbert--Schmidt or square-envelope estimate. The corpus copy lacks an externally identifiable version on the consulted page.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of spherical-harmonic basis Lp-growth existence. no active tool dependency, and no radial-layer or square-envelope transfer.。版本 arXiv:2609.14023v2 (2026-09-19. Xiaolong Han. archived 14-page PDF)。页码或卷页 14。 [主来源](https://arxiv.org/abs/2609.14023)
+
 ## Statistical inference for exponential functionals of Lévy processes
 
 - 原件 883e72110bc9962cf0971dacb5c0f903f41ff2e3249df281aa03a931d901cc2a。Local journal-form PDF; publication metadata not read from checked pages。物理页 1, 5, 7。
@@ -411,12 +543,20 @@
 - 引用核对。The paper estimates features of a Lévy triplet from the law of the exponential functional A_infinity and studies the proposed estimators theoretically and by simulation.。
 - 适用范围。It is an inverse-statistical procedure under its Lévy/subordinator assumptions, not a Pickands-constant or Gaussian double-sum result.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of inverse inference from exponential Lévy functionals. no active tool dependency and no Gaussian double-sum transfer.。版本 arXiv:1312.4731v1 (2013-12-17. Belomestny, Panov)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1312.4731)
+
 ## Statistical Inference for Generalized Ornstein-Uhlenbeck Processes
 
 - 原件 331d21ea1e8d61039de1c0f4b80a201a89953c288e4eb0cbcc6b47cce9652d7b。source PDF; no arXiv, DOI, journal, or version marker on inspected pp. 1–2。物理页 1, 2, 4。
 - Mellin-transform estimation for generalized Ornstein-Uhlenbeck processes。PDF p. 1, abstract and contents; p. 4, Proposition 2.1.。
 - 引用核对。The source estimates the Levy triplet driving a generalized OU process from low-frequency observations, using Mellin transforms of an exponential functional; Proposition 2.1 records the transform relation in a stated subcase.。
 - 适用范围。The inference and rate claims depend on the generalized-OU representation, sampling scheme, and transform regularity. The inspected proposition is not a generic Mellin inversion guarantee.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Published-paper citation of generalized OU Mellin-transform inference under its sampling and regularity assumptions. no active tool dependency.。版本 Electron. J. Stat. 9(2) (2015), 1974--2006. Belomestny, Panov。页码或卷页 32。 [主来源](https://doi.org/10.1214/15-EJS1063)
 
 ## Strictly positive definite kernels on the 2-sphere: beyond radial symmetry
 
@@ -494,12 +634,20 @@
 - 引用核对。Introduces a multilinear strong maximal function and records sharp Jessen--Marcinkiewicz--Zygmund-type distributional estimates plus multiple-weight characterizations for axis-parallel rectangles.。
 - 适用范围。The results concern the paper’s product-weight classes and rectangular strong basis, rather than an arbitrary multilinear maximal operator.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of multilinear strong maximal-function distributional and weighted results for the rectangle basis. no active tool dependency.。版本 arXiv:1002.1412v2 (2011-03-08. Grafakos, Liu, Pérez, Torres)。页码或卷页 31。 [主来源](https://arxiv.org/abs/1002.1412)
+
 ## The norm of the Fourier transform on compact or discrete abelian groups
 
 - 原件 b5117a459bd01a669e6c1f7e86591ffa7ab435815a0de1160ef2ec7eb92575d5。arXiv:1611.04692v1 (15 Nov 2016)。物理页 1, 2, 8。
 - Fourier norms on LCA groups。PDF physical pp. 1--2, 8 (abstract; Theorem 3.1).。
 - 引用核对。Computes the L^p(X) to L^q(X-hat) Fourier-operator norm regions for infinite compact or discrete locally compact abelian groups, including infinite-norm regimes.。
 - 适用范围。The compact/discrete dichotomy, Haar normalization, and exact (p,q) regions matter; this is not the Euclidean Hausdorff--Young inequality nor a finite-group formula.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of Fourier-operator norms on infinite compact/discrete LCA groups. no active tool dependency.。版本 arXiv:1611.04692v1 (2016-11-15. Madiman, Xu)。页码或卷页 36。 [主来源](https://arxiv.org/abs/1611.04692)
 
 ## The paper “On the constant in a transference inequality for the vector-valued Fourier transform” revisited
 
@@ -537,12 +685,20 @@
 - 引用核对。Theorem 1 asserts strict increase on [0,infinity) of the paper's specifically defined F(x), and the paper relates a second monotonicity question to the n-dimensional unit-ball volume formula.。
 - 适用范围。The result concerns its exact logarithmic normalization of Gamma and its displayed volume sequence; it supplies no general gamma-inequality rule without rechecking definitions and endpoint values.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of a specifically normalized Gamma/unit-ball monotonicity theorem. no active tool dependency and no generic Gamma rule.。版本 arXiv:1001.1496v1 (2010-01-10. Feng Qi, Bai-Ni Guo)。页码或卷页 7。 [主来源](https://arxiv.org/abs/1001.1496)
+
 ## Two-weight inequalities for multilinear maximal functions in Orlicz spaces
 
 - 原件 0d81157dd682bb3ffe08c1164e496da6773f70cdbdec30cfa2024ad8be536e8f。arXiv:2210.05615v1 (11 Oct 2022)。物理页 1, 3。
 - multilinear Orlicz maximal inequalities。PDF physical pp. 1, 3 (abstract/introduction; Theorem 3.2).。
 - 引用核对。Establishes Orlicz-space Carleson embedding estimates and two-weight results for multilinear fractional/weighted maximal functions, with explicit Young-function and dyadic-weight conditions.。
 - 适用范围。The Sawyer-type characterization is not asserted as necessary and sufficient in general; its operator, Orlicz hypotheses, and weight normalizations are essential.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of Orlicz two-weight multilinear maximal estimates under explicit hypotheses. no active tool dependency.。版本 arXiv:2210.05615v1 (2022-10-11. Jean-Marcel Tanoh Dje, Benoît F. Sehba)。页码或卷页 33。 [主来源](https://arxiv.org/abs/2210.05615)
 
 ## Weighted embedding theorems for radial Besov and Triebel-Lizorkin spaces
 

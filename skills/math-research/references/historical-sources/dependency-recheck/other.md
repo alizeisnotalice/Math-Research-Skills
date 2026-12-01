@@ -75,6 +75,10 @@
 - 其余依赖。To use beyond citation, obtain a readable theorem/proof representation and verify the exact IVPM assumptions, the two scalarizing functions, and preservation direction of the optimization objective。
 - [主来源 1](https://arxiv.org/abs/0801.3816)
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。interval-valued-probability-measure LP reduction citation. current L03 has no dependency。版本 arXiv:0801.3816v1 (Phantipa Thipwiwatpotjana, Weldon A. Lodwick. 2008-01-24)。页码或卷页 15。 [主来源](https://arxiv.org/abs/0801.3816v1)
+
 ## Approximation of Fractional Order Conflict-Controlled Systems
 
 - 原件 6e656b0a66926e5c01316e9d21b6c531f2a7e06019d7ef5ff705c970c54fda40。arXiv:1805.10838v1 (28 May 2018); local PDF is the corresponding 13-page journal-template manuscript with unresolved acceptance/publication fields。物理页 1, 2, 6, 10, 11。
@@ -99,6 +103,10 @@
 - 结论位置。pp. 1–2 define the two-sided-Brownian argmax density and state Theorem 1; pp. 3–6 establish the reciprocal-Airy/exponential-peeling component; pp. 6–8 give the Airy convolution identity and combine the two curvature bounds to finish the theorem。
 - 适用范围。This is not a generic Chernoff/Hoeffding tail inequality and does not support H05's concentration interfaces. The proof depends on the quoted reciprocal-Airy product representation and the Menon–Srinivasan convolution identity; those cited external ingredients were read as dependencies but not independently re-proved here。
 - [主来源 1](https://arxiv.org/abs/2607.18619)
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。specialized Chernoff-density curvature theorem. not a generic concentration route。版本 arXiv:2607.18619v1 (Xianyang Zhang, Quan Zhou. 2026-07-21)。页码或卷页 9。 [主来源](https://arxiv.org/abs/2607.18619v1)
 
 ## Finiteness of the Hölder-Brascamp-Lieb Constant Revisited
 
@@ -245,6 +253,10 @@
 - 适用范围。The paper's operational notation and pointwise shifted-event formulation are not an independently verified improvement over the standard MGF Chernoff route. Its own final discussion says several resulting series are impractical or slow/oscillatory; it does not establish a drop-in H05 theorem with the skill's explicit independence, MGF-domain, and optimization checks。
 - [主来源 1](https://arxiv.org/abs/1907.08104)
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。operational Chernoff-bound exposition. current H05 has no dependency。版本 arXiv:1907.08104v2 (Roy S. Freedman. 2019-11-10)。页码或卷页 12。 [主来源](https://arxiv.org/abs/1907.08104v2)
+
 ## Picking up the partial sums of the Möbius function problem with probabilistic number theory
 
 - 原件 1dfc27758a5c7459f86cc68437b2ebbb4ed8335b8620dd6c91ce9709a720ea57。arXiv:2604.23517v1; local 10-page PDF。物理页 1, 4, 5, 6, 7, 8。
@@ -298,6 +310,10 @@
 - 适用范围。This has no measurable-selection, analytic-projection, or selector-feasibility interface, so it cannot support M04. The upper proof also retains its external Boas finite-degree dependency; neither that result nor all Gaussian-width intermediate lemmas were independently re-proved here. No active M04 claim depends on it。
 - 其余依赖。None for M04; any future multilinear-norm skill should separately verify the cited Boas endpoint estimate and the permanent/Gaussian-width chain。
 - [主来源 1](https://arxiv.org/abs/2609.30663)
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context-only。版本 arXiv:2609.30663v1。页码或卷页 41。 [主来源](https://arxiv.org/abs/2609.30663)
 
 ## Unidentified unreadable PDF (metadata title ch-bounds.dvi)
 

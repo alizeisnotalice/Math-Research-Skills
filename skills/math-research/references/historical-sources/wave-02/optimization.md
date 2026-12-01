@@ -75,6 +75,10 @@
 - 邻近材料。It proposes a Taylor-linearized membership-function and fuzzy-goal procedure for a decentralized bi-level multiobjective fractional model.。
 - 适用范围。Its heuristic fuzzy satisfaction formulation is not the positive-denominator single-ratio normalization or exact convex-hull route of A01; the first pages do not establish a global optimum or preserve the original fractional objective after Taylor linearization.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。fuzzy Taylor-linearized bi-level multiobjective fractional-programming heuristic. no exact fractional normalization or global certificate。版本 arXiv:1606.00927v1 (local archived copy)。页码或卷页 12。 [主来源](https://arxiv.org/abs/1606.00927)
+
 ## An Outer-approximation Guided Optimization Approach for Constrained Neural Network Inverse Problems
 
 - 原件 d6bab6bf13e5fa6a3e0925062f8512216dc7a4c39c7960abf4909b7aad642276。preprint dated 25 Feb 2020。物理页 1, 4, 6, 7, 8, 11, 17, 18。
@@ -82,12 +86,20 @@
 - 邻近材料。The proposed cuts exploit local convex regions of a trained ReLU network and target local optimization, so it is not direct support for a general OA convergence budget.。
 - 适用范围。The consulted source's claims are implementation/experiment driven and retain nonconvexity; do not infer global optimality or finite termination.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。ReLU inverse-problem local outer-approximation heuristic. local convex-region convergence is not an A02 global relaxation budget。版本 arXiv:2002.10404 (local archived copy dated 2020-02-25)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2002.10404)
+
 ## An Upper Bound on the Total Outer-Independent Domination Number of a Tree
 
 - 原件 288189f0f5d1f5a33584fee7318f2674b4a2bafac375de4e074a76a9d7316cb5。Opuscula Mathematica 32(1) (2012)。物理页 1, 3, 4。
 - tree domination numbers。p. 1 states the tree bound in terms of order, leaves, and support vertices; pp. 3–4 contain the proof and extremal characterization.。
 - 邻近材料。This is graph domination terminology rather than an outer-approximation optimization method.。
 - 适用范围。It should be removed from an OA-method evidence chain; its result applies only to the defined domination number on trees.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。tree total outer-independent-domination bound and extremal characterization. unrelated to outer-approximation optimization。版本 Opuscula Mathematica 32(1) (2012), 153-158。页码或卷页 6。 [主来源](https://doi.org/10.7494/OpMath.2012.32.1.153)
 
 ## Approximation of Fractional Order Conflict-Controlled Systems
 
@@ -103,12 +115,20 @@
 - 邻近材料。The published-paper preprint derives Euler–Lagrange-type necessary conditions for variational problems mixing classical and Riemann–Liouville fractional derivatives, including isoperimetric problems.。
 - 适用范围。Necessary stationarity conditions for derivative-based variational models do not establish global optima or apply to ratios merely because their description contains “fractional.”。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Euler-Lagrange necessary conditions for mixed classical/Riemann-Liouville variational problems, not fractional-programming sufficiency。版本 arXiv:1007.0567v2. Math. Balkanica 26 (2012), 191-202。页码或卷页 12。 [主来源](https://arxiv.org/abs/1007.0567)
+
 ## Comments on “Momentum Fractional LMS for Power Signal Parameter Estimation”
 
 - 原件 be87e36ffd09d3783f4c095cc86a3ae069a4376d95dd3ef2d02ed2a3aef3e697。2018 manuscript PDF; no publication/arXiv identifier on consulted title page。物理页 1, 2。
 - adaptive signal processing critique。PDF p. 1, title, abstract, and introduction opening.。
 - 邻近材料。This is a critique of one momentum fractional LMS design and reports theoretical and simulation objections relative to classical LMS.。
 - 适用范围。It concerns a signal-estimation update rule, not mathematical fractional programming; it supplies neither a reusable A01 transformation nor an OA/certification theorem.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。critique and simulations for a fractional-LMS signal-estimation update. no reusable mathematical-programming theorem。版本 arXiv:1805.07640 (local archived copy)。页码或卷页 14。 [主来源](https://arxiv.org/abs/1805.07640)
 
 ## Concavification of Free Entropy
 
@@ -117,12 +137,20 @@
 - 邻近材料。The paper modifies Voiculescu free entropy through random-matrix approximations to obtain a concave upper-semicontinuous functional on the tracial state space, agreeing with a liminf version on extremal states, and relates an extended orbital entropy to freeness.。
 - 适用范围。This is free-probability entropy on tracial von Neumann-algebra state spaces. Its extremal-state and random-matrix hypotheses prevent treating it as the classical Gibbs entropy duality used in probability models.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。concavified Voiculescu free entropy on tracial-state spaces. not classical Gibbs/KL free-energy duality。版本 arXiv:1201.0716v2 (local archived copy)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1201.0716)
+
 ## Constraint Algorithm for Extremals in Optimal Control Problems
 
 - 原件 d0513558bd1098f72721f2abc3e7ec6652234c30698f3311fd2eeddb059be42e。arXiv:0708.0102v3, 2008-02-06。物理页 1, 2。
 - presymplectic constraint algorithm for Pontryagin extremals。PDF pp. 1–2, abstract and introduction; arXiv header identifies v3.。
 - 邻近材料。The paper gives a geometric presymplectic constraint procedure for characterizing normal, abnormal, and strictly abnormal Pontryagin extremals in optimal control.。
 - 适用范围。Extremals are necessary-condition candidates, not compactness/concentration results or certified global optima. The method's presymplectic/Pontryagin hypotheses must be retained in any control use.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。presymplectic constraint characterization of Pontryagin extremals. necessary-condition candidates, not a global-control certificate。版本 arXiv:0708.0102v3 (local archived copy)。页码或卷页 15。 [主来源](https://arxiv.org/abs/0708.0102)
 
 ## Continuity of Utility Maximization under Weak Convergence
 
@@ -131,12 +159,20 @@
 - 邻近材料。The source gives stated tight sufficient conditions for continuity of terminal-wealth utility values under convergence in distribution, convergence of optimal terminal wealths, and a Heston-lattice application to minimal expected shortfall.。
 - 适用范围。Its conclusions are formulated for the financial-market and admissibility assumptions developed later in the paper; weak convergence of price processes by itself is not presented as sufficient.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。financial utility-maximization continuity under the paper's market/admissibility hypotheses. no generic weak-convergence transfer。版本 arXiv:1811.01420v5. Mathematics and Financial Economics 14(4) (2020)。页码或卷页 35。 [主来源](https://arxiv.org/abs/1811.01420)
+
 ## Cuboidal Dice and Gibbs Distributions
 
 - 原件 c45f1ed5110475def6ee55f6ad698d0684123fedb36507b778612d7467abb8e0。arXiv:1302.3925v2 (4 Aug 2014); corrected manuscript says published in Metrika (2013)。物理页 1, 2。
 - empirical Gibbs model for cuboidal-die face probabilities。Abstract and introduction, PDF pp. 1–2.。
 - 邻近材料。The corrected manuscript proposes a one-parameter Gibbs distribution for face probabilities of homogeneous cuboidal dice and reports experimental support, while noting sensitivity to physical conditions such as the landing surface.。
 - 适用范围。This is an empirical physical modeling proposal, not a theorem-level general Gibbs variational principle or a calibrated certificate for other stochastic systems.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。empirical one-parameter Gibbs model for cuboidal-die faces. not a general Gibbs variational-principle certificate。版本 arXiv:1302.3925v2. Metrika 77(2) (2014), 247-256。页码或卷页 10。 [主来源](https://arxiv.org/abs/1302.3925)
 
 ## Domination for subordinated positive semigroups
 
@@ -145,12 +181,20 @@
 - 邻近材料。The preprint studies domination relations for positive semigroups after subordination through Bernstein-function functional calculus.。
 - 适用范围。Its ordered Banach-space and sectorial-operator assumptions are unrelated to finite-dimensional outer relaxation. The reviewed document is a preprint and its cited theorems were not independently checked here.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。positive-semigroup subordination domination under Banach-lattice and functional-calculus hypotheses. no finite-dimensional relaxation transfer。版本 Research Square 10.21203/rs.3.rs-900585/v1 (2021-09-14)。页码或卷页 15。 [主来源](https://doi.org/10.21203/rs.3.rs-900585/v1)
+
 ## Eva: A General Vectorized Approximation Framework for Second-Order Optimization
 
 - 原件 ddd31ced32a7ab5240776af343100f402c1e7c6c75469d08d05ffec0baf7fe92。2023 manuscript PDF; no publication/arXiv identifier on consulted title page。物理页 1, 2。
 - deep-learning second-order optimizer approximation。PDF pp. 1–2, abstract and introduction.。
 - 邻近材料。Eva uses vectorized stochastic Kronecker-factor approximations and Sherman–Morrison updates to reduce time/memory in selected deep-learning second-order optimizers.。
 - 适用范围。Its “approximation” is optimizer implementation engineering, not feasible-set outer approximation or a generic mathematical-programming error bound.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。vectorized stochastic Kronecker-factor second-order deep-learning optimizer. not feasible-set outer approximation or an optimization certificate。版本 arXiv:2308.02123 (local archived copy)。页码或卷页 12。 [主来源](https://arxiv.org/abs/2308.02123)
 
 ## Extremal shift rule for continuous-time zero-sum Markov games
 
@@ -159,12 +203,20 @@
 - 邻近材料。For the controlled finite-type Markov chain and a Lipschitz supersolution of the limiting deterministic game, the extremal-shift guide strategy has the displayed expectation and tail near-optimality bounds of orders √h and h^(1/3).。
 - 适用范围。The source is a finite-state mean-field-limit game with a specific guide strategy. It does not validate a general nonlocal-HJB supersolution or an arbitrary compactness argument.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。near-optimal extremal-shift rule for a finite-type controlled Markov-chain mean-field limit. not a general nonlocal-HJB supersolution。版本 arXiv:1412.0643v1 (local archived copy)。页码或卷页 18。 [主来源](https://arxiv.org/abs/1412.0643)
+
 ## Finite-horizon Approximations and Episodic Equilibrium for Stochastic Games
 
 - 原件 211f93bf050af9da26919396aae5600a0e9c4995032071b061ff4f8129440347。arXiv:2310.07256v2 (13 Apr 2024)。物理页 1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 15, 16。
 - stochastic games; finite-horizon approximation; equilibrium。pp. 1–2 introduce episodic equilibrium and its finite-horizon error objective; the formal approximation and learning results occupy later theorem sections.。
 - 邻近材料。This is game-theoretic finite-horizon approximation, not a geometric OA method despite being clustered under the word 'approximation'.。
 - 适用范围。Its error bounds and learning claims depend on the specified stochastic-game utility and controller hypotheses.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。finite-horizon stochastic-game approximation and episodic equilibrium under its utility/controller model. not a generic HJB or OA component。版本 arXiv:2310.07256v2 (local archived copy)。页码或卷页 16。 [主来源](https://arxiv.org/abs/2310.07256)
 
 ## Fractional Calculus in Optimal Control and Game Theory: Theory, Numerics, and Applications – A Survey
 
@@ -173,12 +225,20 @@
 - 引用核对。This survey compares Caputo, Riemann–Liouville and Grünwald–Letnikov modeling and summarizes optimal-control, game, approximation and reproducibility issues.。
 - 适用范围。It is a secondary source. Its formulas are useful pointers only and need the cited primary theorem for a proof or for any implementation guarantee.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Historical citation of a secondary survey on fractional control and games. no active tool dependency and no theorem/implementation use.。版本 arXiv:2512.12111v1 (2025-12-13. Mojahed, Fatoorehchi, Nazari)。页码或卷页 42。 [主来源](https://arxiv.org/abs/2512.12111)
+
 ## Fractional Calculus of Variations: A Novel Way to Look at It
 
 - 原件 5c3675140cba9a1cc9224b96be7081663b78b38259cfa7dae8dd742006589e78。arXiv:1809.02250v2 (25 Aug 2019)。物理页 1, 3, 4, 5, 7, 8。
 - fractional calculus of variations。p. 1 identifies a fractional variational existence question; pp. 3–5 develop its variational formulation, and pp. 7–8 give the paper's results.。
 - 邻近材料。The word 'fractional' refers to fractional derivatives and variational calculus, not a ratio objective or fractional-programming normalization.。
 - 适用范围。It should not be cited as support for math-a01 algorithms; its functional-analytic assumptions and target problem are different.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。existence route for a fractional variational problem. derivative-order variational calculus is not ratio-objective fractional programming。版本 arXiv:1809.02250v2 (local archived copy)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1809.02250)
 
 ## Fractional variational calculus in terms of a combined Caputo derivative
 
@@ -187,12 +247,20 @@
 - 邻近材料。It defines a convex combination of left and right Caputo derivatives and derives Euler–Lagrange, isoperimetric and transversality necessary conditions.。
 - 适用范围。These are necessary conditions for the stated fractional variational class, not a convex-programming sufficiency or a generic fractional-optimization transformation.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。combined left-right Caputo Euler-Lagrange/isoperimetric/transversality necessary conditions. not convex-programming sufficiency。版本 arXiv:1007.0743v1 (local archived copy)。页码或卷页 6。 [主来源](https://arxiv.org/abs/1007.0743)
+
 ## Grüss inequality for some types of positive linear maps
 
 - 原件 7a281b8ba79b6c63c9f57926d140860b966b089b5f20e0cafea6304018ec1600。arXiv:1411.0134v1 (1 Nov 2014)。物理页 1, 3, 6, 7。
 - operator Grüss inequalities for positive maps。p. 1 abstract; p. 3 norm preliminaries; p. 6, Theorem 3.6; p. 7 proof continuation。
 - 邻近材料。For finite-dimensional C*-algebras and unital completely positive maps, the paper bounds the multiplicative defect in a unitarily invariant norm using unitary-orbit diameters.。
 - 适用范围。This is an operator-inequality result, not a Schur-test or convex-outer-approximation theorem. Positivity class, finite-dimensional hypothesis and chosen norm are indispensable.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。operator Gruss defect bound for finite-dimensional C*-algebras and unital completely positive maps. no general Schur-test/OA route。版本 arXiv:1411.0134v1 (local archived copy)。页码或卷页 17。 [主来源](https://arxiv.org/abs/1411.0134)
 
 ## Homogenization of the Variational Principle for Discrete Random Maps
 
@@ -201,12 +269,20 @@
 - 邻近材料。The work studies graph homomorphisms from subsets of Z^m to Z under a stationary ergodic random field bounded in L1. It derives a probabilistic variational principle and random-field-independent entropy via quenched/annealed surface tension, boundary robustness, a superadditive ergodic theorem, and a discrete Kirszbraun theorem.。
 - 适用范围。The variational statement is specialized to these graph-homomorphism random surfaces and its stated random-field hypotheses. It is not a transferable free-energy certificate without rebuilding the surface-tension and boundary estimates.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。quenched/annealed entropy homogenization for random graph-homomorphism surfaces with stationary ergodic L1 field. no transferable generic free-energy certificate。版本 arXiv:1710.11330v4. Electronic Journal of Probability 30 (2025)。页码或卷页 68。 [主来源](https://arxiv.org/abs/1710.11330)
+
 ## Inner and Outer Approximations of Star-Convex Semialgebraic Sets
 
 - 原件 2c1253011242faf1ec3fa35c504290f86f6a780d441a1ff1123052e547ec9030。arXiv:2203.13071v2 (26 May 2022)。物理页 1, 2, 6。
 - polynomial inner and outer approximations of star-convex semialgebraic sets。p. 1 abstract and problem definition; p. 2 approximation context; p. 6 construction discussion。
 - 邻近材料。The paper proposes a scale-invariant polynomial objective designed to pair inner and outer sublevel-set approximations of compact star-convex semialgebraic sets.。
 - 适用范围。The objective is a heuristic geometric criterion, not the generic containment/error-budget certificate required for a reusable outer-relaxation route.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: star-convex polynomial inner/outer heuristic. it supplies no generic containment or error-budget certificate。版本 arXiv:2203.13071v2 (2022-05-26)。页码或卷页 8。 [主来源](https://arxiv.org/abs/2203.13071)
 
 ## k-Point Semidefinite Programming Bounds for Equiangular Lines
 
@@ -215,12 +291,20 @@
 - 邻近材料。For spherical D-codes it develops a k-point hierarchy extending the two-point LP and three-point SDP bounds, then parameterizes invariant positive kernels using multivariate Gegenbauer polynomials.。
 - 适用范围。This is a symmetry-specific infinite-dimensional kernel program for spherical codes; it is not a general finite SDP-lifting rule or a reusable exactness certificate.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: spherical-code, symmetry-specific k-point kernel SDP hierarchy. not a finite SDP-lifting or exactness rule。版本 Mathematical Programming 194 (2022), 533-567. DOI 10.1007/s10107-021-01638-x。页码或卷页 26。 [主来源](https://doi.org/10.1007/s10107-021-01638-x)
+
 ## Numerical Approximations to Fractional Problems of the Calculus of Variations and Optimal Control
 
 - 原件 9030c634ec46fe0e6b1c9d7211a34d1bdf346c9321c0e6abe56a72e187fdbb34。arXiv:1310.5377v2, 2013-11-01; title page states final form Chapter V, Fractional Calculus in Analysis, Dynamics and Optimal Control, Nova Science, 2014。物理页 1, 2。
 - numerics for fractional variational and optimal-control problems。PDF p. 1, version/publication notice and chapter introduction.。
 - 邻近材料。This is a numerical-methods chapter for fractional calculus of variations and optimal control, with multiple fractional derivative/integral conventions introduced at the outset.。
 - 适用范围。Numerical discretizations are convention- and model-dependent; they are not exact fractional-program transformations or certificates of the continuous problem without discretization-error and optimality analysis.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: convention-dependent fractional variational/control numerics, not an exact fractional-program transformation or certificate。版本 arXiv:1310.5377v2 (2013-11-01). final form, Chapter V, Nova Science, 2014。页码或卷页 39。 [主来源](https://arxiv.org/abs/1310.5377)
 
 ## On extremal points for some vectorial total variation seminorms
 
@@ -229,12 +313,20 @@
 - 邻近材料。The paper classifies two-region extremals in several one-dimensional or separable cases and exhibits genuinely richer vectorial extremals, including conditions for piecewise infinitesimally rigid constructions.。
 - 适用范围。The results concern specific TV/BD seminorms, domains and norm geometry. They do not yield a generic deficit-to-distance stability inequality for near-extremizers.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: extremal classifications for specified vectorial TV/BD seminorms. no generic near-extremizer stability transfer。版本 ESAIM: COCV 31 (2025) 92. DOI 10.1051/cocv/2025078。页码或卷页 33。 [主来源](https://doi.org/10.1051/cocv/2025078)
+
 ## On Improvement of Young Inequality Using the Kontorovich Constant
 
 - 原件 19f83d2017f67f5d867386e95632f55d9b874cb55463abc4bc900ce094469df7。arXiv:1605.02480v1 (9 May 2016)。物理页 1, 2, 3, 4, 5, 6, 7, 8, 9。
 - Young inequalities; positive operators; matrix norms。p. 1 states scalar, operator, and Hilbert--Schmidt refinements; the later pages prove the inequalities.。
 - 邻近材料。The source concerns refinements of weighted arithmetic-geometric mean inequalities, not outer approximation or the named owner methods.。
 - 适用范围。Its constants and positivity assumptions are operator-inequality specific; no OA interpretation should be attached.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: positive-operator and Hilbert--Schmidt Young refinements with Kontorovich constants。版本 arXiv:1605.02480v1 (2016-05-09)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1605.02480)
 
 ## On Refined Young Inequalities and Reverse Inequalities
 
@@ -243,12 +335,20 @@
 - 邻近材料。The source refines arithmetic–geometric–harmonic mean ordering for positive operators and studies reverse Young inequalities.。
 - 适用范围。“Outer” approximation is absent; this is not evidence for A02. Its operator positivity and weight restrictions must be retained if used in the separate F01 inequality context.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: positive-operator arithmetic/geometric/harmonic mean and reverse Young inequalities。版本 arXiv:1001.0535v4 (2011-04-23)。页码或卷页 11。 [主来源](https://arxiv.org/abs/1001.0535)
+
 ## On Representation Formulas for Solutions of Linear Differential Equations with Caputo Fractional Derivatives
 
 - 原件 dc469823c363c77a63dd67ac38045df0f31e99eb3e66b99874c06b5365f449fb。arXiv:1908.08319v1, 2019-08-22。物理页 1, 2。
 - Caputo fractional differential equations。PDF p. 1, title/abstract and introduction; arXiv header identifies v1.。
 - 邻近材料。The stated contribution is fundamental-solution-matrix regularity and two Cauchy-problem representation formulas for a variable-coefficient Caputo equation with an intermediate initial point.。
 - 适用范围。“Fractional” here denotes a derivative, not a fractional optimization objective; no A01 denominator transformation or OA certificate follows from this source.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: variable-coefficient Caputo Cauchy representation formulas. derivative fractional calculus is unrelated to fractional-program normalization。版本 arXiv:1908.08319v1 (2019-08-22)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1908.08319)
 
 ## On Stochastic Variational Principles
 
@@ -257,12 +357,20 @@
 - 邻近材料。Develops adapted semimartingale variations fixed at deterministic endpoints and chart entry/exit times, with stochastic fundamental-lemma and Hamilton-Pontryagin/Noether applications.。
 - 适用范围。The paper is about Stratonovich variational mechanics on manifolds, not Gibbs entropy duality; no installed route was found that matches its assumptions and output.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: stochastic Hamilton--Pontryagin calculus on manifolds with adapted semimartingale variations。版本 arXiv:2504.06411v2 (2025-09-10)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2504.06411)
+
 ## On the rate of convergence in homogenization of time-fractional Hamilton-Jacobi equations
 
 - 原件 3cc832af55261c326b8e4370d36855d79db4d31e7afb0a27dd6d79a7700afdc4。arXiv:2303.02923v1 (6 Mar 2023)。物理页 1, 2, 3, 15, 16, 17。
 - time-fractional Hamilton-Jacobi homogenization。pp. 1–3 specify periodic time-fractional Hamilton-Jacobi equations and the homogenization objective; pp. 15–17 contain the rate-analysis portion.。
 - 邻近材料。This is a PDE homogenization result for a Caputo time derivative, rather than a fractional objective optimization technique.。
 - 适用范围。No transfer to ratio normalization follows without a separate reduction; retain only as a distinct fractional-calculus reference.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: periodic Caputo time-fractional Hamilton--Jacobi homogenization rate under its PDE hypotheses。版本 arXiv:2303.02923v1 (2023-03-06)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2303.02923)
 
 ## Optimal Random Search, Fractional Dynamics and Fractional Calculus
 
@@ -271,12 +379,20 @@
 - 邻近材料。The paper proposes a continuous-time random-walk framework for a random-target search problem and derives a fractional-dynamics master equation.。
 - 适用范围。The use of “optimal” is tied to its search model and simulations, not a reusable global optimization certificate or A01 fractional-ratio method.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: CTRW target-search model and fractional master equation, with model-specific simulation optimum。版本 arXiv:1310.7687v1 (2013-10-29)。页码或卷页 12。 [主来源](https://arxiv.org/abs/1310.7687)
+
 ## Optimal regularity of open-loop mean field controls and their piecewise constant approximation
 
 - 原件 f54ad14780943758fbc034bfeab29edd5386c31a866f2975a2915190b2bb42d0。arXiv:2009.08175v3 (23 Sep 2021)。物理页 1, 3, 15, 16, 17, 21。
 - regularity and time discretization of mean-field controls。p. 1 abstract; p. 3 stated results; pp. 15–17, Theorems 3.4–3.6; p. 21, discretization estimate。
 - 邻近材料。Under linear-convex structural assumptions, the paper establishes one-half Hölder regularity of the unique open-loop optimal control and reports piecewise-constant/Euler approximations with the stated value and control orders.。
 - 适用范围。The rates require the listed McKean–Vlasov, convexity and regularity conditions. They do not provide compactness/concentration conclusions for arbitrary near-extremizers.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: regularity and discretization rates for linear-convex McKean--Vlasov controls under stated assumptions。版本 arXiv:2009.08175v3 (2021-09-23)。页码或卷页 33。 [主来源](https://arxiv.org/abs/2009.08175)
 
 ## Outer-independent convex Roman domination in graphs
 
@@ -285,12 +401,20 @@
 - 邻近材料。'Outer-independent' here names a combinatorial domination condition, unrelated to geometric outer relaxation or cutting-plane methods.。
 - 适用范围。Keep it only as graph-theory literature; it supplies no optimization outer-approximation guarantee.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: graph-specific outer-independent convex Roman domination invariant, not geometric outer approximation。版本 Annals of Mathematics and Computer Science 34 (2026), 1-12. DOI 10.56947/amcs.v34.799。页码或卷页 12。 [主来源](https://doi.org/10.56947/amcs.v34.799)
+
 ## Projective Geometry and the Outer Approximation Algorithm for Multiobjective Linear Programming
 
 - 原件 4f58ca21618285e96dc1f1776a4dcfd2beddf6ebf9bbb2cd7eaa0d08dae647bc。arXiv:1006.3085v1, 2010-06-15。物理页 1, 2, 3, 4。
 - Benson outer approximation in multiobjective LP。PDF pp. 1–4, abstract/introduction and the bounded-feasible-polytope formulation.。
 - 邻近材料。It adapts Benson-style objective-space outer approximation using oriented projective geometry to enumerate efficient extreme outcomes of a bounded multiobjective linear program.。
 - 适用范围。This is a specialized outcome-space MOLP construction; it does not supply the pointwise domination/error budget required by A02 for general nonlinear outer relaxations.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: projective Benson outer approximation for bounded multiobjective LP outcome space, not a general nonlinear relaxation budget。版本 arXiv:1006.3085v1 (2010-06-15)。页码或卷页 27。 [主来源](https://arxiv.org/abs/1006.3085)
 
 ## Pseudo-Riemannian Geometry Embeds Information Geometry in Optimal Transport
 
@@ -299,12 +423,20 @@
 - 邻近材料。This is a differential-geometric connection: the Kim–McCann pseudo-Riemannian framework for a c-divergence encodes dualistic information geometry, with interpretations of the MTW tensor and special Bregman/L(alpha)-divergence cases.。
 - 适用范围。It is a conceptual/geometric paper, not an executable transport-duality or finite certificate procedure. Its curvature statements depend on the c-divergence and smooth geometric setup.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: c-divergence pseudo-Riemannian geometry linking optimal transport and information geometry, without a finite certificate procedure。版本 arXiv:1906.00030v4 (2021-05-06)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1906.00030)
+
 ## Quantitative Boltzmann Gibbs Principles via Orthogonal Polynomial Duality
 
 - 原件 0bbb1ebf46066446fd13b4e34d78259459fe4e6f78a826f75384ff60840e275a。arXiv:1712.08492v1 (22 Dec 2017; manuscript dated Aug 2018)。物理页 1, 2。
 - fluctuation fields for particle systems with duality。Abstract, introduction, and independent-random-walk generator setup, PDF pp. 1–2.。
 - 邻近材料。For particle systems with orthogonal-polynomial duality, the paper decomposes local fluctuation fields by polynomial order and obtains quantitative Boltzmann–Gibbs replacements for independent random walkers; it describes extensions to other systems only under precise n-particle local-limit estimates.。
 - 适用范围。The quantitative conclusions are proved in the stated independent-random-walk/local-equilibrium setting. Duality alone is insufficient for an arbitrary interacting system, and no general entropy-duality certificate follows from this source.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: orthogonal-polynomial duality decomposition for stated particle systems. no arbitrary interacting-system transfer。版本 arXiv:1712.08492v1 (2017-12-22. manuscript dated 2018-08-13)。页码或卷页 24。 [主来源](https://arxiv.org/abs/1712.08492)
 
 ## Remarks on the Outer-Independent Double Italian Domination Number
 
@@ -313,12 +445,20 @@
 - 邻近材料。The term “outer-independent” refers to a graph domination function; Theorem 2.1 gives bounds in terms of a minimum vertex cover under stated degree and graph assumptions.。
 - 适用范围。It is unrelated to optimization outer approximation despite the keyword overlap, so it should not be used as evidence for A02.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: outer-independent double Italian graph-domination bounds, unrelated to optimization outer approximation。版本 Opuscula Mathematica 41(2) (2021), 259-268. DOI 10.7494/OpMath.2021.41.2.259。页码或卷页 10。 [主来源](https://doi.org/10.7494/OpMath.2021.41.2.259)
+
 ## Sharp Thresholds for Gibbs-Non-Gibbs Transition in the Fuzzy Potts Model with a Kac-Type Interaction
 
 - 原件 e88277cece65c87e6cb5fda247832aa2eae16c2c57c2843d92d33f5ef2b9941b。arXiv:1502.04238v2 (18 Feb 2016)。物理页 1, 2。
 - Gibbs/non-Gibbs transitions in fuzzy Kac-Potts models。Abstract and introduction, PDF pp. 1–2.。
 - 邻近材料。For fuzzy Potts models with Kac interaction on a torus, the paper obtains sharp mean-field thresholds for Gibbs versus non-Gibbs behavior when class size is not two, using a profile variational approach, a diluted color-profile LDP, and monotonicity.。
 - 适用范围。The thresholds are tied to the fuzzy Kac-Potts construction and the stated class-size restriction. They are not a general criterion for loss of the Gibbs property under arbitrary transformations.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。background-only: fuzzy Kac--Potts Gibbs/non-Gibbs thresholds tied to its profile LDP and class-size assumptions。版本 arXiv:1502.04238v2 (2016-02-18)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1502.04238)
 
 ## Stability of Fractional Nonlinear Systems with Mittag-Leffler Kernel and Design of State Observers
 
@@ -327,12 +467,20 @@
 - 邻近材料。The source studies Lyapunov-style stability and state observers for systems with an Atangana–Baleanu Mittag-Leffler kernel.。
 - 适用范围。Dynamical-system stability is not near-extremizer stability or fractional-objective normalization. The preprint's claims are limited to its derivative, system, and observer hypotheses.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Atangana–Baleanu fractional-system Lyapunov stability and state-observer analysis. no reusable component for the catalogued optimization/stability tools.。版本 arXiv:2009.06870v1 (2020-09-15)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2009.06870v1)
+
 ## Stability of Fractional Order Switching Systems
 
 - 原件 8c76d92d3b09b332af03e3175c50da14d4b9f52d60ffa0d8a5e2bdfc8b422232。undated conference manuscript in the reviewed PDF。物理页 1, 2, 3。
 - quadratic stability of switched fractional systems。p. 1 abstract; p. 2 stability definitions; p. 3, equations (11)–(15) and Theorem 8。
 - 邻近材料。For a common-order switched fractional linear system, the paper states a common-quadratic-Lyapunov characterization expressed through a matrix inequality involving fractional matrix powers.。
 - 适用范围。The claim requires the paper's common order, initial-condition and matrix-power conventions. It has no connection to Charnes–Cooper or denominator-normalization assumptions.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Common-Lyapunov and frequency-domain quadratic stability for fractional-order switching systems. outside current finite-certificate routes.。版本 arXiv:1205.5908. published in Computers & Mathematics with Applications 66(5) (2013), 585–596。页码或卷页 6。 [主来源](https://doi.org/10.1016/j.camwa.2013.05.005)
 
 ## TAP Free Energy, Spin Glasses, and Variational Inference
 
@@ -341,12 +489,20 @@
 - 邻近材料。For a ferromagnetically biased Sherrington–Kirkpatrick model identified with a Z2-synchronization posterior, the paper states that in a sufficiently high-bias/low-noise regime every low-energy local TAP minimizer is asymptotically close in scaled l2 distance to the posterior mean; the method bounds expected critical-point counts via Kac–Rice.。
 - 适用范围。The assertion is asymptotic and regime-dependent for this Gaussian spin-glass model. It does not certify that arbitrary TAP critical points or other variational-inference objectives approximate posterior means.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Kac–Rice analysis of low-energy TAP minimizers in the high-bias SK/Z2-synchronization model. not a general free-energy certificate.。版本 arXiv:1808.07890v2 (2020-03-26)。页码或卷页 43。 [主来源](https://arxiv.org/abs/1808.07890v2)
+
 ## The Leading Term of the Yang-Mills Free Energy
 
 - 原件 f939a1e8786059486dccb14085cec1637b7a254db21ccdbc3dee3b6c7689bcaa。arXiv:1602.01222v6 (29 Apr 2016)。物理页 1, 2。
 - lattice Yang-Mills free-energy asymptotics。Abstract and introduction, PDF pp. 1–2.。
 - 邻近材料。The article gives an explicit leading free-energy term for three-dimensional U(N) lattice gauge theory as lattice spacing vanishes and describes a four-dimensional weak-coupling counterpart, using Gaussian measures, Selberg-type integrals, random matrices, and probability rather than phase-cell renormalization.。
 - 适用范围。The free-energy asymptotic is specific to the named gauge groups/dimensions and scaling regimes. It is not a reusable finite-dimensional variational or entropy certificate without its model-specific integral analysis.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Model-specific lattice Yang–Mills free-energy asymptotics via Gaussian/random-matrix integral analysis. no portable entropy or variational routine.。版本 arXiv:1602.01222v6 (2016-04-29)。页码或卷页 49。 [主来源](https://arxiv.org/abs/1602.01222v6)
 
 ## The outer-independent edge-vertex domination in trees
 
@@ -355,12 +511,20 @@
 - 邻近材料。This uses 'outer-independent' solely for a graph domination set and is unrelated to outer-approximation algorithms.。
 - 适用范围。It must not be retained as methodological support for math-a02.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Tree outer-independent edge-vertex-domination bounds. terminology is unrelated to outer-relaxation methods.。版本 Malaya Journal of Matematik 12(2) (2024), 229–232。页码或卷页 4。 [主来源](https://doi.org/10.26637/mjm1202/008)
+
 ## Theoretical and Numerical Analysis of Approximate Dynamic Programming with Approximation Errors
 
 - 原件 2ba2e00a37d0a941ac3f394122782218fe21e83abcd5733d2d5aa20baa2f0aba。arXiv:1412.6095v3, 2015-05-15。物理页 1, 2, 3。
 - approximate dynamic programming error and stability。PDF pp. 1–3, abstract, introduction, and exact value-iteration setup; arXiv header identifies v3.。
 - 邻近材料。The paper analyzes value-iteration approximation error for deterministic nonlinear undiscounted optimal control and gives conditional stability/region-of-attraction statements for its approximate controller.。
 - 适用范围。It is not an outer-relaxation construction. Error propagation and stability depend on the paper's cost, compact training domain, approximation, and control assumptions.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Approximate value-iteration error propagation and conditional stability for deterministic nonlinear undiscounted control. no general outer-relaxation construction.。版本 arXiv:1412.6095v3 (2015-05-15)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1412.6095v3)
 
 ## Tightness and Weak Convergence in the Topology of Local Uniform Convergence for Stochastic Processes in the Dual of a Nuclear Space
 
@@ -369,6 +533,10 @@
 - 邻近材料。Gives sufficient conditions—equicontinuity at zero of Fourier transforms and scalar-projection tightness—for uniform tightness on continuous paths in the strong dual of a nuclear space.。
 - 适用范围。This is a topology/tightness theorem for nuclear-space-valued processes; it has no direct parameterized-free-energy interface and no matching installed route was identified.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Nuclear-space dual process tightness through Fourier equicontinuity and scalar projections. no matching installed callable interface.。版本 arXiv:2312.04612v3 (2024-07-30)。页码或卷页 20。 [主来源](https://arxiv.org/abs/2312.04612v3)
+
 ## Time-Optimal Control of Linear Fractional Systems
 
 - 原件 7b075bc37a3f6c9a9b65f9590c079d36577cd2358796b042bcfe2c9b9a883d53。arXiv:1409.3946v3 (6 Oct 2014)。物理页 1, 2, 4, 5。
@@ -376,12 +544,20 @@
 - 邻近材料。The fractional qualifier is dynamical order, and the method is a convex-analytic control construction rather than fractional-programming normalization.。
 - 适用范围。Any reuse requires the linear fractional-system and attainability-set hypotheses; it is not evidence for a ratio-optimization workflow.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Attainability-set and support-function construction for time-optimal linear fractional control. fractional dynamics is not fractional-objective normalization.。版本 arXiv:1409.3946v3 (2014-10-06)。页码或卷页 7。 [主来源](https://arxiv.org/abs/1409.3946v3)
+
 ## Weak Energy Shaping for Stochastic Controlled Port-Hamiltonian Systems
 
 - 原件 0b6b924da4f5239901367afcb52fb6d1c86921632191ea500195071a188d0087。arXiv:2202.08689v1 (17 Feb 2022)。物理页 1, 2。
 - weak stochastic passivity and invariant measures。Abstract and contents, PDF pp. 1–2.。
 - 邻近材料。For stochastic controlled port-Hamiltonian systems, the paper replaces strong passivity/convergence by weak notions tied to existence and uniqueness of an invariant measure, and studies recovery of energy-shaping results including cases such as additive noise excluded by the earlier framework.。
 - 适用范围。The result is a controlled-SDE/passivity framework with its own structural assumptions. It does not directly provide a general HJB or occupation-measure certificate.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。adjacent。context。
+- 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。-。
+- 处置依据。Weak passivity and invariant-measure energy shaping for stochastic port-Hamiltonian systems. not a general HJB/occupation-measure certificate.。版本 arXiv:2202.08689v1 (2022-02-17)。页码或卷页 29。 [主来源](https://arxiv.org/abs/2202.08689v1)
 
 ## Convexification Techniques for Fractional Programs
 
@@ -818,6 +994,10 @@
 - 适用范围。The bound direction and dominance claim are tied to the exact lifted formulations. It neither makes the relaxation exact in general nor permits replacing an l0 constraint by l1 without a separate approximation analysis.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued l1-QCQP relaxation context. no operative C01 theorem or proof step depends on it.。版本 arXiv:1401.0081v1 (31 Dec 2013). published Numerical Algebra, Control and Optimization 5(2) (2015), 185-195, DOI 10.3934/naco.2015.5.185。页码或卷页 13。 [主来源](https://doi.org/10.3934/naco.2015.5.185)
+
 ## A New Semidefinite Relaxation for Linear and Piecewise-Affine Optimal Control with Time Scaling
 
 - 原件 a73a127fa16f8f555481c9947a0ba4841bd5019ea0a0622803d3ef9c0fa08d32。Yang--Marcucci--Parrilo--Tedrake PDF manuscript (2025), 8 pages; no arXiv/version stamp is displayed on physical page 1.。物理页 1, 3。
@@ -833,6 +1013,10 @@
 - 已有技能。The note explicitly records the Lovasz–Schrijver SDP relaxation in primal standard form for a binary integer program and states that this relaxation gives a tighter upper bound than the canonical LP relaxation.。
 - 适用范围。It is an explicit formulation note, not an exactness theorem. Bound direction and the binary encoding must be reconciled with the objective convention of the target model.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued adjacent binary-IP LS-SDP context. no operative C01 theorem or proof step depends on it.。版本 arXiv:1208.2263v2 (18 Aug 2012)。页码或卷页 7。 [主来源](https://arxiv.org/abs/1208.2263)
 
 ## A Primal-Dual Extension of the Goemans--Williamson Algorithm for the Weighted Fractional Cut-Covering Problem
 
@@ -853,6 +1037,10 @@
 - 已有技能。For SDP relaxations of binary or mixed-binary models, affine facial reduction uses the affine hull of the LP relaxation to produce a PSD face containing the lifted feasible set. The source says the needed affine-hull information comes from one LP plus linear algebra, and Theorem 1 compares matrix orders for the Shor relaxation under its stated formulation.。
 - 适用范围。The reduction is a preprocessing method for the specified lift and linear-description setting; it does not establish that a chosen SDP relaxation is exact or that Slater failure is eliminated in every formulation.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued direct facial-reduction context. no operative C01 theorem or proof step depends on it.。版本 arXiv:2402.11796v4 (3 Sep 2026)。页码或卷页 36。 [主来源](https://arxiv.org/abs/2402.11796)
 
 ## Application of the Enhanced Semidefinite Relaxation Method to Construction of the Optimal Anisotropy Function
 
@@ -940,6 +1128,10 @@
 - 已有技能。For its bounded-magnitude/phase complex QCQP class, the preprint adds valid lifted-space constraints. Theorem 2 says each edge tuple in ECSDP1 lies in the convex hull of the corresponding set F_ij, using the source's interval and phase-set definitions.。
 - 适用范围。This card records the available preprint as a locator, not a substitute for the cited Version of Record. Tightness is conditional on the paper's coordinate bounds and phase partition; it is not a universal complex SDP strengthening.。
 - 相关技能。[math-c01-semidefinite-lifting](../../../../math-c01-semidefinite-lifting/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Catalogued complex-QCQP lifting context. no operative C01 theorem or proof step depends on it.。版本 arXiv:2305.09934v1 (17 May 2023). published Journal of Global Optimization, DOI 10.1007/s10898-023-01290-z。页码或卷页 24。 [主来源](https://doi.org/10.1007/s10898-023-01290-z)
 
 ## Nondegeneracy and Inexactness of Semidefinite Relaxations of Optimal Power Flow
 
@@ -1106,6 +1298,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Re-read pp. 1-3. The work gives lower and upper facet-count regimes for constant-ratio polyhedral approximations to cones of nonnegative forms, with fixed section dimension and normalization hypotheses. C03 does not implement a polyhedral cone approximation or use its bounds as an SOS certificate.。版本 Archived arXiv:1612.06245v5 (2017-12-25), 23 physical pages. Published in SIAM Journal on Optimization 29 (2019), doi:10.1137/17M1121743.。页码或卷页 23。 [主来源](https://doi.org/10.1137/17M1121743)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Re-read pp. 1-3. The work gives lower and upper facet-count regimes for constant-ratio polyhedral approximations to cones of nonnegative forms, with fixed section dimension and normalization hypotheses. C03 does not implement a polyhedral cone approximation or use its bounds as an SOS certificate.。版本 Archived arXiv:1612.06245v5 (2017-12-25), 23 physical pages. Published in SIAM Journal on Optimization 29 (2019), doi:10.1137/17M1121743.。页码或卷页 23。 [主来源](https://doi.org/10.1137/17M1121743)
+
 ## Converging outer approximations to global attractors using semidefinite programming
 
 - 原件 6b26fbd168b3aff091ff344da20a7881f3c036333e11c43d4cd57ffbd05d78a0。author manuscript, 2020 (no identifier on reviewed cover)。物理页 1, 4, 8, 11, 15。
@@ -1125,6 +1321,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
 - 处置依据。Context only. Re-read local pp. 1-3 and 6: this is a filter-line-search SQP for nonconvex SOS formulations, with numerical/algorithm-specific rather than global SOS certification claims. C03 contains no SQP implementation, linked component, or reliance on its convergence statements.。版本 Local arXiv:2602.02394v2 (2026-04-13. 31 physical pages), Jan Olucak and Torbjørn Cunis. current author repository identifies it as submitted to Mathematical Programming Computation.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2602.02394)
 
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Context only. Re-read local pp. 1-3 and 6: this is a filter-line-search SQP for nonconvex SOS formulations, with numerical/algorithm-specific rather than global SOS certification claims. C03 contains no SQP implementation, linked component, or reliance on its convergence statements.。版本 Local arXiv:2602.02394v2 (2026-04-13. 31 physical pages), Jan Olucak and Torbjørn Cunis. current author repository identifies it as submitted to Mathematical Programming Computation.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2602.02394)
+
 ## Semidefinite Relaxations for Best Rank-1 Tensor Approximations
 
 - 原件 430da7e9916c90b16f500ea1ef84d31b4a8fc1428fec44096da09dd3ab806f69。arXiv:1308.6562v2 (28 May 2014), 25 pages.。物理页 1, 6。
@@ -1135,6 +1335,10 @@
 
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@efa8c1f32ffa41919540df160c241bc5cc8206186951305986818130620c6d2c。
+- 处置依据。Re-read pp. 1-3 and the rank-one extraction discussion. Its SOS moment SDP is specialized to homogeneous optimization on one or several unit spheres for best rank-one tensor approximation. C03 has no tensor or sphere input schema and does not invoke its recovery result.。版本 Archived arXiv:1308.6562v2 (2014-05-28), 25 physical pages. Published as Nie and Wang, SIAM Journal on Matrix Analysis and Applications 35(3) (2014), 1155-1179, doi:10.1137/130935112.。页码或卷页 25。 [主来源](https://doi.org/10.1137/130935112)
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3 and the rank-one extraction discussion. Its SOS moment SDP is specialized to homogeneous optimization on one or several unit spheres for best rank-one tensor approximation. C03 has no tensor or sphere input schema and does not invoke its recovery result.。版本 Archived arXiv:1308.6562v2 (2014-05-28), 25 physical pages. Published as Nie and Wang, SIAM Journal on Matrix Analysis and Applications 35(3) (2014), 1155-1179, doi:10.1137/130935112.。页码或卷页 25。 [主来源](https://doi.org/10.1137/130935112)
 
 ## A Unified Successive Pseudo-Convex Approximation Framework
@@ -1224,3 +1428,7 @@
 - 已有技能。For a sequence of parameterized convex MINLPs, prior linearization points can warm-start outer approximation; Theorem 8 states conditions under which the next instance terminates after one OA iteration.。
 - 适用范围。One-iteration termination depends on the source's parameter and integer-assignment hypotheses and a globally solved MILP/NLP sequence. Warm starts do not preserve validity when the convex model or parameter dependence changes.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。context。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Context-only parameterized convex-MINLP record. no L04 rule is derived from it.。版本 arXiv:2507.08595v3 [math.OC], 25 Jun 2026. published in EURO Journal on Computational Optimization 14 (2026), Article 100130。页码或卷页 31。 [主来源](https://arxiv.org/abs/2507.08595)

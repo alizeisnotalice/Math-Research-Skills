@@ -408,6 +408,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。scoped-context-reviewed。math-euler-constant-irrationality@afcc8ea7de0127863ee5c2648e1d9da455984efae42fe45831faf0bce1f02e57。
 - 处置依据。The source studies finite analogues of Euler's constant in the finite-multiple-zeta setting and says real gamma irrationality remains unknown. The new Gregory links concern classical finite rational enclosures, not a transfer from this finite-ring framework. this remains scoped context. Wave 36 SHA-256 recheck matched every archived copy. the standalone Farey least-denominator interval does not supply a new use of this source.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025), published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281. Both archived copies identify the same 14-page preprint.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
 
+- 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T10:40:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
+- 处置依据。Reread the finite-multiple-zeta/finite-adelic analogue paper. It explicitly distinguishes its finite analogues from the unresolved real gamma irrationality problem. its Gregory coefficients do not transfer to the current classical rational-tail enclosure.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025), published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281. both archived copies match.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。

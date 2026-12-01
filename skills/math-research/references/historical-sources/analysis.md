@@ -169,6 +169,10 @@
 - 引用核对。This is an overview of matrix A2 estimates and matrix Jones factorization/Rubio de Francia extrapolation, including convex set-valued techniques.。
 - 适用范围。It is a survey-level map of matrix-weighted theory. Any quantitative constant or extrapolation theorem requires the cited primary result and its matrix-weight hypotheses.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。matrix-weight survey/overview. the current historical index supplies no active skill route。版本 arXiv:2304.03887v2 (David Cruz-Uribe. 2024-03-21)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2304.03887v2)
+
 ## Maximal Function Characterizations of Hardy Spaces Associated to Homogeneous Higher Order Elliptic Operators
 
 - 原件 a2033ca2abc37409e2b9d102eba84046371e31380d5085aee178e664820cb849。arXiv:1504.05636v1 (2015-04-22)。物理页 1, 2。
@@ -260,6 +264,10 @@
 - 引用核对。This is an expository survey listing fifteen open problems in Sobolev and BV regularity of maximal operators.。
 - 适用范围。It is a bibliography and problem map. It supplies no standalone theorem interface without consulting the cited primary sources.。
 
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。maximal-operator regularity survey and open-problem bibliography. no standalone route。版本 arXiv:1912.04625v1 (Emanuel Carneiro. 2019-12-10)。页码或卷页 19。 [主来源](https://arxiv.org/abs/1912.04625v1)
+
 ## Rough Singular Integrals and Marcinkiewicz Integrals on Product Spaces, with H1 Characterizations on Product Spheres
 
 - 原件 c6b5b2fc07cb557135b8e0d9840ddd273c4b085a6e5b6717fd4ac870df3b815e。local 49-page manuscript, title page inspected。物理页 1, 2。
@@ -291,6 +299,10 @@
 - counterexample to strong nonlinear Carleson conjecture。PDF pp. 1–2, abstract and Krein-system setup.。
 - 引用核对。The manuscript states unboundedness of the relevant transmission-coefficient maximal function and failure of the strong nonlinear Carleson formulation for Dirac/Krein systems.。
 - 适用范围。The conclusion is specific to its Dirac/Krein formulation and L2 potential setup. It does not settle the remaining nonlinear Carleson variants.。
+
+- 复核记录。2026-12-01T10:40:04+08:00。citation。citation。
+- 复核处置。2026-12-01T10:40:04+08:00。citation-only。-。
+- 处置依据。Dirac/Krein nonlinear-Carleson counterexample only. no active skill route。版本 arXiv:2605.01658v1 (Sergey A. Denisov. 2026-05-03)。页码或卷页 15。 [主来源](https://arxiv.org/abs/2605.01658v1)
 
 ## The Szego kernel in analytic regularity and analytic Fourier Integral Operators
 
@@ -701,6 +713,10 @@
 - 已有技能。This is relevant background for conditional supremum in Riesz spaces through a conditional expectation operator, matching the existing selection route's order-theoretic branch.。
 - 适用范围。The consulted material supplies no general measurable-selection theorem, no Polish-space analytic-projection statement, and no probability-kernel selection result.。
 - 相关技能。[math-m04-measurable-supremum-selection](../../../math-m04-measurable-supremum-selection/SKILL.md)。
+
+- 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
+- 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。conditional order-envelope method. theorem 25 midpoint/distance proof rechecked on PDF p.18。版本 published J. Math. Anal. Appl. 531(1), 127738 (2024), DOI 10.1016/j.jmaa.2023.127738. archived manuscript arXiv:2303.09868v1 (2023-03-20)。页码或卷页 25。 [主来源](https://doi.org/10.1016/j.jmaa.2023.127738)
 
 ## Generalized Ellipsoidal and Sphero-Conal Harmonics
 
