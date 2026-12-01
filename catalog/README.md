@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 299 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 300 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -244,6 +244,7 @@
 | [math-regular-graph-low-induced-edge-count](../skills/math-regular-graph-low-induced-edge-count/SKILL.md) | Exhaustively count finite vertex subsets whose induced subgraph has at most a given number of edges, while checking regularity. |
 | [math-selberg-riesz-criteria](../skills/math-selberg-riesz-criteria/SKILL.md) | 对给定 Selberg 类 L-函数数据和经认证的系数渐近，调用 Riesz 型 Meijer-G 判据的 GRH 蕴含或反向判据。 |
 | [math-semiclassical-orthogonal-deformations](../skills/math-semiclassical-orthogonal-deformations/SKILL.md) | 对给定半经典正交权及移动奇点，核验递推系数的 Toda 变形方程和 Freud 权的 Painleve IV 化简。 |
+| [math-short-directional-hilbert](../skills/math-short-directional-hilbert/SKILL.md) | Apply short-scale L² bounds for the planar Hilbert transform along a Lipschitz unit direction field, and certify the admissible truncation scale for a rational clamped stereographic field. |
 | [math-sondow-log-fractional-certificate](../skills/math-sondow-log-fractional-certificate/SKILL.md) | 从 Sondow 的双积分与对数线性形式构造可严格计算的欧拉常数分母排除证书。用于生成 S_n 对数权重、认证分数部分阈值、估计余项或寻找使判据在无穷多个指标成立的方法。 |
 | [math-special-point-bound-gates](../skills/math-special-point-bound-gates/SKILL.md) | Apply Paulin's explicit special-point discriminant and root-of-unity order bounds to a supplied curve in P1 x Gm after checking its field, polynomial and geometric hypotheses. |
 | [math-strip-poisson-smoothing](../skills/math-strip-poisson-smoothing/SKILL.md) | Transfer a symmetric complex-center profile in a fixed strip to complete monotonicity using hyperbolic-secant Poisson smoothing. |

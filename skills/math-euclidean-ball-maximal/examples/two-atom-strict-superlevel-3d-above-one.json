@@ -1,0 +1,22 @@
+{
+  "tau": 1,
+  "root_bits": 128,
+  "atoms": [
+    {
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "mass": 1
+    },
+    {
+      "position": [
+        2,
+        0,
+        0
+      ],
+      "mass": 1
+    }
+  ]
+}

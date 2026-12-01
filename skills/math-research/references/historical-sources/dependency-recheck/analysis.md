@@ -83,6 +83,10 @@
 - 其余依赖。A separate integration would require an explicitly defined quadratic graph Q, verified d_{d1,n1}(Q) invariants, and a demonstrated reduction from the requested problem to its Fourier extension estimate。
 - [主来源 1](https://arxiv.org/abs/2011.09451) · [主来源 2](https://doi.org/10.1215/00127094-2022-0033)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g03-directional-capture-tree-quadratic-audit@cf235c46b750fd3bcaa65952a68129d07b2c5ec3bb83b7541e67d09b01d20ba3。
+- 处置依据。quadratic-form decoupling exponents. no active G03 capture-tree/Gram route。版本 published article, Duke Mathematical Journal 172(2) (2023), DOI 10.1215/00127094-2022-0033。页码或卷页 37。 [主来源](https://doi.org/10.1215/00127094-2022-0033)
+
 ## Dimension-free estimates for discrete maximal functions over cubes in Z^d
 
 - 原件 01a4d818f5fb3fd69257039b3189812d48d3c13fe5614913b083bc23f724a701。local arXiv:2609.24030v1 (21 Sep 2026), 9 physical pages。物理页 3, 4, 5, 6, 7, 8。
@@ -113,6 +117,10 @@
 - 其余依赖。A release helper needs exact piecewise-constant or rational compact-support integration and a checked density/endpoint extension. Any distance statement must separately provide a finite logarithmic interval and Poincare normalization.
 - [主来源 1](https://arxiv.org/abs/2606.15056)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-m03-near-extremizer-stability@f4b7b06ba62aef582220dade292806766f908c18abce04c5ecc95d7057058400。
+- 处置依据。Direct M03 source: rechecked Theorems 1--3 and the Hardy/Carleman deficit proofs on physical pp. 3--7. The scope is stability only for the stated integral Hardy/Carleman operators and virtual-extremal distances, not a general compactness or symmetry-modulo theorem.。版本 arXiv:2606.15056v1 (2026-06-18. exact local source PDF)。页码或卷页 9。 [主来源](https://arxiv.org/abs/2606.15056)
+
 ## Errata and Addenda to Enumerative Combinatorics, Volume 1
 
 - 原件 3b9670f7863953d84377bbcfafa109254a4f9e352032d083afae6c6b2b02f8ec。Exact local 8-page scan; physical p. 1 identifies errata for Volume 1 and refers to the 1997 hardcover second printing。物理页 1, 2。
@@ -134,6 +142,10 @@
 - 适用范围。This repairs the former identity hold but not the mathematical mismatch: it is not Rubio de Francia's one-dimensional arbitrary-disjoint-interval projection theorem and supplies no G04 spatial-tree or overlap conclusion. Its curvature, support, and endpoint assumptions must remain attached to any separate citation。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2508.00279) · [主来源 2](https://mia.ele-math.com/29-03/Estimates-for-maximal-Fourier-multiplier-operators-on-R-2-via-square-functions)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。curved multiplier square functions. not G04’s tree-frequency interface。版本 published article, Mathematical Inequalities & Applications 29 (2026), 47–73. local arXiv:2508.00279v2。页码或卷页 24。 [主来源](https://mia.ele-math.com/29-03/Estimates-for-maximal-Fourier-multiplier-operators-on-R-2-via-square-functions)
 
 ## Exact Limits of Random Projections for Preserving Geometry: Distance Recovery, Nearest-Neighbor Rankings, and Covariance Shape in Gaussian Models
 
@@ -194,6 +206,10 @@
 - 其余依赖。A separate theorem linking a specific measurable multifunction/optimization problem to this analytic push-forward framework would be needed before any M04 integration; absent that bridge it remains adjacent only。
 - [主来源 1](https://arxiv.org/abs/2404.10769)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。locally analytic push-forward approximation. not measurable supremum/selection。版本 arXiv:2404.10769v4。页码或卷页 31。 [主来源](https://arxiv.org/abs/2404.10769)
+
 ## Fourier transform of vector-valued graph signals
 
 - 原件 a404dc2b29e56805c62928b361abc6fecebd1d09acf138122e959c162472826a。Local 39-page PDF by Antonio Caputo; it has no version banner, and its physical pagination differs from the checked current arXiv v2 record (38 pages)。物理页 1, 2, 3, 11, 13, 14, 15, 20, 25, 30, 37, 38, 39。
@@ -253,6 +269,10 @@
 - 其余依赖。Before any separate polynomial-pushforward tool is adopted, audit the cited Carbery--Wright and derivative/moment inputs and independently recheck the assembly from pp. 19--24 to Theorems 1.4 and 1.7。
 - [主来源 1](https://arxiv.org/abs/2608.01516)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n02-log-concave-marginal-inequalities@dbee8913880855e8cd8025c56c251be4ed258442051bdcea020162804aeacd9d。
+- 处置依据。Polynomial pushforward regularity is a bounded comparison. it does not replace N02's stated log-concave marginal inequality inputs.。版本 arXiv:2608.01516v1 (2026-08-02)。页码或卷页 38。 [主来源](https://arxiv.org/abs/2608.01516)
+
 ## On Extremal Volume Projections of the Simplex and the Cube
 
 - 原件 b7d725d4513eaf8aec916691e99cbc5635aed1ea5ef990e2d926bbbd614bb101。local arXiv:2601.18436v1, dated 26 January 2026 on physical p. 1。物理页 1, 3, 11, 12, 13。
@@ -297,6 +317,10 @@
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/1309.1529) · [主来源 2](https://doi.org/10.1016/j.jfa.2013.05.012)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Heat/Poisson maximal variation theorem. not a frequency-interval Rubio de Francia transfer.。版本 JFA 265 (2013), 837-865. local arXiv:1309.1529v1。页码或卷页 24。 [主来源](https://doi.org/10.1016/j.jfa.2013.05.012)
+
 ## Rubio de Francia Extrapolation Theorem for Quasi Non-increasing Sequences
 
 - 原件 5ea94d5f8d21e325a488369c7c2e6792d20283517804bd45ccd95fe7e9933755。local PDF matches arXiv:2603.06109v1 (6 Mar 2026; 19 pages)。物理页 1, 2, 8, 14, 15, 17。
@@ -308,6 +332,10 @@
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)
 - 其余依赖。A different source or proof must provide the required Fourier interval projections and the stated p-range; quasi-monotone sequence extrapolation cannot fill that gap。
 - [主来源 1](https://arxiv.org/abs/2603.06109)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Discrete quasi-nonincreasing Rubio de Francia extrapolation is adjacent context only, not the installed Fourier square-function/tree/cube claim.。版本 arXiv:2603.06109v1 (2026-03). archived 19-page manuscript.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2603.06109)
 
 ## Sections of Convex Bodies through Their Centroid
 
@@ -346,6 +374,10 @@
 - 其余依赖。If a rough singular-integral tool is desired, separately certify the source's localized signed estimate and its stopping hypotheses for the target. Retain the version correction in the historical ledger rather than treating the old discrepancy as a mathematical defect of this v2 PDF.
 - [主来源 1](https://arxiv.org/abs/2609.03751) · [主来源 2](https://arxiv.org/html/2609.03751v2)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。Uses Rademacher--Menshov inside a rough-singular-integral sparse-domination proof. F06 retains its independent finite ordered-orthogonal proof and imports no sparse theorem.。版本 arXiv:2609.03751v1 (2026-09-03)。页码或卷页 40。 [主来源](https://arxiv.org/abs/2609.03751)
+
 ## Square Function Estimates for Cones over Quadratic Manifolds
 
 - 原件 90f5c45c15c0127eaa4ecb00f5c7c7d3fa4d77c5739eb1aee499359a9afd4a4f。local PDF matches arXiv:2502.13275v1 (18 Feb 2025; 27 pages)。物理页 1, 2, 5, 6。
@@ -357,6 +389,10 @@
 - 相关技能。[math-g03-directional-capture-tree-quadratic-audit](../../../../math-g03-directional-capture-tree-quadratic-audit/SKILL.md)
 - 其余依赖。Any future use requires a precise reduction to Fourier-supported caps plus a verified uniform determinant lower bound and an independent bridge to the capture-tree geometry。
 - [主来源 1](https://arxiv.org/abs/2502.13275)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g03-directional-capture-tree-quadratic-audit@cf235c46b750fd3bcaa65952a68129d07b2c5ec3bb83b7541e67d09b01d20ba3。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2502.13275v1。页码或卷页 27。 [主来源](https://arxiv.org/abs/2502.13275v1)
 
 ## Stability of extremal hyperplane projections of balls in ℓ_p^n(R)
 
@@ -400,6 +436,10 @@
 - 其余依赖。None for the active F04 route. Any proposed new Gamma-continuation component would require a clean version comparison and an independent proof of agreement (or explicit non-agreement) with the classical Gamma functional equation and analytic continuation。
 - [主来源 1](https://doi.org/10.21203/rs.3.rs-9842495/v1) · [主来源 2](https://www.researchsquare.com/article/rs-9842495/v1) · [主来源 3](https://assets-eu.researchsquare.com/files/rs-9842495/v1_covered_cd48da45-daee-4093-907c-ebebb25a6956.pdf)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Alternative Gamma regularization. no Poisson-semigroup/Abel square-function dependency.。版本 Research Square v1, posted 2026-06-01。页码或卷页 17。 [主来源](https://doi.org/10.21203/rs.3.rs-9842495/v1)
+
 ## The Gaussian Conjugate Rogers–Shephard Inequality
 
 - 原件 5a41ee8da057969dcc78b4926598a0b7633610522de9dc2adc7dec95b9c83b2a。arXiv:2602.07981v1 (8 Feb 2026)。物理页 1, 2, 3, 8, 12, 21, 40。
@@ -412,6 +452,10 @@
 - 其余依赖。A separate Gaussian-convexity skill would need to carry the centering test, Gaussian-measure evaluation, and full FRBL proof/dependency audit before use; do not use this source to broaden M01。
 - [主来源 1](https://arxiv.org/abs/2602.07981)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-m01-convex-hull-extreme-points@45f1a214ba9533bd365f02dfcd1137b3c9a629795fa48670cab75e3a2597245e。
+- 处置依据。centered Gaussian Rogers–Shephard inequality. not M01 affine-dependence/Krein–Milman workflow。版本 arXiv:2602.07981v1。页码或卷页 53。 [主来源](https://arxiv.org/abs/2602.07981)
+
 ## The Parabolic Mellin Transform: Gamma and Zeta Integral Representations
 
 - 原件 7a001fa10a352821acb3b44064e6a07a40947ec9a5dfacab8513e6f2a75db7cd。local manuscript dated 5 Jun 2026; no e-print identifier printed。物理页 1, 2, 3。
@@ -423,6 +467,10 @@
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)
 - 其余依赖。None for the active F04 claim; any future PMT route must verify its contour/branch hypotheses and its own proof separately。
 - [主来源 1](https://arxiv.org/abs/2602.17007)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Parabolic-contour Mellin identities for Gamma/zeta representations. no Poisson generator, Gamma subordination, square-function estimate, or Abel-limit transfer needed by F04 is supplied.。版本 Local manuscript dated 2026-06-05. canonical arXiv:2602.17007v2 (2026-06-03), byte identity not asserted.。页码或卷页 17。 [主来源](https://arxiv.org/abs/2602.17007)
 
 ## Transcendence and measures via the refined Diophantine exponent
 
@@ -451,6 +499,10 @@
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)
 - 其余依赖。None for the active skill. A nonlinear-Carleson skill would have to retain the conjectural premises and separately audit the OPUC dependencies。
 - [主来源 1](https://doi.org/10.5802/crmath.806) · [主来源 2](https://arxiv.org/abs/2505.06788)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2505.06788v2。页码或卷页 8。 [主来源](https://arxiv.org/abs/2505.06788v2)
 
 ## Uniform Estimates for Oscillatory Integrals with Parameter-Dependent Phases
 

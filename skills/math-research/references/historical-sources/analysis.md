@@ -408,6 +408,10 @@
 - 适用范围。Use requires the paper's scalar ODE kernel, nonnegative input and convergence assumptions; it does not certify tensor Fourier positivity.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Scalar Sturm-theoretic positivity criteria for oscillatory and Hankel transforms. it supplies neither a tensor-product Fourier-positivity certificate nor the finite-soft-square bound of F02.。版本 Integral Transforms and Special Functions 35 (2024), 61–76. DOI 10.1080/10652469.2023.2272212.。页码或卷页 19。 [主来源](https://www.tandfonline.com/doi/abs/10.1080/10652469.2023.2272212)
+
 ## Sur les series de Fourier des fonctions continues unimodulaires
 
 - 原件 73709ca192e5f48be9e6fe14659b116f4725a7457174a79ba5e5e54a30180e17。arXiv:1003.5747v1, 30 March 2010, local 15-page preprint dated 2018 in manuscript。物理页 1, 2。
@@ -487,6 +491,10 @@
 - 适用范围。It does not yield the kernel/weight hypotheses needed for the present Schur-test skill.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2210.03385v1。页码或卷页 33。 [主来源](https://arxiv.org/abs/2210.03385v1)
+
 ## Exceptional orthogonal polynomials and generalized Schur polynomials
 
 - 原件 55eb8c31c277c59033e7289aa1a474b59dcd975ca5b3cafddfa76f21472a5d12。arXiv:1311.4530v1, 18 Nov 2013。物理页 1, 2。
@@ -494,6 +502,10 @@
 - 邻近材料。Identifies exceptional polynomials as confluent limits of generalized Schur polynomials.。
 - 适用范围。No weighted L2 Schur-test estimate or spectral-parameter bound is furnished.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。Exceptional orthogonal-polynomial algebra. no two-sided weighted Schur estimate or spectral-parameter kernel certificate.。版本 Grandati, arXiv:1311.4530v1 (2013).。页码或卷页 13。 [主来源](https://arxiv.org/abs/1311.4530)
 
 ## Haagerup tensor products and Schur multipliers
 
@@ -515,6 +527,10 @@
 - 适用范围。A table identity needs its precise Legendre/Ferrers normalization and does not imply an operator norm bound.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。Corrected Lipschitz-Hankel and Legendre identities are context only. their normalizations do not certify the route's weighted Schur test.。版本 Maier, arXiv:1509.08963v3 (2015). archived copy, 7 pp.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1509.08963v3)
+
 ## Schur multipliers of Schatten–von Neumann classes S_p
 
 - 原件 dbd07cd2a3a65f6598eeec27eb631250e71b5ee71b18fd8aeb6f78088611be61。arXiv:1910.06891v2, 18 Oct 2019。物理页 1, 2, 3。
@@ -535,6 +551,10 @@
 - 适用范围。Its Ap weights, Bessel orders and Lp setting differ from the current L2 spectral Schur-test route.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。adjacent context only. no finite reusable component for the installed mathematics-skill contract。版本 arXiv:2501.06152v1。页码或卷页 7。 [主来源](https://arxiv.org/abs/2501.06152)
+
 ## Almost everywhere convergence of mock Fourier series for the middle-fourth Cantor measure
 
 - 原件 c0bccdafb2038f83254f1b0c3c9e6bd8b473515b7fc59102f027f39a557ce1e2。Min-Wei Tang and Zhi-Yi Wu, 15 physical pages; publication version not established from inspected pages.。物理页 1, 2, 3, 13。
@@ -550,6 +570,10 @@
 - 邻近材料。Compares Hermite function and polynomial expansions through heat semigroups and Riesz transforms.。
 - 适用范围。The source is not a Menshov–Rademacher maximal-partial-sum theorem.。
 - 相关技能。[math-f06-menshov-rademacher-maximal-partial-sums](../../../math-f06-menshov-rademacher-maximal-partial-sums/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。Published scope checked: Hermite function/polynomial expansions do not supply the Menshov--Rademacher maximal-partial-sums mechanism.。版本 Abu-Falahah--Torrea, Glasgow Mathematical Journal 48 (2006), 203--215, DOI 10.1017/S0017089506003004.。页码或卷页 13。 [主来源](https://doi.org/10.1017/S0017089506003004)
 
 ## Multi-parameter maximal Fourier restriction
 
@@ -571,6 +595,10 @@
 - 适用范围。The lattice and SO(d) averaging constructions are specialized Hilbert-space statements. They do not by themselves give a Marcinkiewicz–Zygmund vector-valued extension for an arbitrary operator.。
 - 相关技能。[math-f07-marcinkiewicz-zygmund-vector-extension](../../../math-f07-marcinkiewicz-zygmund-vector-extension/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f07-marcinkiewicz-zygmund-vector-extension@8eeb518811daf9fa6bbae53c4f8f46342e42d048de6e454bf5c74bdfc90d133a。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2112.12097v1。页码或卷页 24。 [主来源](https://arxiv.org/abs/2112.12097v1)
+
 ## Zygmund dilations: bilinear analysis and commutator estimates
 
 - 原件 01ddba16a3036bf9307c8cd4c5a6e6fd356c9aed4d8df331b7c22308b293b356。arXiv:2301.13655v2, 13 Nov 2024。物理页 1, 2, 3。
@@ -578,6 +606,10 @@
 - 邻近材料。The manuscript develops bilinear dyadic methods and a paraproduct-free T1 theorem for operators invariant under the displayed entangled Zygmund dilations.。
 - 适用范围。Its bilinear Zygmund kernel, weight and dilation hypotheses do not yield the single-linear-operator Marcinkiewicz–Zygmund randomization interface in F07.。
 - 相关技能。[math-f07-marcinkiewicz-zygmund-vector-extension](../../../math-f07-marcinkiewicz-zygmund-vector-extension/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f07-marcinkiewicz-zygmund-vector-extension@8eeb518811daf9fa6bbae53c4f8f46342e42d048de6e454bf5c74bdfc90d133a。
+- 处置依据。Bilinear Zygmund-dilation estimates remain contextual: their entangled dilation and weighted bilinear hypotheses do not yield the F07 linear randomization interface.。版本 Airta et al., arXiv:2301.13655v2 (2024). archived copy, 45 pp.。页码或卷页 45。 [主来源](https://arxiv.org/abs/2301.13655v2)
 
 ## A Carleson type measure and a family of Mobius invariant function spaces
 
@@ -635,6 +667,10 @@
 - 适用范围。Its sparse forms and multipliers are Walsh-specific. It is not a direct source for the tree Rubio de Francia statement used by the routed skill.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Walsh--Fourier Marcinkiewicz multiplier sparse bounds. it does not furnish the route's Rubio de Francia interval square-function transfer.。版本 Chen--Culiuc--Di Plinio--Lacey--Ou, arXiv:1805.06060v4 (2019).。页码或卷页 24。 [主来源](https://arxiv.org/abs/1805.06060)
+
 ## Fourier transform and related integral transforms in superspace
 
 - 原件 1c8e8fac1545f3dcac0d5bf4d4afffc41e00ca7371f0f529dbe617dd89ad16ec。arXiv:0805.1918v1, 13 May 2008, local 20-page preprint。物理页 1, 2。
@@ -643,6 +679,10 @@
 - 适用范围。This is not a Rubio de Francia square-function result and its fermionic/symplectic kernel conventions do not transfer to scalar real-variable Fourier decompositions.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:0805.1918v1。页码或卷页 20。 [主来源](https://arxiv.org/abs/0805.1918)
+
 ## UMD Banach spaces and the maximal regularity for the square root of several operators
 
 - 原件 ac8d633d5bf18f15fc7763d178c5f3e40349fd0ec6a80a754cd88e73d4e854a5。23-page author manuscript; no arXiv/version identifier printed on consulted pages。物理页 1, 2, 3。
@@ -650,6 +690,10 @@
 - 邻近材料。The paper characterizes UMD spaces through maximal Lp regularity for square roots of selected Hermite, Bessel and Laguerre-type operators.。
 - 适用范围。Maximal regularity of these operator semigroups is not the tree Rubio de Francia square-function theorem. Its UMD equivalence needs the named operators and time-space setting.。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。UMD characterization through maximal regularity for selected operators does not verify Rubio de Francia frequency-square-function assumptions.。版本 arXiv:1209.5234v1 (2012-09-24)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1209.5234)
 
 ## Carleson operators on doubling metric measure spaces
 
@@ -683,6 +727,10 @@
 - 适用范围。It does not certify the TC-A4 deterministic tree square-function inequality. The 2026 v1 source uses its own Carleson-tent spaces, trace construction and rigidity qualifications.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。adjacent context only. Carleson-tent BBM spaces supply no stated TC-A4 tree-square-function claim。版本 arXiv:2606.28292v1。页码或卷页 25。 [主来源](https://arxiv.org/abs/2606.28292)
+
 ## Variational Carleson operators in UMD spaces
 
 - 原件 16478b6141ed400a32b84112cfb94c88f73a68d02e1aee01cb4c31ff3e1e6e39。arXiv:2003.02742v2, local 36-page preprint。物理页 1, 2, 3。
@@ -715,6 +763,10 @@
 - 适用范围。The operator, weighted geometry, admissible class and stated extremizer distance are specialized. It supplies no general near-extremizer stability template without those data.。
 - 相关技能。[math-m03-near-extremizer-stability](../../../math-m03-near-extremizer-stability/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-m03-near-extremizer-stability@f4b7b06ba62aef582220dade292806766f908c18abce04c5ecc95d7057058400。
+- 处置依据。Hardy--Rellich extremizer stability is a specialized Baouendi--Grushin context. its hypotheses and deficit geometry are not imported into the routed generic stability workflow.。版本 arXiv:2504.19864 (2025). archived 38-page manuscript.。页码或卷页 38。 [主来源](https://arxiv.org/abs/2504.19864)
+
 ## On an Abstraction of Lyapunov and Lagrange Stability
 
 - 原件 891eaa63d90a7bb8b908e3cd2f837e002ceb78e0cf62a9feeeff4c6047ee3ae0。2025 conference manuscript, 7 physical pages。物理页 1, 2。
@@ -722,6 +774,10 @@
 - 邻近材料。The paper reformulates Lyapunov and Lagrange stability through filter and ideal mappings for set-valued systems.。
 - 适用范围。This is not a quantitative deficit-versus-distance stability theorem. Any use must instantiate its filters, ideals and interconnection assumptions.。
 - 相关技能。[math-m03-near-extremizer-stability](../../../math-m03-near-extremizer-stability/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-m03-near-extremizer-stability@f4b7b06ba62aef582220dade292806766f908c18abce04c5ecc95d7057058400。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:2507.15047 (local 7-page PDF. version not printed)。页码或卷页 7。 [主来源](https://arxiv.org/abs/2507.15047)
 
 ## Stability in Burkholder's differentially subordinate martingales inequalities and applications to Fourier multipliers
 
@@ -758,6 +814,10 @@
 - 适用范围。Its operators and Bloch/BMOA symbol conditions have no measurable-selection or supremum interface. It should only be routed through an analytic-operator problem with matching spaces.。
 - 相关技能。[math-m04-measurable-supremum-selection](../../../math-m04-measurable-supremum-selection/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。Analytic paraproduct compositions contain no measurable-supremum selection result usable under M04's stated hypotheses.。版本 arXiv:2111.08540v2 (2025-01-23)。页码或卷页 27。 [主来源](https://arxiv.org/abs/2111.08540)
+
 ## Conditional supremum in Riesz spaces and applications
 
 - 原件 0f47bc1fd2195ffc3cf99c03eceaf7a85fcb9d3e599cf1edb4d84e45e702a019。arXiv:2303.09868v1, 17 March 2023, local 25-page preprint。物理页 1, 2。
@@ -778,6 +838,10 @@
 - 适用范围。It is a separable-harmonic construction and does not verify convex-body ellipsoid extremality or contact decomposition.。
 - 相关技能。[math-n01-john-loewner-ellipsoid](../../../math-n01-john-loewner-ellipsoid/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n01-john-loewner-ellipsoid@7d2ab795c40676f637b3f11fde94a9b687ed890f415900bb477439a06f5b02ad。
+- 处置依据。Ellipsoidal/sphero-conal harmonics are geometric context only. no John--Löwner ellipsoid or capacity certificate follows.。版本 arXiv:math/0610718v1 (2006-10-24). SIGMA 2 (2006), Paper 071.。页码或卷页 16。 [主来源](https://arxiv.org/abs/math/0610718)
+
 ## Laplace-Beltrami spectrum of ellipsoids that are close to spheres and analytic perturbation theory
 
 - 原件 67d7b151cc51f32a45704126f6c2aee0c0c89a2c1d2dd859a66f1a68a80a6d40。Local 24-page 2021 manuscript。物理页 1, 2。
@@ -785,6 +849,10 @@
 - 邻近材料。It derives local spectral perturbation conclusions for biaxial and triaxial ellipsoids sufficiently close to a sphere.。
 - 适用范围。Near-sphere analytic perturbation theory for the Laplace–Beltrami spectrum does not yield a John/Löwner ellipsoid certificate for an arbitrary convex body.。
 - 相关技能。[math-n01-john-loewner-ellipsoid](../../../math-n01-john-loewner-ellipsoid/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n01-john-loewner-ellipsoid@7d2ab795c40676f637b3f11fde94a9b687ed890f415900bb477439a06f5b02ad。
+- 处置依据。Analytic perturbations of Laplace--Beltrami spectra of near-sphere ellipsoids. no John--Loewner extremal-ellipsoid certificate.。版本 Eswarathasan--Kolokolnikov, IMA J. Appl. Math. 87 (2022), 20--49. arXiv:2102.03579.。页码或卷页 24。 [主来源](https://doi.org/10.1093/imamat/hxab045)
 
 ## Periodic ellipsoidal billiard trajectories and extremal polynomials
 
@@ -794,6 +862,10 @@
 - 适用范围。The result concerns confocal quadrics and billiard integrability. It does not provide John or Löwner ellipsoid contact-point or capacity certificates.。
 - 相关技能。[math-n01-john-loewner-ellipsoid](../../../math-n01-john-loewner-ellipsoid/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n01-john-loewner-ellipsoid@7d2ab795c40676f637b3f11fde94a9b687ed890f415900bb477439a06f5b02ad。
+- 处置依据。adjacent context only. ellipsoidal billiards and extremal polynomials do not supply a John-Lowner ellipsoid certificate。版本 arXiv:1804.02515v5。页码或卷页 29。 [主来源](https://arxiv.org/abs/1804.02515)
+
 ## Fourier duality in the Brascamp-Lieb inequality
 
 - 原件 b80d895074fb606f890bc6ec1a69a3b5531b2d2d0bdfa6e38d19b36633740886。arXiv:2011.13762v1, 27 November 2020, local 22-page preprint。物理页 1, 2, 3, 4。
@@ -801,6 +873,10 @@
 - 邻近材料。The paper identifies a duality relation for Brascamp-Lieb constants on finitely generated discrete abelian groups and their Pontryagin dual data.。
 - 适用范围。This discrete Fourier-duality result does not by itself yield continuous Prekopa-Leindler or log-concave marginal inequalities. The data, exponents and annihilator convention must be fixed.。
 - 相关技能。[math-n02-log-concave-marginal-inequalities](../../../math-n02-log-concave-marginal-inequalities/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n02-log-concave-marginal-inequalities@dbee8913880855e8cd8025c56c251be4ed258442051bdcea020162804aeacd9d。
+- 处置依据。Discrete-abelian Brascamp-Lieb Fourier duality does not yield continuous Prekopa-Leindler or log-concave marginal inequalities.。版本 Bennett et al., arXiv:2011.13762v1 (2020). archived copy, 22 pp.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2011.13762v1)
 
 ## High-dimensional limits and extremizers for maximal functions associated with log-concave densities
 
@@ -830,6 +906,10 @@
 - 适用范围。The exponent depends on the measure geometry and the theorem assumes the displayed interval support, non-atomic self-similarity and derivative lower bound. It is not the classical Lebesgue-measure van der Corput lemma.。
 - 相关技能。[math-n03-oscillation-and-geometric-remainder](../../../math-n03-oscillation-and-geometric-remainder/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。The source-index decision is adjacent: its van-der-Corput estimate is for non-atomic self-similar measures and geometric-progression correlations. It does not supply N03's geometric-remainder or private-interface conclusion.。版本 Archived 24-page arXiv:2401.01120 manuscript (3 Jan 2024). published Mathematische Annalen 393 (2025), 183–214, DOI 10.1007/s00208-025-03233-3.。页码或卷页 24。 [主来源](https://doi.org/10.1007/s00208-025-03233-3)
+
 ## A new summability method for divergent series
 
 - 原件 dc39d09101650ca8218637d2387abb3722e3d6cd93ddb50d961de9dff59c65e7。21-page author manuscript; no arXiv/version identifier printed on consulted pages。物理页 1, 2, 3。
@@ -837,6 +917,10 @@
 - 邻近材料。The source proposes a summability construction for divergent series and compares the motivation with established averaging methods.。
 - 适用范围。No monotone entropy functional, stochastic filtration or summable cross-layer error estimate is established on the consulted source pages.。
 - 相关技能。[math-n04-summable-error-entropy-descent](../../../math-n04-summable-error-entropy-descent/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n04-summable-error-entropy-descent@c65a6dc5ed097c74aa970de327a7676420d04f6790cffa346857f1deaffcb5cb。
+- 处置依据。A divergent-series summability proposal does not furnish N04's summable-error entropy-descent inequality.。版本 arXiv:1604.07015v1 (2016-04-12)。页码或卷页 21。 [主来源](https://arxiv.org/abs/1604.07015)
 
 ## Summability Calculus
 

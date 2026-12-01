@@ -9,12 +9,20 @@
 - 邻近材料。Uses Bellman’s principle as an interpretive framework for trading rules under subjective transition beliefs.。
 - 适用范围。This short article is expository/financial commentary and does not provide a reusable theorem for the assigned tree-budget skill.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 arXiv:1407.2642v5 (2014-10-24)。页码或卷页 4。 [主来源](https://arxiv.org/abs/1407.2642)
+
 ## A Fourth Moment Phenomenon for Asymptotic Normality of Monochromatic Subgraphs
 
 - 原件 5c525f1cd93a6b7747b1d4263d209e0592b5b2587f9d96952b0265845c2454ac。arXiv:2205.04285v2 (2023-03-13)。物理页 1, 2, 3。
 - random graph colorings and subgraph counts。pp. 1--3 abstract, CLT objective, and join-count setup.。
 - 邻近材料。For monochromatic copies of a fixed connected graph in uniformly coloured graph sequences, it proves CLTs with explicit errors controlled by graph joins/fourth-moment data.。
 - 适用范围。The statistic and dependency combinatorics are special to graph colourings; this is not a general fourth-moment theorem for martingales.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:2205.04285v2。页码或卷页 25。 [主来源](https://arxiv.org/abs/2205.04285)
 
 ## A probabilistic scheme for fully nonlinear nonlocal parabolic PDEs with singular Lévy measures
 
@@ -23,6 +31,10 @@
 - 邻近材料。Proposes a Monte Carlo/truncation scheme for fully nonlinear HJBI nonlocal parabolic PDEs with singular Lévy measures and states convergence/rate results under its comparison and convexity/concavity assumptions.。
 - 适用范围。It is a numerical time-discretization source rather than a verified exit-measure representation; truncation and comparison-principle assumptions are essential.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:1010.6225v4。页码或卷页 33。 [主来源](https://arxiv.org/abs/1010.6225)
+
 ## A Quantitative Fourth Moment Theorem in Free Probability Theory
 
 - 原件 d15fc2a175e2e51db64026ae36500946b8b63fd7a0db7d5a1086ffc927b7ea0a。arXiv:1803.09669v2 (2018-03-29)。物理页 1, 2, 3。
@@ -30,12 +42,20 @@
 - 邻近材料。It controls Wasserstein distance to the semicircular law for self-adjoint homogeneous Wigner chaos through the fourth-moment defect and free Stein discrepancy.。
 - 适用范围。Free probability is noncommutative and the limiting law is semicircular; this cannot be invoked for classical suffix martingales or Gaussian normal limits.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Free-probability Wigner-chaos fourth-moment theorem via free Stein discrepancy. not a classical suffix-maximal comparison.。版本 Advances in Mathematics 380 (2021), 107579。页码或卷页 19。 [主来源](https://doi.org/10.1016/j.aim.2021.107579)
+
 ## A Sharp Bernstein-Type Inequality and Application to the Carleson Embedding Theorem with Matrix Weights
 
 - 原件 ab0dfeab300abaff3c6e25a737f929fb1f93c431afee2554fe2f7d28e7dfd169。arXiv:2110.10730v1 (2021-10-20)。物理页 1, 2。
 - Complex polynomial Bernstein inequality and matrix-weighted Carleson embedding。Lemma 1.1 and opening application, physical pp. 1–2.。
 - 邻近材料。The paper proves a sharp polynomial inequality under positivity and growth conditions on the positive real axis and uses it to improve a matrix-weighted martingale Carleson embedding estimate.。
 - 适用范围。Despite the name, this is an analytic polynomial inequality, not the probabilistic Bernstein tail inequality handled by H05.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Positive complex-polynomial Bernstein inequality and matrix-weighted Carleson embedding, not a probabilistic Bernstein tail bound.。版本 arXiv:2110.10730v1 (2021)。页码或卷页 5。 [主来源](https://arxiv.org/abs/2110.10730v1)
 
 ## A_p Weights on Nonhomogeneous Trees Equipped with Measures of Exponential Growth
 
@@ -51,12 +71,20 @@
 - 邻近材料。Justifies fast/slow reductions in a bursty gene-expression jump Markov model and identifies limiting jump-SDE or ODE regimes under scaling assumptions.。
 - 适用范围。It supplies no generic predictable compensation or frozen-coordinate private interface; its scaling is model-specific.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:1202.5411v3。页码或卷页 18。 [主来源](https://arxiv.org/abs/1202.5411)
+
 ## An exit contract optimization problem
 
 - 原件 a761ac0c6ce536b0c1853a56874f2cb0be98676dfa5df48bbb2fbc56bc3687af。arXiv:2108.09008v3 (2024; PDF dated 2024-07-02)。物理页 1, 2。
 - stochastic-processes。pp. 1–2, abstract and introduction。
 - 邻近材料。Transforms a heterogeneous-agent exit-contract problem into stochastic control and multiple stopping under a stated monotonicity condition.。
 - 适用范围。Its use of ‘exit’ is economic stopping, not a Markov-process spatial exit measure or nonlocal Dirichlet problem.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Economic exit-contract optimization via stochastic control and stopping, not a spatial exit-measure or compensation interface.。版本 arXiv:2108.09008v3 (2024)。页码或卷页 33。 [主来源](https://arxiv.org/abs/2108.09008v3)
 
 ## Approximate Inclusion-Exclusion
 
@@ -65,12 +93,20 @@
 - 邻近材料。This is an approximation-theory result for partial inclusion-exclusion information.。
 - 适用范围。The scanned local version needs theorem-specific reading before using any claimed multiplicative error. It is not an exact moment-program duality certificate.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. formal-paper citation scope only。版本 local manuscript dated 1993-12-22. published version Combinatorica 10 (1990), 349–365。页码或卷页 15。 [主来源](https://doi.org/10.1007/BF02128670)
+
 ## Approximate Inclusion-Exclusion for Arbitrary Symmetric Functions
 
 - 原件 672d0b55464545a9527d6f4c6dcb37f90453945071ad22431ff1ecb455ad2239。Alexander A. Sherstov, 30 physical pages, local manuscript version。物理页 1, 2。
 - approximate inclusion-exclusion and Boolean approximate degree。Physical pp. 1–2 state the approximation problem for symmetric Boolean functions and its polynomial-approximation formulation.。
 - 邻近材料。The paper studies approximation quality and algorithms for symmetric Boolean functions from low-order intersections.。
 - 适用范围。It is not a direct finite moment LP duality interface. Implementing its approximation theorem would require a separate audit of its explicit polynomial construction and error regime.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。symmetric Boolean-function approximation. no current skill contract uses it。版本 ECCC TR07-116 (2007)。页码或卷页 30。 [主来源](https://eccc.weizmann.ac.il/eccc-reports/2007/TR07-116/index.html)
 
 ## Approximating exit times of continuous Markov processes
 
@@ -79,12 +115,20 @@
 - 邻近材料。Proves weak convergence of exit times along with paths for one-dimensional continuous strong Markov-process approximations under strengthened assumptions, and checks the EMCEL scheme.。
 - 适用范围。Continuity of paths is central, so the result cannot be transplanted to jump processes that overshoot a boundary.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Approximates exit-time functionals for continuous Markov processes under its process and numerical assumptions. it is not a source for the active jump-process proof interfaces.。版本 arXiv:1904.04344v2。页码或卷页 23。 [主来源](https://arxiv.org/abs/1904.04344)
+
 ## Asian Option as a Fixed-Point
 
 - 原件 a5f6c08ffb4030a6e582857f9214703a6e9f9d19eccec5fbd9b51b5f89df9399。arXiv:1510.08161v4 (2018-04-24)。物理页 1, 3, 4。
 - regime-switching Asian option fixed points。p. 1 abstract; pp. 3--4 contraction/fixed-point algorithm discussion.。
 - 邻近材料。It characterises particular regime-switching Asian-option prices as fixed points and supplies a geometrically convergent iterative scheme.。
 - 适用范围。This is an option-pricing fixed-point construction, not a compensator/projection theorem; its contract, regime chain, and norm choices are part of the claim.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Fixed-point characterization of regime-switching Asian-option pricing. not a filtration-projection/compensator construction.。版本 arXiv:1510.08161v4 (24 Apr 2018)。页码或卷页 17。 [主来源](https://arxiv.org/abs/1510.08161)
 
 ## Backward stochastic viability property with jumps and applications to the comparison theorem for multidimensional BSDEs with jumps
 
@@ -93,12 +137,20 @@
 - 邻近材料。Studies conditions for jump BSDE solutions to remain in a constraint set and applies them to multidimensional comparison.。
 - 适用范围。Backward viability is not a result on forward jump-measure compensation, stochastic Fubini or exit accounting.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context only. no existing skill route or portable finite certificate identified。版本 arXiv:1006.1453v1。页码或卷页 29。 [主来源](https://arxiv.org/abs/1006.1453)
+
 ## Bellman Equation and Viscosity Solutions for Mean-Field Stochastic Control Problem
 
 - 原件 9506844b14c261dbb2220bbbd210e27bba5f996fca9a5215fafa2d17eb59f625。arXiv:1512.07866v3 (8 Mar 2017)。物理页 1, 2。
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Derives a distribution-state Bellman equation from dynamic programming for McKean–Vlasov control and states verification and viscosity uniqueness results.。
 - 适用范围。The state variable is a probability law with Lions differentiability and mean-field dynamics; it is not a finite-state or tree Bellman argument.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Viscosity Bellman equation for mean-field stochastic control. no current tool route uses its McKean--Vlasov control assumptions.。版本 arXiv:1512.07866v3。页码或卷页 29。 [主来源](https://arxiv.org/abs/1512.07866)
 
 ## Bellman Policy Optimization
 
@@ -132,12 +184,20 @@
 - 邻近材料。Uses a contractive set-valued Bellman operator for compact uncertainty sets of MDP costs and states bounds on value functions and stochastic-game Nash equilibria.。
 - 适用范围。The fixed-point set is a set-based uncertainty construction; it does not imply a scalar Bellman solution or a tree telescoping inequality.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. formal-paper citation scope only。版本 local manuscript dated 2020. published Automatica 130 (2021), 109685。页码或卷页 15。 [主来源](https://doi.org/10.1016/j.automatica.2021.109685)
+
 ## Causal Rate Distortion Function on Abstract Alphabets: Optimal Reconstruction and Properties
 
 - 原件 6dd03a0887007e8c8602db1129401d39408f6d700b952680b8ef43c89c79d538。arXiv:1202.0895v1 (2012-02-04)。物理页 1, 2。
 - Causal rate-distortion theory on abstract alphabets。Abstract and introduction, physical pp. 1–2.。
 - 邻近材料。The paper formulates causal rate distortion for abstract alphabets, proves existence of a minimizing causal reconstruction kernel using weak topology, and derives its optimal form.。
 - 适用范围。It is information theory with causal reproduction and specified fidelity constraints, rather than a probabilistic large-deviation rate-function tool.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:1202.0895v1。页码或卷页 6。 [主来源](https://arxiv.org/abs/1202.0895)
 
 ## Characterization of Deletion/Substitution Channel Capacity for Small Deletion and Substitution Probabilities
 
@@ -146,6 +206,10 @@
 - 邻近材料。The manuscript claims a small-error asymptotic characterization for a combined iid deletion/substitution channel.。
 - 适用范围。The current information skill has no audited transfer from this combined channel to the binary deletion-channel interfaces; its stated approximation is not used as a capacity identity here.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:2503.02545v3。页码或卷页 6。 [主来源](https://arxiv.org/abs/2503.02545)
+
 ## Characterization Theorems for Generalized Functionals of Discrete-Time Normal Martingales
 
 - 原件 478ac25fe473b58b087dec316fc6f8c040d89a8ec3268ccdb92dc9c4b3e24997。arXiv:1504.05001v1 (2015-04-20)。物理页 1, 2。
@@ -153,12 +217,20 @@
 - 邻近材料。For discrete-time normal martingales with chaotic representation, the paper characterizes generalized functionals through their Fock transforms and growth conditions.。
 - 适用范围。It belongs to discrete-time white-noise analysis and does not supply the conditional Bernstein assumptions or tail expansion of the H03 method.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Characterizes testing and generalized functionals for discrete-time normal martingales having the chaotic representation property. it is not a reusable finite-martingale concentration or stopping rule.。版本 arXiv:1504.05001v1 (2015-04-20)。页码或卷页 11。 [主来源](https://arxiv.org/abs/1504.05001)
+
 ## Comments on the Bellman Functional for Linear Time-Delay Systems
 
 - 原件 83afee5538f40ca336fd1d87d7cc281a857dcd4f0f26429a8a4647b1588f27ec。arXiv:2004.13207v1 (27 Apr 2020)。物理页 1, 2。
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Studies infinite-horizon quadratic control of linear delay systems and records formal properties of its Bellman functional and absence of a concentrated-delay term in the stated optimal control law.。
 - 适用范围。The result is for stable admissible linear time-delay systems with positive-definite quadratic costs; no generic delay or tree result follows.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Bellman-functional observations for linear time-delay systems. specialized control setting has no installed dependency.。版本 arXiv:2004.13207v1。页码或卷页 12。 [主来源](https://arxiv.org/abs/2004.13207)
 
 ## Convergence Rates for Upwind Schemes with Rough Coefficients
 
@@ -178,6 +250,10 @@
 - 邻近材料。Claims polynomial-size leaky-ReLU approximations in L2 for discounted finite-action MDP Q-functions when payoff and random transitions admit suitable neural approximations.。
 - 适用范围。The no-curse statement is conditional on a finite action set and the stated ANN approximability assumptions, not a dimension-free fact for arbitrary Bellman equations.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 50。 [主来源](https://arxiv.org/abs/2506.22851)
+
 ## Dimension theory of iterated function systems
 
 - 原件 5f77fbd5f70438b9da942838d1f94bdd4db05f01bd4a44a838cc8e038144ddba。arXiv:1002.2036v1, 10 Feb 2010; local PDF 60 pages。物理页 1, 2。
@@ -185,12 +261,20 @@
 - 邻近材料。Develops projection entropy for IFS coding maps and exact-dimensional projections.。
 - 适用范围。IFS projection entropy is a different setting from the library's random-walk harmonic-measure routes.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Develops projection entropy and exact-dimensionality formulas for conformal and selected affine iterated-function systems. it is unrelated to the current arithmetic and Euclidean-ball routes.。版本 arXiv:1002.2036v1。页码或卷页 60。 [主来源](https://arxiv.org/abs/1002.2036)
+
 ## Dirichlet problems and exit distributions for the telegraph process and its planar extensions
 
 - 原件 93cb5642ab2d6b8f1ee2d28dd699f0db690415fbf92dade9cbc38df6ff0b9d69。manuscript dated 2026-05-08。物理页 1, 2, 3。
 - stochastic-processes。pp. 1–3, abstract, Dirichlet interpretation and formula (5)。
 - 邻近材料。Derives boundary-value systems for finite-velocity telegraph-process exit points/mean exit time and gives an interval endpoint-exit expression with a Brownian hydrodynamic limit.。
 - 适用范围。The finite-velocity process has its own direction state and local boundary behavior; this does not provide a jump-process exterior measure.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Finite-velocity telegraph exit equations retain a direction state and local boundary behavior, so they are not a nonlocal jump-process exterior-measure route.。版本 Marchione--Orsingher, arXiv:2605.05430, submitted May 2026.。页码或卷页 27。 [主来源](https://arxiv.org/abs/2605.05430)
 
 ## Dynamic Programming and Linear Programming for Odds Problem
 
@@ -210,12 +294,20 @@
 - 邻近材料。Systematically studies transformations of Bellman equations that preserve the original link to optimality and compares transformed algorithms computationally.。
 - 适用范围。A transformation must meet the source’s validity criterion; the article does not make arbitrary rearrangements or tree recursions equivalent.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:1811.01940v2。页码或卷页 35。 [主来源](https://arxiv.org/abs/1811.01940)
+
 ## Einstein relation and steady states for the random conductance model
 
 - 原件 745569e1a646ebc826c7fe84ba8b94dc869fb0cd1e5520a1eca4e5e30bd7c421。Ann. Probab. 45 (2017), 2533–2567, DOI 10.1214/16-AOP1119。物理页 1, 2。
 - random conductance steady states and linear response。Opening model definition and introduction, pp.1–2.。
 - 邻近材料。The source studies uniformly elliptic iid random conductances and an Einstein relation for a biased walk.。
 - 适用范围。Its environment-specific linear-response assumptions do not provide a generic stationary-law interface.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. formal-paper citation scope only。版本 published Ann. Probab. 45 (2017), 2533–2567。页码或卷页 35。 [主来源](https://doi.org/10.1214/16-AOP1119)
 
 ## Entropy and Information Theory
 
@@ -246,12 +338,20 @@
 - 邻近材料。The manuscript states exact convergence-rate results for independent Metropolis–Hastings chains on general and discrete spaces and for deterministic initializations.。
 - 适用范围。The rate is specific to the independent-proposal Metropolis–Hastings kernel; it is neither a Cramér rate function nor a general Markov-chain concentration theorem.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Exact convergence rates for independent Metropolis--Hastings kernels, not a general Markov-chain concentration or Cramer-rate result.。版本 arXiv:2008.02455v6. Bernoulli 28(3) (2022), 2012--2033。页码或卷页 22。 [主来源](https://arxiv.org/abs/2008.02455v6)
+
 ## Exact Reconstruction Thresholds on Hypertrees over a Symmetric Binary Alphabet
 
 - 原件 dc7fa763bbb16ddaeffe50968de8f8208a7e089d7a504a7ecbf0b5696683b879。arXiv:2606.21699v1 (2026)。物理页 1, 2。
 - Broadcasting on hypertrees and reconstruction thresholds。Abstract and broadcasting-on-hypertrees model, physical pp. 1–2.。
 - 邻近材料。The preprint states exact reconstruction thresholds for symmetric binary hypertree broadcasting, with consequences for NAE-SAT, hypergraph bicoloring, and a two-community hypergraph block model.。
 - 适用范围。Its computer-assisted population-dynamics component and model-specific channel assumptions require separate audit before any reusable threshold certificate can be made.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 38。 [主来源](https://arxiv.org/abs/2606.21699)
 
 ## Exact solutions to linear programming problems
 
@@ -266,6 +366,10 @@
 - Multiclass classification and total-variation bounds。Abstract and classification formulation, physical pp. 1–2.。
 - 邻近材料。The paper derives exact best-possible bounds on finite-class misclassification probability in terms of total-variation norms between class sub-distributions, and compares entropy-based bounds.。
 - 适用范围。The bounds are for the paper's finite-label classification formulation and should not be recast as concentration or rate-function estimates.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Exact total-variation and conditional-entropy bounds for finite-class Bayes misclassification probability. cited-scope probability context only.。版本 IEEE Transactions on Information Theory 65(7) (2019), 4327--4334。页码或卷页 15。 [主来源](https://doi.org/10.1109/TIT.2019.2891529)
 
 ## Exit game with private information
 
@@ -306,6 +410,10 @@
 - stochastic-processes。pp. 1–2, abstract and model definition。
 - 邻近材料。Uses large deviations to obtain small-noise exit-time asymptotics for Gaussian multivariate autoregressions from slab-like sets.。
 - 适用范围。The setting is discrete-time Gaussian autoregression; it does not establish an exterior landing law for nonlocal processes.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Gaussian multivariate autoregressive small-noise exit asymptotics do not establish a nonlocal exterior landing law.。版本 Jung, arXiv:1211.2085v1, 9 November 2012.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1211.2085v1)
 
 ## Exponential and Moment Inequalities for U-Statistics
 
@@ -349,6 +457,10 @@
 - graph zero forcing and fractional fort parameters。Title, abstract and introduction, pp. 1–2.。
 - 邻近材料。Defines fort hypergraphs and fractional zero-forcing parameters for graph families and Cartesian products.。
 - 适用范围。Graph forcing parameters do not supply the causal infection-witness method without an explicit reduction.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。graph zero-forcing invariants. no active skill dependency。版本 arXiv:2310.17904v3。页码或卷页 25。 [主来源](https://arxiv.org/abs/2310.17904)
 
 ## Forward and Backward Bellman Equations Improve the Efficiency of the EM Algorithm for DEC-POMDP
 
@@ -404,12 +516,20 @@
 - 邻近材料。For general CMJ trees, the source represents height-process marginals through a transformed ladder-height process and states short-edge scaling relations to genealogical Galton-Watson height and contour processes.。
 - 适用范围。This is an age-dependent branching scaling result, not a killed-process interface; the short-edge regime and finite-dimensional convergence formulation must be retained.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. CMJ forest scaling theorem has no current skill dependency。版本 arXiv:1506.03192v3 (27 Jul 2016). later Electronic Journal of Probability 23 (2018)。页码或卷页 40。 [主来源](https://arxiv.org/abs/1506.03192)
+
 ## Hoeffding Decomposition of Black-Box Models with Dependent Inputs
 
 - 原件 eec22ab317e1410ae696da6716ad8fae17e5390b9f54c557d9cca1a29b43148a。arXiv:2310.06567v3。物理页 1, 2。
 - Dependent-input Hoeffding decomposition and sensitivity analysis。Abstract and opening framework, physical pp. 1–2.。
 - 邻近材料。The paper establishes a unique additive decomposition for square-integrable black-box functions of dependent inputs under non-perfect-functional and nondegenerate-stochastic dependence conditions.。
 - 适用范围。This is an ANOVA/sensitivity decomposition, not Hoeffding's concentration inequality; its dependence conditions must be verified separately.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:2310.06567v3。页码或卷页 23。 [主来源](https://arxiv.org/abs/2310.06567)
 
 ## Inequalities for Higher Order Ising Spins and for Continuum Fluids
 
@@ -418,6 +538,10 @@
 - 邻近材料。Studies conditions for FKG-type inequalities in higher-spin systems, multicomponent lattice gases and related continuum models.。
 - 适用范围。Static correlation inequalities in these model-specific Hamiltonians do not by themselves give a spectral-gap or mixing-time interface.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 Commun. Math. Phys. 28 (1972), 301–311. DOI:10.1007/BF01645631。页码或卷页 12。 [主来源](https://doi.org/10.1007/BF01645631)
+
 ## Interior Regularity of Fully Nonlinear Degenerate Elliptic Equations, I: Bellman Equations with Constant Coefficients
 
 - 原件 6bdccd72f839e6fe8259a7ac472dfb969791f342f569e63b72b4a9f7ce6a6962。arXiv:1302.7062v2 (25 Nov 2013)。物理页 1, 2。
@@ -425,12 +549,20 @@
 - 邻近材料。Establishes stated interior C^{k,1} regularity and Dirichlet solvability for constant-coefficient degenerate Bellman equations under globally C^{k,1} payoff data and its assumptions.。
 - 适用范围。The elliptic PDE conclusion requires constant controlled coefficients and the source’s regularity assumptions; it does not certify variable-coefficient or discrete control problems.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。degenerate elliptic Bellman regularity context. no active dependency。版本 arXiv:1302.7062v2 (2013-11-25)。页码或卷页 43。 [主来源](https://arxiv.org/abs/1302.7062)
+
 ## Irreducibility of stochastic complex Ginzburg–Landau equations driven by pure jump noise and its applications
 
 - 原件 eddbb9b44e5aeef6235e67c633b34b81184ef5d7e19d7c2a210a108c0d827aa7。arXiv:2210.00694v1 (2022)。物理页 1, 2。
 - stochastic-processes。pp. 1–2, abstract and introduction。
 - 邻近材料。Establishes irreducibility and derives ergodicity consequences for stochastic complex Ginzburg–Landau equations with pure-jump noise under stated noise conditions.。
 - 适用范围。Irreducibility/ergodicity are not a compensation, Fubini, or exit-settlement theorem.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Irreducibility and ergodicity for stochastic complex Ginzburg--Landau equations driven by pure-jump noise.。版本 arXiv:2210.00694v1 (2022)。页码或卷页 20。 [主来源](https://arxiv.org/abs/2210.00694v1)
 
 ## Is Bellman Equation Enough for Learning Control?
 
@@ -449,6 +581,10 @@
 - mixed nondeterministic/probabilistic choice models。PDF pp. 1–2 abstract and introduction.。
 - 邻近材料。Under topological assumptions, the paper relates powercone formulations of mixed choice to prevision-based models via isomorphism theorems and cone-theoretic separation.。
 - 适用范围。This is semantics/domain theory rather than a probability calculation skill; all stated topological and order-cone assumptions are essential.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. mixed-choice semantics has no current mathematical-tool dependency。版本 arXiv:2411.13500v2 (27 Jun 2025)。页码或卷页 50。 [主来源](https://arxiv.org/abs/2411.13500)
 
 ## Jump Plus AM-FM Mode Decomposition
 
@@ -493,6 +629,10 @@
 - 邻近材料。The notes introduce MDP and reinforcement-learning terminology and briefly motivate dynamic programming.。
 - 适用范围。They provide no prophet benchmark, irrevocable-selection theorem, OCRS guarantee, or source-specific proof usable by the online-selection skill.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Introductory finite-state Markov-decision-process lecture chapter. background exposition rather than a current research-skill dependency.。版本 MIT 6.390 Introduction to Machine Learning, Fall 2024, Chapter 11。页码或卷页 8。 [主来源](https://introml.mit.edu/_static/fall24/LectureNotes/chapter_Markov_Decision_Processes.pdf)
+
 ## Markov Decision Processes: Lecture Notes 07 — Linear Programming
 
 - 原件 e8416da1a44536ba5ce606576f6cbad9be0f39c3ccc70ff605ecddf4dd503751。Benjamin Van Roy, 3 Nov 2025 lecture notes, 6 physical pages。物理页 1, 3, 6。
@@ -507,12 +647,20 @@
 - 邻近材料。Recasts natural policy gradient as doubly smoothed policy iteration and states distribution-free geometric convergence for discounted MDPs from monotonicity and contraction.。
 - 适用范围。The claims are for its smoothed Bellman operators, mirror map, and discounted-MDP setting; the manuscript version requires bibliographic reconciliation before dependency use.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Frames natural policy gradient as doubly smoothed policy iteration and proves distribution-free geometric convergence under its discounted-MDP assumptions. no transferable certified component is identified.。版本 arXiv:2605.10671v1。页码或卷页 43。 [主来源](https://arxiv.org/abs/2605.10671)
+
 ## On a general approach to Freidlin–Wentzell exit problems for stochastic equations in Banach spaces
 
 - 原件 440a1e2ead2418d715f9b9c0c9366313311a6f0aa97305f77a9c4077ca16b4c2。arXiv:1410.0225v2 (2015)。物理页 1, 2。
 - stochastic-processes。pp. 1–2, abstract and Freidlin–Wentzell setup。
 - 邻近材料。Provides a control-theoretic method for small-noise exit-time and exit-place asymptotics for a class of Banach-space stochastic equations.。
 - 适用范围。It concerns diffusion-type Freidlin–Wentzell asymptotics; no nonlocal exterior kernel or jump landing law is supplied.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。The Banach-space small-noise exit-time and exit-place asymptotics use a diffusion/control setting. they do not supply a nonlocal exterior kernel or jump landing law.。版本 Salins, arXiv:1410.0225v2, 12 May 2015.。页码或卷页 35。 [主来源](https://arxiv.org/abs/1410.0225v2)
 
 ## On accompanying measures and asymptotic expansions in limit theorems for maximum of random variables
 
@@ -532,6 +680,10 @@
 - 邻近材料。The note proves and applies a Ky Fan identity relating normalized partial-sum norms of weakly stationary Hilbert-space sequences.。
 - 适用范围。The identity uses weak stationarity in a Hilbert space and is not the conditional-moment machinery required for the Fan–Grama–Liu martingale expansion.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Ky Fan identity applications for weakly stationary Hilbert-valued sequences. not the Fan–Grama–Liu martingale expansion.。版本 arXiv:0804.1508v1 (9 Apr 2008)。页码或卷页 9。 [主来源](https://arxiv.org/abs/0804.1508)
+
 ## On Exact Solutions to the Linear Bellman Equation
 
 - 原件 bd71040cc89803c21d9402134ecde293284dae0592799e9e9931b9154041b1e3。arXiv:2506.15527v1 (18 Jun 2025)。物理页 1, 2。
@@ -539,12 +691,20 @@
 - 邻近材料。Gives sufficient cone/order conditions under which specified linear Bellman equations decouple and admit explicit distributed solutions, including LQR and linearly solvable MDP examples.。
 - 适用范围。Exact solvability depends on the source’s positive linear dynamics, proper-cone ordering, and cost structure; it cannot be assumed for a general Bellman operator.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Cone-ordered positive linear Bellman equations with distributed exact solutions, not a general Bellman operator method.。版本 arXiv:2506.15527v1 (2025)。页码或卷页 6。 [主来源](https://arxiv.org/abs/2506.15527v1)
+
 ## On Generalized Bellman Equations and Temporal-Difference Learning
 
 - 原件 6396d8df01b6aac69101771d50098b49ddbe8c2dbfc27021bd07a9ccd78350d2。2017 manuscript; title page says abridged version appeared at CAI 2017。物理页 1, 2。
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。For off-policy discounted MDP policy evaluation, uses history-dependent lambda traces, establishes state-trace ergodicity under stated conditions, and derives an associated generalized Bellman equation.。
 - 适用范围。The equation depends on the trace evolution and invariant measure; it is not a plain Bellman operator nor a general convergence certificate for TD algorithms.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Off-policy TD learning and generalized Bellman equations. not the finite tree cross-layer budget interface.。版本 JMLR 19 (2018), 1–49. archived manuscript。页码或卷页 41。 [主来源](https://jmlr.org/papers/v19/17-283.html)
 
 ## On Lower Bounds for the Capacity of Deletion Channels
 
@@ -571,12 +731,20 @@
 - 邻近材料。Shows that first-exit-time distributions of symmetric alpha-stable processes in bounded domains increase under Steiner symmetrization, and gives a Brownian domain-convergence result.。
 - 适用范围。It compares survival/exit-time distributions rather than identifying the landing distribution on the exterior required for a J03 exit-measure use.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Steiner symmetrization comparison for stable-process first-exit distributions. no reusable nonlocal balayage/exit-measure interface was established.。版本 arXiv:2303.09547v5 (31 Jul 2023)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2303.09547)
+
 ## On the Bellman Equation in Recursive Stochastic Dynamic Programming with the CES Aggregator
 
 - 原件 fa91d6260dfb00f648901c4b2d5ccbb227421054ad5eae852b4b0b713ed69d0d。2026 manuscript PDF; no archival identifier on consulted pp. 1–2。物理页 1, 2。
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。For infinite-horizon Borel-state MDPs with CES recursive utility and entropic-risk certainty equivalent, states existence/uniqueness of Bellman and policy equations under its primitive assumptions.。
 - 适用范围。This is an economics recursive-utility model; the selector and uniqueness conclusions require its boundedness/measurability and aggregator conditions.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Studies a Bellman equation for infinite-horizon Markov decision processes with a CES aggregator. its CES utility and model assumptions do not yield a generic dynamic-programming interface.。版本 arXiv:2607.23475v1 (2026)。页码或卷页 28。 [主来源](https://arxiv.org/abs/2607.23475)
 
 ## On the conservativeness and the recurrence of symmetric jump-diffusions
 
@@ -607,12 +775,20 @@
 - 邻近材料。Characterizes path independence of Girsanov density exponents for Hilbert-space jump evolution equations via Galerkin reductions and integro-differential equations.。
 - 适用范围。It does not state the predictable-integrand, compensator or stopped Fubini conditions required for J04.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Path independence of Girsanov transformations for Hilbert-space jump evolutions, not a generic compensation or stopped-Fubini rule.。版本 arXiv:1707.07828v4 (2018)。页码或卷页 19。 [主来源](https://arxiv.org/abs/1707.07828v4)
+
 ## On the Rate of Convergence for Takagi Class Functions
 
 - 原件 653819a0d5b3ea7071490a0c6f1c86ba591ac7780046cc73b2adba0fcefbc202。arXiv:1908.06686v1 (2019-08-19)。物理页 1, 2。
 - Takagi-class functions and probabilistic limit laws。Abstract and Takagi-class definition, physical pp. 1–2.。
 - 邻近材料。The article formulates law-of-large-numbers, central-limit, and iterated-logarithm criteria for generalized Takagi functions and notes a failure of the usual LLN for the classical Takagi function.。
 - 适用范围。Its convergence is for deterministic fractal-function partial sums under coefficient conditions, not convergence rates of probability measures or an LDP.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 arXiv:1908.06686v1 (2019-08-19)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1908.06686)
 
 ## On the Uniqueness of Solutions to Quadratic BSDEs with Non-Convex Generators and Unbounded Terminal Conditions: the Certain Exponential Moment Case
 
@@ -621,12 +797,20 @@
 - 邻近材料。The paper gives existence and uniqueness results for unbounded quadratic BSDE solutions when the terminal datum has specified exponential moments and the generator is a uniformly continuous perturbation of a convex or concave quadratic-growth function.。
 - 适用范围。Its hypotheses are BSDE-specific, including the precise exponential integrability and generator decomposition; it is not a martingale moderate-deviation expansion.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Quadratic BSDE existence/uniqueness needs its exponential-integrability and generator-decomposition hypotheses and is not a martingale moderate-deviation expansion.。版本 Wang--Zhang--Fan, arXiv:2409.13463v2.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2409.13463v2)
+
 ## Optimal Spatial Transportation Networks Where Link Costs Are Sublinear in Link Capacity
 
 - 原件 b642a3884e8fd39c754e2572f6c1a25a38fd89cff8219429f0e7de420586953f。Journal of Statistical Mechanics (2008) P03006, DOI 10.1088/1742-5468/2008/03/P03006.。物理页 1, 2, 4, 5, 10。
 - finite-city sublinear-cost transportation optimization。Abstract/model pp.1–2, Theorem 1 p.4 and its construction/lower bounds pp.5–10.。
 - 邻近材料。It gives scale exponents for finite-city flows with sublinear capacity costs under stated separation or equidistribution hypotheses.。
 - 适用范围。This finite optimization model is not a spatial-route process, a Poisson-line SIRSN, or a theorem about random-tree geometry.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Finite-city transportation networks with sublinear capacity costs, not a spatial-route process or random-tree theorem.。版本 Journal of Statistical Mechanics (2008) P03006。页码或卷页 12。 [主来源](https://doi.org/10.1088/1742-5468/2008/03/P03006)
 
 ## Parabolic Harnack inequality implies the existence of jump kernel
 
@@ -652,6 +836,10 @@
 - stochastic-processes。pp. 1–2, abstract and introduction。
 - 邻近材料。Connects a generalized divisible-sandpile scaling limit to partial balayage of an initial mass configuration onto a general measure.。
 - 适用范围。This is deterministic potential-theoretic partial balayage, not the alpha-Green/Markov exit-measure construction used by J03.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。partial balayage and sandpile scaling. no active route。版本 arXiv:1605.03095v1。页码或卷页 34。 [主来源](https://arxiv.org/abs/1605.03095)
 
 ## Path-Dependent Optimal Stochastic Control and Viscosity Solution of Associated Bellman Equations
 
@@ -684,6 +872,10 @@
 - stationary Poisson forest construction。Abstract and construction overview, pp.1–2.。
 - 邻近材料。The source constructs translation-covariant Poisson trees/forests with dimension-specific connectivity.。
 - 适用范围。This geometric Poisson construction does not itself supply a general Markov stationary-law tool.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Poisson-tree succession lines and coalescing random walks. no current probabilistic workflow depends on these genealogy results.。版本 Annales de l'Institut Henri Poincare Probabilites et Statistiques 40 (2004), published version。页码或卷页 12。 [主来源](https://doi.org/10.1016/j.anihpb.2003.12.001)
 
 ## Probability and Statistical Physics in Two and More Dimensions
 
@@ -721,12 +913,20 @@
 - 邻近材料。The paper studies IID values whose acceptance occupies a time interval before later values may be selected.。
 - 适用范围。Its interval-occupancy constraint and over-time objective differ from one-shot stopping, top-k, matching, and ordinary OCRS feasibility.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Prophet inequalities with time-consuming selections. online-allocation setting is not an active mathematical route.。版本 ACM Transactions on Economics and Computation 13(4) (2025), published version。页码或卷页 38。 [主来源](https://doi.org/10.1145/3766547)
+
 ## Prophet Inequalities with Cancellation Costs
 
 - 原件 8f82977063e9de9969190d30b930ea4c7bf5be1a22efcc3a53c0e63d349cb59f。arXiv:2404.00527v3, 71 physical pages including e-companion。物理页 1, 3, 4, 5, 29。
 - buyback prophet inequalities with cancellation costs。Abstract p.1; cancellation model p.3; differential-equation construction pp.4–5; matching lower-bound proof p.29.。
 - 邻近材料。It analyzes a buyback model in which later acceptance cancels a current allocation at a specified cost and characterizes a parameterized ratio through a nonlinear differential equation.。
 - 适用范围。Cancellation changes the decision state and net-reward comparator. Its ODE proof and constants do not apply to irrevocable prophet selection.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Buyback prophet inequalities with cancellation costs, whose state and comparator differ from irrevocable selection.。版本 arXiv:2404.00527v3. STOC 2024。页码或卷页 71。 [主来源](https://arxiv.org/abs/2404.00527v3)
 
 ## Random Complexes and ℓ²-Betti Numbers
 
@@ -735,12 +935,20 @@
 - 邻近材料。Lyons connects spanning trees/forests to ℓ²-Betti numbers on Cayley graphs and develops a higher-dimensional CW-complex analogue, including a stated uniform isoperimetric consequence and enumeration discussion.。
 - 适用范围。The source is a higher-dimensional homological extension, not a direct theorem about ordinary graph USF/WSF electrical networks without an explicit reduction.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:0811.2933v2. J. Topol. Anal. 1(2) (2009), 153–175。页码或卷页 25。 [主来源](https://arxiv.org/abs/0811.2933)
+
 ## Randomized Rounding Approaches to Online Allocation, Sequencing, and Matching
 
 - 原件 e4d1372e2c5b3933f55d36f2bc2bb21a63a85ecb1b7406e6485119aadf2fe782。local 28-page manuscript; title page has no version identifier。物理页 1, 3, 4, 5, 6。
 - sequential randomized rounding survey and applications。Abstract p.1; application map p.3; k-unit model and algorithm pp.4–6.。
 - 邻近材料。The manuscript surveys sequential randomized rounding across online allocation, sequencing, and matching and gives model-specific rationing examples.。
 - 适用范围。It does not by itself provide a theorem that transfers a rounding rule, ratio, or constraint treatment across those application models.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:2407.20419v2. INFORMS TutORials (2024), DOI:10.1287/educ.2024.0281。页码或卷页 28。 [主来源](https://doi.org/10.1287/educ.2024.0281)
 
 ## Randomstrasse101: Open Problems of 2025
 
@@ -749,12 +957,20 @@
 - 邻近材料。This paper is a stable record of sixteen blog open problems from 2025 rather than a theorem or a proof source.。
 - 适用范围。It can direct future literature searches but provides no transferable mathematical tool or evidence for resolving its listed problems.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Curated record of 2025 Randomstrasse101 open problems. an open-problem catalogue, not a proved method for reuse.。版本 arXiv:2603.29571v1。页码或卷页 19。 [主来源](https://arxiv.org/abs/2603.29571)
+
 ## Refined Sample Complexities from the Tomographic Rate Function
 
 - 原件 761c970dfcb2ff25a4620950eecddf8ee020dc9cfedfadcd805fc67dfb873dd7。arXiv:2609.40271v1 (2026)。物理页 1, 2。
 - Quantum tomography, large deviations, and sample complexity。Abstract and introductory framework, physical pp. 1–2.。
 - 邻近材料。The preprint compares covariant quantum-tomography protocols through their large-deviation rate functions and derives stricter Wasserstein-type sample-complexity comparisons than trace-distance order estimates alone.。
 - 适用范围。It is a 2026 quantum-information preprint whose rate functions and divergences are protocol-specific; it does not directly instantiate the current classical H04 workflow.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. quantum-tomography rate comparison has no current mathematical-tool dependency。版本 arXiv:2609.40271v1 (30 Sep 2026)。页码或卷页 35。 [主来源](https://arxiv.org/abs/2609.40271)
 
 ## Remarks on the FKG Inequalities
 
@@ -763,12 +979,20 @@
 - 邻近材料。Generalizes FKG comparison to two measures and relates a cross-condition to dominance of increasing expectations.。
 - 适用范围。It is a finite-lattice correlation/dominance result, without a spectral-gap, transition-kernel or mixing-time conclusion.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。FKG-type stochastic domination on finite distributive lattices, without a mixing, spectral-gap, or transition-kernel conclusion.。版本 Communications in Mathematical Physics 36 (1974), 227--231。页码或卷页 6。 [主来源](https://doi.org/10.1007/BF01646474)
+
 ## Residual Prophet Inequalities
 
 - 原件 5d20fdb36473530a7ed94c5c81b51d1d0ecb134b72fcfdd39c4e32b6ab4df43f。arXiv:2507.17391v1, 31 physical pages。物理页 1, 2, 3, 4。
 - residual-order-statistic prophet objectives。Abstract p.1; k-residual definition p.2; fixed-threshold obstruction p.3; IID observation p.4.。
 - 邻近材料。It introduces a benchmark that removes the largest k realized values before comparison and gives model-specific observations for IID residual objectives.。
 - 适用范围。The residual order-statistic denominator is distinct from ordinary max, top-k, ex-ante, and matching benchmarks. The source does not supply a transferable general policy theorem here.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。online stopping model. no reusable proof interface in current routes。版本 arXiv:2507.17391 (archive manuscript)。页码或卷页 31。 [主来源](https://arxiv.org/abs/2507.17391)
 
 ## Series representations for bivariate time-changed Lévy models
 
@@ -795,6 +1019,10 @@
 - 邻近材料。It applies a path-space large-deviation/contraction route to short-maturity Asian option asymptotics in its model.。
 - 适用范围。It supplies neither a general compensator theorem nor a reusable conclusion without the exact small-time model, payoff, and LDP assumptions.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:2302.05421v3。页码或卷页 26。 [主来源](https://arxiv.org/abs/2302.05421)
+
 ## Stochastic representation and pathwise properties of fractional Cox-Ingersoll-Ross process
 
 - 原件 ca40fdaa1fa9bbbcd84cd75b36f1bbe07fb05755f18b3d330013aa4027df4e4f。arXiv:1708.02712v1 (9 Aug 2017)。物理页 1, 2。
@@ -813,12 +1041,20 @@
 - 邻近材料。States a stochastic representation and dynamic-programming principle for viscosity solutions of a bounded-domain degenerate HJB integro-PDE.。
 - 适用范围。The result concerns controlled Lévy dynamics, terminal-boundary Dirichlet data, and viscosity solutions; no discrete tree-budget transfer is supplied.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 arXiv:1709.00193v2 (2018-08-21)。页码或卷页 34。 [主来源](https://arxiv.org/abs/1709.00193)
+
 ## Stratonovich-type integral with respect to a general stochastic measure
 
 - 原件 a6a98b56fca936f575e543f168cb5f7a4cd8e128152d13352b56f6aa84b08ee2。arXiv:1606.05792v1 (18 Jun 2016)。物理页 1, 2。
 - stochastic integration。PDF pp. 1–2, abstract and introduction。
 - 邻近材料。For a sigma-additive-in-probability stochastic measure with continuous paths, the paper constructs a symmetric Stratonovich-type integral and states existence and uniqueness for associated equations.。
 - 适用范围。No martingale, moment, or semimartingale structure is assumed; this specialized stochastic-measure calculus is not the random-occupancy method in the assigned legacy route.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context only. no existing skill route or portable finite certificate identified。版本 arXiv:1606.05792v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/1606.05792)
 
 ## Strong Law of Large Numbers on Graphs and Groups
 
@@ -827,12 +1063,20 @@
 - 邻近材料。The article defines mean sets for graph/group-valued random elements and develops strong-law, Chebyshev-type, Chernoff-like, and computational results for them.。
 - 适用范围。The notions of expectation and convergence are geometry-specific; its named inequalities are not automatically the scalar H05 inequalities.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Proves strong-law, Chebyshev, and Chernoff-type statements for graph/group-valued random elements. the mean-set framework is not a live installed method dependency.。版本 arXiv:0904.1005v2。页码或卷页 29。 [主来源](https://arxiv.org/abs/0904.1005)
+
 ## Symmetric Functions and P-Recursiveness
 
 - 原件 f292a0d1089f111cecb9492b1029f98e24dd279efcaf31ec296555896f3a6a6a。Ira M. Gessel manuscript; publication metadata not confirmed from inspected pages.。物理页 1, 2。
 - enumeration and symmetric functions。Introduction, PDF pp. 1–2.。
 - 邻近材料。The manuscript explains coefficient extraction from symmetric functions and uses D-finite/P-recursive machinery to show P-recursiveness for several enumerative sequences, including regular-graph counts.。
 - 适用范围。It supplies enumerative generating-function methods, not a probabilistic Hammersley-flow theorem or a max-flow/poset-cover identification.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 Journal of Combinatorial Theory, Series A 53(2) (1990), 257–285, DOI:10.1016/0097-3165(90)90060-A。页码或卷页 29。 [主来源](https://doi.org/10.1016/0097-3165%2890%2990060-A)
 
 ## Tail Densities of Skew-Elliptical Distributions
 
@@ -851,6 +1095,10 @@
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Develops a Bellman equation and verification results for constrained semimartingale power-utility maximization, with an opportunity process characterized as a minimal solution.。
 - 适用范围。The semimartingale characteristics, power utility, and portfolio constraints are essential; it is not a finite-tree dynamic program.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Bellman verification for constrained semimartingale power-utility maximization, not a finite-tree dynamic program.。版本 arXiv:0912.1883v3. Annals of Applied Probability 22(1) (2012), 363--406。页码或卷页 45。 [主来源](https://arxiv.org/abs/0912.1883v3)
 
 ## The central limit problem for convex bodies
 
@@ -881,6 +1129,10 @@
 - 邻近材料。The paper studies NP-completeness and hierarchy questions for finite stochastic-matrix and probability-distribution divisibility.。
 - 适用范围。Its decomposition decision problems do not give a factor theorem for an ordinary finite 0-1 probability-generating polynomial with nonnegative real factors.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Classifies computational complexity of stochastic-matrix and distribution divisibility. its finite-dimensional decision-problem reductions do not provide a component for the active proof routes.。版本 Linear Algebra and its Applications 512 (2017), 104–189. archive manuscript arXiv:1411.7380v2。页码或卷页 50。 [主来源](https://doi.org/10.1016/j.laa.2016.03.041)
+
 ## The Gaussian Double-Bubble and Multi-Bubble Conjectures
 
 - 原件 2bebde484903a994dcc198294e404adb4e6d20ad689cd2ba93671e6cbbae1220。arXiv:1805.10961v3 (30 Nov 2021)。物理页 1, 2。
@@ -898,6 +1150,10 @@
 - superseded Gaussian double-bubble manuscript。PDF p. 1 supersession notice and abstract; p. 2 introduction.。
 - 邻近材料。This paper itself says it was merged into the later multi-bubble manuscript, which supersedes it.。
 - 适用范围。Use the later manuscript/version for any result; this card carries no independent current theorem interface.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. superseded preprint retained only as citation context。版本 arXiv:1801.09296v2 (2021-10-08), explicitly superseded by arXiv:1805.10961。页码或卷页 39。 [主来源](https://arxiv.org/abs/1805.10961)
 
 ## The joint exit-time and exit-location law of a planar Ornstein–Uhlenbeck process on annular sectors and principal-axis rectangles
 
@@ -917,12 +1173,20 @@
 - 邻近材料。Studies finite- and infinite-horizon unconstrained linear discrete-time control with Minkowski-function costs and states well-posedness and a unique fixed-point value function under its natural conditions.。
 - 适用范围。The analysis is confined to proper C-set Minkowski costs and unconstrained linear systems; it does not establish a generic nonquadratic Bellman solver.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 arXiv:2008.13010v1 (2020-08-29)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2008.13010)
+
 ## The Optimal Rate Function in Covariant Quantum State Tomography
 
 - 原件 dd4094de127be7c5287855d3db0987e79bc05286319476de752e3966386d2594。arXiv:2606.16948v1 (2026)。物理页 1, 2。
 - Covariant quantum state tomography and optimal rate functions。Abstract and introduction, physical pp. 1–2.。
 - 邻近材料。The preprint characterizes covariant tomography through estimation rate functions and states a construction approaching quantum relative entropy as the optimal pointwise rate.。
 - 适用范围。The claim concerns covariant multi-copy quantum measurement protocols and the paper's quantum relative-entropy orientation; it is not a classical Cramér-rate result.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。covariant quantum tomography rate function. no current route。版本 arXiv:2606.16948v1。页码或卷页 33。 [主来源](https://arxiv.org/abs/2606.16948)
 
 ## The Patchy Method for the Infinite Horizon Hamilton-Jacobi-Bellman Equation and Its Accuracy
 
@@ -972,6 +1236,10 @@
 - 邻近材料。The paper encodes tilings by finite prototiles as sofic systems and realizes shifts of finite type through tiling systems.。
 - 适用范围。This dynamical encoding does not give a nonnegative-real factor certificate for a finite PGF.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。The sofic encoding of integer tilings does not yield a nonnegative-real factor certificate for a finite probability generating function.。版本 Coven--Geller--Silberger--Thurston, arXiv:math/9810024v1, 5 October 1998.。页码或卷页 6。 [主来源](https://arxiv.org/abs/math/9810024v1)
+
 ## The Third and Fourth Moment of the Renormalized Intersection Local Time
 
 - 原件 ee6ba2ee6d426d351ebd1ab9524dc317a69fec7865b9237e33294e009402d4c5。arXiv:1412.0090v1 (2014-11-29)。物理页 1, 3, 4, 9。
@@ -979,12 +1247,20 @@
 - 邻近材料。It analytically computes the third moment and numerically evaluates the fourth moment of a renormalized planar Brownian intersection local time, with related random-walk comparison.。
 - 适用范围。The fourth-moment value is numerical evidence for this special renormalised functional, not a normal-approximation theorem or an L4 maximal certificate.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 11。 [主来源](https://arxiv.org/abs/1412.0090)
+
 ## The Uncertainty Bellman Equation and Exploration
 
 - 原件 e57efb48c4528da5140f8d95a7724ec26cee8291080d82a85845b297d66f39cc。2017 conference-style manuscript PDF; no archival identifier on consulted pp. 1–2。物理页 1, 2。
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Defines an uncertainty Bellman equation for posterior Q-value variance and states that its unique fixed point upper-bounds that variance for a policy.。
 - 适用范围。It is an exploration heuristic/analysis for Bayesian Q uncertainty, not an optimal-value Bellman certificate for arbitrary control.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:1709.05380v4。页码或卷页 13。 [主来源](https://arxiv.org/abs/1709.05380)
 
 ## True Scale-Invariant Random Spatial Networks
 
@@ -1019,12 +1295,20 @@
 - 邻近材料。Studies small-noise stochastic damped wave equations and gives quasipotential logarithmic exit-time/place asymptotics from uniformly attracting domains.。
 - 适用范围。The source concerns infinite-dimensional damped-wave dynamics with multiplicative white noise, not a nonlocal jump exit measure.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Small-noise stochastic damped-wave attraction and exit asymptotics. SPDE-specific assumptions prevent direct route reuse.。版本 arXiv:2502.01783v1。页码或卷页 54。 [主来源](https://arxiv.org/abs/2502.01783)
+
 ## Uniform Cyclic Group Factorizations of Finite Groups
 
 - 原件 48a25726b4c30aeafe90481367cf0cf6e783c542fa850632b09559898de62883。arXiv:2302.02831v2, 2023-11-15。物理页 1, 2。
 - uniform products of cyclic subgroups。Abstract and introduction on pp. 1--2.。
 - 邻近材料。The paper defines uniform group factorizations and proves existence of uniform cyclic factorizations for finite solvable groups.。
 - 适用范围。Multiplicative finite-group representations are separate from ordinary polynomial convolution and provide no direct certificate for the target factor model.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。finite-group factorization context. no active skill dependency。版本 arXiv:2302.02831v2 (2023-11-15)。页码或卷页 10。 [主来源](https://arxiv.org/abs/2302.02831)
 
 ## Variance Function of Boolean Additive Convolution
 
@@ -1033,12 +1317,20 @@
 - 邻近材料。The paper derives pseudo-variance and variance-function transformations under Boolean additive convolution powers and connects them with Boolean cumulants and Catalan-type sequences.。
 - 适用范围。The variance is a CSK-family object under support and existence assumptions, not a variance stratum for a classical large-deviation rate function.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Pseudo-variance functions for boolean additive convolution/CSK families. free/noncommutative convolution, not a scalar rate-function estimate.。版本 arXiv:2003.09703v1 (21 Mar 2020)。页码或卷页 11。 [主来源](https://arxiv.org/abs/2003.09703)
+
 ## Volatility Options in Rough Volatility Models
 
 - 原件 eaf383940e4540dbf34492f3bdf157c0f6b3870a2769b67fe1771a651fa124cb。manuscript dated 2019-01-31。物理页 1, 2, 3, 4, 5。
 - rough-volatility option pricing and hedging。pp. 1--2 abstract/model; pp. 3--5 VIX representation and Proposition 1.。
 - 邻近材料。The paper develops Monte Carlo/asymptotic pricing and a martingale representation for VIX-type options in specified rough-volatility models.。
 - 适用范围。It is a financial-pricing/hedging result, not a general theorem on predictable projections or compensators; model calibration and rough-kernel assumptions are essential.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Pricing/hedging volatility options in Gaussian and modulated Volterra models. no filtration-projection or compensator rule is extracted.。版本 SIAM J. Financial Math. 11(2) (2020), 437–469. archived arXiv:1802.01641。页码或卷页 34。 [主来源](https://doi.org/10.1137/18M1169242)
 
 ## Weighted Lp Solutions of Scalar BSDEs with General Unbounded Stochastic Coefficients
 
@@ -1069,3 +1361,7 @@
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Proposes a point-process framing for locating zeros and extrema without differentiation, under a function-space/random-measure construction.。
 - 适用范围。The broad claims need the later construction and assumptions; this is unrelated to a Bellman recursion and is not a verified generic root-finding replacement.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Random-measure zero/extremum method. no tree-Bellman budget or proof-dependency interface.。版本 author manuscript dated 1 Dec 2025. arXiv:2511.10293 current record v4。页码或卷页 26。 [主来源](https://arxiv.org/abs/2511.10293)

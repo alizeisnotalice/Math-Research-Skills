@@ -24,6 +24,10 @@
 - 当前用法。H03 将其与 2012 Cramér 展开论文严格区分；I01 仅将 Theorem 2.6 当作条件 MGF 最大值界的邻近对照。
 - 限域采用。匹配：这是 2015 年的一般指数不等式论文，不是 2012 年精确 Cramér 尾比展开的来源；Theorem 2.6 的确是由条件 MGF 假设导出的最大值控制，不能反推 I01 的阶乘矩到 MGF 步骤。依据。Theorem 2.6。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-h03-fan-grama-liu-martingale-expansion@c490cab2e3405054f8696d59ed9493f96e49258ace6cb5ce07ee031fe5ce4c57,math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Physical p. 4 identifies Theorem 2.6 as a conditional-MGF maximal inequality. This is an adjacent comparison: it is neither the 2012 Cramér-expansion source for H03 nor the factorial-moment-to-MGF derivation used by I01, and it is not promoted to a generic chaining inequality.。版本 arXiv:1311.6273v3 / Electronic Journal of Probability 20 (2015), no. 1, 1–22, DOI 10.1214/EJP.v20-3496.。页码或卷页 22。 [主来源](https://doi.org/10.1214/EJP.v20-3496)
+
 ## 08ccea72ef78 · On the duality gap and Gale's example in conic linear programming
 
 - 原件。arXiv:2205.12631v2 (2022), 14 pp.。PDF 物理页 1, 5, 6, 7, 10。SHA-256 08ccea72ef78920ae7913157fd31d551a4bb9c8477f2eeedf3750c3a8c8e9513。
@@ -43,6 +47,10 @@
 - 原文位置。p.4 Theorems 2.1--2.2；pp.23--24 Proposition 8.1(III)。
 - 当前用法。H03 采用 A1/A2、α 区间和两侧误差；I01 仅在可预测预算等于实际条件二阶矩时引用 Proposition 8.1(III)。
 - 限域采用。匹配：Theorems 2.1--2.2 的 α、α0、δ 和三类误差与现行转述一致；Proposition 8.1(III) 的右侧确以实际 E(η_i²|F_{i-1}) 为基准。因此 I01 对更大 v_i 的排除性说明是必要且正确的。完整证明未在本卡独立重证。依据。Theorems 2.1--2.2；Proposition 8.1(III)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-h03-fan-grama-liu-martingale-expansion@c490cab2e3405054f8696d59ed9493f96e49258ace6cb5ce07ee031fe5ce4c57,math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。operative conditional-Bernstein martingale expansion。版本 arXiv:1210.2198v3 (2014)。页码或卷页 26。 [主来源](https://arxiv.org/abs/1210.2198v3)
 
 ## 5ae169908ed7 · Generalisation of Farkas' lemma beyond closedness: a constructive approach
 
@@ -89,6 +97,10 @@
 - 当前用法。H05 仅采用零均值、X∈[a,b] 下的单变量 MGF 常数，并以正确的 Σv_i 写独立和界；明确拒绝原文 Eq.(28)--(36) 的 n 归一化。
 - 限域采用。匹配且已适当纠错：原件的改进针对左偏区间，不能不经对 -X 变换用于负尾。现行 Σv_i 形式来自逐项 Chernoff 相乘；没有把原文有问题的 n 归一化当作定理。依据。原文的改进 Hoeffding lemma；独立和的 Chernoff 求和。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。operative preprint dependency. zero-mean interval MGF lemma and tail derivation read pp.1-3. invalid normalized sum display remains excluded。版本 arXiv:2012.03535v1 (2020)。页码或卷页 3。 [主来源](https://arxiv.org/abs/2012.03535v1)
+
 ## 2a6db5ecd388 · Ergodic theory on Galton--Watson trees: speed of random walk and dimension of harmonic measure
 
 - 原件。1995 author manuscript, 32 pp.。PDF 物理页 1, 7, 8, 13, 14, 19, 31。SHA-256 2a6db5ecd388a76224485eb74f7052d2d4482f84d7084f6ac8e0d61c93538566。
@@ -96,6 +108,10 @@
 - 原文位置。pp.7--8 Theorem 3.1；p.13 Proposition 5.1；p.14 Proposition 5.2；p.19 Theorem 8.1；p.31 Question 3。
 - 当前用法。Harmonic-measure-coding 与 stationary-law-interfaces 将其限定为 AGW stationarity/reversibility、tree-flow comparison、ergodicity 与 HARM last-exit 构造，并明确 dimension drop 的条件。
 - 限域采用。匹配：这些物理页确含所列结果；Theorem 7.1 的维数差异要求 nonuniform flow 和有限 stationary μ≪GW，不能变成一般 coding 比较。Question 3 仍是论文中的等价性问题。依据。Theorem 3.1、Propositions 5.1--5.2、Theorem 8.1、Theorem 7.1。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-harmonic-measure-coding@f7fa227180fda2590798613eb15265061ddc8c4e1ac1e1ed6f83aba87253c075,probability-stationary-law-interfaces@00107e81e814b0a48a0d8e9f8a82959fb2aa0f2a23ddbce69b2296f51726effd。
+- 处置依据。The archived manuscript was reread at physical pp.7–8 (Theorem 3.1), p.13 (Proposition 5.1), p.14 (Proposition 5.2), and pp.19–20 (Theorem 8.1 and proof). It applies only to the stated Galton–Watson/simple-random-walk harmonic-flow setup, not deterministic coding trees or arbitrary visibility flows.。版本 Lyons–Pemantle–Peres author manuscript (1994. ETDS 15 (1995)), 32 physical PDF pages.。页码或卷页 32。 [主来源](https://doi.org/10.1017/S0143385700008725)
 
 ## 318df19635eb · Moderate Deviations of Hitting Times for Trajectories of Sums of Independent and Identically Distributed Random Variables
 
@@ -105,6 +121,10 @@
 - 当前用法。H01 仅调用固定 r,t、sqrt(n)<<a_n<<n 的命中时间对数 MDP；H04 仅将 Proposition 2.2 的固定端点能量用作确定性变分步骤。
 - 限域采用。匹配：原文从 iid、μ>0、σ²>0、全实 MGF 及超指数矩假设出发，给的是 log 概率速率而非 Φ 尾比/前因子。当前对 [0,1] 无命中和路径延拓另设 gate，未作越界推广。依据。Theorem 1.4；Proposition 2.2。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33,math-h04-exact-rate-function-variance-strata@f8e5fbae4f516009a63dd2f290dd9eb239675143b131f61163914a36a3e4abbb。
+- 处置依据。Exact archive rehash and operative scope reread: Theorem 1.4 on physical pp. 2--3 supplies the iid hitting-time logarithmic MDP under its displayed moment assumptions and scale. Proposition 2.2 on pp. 3--4 is only the fixed-endpoint energy calculation. No normal relative-tail or external path-MDP proof is imported.。版本 arXiv:2311.05409v1, 9 Nov 2023 preprint。页码或卷页 9。 [主来源](https://arxiv.org/abs/2311.05409)
+
 ## 52fde473d714 · Gaussian approximation of suprema of empirical processes
 
 - 原件。arXiv:1212.6885v6 (2014), 53 pp.。PDF 物理页 1, 3, 4, 5, 7。SHA-256 52fde473d714f0b2d62e5c9a4ce9e7a4d6b84c9128029bf8387c8570c4c55dc1。
@@ -112,6 +132,10 @@
 - 原文位置。pp.3--7 Theorem 2.1 及其符号/假设。
 - 当前用法。K04 将 Theorem 2.1 限于 iid、中心、pointwise measurable、L^q 包络 q≥3、pre-Gaussian 等，并把结论表述为标量 supremum 的耦合。
 - 限域采用。匹配：该主定理的阈值、局部振荡、熵、样本包络和截断项均是结果的一部分；失败概率中出现 δ_n，并非可加到阈值。现行文字正确拒绝把它升格为全过程 sup-norm 耦合。依据。Theorem 2.1。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Published-version and cited-scope check only: the routes cite the scalar-supremum Gaussian-approximation scope with iid, measurability, q>=3 envelope, pre-Gaussianity, entropy, and error terms. They do not claim a whole-process sup-norm coupling.。版本 arXiv:1212.6885v6 (2014-08-17). published as Chernozhukov–Chetverikov–Kato, Annals of Statistics 42 (2014), 1564–1597. Local PDF is the arXiv version.。页码或卷页 53。 [主来源](https://arxiv.org/abs/1212.6885v6)
 
 ## 5f8081d7cee0 · Cramér transform of Rademacher series
 
@@ -147,6 +171,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。scoped-reference。statement。
 - 本次依据。SHA and all 15 physical pages verified. The current G05 entry already reproduces the p.3 Theorem 2.1 continuous-martingale contract, including usual filtration conditions, structural stable-subspace representation and conditional tail-mass condition, and excludes an arbitrary-tree constant-e transfer.。定位。physical pp.3, 8, 13; Theorem 2.1, Riesz representation, and vector pairing step。全卷 15 页。后续条件。Use math-g05-tree-carleson-square-function-tc-a4-audit only after supplying every theorem hypothesis; its Riesz application also needs the p.8--13 Brownian/Gundy--Varopoulos and pairing inputs.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af,math-i04-random-carleson-occupancy-llogl@f5610af55b0f6fee4e8eb2fb789c13a889581ec56bddde8962f1fa4b4c9744a6。
+- 处置依据。Exact archive rehash and Theorem 2.1 scope reread: continuous orthogonal equal-bracket martingales with the stated generalized Cauchy--Riemann and mass-martingale representation assumptions give the constant-e L2 embedding only. no deterministic-tree or LlogL transfer.。版本 arXiv:2609.39919v1, 30 Sep 2026 preprint。页码或卷页 15。 [主来源](https://arxiv.org/abs/2609.39919)
+
 ## 6c5bcc98b643 · Remarks on Pickands theorem
 
 - 原件。arXiv:0904.3832v3 (2017), 17 pp.。PDF 物理页 1, 2, 7, 13, 15。SHA-256 6c5bcc98b64321b61b1dffa9f439ab208372a0adf77367ff0a09bfa65f3598c2。
@@ -155,6 +183,10 @@
 - 当前用法。K02 保留先固定 block T、再 u→∞、再 T→∞ 的极限次序，并指出 Lemma 5 只对固定 t0 给 sufficiently-large-u。
 - 限域采用。匹配：原文的 Lemma 5 不是随 u 增长的 uniform pair bound；现行技能没有把固定 t0 量词偷换成中距索引。因此独立性和 Bonferroni 的额外要求仍应保留。依据。Lemma 5 及 double-sum 的分块估计。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Physical pp.1–2 state the stationary-Gaussian local-covariance hypotheses. pp.7, 13 and 15 give the double-sum estimates and Lemma 5 proof. Lemma 5 is only fixed-t0/sufficiently-large-u, not a uniform growing-index pair bound. both routes retain that unresolved gate.。版本 arXiv:0904.3832v3 (15 Mar 2017), 17 physical PDF pages.。页码或卷页 17。 [主来源](https://arxiv.org/abs/0904.3832)
+
 ## 6d836a3f30fb · An elementary proof of anti-concentration for degree two non-negative Gaussian polynomials
 
 - 原件。arXiv:2301.05992v1 (2023), 6 pp.。PDF 物理页 1, 2, 3, 4。SHA-256 6d836a3f30fbd5fbc4bdc37e5ae5e8b0ddd8ddf1cb4af2062b3cec5276e69d56。
@@ -162,6 +194,10 @@
 - 原文位置。p.1--2 目标与二次非负 Gaussian polynomial 规约；主界见后续定理。
 - 当前用法。K04 用相对均值、原点阈值的 sqrt(2eε) 界，并把非零 PSD 增广矩阵、Ef=tr Q>0 及退化分支写成 gate。
 - 限域采用。匹配：原文限标准 Gaussian、全局非负二次多项式；它不是任意中心 Lévy 区间估计。当前对常数/退化和严格到非严格阈值的单列处理没有超出该范围。依据。该文二次非负 Gaussian polynomial 的 anti-concentration 定理。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。operative nonzero PSD Gaussian quadratic small-ball bound。版本 arXiv:2301.05992v1 (2023)。页码或卷页 6。 [主来源](https://arxiv.org/abs/2301.05992v1)
 
 ## 75068ca1d232 · A Unified Framework for Generalized Moment Problems: a Novel Primal-Dual Approach
 
@@ -184,6 +220,10 @@
 - 原文位置。pp.4--5 Theorem 2（Z=sup|X_u| 的 concentration function）；p.7 相关推广。
 - 当前用法。K04 区分长度 ε 的 Q(Z,ε) 与半宽 ε 中心区间，并把 centered separable、Z<∞ a.s. 与 Var(Z) 条件同非中心结果分开。
 - 引用与范围相符。匹配：Theorem 2 的确对绝对上确界采用长度为 ε 的区间 concentration function，允许退化；非中心 sup X_u 的版本另有方差下界要求。依据。Theorem 2 及非中心推广。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Operative dependency: Theorem 2 and its finite-dimensional limiting proof were reread on PDF pp.4 and 13-21. the route retains the absolute-supremum, interval-length and variance distinctions.。版本 arXiv:2310.12119v1 (2023)。页码或卷页 26。 [主来源](https://arxiv.org/abs/2310.12119)
 
 ## 8656e750bc1e · New approximations for the cone of copositive matrices and its dual
 
@@ -230,6 +270,10 @@
 - 原文位置。p.1 Theorem 1.1；pp.7--10 continuous/discrete bounds；pp.13--14 Section 5 comparison statements。
 - 当前用法。K04 区分连续 density height M 与离散最大点质量，给连续小区间的 2εM 界，并禁止把 Section 5 的错误函数类/奇数阶方向字面调用。
 - 限域采用。匹配且谨慎：原件确分别处理连续与整数格点模型，单位不可混用；现行将局部四次矩代数复核同原文的全局比较/等号分类分离，避免以局部计算认证全文。依据。Theorem 1.1 及连续/离散 anti-concentration 结果；Section 5。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Physical pp.8–11 give Theorems 3.8, 4.5 and 4.6 with their proof chain for one-dimensional continuous/discrete log-concave variables. Physical pp.13–14 Section 5 literal comparison issues remain quarantined. neither route may use them without the recorded correction.。版本 arXiv:2505.05793v1 (9 May 2025), 15 physical PDF pages.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2505.05793)
 
 ## a9029e19a758 · A short simple proof of closedness of convex cones and Farkas' lemma
 
@@ -279,6 +323,10 @@
 - 当前用法。K04 uses the Lévy concentration convention, strictly positive marginal SDs with possibly singular covariance, equal/unequal-variance bounds, and the doubled-vector reduction for max |X_j|.。
 - 引用与范围相符。Supported. Theorem 3 defines L(ξ,ε)=sup_x P(|ξ−x|≤ε), assumes σ_j²>0, and gives 4ε(a_p+1)/σ in the equal-variance case. Theorem 2 explicitly allows arbitrary covariance matrices for X,Y except positive Y marginal variances. Dimension is not absent: a_p and the comparison logarithms retain p-dependence.。依据。Theorem 3 anti-concentration; Theorem 2's comparison bound requires smoothing plus Theorem 3.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef,probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。operative preprint dependency. Theorem 3 pp.8-10 and proof apparatus pp.11-20 read with half-width Levy convention retained。版本 arXiv:1301.4807v4 (2014-04-13)。页码或卷页 22。 [主来源](https://arxiv.org/abs/1301.4807v4)
+
 ## 014c6d4facfe · Stationary Equilibria of Mean Field Games with Finite State and Action Space
 
 - 原件。local 35-page manuscript dated 20 Sep 2019。PDF 物理页 1。SHA-256 014c6d4facfe99ec2a09455111c1f552f2da290af338ab5d70f97b871a963a4b。
@@ -310,6 +358,10 @@
 - 当前用法。The stochastic-geometry skill lists this file as method-source G22.01 only.。
 - 背景或历史记录。Identity is supported; the current line carries no theorem-level use to audit. Do not infer a general localization result from this inventory entry.。依据。None used by the current cited line.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。citation-only: formal publication identity and Poisson–Voronoi asymptotic-statistics context confirmed. no designated dependency proof is used.。版本 Bernoulli 22(4) (2016), 2372–2400, DOI 10.3150/15-BEJ732. local copy arXiv:1503.08963v2。页码或卷页 31。 [主来源](https://doi.org/10.3150/15-BEJ732)
+
 ## 03dcce364c99 · Using TPA to count linear extensions
 
 - 原件。arXiv:1010.4981v2, 30 Jun 2017, 17 physical pages。PDF 物理页 5, 8, 10, 11。SHA-256 03dcce364c99c2f7d16ac2ff6d6199f5356588b6b9a61c0b459775264509da60。
@@ -330,6 +382,10 @@
 - 当前用法。G04 distinguishes the continuous weak L²(A1) endpoint, Walsh strong result, even radially decreasing-weight strong result, and f/Ω-dependent sparse families.。
 - 引用与范围相符。Supported. Theorems A–C require pairwise-disjoint frequency intervals and compactly supported L² input; Theorem A is weak L²(w), not a general strong endpoint. Theorem D is Walsh/dyadic, while Theorem E has the even radially decreasing A1 restriction. Sparse collections are asserted for each f and Ω.。依据。Theorems A–E, with local orthogonality and sparse domination; no arbitrary-tree transfer is supplied.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。The exact archived preprint was rehashed and read at physical pp.2–3 (Theorems A–C) and pp.13–20 (the sparse-domination construction and proof). It supports only pairwise-disjoint intervals, compactly supported L2 input, and the stated weighted ranges. the installed route retains those gates.。版本 arXiv:2308.01442v3 (18 Sep 2024), 28 physical PDF pages.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2308.01442)
+
 ## 04423f7ad07c · Lectures on the Poisson Process
 
 - 原件。Last–Penrose author-book version dated 21 Aug 2017, 305 physical pages。PDF 物理页 1。SHA-256 04423f7ad07ca1d07178c307c14558df7d6a309519759a4229396c11945d9c3e。
@@ -337,6 +393,10 @@
 - 原文位置。PDF p.1 title, authors and date.。
 - 当前用法。The stochastic-geometry skill records this as method-source G24.01 only.。
 - 背景或历史记录。Identity is supported; this row is bibliographic context rather than an active result invocation.。依据。None used by the current cited line.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Rehashed and checked book identity plus the cited Chapter 4 scope (physical pp. 38–49). The Mecke/factorial identities retain s-finite intensity, measurability and deletion conditions, and do not supply cover concentration or fixed-k transfer.。版本 Last–Penrose, Lectures on the Poisson Process, Cambridge University Press (2017), DOI 10.1017/9781316104477. local author book 305 physical pages.。页码或卷页 305。 [主来源](https://doi.org/10.1017/9781316104477)
 
 ## 04672953a3d2 · Optimal transport of vector measures
 
@@ -349,6 +409,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
 - 处置依据。Definition (12) and Proposition 1 use vector-valued measures and difference of vector marginals. The route correctly excludes a transfer to nonnegative probability couplings or later vector KR duality without its Polish and first-moment assumptions.。版本 arXiv:2108.07201v1, 16 Aug 2021.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2108.07201v1)
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。Vector-measure transport has a different signed/vector plan class and its KR duality is context only. it is not a certificate for a positive-marginal, conditional, or martingale coupling.。版本 Archived arXiv:2108.07201v1 (16 Aug 2021). no formal-version claim is used by the current route.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2108.07201v1)
 
 ## 0491c5825f87 · The BK inequality for pivotal sampling a.k.a. the Srinivasan sampling process
 
@@ -372,6 +436,10 @@
 - 原文位置。PDF pp.3–4 Conditions (C1)–(C2) and Theorem 1.。
 - 当前用法。The recursive-trees skill uses the fixed-d d-ary increasing-tree additive-functional CLT and keeps its toll/variance gates.。
 - 引用与范围相符。Supported. Theorem 1 requires fixed d≥2, bounded toll (or the source's explicit relaxation), the summability/decay condition (C2), and σ≠0 to state the normalized CLT. It does not automatically transfer to another tree class or an arbitrary nonadditive statistic.。依据。Theorem 1; its general-toll proof uses finite-support approximation/truncation, not moment induction alone.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Published version and cited scope rechecked at physical pp. 3-4. Theorem 1 is confined to fixed d-ary increasing trees with its toll conditions C1-C2 and nonzero asymptotic variance. no proof reread or transfer to another tree class is claimed.。版本 Complete 16-page author manuscript. Published full version: Combinatorics, Probability and Computing 28(4) (2019), 618-637, DOI 10.1017/S0963548318000585.。页码或卷页 16。 [主来源](https://doi.org/10.1017/S0963548318000585)
 
 ## 0536851fddb6 · User-Friendly Tail Bounds for Sums of Random Matrices
 
@@ -451,6 +519,10 @@
 - 原文位置。PDF p.3 Assumptions 1–2; p.5 Assumption 2* and martingale construction.。
 - 当前用法。I01 uses this only as a guard: its stationary-increment construction does not supply the skill's incrementwise conditional Bernstein/moment assumptions.。
 - 引用与范围相符。Supported. The source assumes a global exponential-limit condition q=lim E exp(−θS_n) and two-sided or one-sided limiting conditions on cylinder events; it constructs a Wald-type martingale from those. It does not state the cited per-increment centering or p!v_kc^(p−2)/2 bound.。依据。Assumption 1 plus Assumption 2 or 2*; Radon–Nikodym construction of V_k.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。scope guard for stationary-increment change of measure。版本 arXiv:1006.4465v1 (2010)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1006.4465v1)
 
 ## 078f65ff156d · Occupation-Measure Mean-Field Control: Optimization over Measures and Frank-Wolfe Methods
 
@@ -555,6 +627,10 @@
 - 当前用法。随机递归树深度 profile 的归一化递推、独立 U 的平滑变换及 Zolotarev 收缩路线；仅在指定 alpha/矩阶门槛下使用。
 - 限域采用。摘要给出 alpha∈[0,e) 的分布收敛与矩收敛范围；第12–13页明确 Ms(1) 和 s-alpha^(s-1)>0 的收缩门槛，并把 Theorem 4 限在 0<alpha<e。现有范围限制与原文相符，不支持未加条件的高阶矩或临界结论。依据。Proposition 1、Theorem 4 及其系数收敛/度量估计。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Published-version and cited-scope check only: the route cites the recursive-tree profile contraction mechanism only under the stated alpha and moment gates, including s-alpha^(s-1)>0. It does not transfer boundary or unrestricted high-moment conclusions.。版本 40-page author manuscript dated 2005-08-11. publication metadata: Algorithmica 46 (2006), 367–407, DOI 10.1007/s00453-006-0109-5. No pagination identity claim.。页码或卷页 40。 [主来源](https://web.math.nccu.edu.tw/mfuchs/profile_of_random_recursive_trees.pdf)
+
 ## 0ffaa6bbd1b4 · Some Hoeffding- and Bernstein-type Concentration Inequalities
 
 - 原件。arXiv:2102.06304v4, 23 Jun 2021, 15页。PDF 物理页 1, 2。SHA-256 0ffaa6bbd1b43f47f0b4dc3fa9115d42e0c4ec830bd9e1acd23231062e85e334。
@@ -562,6 +638,10 @@
 - 原文位置。第1页摘要与引言；第2页条件中心化版本定义。
 - 当前用法。作为独立变量函数的 Hoeffding/Bernstein 型集中不等式的限定来源。
 - 限域采用。原文将结论限定为独立变量及条件版本的次高斯/次指数假设，并称主结果为 Theorems 3.1–3.3；不能由篇首信息移除这些尾部和独立性条件。依据。文中 Theorems 3.1–3.3（未在本次作完整证明复核）。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Physical pp. 2–4, especially Theorems 3.1–3.3, were reread for independent-coordinate one-sided concentration under the stated psi-norm replacement hypotheses. The route does not use the paper’s disputed printed Theorem 4.6 constants or extend these inequalities beyond product inputs.。版本 arXiv:2102.06304v4 (2021-06-23), 15-page preprint.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2102.06304v4)
 
 ## 10c86700fd49 · MaxWeight Scheduling: Asymptotic Behavior of Unscaled Queue-Differentials in Heavy Traffic
 
@@ -965,6 +1045,10 @@
 - 当前用法。concentration-chaining records generic-chaining use.。
 - 限域采用。可作限缩来源：Theorem 2.5 upper bound needs centered sub-Gaussian increments; two-sided Theorem 5.1 is Gaussian with canonical metric. Local file is a conversion, not independently verified as journal VOR.。依据。Theorems 2.5 and 5.1; lower proof invokes external Sudakov minoration and Gaussian concentration.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。operative generic-chaining upper and Gaussian-only two-sided bounds。版本 Talagrand author-hosted DVI conversion (1996). journal DOI 10.1214/aop/1065725175。页码或卷页 69。 [主来源](https://doi.org/10.1214/aop/1065725175)
+
 ## 2613283e8195 · Sharp Anti-Concentration Inequalities for Extremum Statistics via Copulas
 
 - 原件。arXiv:2502.07699v2 (1 Aug 2025), 25-page local copy。PDF 物理页 1, 5, 9, 10, 16, 17, 18, 25。SHA-256 2613283e8195a4db872c3f47d987db4141a995614a287f4342077096a4fb5c70。
@@ -973,6 +1057,10 @@
 - 当前用法。concentration-chaining records extremum anti-concentration source; K04 also indexes it.。
 - 限域采用。匹配。无依赖限制的 exact extrema require common marginal and arbitrary copula; improved formula needs convex copula diagonal. It is an interval probability for maxima, not a generic small-ball/tail result.。依据。Theorems 1--2; Lemma 2 supplies Gaussian diagonal-convexity.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Operative dependency: Theorem 1 and its quantile-transform proof were reread on PDF pp.5 and 15-16. use remains restricted to its common-marginal/copula hypotheses.。版本 arXiv:2502.07699v2 (1 Aug 2025)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2502.07699)
+
 ## 27021479534b · On the rate of convergence in the Hall--Janson coverage theorem
 
 - 原件。arXiv:2405.16461v1 (2024), 21 pages。PDF 物理页 1, 2。SHA-256 27021479534ba3190cefe8da3ece57299191a468886cdf7a9df9d425aecc9686。
@@ -980,6 +1068,10 @@
 - 原文位置。p.1 abstract; p.2 Theorems 1.1--1.2。
 - 当前用法。stochastic-geometry-localization currently records source identity only.。
 - 背景或历史记录。身份匹配。Theorem 1.2 concerns a spherical Poisson Boolean model, d≥2 and finite 2d moment with a stated scaling; no current line invokes it as a general localization theorem.。依据。Hall--Janson coverage theorem and Penrose--Yang rate theorem.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。citation-only: Hall--Janson coverage-rate preprint identity and cited localization context only. no coverage theorem interface adopted。版本 arXiv:2405.16461v1 (2024)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2405.16461)
 
 ## 279021990bba · A limit theorem for scaled vacancies of the Boolean model
 
@@ -1449,6 +1541,10 @@
 - 当前用法。math-m01 仅用此文警示：其可度量/exposed-point 讨论不能代替一般 Krein–Milman；有限维 Carathéodory 由技能内独立证明。
 - 引用与范围相符。原文摘要和 p.2 均把 Krein–Milman 放在 Hausdorff locally convex compact convex 框架，并讨论 Φ/exposed/extreme 点；当前的限制性表述正确。依据。经典 Krein–Milman（原文回顾/外引）及本文的紧可度量 Φ-凸框架。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-m01-convex-hull-extreme-points@45f1a214ba9533bd365f02dfcd1137b3c9a629795fa48670cab75e3a2597245e。
+- 处置依据。compact-metrizable Krein--Milman scope guard。版本 arXiv:1604.08473v4 (2016)。页码或卷页 17。 [主来源](https://arxiv.org/abs/1604.08473v4)
+
 ## 3da1b59567d3 · Contributions of Issai Schur to Analysis
 
 - 原件。arXiv:0706.1868v1 (2007), local 99-page survey dated 2018。PDF 物理页 1, 16, 17, 25, 26。SHA-256 3da1b59567d35c369b08b47af042b7ab0a2b8ae98e4198d35d6edddb3f922118。
@@ -1569,6 +1665,10 @@
 - 当前用法。当前 nonlinear-law-dynamics 仅将其列为 exact PDF；没有把 contraction method 激活成通用动力系统收敛结论。
 - 背景或历史记录。题名/作者与递归算法 contraction method 相符；版本和可转移假设未在当前条目声明。依据。该方法所需概率度量、递归分布方程和收缩常数条件。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。Rehashed local author manuscript and checked the published citation and active affine-RDE scope. The cited contraction requires centered iid P2 children independent of the coefficient/toll family and the stated L2 coefficient contraction. it is not a generic nonlinear law-map theorem.。版本 Rösler–Rüschendorf author-hosted 35-page manuscript. published Algorithmica 29 (2001), 3–33, DOI 10.1007/BF02679611. typesetting equivalence not claimed.。页码或卷页 35。 [主来源](https://doi.org/10.1007/BF02679611)
+
 ## 4576c62fc80b · Counting Linear Extensions: Parameterizations by Treewidth
 
 - 原件。Algorithmica 81 (2019), 1657–1683, 27 pages。PDF 物理页 1, 2, 24。SHA-256 4576c62fc80b4819b35f5a415945d90eb58211f7ab75906c3a524a023ed26127。
@@ -1615,6 +1715,10 @@
 - 当前用法。当前 nonlinear-law-dynamics 仅记录精确 PDF。
 - 背景或历史记录。摘要确为有限维 simplex 上 quadratic stochastic Volterra operators 的 regularity/transitivity/ergodic-principle equivalence；无当前一般化调用。依据。有限维 simplex 与 Volterra 型算子定义。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。citation-only: quadratic stochastic Volterra-operator preprint identity and context only. no regularity/transitivity theorem interface adopted。版本 arXiv:1111.3101v1 (2011-11-14)。页码或卷页 5。 [主来源](https://arxiv.org/abs/1111.3101)
+
 ## 4bf4c1435b29 · Large Ball Probabilities, Gaussian Comparison and Anti-Concentration
 
 - 原件。arXiv:1708.08663v2 (7 Mar 2018), 27 pages。PDF 物理页 1, 2, 3。SHA-256 4bf4c1435b29fffb5f49e8dc8e10af4eb09ee35c2e58d5ac9df84c78f54dea41。
@@ -1622,6 +1726,10 @@
 - 原文位置。p.1 abstract; p.2 comparison/anti-concentration overview; p.3 application setup。
 - 当前用法。probability-concentration-chaining 当前列为 P022 scoped-use source，而非无条件 Gaussian anti-concentration 黑箱。
 - 限域采用。摘要说明 Hilbert Gaussian large-ball comparison及 squared-norm anti-concentration；具体界依赖 Gaussianity、covariance/mean/norm条件，当前 sources 表未激活一个可复用常数。依据。文中相应 Gaussian comparison 和 Theorem 2.6/2.7 的条件。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。The paper’s Hilbert-space Gaussian ball comparison depends on covariance nuclear-norm, shift, and effective-rank conditions. It is not a general concentration/chaining theorem and no unconditional installed transfer is made.。版本 arXiv:1708.08663v2 (7 Mar 2018), 27 physical PDF pages.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1708.08663)
 
 ## 4c3fe3f31e76 · Pathwise Uniqueness for Two Dimensional Reflecting Brownian Motion in Lipschitz Domains
 
@@ -1994,6 +2102,10 @@
 - 当前用法。math-h05 两处将其限于 indicator、0<k<βn、所有 k 子集的联合全1概率，并注明 k=(β−α)n/(1−α) 的可行性与不能只用边际或 pairwise 信息。
 - 引用与范围相符。匹配：p.1 的主不等式正是对子集联合概率的平均；同页给出 k=(β−α)n/(1−α) 时的 KL 上界。原文也要求该 k 为整数，故现行取整警告恰当。依据。原文未编号主定理（p.1）及 p.2 的组合计数证明。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Operative limited dependency: theorem assumptions and proof were reread on PDF pp.1-2. the route retains its all-k-subsets joint-success condition and integer-k gate.。版本 arXiv:1403.7739v1 (30 Mar 2014)。页码或卷页 2。 [主来源](https://arxiv.org/abs/1403.7739)
+
 ## 64ed4de138de · Gaussian limits for random geometric measures
 
 - 原件。Electronic Journal of Probability 12 (2007), Paper 35, pp.989–1035。PDF 物理页 1, 2, 47。SHA-256 64ed4de138decfdb5434ac7ce148767b23d1d25bced231dd77f5e2a67603825f。
@@ -2014,6 +2126,10 @@
 - 当前用法。math-h01 两处把 Theorem 1.4 限于经典 ±1 Curie–Weiss 的 β=1,h=0、Wn=Sn/n^(3/4)、0≤x≤n^(1/12)、四次指数极限密度及其一阶修正。
 - 引用与范围相符。匹配：p.3 明载这些模型、尺度、范围、p1/p2/G 和 C(x^12+n^(1/3))/n 相对尾误差；p.4 也说明范围从 n^(1/6) 改为 n^(1/12)。未发现正态替换或常数数值化。依据。Theorem 1.4（并以 Corollary 1.5 作为同范围交叉检查）。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。operative preprint dependency. Theorem 1.4 pp.3-4 and proof pp.6-11 read。版本 arXiv:1709.04267v2 (2017-10-30)。页码或卷页 12。 [主来源](https://arxiv.org/abs/1709.04267v2)
+
 ## 652734627ed9 · Permutations without long or short cycles
 
 - 原件。Electronic Notes in Discrete Mathematics 49 (2015), pp.153–158, 6 pages。PDF 物理页 1, 2, 4, 5, 6。SHA-256 652734627ed909416ad593875417ed470ca5ff19a91ca1265e4661a2ccc00def。
@@ -2023,6 +2139,10 @@
 - 证据待查。匹配且正确保留门槛：p.4 陈述 Theorem 0.5 及其范围和 TV 公式，但文字明确把证明细节留待其他场合；现行条目已标明“states but does not prove”和不作 scoped method use。依据。Theorem 0.5 的陈述；其决定性渐近证明未在该6页 proceedings 文本中核验。
 - 复核记录。2026-11-26T18:11:16+08:00。citation。citation。
 - 本次依据。The proceedings article states the uniform-permutation/independent-Poisson TV formula, but explicitly defers proof details. It remains a correctly scoped citation only, with no transferable method credit.。定位。PDF p.4, Theorem 0.5 and the statement that proof details will be discussed elsewhere.。全卷 6 页。后续条件。An actual proof source or an independent reconstruction of Theorem 0.5 is required for method use.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。citation-only: formal publication identity and long/short-cycle permutation asymptotic context confirmed. no dependency claim admitted.。版本 Electronic Notes in Discrete Mathematics 49 (2015), 153–158, DOI 10.1016/j.endm.2015.06.023。页码或卷页 6。 [主来源](https://doi.org/10.1016/j.endm.2015.06.023)
 
 ## 66ba88e13a42 · Concentration of Lipschitz functionals of determinantal and other strong Rayleigh measures
 
@@ -2133,6 +2253,10 @@
 - 当前用法。probability-concentration-chaining sources.md:32 登记 Roman Vershynin 2026、2nd-edition prepublication、341页和 Chapter 2 已取得。
 - 引用与范围相符。匹配：p.1 明载第二版预出版日期，p.57 为 Chapter 2 收束页，p.341 为末页；本行只作书目与 scoped-card 索引，没有把教材内的结论超出各自假设地调用。依据。仅供来源版本与阅读范围记录。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。edition and cited Chapter 2 availability only. no new theorem transfer。版本 2nd-edition prepublication (2026-10-23)。页码或卷页 341。 [主来源](https://doi.org/10.1017/9781009490672)
+
 ## 6bf59d792cd3 · Conditional negative association for competing urns
 
 - 原件。arXiv:1001.0610v1 (2010-01-05), 19 pages。PDF 物理页 1, 2, 19。SHA-256 6bf59d792cd35b3520601c6341ad3548d30c8a93c0f7e541ec93e5e4e83aa2e2。
@@ -2159,6 +2283,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
 - 处置依据。Rehashed the local preprint and reread Assumptions 2.1, 2.2, 2.4 and Theorems 2.5-2.6 on physical pp.5-6. The route retains closed convex characteristics, the displayed uniform characteristic and small-jump bounds, and a nonnegative measurable lower-semicontinuous theta-convex cost. It does not substitute for static Kantorovich duality outside these hypotheses.。版本 Hou--Liu, arXiv:2606.27078v1, 27 physical PDF pages.。页码或卷页 27。 [主来源](https://arxiv.org/abs/2606.27078)
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。Reread Theorems 2.5--2.6 and their proof interface on pp. 5--7: closed convex Theta, bounded characteristics, small-jump uniform integrability, and nonnegative jointly lower-semicontinuous convex characteristic cost give lower semicontinuity, the displayed endpoint-potential duality, and finite-value primal attainment. D01 keeps those gates. the finite conditional-martingale tool does not invoke this path-space theorem.。版本 Local arXiv:2606.27078v1 (26 Jun 2026).。页码或卷页 27。 [主来源](https://arxiv.org/abs/2606.27078v1)
 
 ## 6d4d2eaa2dd4 · Verification methods: Rigorous results using floating-point arithmetic
 
@@ -2192,6 +2320,10 @@
 - 当前用法。probability-nonlinear-law-dynamics sources.md:217 仅登记精确 PDF 文件名和 SHA。
 - 背景或历史记录。身份匹配：p.1 题名、作者、期刊、页码与摘要中的有限方差/尾部条件下弱极限主题均可核对；现行行没有采用该弱稳定定理。依据。无现行定理依赖。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。Citation route only: published weak-stability result for centred quadratic stochastic operators identified. no dependency promotion.。版本 Bartoszek, Domsta and Pułka, Bulletin of the Malaysian Mathematical Sciences Society 42 (2019), 1813–1830。页码或卷页 18。 [主来源](https://doi.org/10.1007/s40840-017-0575-8)
+
 ## 70fa02375213 · BK-type inequalities and generalized random-cluster representations
 
 - 原件。arXiv:1203.3665v1 (2012-03-16), 31 pages。PDF 物理页 1, 2, 3, 31。SHA-256 70fa02375213cfff442822976b05ebae8c5dff03824ee937d05a1617197247d2。
@@ -2215,6 +2347,10 @@
 - 当前用法。probability-nonlinear-law-dynamics sources.md:136 仅登记精确 PDF 和 SHA。
 - 背景或历史记录。身份匹配：p.1 的题名、作者、v1 和摘要均与文件一致；现行行没有把有限维 simplex 上的 doubly stochastic QSO 结论推广成一般非线性律动力学结论。依据。无现行定理依赖。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。formal publication identity and existing citation scope only. this pass does not equate the preprint layout with the published text.。版本 Mukhamedov–Akin–Temir, Linear Algebra and its Applications 432 (2010), 24–35, DOI 10.1016/j.laa.2009.07.002. archive file is arXiv:0802.1100v1, 18 physical pages.。页码或卷页 18。 [主来源](https://doi.org/10.1016/j.laa.2009.07.002)
+
 ## 7366d2107b76 · A limit theorem for “quicksort”
 
 - 原件。RAIRO Informatique théorique et applications 25(1) (1991), pp.85–100。PDF 物理页 1, 2, 17。SHA-256 7366d2107b761d254b8b1cfe697f9ddb9501836e2054b6c8f2c9b4d0cb765bbb。
@@ -2222,6 +2358,10 @@
 - 原文位置。p.1 archive masthead; p.2 abstract; p.17 conclusion.。
 - 当前用法。probability-nonlinear-law-dynamics sources.md:163 仅登记精确 PDF 和 SHA。
 - 背景或历史记录。身份匹配：p.2 给归一化比较次数的弱收敛和不动点表征，p.17 概括有限指数矩；现行行没有把它作为一般二次随机算子收敛的定理依据。依据。无现行定理依赖。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。citation-only: formal article identity and Quicksort fixed-point limit-law context confirmed. no dependency claim admitted.。版本 RAIRO. Informatique théorique et applications 25(1) (1991), 85–100。页码或卷页 17。 [主来源](https://www.numdam.org/item/ITA_1991__25_1_85_0/)
 
 ## 7455ec6265b6 · Labyrinth dimension of Brownian trace
 
@@ -2334,6 +2474,10 @@
 - 当前用法。I03 技能明确把它列为固定阶 Rademacher chaos 的终端第四矩/最大 influence 正态逼近来源，并警告它不是 Doob 或后缀最大值比较来源。
 - 引用与范围相符。摘要与抽查页均为该类 terminal normal approximation；现行文本没有从它推出 Doob 不等式，反而明确排除这种迁移，故相符。依据。固定 chaos 阶数、独立 Rademacher 序列、归一化核及最大 influence 条件。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。Identity and the paper's actual fourth-moment/influence theorem and proof were checked at pp.4 and 27-37. the route correctly treats it as non-Doob, non-suffix-comparison context.。版本 arXiv:1706.00751v3 (9 Oct 2017)。页码或卷页 40。 [主来源](https://arxiv.org/abs/1706.00751)
+
 ## 7904edb8619a · Negative dependence in sampling
 
 - 原件。local 19-page paper; active register gives no bibliographic version。PDF 物理页 1, 10。SHA-256 7904edb8619ad4b3d30aa38ddeaa2d4d47298fe3c645a92e18250b7128c1d2cd。
@@ -2386,6 +2530,10 @@
 - 原文位置。Definition 1 p.9; Theorem 1 pp.12–13; proof pp.14–17。
 - 当前用法。浓缩/chaining 技能用其 sub-psi 非负超鞅的统一时间直线越界上界。
 - 引用与范围相符。已核对 sub-psi 是 (S,V) 对及 Theorem 1 的 line-crossing 形式；现行卡片正确要求另行构造超鞅，不将停止时刻语言当作条件替代。依据。适应过程、非减 V、对每个 lambda 的非负超鞅支配及正确 l0/psi 参数域。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Published-source version and cited scope checked: the retained interface is the nonnegative-supermartingale time-uniform line-crossing framework with its stated filtration and variance-process conditions. no unconditional concentration transfer.。版本 arXiv:1808.03204v8 dated 17 Dec 2025. DOI 10.1214/18-PS321。页码或卷页 63。 [主来源](https://doi.org/10.1214/18-PS321)
 
 ## 7d0d3b07266e · Homogeneous Multivariate Polynomials with the Half-Plane Property
 
@@ -2494,6 +2642,10 @@
 - 原文位置。abstract and equation setup。
 - 当前用法。非线性 law-dynamics 技能把它列作 smoothing/weighted-branching 的比较材料，并明确没有 A121/A122 的分布递推接口。
 - 背景或历史记录。摘要确为 W = sum T_j W_j + C 的随机不动点方程及其所有解分类；现行未把它误作 rank-selection 的外层 law map 定理。依据。确定或给定权重的加权 branching 方程、独立子变量和文中的乘法群条件。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。Rehashed and checked journal version/cited fixed-law scope. The Gaussian classification remains restricted to deterministic signed weights with sup|Tj|<1, sum Tj²=1 and the stated mean condition, not random-coefficient or stable-law transfers.。版本 Alsmeyer–Rösler, Electronic Journal of Probability 11 (2005), paper 2, 27–56. record date 26 Jan. 2006. local journal PDF 30 physical pages.。页码或卷页 30。 [主来源](https://doi.org/10.1214/EJP.v11-296)
 
 ## 81d9c45efed6 · A simple method to find all solutions to the functional equation of the smoothing transform
 
@@ -2620,6 +2772,10 @@
 - 当前用法。concentration-chaining 只作 scoped-use 文献登记。
 - 限域采用。原文处理 Markov/HMM/Markov tree 的几何遍历与 η-mixing 系数下的浓度、DKW 型和 uniform Chernoff 界；不是独立样本或任意依赖链的无条件界。依据。需验证过程的几何遍历/混合假设及所用函数类，常数依赖相应结构参数。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Scoped context only. The source concerns Markov, HMM, and Markov-tree concentration under its geometric-ergodicity or eta-mixing assumptions. it is not an unconditional bound for arbitrary dependence.。版本 arXiv:1207.4678v2, 5 Dec 2013. Local PDF is dated 22 May 2018.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1207.4678)
+
 ## 89b06ed0b40f · Cramér’s Moderate Deviations for Martingales with Applications
 
 - 原件。arXiv:2204.02562v2 (14 Sep 2022)。PDF 物理页 1, 2。SHA-256 89b06ed0b40f2292d5f6500358000b4baeb4bf5e4eca84cbe9aa98bae584c131。
@@ -2628,6 +2784,10 @@
 - 当前用法。concentration-chaining 将其作为 martingale moderate-deviation 的 scoped source。
 - 限域采用。摘要明确研究鞅差、可预测二次变差归一化/总方差标准化，并要求 conditional Bernstein 条件；这不支持一般鞅或固定有限样本的正态近似。依据。适用性取决于原文的条件 Bernstein 假设、方差归一化误差与适用 x 区间。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Published-version and cited-scope check only: the route records martingale moderate deviations under conditional Bernstein and bracket hypotheses, with the source normalization and range retained. It does not use the defective printed Corollary 2.2 min-scale formulation.。版本 Local arXiv:2204.02562v2 (2022-09-14), 36 pages. published Annales de l’Institut Henri Poincaré B 60 (2024), 2046–2074, DOI 10.1214/23-AIHP1372. No page-by-page identity claim.。页码或卷页 36。 [主来源](https://doi.org/10.1214/23-AIHP1372)
+
 ## 8a91f5e68bbf · Pólya urns via the contraction method
 
 - 原件。author manuscript dated 9 Aug 2021。PDF 物理页 1, 2。SHA-256 8a91f5e68bbff5afb750581b6f59552684c5a80268215f1ee4aff914106339f5。
@@ -2635,6 +2795,10 @@
 - 原文位置。摘要与§1。
 - 当前用法。nonlinear-law-dynamics 目前只登记 exact PDF。
 - 背景或历史记录。原文用随机根树嵌入和递归分布方程的 contraction method 分析有限颜色 Pólya urn 的极限律；未见条目层面的具体可调用结论。依据。任何迁移须逐一核对 replacement matrix、嵌入和所选 probability metric。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。citation-only: Pólya-urn contraction-method source identity and cited setting only. no contraction theorem interface adopted。版本 Knape--Neininger, Combinatorics, Probability and Computing 23 (2014), 1148--1186, DOI 10.1017/S0963548314000364. local author-PDF date discrepancy not treated as version equivalence。页码或卷页 39。 [主来源](https://doi.org/10.1017/S0963548314000364)
 
 ## 8ae2d5ff87c5 · Algebraic Certificates for the Truncated Moment Problem
 
@@ -2710,6 +2874,10 @@
 - 当前用法。J04 限定使用 Banach-valued compensated Poisson integral 的矩界，且明确排除随机强度补偿、一般随机 Fubini 与退出结算。
 - 引用与范围相符。已核对 p.8–12 的 type/cotype 单侧界与 p.16 的 UMD Poisson integral 等价；其条件确为简单适应过程、确定 σ-有限 Poisson 强度，UMD 结论还要求 1<p<∞。当前范围描述与原文一致。依据。调用必须保留 Banach 空间的 martingale type/cotype 或 UMD 前提、p 范围、简单适应性和确定强度。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。Dependency rechecked at physical pp. 8-12 and 16: Theorems 2.11 and 2.13 give the stated martingale type/cotype one-sided bounds, while Theorem 4.5 gives the UMD equivalence for simple adapted integrands and deterministic sigma-finite intensity. Random intensity, general stochastic Fubini, and exit settlement remain excluded.。版本 arXiv:1307.7901v1, 30 Jul 2013.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1307.7901)
+
 ## 8e8ce284efa1 · Brownian Couplings, Convexity, and Shy-ness
 
 - 原件。arXiv:0809.4682v3 (25 Nov 2009)。PDF 物理页 1, 2。SHA-256 8e8ce284efa1542db9be62047ed73d6842e5049abe57cff14eac05975e3df28d。
@@ -2744,6 +2912,10 @@
 - 当前用法。concentration-chaining 作为 scoped source 登记该文。
 - 限域采用。结果针对 iid 随机环境下超临界 BPRE 的 log(Z_{n+n0}/Z_{n0})，并对 n0 一致；不能迁移为一般鞅、一般分枝过程或任意链的 Cramér 界。依据。需满足原文 BPRE、超临界性、环境矩条件及归一化条件。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。model-specific BPRE moderate-deviation boundary。版本 arXiv:2002.00310v1 (2020)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2002.00310v1)
+
 ## 90ef44bf9059 · Path Coupling: A Technique for Proving Rapid Mixing in Markov Chains
 
 - 原件。FOCS 1997 conference paper (9-page scan)。PDF 物理页 1, 2。SHA-256 90ef44bf9059c6b053cc463d74665ef920312d8ac6d21f57c603cca139d7f0ef。
@@ -2764,6 +2936,10 @@
 - 当前用法。concentration-chaining 将其作为 Gaussian convex concentration 的 scoped source。
 - 限域采用。原文的反向（至常数）Gaussian tail 下界针对凸 L-Lipschitz 函数，并以 √Var(f)≥αL 等条件控制常数；不是任意 Lipschitz 函数的双边精确尾界。依据。须保留标准 Gaussian 测度、凸性、Lipschitz 常数和方差非退化门槛。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Operative dependency: Theorem 1.1, Theorem 2.8 and their proof chain were reread on PDF pp.3-8. the route retains the convexity and Lipschitz hypotheses.。版本 arXiv:1706.09446v1 (2017)。页码或卷页 14。 [主来源](https://arxiv.org/abs/1706.09446)
+
 ## 93263a5a09dc · Reflection Couplings and Contraction Rates for Diffusions
 
 - 原件。arXiv:1305.1233v4 (19 Oct 2015)。PDF 物理页 1, 2。SHA-256 93263a5a09dcf2409f2483c6196042296c2c14fd47d8643ba5e35209ef7be634。
@@ -2783,6 +2959,10 @@
 - 原文位置。摘要与§I。
 - 当前用法。J02 仅参照其状态依赖 killing rate 下的 Ito diffusion generator，并明说不推出跳核 Duhamel/首跳恒等式。
 - 引用与范围相符。原文确研究具有空间依赖 k(x) 的扩散、存活/杀死分布约束与 Doob/大偏差式条件化；与技能的“邻近而非跳过程证明”定位一致。依据。只能用于连续扩散加 killing rate 的生成元/条件化框架；跳核、首跳分解需独立来源。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Identity and the state-dependent diffusion-with-killing generator were checked on PDF pp.1-4. it remains adjacent evidence, not a proof of the route's jump-kernel Duhamel or first-jump formula.。版本 arXiv:2204.05607v2 (24 Jun 2022)。页码或卷页 30。 [主来源](https://arxiv.org/abs/2204.05607)
 
 ## 93774aa86f61 · Solutions to Recursive Distributional Equations for the Mean-field TSP and Related Problems
 
@@ -2857,6 +3037,10 @@
 - 当前用法。`math-j02-killed-process-duhamel-first-jump` uses it only as a boundary warning: its lifetime decomposition is limited to the symmetric Dirichlet-form framework and does not yield the skill's jump-kernel Duhamel or first-jump identities.。
 - 限域采用。Match. The abstract explicitly works with a regular symmetric Dirichlet form and predictable versus totally inaccessible lifetime parts. It supports the warning, not a general killed jump-process transfer.。依据。The paper's lifetime decomposition/SCI–EK characterization in its symmetric Dirichlet-form setting.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The symmetric-Dirichlet-form framework and Theorem 2.10 on physical pp.14–16 were checked. Its predictable/totally-inaccessible lifetime decomposition does not establish the route’s general jump-kernel Duhamel or first-jump identities, so it remains an explicitly nontransferable neighboring source.。版本 arXiv:2406.15974v1 (23 Jun 2024), 29 physical PDF pages.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2406.15974)
+
 ## 9796c9d060bc · Minimal zeros of copositive matrices
 
 - 原件。arXiv:1401.0134v4 (2014-06-08); PDF title-page date 2018-08-16。PDF 物理页 1, 2。SHA-256 9796c9d060bcda403f055d6edad00d4e8c1fffdd65ccdbcc435247b313d98a1e。
@@ -2864,6 +3048,10 @@
 - 原文位置。physical p.1 title, version banner, abstract。
 - 当前用法。`probability-optimization-certificates` cites the exact PDF in its source register; no result about minimal zeros is asserted at the cited line.。
 - 背景或历史记录。Match. The register correctly preserves both the arXiv-v4 banner and the later title-page date as distinct artifacts.。依据。No active theorem dependency at the cited line.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。citation-only: formal publication identity and minimal-copositive-zero context confirmed. no designated dependency proof is used.。版本 Linear Algebra and its Applications 459 (2014), 154–174, DOI 10.1016/j.laa.2014.07.004. local copy arXiv:1401.0134v4。页码或卷页 14。 [主来源](https://doi.org/10.1016/j.laa.2014.07.004)
 
 ## 9873072d1f93 · Singular Perturbations of Nonlocal HJB Equations in Multiscale Stochastic Control
 
@@ -2964,6 +3152,10 @@
 - 当前用法。`probability-stochastic-geometry-localization` records this 50-page source under G22.03, without stating a coverage theorem in the cited line.。
 - 背景或历史记录。Identity matches. The registry entry alone does not identify which theorem or hypothesis is imported, so cannot substantiate a more specific active claim.。依据。No theorem is specified at the cited line.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Citation route only: published variable-radii/Johnson–Mehl coverage paper identity checked. no additional dependency promotion.。版本 Penrose and Higgs, Extremes 29 (2026), 445–494。页码或卷页 50。 [主来源](https://doi.org/10.1007/s10687-026-00529-8)
+
 ## 9cf72b454a48 · Entropic Uniform Sampling of Linear Extensions in Series-Parallel Posets
 
 - 原件。2017 extended-abstract PDF。PDF 物理页 1, 6, 7, 8, 9, 15。SHA-256 9cf72b454a48375aaacc118bda62543350af7875113496b3fc474d3869aa3498。
@@ -3020,6 +3212,10 @@
 - 当前用法。`probability-stochastic-geometry-localization` records it under G22.03 with no theorem statement in the cited line.。
 - 背景或历史记录。Identity matches. The abstract conditions a cover-time threshold approximation on a natural hypothesis; it cannot support an unspecified localization claim without the theorem and hypotheses being named.。依据。No theorem is specified at the cited line.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。published citation identity and cover-time context only. no unverified transfer is adopted.。版本 Aldous, Journal of Theoretical Probability 4 (1991), 197–211, DOI 10.1007/BF01047002. archive author manuscript has 16 physical pages.。页码或卷页 16。 [主来源](https://doi.org/10.1007/BF01047002)
+
 ## 9f2eefcd71d9 · Second-Order Properties and Central Limit Theorems for Geometric Functionals of Boolean Models
 
 - 原件。arXiv:1308.6519v3 / Annals of Applied Probability 26(1) (2016), 73–135。PDF 物理页 1, 2。SHA-256 9f2eefcd71d9af72893dab0711b125a115f17a4c02452c973902ca2609919c06。
@@ -3027,6 +3223,10 @@
 - 原文位置。physical p.1 abstract。
 - 当前用法。`probability-stochastic-geometry-localization` registers the exact 65-page paper as G22.02 without a result statement at the cited line.。
 - 背景或历史记录。Identity matches the v3/journal electronic reprint. The paper's Boolean-model covariance/CLT results are model-specific; the registry line alone does not establish an active transfer.。依据。No theorem is specified at the cited line.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。citation-only: formal publication identity and Boolean-model covariance/CLT context confirmed. no designated dependency proof is used.。版本 Annals of Applied Probability 26(1) (2016), 73–135, DOI 10.1214/14-AAP1086. local copy arXiv:1308.6519v3。页码或卷页 65。 [主来源](https://doi.org/10.1214/14-AAP1086)
 
 ## a150ab8a0390 · Empirical Process Sampled Along a Stationary Process
 
@@ -3036,6 +3236,10 @@
 - 当前用法。`math-k04-anti-concentration-empirical-process` uses Theorem 1.9 only for an iid spatial-field sampled empirical-process weak FCLT, with `sqrt(V_n)` normalization and `M_n^2/V_n -> 0`; it expressly excludes quantitative coupling and supremum anti-concentration.。
 - 限域采用。Match. The source's finite-dimensional and tightness proof is a qualitative D[0,1] FCLT under the specified sampling/occupancy setting. It does not provide a high-threshold small-ball bound or a quantitative Gaussian coupling error.。依据。Theorem 1.9, including its triangular-array Lindeberg and tightness steps.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Version and cited scope checked: stationary-process sampling provides Glivenko--Cantelli and a non-quantitative weak FCLT in its own regimes, not a supremum anti-concentration inequality or a quantitative Gaussian coupling.。版本 arXiv:2301.11576v1, 27 Jan 2023。页码或卷页 42。 [主来源](https://arxiv.org/abs/2301.11576)
+
 ## a1776a06c0bb · Poisson Process Approximation under Stabilization and Palm Coupling
 
 - 原件。Annales Henri Lebesgue 5 (2022), 1489–1534。PDF 物理页 1, 2。SHA-256 a1776a06c0bbb42ba21987d7996d44dacef4a2c91162f4a85950ab265339d690。
@@ -3043,6 +3247,10 @@
 - 原文位置。physical p.1 abstract。
 - 当前用法。`probability-stochastic-geometry-localization` records this 46-page journal source as G24.02 without a theorem-level assertion at the cited line.。
 - 背景或历史记录。Identity matches. Its approximation bounds concern stabilizing Poisson/binomial point-process functionals in Kantorovich–Rubinstein distance; no specific transfer is documented at the cited line.。依据。No theorem is specified at the cited line.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Rehashed and checked journal version and cited Theorems 3.1/4.1 scope. The Palm KR/stopping-region bounds require the stated locally compact carrier, finite intensity, Palm coupling and measurable closed-region hypotheses. no generic fixed-size transfer is adopted.。版本 Bobrowski–Schulte–Yogeshwaran, Annales Henri Lebesgue 5 (2022), 1489–1534, DOI 10.5802/ahl.156. local PDF 46 physical pages.。页码或卷页 46。 [主来源](https://doi.org/10.5802/ahl.156)
 
 ## a19bcd699053 · Polling Systems and Multitype Branching Processes
 
@@ -3067,6 +3275,10 @@
 - 原文位置。physical p.1 abstract。
 - 当前用法。`probability-stochastic-geometry-localization` records this exact 51-page v1 as G22.02 and explicitly does not assume journal-version equivalence.。
 - 背景或历史记录。Match. The PDF is the stated arXiv v1 and concerns Wasserstein/Kolmogorov normal approximation for Poisson functionals. The registry line contains no theorem or hypothesis sufficient for an active transfer.。依据。No theorem is specified at the cited line.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。citation-only: exact Poisson-space normal-approximation preprint identity and stated stabilization context only. no second-order-Poincaré interface adopted。版本 arXiv:1401.7568v1 (2014-01-29). later PTRF publication not assumed version-equivalent。页码或卷页 51。 [主来源](https://arxiv.org/abs/1401.7568)
 
 ## a4bbc39a9c64 · Cycle Structure of Random Permutations with Cycle Weights
 
@@ -3116,6 +3328,10 @@
 - 当前用法。现行 probability-optimization-certificates 仅把该文作为 Carcara/TACAS 版本的来源登记。
 - 需修正。书目信息矛盾：PDF 首页作者为 Bruno Andreotti、Hanna Lachnitt、Haniel Barbosa；现行来源行把首名写成 Guilherme Andreotti。该登记不承载优化证书的数学结论。依据。独立 SMT/Alethe 证明检查器的论文身份；不提供本技能的概率优化定理。
 - 现行复核。citation。现行来源表登记作者 Andreotti、Lachnitt 和 Barbosa。 [Carcara](../../probability-optimization-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Rehashed and checked the published TACAS citation and Alethe-checker scope. It supports only scoped rule/DAG checking with every hole discharged. it is not an independent certification of a binary, all SMT theories, or an unchecked solver result.。版本 Andreotti–Lachnitt–Barbosa, TACAS 2023, LNCS 13993, 367–386, DOI 10.1007/978-3-031-30823-9_19. local 19-page author manuscript.。页码或卷页 19。 [主来源](https://doi.org/10.1007/978-3-031-30823-9_19)
 
 ## a89b2a1ccfdb · On the entropy of rectifiable and stratified measures
 
@@ -3181,6 +3397,10 @@
 - 当前用法。probability-determinantal-dependence 仅登记连续空间 DPP 的树表示/尾 σ-域平凡性来源。
 - 限域采用。范围门：文章在 Hermitian locally trace-class kernel 且 Spec(K)⊂[0,1] 的 continuous-space DPP 设置证明 tail triviality；不能推广为所有点过程或无该 kernel 条件的 tail 结论。依据。(A1) 及以离散树近似保留 determinantal structure 的构造。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-determinantal-dependence@6318da2ff3d1079390825b765990ab9add31cf7e2e9867ba0fc4651d14afa2eb。
+- 处置依据。Published-source version and cited scope checked: continuous-space DPP tail triviality requires the stated bounded Hermitian locally trace-class kernel with spectrum in [0,1] and refining partition construction. it is not a tail result for arbitrary point processes.。版本 Journal of Statistical Physics 170 (2018), 421--435. DOI 10.1007/s10955-017-1928-2。页码或卷页 15。 [主来源](https://doi.org/10.1007/s10955-017-1928-2)
+
 ## b107de278dfa · Weak Concentration for First Passage Percolation Times on Graphs and General Increasing Set-valued Processes
 
 - 原件。ALEA 13 (2016), pp.925–940。PDF 物理页 1, 2。SHA-256 b107de278dfa4638649f054beaadc93c5ff0f2e0209fdecca1e70b0eea8fbda2。
@@ -3200,6 +3420,10 @@
 - 原文位置。PDF p.1 abstract; p.2, Theorem 1.1。
 - 当前用法。probability-determinantal-dependence 将其作为 negative association 与 tail triviality 的 scoped source。
 - 限域采用。匹配但有条件：Theorem 1.1 要求 Bernoulli 序列 negative association 且对每个 i 协方差绝对值可和；强 Rayleigh 是其推论。不能删去 Bernoulli/NA/可和协方差前提。依据。Theorem 1.1；强 Rayleigh 的协方差界作为后续推论。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-determinantal-dependence@6318da2ff3d1079390825b765990ab9add31cf7e2e9867ba0fc4651d14afa2eb。
+- 处置依据。Identity and cited scope rechecked at physical pp. 1-2. Theorem 1.1 requires a negatively associated Bernoulli sequence and summable covariances. the strongly Rayleigh statement is a corollary, not a tail-triviality rule for all point processes.。版本 Local unstamped 11-page manuscript. Published version: Annals of Probability 51(4) (2023), 1548-1558, DOI 10.1214/23-AOP126.。页码或卷页 11。 [主来源](https://doi.org/10.1214/23-AOP126)
 
 ## b19fb9f102d3 · Simultaneous Pointwise Majorization for Mixed Tail Processes with Applications in Gaussian Chaos and Ergodic Diffusions
 
@@ -3228,6 +3452,10 @@
 - 当前用法。math-k04 用两块 Gaussian maxima 差的 anti-concentration 界，并保留 ρ̄<1、非空不交块及 Corollary 2.2 的残余项门槛。
 - 引用与范围相符。匹配：Corollary 2.2 的 7ε/(δσ) 项与 2ω_δ 残余项均在原文；当 N_δ=A 时不能调用该式。原文的 partition/同方差设置是实质前提，重叠索引不应被当作该 theorem 的输入。依据。Theorem 2.1 的 homogeneous-variance Gaussian block setting，及 Corollary 2.2 的 N_δ/ω_δ 构造。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Identity and scoped role rechecked at physical pp. 5 and 21. The source remains restricted to the stated homogeneous Gaussian block partition with correlation-gap and Corollary 2.2 residual gates. no broader empirical-process transfer is added.。版本 Local 61-page 2024 manuscript copy matching arXiv:2408.13348. Exact revision equivalence was not asserted.。页码或卷页 61。 [主来源](https://arxiv.org/abs/2408.13348)
+
 ## b4d42d4dd61c · Conditional Intensity and Gibbsianness of Determinantal Point Processes
 
 - 原件。arXiv:math/0401402v2 (2004), 24 pages。PDF 物理页 1, 2。SHA-256 b4d42d4dd61c84ba47ab11601821143e214f9b8225a65fd37e1d5c4e71fed1d5。
@@ -3235,6 +3463,10 @@
 - 原文位置。PDF p.1 abstract; p.2 statement of Theorem 3.1/3.6 program。
 - 当前用法。probability-determinantal-dependence 将该文列为 conditional intensity/Gibbsianness 的 scoped source。
 - 限域采用。范围门：原文的 local Papangelou intensity、单调性和 Poisson domination 都在其 DPP operator hypotheses 下；full Gibbs specification 还要 continuity assumption，且作者明确排除底层算子谱含 1 的情形。依据。局部 determinant-ratio intensity、Theorems 3.1/3.6 及额外 continuity 假设。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-determinantal-dependence@6318da2ff3d1079390825b765990ab9add31cf7e2e9867ba0fc4651d14afa2eb。
+- 处置依据。Physical pp. 1–2 state the DPP Papangelou-intensity/Gibbsianness program and p. 6 records the general Gibbs consequence. The active route does not treat this item as a validated callable source. operator hypotheses, the exclusion of spectral value 1, and continuity requirements remain a scope gate.。版本 arXiv:math/0401402v2 (2004-09-14), 24-page version. Published Journal of Statistical Physics 118 (2005), 55–84, DOI 10.1007/s10955-004-8777-5.。页码或卷页 24。 [主来源](https://arxiv.org/abs/math/0401402v2)
 
 ## b5e0a0e4df82 · Scale-invariant random spatial networks
 
@@ -3307,6 +3539,10 @@
 - 原文位置。PDF p.1, Theorem 1.1; p.2, filtration generalization。
 - 当前用法。math-g05 uses Theorem 1.1 for the dyadic Carleson embedding constant (p′)^p and excludes p=1 strong type。
 - 引用与范围相符。匹配：Theorem 1.1 states nonnegative Carleson coefficients, p>1 and sharp (p′)^p; p=2 gives 4. It does not assert a p=1 strong bound.。依据。Dyadic lattice, nonnegative α_I and the stated Carleson condition.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。adjacent Carleson/Doob context. Theorem 1.1 and its Bellman argument read pp.1-5。版本 arXiv:1411.5408v3 (2015)。页码或卷页 18。 [主来源](https://arxiv.org/abs/1411.5408v3)
 
 ## b79363ec0b16 · Loop-Erasure of Plane Brownian Motion
 
@@ -3432,6 +3668,10 @@
 - 当前用法。The cited line is an identity/version entry for a stochastic-geometry source, not a theorem invocation.。
 - 背景或历史记录。match: local metadata and title page identify Penrose--Yang, arXiv:2509.19278v2, and the 54-page coverage manuscript. No theorem is transferred at the cited location.。依据。None in the active cited line beyond source identity.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Scoped dependency reread: local PDF pp. 20–22, Lemmas 4.3 and 4.6 and their proofs. admitted only for the compact-chart/covering-number guard, not general weak-limit transfer.。版本 Penrose and Yang, arXiv:2509.19278v2 (2026-07-03)。页码或卷页 54。 [主来源](https://arxiv.org/abs/2509.19278)
+
 ## bc148d3c8b95 · The Proportion of Permutations Fixing a k-Set
 
 - 原件。local 116-page PDF; authors Ben Green and Mehtaab Sawhney; cited as arXiv:2604.28116v1。PDF 物理页 1, 2, 20, 71, 88。SHA-256 bc148d3c8b95d7144aa88b9de23f218af3a63b9d8231b99b4ee5d5421829f7de。
@@ -3480,6 +3720,10 @@
 - 原文位置。physical p.1 repository/accepted-manuscript notice; p.2 manuscript title and author list。
 - 当前用法。The cited line is a version-and-SHA entry for stochastic-geometry methods G22.03/G22.04.。
 - 背景或历史记录。scoped bibliographic support: the local file is an accepted manuscript with the displayed title; this bounded review did not independently verify the journal-volume/page citation or any mathematical method claim.。依据。No theorem is invoked in the active cited line.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。published citation identity and structured-coupon-collector context only. no accepted-manuscript-to-final equivalence is asserted.。版本 Falgas-Ravry–Larsson–Markström, Advances in Applied Probability 52(2) (2020), 433–462, DOI 10.1017/apr.2020.5. archive accepted manuscript has 44 physical pages.。页码或卷页 44。 [主来源](https://doi.org/10.1017/apr.2020.5)
 
 ## c04a56cbde84 · Relaxation Time Is Monotone in Temperature in the Mean-Field Ising Model
 
@@ -3548,6 +3792,10 @@
 - 当前用法。The active citation merely identifies an exact PDF for a nonlinear-law-dynamics source record.。
 - 背景或历史记录。context only: SHA matches the 2-page translated/scanned article. The citation line asserts no theorem transfer, so it cannot support a generic nonlinear-law claim by itself.。依据。None in the cited line.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。Citation route only: formal two-page note and its counterexample-to-ergodic-hypothesis scope checked. no dependency promotion.。版本 M. I. Zakharevich, Russian Mathematical Surveys 33:6 (1978), 265–266。页码或卷页 2。 [主来源](https://doi.org/10.1070/RM1978v033n06ABEH003890)
+
 ## c580aef7365f · Feynman-Kac Formula for Lévy Processes with Discontinuous Killing Rate
 
 - 原件。arXiv:1502.07531v3, 4 Nov 2015, 37 pages。PDF 物理页 1, 19。SHA-256 c580aef7365f87865193d95a8c70d4edf7548b8a149efadd4424d7d1ba194bd6。
@@ -3555,6 +3803,10 @@
 - 原文位置。physical p.19, Corollary 5.5 and equations (44)--(45)。
 - 当前用法。The skill allows the finite-λ exterior-occupation penalty representation only and prohibits treating it as a proved λ→∞ first-exit killing limit.。
 - 引用与范围相符。match: Corollary 5.5 assumes a time-inhomogeneous Lévy process, listed analytic assumptions, bounded measurable κ, open D and finite λ>0, and gives the exponential penalty involving ∫1_{Dᶜ}(L_{h-})dh. It does not state the λ→∞ stopped-process limit.。依据。Corollary 5.5; boundary regularity and any passage from occupation penalty to first exit require additional arguments.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。operative preprint dependency. Theorem 3.4 pp.10 and Corollary 5.5 proof p.19 read. no lambda-to-infinity transfer adopted。版本 arXiv:1502.07531v3 (2015-11-04)。页码或卷页 37。 [主来源](https://arxiv.org/abs/1502.07531v3)
 
 ## c5a8ba8d74c8 · A Chain Rule for the Quantum Relative Entropy
 
@@ -3575,6 +3827,10 @@
 - 原文位置。physical p.1 abstract; p.15 repeated Theorem 1.1; p.18 repeated Theorem 1.3; p.24 discussion of strict feasibility。
 - 当前用法。The active line is a citation/version record for generalized-moment/optimization-certificate work.。
 - 背景或历史记录。context with verified scope: the paper proves attainment under compact semialgebraic and relative-interior/normalization hypotheses, and its SDP claim has additional algebraic or nonempty-interior alternatives. The cited line itself makes no transfer claim.。依据。No active theorem dependency in the cited line.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。citation-only: generalized-moment duality/strict-feasibility preprint identity and citation context only. no optimization-certificate theorem interface adopted。版本 arXiv:2604.15072v1 (2026-04-17)。页码或卷页 48。 [主来源](https://arxiv.org/abs/2604.15072)
 
 ## c67dc011b787 · A Random Polynomial-Time Algorithm for Approximating the Volume of Convex Bodies
 
@@ -3625,6 +3881,10 @@
 - 当前用法。The skill uses the maximal Lp Itô isomorphism only for deterministic σ-finite intensity dt×ν, 1<p,q<∞ and simple adapted Lq(S)-valued integrands; it expressly excludes random/state-dependent compensators, general stochastic Fubini and exit settlement.。
 - 引用与范围相符。match: Theorem 1.1 has 1<p,q<∞ and a simple adapted Lq(S)-valued process; the setup fixes a σ-finite J and a Poisson random measure on R+×J, with the required compatible filtration. The p=1 or q=1 statement in the paper is only a one-sided extension, not the displayed equivalence.。依据。Theorem 1.1, Definition 3.3 and Assumption 3.2; separate results would be needed for random compensators/Fubini/exit accounting.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。Published-version and cited-scope check only: the route cites the maximal Lp Ito-isomorphism under deterministic sigma-finite dt×nu intensity and simple adapted Lq-valued integrands with 1<p,q<infinity. It expressly excludes random compensators, general stochastic Fubini, exit settlement, and endpoint equivalence claims.。版本 arXiv:1208.3885v3. published Annals of Probability 42 (2014), 2595–2643. Local 51-page version is the arXiv text.。页码或卷页 51。 [主来源](https://arxiv.org/abs/1208.3885v3)
+
 ## c918dd6c7cd3 · An Easy Proof of a Weak Version of Chernoff Inequality
 
 - 原件。arXiv:2507.02759v2, 4 Jul 2025; dated 8 Jul 2025; 2 pages。PDF 物理页 1, 2。SHA-256 c918dd6c7cd3df44d02e8f6d1561244127ac86a7c7738f809334044badc454f9。
@@ -3632,6 +3892,10 @@
 - 原文位置。physical p.1 proof and Remarks 1.1--1.2。
 - 当前用法。The skill treats this only as a self-contained proof that 6M independent fair-coin tosses have P(heads≤M)≤2^{-M}, and treats the QuickSort observation as a remark rather than a detailed theorem.。
 - 引用与范围相符。match: p.1 proves exactly the displayed fair-coin lower-tail bound by a 3/4 conditional contraction and Markov's inequality. QuickSort appears only as an informal connection/remark, so it cannot certify a general conditional-contraction theorem.。依据。The p.1 elementary argument; no general Chernoff/mgf result is supplied by this two-page source.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Physical p.1 gives and proves only the 6M independent fair-coin threshold bound via the stated thinning process and Markov inequality. It supplies neither biased-coin nor martingale Chernoff bounds. the installed route keeps that restriction.。版本 arXiv:2507.02759v2 (4 Jul 2025. manuscript dated 8 Jul 2025), 2 physical PDF pages.。页码或卷页 2。 [主来源](https://arxiv.org/abs/2507.02759)
 
 ## c941c48b5ecc · Values of Brownian Intersection Exponents III: Two-Sided Exponents
 
@@ -3677,6 +3941,10 @@
 - 当前用法。现行技能只准其作为 SRBM 的窄反例/采样 Foster-return 背景。
 - 限域采用。匹配。该预印本所用命题及局部证明链已查；不应宣称完整构造外推或一般队列网络结论。依据。Theorem 1.2 and Proposition 3.4。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-queueing-heavy-traffic@6b4bb675915ba7ee052e367565fd29e8b5fd44f6da17ae8173f342da47b163a5。
+- 处置依据。operative narrow counterexample/background dependency. Theorem 1.2 pp.4-5 and Proposition 3.4 proof pp.22-23 read。版本 arXiv:1010.1751v1 (2010-10-08)。页码或卷页 40。 [主来源](https://arxiv.org/abs/1010.1751v1)
+
 ## ce6007baabe2 · Rank-three matroids are Rayleigh
 
 - 原件。Electronic Journal of Combinatorics 12 (2005), #N8。PDF 物理页 1, 2, 10, 11。SHA-256 ce6007baabe2ca5f271cb2233d4a0927ab40e5ce263a60fd8386fec837faf55c。
@@ -3684,6 +3952,10 @@
 - 原文位置。PDF p.1 abstract; pp.2–3 Rayleigh definition; pp.10–11 finish Theorem 1.1.。
 - 当前用法。作为“秩至多三的拟阵为 Rayleigh”的窄负相关/拟阵例子。
 - 引用与范围相符。匹配；不是一般拟阵或一般行列式过程的负相关定理。依据。Theorem 1.1。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-determinantal-dependence@6318da2ff3d1079390825b765990ab9add31cf7e2e9867ba0fc4651d14afa2eb。
+- 处置依据。operative rank-at-most-three Rayleigh example。版本 Electronic Journal of Combinatorics 12(1), N8 (2005)。页码或卷页 11。 [主来源](https://doi.org/10.37236/1975)
 
 ## ce6f0ebdf2b4 · Multivariate spatial central limit theorems with applications to percolation and spatial graphs
 
@@ -3717,6 +3989,10 @@
 - 当前用法。用于三队列 adaptive-polling 的有限服务充分判据和 l2=1 特例。
 - 限域采用。匹配；l2>1 的区域仍有缺口，分布依赖是讨论/猜想，不能升格为一般 iff。依据。Theorems 1–2 and Corollary 1。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-queueing-heavy-traffic@6b4bb675915ba7ee052e367565fd29e8b5fd44f6da17ae8173f342da47b163a5。
+- 处置依据。Exact archive rehash and operative cited scope checked: physical pp. 5--6 provide the three-queue adaptive-polling finite-service sufficient criteria and l2=1 case, while the l2>1 non-tightness on p. 16 remains an explicit gap.。版本 arXiv:1105.2069v3, 27 Sep 2011。页码或卷页 21。 [主来源](https://arxiv.org/abs/1105.2069)
+
 ## cf8a312d1cb3 · Verifying Integer Programming Results
 
 - 原件。ZIB Report 16-58, revised March 2017; arXiv:1611.08832v2 stamp 1 Jan 2019; IPCO 2017。PDF 物理页 1, 6。SHA-256 cf8a312d1cb31da661286b243708100c45e9cee7d70d8202b4516b543c526870。
@@ -3725,6 +4001,10 @@
 - 当前用法。现行条目把该文作为整数规划结果核验的来源与版本记录。
 - 需修正。版本文字混淆：PDF 写“Revised version March 2017”，2019-01-01 是 arXiv v2 日期，不是 report revision 日期。依据。仅文献版本/证书背景。
 - 现行复核。citation。现行来源表分列 2017 年报告修订和 2019 年 arXiv v2。 [ZIB](../../probability-optimization-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-optimization-certificates@d120d60fb6050c7add1fe30f0df16160d22324b631156895fbd24163418a028a。
+- 处置依据。Citation route only: published certificate-format paper identity and independent-verification scope checked. archived report/preprint is not newly admitted as a dependency.。版本 Cheung, Gleixner and Steffy, IPCO 2017, pp. 148–160. local ZIB Report 16-58 revised March 2017。页码或卷页 13。 [主来源](https://doi.org/10.1007/978-3-319-59250-3_13)
 
 ## d05115882f3c · Anti-concentration and honest, adaptive confidence bands
 
@@ -3758,6 +4038,10 @@
 - 当前用法。作为表面阶 Poisson 几何统计、弱依赖及正态近似的受限背景来源。
 - 限域采用。匹配于该作者稿；不能把物理页与期刊页混同，也不能推出非平滑边界或一般固定样本结论。依据。按当前技能所列的表面阶缩放定理。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Published-source version and cited scope checked: retained only the source-specific surface-order Poisson geometry localization with the listed stabilization radius and tail gates. no generic score, binomial, or nonsmooth-boundary transfer.。版本 Annals of Applied Probability 25(1) (2015), 177--210. archived arXiv:1312.6595v1 author file。页码或卷页 35。 [主来源](https://doi.org/10.1214/13-AAP992)
+
 ## d0d9e2f2453b · A Flexible Approach for Normal Approximation of Geometric and Topological Statistics
 
 - 原件。arXiv:2210.10744v1, 19 Oct 2022 local preprint。PDF 物理页 1, 4, 6, 16。SHA-256 d0d9e2f2453b50df63c798a463b63301b77315be43b741b73e98aefee8a8b55e。
@@ -3765,6 +4049,10 @@
 - 原文位置。PDF p.1 identity; pp.4,6 stabilization/add-one setup; p.16 Holder-majorant step.。
 - 当前用法。只采用 first/second add-one 的精确分解及有限矩下 L4-to-L3 控制。
 - 限域采用。匹配；本地对象是 v1 预印本，不采用六项速率定理或自动正态性。依据。Definition 2.7, Proposition 2.2 and p.16 estimate。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Dependency rechecked at physical pp. 4, 6, and 16: Definition 2.7 and Proposition 2.2 give the exact first and second add-one decomposition, while the p.16 Holder estimate supplies the finite-moment L4-to-L3 control. The six-term rate theorem and automatic normality remain excluded.。版本 arXiv:2210.10744v1, 19 Oct 2022.。页码或卷页 34。 [主来源](https://arxiv.org/abs/2210.10744)
 
 ## d0dfb02b32ca · Projection: A Unified Approach to Semi-Infinite Linear Programs and Duality in Convex Programming
 
@@ -3786,6 +4074,10 @@
 - 当前用法。用于条件独立、条件零均值三角阵列中条件 Lugannani–Rice 近似的相对误差趋零。
 - 引用与范围相符。匹配；必须保留 CSE/CCS、条件方差非退化和 w_n=o_P(1)，不覆盖固定偏差大偏差。依据。Theorem 1, Assumptions 1–2 and (12)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。Dependency rechecked at physical pp. 4-6: Theorem 1 applies the conditional Lugannani-Rice approximation only under its CSE or CCS branch, conditional variance nondegeneracy, and shrinking cutoff. It does not yield a fixed-deviation large-deviation formula.。版本 arXiv:2407.08915v3, 22 Jun 2025.。页码或卷页 64。 [主来源](https://arxiv.org/abs/2407.08915)
+
 ## d1b829053919 · Exponential Ergodicity for Stochastic Equations of Nonnegative Processes with Jumps
 
 - 原件。arXiv:1902.02833v1, 7 Feb 2019。PDF 物理页 1, 7, 8, 9。SHA-256 d1b8290539190ee59e434b37bc37e5fa669a815a13031cf3176e0e29377de3b5。
@@ -3793,6 +4085,10 @@
 - 原文位置。PDF pp.7–9 Proposition 3.1 and Theorem 3.2.。
 - 当前用法。当前技能以反向范围声明使用：只给特定非负跳 SDE 的可积跳积分/Itô与遍历收缩，不给一般随机 Fubini 或退出结算。
 - 引用与范围相符。匹配；显示结论依赖明确 admissibility、martingale 和耗散条件，限制性表述正确。依据。Proposition 3.1 and Theorem 3.2。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。adjacent jump-SDE limitation record。版本 arXiv:1902.02833v1 (2019)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1902.02833v1)
 
 ## d62015ea1912 · Normal Approximation for Coverage Models over Binomial Point Processes
 
@@ -3802,6 +4098,10 @@
 - 当前用法。用于固定 d、固定 rho 的平坦环面覆盖量/孤立点 size-bias 正态近似。
 - 引用与范围相符。匹配；不均匀于维度、半径或一般边界，不推出随机 grains 或连续时间覆盖。依据。Theorems 2.1–2.2 and Lemma 3.1。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Published-version and cited-scope check only: the route cites fixed-dimension, fixed-radius toroidal binomial coverage and the size-bias normal-approximation interface. No uniform-in-dimension/radius, random-grain, boundary, or continuous-time conclusion is admitted.。版本 arXiv:0812.3084v3 (2010-09-28). published Annals of Applied Probability 20 (2010), 696–721, DOI 10.1214/09-AAP634.。页码或卷页 28。 [主来源](https://arxiv.org/abs/0812.3084v3)
+
 ## d69f9d48286d · Explicit Predictable Compensators for Single Jump Processes with Initial Information
 
 - 原件。local 16-page 2026 preprint; no independently confirmed archival publication。PDF 物理页 1, 3, 7, 11, 12。SHA-256 d69f9d48286d2a259ad1996bcb4d093a30112a420d8a1fe2458694f5a5c450d8。
@@ -3809,6 +4109,10 @@
 - 原文位置。PDF pp.1–3 single-jump setting; pp.7–11 compensator derivation; p.12 Theorem 4.1.。
 - 当前用法。仅作初始信息单跳滤过补偿子背景，明确拒绝把它当一般随机 Fubini 或退出结算定理。
 - 限域采用。范围限制匹配；公式依赖单跳结构、H-可测前跳项及可积性，Theorem 4.1 的符号疑点仍保留。依据。Theorem 3.1 single-jump construction。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。Operative narrow dependency: Theorem 3.1 and its proof were reread on PDF pp.7-11, including the terminal atom. it supports only the stated single-jump-filtration compensator and not general random Fubini or exit settlement.。版本 arXiv:2606.20925v1 (18 Jun 2026)。页码或卷页 16。 [主来源](https://arxiv.org/abs/2606.20925)
 
 ## d6ada59b1c42 · A Framework of Verified Eigenvalue Bounds for Self-adjoint Differential Operators
 
@@ -3818,6 +4122,10 @@
 - 当前用法。用于固定一维 Dirichlet Laplacian、保形 P1 子空间的上下特征值包围。
 - 限域采用。匹配；仅限固定保形变分 setting 和 Ch=h/pi，不能用本地 in-press 页序冒充期刊页。依据。Theorem 2.1 and conforming min–max comparison。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
+- 处置依据。Published version and citation scope verified against DOI metadata. the local copy is not promoted beyond its stated self-adjoint-eigenvalue framework.。版本 Applied Mathematics and Computation 267 (2015), 341-355. local 15-page in-press/corrected-proof copy。页码或卷页 15。 [主来源](https://doi.org/10.1016/j.amc.2015.03.048)
+
 ## d8247b498731 · Random Euclidean Coverage from Within
 
 - 原件。Probability Theory and Related Fields 185 (2023), 747–814。PDF 物理页 1, 28, 29, 33, 34。SHA-256 d8247b498731d80dce9eec4b470a87cc22a1a7167cd2a55c588b9e21b50dd5b4。
@@ -3825,6 +4133,10 @@
 - 原文位置。PDF p.29 Lemma 7.1; pp.33–34 Lemma 7.3/net-local-mass proof.。
 - 当前用法。用于固定 k iid 覆盖阈值 de-Poissonization 和局部质量/网覆盖失败上界。
 - 引用与范围相符。匹配；须固定 k 并保留区域、连续 CDF 或局部质量/网数假设，不适用于 growing-k。依据。Lemmas 7.1 and 7.3。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。operative fixed-k de-Poissonization and local-mass net bound。版本 Probability Theory and Related Fields 185 (2023), 747--814。页码或卷页 68。 [主来源](https://doi.org/10.1007/s00440-022-01182-5)
 
 ## da9df75e3758 · Negatively Correlated Random Variables and Mason’s Conjecture for Independent Sets in Matroids
 
@@ -3834,6 +4146,10 @@
 - 当前用法。作为 Rayleigh/负相关与 Mason 猜想关系的受限历史背景。
 - 限域采用。匹配，但含明确猜想和部分结果；不可把 Big Conjecture 或一般拟阵愿景当已证依赖。依据。定义与有限结构结果，非一般 Mason 定理。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-determinantal-dependence@6318da2ff3d1079390825b765990ab9add31cf7e2e9867ba0fc4651d14afa2eb。
+- 处置依据。Published-paper identity and citation scope checked. the assigned route keeps it as context and does not promote its Rayleigh/matroid arguments to a general determinantal certificate.。版本 arXiv:math/0602648v1 (28 Feb 2006). later Annals of Combinatorics 12 (2008), 211-239。页码或卷页 32。 [主来源](https://arxiv.org/abs/math/0602648)
+
 ## e06971245914 · 100 Open Problems
 
 - 原件。Ben Green, local 62-page compilation containing 2025 update。PDF 物理页 1, 41, 42。SHA-256 e06971245914947f152550dee59bbb29fe0e798f0c51b2bc2557f824c2f9a44a。
@@ -3841,6 +4157,10 @@
 - 原文位置。PDF p.41 Problem 87, finite Omega_k formula and update; p.42 completes log-periodic asymptotic.。
 - 当前用法。仅作 permutation-subset-sums 问题背景，零方法配额；不以其证明单调性。
 - 背景或历史记录。匹配。Problem 87 是开放问题条目，2025 update 是宣布的渐近更新，不是单调性证明。依据。问题陈述与背景公式，非操作性定理。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。Rehashed and checked the author’s current problem-list scope. The route uses Problem 87 only as context. it is not a theorem-proof source and contributes no monotonicity or asymptotic proof.。版本 Ben Green, 100 Open Problems, author manuscript updated Dec. 2025. local PDF 62 physical pages.。页码或卷页 62。 [主来源](https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf)
 
 ## e0ac88eda6c1 · Multilinear Marcinkiewicz-Zygmund Inequalities
 
@@ -3885,6 +4205,10 @@
 - 原文位置。Theorem 1 on physical p.3; weighted tent premeasure and size on pp.5–6; discrete Theorem 2 and three shifted grids on p.17.。
 - 当前用法。技能将其用作连续上半三维 wave-packet 的加权外测度嵌入，并显式拒绝把它提升为任意抽象树定理。
 - 引用与范围相符。匹配。原文的 q>2、w∈A_{q/2}、Schwartz 核的小 Fourier 支撑以及定制 tent/core/lacunary size 均在所查页出现；三套 dyadic grids 是该离散化证明步骤的一部分。依据。Theorems 1–2 together with the source-specific definitions of σ_w and S_w.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-g02-outer-lp-size-and-tree-stopping@04b90616e75e4b6146ac90b3e4a7729a542c416a83b5c064ded98089d6d65b5a。
+- 处置依据。operative weighted outer-measure embedding。版本 arXiv:2007.13997 (2020 author PDF)。页码或卷页 30。 [主来源](https://arxiv.org/abs/2007.13997)
 
 ## e4bb6110ed41 · Three tutorial lectures on entropy and counting
 
@@ -3957,6 +4281,10 @@
 - 当前用法。当前技能的该行仅登记 W14-017、内部卡和原件。
 - 背景或历史记录。原件题名与摘要可确认身份；所引行没有可审的具体定理接口。依据。Identity/context only.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-queueing-heavy-traffic@6b4bb675915ba7ee052e367565fd29e8b5fd44f6da17ae8173f342da47b163a5。
+- 处置依据。Rehashed and checked publication identity and cited Adaptive-MaxWeight switch setting. The weak state-space-collapse and heavy-traffic conclusions retain the input-queued-switch, reconfiguration-delay, arrival and policy assumptions, with no generic queueing transfer.。版本 Wang–Maguluri–Javidi, INFOCOM 2017, DOI 10.1109/INFOCOM.2017.8057173. local author PDF 14 physical pages.。页码或卷页 14。 [主来源](https://doi.org/10.1109/INFOCOM.2017.8057173)
+
 ## ea2d2ca36be0 · Kolmogorov’s Equations for Jump Markov Processes and their Applications to Control Problems
 
 - 原件。arXiv:2109.05079v2 (7 Nov 2021), 18 physical pages。PDF 物理页 6, 7, 8。SHA-256 ea2d2ca36be0962160a1fa7e4498cb94fa94dcc86cefbc87d9affc124ce824f3。
@@ -3964,6 +4292,10 @@
 - 原文位置。Example 3.2 and Definition 3.3 on pp.6–7; Theorem 3.5 on p.7; integral reformulation on p.8.。
 - 当前用法。技能以 Assumption 2.3、(q,s)-bounded B、初始边界极限、绝对连续、a.e. 前向方程、极小性及 regular 时唯一性作为调用闸门。
 - 引用与范围相符。匹配。p.7 的 Theorem 3.5 恰给出这些受限集合上的最小性/唯一性；Example 3.2 显示 B=X 时两个积分可同时发散，故不能无条件书写右端。依据。Theorem 3.5, Definition 3.3, and Example 3.2; source itself attributes the underlying proof to its reference [9].。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。operative forward-equation admissibility gate。版本 arXiv:2109.05079v2 (2021)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2109.05079v2)
 
 ## eab8ab19fb53 · On ergodic properties of nonlinear Markov chains and stochastic McKean–Vlasov equations
 
@@ -3973,6 +4305,10 @@
 - 当前用法。当前行仅保存 exact PDF 与哈希。
 - 背景或历史记录。身份、版本和研究主题相符；此位置没有把遍历性结论作为活跃技能依赖。依据。Identity/context only.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-nonlinear-law-dynamics@afbc378612f287407abab4ca0695c1a690983ff7f01973c92ecfa2485fa4fbd9。
+- 处置依据。formal publication identity and cited model context only. no preprint/publisher equivalence claim.。版本 Budhiraja–Dupuis–Fischer, Theory of Probability & Its Applications 58(4) (2014), 661–674, DOI 10.1137/S0040585X97986825. archive file is arXiv:1311.6367v1, 17 physical pages.。页码或卷页 17。 [主来源](https://doi.org/10.1137/S0040585X97986825)
+
 ## eb102a6795f6 · Duality for outer L^{p,∞} spaces
 
 - 原件。arXiv:2303.01336v1 (2 Mar 2023), 21 physical pages。PDF 物理页 3, 4。SHA-256 eb102a6795f6ce4e101d2f2af3b624b046f3364ebbaddfa3789f45687a47b894。
@@ -3981,6 +4317,10 @@
 - 当前用法。技能调用 outer weak-Lp 局部刻画，并区分 p>a 的 supremum 形式与 p≤a 的 supremum–infimum 形式。
 - 引用与范围相符。匹配。Theorem 1.3 给出 σ-finite (X,μ,ω) 下 C(a,p,q,r) 的比较；当 p≤a 时必须用 μ(A\B)≤μ(A)/2 的 B，不能将其删去。依据。Theorem 1.3 for the specified ℓ^r_ω size; it does not provide endpoint-uniform constants.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-g02-outer-lp-size-and-tree-stopping@04b90616e75e4b6146ac90b3e4a7729a542c416a83b5c064ded98089d6d65b5a。
+- 处置依据。Identity, arXiv version, 21-page local archive and the route's limited citation context checked. it is not an operative outer-Lp proof dependency for this route.。版本 arXiv:2303.01336v1 (2 Mar 2023)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2303.01336)
+
 ## ec4eb0aeceb6 · Perturbation Theory of Eigenvalue Problems
 
 - 原件。F. Rellich, NYU Institute of Mathematical Sciences report IMM-NYU 212 (Aug 1954); 348-page scan。PDF 物理页 1。SHA-256 ec4eb0aeceb6a01e99911f25191cdd664e4cee614d206de66b8e7a53ee9eb4ea。
@@ -3988,6 +4328,10 @@
 - 原文位置。Report cover/title page.。
 - 当前用法。当前行准确说明这是已取得但未全文阅读的历史报告扫描件。
 - 背景或历史记录。匹配该限定性书目记录；不应把“完整 PDF”或哈希当作对其中扰动定理的证明核验。依据。Identity/context only.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
+- 处置依据。citation-only: report identity and eigenvalue-perturbation reference context confirmed. no dependency claim admitted.。版本 F. Rellich, Perturbation Theory of Eigenvalue Problems, NYU Institute of Mathematical Sciences report IMM-NYU 212 (August 1954)。页码或卷页 348。 [主来源](https://archive.org/details/perturbationtheo00rell)
 
 ## ecb91aed2e29 · Semidefinite Relaxations for Semi-Infinite Polynomial Programming
 
@@ -4033,6 +4377,10 @@
 - 当前用法。技能将式 (3)/Theorem 1 限于一维 absorbing pre-jump 密度，并把 jump-location/time densities、无爆炸/正则性、边界通量和积分交换与 reset landing law 的区分写成调用门槛。
 - 引用与范围相符。匹配。原文明确把 p 与含 J 的 full/reinjected density 区分，Theorem 1 给出 ∫λp 的位置/时间密度；证明使用 p(x,t) 在无穷远消失，并声明 λ,L,J 足够正则且强度有限。文中没有给出一般跳过程 Duhamel 或硬退出极限。依据。Equation (3) and Theorem 1; normalization requires the separate fact that the first jump occurs almost surely.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Exact archive rehash and operative Theorem 1 scope reread: only the one-dimensional absorbing pre-jump density and first intensity-killing location/time densities on physical pp. 6--7 are retained, with its regularity, non-explosion and possible subprobability mass boundary.。版本 arXiv:1701.01920v2, 26 Sep 2018。页码或卷页 22。 [主来源](https://arxiv.org/abs/1701.01920)
+
 ## ee9ae08fab8f · First-Order Asymptotic Perturbation Theory for Extensions of Symmetric Operators
 
 - 原件。arXiv:2012.00247v3 (7 Jul 2024), 74-page author manuscript。PDF 物理页 1。SHA-256 ee9ae08fab8fd1400aaf74355433b841fd5acb7e3a0869a26cd771b37046aac7。
@@ -4040,6 +4388,10 @@
 - 原文位置。Title/abstract page.。
 - 当前用法。当前行仅声明 arXiv v3、日期和作者稿版式，不将其中一阶扰动结论作为接口。
 - 背景或历史记录。版本标识与首页相符；此处保留为书目语境，不构成完整定理验证。依据。Identity/context only.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
+- 处置依据。Rehashed and reread the active resolvent/eigenvalue framework at pp. 1, 3, 7, 30, 40 and 50. The installed interface remains a local one-parameter finite-graph boundary-path result with its differentiability, rank and isolated-cluster conditions, not a global or generic spectral-gap transfer.。版本 Latushkin–Sukhtaiev, arXiv:2012.00247v3 (7 Jul. 2024), 74 physical pages. Journal of the London Mathematical Society 110(5) (2024), e13005.。页码或卷页 74。 [主来源](https://doi.org/10.1112/jlms.13005)
 
 ## ee9f5379e998 · On the Eigenvalue-Separation Properties of Real Tridiagonal Matrices
 
@@ -4049,6 +4401,10 @@
 - 当前用法。当前行仅登记期刊版、卷期页码和本地对象。
 - 背景或历史记录。期刊元数据与首页相符；未从该行抽取谱分离定理为当前活跃接口。依据。Identity/context only.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
+- 处置依据。citation-only: published tridiagonal eigenvalue-separation source identity and Sturm-sequence context only. no perturbation-certificate interface adopted。版本 Wu--Kohaupt, Constructive Mathematical Analysis 6(4) (2023), 210--221, DOI 10.33205/cma.1330647。页码或卷页 12。 [主来源](https://doi.org/10.33205/cma.1330647)
+
 ## ef314184d671 · Functional Limit Theorems for Multitype Branching Processes and Generalized Pólya Urns
 
 - 原件。Complete revised 68-physical-page author preprint sj154_2; distinct from earlier 59-page version。PDF 物理页 1, 41, 42, 43。SHA-256 ef314184d671c6390dfbde7998146897dd575b23b8ac09a091e3c804397e6772。
@@ -4056,6 +4412,10 @@
 - 原文位置。Model title/abstract on p.1; Y=e^{-tA}X martingale and (9.9)–(9.13) on p.41; compensator/second-moment formulae (9.14)–(9.18) on p.42; L² spectral gate and limit on p.43.。
 - 当前用法。技能将该版本用于有限型连续时间分枝/广义 Pólya urn 的补偿子、原始二阶矩与 Re λ>λ₁/2 的 L² 投影鞅门槛，并明确拒绝从中外推未核对的完整 CLT 等结论。
 - 引用与范围相符。匹配。所查 Lemmas 9.2–9.5 和 (9.9)–(9.18) 给出该窄接口；对有限类型、活动率、二阶矩和谱条件的清单是适当的限制，而非一般树/无限型结论。依据。Lemmas 9.2–9.5 and equations (9.9)–(9.18), under the paper’s standing finite-type branching assumptions.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。operative finite-type branching/urn martingale spectral gate。版本 revised author preprint sj154_2. published SPA 110(2) (2004), 177--245。页码或卷页 68。 [主来源](https://doi.org/10.1016/j.spa.2003.12.002)
 
 ## ef5251d44e6c · Simultaneous Boundary Hitting for a Two Point Reflecting Brownian Motion
 
@@ -4112,6 +4472,10 @@
 - 当前用法。当前行只把 W14-023 作为 legacy source 登记。
 - 背景或历史记录。身份与发表信息相符；该行没有把三维 SRBM 正再生判别作为可自动调用的结论。依据。Identity/context only.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-queueing-heavy-traffic@6b4bb675915ba7ee052e367565fd29e8b5fd44f6da17ae8173f342da47b163a5。
+- 处置依据。citation-only: reflecting-Brownian-motion publication identity and cited three-dimensional context only. no recurrence theorem interface adopted。版本 Bramson--Dai--Harrison, Annals of Applied Probability 20(2) (2010), 753--783, DOI 10.1214/09-AAP631。页码或卷页 33。 [主来源](https://doi.org/10.1214/09-AAP631)
+
 ## f57dea508d51 · The Dimension of the Frontier of Planar Brownian Motion
 
 - 原件。Electronic Communications in Probability 1 (1996), pp.29–47; 19 physical pages。PDF 物理页 1。SHA-256 f57dea508d5181caa7da2c5f9f30c34ff23a3a067750fdaffe1222567decfe6d。
@@ -4132,6 +4496,10 @@
 - 当前用法。当前技能把它限作满足 (K1)–(K3) 的非负局部 Poisson U-statistic 的确定性删除成本平方和界；并明确没有把未独立核验的外引尾界、图计数或 CLT 自动移植。
 - 引用与范围相符。匹配。Theorem 3.3 的确在 (K1)–(K3) 下给出 Σ_x F(x,ξ)^2≤c_d F(ξ)^(2−1/k)；证明使用有限值/局部支撑、立方格计数与范数单调性。它本身不提供技能已排除的 Efron–Stein、一般有符号核或 CLT 结论。依据。Theorem 3.3（并仅在额外 a.s. 有限等条件下接到本文 Theorems 3.1–3.2）。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-stochastic-geometry-localization@2ea3d69b1132d66e62542c6b2acd96304e4b56067db16507a90310a72b92e77b。
+- 处置依据。Operative dependency: Theorem 3.2 construction and proof were reread on PDF pp.15-18. the route preserves nonnegative U-statistic and stated Poisson-intensity conditions.。版本 arXiv:1504.07404v1 (28 Apr 2015)。页码或卷页 27。 [主来源](https://arxiv.org/abs/1504.07404)
+
 ## f5c10b75dd73 · Concentration Bounds for Sampling without Replacement and Hoeffding Statistics
 
 - 原件。arXiv:2301.03096v1（2023-01-08；12 个物理 PDF 页）。PDF 物理页 1, 2, 4, 5。SHA-256 f5c10b75dd7310bbf4a4607870097d1f593fa18dcd9080f5edf9395e8f841a41。
@@ -4139,6 +4507,10 @@
 - 原文位置。Theorem 2.2 在 pp.2–4，Theorem 3.1 在 p.5；p.1 给出版本身份。
 - 当前用法。当前显式引用仅将 P008 记为带范围的来源卡，没有把其不放回抽样尾界当作一般 dependent-sampling/chaining 定理。
 - 限域采用。范围匹配。原文对象是均匀排列的不放回抽样（或矩阵 Hoeffding statistic），并有有界坐标、置换模型等假设；Theorem 2.2 的 Bennett 型上尾界不能离开该模型使用。p.4 印刷证明的一处 C1/C2 分母不一致，故精确证明链仍应保留来源卡的待核验提示。依据。Theorem 2.2、Theorem 3.1；其推导依赖 interchange-process modified log-Sobolev 与 Hoeffding 凸序比较。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。The actual paper’s sampling-without-replacement theorem uses its interchange-process and bounded-matrix hypotheses (Theorem 2.2, physical pp.2–4. Theorem 3.1, p.4). The generic routing skill does not import its constants or claim a replacement/independence transfer.。版本 arXiv:2301.03096v1 (8 Jan 2023), 12 physical PDF pages.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2301.03096)
 
 ## f683dde51b36 · Distribution Functions, Extremal Limits and Optimal Transport
 
@@ -4160,6 +4532,10 @@
 - 当前用法。当前来源登记把它限为小自伴扰动下孤立有限特征簇的 Schur-complement 有效矩阵二阶近似，并把仿射简单支的线性项和二次系数分开。
 - 限域采用。匹配且须保留隔离/小扰动门槛。p.3 的 Theorem 1.1 明确给出 B=E11−E12(A22−λI)^{-1}E21 及簇特征值 λ+eig(B)+O(||E||^3)；它不标记内部交叉的光滑排序分支，也不是无间隙的图谱证书。依据。Theorem 1.1（有限维）；无穷维推广还需离散孤立有限重数条件。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
+- 处置依据。Published-version identity and cited scope were checked at physical pp.3–5: the effective-cluster expansion requires a fixed self-adjoint operator, isolated finite cluster, positive spectral gap, and sufficiently small self-adjoint perturbation. The scope is retained without treating this published item as a new preprint-proof review.。版本 Complex Analysis and Operator Theory 18 (2024), article 47, DOI 10.1007/s11785-024-01482-9. 15-page publisher PDF.。页码或卷页 15。 [主来源](https://doi.org/10.1007/s11785-024-01482-9)
+
 ## f75a803fcf52 · Multiple Channel Queues in Heavy Traffic. I
 
 - 原件。Iglehart–Whitt, Advances in Applied Probability 2 (1970), 150–177；本地为完整作者重印本的 28 个物理页抽取，DOI 10.2307/3518347。PDF 物理页 1, 7, 8。SHA-256 f75a803fcf52309fdb722a1bf55b17110cfa01f8664c275e86ec8874be6c52cc。
@@ -4168,6 +4544,10 @@
 - 当前用法。当前被观察到的活动引用只是 W14-030 的来源表条目；相关技能将其作为区分过程级重交通弱收敛与稳态/全变差结论的背景。
 - 背景或历史记录。匹配为背景性使用。原文的关键结果是更新过程与反射映射下的过程弱极限及标准/modified queue 比较；它不论证稳态分布收敛、总变差逼近或任意平稳遍历输入。依据。Theorems 2.1、2.2，及后续 Section 3 的 coupling transfer。
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-queueing-heavy-traffic@6b4bb675915ba7ee052e367565fd29e8b5fd44f6da17ae8173f342da47b163a5。
+- 处置依据。Citation route only: published multiple-channel heavy-traffic queue paper identity and scope checked. no dependency promotion.。版本 Iglehart and Whitt, Advances in Applied Probability 2 (1970), 150–177。页码或卷页 28。 [主来源](https://doi.org/10.2307/3518347)
+
 ## f86cfaf2be2b · On the Perturbation Theory of Closed Linear Operators
 
 - 原件。Tosio Kato, Journal of the Mathematical Society of Japan 4(3–4) (1952), 323–337；15 个物理 PDF 页。PDF 物理页 1, 2, 3。SHA-256 f86cfaf2be2ba3262e454a80bd4373ff682c86c8157e03f1e3cc89c2dcfde8a7。
@@ -4175,6 +4555,10 @@
 - 原文位置。首页及 §1 开头（物理 pp.1–3）说明闭算子解析扰动、特征值/向量收敛半径问题。
 - 当前用法。当前活动引用是 spectral-perturbation 技能的受限来源登记：解析孤立有限簇投影与 intertwiner，且特别区分簇投影和碰撞处个别分支投影。
 - 限域采用。可作范围受限的历史理论来源，但本批实际核对仅到原始论文的身份与 §1 设置；当前引用没有把它说成排序分支导数或严格数值包络定理。任何对通用域、解析性、轮廓分离或高阶余项的实际应用仍须逐案核对正文条件。依据。§1 的 regular perturbation setup；下游簇投影结论还依赖正文的公共域解析级数、图范数控制和 resolvent contour 假设。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
+- 处置依据。published scoped dependency. closed-operator perturbation scope read pp.1-3 and route keeps cluster-vs-branch gate。版本 Journal of the Mathematical Society of Japan 4(3-4) (1952), 323-337。页码或卷页 15。 [主来源](https://projecteuclid.org/journals/journal-of-the-mathematical-society-of-japan/volume-4/issue-3-4/On-the-perturbation-theory-of-closed-linear-operators/10.2969/jmsj/00430323.full)
 
 ## faa1738580ee · Optimal Stopping, Randomized Stopping and Singular Control with General Information Flow
 
@@ -4207,6 +4591,10 @@
 - 原文位置。Lemma 6 在 p.10，SSC drift route 在 p.11，steady-state upper bounds pp.16–22，higher moments p.24。
 - 当前用法。当前被观察到的活动引用是 W14-016 来源表条目；该技能将它作为“先有矩状态空间坍缩、再以稳态漂移得到队长界”的背景，避免把它升格为完整稳态分布识别。
 - 背景或历史记录。匹配为范围受限背景。论文在有界输入、独立性、指定 JSQ/MW 模型与稳态下给重交通加权工作量的首阶矩/高阶矩界；并不推出联合稳态分布、任意策略或函数方程解。依据。Lemma 6、Section 4 的 SSC 论证及 Propositions 3–5。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-queueing-heavy-traffic@6b4bb675915ba7ee052e367565fd29e8b5fd44f6da17ae8173f342da47b163a5。
+- 处置依据。published identity and heavy-traffic citation scope only. no new preprint proof dependency is claimed.。版本 Eryilmaz–Srikant, Queueing Systems 72(3–4) (2012), DOI 10.1007/s11134-012-9305-y. archive file is arXiv:1104.0327v3, 34 physical pages.。页码或卷页 34。 [主来源](https://doi.org/10.1007/s11134-012-9305-y)
 
 ## fe527ed15cfb · Almost-Orthogonal Strichartz Estimates and Radial Improvements
 

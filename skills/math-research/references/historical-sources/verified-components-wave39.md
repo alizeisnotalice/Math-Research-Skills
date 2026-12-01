@@ -1,0 +1,31 @@
+# 已核验的历史文献构件 · 第 39 批
+
+每条记录给出采用的局部方法、原件版本和可执行入口。
+
+## Effective Brascamp-Lieb inequalities
+
+- 原件 SHA-256 `21d6841fc17289076f5caf87efd804e1c5b2f378fba47f8d1a4e7c2a16f944d7`。物理页 Definition of essential rank and metric perceptivity, physical pp. 3--4; Theorem 1.1, physical p. 4; proof via Theorem 1.4 and limits, physical p. 19, §5.2。
+- 复核记录。2026-12-01T11:36:23+08:00。adopted-local。component。
+- 已采用构件。For only the canonical R^2 Young datum with maps x, y, x-y and equal weights 2/3, the gate proves common-alpha metric perceptivity from 5 alpha^2 < 1 using exact rational arithmetic and returns the paper's sufficient upper bound 3 alpha^-2. It neither solves general continuous BL data nor transfers any conclusion to the finite/discrete HBL-presentation checker。 [math-hbl-finite-presentation](../../../math-hbl-finite-presentation/references/effective-young-r2-gate.md)
+- 采用范围。Bénard--He, Effective Brascamp--Lieb inequalities, arXiv:2511.11091v2 (9 Apr 2026); no published version identified in the primary arXiv record checked 2026-12-01。物理页 Definition of essential rank and metric perceptivity, physical pp. 3--4; Theorem 1.1, physical p. 4; proof via Theorem 1.4 and limits, physical p. 19, §5.2。 [主来源](https://arxiv.org/abs/2511.11091v2)
+
+## Lower Bounds of Functions on Finite Abelian Groups
+
+- 原件 SHA-256 `296ad388648fff6fb9ff43fc458e315ce5c8e6f17e3d32b3850e5bda737ed941`。物理页 local physical pp. 2-6; published volume pp. 157-170。
+- 复核记录。2026-12-01T11:36:23+08:00。adopted-local。component。
+- 已采用构件。Exact rational Walsh weighted-square checker: it verifies the directly supplied FSOS identity on (Z/2)^n. It intentionally excludes the paper's numerical SDP, residual/eigenvalue bound, and rounding workflow。 [math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/references/finite-walsh-fourier-sos.md)
+- 采用范围。arXiv:2302.02188v1 (4 February 2023); published COCOON 2023, LNCS 14465, pp. 157-170。物理页 local physical pp. 2-6; published volume pp. 157-170。 [主来源](https://doi.org/10.1007/978-3-031-49193-1_12)
+
+## Towards Universal Convergence of Backward Error in Linear System Solvers
+
+- 原件 SHA-256 `9b72dfbb79eaa866d61cc7665cfb30b114a568b61c7a31ea5861a272a0944d4c`。物理页 Definition 3.1 and Lemma 3.2, pp. 5--6; implementation reduction, pp. 13--16。
+- 复核记录。2026-12-01T11:36:23+08:00。adopted-local。component。
+- 已采用构件。Independently rederived and exact-rationally checked the matrix-only rank-one residual perturbation witnessing the paper's spectral-norm backward-error definition; the solver algorithms and convergence theorems remain out of scope。 [math-l17-filtered-linear-algebra-certificates](../../../math-l17-filtered-linear-algebra-certificates/references/minberr-normwise-backward-error-wave39.md)
+- 采用范围。Dereziński--Nakatsukasa--Rebrova, arXiv:2604.16075v2 (22 May 2026); no published version identified in the primary record checked 2026-12-01。物理页 Definition 3.1 and Lemma 3.2, pp. 5--6; implementation reduction, pp. 13--16。 [主来源](https://arxiv.org/abs/2604.16075v2)
+
+## Conditional Convex Orders and Measurable Martingale Couplings
+
+- 原件 SHA-256 `53b118e3dc9c223efe110348c3fef7dd9894eea05808165b6dfd077681ea16e9`。物理页 physical pp. 2--3, Theorems 1.3--1.4; pp. 8--13, measurable-selection proof。
+- 复核记录。2026-12-01T11:36:23+08:00。adopted-local。component。
+- 已采用构件。For finite scalar rational conditional laws with a supplied plan, verify stratum-preserving marginals and every rowwise martingale identity exactly; conditional Jensen then certifies only the resulting finite conditional convex-order implication. The checker reports finite stop-loss diagnostics but does not construct a plan or claim the source's measurable-kernel selection theorem。 [math-d01-kantorovich-duality](../../../math-d01-kantorovich-duality/references/finite-conditional-martingale-coupling.md)
+- 采用范围。Leskelä--Vihola, Conditional Convex Orders and Measurable Martingale Couplings, arXiv:1404.0999v3 (30 Oct 2015)。物理页 physical pp. 2--3, Theorems 1.3--1.4; pp. 8--13, measurable-selection proof。 [主来源](https://arxiv.org/abs/1404.0999v3)

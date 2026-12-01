@@ -125,6 +125,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-hbl-finite-presentation@2cb5bc80e1c9c7700f78b8fe7c238d18528e5a902a8bb3fdf5a63147d3d87436。
 - 处置依据。Reread Theorem 1 on p. 3 and pp. 9--12. Under finite-dimensional HBL data, a directed subspace graph, and balanced nonnegative weights, the factorization plus Fubini/Holder direction supports the installed finite-presentation checker. The reverse direction still invokes the BCCT subspace characterization and critical-subspace induction, so every certificate must retain its exact subspaces, projections, and balance identities.。版本 Gressman, arXiv:2503.15656v1, 19 Mar 2025. the checked primary record has no later arXiv or journal version. archived manuscript is 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2503.15656)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-hbl-finite-presentation@741734efca388581ea7a6f41c6183c681716f6b95944c676cf9f7479c4afe0af。
+- 处置依据。Reread Theorem 1 on p. 3 and pp. 9--12. Under finite-dimensional HBL data, a directed subspace graph, and balanced nonnegative weights, the factorization plus Fubini/Holder direction supports the installed finite-presentation checker. The reverse direction still invokes the BCCT subspace characterization and critical-subspace induction, so every certificate must retain its exact subspaces, projections, and balance identities. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current HBL checker remains a finite supplied-data verifier and retains exact subspace/projection/balance gates.。版本 Gressman, arXiv:2503.15656v1, 19 Mar 2025. the checked primary record has no later arXiv or journal version. archived manuscript is 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2503.15656)
+
 ## Geometrical Interpretation of Shannon's Entropy Based on the Born Rule
 
 - 原件 8287ac326412888a0ff84fd0c80bec8e8ae894cc80492b182e090859a6cd339c。arXiv:0909.4995v1 (28 Sep 2009)。物理页 1, 7, 9, 13, 15, 17, 20, 21, 24, 26, 27, 28。

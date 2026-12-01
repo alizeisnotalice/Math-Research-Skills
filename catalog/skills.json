@@ -41,7 +41,7 @@
       "key": "analysis-geometry-pde",
       "label": "调和、几何与泛函分析及 PDE",
       "route": "极大算子、Fourier/谱、度量几何、热核、共形或几何 PDE。",
-      "count": 13
+      "count": 14
     },
     {
       "key": "algebraic-arithmetic-geometry",
@@ -72,7 +72,7 @@
     "literature": 4,
     "writing": 5,
     "collaboration": 1,
-    "research-specialists": 128,
+    "research-specialists": 129,
     "tools": 10,
     "methods": 100,
     "modeling": 3,
@@ -2044,6 +2044,15 @@
       "path": "skills/math-semiclassical-orthogonal-deformations/SKILL.md",
       "specialty": "differential-difference-dynamics",
       "specialty_label": "微分差分方程、递推与动力系统"
+    },
+    {
+      "name": "math-short-directional-hilbert",
+      "title": "Short planar directional Hilbert transforms",
+      "description": "Apply short-scale L² bounds for the planar Hilbert transform along a Lipschitz unit direction field, and certify the admissible truncation scale for a rational clamped stereographic field.",
+      "category": "research-specialists",
+      "path": "skills/math-short-directional-hilbert/SKILL.md",
+      "specialty": "analysis-geometry-pde",
+      "specialty_label": "调和、几何与泛函分析及 PDE"
     },
     {
       "name": "math-sondow-log-fractional-certificate",

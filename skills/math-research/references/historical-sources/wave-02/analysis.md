@@ -975,6 +975,10 @@
 - 适用范围。The theorem is finite-dimensional and restricted to its fixed entry magnitudes and cases. Tensor positive definiteness does not imply Fourier positivity of an F02 convolution kernel, and no softmax estimate follows.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Scoped tensor-positivity classification. it supplies no Fourier-positive kernel or soft-supremum certificate for F02.。版本 arXiv:2406.04010v5 (2024-08-25)。页码或卷页 9。 [主来源](https://arxiv.org/abs/2406.04010)
+
 ## Singular distributions, dimension of support, and symmetry of Fourier transform
 
 - 原件 537bd19a19c0a92937e27e0065dfc7d1dd12a423dc9143496fddcbeffe4b3d11。arXiv:1004.3631v2 (2011-01-25)。物理页 1, 2。
@@ -1031,6 +1035,10 @@
 - 适用范围。Coefficient regularity and Lp norm equivalence are distinct from Fourier positivity of kernels; the paper supplies neither F02 tensor assumptions nor a supremum envelope.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Adjacent Fourier-coefficient norm relation. not the route's tensor positivity or soft-square envelope.。版本 arXiv:2208.14405 (local PDF has no version marker)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2208.14405)
+
 ## A sharp square function estimate for the moment curve in R3
 
 - 原件 849ee43cf12209ba178789256492da2826a97e3571e57dff275b4a0e0d9ced1f。arXiv:2210.17436v1 (2022-10-31)。物理页 1, 2。
@@ -1062,6 +1070,10 @@
 - 邻近材料。For a stated class of potentials repulsive at short and attractive at long distances, the manuscript announces that every minimizer is Hölder continuous and non-radially symmetric, using a lower radial-class energy bound and a lower competing measure.。
 - 适用范围。This variational symmetry-breaking setting contains no F03 Hilbert–Schmidt operator, layer sum, or square-function bound.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。attractive-repulsive interaction-energy symmetry breaking. no F03 Hilbert–Schmidt/layer-square interface。版本 arXiv:2412.20248v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/2412.20248)
 
 ## Connection formulae for the radial Toda equations II
 
@@ -1107,6 +1119,10 @@
 - 适用范围。The noncommutative group geometry and mixed norms do not instantiate F03's sigma-finite Hilbert spaces, Hilbert–Schmidt kernels, or layer cross-term condition.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。adjacent context only. no finite reusable component for the installed mathematics-skill contract。版本 arXiv:2307.02029v1。页码或卷页 13。 [主来源](https://arxiv.org/abs/2307.02029)
+
 ## Multi-Layer Perceptron and Radial Basis Function for Thyroid Disease Diagnosis
 
 - 原件 bc7dd2325ce6dd6d499407eb525e54036767596ea4fb13e8676b594acb0e67c0。Research Square preprint rs.3.rs-3994161/v1 (2024-03-05)。物理页 1, 2。
@@ -1139,6 +1155,10 @@
 - 适用范围。Distributional radial derivatives at the origin are not Hilbert–Schmidt kernels or radial layer sums. The paper has no F03 block orthogonality, product-measure L2, or square-envelope conclusion.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。Distributional radial derivatives. it supplies neither a Hilbert--Schmidt layered kernel nor a square-envelope estimate.。版本 Brackx--Sommen--Vindas, arXiv:1609.09771v1 (2016).。页码或卷页 18。 [主来源](https://arxiv.org/abs/1609.09771)
+
 ## Radial solutions for a quasilinear elliptic system of Schrödinger type
 
 - 原件 69307ecc30e311b7a7a528682ac27a5487e1067f92a06bdccd267af1dc38c7ba。arXiv:1105.2863v1 (14 May 2011)。物理页 1, 2, 3, 4, 6。
@@ -1158,6 +1178,10 @@
 - 邻近材料。The preprint states exact lower bounds for dimensions of maximal faces of n×n completely positive cones in odd n and new bounds for even n≥8.。
 - 适用范围。This finite-dimensional cone-geometry result is not a radial operator estimate and has no HS/Schatten kernel construction. It is unrelated to F03 despite the word “completely positive.”。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2603.09633v1。页码或卷页 24。 [主来源](https://arxiv.org/abs/2603.09633v1)
 
 ## Rellich Inequality via Radial Dissipativity
 
@@ -1215,6 +1239,10 @@
 - 适用范围。A radial convolution inclusion is not a Hilbert–Schmidt/square-envelope statement; no F03 layer decomposition or orthogonality condition follows from it.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:1210.1206v2。页码或卷页 14。 [主来源](https://arxiv.org/abs/1210.1206)
+
 ## An introduction to the Barnes double gamma function with an application to an integral involving the cotangent function
 
 - 原件 8225060ba5c4e18234fd3f1de0e7becefac9edf51d3a8ea81b8b97df080feed0。author manuscript dated 17 Feb 2019。物理页 1, 2, 7, 14, 15。
@@ -1222,6 +1250,10 @@
 - 邻近材料。Starting from Weierstrass products, the manuscript derives Kinkelin's cotangent integral and records the Barnes recurrence G(x+1)=Γ(x)G(x) and a Gosper–Vardi functional equation.。
 - 适用范围。Barnes's special function and cotangent integral are unrelated to the F04 Poisson–Gamma kernel, whose gamma variable has explicit shape/rate and is subordinated to a semigroup. No Abel square-function identity is proved.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Barnes double-gamma/cotangent integral identities. no Poisson semigroup, Gamma mixture, or Abel square-function interface.。版本 Connon, arXiv:1801.08025 (2018. local 2019 revision).。页码或卷页 26。 [主来源](https://arxiv.org/abs/1801.08025)
 
 ## Differentiation of integral Mittag-Leffler and integral Wright functions with respect to parameters
 
@@ -1231,6 +1263,10 @@
 - 适用范围。Special-function parameter differentiation is not Gamma subordination of a Poisson semigroup. No nonnegative self-adjoint generator, Poisson square function, or Abel limiting argument required by F04 is present.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Mittag-Leffler/Wright parameter differentiation. not Poisson semigroup Gamma-subordination or Abel square functions。版本 published article (2023), DOI 10.1007/s13540-023-00142-7。页码或卷页 32。 [主来源](https://doi.org/10.1007/s13540-023-00142-7)
+
 ## Gamma classes and quantum cohomology of Fano manifolds: Gamma conjectures
 
 - 原件 1da84b21c82ceb89b2c4e5a02dc99943513f63f85ec75ea54d5d4678741ac014。2014 manuscript PDF (no arXiv/version identifier visible on inspected title page)。物理页 1, 2, 4, 5, 37, 42。
@@ -1238,6 +1274,10 @@
 - 邻近材料。The paper formulates Gamma Conjectures I–II using asymptotics of quantum differential equations and proves them for projective spaces and Grassmannians, with a J-function limit statement under Property O and Gamma Conjecture I.。
 - 适用范围。The “Gamma class” is a characteristic-class object, not the probability Gamma density in F04. These quantum-cohomology statements provide no Poisson semigroup, spectral square function, or Abel convergence theorem.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Gamma-class/quantum-cohomology context only: its Fano conjectures are unrelated to the Poisson semigroup, Gamma-density, or Abel square-function contract.。版本 arXiv:1404.6407v4 (2014). archived local manuscript is 56 pages.。页码或卷页 56。 [主来源](https://arxiv.org/abs/1404.6407)
 
 ## Master Theorems for a Family of Integrals
 
@@ -1247,6 +1287,10 @@
 - 适用范围。The contour identity is not a positive self-adjoint semigroup or an Abel/Gamma square-function argument; F04's generator and parameter assumptions are absent.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:1403.2281v2。页码或卷页 17。 [主来源](https://arxiv.org/abs/1403.2281)
+
 ## More supplements to a class of logarithmically completely monotonic functions associated with the gamma function
 
 - 原件 7f8d4d64aec6db9e4e7aee851c6b4f12d738a7683edcf3547a10bfc358125461。arXiv:0904.4027v1 (26 Apr 2009)。物理页 1, 2, 3, 4, 5, 6。
@@ -1255,6 +1299,10 @@
 - 适用范围。Logarithmic complete monotonicity of scalar gamma ratios is not the F04 Gamma-distribution Laplace calculation. The result gives no semigroup generator, Poisson derivative square integral, or justified Abel operator limit.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Gamma-ratio logarithmic-complete-monotonicity inequalities are bounded scalar context, not the Poisson/Gamma semigroup square-function contract.。版本 Guo and Qi, arXiv:0904.4027v1 (2009). archived copy, 8 pp.。页码或卷页 8。 [主来源](https://arxiv.org/abs/0904.4027v1)
+
 ## New indefinite integrals of Heun functions
 
 - 原件 4592cd1da2c05cab5e25be1d362c72fba8c53a9d54c1a2cceffb5773baa2209e。arXiv:1807.07781v1 (2018-07-20)。物理页 1, 2。
@@ -1262,6 +1310,10 @@
 - 邻近材料。Starting from a Lagrangian identity for a second-order linear ODE, the paper constructs indefinite integrals involving Heun solutions and related hypergeometric/elliptic expressions.。
 - 适用范围。The ODE Wronskian identity has no Poisson semigroup, Gamma mixing, Abel limit, or F04 square-function normalization.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Heun-function antiderivative identities are background only and do not yield the Poisson/Gamma Abel square-function hypotheses required by F04.。版本 arXiv:1807.07781v1 (2018-07-20)。页码或卷页 8。 [主来源](https://arxiv.org/abs/1807.07781)
 
 ## On the Green function and Poisson integrals of the Dunkl Laplacian
 
@@ -1295,6 +1347,10 @@
 - 适用范围。Its use of an integral and Gamma notation is unrelated to Poisson semigroups or Gamma subordination; it offers no F04 spectral square-function identity.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2112.04982v2。页码或卷页 11。 [主来源](https://arxiv.org/abs/2112.04982v2)
+
 ## Extensions of the Solidarity Principle of the Spectral Gap for Gibbs Samplers to Their Blocked and Collapsed Variants
 
 - 原件 8873ba28d4e03203a36772d8f98258a0837017f8c801d6da1b490a4ffe0eaf54。arXiv:2601.06745v1 (11 Jan 2026; source PDF)。物理页 1, 2, 3, 9。
@@ -1302,6 +1358,10 @@
 - 邻近材料。Represents Gibbs steps as orthogonal projections on L2(pi) and states that every cycle or mixture of Gibbs steps has a spectral gap if a full Gibbs sampler does.。
 - 适用范围。This concerns Markov/Gibbs-sampler projection operators and spectral gaps, not the kernel row/column estimates or Schur-multiplier certificates of F05.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。Gibbs-sampler spectral-gap projections. not an F05 kernel Schur certificate。版本 arXiv:2601.06745v1。页码或卷页 32。 [主来源](https://arxiv.org/abs/2601.06745)
 
 ## Weighted Martingale Multipliers in Non-Homogeneous Setting and Outer Measure Spaces
 
@@ -1343,6 +1403,10 @@
 - 适用范围。The paper concerns radial rather than orthogonal random projections and has its own separation, support, and s-energy hypotheses; it is an adjacent check for the Frostman-energy workflow, not a blanket projection transfer.。
 - 相关技能。[math-n12-frostman-energy-preprocessing](../../../../math-n12-frostman-energy-preprocessing/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n12-frostman-energy-preprocessing@84f53340b23b61f8014bd7df5d3dba8ca45070370f4ecbcbbaf99f5ce0a4919b。
+- 处置依据。Radial-projection dimension and absolute-continuity conclusions retain separation, support, and s-energy assumptions and are not a blanket Frostman transfer.。版本 Orponen, arXiv:1710.11053v3 (2018). archived copy, 20 pp.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1710.11053v3)
+
 ## Radial Projections of Rectifiable Sets
 
 - 原件 4de8f0c7ea0d6489767e460964c3f7c723e2e3a859cc36e6149c52313f1b0551。source PDF; no arXiv or journal-version marker on inspected pp. 1–2。物理页 1, 2。
@@ -1351,6 +1415,10 @@
 - 适用范围。This is a rectifiability theorem for radial projections, not a Frostman-energy preprocessing theorem or an orthogonal-projection statement. The exceptional-plane condition cannot be dropped.。
 - 相关技能。[math-n12-frostman-energy-preprocessing](../../../../math-n12-frostman-energy-preprocessing/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n12-frostman-energy-preprocessing@84f53340b23b61f8014bd7df5d3dba8ca45070370f4ecbcbbaf99f5ce0a4919b。
+- 处置依据。Radial projections of rectifiable sets. it does not establish a Frostman-energy preprocessing interface for arbitrary measures.。版本 Orponen--Sahlsten, arXiv:1103.2218v1 (2011).。页码或卷页 6。 [主来源](https://arxiv.org/abs/1103.2218)
+
 ## The Group Action Method and Radial Projection
 
 - 原件 d56a4e707823a3b884df75dcf603df5550e1109b0d0dba2a4b95b6c14c223b1e。arXiv:2111.12327v1 (24 Nov 2021)。物理页 1, 2。
@@ -1358,3 +1426,7 @@
 - 邻近材料。The manuscript studies the surface measure of the unit-direction set S(E) generated by pairs in E, using group-action methods for Salem-set radial-projection questions.。
 - 适用范围。The inspected statement is radial and Salem-set-specific. It is not the bounded-support Frostman-to-random-orthogonal-projection conversion implemented by N12; the needed Fourier-decay and dimension hypotheses must remain explicit.。
 - 相关技能。[math-n12-frostman-energy-preprocessing](../../../../math-n12-frostman-energy-preprocessing/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-n12-frostman-energy-preprocessing@84f53340b23b61f8014bd7df5d3dba8ca45070370f4ecbcbbaf99f5ce0a4919b。
+- 处置依据。Salem-set radial projections. not N12 Frostman-energy preprocessing。版本 arXiv:2111.12327v1。页码或卷页 11。 [主来源](https://arxiv.org/abs/2111.12327)

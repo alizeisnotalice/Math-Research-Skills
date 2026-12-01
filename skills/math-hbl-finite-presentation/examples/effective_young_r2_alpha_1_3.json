@@ -1,0 +1,5 @@
+{
+  "alpha": "1/3",
+  "expected_upper_bound": "27",
+  "datum": "H=R^2; ell_1(x,y)=x, ell_2(x,y)=y, ell_3(x,y)=x-y; q_j=2/3"
+}

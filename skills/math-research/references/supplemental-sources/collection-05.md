@@ -73,6 +73,10 @@
 - 相关入口。[math-discrete-proof-transfer](../../../math-discrete-proof-transfer/SKILL.md)。
 - 第五批定向筛选。no_new_component。The local CERN report SHA and pages are valid, and CERN identifies a 1984 CMP publication with DOI 10.1007/BF01224830, but available catalogue metadata conflict on the CMP volume while the local scan has damaged core formulas; this is insufficient for a precisely deployed theorem component. 后续条件。Obtain/read the final CMP version, resolve the volume/page record, and transcribe the PGF recurrence plus its exact phase criterion from clean pages.
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。Rehashed local CERN scan. The cited record is historical context for the generating-function iteration. its damaged OCR and no clean published-page comparison mean it supplies no deployable recurrence or phase criterion to the discrete-proof-transfer route.。版本 CERN-TH-3754 (Oct. 1983). published Commun. Math. Phys. 94 (1984), 353–370, DOI 10.1007/BF01224830. local scan has 27 physical pages.。页码或卷页 27。 [主来源](https://doi.org/10.1007/BF01224830)
+
 ## Derrida_Retaux/Derrida_Shi_Toy_Model_Depinning.pdf · Results and conjectures on a toy model of depinning
 
 - 原件。本地 arXiv:2005.10208v1（2020-05-20）；书目列正式版 DOI 10.17323/1609-4514-2020-20-4-695-709，未逐页比对。PDF 物理页 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13。SHA-256 196b22e2dbfebfc19fbdb819237a8deb7293ea08dade2390ccb7fe64c6018b6b。

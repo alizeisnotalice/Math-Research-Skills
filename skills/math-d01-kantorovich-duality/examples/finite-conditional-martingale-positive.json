@@ -1,0 +1,9 @@
+{
+  "source_strata": ["A", "A"],
+  "target_strata": ["A", "A"],
+  "source_values": ["0", "2"],
+  "source_masses": ["1/2", "1/2"],
+  "target_values": ["-1", "3"],
+  "target_masses": ["1/2", "1/2"],
+  "joint_plan": ["3/8", "1/8", "1/8", "3/8"]
+}

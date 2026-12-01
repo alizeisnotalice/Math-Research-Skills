@@ -57,3 +57,7 @@ description: 构建或核验矩与 SOS 层级，检查正多项式证书、截�
 
 - [Boolean SOS mixed-derivative gate for submodularity](references/historical-03-boolean-sos-submodularity.md)
 - [Congruence-to-diagonal-dominance Gram certificate](references/recent01-congruence-diagonal-dominance.md)
+
+## Walsh Fourier 平方和
+
+在有限二元群上已有带权平方因子时，用[精确 Walsh 系数证书](references/finite-walsh-fourier-sos.md)按 XOR 卷积重建所有系数，并复核取值下界。

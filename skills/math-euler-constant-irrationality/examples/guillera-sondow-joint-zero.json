@@ -1,0 +1,18 @@
+{
+  "forms": [
+    {
+      "basis": "power",
+      "coefficients": [
+        "0"
+      ],
+      "gregory_terms": 4
+    },
+    {
+      "basis": "power",
+      "coefficients": [
+        "0"
+      ],
+      "gregory_terms": 4
+    }
+  ]
+}

@@ -35,6 +35,9 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 两个实轴有限概率律的 Wasserstein–1 | 用[单调耦合与 1-Lipschitz 势函数证书](../math-d01-kantorovich-duality/references/finite-scalar-wasserstein.md)精确比较有理原子律。 |
 | 中心欧式球极大算子的严格水平集或条件上界 | 用 [欧式球精确证书](../math-euclidean-ball-maximal/SKILL.md)核对距离、开球阈值、接收体积及来源质量。共点线族可检查方向谱和球面命中概率。有限原子完整水平集可用直径端点夹逼。给定分块时可检查共同牛顿势。图面来源可检查同半径捕获和变换体积。有限旋转轨道混合可核对开球质量、固定查询的全半径极值或阈值，以及指定接收区域的弱型下界与点态高度上界，或包围完整水平集体积。 |
 | 一维原子严格超水平集、指定多维原子开球捕获 | 用[一维精确并集](../math-euclidean-ball-maximal/references/exact-line-atomic-superlevel.md)或[最小包围半径](../math-euclidean-ball-maximal/references/atomic-capture-radius.md)比较严格阈值。 |
+| 三维双原子的完整严格超水平集 | 用[双原子包围](../math-euclidean-ball-maximal/references/two-atom-strict-superlevel-volume-3d.md)计算开球透镜和归一化弱型比。 |
+| 平面 Lipschitz 方向场的短 Hilbert 变换 | 用[短尺度方向场](../math-short-directional-hilbert/SKILL.md)检查冻结方向、单位向量、全局 Lipschitz 常数和外截断。 |
+| 有限二元群 Fourier 平方和、矩阵谱范数后向误差与有限条件鞅耦合 | 分别用[Walsh 系数核验](../math-c03-moment-sos-certificates/references/finite-walsh-fourier-sos.md)、[后向误差](../math-l17-filtered-linear-algebra-certificates/references/minberr-normwise-backward-error-wave39.md)和[分层鞅耦合](../math-d01-kantorovich-duality/references/finite-conditional-martingale-coupling.md)。 |
 | 有理对数线性池、有限相似性核熵 | 用[精确对数线性池](../math-d02-gibbs-entropy-duality/references/finite-log-linear-pool.md)核验整数指数的正规化；给定确定性表示映射 时用[相似性核熵](../probability-similarity-kernel-entropy/SKILL.md)计算诱导核和熵差。 |
 | 标量单侧约束的指定增广拉格朗日鞍点 | 用[标量鞍点证书](../math-b04-qualification-facial-minimax/references/scalar-cone-saddle.md)核对全局鞍点和原目标最优值。 |
 | 给定有限偏序的先决关系和精确线性扩张计数 | 用 [有限偏序理想计数](../probability-poset-counting-sampling/references/finite-poset-ideal-count.md) 验证有向无环约束并精确计数。 |

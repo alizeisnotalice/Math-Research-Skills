@@ -104,6 +104,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
 - 处置依据。Rechecked causal-kernel and disintegrated-causality definitions on local pp. 4–5 and causal duality assumptions on p. 25. The installed exact implementation is limited to explicit finite path laws and rational LP witnesses.。版本 Acciaio, Backhoff Veraguas and Zalashko, arXiv:1611.02610v2, 12 December 2017. Published Stochastic Processes and their Applications 130(5) (2020), 2918–2953, DOI 10.1016/j.spa.2019.08.009.。页码或卷页 33。 [主来源](https://doi.org/10.1016/j.spa.2019.08.009)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。Reread Definition 2.1 and Remark 2.3 on pp. 4--5, Lemma 5.4 on p. 25, and Theorem 5.6 with proof on pp. 26--27. D01's finite causal compiler uses only the finite-alphabet expansion of causal conditional-kernel equalities. it does not transfer the source's Polish path-space weak-continuity, compactness, or continuous-cost duality theorem.。版本 Local arXiv:1611.02610v2 (12 Dec 2017).。页码或卷页 33。 [主来源](https://arxiv.org/abs/1611.02610v2)
+
 ## Conditional Optimal Transport on Function Spaces
 
 - 原件 870ae0faefdc7627c50e64b1af4217c145cc64db3c97202ba3a2aba21b8d712c。local 33-page manuscript (PDF metadata 6 Feb 2024; no cover version label)。物理页 4, 12。
@@ -120,6 +124,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
 - 处置依据。The source's conditional transport setup fixes the conditioning coordinate and uses a constrained Kantorovich relaxation. D01's finite-information checker uses only the finite equal-conditioning-mass expansion with rational primal and LP-dual checks. It leaves the paper's separable-Hilbert, regular conditional law, finite-moment, and Monge-uniqueness hypotheses outside the certificate.。版本 Archived arXiv:2311.05672v3, dated 6 February 2024. Published as SIAM/ASA Journal on Uncertainty Quantification 13(1) (2025), 304--338, DOI 10.1137/23M1618922. The archived preprint supplies the reviewed conditional-coordinate construction.。页码或卷页 33。 [主来源](https://arxiv.org/abs/2311.05672v3)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。Individually reread local pp. 10--15: Proposition 3.2 disintegrates only under an invertible base map and matching base marginals. Proposition 3.3 also needs Polish spaces, continuous lower-bounded cost, finite value, and measurable selection. The current finite layered checker preserves only its explicit finite conditional-coupling equalities. it does not claim the function-space Monge/duality or measurable-selection results.。版本 Formal version: Hosseini--Hsu--Taghvaei, SIAM/ASA Journal on Uncertainty Quantification 13(1) (2025), 304--338, DOI 10.1137/23M1618922. archived local manuscript is the actual proof-reading source.。页码或卷页 33。 [主来源](https://doi.org/10.1137/23M1618922)
 
 ## Converging Outer Approximations to Global Attractors Using Semidefinite Programming
 
@@ -374,6 +382,10 @@
 - 其余依赖。Keep as a cited polynomial-optimization method unless a separate geometric-programming skill proves input parsing, GP feasibility, rigorous solution certification, and the lower-bound direction; it cannot close L01-METHOD-01。
 - [主来源 1](https://arxiv.org/abs/2510.03105) · [主来源 2](https://doi.org/10.48550/arXiv.2510.03105)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:2510.03105 (local 10-page PDF. version not printed)。页码或卷页 10。 [主来源](https://arxiv.org/abs/2510.03105)
+
 ## Monge Solutions and Uniqueness in Multi-Marginal Optimal Transport with Hierarchical Jumps
 
 - 原件 4e4f65485ed8c30eae404e5693b9cd6761e5e9723ccbfff42d91c086116ea495。Local arXiv:2512.14072v3 PDF revised 25 Jun 2026; independently SHA-256 matched and counted 22 physical pages.。物理页 4, 5, 9, 10, 14, 15, 16。
@@ -389,6 +401,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
 - 处置依据。The hierarchical-jump transport uniqueness proof needs variable-marginal encoding, coercivity, local control and sequential twist. These hypotheses do not follow from the finite fixed-marginal Kantorovich interface.。版本 arXiv:2512.14072v3, 25 Jun 2026. archive copy 22 pages.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2512.14072)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。Multi-marginal hierarchical-jump Monge uniqueness needs its own cost and jump hierarchy. it does not extend the finite D01 conditional or martingale checks.。版本 Archived arXiv:2512.14072v3 (local PDF revised 25 Jun 2026). no formal-version use is asserted.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2512.14072v3)
 
 ## Multistage Distributionally Robust Mixed-Integer Programming with Decision-Dependent Moment-Based Ambiguity Sets
 
@@ -474,6 +490,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-method-rechecked。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
 - 处置依据。Theorem 2.1 on physical pp. 5--7 gives duality for Polish marginals, c in CL(mu), and a constraint subspace W in CL(mu). D01's finite constrained-transport checker independently implements the finite LP analogue, retaining free signed equality multipliers in every cell inequality and refusing to infer the infinite-space theorem.。版本 Archived arXiv:1404.4962v1, 19 April 2014. Published as Mathematical Notes 98(5) (2015), 725--741. The local v1 is the proof dependency used for the finite interface.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1404.4962v1)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。Individually reread pp. 5--10: Theorem 2.1 requires Polish marginals, c in CL(mu), and W subset CL(mu). Proposition 4.2 identifies scalar martingale laws through bounded-continuous test constraints. It remains the source of the existing finite additional-linear-constraint route only. It is not retroactively made a source for the separately adopted Leskela--Vihola conditional-scalar checker, nor for general duality, attainment, or support geometry.。版本 Archived arXiv:1404.4962v1 (19 Apr 2014). the primary arXiv record still lists v1 only, so the actual preprint is the proof source.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1404.4962v1)
 
 ## Outer Approximations of Core Points for Integer Programming
 
@@ -613,6 +633,10 @@
 - 其余依赖。Use only if a future task is explicitly reduced to a finite l0-constrained differentiable program; then supply the objective, sparsity budget, Lipschitz constant, bounded-sublevel/accumulation conditions, and a separate global certificate if a global conclusion is needed。
 - [主来源 1](https://arxiv.org/abs/1203.4580) · [主来源 2](https://epubs.siam.org/doi/10.1137/120869778)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
+- 处置依据。l0-constrained nonlinear optimization. not an L02 adversarial-input certificate。版本 published article, SIAM Journal on Optimization 23(3) (2013), 1480–1509, DOI 10.1137/120869778。页码或卷页 34。 [主来源](https://doi.org/10.1137/120869778)
+
 ## Stability of Weak Supermartingale Optimal Transport Problems
 
 - 原件 59ffa2f370f57a15a0eaeb5c34f40ec55b31a8d80f6ed5a461c6318c831e249f。arXiv:2603.27940v2 (14 Sep 2026), 30 physical pages; SHA-matched local PDF。物理页 1, 3, 4, 5, 6, 7, 8, 9, 10, 19, 20, 21, 22, 23, 24。
@@ -628,6 +652,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
 - 处置依据。The reread preprint proves a one-dimensional weak supermartingale transport approximation under decreasing-convex order and stated r-moment/cost assumptions. This differs from the generic static positive-coupling Kantorovich-duality route.。版本 Deng–Mou–Pammer, arXiv:2603.27940v2 (2026).。页码或卷页 30。 [主来源](https://arxiv.org/abs/2603.27940)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。Weak supermartingale OT stability on the real line remains adjacent. Its adapted-Wasserstein, convex-decreasing-order and r-moment hypotheses are not supplied by D01's static or finite causal interfaces.。版本 Local arXiv:2603.27940v2 (2026).。页码或卷页 30。 [主来源](https://arxiv.org/abs/2603.27940v2)
 
 ## Sum of Squares Decompositions and Rank Bounds for Biquadratic Forms
 
@@ -650,6 +678,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Active narrow constructor: for monic x-symmetric biquadratic forms, Theorems 2.3/2.5/2.7 give Q,R PSD gates, the Kronecker Gram certificate, factor extraction, and rank(R)+(m-1)rank(Q) bound. reread local pp. 10-14 and 26-27.。版本 local arXiv:2601.04965v3 (2026-01-21). version of record Mathematics 14(4), 635 (2026), DOI 10.3390/math14040635。页码或卷页 32。 [主来源](https://doi.org/10.3390/math14040635)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Active narrow constructor: for monic x-symmetric biquadratic forms, Theorems 2.3/2.5/2.7 give Q,R PSD gates, the Kronecker Gram certificate, factor extraction, and rank(R)+(m-1)rank(Q) bound. reread local pp. 10-14 and 26-27. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 retains the narrow monic x-symmetric biquadratic constructor with its Q,R PSD gates and stated rank bound.。版本 local arXiv:2601.04965v3 (2026-01-21). version of record Mathematics 14(4), 635 (2026), DOI 10.3390/math14040635。页码或卷页 32。 [主来源](https://doi.org/10.3390/math14040635)
+
 ## Sum of Squares Decompositions for Structured Biquadratic Forms
 
 - 原件 0866821532b1970e753a4228b30402966ff9a495bb954c2fbecf01d728c1c1ab。arXiv:2512.02734v2, 13 physical pages; local bytes and page count rechecked.。物理页 3, 4, 5。
@@ -669,6 +701,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Active source. Re-read Theorem 2.1 and proof on local pp. 3-4 and the p. 5 conjecture boundary: the exact diagonally-dominant Gram-to-bilinear-SOS construction is the one explicitly distilled in C03 references/biquadratic-dd-sos.md. symmetric M- and B0-biquadratic extensions are excluded conjectures. Corrected the skill attribution to the three authors of the checked v2 and the version of record.。版本 Local arXiv:2512.02734v2 (2025-12-11. 13 physical pages), superseded by the version of record: Yi Xu, Chunfeng Cui, Liqun Qi, Commun. Appl. Math. Comput. (2026), doi:10.1007/s42967-026-00586-7.。页码或卷页 13。 [主来源](https://doi.org/10.1007/s42967-026-00586-7)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Active finite SOS dependency: Theorem 2.1 and its proof on archived pp. 3–4 give the symmetric diagonally-dominant Gram-to-bilinear-SOS construction. p. 5 marks the M- and B0-biquadratic extensions as conjectures.。版本 Archived arXiv:2512.02734v2 (2025-12-11). version of record Commun. Appl. Math. Comput. (2026), DOI 10.1007/s42967-026-00586-7.。页码或卷页 13。 [主来源](https://doi.org/10.1007/s42967-026-00586-7)
 
 ## Sum of Squares Submodularity
 
@@ -783,3 +819,7 @@
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)
 - 其余依赖。Any solver claim needs independently runnable code plus exact assignment checking for SAT and proof-producing SAT/SMT machinery for UNSAT. No active L05 statement relies on this paper.
 - [主来源 1](https://arxiv.org/abs/2607.15834)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Complementary-start coverage identity is elementary and supplies no separate solver/certificate component.。版本 arXiv:2607.15834v2。页码或卷页 11。 [主来源](https://arxiv.org/abs/2607.15834)

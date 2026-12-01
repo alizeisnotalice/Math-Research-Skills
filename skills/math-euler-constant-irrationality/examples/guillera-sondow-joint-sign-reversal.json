@@ -1,0 +1,25 @@
+{
+  "brent_mcmillan_n": 138,
+  "forms": [
+    {
+      "basis": "power",
+      "coefficients": [
+        "64",
+        "-180",
+        "0",
+        "90"
+      ],
+      "gregory_terms": 24
+    },
+    {
+      "basis": "power",
+      "coefficients": [
+        "-973",
+        "2736",
+        "0",
+        "-1368"
+      ],
+      "gregory_terms": 24
+    }
+  ]
+}

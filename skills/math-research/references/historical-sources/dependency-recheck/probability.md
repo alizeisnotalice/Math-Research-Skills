@@ -14,6 +14,10 @@
 - 其余依赖。No active H02 claim depends on this source. Any future Toeplitz skill must independently check the stated trace-class, analyticity, and Gram-invertibility hypotheses。
 - [主来源 1](https://arxiv.org/abs/2605.24976)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-h02-exponential-tilting-saddlepoint@8051ed9007009d429ba436d8e013178dddd2b6eb1a5f18a422d83b8681b41298。
+- 处置依据。adjacent context only. tilted Toeplitz determinant identities are not a saddlepoint-tail dependency。版本 arXiv:2605.24976v1。页码或卷页 34。 [主来源](https://arxiv.org/abs/2605.24976)
+
 ## A debiased Bernoulli factory and unbiased estimation of a probability
 
 - 原件 85bc6a2ec6b57416f3b492bb6d45d5fe0cd5353061f77f95ac2a946cb95bca18。Local 10-page manuscript dated 2 September 2026, SHA-256 85bc6a2ec6b57416f3b492bb6d45d5fe0cd5353061f77f95ac2a946cb95bca18; it has no arXiv identifier printed on p.1。物理页 1, 2, 3, 4, 5, 6。
@@ -90,6 +94,10 @@
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)
 - 其余依赖。This is a useful finite decomposition construction for a separate graph-threshold tool only after definitions of p_k, r_k, and admissible k-decompositions are implemented with Theorem 1.8's graph-property assumptions. No active K05 claim relies on it。
 - [主来源 1](https://arxiv.org/abs/2608.11183)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。k-threshold reformulation of the discrete convexity conjecture. it is not Talagrand convex concentration for product measures.。版本 Ascoli--He--Park--Talagrand, arXiv:2608.11183v1 (2026).。页码或卷页 22。 [主来源](https://arxiv.org/abs/2608.11183)
 
 ## A Sharper Hoeffding Bound for Weighted Sums of Exchangeable Random Variables
 
@@ -216,6 +224,10 @@
 - 其余依赖。No active K04/N02 dependency to repair. A future polynomial-small-ball skill would need a separate integration audit of Theorem 2.1, its external moment inputs, and the exact homogeneous/symmetry restrictions。
 - [主来源 1](https://arxiv.org/abs/2603.22664)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-k04-anti-concentration-empirical-process@0ef570cda09095648263385e701e2e36aa974c32e5f4998955408b7b0ad5eeef。
+- 处置依据。Small-ball and Fourier consequences for homogeneous polynomials on Lp balls under symmetry hypotheses. it is not K04’s Gaussian empirical-process supremum framework.。版本 arXiv:2603.22664v1 (2026-03-24).。页码或卷页 45。 [主来源](https://arxiv.org/abs/2603.22664)
+
 ## Application of the Theory of Boundary Value Problems in the Analysis of a Queueing Model with Paired Services
 
 - 原件 c11a39bd300bdf1dd1262785463b43c8e3a32a111d0461287c456c1a36528ff0。Mathematical Centre Tracts 153, Mathematisch Centrum, Amsterdam (1982); local scan has 260 physical pages。物理页 3, 4, 7, 9, 12, 14, 15, 161。
@@ -227,6 +239,10 @@
 - 相关技能。[probability-generating-function-boundaries](../../../../probability-generating-function-boundaries/SKILL.md)
 - 其余依赖。For use beyond citation, audit the full proof of Theorem II.8.7 and the book’s assumptions on the service transform and conformal-map regularity; no active unsound release claim was found。
 - [主来源 1](https://research.tilburguniversity.edu/en/publications/application-of-the-theory-of-boundary-value-problems-in-the-analy/)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-generating-function-boundaries@abeccf089029b4ad7c11fe2f3084d28dd8a69885b5a8af2136adce8603ba3211。
+- 处置依据。Rehashed scan and checked the published bibliographic record and cited paired-service model scope. The source’s RH reduction and stationary-law theorem retain its two-Poisson-type and stability hypotheses. no boundary-value theorem is transferred to the present general generating-function route.。版本 J. P. C. Blanc, Mathematical Centre Tracts 153 (1982), ISBN 9061962471. publisher record 244 printed pages. local scan 260 physical pages.。页码或卷页 260。 [主来源](https://research.tilburguniversity.edu/en/publications/application-of-the-theory-of-boundary-value-problems-in-the-analy/)
 
 ## Asymptotics for Beta-Splitting Trees via Homogeneous Fragmentations and Meromorphic Potential Theory
 
@@ -254,6 +270,10 @@
 - 相关技能。[math-k01-chan-lai-asymptotically-gaussian-fields](../../../../math-k01-chan-lai-asymptotically-gaussian-fields/SKILL.md)
 - 其余依赖。A separate, explicitly defined Gaussian-field model with verified Chan--Lai conditions (C) and (A1)--(A5) would be needed for K01; any parking application must first resolve the periodic factor or state only the proved order/model-specific result.
 - [主来源 1](https://arxiv.org/abs/2604.24821)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-k01-chan-lai-asymptotically-gaussian-fields@6c4f1002132752ec81450f302ff70265bcb3c1702d5847f72cb793194b520a03。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:2604.24821v1。页码或卷页 17。 [主来源](https://arxiv.org/abs/2604.24821)
 
 ## Bellman Policy Optimization
 
@@ -430,6 +450,10 @@
 - 其余依赖。No K01 dependency to repair. A future discrete-correlation/equality skill would need a full audit of Sections 5–9 and the theorem’s support/lattice-closure hypotheses。
 - [主来源 1](https://arxiv.org/abs/2607.06275)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-k01-chan-lai-asymptotically-gaussian-fields@6c4f1002132752ec81450f302ff70265bcb3c1702d5847f72cb793194b520a03。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2607.06275v1。页码或卷页 46。 [主来源](https://arxiv.org/abs/2607.06275v1)
+
 ## Extremal separation times and clade-count dynamics in fragmentation trees: a freezing transition
 
 - 原件 0f78583ced23b24943bff94a753d7ab2bd091c476271a682cf62249a9175fd28。arXiv:2609.14325v2 (16 September 2026), 37-page local PDF。物理页 1, 3, 5, 6, 7, 8, 16, 21。
@@ -455,6 +479,10 @@
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)
 - 其余依赖。The recovered arXiv identity resolves the earlier bibliographic hold, but it does not activate a J02 dependency. A future Kac-penalization interface would need to separately record the process recurrence/resolvent and penalizing-measure assumptions。
 - [主来源 1](https://arxiv.org/abs/2608.26642)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Kac-penalization characterization for stated Levy setting. not an active first-jump dependency.。版本 arXiv:2608.26642v2 (local/offical byte identity untested)。页码或卷页 35。 [主来源](https://arxiv.org/abs/2608.26642)
 
 ## From Optimal Martingales to Randomized Dual Optimal Stopping
 
@@ -529,6 +557,10 @@
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2407.07800)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:2407.07800v1。页码或卷页 11。 [主来源](https://arxiv.org/abs/2407.07800)
+
 ## Large deviations for Generalized Polya Urns with non-binary increments
 
 - 原件 698b90a7eae801b91675e5929b45e9a91206a99bd1fda24004b5af27d8614a51。arXiv:2506.22234v2 [math.PR], 17 Nov 2025 (local PDF p. 1)。物理页 1, 3, 4, 13, 18。
@@ -540,6 +572,10 @@
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)
 - 其余依赖。No active I01 claim relies on this source. A future use would require a complete LDP theorem/proof and then a separate derivation of the desired conditional MGF or Bernstein-moment interface。
 - [主来源 1](https://arxiv.org/abs/2506.22234)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。non-binary Polya-urn LDP sketch/candidate. not an I01 conditional Bernstein proof。版本 arXiv:2506.22234v2。页码或卷页 23。 [主来源](https://arxiv.org/abs/2506.22234)
 
 ## Law of two-sided exit by a spectrally positive strictly stable process
 
@@ -616,6 +652,10 @@
 - 其余依赖。Before using a detailed Drinea--Mitzenmacher functional or numerical bound, read the relevant theorem and proof in the 2006 journal version (or a byte-identified full version), preserving its run-length law, deletion model, normalization, and error terms。
 - [主来源 1](https://www.eecs.harvard.edu/~michaelm/postscripts/isit2004.pdf)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-information-cluster-expansion@7fd34edc93032f2b615d841ac14e1329e0704094fd74b6f8bc0d3d426b9b5b21。
+- 处置依据。bibliographic context for deletion-channel lower bounds only. no unread embedded-font text is used as a proof dependency.。版本 Drinea–Mitzenmacher, Harvard CS Technical Report TR-07-04 / ISIT 2004 version. archive scan has 7 physical pages.。页码或卷页 7。 [主来源](https://www.eecs.harvard.edu/~michaelm/postscripts/isit2004.pdf)
+
 ## On the Optimal Stopping Problem for Diffusions and an Approximation Result for Stopping Times
 
 - 原件 4f02f04d686b8fc6b74f3cadd59a2fc02fb3b221aecff5ce733c73b239e0c480。arXiv:2503.02514v1 (4 Mar 2025), 18-page local PDF。物理页 1, 2, 3, 4, 5, 6, 7, 8, 9, 10。
@@ -660,6 +700,10 @@
 - 其余依赖。No active I04 assertion relies on this source. Any future transfer would first require a new, explicit map from the SPDE energy localization to a Carleson occupancy inequality。
 - [主来源 1](https://arxiv.org/abs/2609.11468)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-i04-random-carleson-occupancy-llogl@f5610af55b0f6fee4e8eb2fb789c13a889581ec56bddde8962f1fa4b4c9744a6。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2609.11468v1。页码或卷页 28。 [主来源](https://arxiv.org/abs/2609.11468v1)
+
 ## Peak Estimation of Time Delay Systems using Occupation Measures
 
 - 原件 a97f4407517c8a48ab9f9cb86f31cd5363c7d2676e62c83c7a91244a0f27b9b3。arXiv:2303.12863v3 (5 Apr 2023); local 34-page PDF matches the v3 date/header。物理页 1, 7, 8, 9, 11, 19, 24, 25。
@@ -703,6 +747,10 @@
 - 相关技能。[probability-prophet-online-selection](../../../../probability-prophet-online-selection/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2607.11742)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:2607.11742v1。页码或卷页 30。 [主来源](https://arxiv.org/abs/2607.11742)
+
 ## Policy Iteration for Stationary Discounted Hamilton-Jacobi-Bellman Equations: A Viscosity Approach
 
 - 原件 f359bf848400259e5a963304141abfe911fb9af472db07cc351454720f883a57。arXiv:2604.10191v2 (local PDF metadata identifies v2)。物理页 1, 2, 11, 12, 13, 14, 15, 16。
@@ -730,6 +778,10 @@
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)
 - 其余依赖。For a theorem-specific use, obtain a legible canonical chapter copy and read the relevant beta-splitting section, then match leaf labels, ordered/unordered convention and statistic to the target。
 - [主来源 1](https://doi.org/10.1007/978-1-4612-0719-1_1) · [主来源 2](https://www.stat.berkeley.edu/~aldous/Papers/me69.pdf)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。Citation route only: formal chapter identity checked despite corrupted embedded text in the local PDF. no dependency promotion.。版本 David Aldous, Probability Distributions on Cladograms, Random Discrete Structures, IMA Vol. 76 (1996), pp. 1–18。页码或卷页 20。 [主来源](https://doi.org/10.1007/978-1-4612-0719-1_1)
 
 ## Recovered AEP-023 source: Riesz transform on manifolds and heat kernel regularity
 
@@ -808,6 +860,10 @@
 - 其余依赖。No active K03 dependency to repair. To use this source for a future chaining component, prove a uniform increment inequality with common d1,d2 before invoking K03。
 - [主来源 1](https://arxiv.org/abs/2603.25934)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-k03-dirksen-mixed-tail-generic-chaining@3a487e4564a414bd1d5042459259d97fa79961e72fb2efbc89bd8603dcccada7。
+- 处置依据。Independent scalar sub-Weibull sum bounds. no indexed-process chaining interface.。版本 arXiv:2603.25934v1。页码或卷页 64。 [主来源](https://arxiv.org/abs/2603.25934)
+
 ## Shephard Type Problems for Lp-Centroid Bodies
 
 - 原件 18f16a91ef1e4b2f6a6970eb1b353b2eeee907c42fba01b72797b08ae23fde7d。Local SHA-matched one-page abstract/reference extract headed Mathematical Inequalities & Applications 17(3) (2014), 865–877, DOI 10.7153/mia-17-63。物理页 1。
@@ -820,6 +876,10 @@
 - 其余依赖。If a future route needs one of these results, archive the official full text under its verified DOI and check the Section 4 proof of the exact selected theorem before adding it to an active source card。
 - [主来源 1](https://files.ele-math.com/articles/mia-17-63.pdf) · [主来源 2](https://doi.org/10.7153/mia-17-63)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。citation-only: formal publication identity and Lp-centroid-body Shephard-problem scope confirmed from the local abstract extract. no dependency claim admitted.。版本 Mathematical Inequalities & Applications 17(3) (2014), 865–877, DOI 10.7153/mia-17-63。页码或卷页 1。 [主来源](https://doi.org/10.7153/mia-17-63)
+
 ## Singularity of Harmonic Measure for Finitely Supported Random Walks
 
 - 原件 c79ebd3a2324ac6f3ee664008b4b9aea1e747f68b09bee256cba3e73e3bd8eeb。arXiv:2609.19115v1 [math.DS], 16 Sep 2026。物理页 1, 6, 7, 9, 10, 11, 12。
@@ -831,6 +891,10 @@
 - 相关技能。[probability-harmonic-measure-coding](../../../../probability-harmonic-measure-coding/SKILL.md)
 - 其余依赖。Independently check the cited BHM/Kim–Zimmer equivalence and bounded-density inputs before promoting the 2026 v1 beyond the release skill’s present supplementary/request-only common-boundary citation status。
 - [主来源 1](https://arxiv.org/abs/2609.19115) · [主来源 2](https://arxiv.org/pdf/2609.19115)
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。probability-harmonic-measure-coding@f7fa227180fda2590798613eb15265061ddc8c4e1ac1e1ed6f83aba87253c075。
+- 处置依据。Rehashed and reread pp. 1, 6–11. Theorem 1 is limited to finitely supported non-degenerate walks whose support semigroup is a cocompact Fuchsian group. the used contradiction passes through the Green estimate, finite translate family and nonvanishing Fourier multiplier. It does not identify general coding-tree harmonic measures.。版本 Kosenko–Tiozzo, arXiv:2609.19115v1 (16 Sep. 2026), 12 physical pages. no journal version located.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2609.19115)
 
 ## Speed of Random Walks in Dirichlet Environment on a Galton-Watson Tree
 
@@ -894,6 +958,10 @@
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)
 - 其余依赖。The J01 provenance row should remain non-active/adjacent. To use this paper, add a separate filtering interface that verifies all of Assumptions 2.1, 2.2, 5.2, and 5.4; do not cite Theorem 6.1 as a generic jump-generator theorem。
 - [主来源 1](https://arxiv.org/abs/2004.12944) · [主来源 2](https://www.sciencedirect.com/science/article/pii/S0304414922001326)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2004.12944v3。页码或卷页 39。 [主来源](https://arxiv.org/abs/2004.12944v3)
 
 ## Stochastic Fokker-Planck PIDE for conditional McKean-Vlasov jump diffusions and applications to optimal control
 
@@ -1012,6 +1080,10 @@
 - 其余依赖。No active I03 claim should depend on this paper. A future Hilbert-chaos normal-approximation skill would need a separate integration decision and must retain trace-class covariance and fixed/infinite-chaos hypotheses。
 - [主来源 1](https://arxiv.org/abs/2509.20342)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2509.20342v3。页码或卷页 51。 [主来源](https://arxiv.org/abs/2509.20342v3)
+
 ## The gap between a variational problem and its occupation measure relaxation
 
 - 原件 1377aa658f9785aa0a5e64970e7e842e8134804ca3d2fde2492864e30605d3c8。local arXiv:2205.14132v4, dated 30 Apr 2026, 55 physical pages。物理页 1, 8, 10, 12, 13, 16, 17, 49, 50。
@@ -1042,6 +1114,10 @@
 - 相关技能。[probability-random-recursive-trees-asymptotics](../../../../probability-random-recursive-trees-asymptotics/SKILL.md)
 - 其余依赖。Keep the result adjacent unless a request is exactly the ordered DTCS(n) maximum unit-edge root-to-leaf height with this q(m,i). For the installed A127 target, a separate proof must match the cyclic sampling law and establish the pair-dependence/covariance interface; this source cannot close it.
 - [主来源 1](https://arxiv.org/abs/2609.14329)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-random-recursive-trees-asymptotics@b12b55a1020ac5deabed07afe2438c330118b1effe080d75409427a6c43f94fb。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2609.14329v2。页码或卷页 14。 [主来源](https://arxiv.org/abs/2609.14329v2)
 
 ## The Influence of Variables on Boolean Functions
 
@@ -1103,6 +1179,10 @@
 - 相关技能。[math-k01-chan-lai-asymptotically-gaussian-fields](../../../../math-k01-chan-lai-asymptotically-gaussian-fields/SKILL.md)
 - 其余依赖。No active K01 dependency to repair. Any future use of the singularity asymptotic needs a separate full proof/dependency audit against the v7 source。
 - [主来源 1](https://arxiv.org/abs/1511.05283)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-k01-chan-lai-asymptotically-gaussian-fields@6c4f1002132752ec81450f302ff70265bcb3c1702d5847f72cb793194b520a03。
+- 处置依据。claimed Bernoulli random-matrix singularity asymptotic. explicitly not used by K01。版本 arXiv:1511.05283v7。页码或卷页 9。 [主来源](https://arxiv.org/abs/1511.05283)
 
 ## Typical Behavior of the Harmonic Measure in Critical Galton–Watson Trees with Infinite Variance Offspring Distribution
 

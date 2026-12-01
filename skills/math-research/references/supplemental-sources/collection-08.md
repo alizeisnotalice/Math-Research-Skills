@@ -146,6 +146,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Reread Theorems 1–2. The hypergeometric 3F2 transformations still lack a matched gamma integral family, arithmetic denominator bound, and nonzero shrinking form. The current finite compiler is not such a family.。版本 Krattenthaler–Rivoal, arXiv:math/0502276v1 (2005).。页码或卷页 26。 [主来源](https://arxiv.org/abs/math/0502276)
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Archive SHA-256 and 26-page extent were recomputed. The hypergeometric 3F2 transformations still lack a matched gamma-integral family, arithmetic denominator bound, and nonzero shrinking form for the current finite compiler.。版本 Krattenthaler and Rivoal, arXiv:math/0502276v1 (2005), archived 26-page preprint.。页码或卷页 26。 [主来源](https://arxiv.org/abs/math/0502276)
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -159,6 +163,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-tool-router@27237436ef91c58ee599acd83e539dcf4663a77d31d7ed74f5d4f9de38ee038a。
 - 处置依据。Version and experimental-search workflow scope checked. The cited external packages and generated certificates are absent, so no automated irrationality claim is adopted.。版本 Kauers and Koutschan, arXiv:1912.10381v1 (2019-12-22), 10 physical PDF pages.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1912.10381v1)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-tool-router@43ec5d6df39be6d04ca650c8ea35ccf8d4242a6f52a9f7e3ebe65f726b40f1d5。
+- 处置依据。Version and experimental-search workflow scope checked. The cited external packages and generated certificates are absent, so no automated irrationality claim is adopted. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current tool router cites no generated certificate or external package result from this experimental-search paper.。版本 Kauers and Koutschan, arXiv:1912.10381v1 (2019-12-22), 10 physical PDF pages.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1912.10381v1)
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -183,6 +191,10 @@
 - 版本与引用。定理 2.1 的第一积分式明确引自另一文献，其他综述性关系也依赖所引原始工作。 只作为 G27 的背景/题录；未把综述转写为独立证明或数值算法。
 - 第六批定向筛选。existing。Its Newton-series, integral, and finite-harmonic duality interfaces are already covered by math-mzv-newton-harmonic-relations. The physical source is a survey and attributes the integral theorem to prior work. 定位。Survey abstract p.1; Theorem 2.1 with explicit attribution p.3; Newton/integral formulas (2.5)--(2.9) pp.4--5.。全卷 12 页。 后续条件。Use the existing route and its primary Kawashima source for any new MZV claim.
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-mzv-newton-harmonic-relations@a0c4b37a5c628f77341e59c3b224cc4a984a6cffb44c301a924a8c45fc828422。
+- 处置依据。Physical pp.3–6 (Theorem 2.1 and Propositions 2.6–2.9) were checked for the finite Newton/binomial-harmonic preparation identities. The source is a Kawashima-function survey and does not certify MZV independence or Euler-constant claims. the installed limitation remains.。版本 arXiv:1702.01377v1 (5 Feb 2017), 12 physical PDF pages.。页码或卷页 12。 [主来源](https://arxiv.org/abs/1702.01377)
+
 ## G33 · Periods
 
 - 原件。IHES/M/01/22 (May 2001) survey/prepublication。PDF 物理页 1, 2, 4。SHA-256 7d43a82180893c0012e6d59f13270af9a8bde4d54dfe1f92009f39f60eae8e1a。
@@ -194,6 +206,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-research@2ae376914345046d64be2d38229674d4fed1bc9357c99c5d88c7964ff5688c4d。
 - 处置依据。Rehashed IHES survey. It defines periods and records conjectural equality verification. It supplies no gamma-specific arithmetic transfer or decision procedure.。版本 Kontsevich–Zagier, Periods, IHES/M/01/22 (May 2001), 38 physical pages.。页码或卷页 38。 [主来源](https://archives.ihes.fr/document/M_01_22.pdf)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-research@76656212fae3fa3c7a03183a6d02e0c30af49ab6bff00d3fa4fee8d28de01b68。
+- 处置依据。General periods background citation only. no theorem from this exposition is an installed route dependency.。版本 Kontsevich–Zagier, Periods, IHES/M/01/22 (May 2001).。页码或卷页 38。 [主来源](https://archives.ihes.fr/document/M_01_22.pdf)
 
 ## G39 · Transcendence of values of logarithms of E-functions
 
@@ -242,6 +258,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Archive SHA-256 and page count were recomputed. Theorem 1.1 and the Apéry-limit setup are arithmetic-holonomy context. No gamma generating function, holonomy certificate, denominator control, or admissible remainder estimate is supplied by the current skill, including the finite signed or log-free Gregory additions.。版本 Calegari, Dimitrov and Tang, arXiv:2510.04156, archived 20-page ICM-style copy.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Archive SHA-256 and 20-page extent recomputed. Theorem 1.1 and the Apéry-limit setup remain arithmetic-holonomy context only. no gamma generating function, denominator control, or admissible gamma remainder is supplied by the present skill.。版本 Calegari, Dimitrov and Tang, arXiv:2510.04156, archived 20-page ICM-style copy.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -341,12 +361,20 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Rehashed the archived preprint and reread Theorems 1.1-1.2. The generalized Stieltjes conclusions retain the Gun-Ram Murty-Rath conjecture and concern gamma_1(a,p), not ordinary Euler gamma. No current compiler or finite enclosure invokes them.。版本 Chatterjee and Gun, arXiv:1809.06921v1 (2018), published in Acta Arithmetica 185 (2018), 133-148, DOI 10.4064/aa170615-13-3.。页码或卷页 11。 [主来源](https://doi.org/10.4064/aa170615-13-3)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Published L-derivative/generalized-Stieltjes citation. its conditional generalized-constant result is not a dependency for ordinary Euler gamma.。版本 Archived arXiv:1809.06921v1 (2018-09-18). published Acta Arithmetica 185 (2018), 133–148, DOI 10.4064/aa170615-13-3.。页码或卷页 11。 [主来源](https://doi.org/10.4064/aa170615-13-3)
+
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
 - 原件。arXiv:2610.09093v1 (2026-10-06), prepared for JHEP。PDF 物理页 1, 2, 3。SHA-256 45c8d3eaecb57f220a444192220464af64f00e3a15cab1d50c4719f62e934382。
 - lattice gauge theory。Abstract; contents (physical pp.1–3)。研究四维 Euclidean lattice 上手征费米子的规范不变测度，并将其作为 Standard Model 的非微扰格点定义候选。
 - 归档定位。主构造依赖可接受规范场、局部性和全局可积性条件；未核对证明。 仅目录化物理主题与版本；不蒸馏为当前数学工具。
 - 第六批定向筛选。adjacent。The preprint's gauge-invariant lattice-fermion construction is a physics-specific nonperturbative model with admissibility, locality, and global-integrability conditions, outside the current mathematical-tool routes. 定位。Abstract p.1 and contents/scope pp.2--3.。全卷 126 页。 后续条件。Any adoption needs a dedicated lattice-gauge workflow with explicit admissible-field and chiral-projector contracts.
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。lattice chiral-gauge construction. no finite interface for current mathematical skills。版本 arXiv:2610.09093v1。页码或卷页 126。 [主来源](https://arxiv.org/abs/2610.09093)
 
 ## O24 · Proof by OpenAI of the Existence of Quantum Yang--Mills theory
 
@@ -395,6 +423,10 @@
 - counterexample cataloguing。Abstract; case-study sections。论文汇集多个由模型协助发现的反例，并以人类说明和部分机器证书组织；其可迁移价值是“先构造候选、再给可复验反例证书”的工作流，不是统一定理。
 - 既有方法覆盖。每个反例都依赖其单独的对象定义、计算与仓库证书；不能从目录摘要迁移为一般反例算法。 现有 L02 已规定候选搜索与独立重算/解析证书边界；未逐个核验该文十五余例及关联仓库。
 - 相关入口。[math-l02-adversarial-input-search](../../../math-l02-adversarial-input-search/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
+- 处置依据。Version and contextual workflow checked: the paper catalogues source-specific counterexamples and associated certificates. L02 retains only the construct-candidate then independently verify workflow, not a general counterexample theorem.。版本 arXiv:2608.29595v1, 30 Aug 2026。页码或卷页 35。 [主来源](https://arxiv.org/abs/2608.29595)
 
 ## O31 · What the Machine Invented: Mining New Mathematical Instruments from OpenAI's October 2026 Release of AI-Generated Mathematics
 
@@ -462,6 +494,10 @@
 - asymptotic complexity audit。Abstract; constants analysis。该文审查一项 #k-SAT 亚指数时间声称：区分 tensor-contraction 与 interpolation 指数，并指出隐藏常数下有限规模可能不优于 2^n。
 - 版本与引用。结论条件于被审查的 OpenAI 算法及作者抽取的常数；它提供尺度审计而非独立 ETH 定理。 未复核原始算法、常数推导或实验性阈值计算。
 - 第六批定向筛选。adjacent。This complexity note audits asymptotic constants of another preprint. It supplies scale estimates conditional on that algorithm, not a standalone proof or general computation certificate. 定位。Abstract p.1; algorithm and scope disclaimer p.2; threshold table p.8.。全卷 29 页。 后续条件。Re-use would require the original tensor-contraction proof, fixed cost model, and independent derivation of every hidden constant.
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Complexity-theoretic constant extraction and barriers for a claimed #SAT result. outside the mathematical-tool routes in this review.。版本 arXiv:2611.00517v1 (31 Oct 2026)。页码或卷页 29。 [主来源](https://arxiv.org/abs/2611.00517)
 
 ## O39 · Proof of the Harary--Hill conjecture: an exposition
 
@@ -579,6 +615,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574,math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。Rehashed both archived copies and reread its Mahler specialization discussion and Theorem 3.1. The transfer requires a homogeneous Mahler equation, regular algebraic evaluation, and full-orbit nonsingularity. No gamma realization or route from finite log-free forms satisfies those conditions.。版本 Adamczewski and Faverjon, arXiv:1508.07158v2 (2016), 46-page tutorial preprint.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1508.07158)
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1,math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。Both archived copies rehashed to the assigned SHA and 46-page extent. The Mahler specialization discussion and Theorem 3.1 retain only scoped context: no gamma realization has the required homogeneous equation, regular algebraic evaluation and full-orbit nonsingularity.。版本 Adamczewski and Faverjon, arXiv:1508.07158v2 (2016), archived 46-page tutorial preprint.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1508.07158)
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -623,6 +663,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Archive SHA-256 and 13-page extent were recomputed. The local pp. 7–10 place period-Galois consequences under Grothendieck’s period conjecture and provide no Euler–Mascheroni realization or integer linear form. The finite Gregory compiler has no motivic-period transfer.。版本 Yves André, arXiv:0805.2569v1 (2008).。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Motivic/Galois-theoretic background citation, not an Euler-gamma approximation or arithmetic-certificate dependency.。版本 Yves André, arXiv:0805.2569v1 (2008-05-16).。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -654,6 +698,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Rehashed the v8 monograph and reread its abstract and 1-motive period setup. It concerns algebraic differential 1-form periods along algebraic paths. The current gamma routines provide neither a covered period realization nor a compatible integer-form theorem.。版本 Huber and Wüstholz, arXiv:1805.10104v8 (2022), Cambridge Tracts in Mathematics 227 (2022), DOI 10.1017/9781009019729.。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Archive SHA-256 and 237-page extent were recomputed. The monograph concerns algebraic differential 1-form periods along algebraic paths. the gamma routines provide neither a covered period realization nor a compatible integer-linear-form theorem.。版本 Huber and Wüstholz, arXiv:1805.10104v8 (2022). Published as Cambridge Tracts in Mathematics 227 (2022), DOI 10.1017/9781009019729.。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -682,12 +730,20 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Rehashed the preprint and reread Theorems 0.1 and 12.4. It compares notions of exponential period through rapid-decay and de Rham constructions. No verified exponential-period realization, denominator mechanism, or small integer linear form for gamma is supplied.。版本 Commelin, Habegger and Huber, arXiv:2007.08280v4 (2025), 72-page preprint.。页码或卷页 72。 [主来源](https://arxiv.org/abs/2007.08280)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Exponential-period/o-minimality framework adjacent to Euler gamma. it supplies no gamma approximation or arithmetic linear-form construction.。版本 Commelin, Habegger and Huber, arXiv:2007.08280v4 (2025-03-28).。页码或卷页 72。 [主来源](https://arxiv.org/abs/2007.08280)
+
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
 - 原件。arXiv:2609.15294v1 (2026-09-14)。PDF 物理页 1, 2, 3。SHA-256 8ababca8ca341314e929a25f4b89030bbafe8935356a6329349b4cbb014423f8。
 - semi-elliptic algebraic independence。Theorem 0.1; §§1–2。对具有代数不变量且有 CM 的格，若 t_i 在 Q 上、p_j 在端同态域上分别线性无关且均代数，则 e^{t_i} 与 ℘(p_j) 合在一起代数无关。
 - 条件或证据待查。预印本证明诉诸相应 1-motive 的幂零根 Lie 代数的 Tannakian 描述，并且 CM 与输入的代数性不可删去。 仅检查 v1 的主定理和开头证明路线；未独立复核所引 1-motive Lie 代数结果，也与 γ 无直接连接。
 - 第六批定向筛选。adjacent。The preprint states algebraic independence of selected exponential and Weierstrass values under algebraic invariants, CM, and linear-independence hypotheses. The target constants and hypotheses are disjoint from Euler's constant, and its proof route is through the stated 1-motive/Tannakian decomposition plus imported classical results. 定位。Theorem 0.1 and hypotheses, physical pp. 1--3; imported Philippon--Wüstholz and Lindemann--Weierstrass inputs, physical p. 2.。全卷 12 页。 后续条件。A target-specific bridge to the allowed exponential/elliptic values, or a separately checked theorem for a representation of Euler's constant.
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:2609.15294v1。页码或卷页 12。 [主来源](https://arxiv.org/abs/2609.15294)
 
 ## P25 · Sur la nature arithmétique des valeurs de fonctions modulaires
 
@@ -728,6 +784,10 @@
 - 相关入口。[math-gamma-multiple-laguerre-approximants](../../../math-gamma-multiple-laguerre-approximants/SKILL.md)。
 - 第六批定向筛选。adjacent。Theorem 1 gives an explicit four-constant linear-independence measure for four listed (D,d) pairs, from simultaneous Pade approximants to 3F2. The note declares itself an addendum to its 2005 source and says its arithmetic proof must be adapted for f2, so the present four pages do not independently establish a reusable general Pade/integrality interface. Its constants are Chowla--Selberg periods and pi, not Euler's constant. 定位。Abstract and dependence on [10], physical p. 1; Theorem 1 and denominator caveat, physical p. 2; explicit CM evaluations, physical p. 3.。全卷 4 页。 后续条件。Read and verify the cited 2005 Pade construction, its modified denominator proof for f2, and a separate Euler-constant specialization before adoption.
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
+- 处置依据。Specific Chowla-Selberg Padé measure. cited denominator proof is not a Gamma specialization.。版本 arXiv:2508.17738 (local four-page author addendum)。页码或卷页 4。 [主来源](https://arxiv.org/abs/2508.17738)
+
 ## P31 · La fonction zêta de Riemann prend une infinité de valeurs irrationnelles aux entiers impairs
 
 - 原件。arXiv:math/0008051v1 (2000)。PDF 物理页 1, 2, 3, 4。SHA-256 f9921534f4a2fc32b4579ed01e9791db3b8b2b8545f669385efd4957eaf927c6。
@@ -757,6 +817,10 @@
 - noncongruence modular forms。Theorem 1.0.1; Introduction。证明：具有整数 q^{1/N} 展开、有限指标群变换律且尖点亚纯的上半平面全纯函数必为某同余子群的模形式；等价地排除非同余模形式的有界分母。
 - 版本与引用。证明需要算术 holonomicity、Nevanlinna 第二主定理、SL2(Z[1/p]) 同余子群性质及 Fuchsian 一致化；与 γ 的逼近对象不同。 未逐节审计 v4 的长证明或正式发表版本与 v4 的差异。
 - 第六批定向筛选。adjacent。The checked preprint theorem proves the unbounded-denominators conjecture for functions with the exact modular transformation, q-expansion integrality, and cusp-meromorphic hypotheses. The arithmetic-algebraisation mechanism is tied to modular forms; no target gamma q-series satisfying those hypotheses is supplied. 定位。Theorem 1.0.1 and contrapositive, physical p. 2; arithmetic-algebraisation discussion, physical p. 3.。全卷 62 页。 后续条件。A concrete target q-series with all Theorem 1.0.1 hypotheses and a proof that its conclusion yields a relevant arithmetic statement.
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Treats the unbounded-denominators conjecture for modular forms and associated arithmetic geometry. it provides no certified Euler–Mascheroni approximation or transcendence step.。版本 arXiv:2109.09040v4。页码或卷页 62。 [主来源](https://arxiv.org/abs/2109.09040)
 
 ## P40 · Zur Approximation der Exponentialfunktion und des Logarithmus I
 
@@ -789,6 +853,10 @@
 - 版本与引用。其结论依赖该多项式族的非零性和明确高度、余项估计；论文对象为 π/对数而非 γ。 只核对首页定理陈述，未复核后续常数和完整证明。
 - 第六批定向筛选。adjacent。Visual inspection of physical p. 1 confirms Mahler's pi-approximation setup: under its displayed logarithmic-size condition it constructs integer-coefficient polynomials and an identity involving log z to obtain pi bounds. It is a pi/log construction, and no Euler-constant analogue or its required nonzero/height/remainder proof is supplied. 定位。Opening lemma and log-identity setup, physical p. 1 (image scan).。全卷 13 页。 后续条件。A target-specific construction with verified determinant nonvanishing, coefficient heights, and remainders after replacing the logarithm/pi identity.
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Mahler's pi/logarithm approximation construction. no Euler-constant analogue, determinant nonvanishing, height, or remainder transfer is provided.。版本 Mahler, Proc. Ser. A 56=Indag. Math. 15 (1953), 30–42. authorized EMS reprint (2019)。页码或卷页 13。 [主来源](https://doi.org/10.4171/DMS/8/31)
+
 ## P42 · The Irrationality Measure of Pi is at most 7.103205334137...
 
 - 原件。arXiv:1912.06345v2 (2020-01-08)。PDF 物理页 1, 2, 3, 13。SHA-256 b922ee68a427ad5b74617bd2ac6b6a549824eb2d5a8c97eed0d34b2de984155f。
@@ -796,6 +864,10 @@
 - 版本与引用。严格结论依赖积分恒等式、整数性、LCM 增长和所有鞍点/系数界，Maple 仅用于发现而非替代证明。 未复核 Maple 包或全文鞍点分析，且没有 γ 的直接迁移。
 - 相关入口。[math-openai-arithmetic-determinants](../../../math-openai-arithmetic-determinants/SKILL.md)。
 - 第六批定向筛选。adjacent。The paper's checked pages give a pi-specific Salikhov complex-integral strategy, its LCM/integrality scaling, and the final asymptotic ratio. Its computer-generated discovery route is explicitly distinguished from the human proof; no Euler-constant integral, arithmetic scaling, or saddle analysis is present, so it is not a nonduplicate gamma tool. 定位。Abstract and scope, physical p. 1; general linear-form strategy, p. 2; Salikhov integral/integrality scheme, p. 3; final integral forms and asymptotics, p. 13.。全卷 13 页。 后续条件。A gamma-specific contour/integral identity and fully verified coefficient integrality, common-divisor, nonzero, and saddle/remainder bounds.
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
+- 处置依据。adjacent context only. the pi irrationality-measure paper is not a new determinant component beyond the installed arithmetic-determinant contract。版本 arXiv:1912.06345v2。页码或卷页 13。 [主来源](https://arxiv.org/abs/1912.06345)
 
 ## P44 · Arbeitsgemeinschaft: Arithmetic Holonomy Bounds and Applications to Irrationality
 
@@ -823,3 +895,7 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Reread the introduction, C.4 Theorem 0.1, C.6 and D.1 Proposition 2.3. The report explains the 1, zeta(2), L-value argument while retaining its underlying arithmetic-holonomy dependencies. No gamma-specific construction is supplied by the current route.。版本 Arbeitsgemeinschaft: Arithmetic Holonomy Bounds and Applications to Irrationality, Oberwolfach Report 14/2026.。页码或卷页 70。 [主来源](https://doi.org/10.4171/OWR/2026/14)
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Published workshop exposition scoped to its 1, zeta(2), and L(2, chi_-3) argument. it supplies no gamma-specific construction and retains the cited arithmetic-holonomy dependencies.。版本 Arbeitsgemeinschaft: Arithmetic Holonomy Bounds and Applications to Irrationality, Oberwolfach Report 14/2026, DOI 10.4171/OWR/2026/14.。页码或卷页 70。 [主来源](https://doi.org/10.4171/OWR/2026/14)

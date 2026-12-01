@@ -9,6 +9,10 @@
 - 既有方法覆盖。可复用部分依赖混合型正交的积分/系数恒等式、整数化以及同一归一化下的余项与高度比较；p.21 仅称可望通过鞍点分析证明，不能作为依赖链。现有 skill 已逐项保留这些门槛。 已核对本作者稿的身份、主定理和关键构造页；未逐式比对本哈希作者稿与 arXiv v3 或期刊排版版，故不把版本等同性或 §5 建议当作已核验结论。
 - 相关入口。[math-gamma-multiple-laguerre-approximants](../../../math-gamma-multiple-laguerre-approximants/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
+- 处置依据。Dependency rechecked at physical pp. 3, 6, 9, and 12-13: Theorem 1.2, Proposition 2.2 and the mixed-type integral representation supply the source-bound rational-approximation interface. The p.21 faster-family proposal remains excluded, as does any irrationality conclusion.。版本 23-page author revision dated 2025-03-31. Same title and authors as arXiv:2404.09799v3 and the 2025 CNT publication, but exact version equivalence was not asserted.。页码或卷页 23。 [主来源](https://arxiv.org/abs/2404.09799)
+
 ## f07cf3d7f3f1 · Bounds for the weak type (1,1) constant of the centred maximal operator over squares
 
 - 原件。Tejasvi Singh Tomar，12页作者在线稿；首页标 hexagon:2611.00479v1，PDF 元数据 2026-11-15。本件哈希不同于现有索引副本；仅以本件正文核对。。PDF 物理页 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12。SHA-256 f07cf3d7f3f1980917c2bc6e7b426e900119f1cbc91c0f19e87dedaff2c4b998。

@@ -146,11 +146,19 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。保留坐标符号无条件性和具体结论所需的归一化。 [方法或引用说明](../../../probability-logconcave-moment-geometry/references/historical-centroid-publication-routes.md)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。published-source citation scope only. no local manuscript-to-publication text identity is asserted.。版本 Bobkov–Nazarov, LNM 1807 (2003), pp. 53–69, DOI 10.1007/978-3-540-36428-3_6. archive PDF has 17 physical pages.。页码或卷页 17。 [主来源](https://doi.org/10.1007/978-3-540-36428-3_6)
+
 ## Sections of convex bodies through their centroid
 
 - 原件 ef42b564de78a9d53e1fca23598b197313afa5d6120ba4f2665e0bfd71d42beb。Arch. Math. 69 (1997), 515–522。物理页 1–2。 [正式来源或版本](https://doi.org/10.1007/s000130050154)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。重心截面与平行截面的体积比较。 [方法或引用说明](../../../probability-logconcave-moment-geometry/references/historical-centroid-publication-routes.md)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。citation-only: formal publication identity and centroid-section comparison context confirmed. no dependency claim admitted.。版本 Archiv der Mathematik 69 (1997), 515–522, DOI 10.1007/s000130050154。页码或卷页 8。 [主来源](https://doi.org/10.1007/s000130050154)
 
 ## Shephard type problems for L_p-centroid bodies
 
@@ -158,11 +166,19 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。确认几何 Gamma_p 的支撑函数和 Shephard 体积比较所需的投影体条件。 [方法或引用说明](../../../probability-logconcave-moment-geometry/references/historical-centroid-publication-routes.md)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Rehashed and checked the published version and cited pp. 1–2 scope. The Lp-centroid-body Shephard comparison has origin/symmetry and projection-body conditions, so it remains a restricted geometric citation rather than a law-level moment or unconditional support-inclusion result.。版本 Feng–Wang, Mathematical Inequalities & Applications 17(3) (2014), 865–877, DOI 10.7153/mia-17-63. local PDF 13 physical pages.。页码或卷页 13。 [主来源](https://doi.org/10.7153/mia-17-63)
+
 ## Some inequalities on general L_p-centroid bodies
 
 - 原件 db14575fb0654e8e736d1bbb2335cc7cf5bca6a8a125457309dabd3a64fc58f6。Math. Inequal. Appl. 18 (2015), 39–49。物理页 1–3。 [正式来源或版本](https://doi.org/10.7153/mia-18-02)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。核对非对称参数、星形体和极体的体积量。 [方法或引用说明](../../../probability-logconcave-moment-geometry/references/historical-centroid-publication-routes.md)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。published citation and stated centroid-body context only. no new theorem dependency is adopted.。版本 Feng–Wang–Lu, Mathematical Inequalities & Applications 18(1) (2015), 39–49, DOI 10.7153/mia-18-02. archive PDF has 11 physical pages.。页码或卷页 11。 [主来源](https://doi.org/10.7153/mia-18-02)
 
 ## The Lp-Busemann-Petty Centroid Inequality
 
@@ -170,17 +186,29 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。Theorem 1.1 的几何重心体体积比及椭球等号。 [方法或引用说明](../../../probability-logconcave-moment-geometry/references/historical-centroid-publication-routes.md)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Citation route only: formal Lp Busemann–Petty centroid inequality identity and scope checked. no dependency promotion.。版本 S. Campi and P. Gronchi, Advances in Mathematics 167 (2002), 128–141。页码或卷页 11。 [主来源](https://doi.org/10.1006/aima.2001.2036)
+
 ## The Orlicz centroid inequality for star bodies
 
 - 原件 083868042f3cb232a38a96370d2e041da4514be4b3d9f4f7d825568a9fbc5428。Adv. Appl. Math. 48 (2012), 432–445。物理页 1–3。 [正式来源或版本](https://doi.org/10.1016/j.aam.2011.11.001)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。定位星形体上的 Orlicz 体积比极值，保留重心体定义中均匀体积的归一化。 [方法或引用说明](../../../probability-logconcave-moment-geometry/references/historical-centroid-publication-routes.md)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-logconcave-moment-geometry@04021ecf2ea2cc819f2ebdfb7dc8993bcdd8a9c7f41acfbc5f80a848e0fd5e36。
+- 处置依据。Citation route only: formal Orlicz centroid inequality for star bodies identified. no dependency promotion.。版本 Guangxian Zhu, Advances in Applied Mathematics 48 (2012), 432–445。页码或卷页 13。 [主来源](https://doi.org/10.1016/j.aam.2011.11.001)
+
 ## Fractal Percolation, Porosity, and Dimension
 
 - 原件 edc7def1734d2f01c8b77f1744a1bb4e09b8bb12c280cfe1011d23e7a123dd3a。arXiv:1508.05244v1，正式刊物 J. Theor. Probab. 30 (2017), 1471–1498。物理页 1–4。 [正式来源或版本](https://doi.org/10.1007/s10959-016-0680-x)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。定位本机 Theorems 2–5 的上下孔隙率、超临界保留概率和非灭绝条件，正式引用按 DOI。 [方法或引用说明](../../../probability-percolation-renormalization/references/fractal-percolation-porosity-citation.md)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-percolation-renormalization@061569ff6c16f6ba1f16df4e79e309fcdec181d6a00b532882daed84bec29f05。
+- 处置依据。journal citation and limited fractal-percolation context only. no local-preprint-to-journal identity assertion.。版本 Chen–Ojala–Rossi–Suomala, Journal of Theoretical Probability 30 (2017), 1471–1498, DOI 10.1007/s10959-016-0680-x. archive file is arXiv:1508.05244v1, 29 physical pages.。页码或卷页 29。 [主来源](https://doi.org/10.1007/s10959-016-0680-x)
 
 ## On the existence of certain singular integrals
 
@@ -221,6 +249,10 @@
 - 复核记录。2026-11-30T18:12:28+08:00。adjacent。dependency。
 - 依赖复核。核对 loop-deletion、Zorn 最大化及闭嵌入三步。定性拓扑构造的条件和覆盖空间判据各自保留。 [方法或引用说明](../../../math-m06-covering-space-obstructions/references/historical-arc-cancellation.md)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-m06-covering-space-obstructions@4f3ed1f67b88d955ffe4f480eea1c50e77370e013b5a3b571c24af9678b6df19。
+- 处置依据。Loop cancellation proves an arcwise-connectedness statement but does not provide M06 covering-space obstruction data.。版本 arXiv:2207.07242v1 (2022-07-15)。页码或卷页 7。 [主来源](https://arxiv.org/abs/2207.07242)
+
 ## Hadamard products and moments of random vectors
 
 - 原件 bfb344c8b93adeb3a9522fdf4bf6fa43e9a1ec5a9d75ee9b10a29c3f93285e3c。本机 arXiv:1907.09812v1，发表 Adv. Math. 375 (2020), 107414。物理页 1–2。 [正式来源或版本](https://doi.org/10.1016/j.aim.2020.107414)
@@ -232,6 +264,10 @@
 - 原件 7dad2706b8719609a6b9e6bd5059b9bd7f4eed287683cc9d2985938c15e5603a。Electron. J. Probab. 12 (2007), 951–965，期刊版。物理页 1–2。 [正式来源或版本](https://doi.org/10.1214/EJP.v12-431)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。一般弱解、强解、兼容性及输入与解的联合律，反射构造另按具体模型。 [方法或引用说明](../../../probability-reflected-diffusion-coupling/references/general-solution-uniqueness.md)
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-reflected-diffusion-coupling@1e4570b164dd672de5d893c81e998c125b1baab717bc74370931bd113aad17e8。
+- 处置依据。citation-only: formal article identity and general existence/uniqueness theorem context confirmed. no dependency claim admitted.。版本 Electronic Journal of Probability 12 (2007), 951–965, DOI 10.1214/EJP.v12-431。页码或卷页 15。 [主来源](https://doi.org/10.1214/EJP.v12-431)
 
 ## On the boundedness of Bernoulli processes
 

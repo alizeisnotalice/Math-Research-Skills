@@ -61,6 +61,10 @@
 - 适用范围。It has no arithmetic Hankel determinant or positive-measure capacity conclusion.。
 - 相关技能。[math-hankel-pade-certificates](../../../math-hankel-pade-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:1604.00186v1。页码或卷页 20。 [主来源](https://arxiv.org/abs/1604.00186v1)
+
 ## Infinite Hankel Block Matrices, Extremal Problems
 
 - 原件 9b44c88157f83da67fa274a4e6bc93310816ace4085f1522499a3abb58f9ecc2。arXiv:0901.1200v1, 9 Jan 2009。物理页 1, 2。
@@ -69,6 +73,10 @@
 - 适用范围。The matrix Nehari setting and nonlinear matrix inequality differ from Padé/moment integrality certificates.。
 - 相关技能。[math-hankel-pade-certificates](../../../math-hankel-pade-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。operator-valued Hankel/Nehari interpolation. not scalar Padé moment determinants。版本 arXiv:0901.1200v1。页码或卷页 9。 [主来源](https://arxiv.org/abs/0901.1200)
+
 ## Maximal norm Hankel operators
 
 - 原件 be556febada284289f6538d1a16e8904afacc0407f584baadb6e9060fbfe6f49。arXiv:2301.07937v1, 19 Jan 2023。物理页 1, 2。
@@ -76,6 +84,10 @@
 - 邻近材料。Studies norm-attaining Hankel operators on Hardy space. Its Hankel matrix terminology does not give a moment determinant or Padé certificate.。
 - 适用范围。Requires analytic Hardy-space symbols and operator-norm hypotheses; it is unrelated to arithmetic Hankel determinants.。
 - 相关技能。[math-hankel-pade-certificates](../../../math-hankel-pade-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。adjacent context only. Hardy-space Hankel norm results are not a Hankel-Pade certificate dependency。版本 J. Math. Anal. Appl. 529 (2024), 127221. local arXiv:2301.07937v1。页码或卷页 11。 [主来源](https://doi.org/10.1016/j.jmaa.2023.127221)
 
 ## On spectrum of irrationality exponents of Mahler numbers
 

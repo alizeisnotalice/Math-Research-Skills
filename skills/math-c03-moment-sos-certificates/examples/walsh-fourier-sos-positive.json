@@ -1,0 +1,17 @@
+{
+  "dimension": 2,
+  "fourier_coefficients": {
+    "0": "3",
+    "3": "2"
+  },
+  "lower_bound": "1",
+  "weighted_squares": [
+    {
+      "weight": "1",
+      "coefficients": {
+        "1": "1",
+        "2": "1"
+      }
+    }
+  ]
+}

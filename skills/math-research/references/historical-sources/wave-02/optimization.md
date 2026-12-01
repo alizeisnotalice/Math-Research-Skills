@@ -1446,6 +1446,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3. The work gives lower and upper facet-count regimes for constant-ratio polyhedral approximations to cones of nonnegative forms, with fixed section dimension and normalization hypotheses. C03 does not implement a polyhedral cone approximation or use its bounds as an SOS certificate.。版本 Archived arXiv:1612.06245v5 (2017-12-25), 23 physical pages. Published in SIAM Journal on Optimization 29 (2019), doi:10.1137/17M1121743.。页码或卷页 23。 [主来源](https://doi.org/10.1137/17M1121743)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 23-page extent recomputed. The prior existing-context classification remains sound: spectral sparsification of nonnegative-polynomial approximations is cited contextual scope only.。版本 Ergür, arXiv:1612.06245v5 (2017-12-25).。页码或卷页 23。 [主来源](https://arxiv.org/abs/1612.06245)
+
 ## Converging outer approximations to global attractors using semidefinite programming
 
 - 原件 6b26fbd168b3aff091ff344da20a7881f3c036333e11c43d4cd57ffbd05d78a0。author manuscript, 2020 (no identifier on reviewed cover)。物理页 1, 4, 8, 11, 15。
@@ -1469,6 +1473,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. Re-read local pp. 1-3 and 6: this is a filter-line-search SQP for nonconvex SOS formulations, with numerical/algorithm-specific rather than global SOS certification claims. C03 contains no SQP implementation, linked component, or reliance on its convergence statements.。版本 Local arXiv:2602.02394v2 (2026-04-13. 31 physical pages), Jan Olucak and Torbjørn Cunis. current author repository identifies it as submitted to Mathematical Programming Computation.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2602.02394)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Nonconvex SOS filter-line-search SQP context only. its algorithmic/numerical scope is not a global certificate and is not invoked by C03.。版本 Archived arXiv:2602.02394v2 (2026-04-13). author record describes submission to Mathematical Programming Computation.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2602.02394)
+
 ## Semidefinite Relaxations for Best Rank-1 Tensor Approximations
 
 - 原件 430da7e9916c90b16f500ea1ef84d31b4a8fc1428fec44096da09dd3ab806f69。arXiv:1308.6562v2 (28 May 2014), 25 pages.。物理页 1, 6。
@@ -1484,6 +1492,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3 and the rank-one extraction discussion. Its SOS moment SDP is specialized to homogeneous optimization on one or several unit spheres for best rank-one tensor approximation. C03 has no tensor or sphere input schema and does not invoke its recovery result.。版本 Archived arXiv:1308.6562v2 (2014-05-28), 25 physical pages. Published as Nie and Wang, SIAM Journal on Matrix Analysis and Applications 35(3) (2014), 1155-1179, doi:10.1137/130935112.。页码或卷页 25。 [主来源](https://doi.org/10.1137/130935112)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Re-read pp. 1-3 and the rank-one extraction discussion. Its SOS moment SDP is specialized to homogeneous optimization on one or several unit spheres for best rank-one tensor approximation. C03 has no tensor or sphere input schema and does not invoke its recovery result. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no tensor or sphere input schema and imports no rank-one recovery theorem.。版本 Archived arXiv:1308.6562v2 (2014-05-28), 25 physical pages. Published as Nie and Wang, SIAM Journal on Matrix Analysis and Applications 35(3) (2014), 1155-1179, doi:10.1137/130935112.。页码或卷页 25。 [主来源](https://doi.org/10.1137/130935112)
 
 ## A Unified Successive Pseudo-Convex Approximation Framework
 
@@ -1552,6 +1564,10 @@
 - 邻近材料。The paper proposes repeated convex programs CP(k) built from the independent-set IP relaxation and reports computational experiments with partial solutions.。
 - 适用范围。The displayed text is a proposed/tested method, not a certified polynomial-time MIS algorithm. Solver outcomes require independent feasibility and optimality checks under the L04 workflow.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Computational stable-set experiments based on bin packing. it does not provide a certified general mathematical-programming workflow.。版本 Manyem, arXiv:2206.12531v11 (2023).。页码或卷页 40。 [主来源](https://arxiv.org/abs/2206.12531)
 
 ## Shrink-Wrapping trajectories for Linear Programming
 

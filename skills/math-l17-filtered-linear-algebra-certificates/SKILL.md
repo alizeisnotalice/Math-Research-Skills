@@ -163,3 +163,7 @@ linear algebra.
 阶乘分母替代 Hasse 系数。交付时必须声明所给点、坐标、有限支持、截断阶数和域；
 不要从一组有限点的秩推出 rank-openness、一般点、退化、principal-parts 或 Seshadri/Nagata
 结论。具体 schema、来源页和可运行正/负例见该参考。
+
+## 谱范数后向误差
+
+固定右端向量，给定矩阵谱范数见证时，用[有理秩一后向误差](references/minberr-normwise-backward-error-wave39.md)精确比较残差与最优矩阵扰动。

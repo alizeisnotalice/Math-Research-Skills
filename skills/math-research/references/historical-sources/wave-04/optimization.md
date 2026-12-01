@@ -9,6 +9,10 @@
 - 邻近材料。The paper defines non-anticipative strategies for multiplayer consensus games governed by conservation laws and tests them numerically.。
 - 适用范围。The PDE game setting is not a multistage mixed-integer program.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Conservation-law setting for nonanticipative strategies in hyperbolic consensus games. no active transfer route.。版本 arXiv:1801.04115v1。页码或卷页 21。 [主来源](https://arxiv.org/abs/1801.04115)
+
 ## A Necessary Optimality Condition for Extended Weighted Generalized Fractional Optimal Control Problems
 
 - 原件 0cb29e092897adc4b6e9b14082491fc8a95b4f8c6df222b4bb89dd89ff99c89f。arXiv:2312.10086v1 (2023-12-12)。物理页 1, 2。
@@ -26,6 +30,10 @@
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。The paper analyzes a transient-Stokes optimal-control problem with an L2-in-space state functional constrained pointwise in time, discretized with inf-sup-stable finite elements.。
 - 适用范围。This is infinite-dimensional PDE-constrained optimization, not a finite constraint-programming encoding.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Gives a priori finite-element/discontinuous-Galerkin error estimates for transient-Stokes optimal control with pointwise-in-time state constraints. it is outside current routes.。版本 arXiv:2407.20702v2。页码或卷页 33。 [主来源](https://arxiv.org/abs/2407.20702)
 
 ## A Smooth Primal-Dual Optimization Framework for Nonsmooth Composite Convex Minimization
 
@@ -45,12 +53,20 @@
 - 邻近材料。It develops lower bounds and mixed-integer formulations for relocation moves in the block relocation problem.。
 - 适用范围。The combinatorial operational lower bounds do not transfer to L01’s realizable-function and averaging constraints.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context only. no existing skill route or portable finite certificate identified。版本 arXiv:1904.03347v3。页码或卷页 24。 [主来源](https://arxiv.org/abs/1904.03347)
+
 ## Accelerated Particle Swarm Optimization and Support Vector Machine for Business Optimization and Applications
 
 - 原件 75a17c94400d61955d65b090f48056cb4301a12d9a2af8bfb793c73e49609623。arXiv:1203.6577v1 (2012-03-29)。物理页 1, 2。
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It discusses accelerated particle swarm optimization and support-vector-machine applications in business optimization.。
 - 适用范围。Heuristic swarm optimization does not certify feasibility or global optimality of a discovered adversarial input.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Particle-swarm/SVM business optimization is heuristic search and supplies no feasibility or global-optimality certificate for adversarial inputs.。版本 Yang--Deb--Fong, arXiv:1203.6577v1, 29 March 2012.。页码或卷页 12。 [主来源](https://arxiv.org/abs/1203.6577v1)
 
 ## Algorithm for solving optimization problems with interval-valued objectives
 
@@ -66,12 +82,20 @@
 - 邻近材料。The source presents a quasi-sparse response-surface approach for an interval-uncertainty optimization application.。
 - 适用范围。A surrogate-response approach is not a proof-producing interval computation unless its model and approximation error are separately enclosed.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. engineering quasi-sparse response-surface example has no reusable certified component。版本 arXiv:1909.06279v1 (13 Sep 2019)。页码或卷页 7。 [主来源](https://arxiv.org/abs/1909.06279)
+
 ## Anticipated Backward Stochastic Evolution Equations and Maximum Principle for Path-Dependent Systems in Infinite Dimensions
 
 - 原件 eee66d2e381eac588b68f6a796117206cc148d0dfd994d26f3c20013e84f0062。arXiv:2504.18798v3。物理页 1, 2。
 - path-dependent stochastic control。PDF pp. 1–2, title/abstract and opening setup.。
 - 邻近材料。It derives a maximum principle for delayed path-dependent stochastic evolution equations through an anticipated backward adjoint equation.。
 - 适用范围。The functional-adjoint construction is not a mixed-integer scenario-tree constraint method.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。path-dependent infinite-dimensional stochastic control. no active route。版本 arXiv:2504.18798 (archive manuscript)。页码或卷页 40。 [主来源](https://arxiv.org/abs/2504.18798)
 
 ## Attention Satisfies: A Constraint-Satisfaction Lens on Factual Errors of Language Models
 
@@ -80,12 +104,20 @@
 - 邻近材料。Interprets factual LLM queries as constraint-satisfaction instances and reports that attention to constraint tokens correlates with factual accuracy; introduces SAT Probe.。
 - 适用范围。This is an empirical/mechanistic LLM study, not a formal SAT/SMT encoding procedure or a tree Bellman method.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 25。 [主来源](https://arxiv.org/abs/2309.15098)
+
 ## Closing the Gap Between the Upper Bound and the Lower Bound of Adam’s Iteration Complexity
 
 - 原件 ee5425750f29075f7edea5fce15f20d07fe96ef43ce187ff0a99f3ea6b4d2f88。arXiv:2310.17998v1 (2023-10-27)。物理页 1, 2。
 - optimization lower complexity。pp. 1–2, abstract。
 - 邻近材料。The source studies iteration-complexity upper and lower bounds for Adam under smoothness and bounded-noise assumptions.。
 - 适用范围。An optimizer iteration bound is expressly distinct from a maximal-operator lower-bound configuration.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:2310.17998v1。页码或卷页 29。 [主来源](https://arxiv.org/abs/2310.17998)
 
 ## Combining Constraint Programming Reasoning with Large Language Model Predictions
 
@@ -112,6 +144,10 @@
 - 邻近材料。It proposes conic-optimization-based methods for nonnegative matrix factorization.。
 - 适用范围。A factorization algorithm is not evidence for coverage of a parameterized adversarial input family.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context only. no existing skill route or portable finite certificate identified。版本 arXiv:2105.13646v3。页码或卷页 23。 [主来源](https://arxiv.org/abs/2105.13646)
+
 ## Convergence Analyses of Davis–Yin Splitting via Scaled Relative Graphs II: Convex Optimization Problems
 
 - 原件 cddcbcba16b336207225b7a80d5a7305c2caffffb8e08e8c27aafe0d017509e0。2022 manuscript; final publication identity not verified from consulted pages。物理页 1, 2。
@@ -119,12 +155,20 @@
 - 邻近材料。It analyzes Davis–Yin splitting for convex optimization through scaled relative graphs and reports linear rates.。
 - 适用范围。A splitting-method rate analysis is not an adversarial input search or global counterexample certificate.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. formal-paper citation scope only。版本 local manuscript dated 2022. published Optimization 75 (2026), 2275–2291。页码或卷页 22。 [主来源](https://doi.org/10.1080/02331934.2025.2544700)
+
 ## Convergence Results for Optimal Control Problems Governed by Elliptic Quasivariational Inequalities
 
 - 原件 7a2bf7d264164ce820aac26a5c8f1d7bc7661e0b5dbbded6effd8bb5e8689d54。arXiv:2005.11788v1 (2020-05-24)。物理页 1, 2。
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It proves convergence statements for a perturbed optimal-control problem governed by elliptic quasivariational inequalities.。
 - 适用范围。This analytic-control convergence result is not an adversarial input construction.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context only. no existing skill route or portable finite certificate identified。版本 arXiv:2005.11788v1。页码或卷页 24。 [主来源](https://arxiv.org/abs/2005.11788)
 
 ## Distributed Interval Optimization with Stochastic Zeroth-order Oracle
 
@@ -144,6 +188,10 @@
 - 邻近材料。It investigates evader dominance regions in pursuit-evasion games under specified non-anticipative information patterns.。
 - 适用范围。Geometric game information patterns are not interchangeable with scenario-tree nonanticipativity constraints.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Dominance regions and non-anticipative pursuit-evasion strategies. no shared non-anticipative mixed-integer model is certified.。版本 Automatica 176 (2025), 112258. archived arXiv:2502.02932。页码或卷页 23。 [主来源](https://doi.org/10.1016/j.automatica.2025.112258)
+
 ## Dualities for Non-Euclidean Smoothness and Strong Convexity under the Light of Generalized Conjugacy
 
 - 原件 e694b82a85df4e123d5b95db7970e63e852516aa5fcda2c7d64f6a6593bc4db2。arXiv:2112.08886v2。物理页 1, 2。
@@ -151,12 +199,20 @@
 - 邻近材料。The work introduces anisotropic notions to address conjugacy relations for non-Euclidean relative smoothness and strong convexity.。
 - 适用范围。It is continuous convex analysis, not a discrete nonanticipative MIP method.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Generalized-conjugacy duality for relative smoothness/strong convexity. not a shared nonanticipative mixed-integer model.。版本 SIAM J. Optim. 33 (2023), DOI 10.1137/21M1465913。页码或卷页 28。 [主来源](https://doi.org/10.1137/21M1465913)
+
 ## Effective Hybrid Search Technique Based Constraint Mixed-Integer Programming for Smart Home Residential Load Scheduling
 
 - 原件 a6a1147050c7692bada6fb64c43dd8d812e4c50a7a29205bf049fccb422e76db。Research Square preprint rs-3228148/v1 (10 Aug 2023)。物理页 1, 2。
 - smart-home mixed-integer scheduling。PDF pp. 1–2, title/abstract and opening setup.。
 - 邻近材料。The preprint combines constraint and mixed-integer programming with relaxation/rounding for residential load scheduling.。
 - 适用范围。This applied heuristic paper does not establish general nonanticipative formulation or optimality guarantees.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 Research Square rs-3228148/v1 (2023-08-10)。页码或卷页 21。 [主来源](https://doi.org/10.21203/rs.3.rs-3228148/v1)
 
 ## Energy-aware frugal Bayesian optimization
 
@@ -183,6 +239,10 @@
 - 邻近材料。The paper proposes an adaptive interval of stepsizes intended to ensure global convergence and projects a Barzilai–Borwein stepsize onto that interval.。
 - 适用范围。Its interval is an algorithmic stepsize safeguard, not an outward-rounded numerical enclosure or rational certificate as required by L03.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Adaptive-gradient safeguarded stepsize interval and numerical tests. no rational/interval-arithmetic certificate method.。版本 arXiv:2607.12478v1 (14 Jul 2026)。页码或卷页 20。 [主来源](https://arxiv.org/abs/2607.12478)
+
 ## Extremal and Near-Extremal Black Holes and Near-CFT1
 
 - 原件 cd15aa9dffd075e6cafc2aaea3f5496d73e09f4ccb22e4c9a8665c24f5a5b397。JHEP07 (2019) 055 (published 11 Jul 2019)。物理页 1, 2。
@@ -190,12 +250,20 @@
 - 邻近材料。The published article studies low-energy and low-temperature extremal and near-extremal black holes through their near-horizon AdS2 region.。
 - 适用范围。The physical black-hole/CFT model is unrelated to a compactness–concentration argument.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Near-extremal black-hole and near-CFT1 physics. cited context only and outside mathematical skill routes.。版本 JHEP 07 (2019) 055, published version。页码或卷页 41。 [主来源](https://doi.org/10.1007/JHEP07%282019%29055)
+
 ## Farkas_2014_Variations on Barbalat's Lemma
 
 - 原件 be772fc28a3e39ff4ded54b1c4e211aa0c0c490b826cba894207e05cae48ef93。arXiv:1411.1611v3, 4 March 2016.。物理页 1, 2。
 - Barbalat-type asymptotic analysis。SHA-256 and 5 physical PDF pages verified; consulted pp. 1, 2.。
 - 邻近材料。It gives variants of Barbalat’s lemma for convergence to zero of functions under integrability and regularity conditions.。
 - 适用范围。Despite the author name, it is not a Farkas/separation result.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 5。 [主来源](https://arxiv.org/abs/1411.1611)
 
 ## Farkas_2023_Operator splitting based dynamic iteration for linear infini
 
@@ -215,6 +283,10 @@
 - 邻近材料。It studies stability for finite-control-set and mixed-integer MPC with downstream oversampling, relaxation, and sum-up rounding.。
 - 适用范围。The stability analysis is tied to its MPC terminal and rounding assumptions, not generic multistage MIP.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 arXiv:2411.19300v5。页码或卷页 8。 [主来源](https://arxiv.org/abs/2411.19300)
+
 ## First-order Methods for Affinely Constrained Composite Non-convex Non-smooth Problems: Lower Complexity Bound and Near-optimal Methods
 
 - 原件 95abd9a1ad7a4fc510765e818428a3bdcad7b494e9c6f148668b1c4f62f545e6。arXiv:2307.07605v1 (2023-07-14)。物理页 1, 2。
@@ -222,12 +294,20 @@
 - 邻近材料。The paper establishes first-order oracle lower-complexity results for a class of affinely constrained composite nonconvex nonsmooth problems.。
 - 适用范围。Algorithmic oracle complexity is not a feasible test-parameter construction or lower bound for the target maximal-operator setting of L01.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Oracle lower complexity bounds and near-optimal first-order methods for affinely constrained composite nonconvex nonsmooth optimization. no active transferable certificate specified.。版本 arXiv:2307.07605v1。页码或卷页 43。 [主来源](https://arxiv.org/abs/2307.07605)
+
 ## First-order penalty methods for bilevel optimization
 
 - 原件 a7ada57aba3c21696914c06e5796ade27f38bcf210cfa9a14937a8ee73813ef4。arXiv:2301.01716v2 (2024-03-07)。物理页 1, 2。
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It develops penalty methods and epsilon-KKT guarantees for constrained and unconstrained bilevel optimization.。
 - 适用范围。Bilevel epsilon-KKT analysis neither constructs adversarial inputs nor certifies their global optimality in L02.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:2301.01716v2。页码或卷页 26。 [主来源](https://arxiv.org/abs/2301.01716)
 
 ## General Method for Solving Four Types of SAT Problems
 
@@ -258,12 +338,20 @@
 - 邻近材料。It develops projection-free algorithms through a radial duality for stated nonnegative optimization problems.。
 - 适用范围。Radial duality differs from the linear separation/Farkas route and requires its own radial assumptions.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Develops applications and algorithms of radial duality for optimization. absent a proved transfer to a listed certificate workflow, it remains context only.。版本 arXiv:2104.11185v4。页码或卷页 36。 [主来源](https://arxiv.org/abs/2104.11185)
+
 ## Handling PDDL3.0 State Trajectory Constraints with Temporal Landmarks
 
 - 原件 d0c07961d494f9b4ead39acab3d50d83bc5a433141ef8a2d5cb4c55650249eb5。2017 manuscript; PDF front matter has no verified venue。物理页 1, 2。
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。It uses temporal landmarks in the TempLM planner to represent and reason about PDDL3.0 state-trajectory constraints with deadlines.。
 - 适用范围。Planning-language semantics and temporal-landmark machinery are not a direct finite CSP/SAT/SMT certificate route.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Temporal-landmark handling of PDDL3.0 state-trajectory constraints. AI-planning-specific and not a CSP/SAT/SMT certificate route.。版本 arXiv:1706.08317v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/1706.08317)
 
 ## Hiding Quiet Solutions in Random Constraint Satisfaction Problems
 
@@ -283,12 +371,20 @@
 - 邻近材料。It applies mixed-categorical Gaussian-process modeling to multidisciplinary aircraft design optimization.。
 - 适用范围。Its surrogate-model application does not prove coverage, feasibility, or globality for L02 searches.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Mixed-categorical Gaussian-process aircraft optimization is a surrogate-model application and does not certify coverage, feasibility, or globality for L02 searches.。版本 Saves--Diouane--Bartoli--Lefebvre--Morlier, arXiv:2311.06130. Structural and Multidisciplinary Optimization 67, 81 (2024).。页码或卷页 31。 [主来源](https://doi.org/10.1007/s00158-024-03785-z)
+
 ## Improved Gradient Descent Lower Bounds Beyond Nesterov
 
 - 原件 7232aad2624c120b1870ec1f71a5aa2aec646ab23d35bf966a6b238fd4936567。2026 local preprint, dated 2026-09-04。物理页 1, 2。
 - optimization lower complexity。pp. 1–2, abstract。
 - 邻近材料。It claims improved predetermined-stepsize gradient-descent lower bounds for smooth convex optimization, including separate anytime and non-anytime barriers.。
 - 适用范围。This recent algorithmic lower-bound preprint is outside L01’s target object and was not used as a dependency.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。gradient-descent lower bounds. no current route uses its schedule model。版本 arXiv:2609.02855v2。页码或卷页 34。 [主来源](https://arxiv.org/abs/2609.02855)
 
 ## Interval B-Tensors and Interval Double B-Tensors
 
@@ -319,12 +415,20 @@
 - 邻近材料。The work develops interval optimization questions on Hadamard manifolds rather than Euclidean numerical interval evaluation.。
 - 适用范围。Geodesic interval-valued optimization does not provide finite-precision enclosure or rational-duality certificates for L03.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:2205.11793v1。页码或卷页 28。 [主来源](https://arxiv.org/abs/2205.11793)
+
 ## Interval optimization problems on Hadamard manifolds: Solvability and Duality
 
 - 原件 a4a108c317131713386773ce1c2f5e7c9f9338ff7826b991cea5dc6ae6a9d38b。2023 manuscript; verified 20-page PDF.。物理页 1, 2。
 - Solvability and duality for manifold interval optimization。pp. 1–2, title and introduction。
 - 邻近材料。This sequel treats solvability and duality for interval-valued objectives on Hadamard manifolds.。
 - 适用范围。The inspected scope is geometric interval optimization, not a finite-precision certificate with guaranteed rounding directions.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Hadamard-manifold interval optimization. unrelated to installed finite optimization certificates。版本 arXiv:2302.11789v1。页码或卷页 20。 [主来源](https://arxiv.org/abs/2302.11789)
 
 ## Introduction to RORPack: A Python Software Library for Robust Output Regulation
 
@@ -344,6 +448,10 @@
 - 邻近材料。It generalizes a convergence-rate lemma for optimization recursions with diminishing step sizes.。
 - 适用范围。It supplies rate analysis rather than a feasibility alternative or multiplier certificate.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Generalized Chung-type convergence lemma and stochastic-optimization applications. not an operational component of an installed route.。版本 arXiv:2406.05637 (2024 archive preprint)。页码或卷页 38。 [主来源](https://arxiv.org/abs/2406.05637)
+
 ## Khanh_2026_Algebraic Farkas Lemma and Strong Duality for Perturbed Coni
 
 - 原件 c348494de4b520eb8d61f5f2d7e9f2063c22468f512883d259d70eac2a1ffe14。Supplied manuscript dated 16 January 2026; no stable preprint/publication identifier on pp. 1–2.。物理页 1, 7, 8。
@@ -357,6 +465,10 @@
 - Koopman operators and data-driven control。SHA-256 and 16 physical PDF pages verified; consulted pp. 1, 2.。
 - 邻近材料。It proposes a product-Hilbert-space construction for a generalized Koopman operator and a nonlinear fundamental lemma.。
 - 适用范围。It is data-driven control theory, not a Lagrange–Farkas alternative.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:2508.07494v2。页码或卷页 16。 [主来源](https://arxiv.org/abs/2508.07494)
 
 ## Learning the Cost-to-Go for Mixed-Integer Nonlinear Model Predictive Control
 
@@ -387,6 +499,10 @@
 - 邻近材料。It derives graph-bandwidth lower bounds from vertex partitions, with a quality-versus-computation tradeoff.。
 - 适用范围。Graph bandwidth lower bounds have no verified relation to the L01 test-parameter workflow.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。graph-bandwidth SDP lower bounds. no current certificate transfer。版本 published version. arXiv:1904.06715v4。页码或卷页 22。 [主来源](https://arxiv.org/abs/1904.06715)
+
 ## Lower Bounds of Functions on Finite Abelian Groups
 
 - 原件 296ad388648fff6fb9ff43fc458e315ce5c8e6f17e3d32b3850e5bda737ed941。local PDF, no archival identifier verified from consulted pages。物理页 1, 2。
@@ -400,6 +516,10 @@
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。It studies d most-admissible solutions in fuzzy CSPs using min/max semiring operations and tractable subclasses described via invariants and polymorphisms.。
 - 适用范围。Fuzzy admissibility and top-d optimization differ from Boolean satisfiability; no direct exact SAT encoding is verified.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 9。 [主来源](https://arxiv.org/abs/1407.6166)
 
 ## Oertel_2022_A Colorful Steinitz Lemma with Applications to Block Integer
 
@@ -425,6 +545,10 @@
 - distributionally uncertain shortest paths。PDF pp. 1–2, title/abstract and opening setup.。
 - 邻近材料。It formulates a multistage ambiguity-averse shortest-path game with moment and probability information on random arc costs.。
 - 适用范围。This network-game specialisation does not itself yield a general mixed-integer modelling primitive.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Distributionally robust multistage shortest-path formulation. finite graph optimization scope is not a current route dependency.。版本 arXiv:2205.09200v2。页码或卷页 35。 [主来源](https://arxiv.org/abs/2205.09200)
 
 ## On the Relation Between Interval Regret and Dynamic Regret
 
@@ -455,12 +579,20 @@
 - 邻近材料。It analyzes a controlled heroin epidemic model with prevention and treatment interventions.。
 - 适用范围。It is an application-specific optimal-control model, not a counterexample or input-family audit procedure.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. epidemic-control application does not transfer a verified general component。版本 Optimization 71 (2022), 3107–3131, DOI 10.1080/02331934.2021.2009823。页码或卷页 23。 [主来源](https://www.tandfonline.com/doi/abs/10.1080/02331934.2021.2009823)
+
 ## Optimal Investment with Insider Information Using Skorokhod and Russo-Vallois Integration
 
 - 原件 53dfd911902105cdb9ebf927421e2fa7ed307d8dae2b8652c91037884da7cc73。arXiv:2211.07471v4。物理页 1, 2。
 - anticipating stochastic integration。PDF pp. 1–2, title/abstract and opening setup.。
 - 邻近材料。The manuscript studies logarithmic-utility maximisation for insiders using nonstandard stochastic integration notions.。
 - 适用范围。Anticipating financial calculus does not furnish a discrete multistage MIP model.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. model-specific insider-investment comparison has no current tool dependency。版本 Journal of Optimization Theory and Applications 207 (2025), article 48, DOI 10.1007/s10957-025-02789-z。页码或卷页 43。 [主来源](https://link.springer.com/article/10.1007/s10957-025-02789-z)
 
 ## Optimal Portfolios for Different Anticipating Integrals under Insider Information
 
@@ -480,12 +612,20 @@
 - 邻近材料。It derives necessary optimality conditions for a variable-order fractional variational problem.。
 - 适用范围。Necessary conditions do not constitute a verified adversarial construction or global certificate for L02.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。fractional variational optimality context. no active dependency。版本 arXiv:1501.02082v1 (2015-01-09)。页码或卷页 12。 [主来源](https://arxiv.org/abs/1501.02082)
+
 ## Optimality of vaccination for an SIR epidemic with an ICU constraint
 
 - 原件 910e5a5589626926fd0687562332cd3d278440a7b4c99344ad7091718a087551。2024 manuscript; publication identity not verified from consulted pages。物理页 1, 2。
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It characterizes controls for an ICU-constrained SIR vaccination problem through a state-constrained Pontryagin principle.。
 - 适用范围。Model-specific epidemic control does not establish a general adversarial-input search method.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。State-constrained SIR vaccination control with a bang-bang structure. epidemiological model restrictions exclude direct reuse.。版本 Journal of Optimization Theory and Applications 204 (2025), published version。页码或卷页 26。 [主来源](https://doi.org/10.1007/s10957-024-02598-w)
 
 ## Optimization Method for Interval Portfolio Selection Based on Satisfaction Index of Interval Inequality Relation
 
@@ -494,12 +634,20 @@
 - 邻近材料。It turns an interval portfolio model into a parameterized linear program using an interval-satisfaction index.。
 - 适用范围。This portfolio transformation does not furnish directed rounding, exact rational checks, or global coverage certificates.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Reduces an interval portfolio-selection model using a satisfaction index to a parameterized linear program. application-specific, not a certified interval-arithmetic route.。版本 arXiv:1207.1932v1。页码或卷页 13。 [主来源](https://arxiv.org/abs/1207.1932)
+
 ## Optimization of the Matching Network using Genetic Algorithm
 
 - 原件 dd0ab94e3714529f061b95020236ed6d48116fbd1f56dfdbadbbf732d30cc077。2015 local PDF; publication identity not verified from consulted pages。物理页 1, 2。
 - optimization and control。p. 1, abstract and introduction。
 - 邻近材料。It applies a genetic algorithm to tune an antenna matching network.。
 - 适用范围。This short engineering application does not define a mathematically certified adversarial-search workflow.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:1509.00949。页码或卷页 3。 [主来源](https://arxiv.org/abs/1509.00949)
 
 ## Ou_2025_A Stochastic Fundamental Lemma with Reduced Disturbance Data
 
@@ -508,12 +656,20 @@
 - 邻近材料。It uses stochastic-control causality and polynomial-chaos expansions to reduce disturbance-data requirements in a fundamental lemma.。
 - 适用范围。The scope is data-driven stochastic LTI control, not a general feasibility alternative.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。stochastic data-driven-control lemma context. no active dependency。版本 arXiv:2503.22959v2 (2025)。页码或卷页 12。 [主来源](https://arxiv.org/abs/2503.22959)
+
 ## Physics-informed Gaussian Processes as Linear Model Predictive Controller with Constraint Satisfaction
 
 - 原件 ab836210ef7b58ca28360d06d094e35cc48be6d13eaec8ca089b020e2c041ebd。2025 manuscript; PDF front matter has no verified venue。物理页 1, 2。
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。It augments a physics-informed-GP control-as-inference method with Hamiltonian-Monte-Carlo safe rollouts to address absent open-loop state-constraint guarantees.。
 - 适用范围。The setting is continuous stochastic model-predictive control; sampled safe rollouts do not yield an exact finite CSP/SAT certificate.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 6。 [主来源](https://arxiv.org/abs/2511.16195)
 
 ## Pontryagin Maximum Principle for Rough Stochastic Systems and Pathwise Stochastic Control
 
@@ -544,6 +700,10 @@
 - 邻近材料。It considers constrained reinforcement learning that maximizes reward while pursuing probabilistic temporal-logic satisfaction through adaptive policy switching.。
 - 适用范围。Temporal stochastic control and probabilistic specifications are outside the finite hard-constraint scope of the assigned encoding skill.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Adaptive policy switching for temporal-logic constrained reinforcement learning. not a CSP/SAT/SMT encoding workflow.。版本 arXiv:2410.08022v1 (10 Oct 2024)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2410.08022)
+
 ## Quantum-Inspired Approximations to Constraint Satisfaction Problems
 
 - 原件 fe79b743c9ea60bdad5ad3ea0a9e006a61b39b6c386e4f51d1652d74b2afc59b。2022 manuscript; PDF front matter has no verified venue。物理页 1, 2。
@@ -551,12 +711,20 @@
 - 邻近材料。The paper develops Boolean-Fourier-based algorithms intended to approximate marginals of an oracle distribution over satisfying configurations.。
 - 适用范围。The oracle-distribution and approximation assumptions make this distinct from exact CSP/SAT/SMT modeling or verifiable solver traces.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the active Euler-constant or centered-Euclidean-ball routes。版本 archive version: local PDF. scope screened against the identified primary record。页码或卷页 19。 [主来源](https://arxiv.org/abs/2212.04016)
+
 ## Reinforcement Learning For Constraint Satisfaction Game Agents (15-Puzzle, Minesweeper, 2048, and Sudoku)
 
 - 原件 e863c8da0b6636af9d6c68c91064dc0d012a8c87facc8889ca705e381c58e5d8。2021 student manuscript; PDF front matter has no verified venue。物理页 1, 2。
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。It reports Q-learning and deep-Q-learning experiments for four constraint-oriented games.。
 - 适用范围。Reported win rates are numerical experiments, not proof that an agent solves the corresponding CSP class or preserves all constraints.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. title/abstract/opening scope checked. no finite reusable component under current tool contracts。版本 arXiv:2102.06019v1。页码或卷页 19。 [主来源](https://arxiv.org/abs/2102.06019)
 
 ## Relaxation via Separable Estimators: Arithmetic and Implementation
 
@@ -649,6 +817,10 @@
 - 邻近材料。The source proposes interval observers for nonlinear discrete-time systems, with feedback gains and matrices obtained from semidefinite feasibility programs.。
 - 适用范围。Observer intervals and SDP feasibility do not themselves give an outward-rounded numeric enclosure or independently checked L03 certificate.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 arXiv:2011.04093v1 (2020-11-08)。页码或卷页 7。 [主来源](https://arxiv.org/abs/2011.04093)
+
 ## T-SKM-Net: Trainable Neural Network Framework for Linear Constraint Satisfaction via Sampling Kaczmarz-Motzkin Method
 
 - 原件 1334d442b4b41b3adffec998ed6d0304a92c8535a7da1fd29b3048aed0c11164。2025 manuscript PDF; no archival identifier on consulted pp. 1–2。物理页 1, 2。
@@ -667,12 +839,20 @@
 - 邻近材料。It claims a supporting-hyperplane proof and a separation extension for sets convex from a specified viewpoint.。
 - 适用范围。The source does not establish a general Farkas alternative or a robust non-anticipativity formulation.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Supporting-hyperplane proof with a stated separation extension for particular non-convex sets. it neither supplies a Farkas alternative nor a certified optimization transfer primitive.。版本 arXiv:2303.05423v2 (2023-10-01)。页码或卷页 5。 [主来源](https://arxiv.org/abs/2303.05423)
+
 ## The interval greedy algorithm for discrete optimization problems with interval objective function
 
 - 原件 88ddc13aee9fd59c62d5ec8605ed2adbfbe6503790e9353b62f5fe101f049a38。2020 paper/manuscript; verified 19-page PDF.。物理页 1, 2。
 - Greedy algorithms for interval-valued discrete objectives。pp. 1–2, abstract and opening formulation。
 - 邻近材料。The source generalizes greedy selection to a class of discrete problems with interval objective values and discusses all possible greedy solutions.。
 - 适用范围。It does not establish validated numerical interval arithmetic or a rational proof certificate for L03.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context only. no existing skill route or portable finite certificate identified。版本 arXiv:2003.01937v3。页码或卷页 19。 [主来源](https://arxiv.org/abs/2003.01937)
 
 ## Thinking Out of the Box: Hybrid SAT Solving by Unconstrained Continuous Optimization
 
@@ -681,6 +861,10 @@
 - 邻近材料。Proposes penalty-based unconstrained continuous formulations for hybrid SAT constraints including XOR, cardinality, and NAE, with theory and optimizer experiments.。
 - 适用范围。The penalties and solver guarantees are specific to its hybrid-SAT formulation; they do not certify exact feasibility or an e03 Bellman potential.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Introduces unconstrained penalty formulations for hybrid SAT constraints and optimization heuristics. no certified reduction or reusable mathematical-programming component is extracted.。版本 arXiv:2506.00674v1。页码或卷页 16。 [主来源](https://arxiv.org/abs/2506.00674)
+
 ## Tight Lower Bounds for Stochastic Nonconvex-Strongly-Concave Minimax Optimization
 
 - 原件 d18a57944eaa65ab8f8567ef8c592d86627a7f92b22c6cd928426058d835ca9b。2026 local preprint, dated 2026-09-29。物理页 1, 2。
@@ -688,12 +872,20 @@
 - 邻近材料。It claims stochastic first-order oracle lower bounds for smooth nonconvex-strongly-concave minimax problems under bounded-variance and averaged-smoothness assumptions.。
 - 适用范围。Its oracle model and minimax hypotheses are unrelated to L01’s realizable averaging witnesses.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Gives stochastic oracle lower bounds for smooth nonconvex–strongly-concave minimax optimization under bounded-variance or averaged-smoothness assumptions. it does not change an active certificate route.。版本 arXiv:2609.35206v1。页码或卷页 22。 [主来源](https://arxiv.org/abs/2609.35206)
+
 ## Time series aggregation for optimization: One-size-fits-all?
 
 - 原件 964cf1f6aa684de52ddfbabfe63900b9581510bed0dd4e904839e029337ef7e2。2022 manuscript; publication identity not verified from consulted pages。物理页 1, 2。
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It questions whether clusters best approximating input time series also best approximate the full optimization model.。
 - 适用范围。The aggregation critique is useful context but does not provide a formal adversarial-search certificate.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。A short study of time-series aggregation trade-offs in optimization. it has no theorem-level reusable certificate and depends on application-specific aggregation choices.。版本 arXiv:2206.03186v1 (2022-06)。页码或卷页 3。 [主来源](https://arxiv.org/abs/2206.03186)
 
 ## Tran_2026_Learning-enabled Acceleration of Scenario-based Model Predic
 
@@ -709,12 +901,20 @@
 - 邻近材料。It states a realization-stability lemma meant to relate controller parameterizations and robust synthesis realizations.。
 - 适用范围。It is a control-realization framework, not a Farkas certificate theorem.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。The realization-stability lemma is a controller-parameterization framework, not a Farkas feasibility certificate.。版本 Tseng, arXiv:2112.02005, submitted December 2021.。页码或卷页 15。 [主来源](https://arxiv.org/abs/2112.02005)
+
 ## Two-Person Stochastic Duel with Energy Fuel Constraint Ammo
 
 - 原件 8cc182e56759ec558ddd632aa617a6d5108e92f17f8cbf2e42bb6d4abba27bde。2023 manuscript; PDF front matter has no verified venue。物理页 1, 2。
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。It proposes a two-player stochastic-duel model where fuel governs both survivability and projectile power, requiring strategic resource allocation.。
 - 适用范围。This game-theoretic model supplies no stated finite CSP/SAT/SMT encoding or independently checked certificate.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Fuel-constrained stochastic duel model. it is not a reusable CSP/SAT/SMT encoding or unsatisfiability certificate.。版本 Mathematics 11 (2023), 3625. archived arXiv:2306.13665。页码或卷页 9。 [主来源](https://doi.org/10.3390/math11173625)
 
 ## Two-Scale Optimization of Graded Lattice Structures respecting Buckling on Micro- and Macroscale
 
@@ -733,6 +933,10 @@
 - MILP constraint reduction。SHA-256 and 12 physical PDF pages verified; consulted pp. 1, 2.。
 - 邻近材料。It develops a surrogate-relaxation and improved-bisection heuristic for reducing MILP constraints.。
 - 适用范围。A size-reduction heuristic gives neither shared non-anticipativity nor an exact robust/stochastic certificate.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Presents an improved bisection-based constraint-reduction heuristic. it contains no exact certificate or convergence result suitable for a current optimization route.。版本 2021 journal article, DOI 10.28924/2291-8639-19-2021-65。页码或卷页 12。 [主来源](https://doi.org/10.28924/2291-8639-19-2021-65)
 
 ## Using deep learning to construct stochastic local search SAT solvers with performance bounds
 
@@ -774,12 +978,20 @@
 - 邻近材料。It constructs adjoint enveloping-operad functors and applies operadic Koszul duality to a homotopical proof of Lagrange inversion.。
 - 适用范围。The occurrence of “Lagrange” is unrelated to Lagrange multipliers or Farkas alternatives.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent-context. no transferable component recorded。版本 arXiv:1606.08222v1 (2016-06-27)。页码或卷页 11。 [主来源](https://arxiv.org/abs/1606.08222)
+
 ## Vu_2015_Using the Johnson-Lindenstrauss lemma in linear and integer
 
 - 原件 a063386c89b07202eed6d08e8a3ea1a7d5e2545fe553e0c21cb393012edb8fd1。arXiv:1507.00990v1, 3 July 2015.。物理页 1, 2。
 - Johnson–Lindenstrauss projections in programming。SHA-256 and 10 physical PDF pages verified; consulted pp. 1, 2.。
 - 邻近材料。It explores dimension reduction by Johnson–Lindenstrauss maps for linear and integer programming feasibility problems.。
 - 适用范围。Random projection is not a separation certificate and may alter feasibility unless the paper’s conditions are checked.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Johnson--Lindenstrauss dimension reduction for linear and integer programming. neither a current mathematical proof dependency nor a reusable certified routine.。版本 arXiv:1507.00990v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/1507.00990)
 
 ## Weak Calculus of Variations for Functionals of Laws of Semi-Martingales
 
@@ -788,6 +1000,10 @@
 - 邻近材料。It develops a non-anticipating variational calculus on laws of continuous semimartingales and applies it to stochastic Euler–Lagrange conditions.。
 - 适用范围。The result concerns continuous stochastic laws rather than integer nonanticipativity constraints.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Develops weak variational calculus for laws of semimartingales. the distributional action framework is not a dependency of the installed stochastic-process tools.。版本 arXiv:1501.05134v1。页码或卷页 40。 [主来源](https://arxiv.org/abs/1501.05134)
+
 ## Zhang_2019_Stochastic Dual Dynamic Programming for Multistage Stochasti
 
 - 原件 cc8d12bcfb2c2f56b507ecfa6c1d21a444b4e7a9876bcde99b0fbb3471ecfaaf。Supplied manuscript labelled “Noname manuscript”; no stable publication identifier on pp. 1–2.。物理页 1, 4, 5, 7, 8。
@@ -795,12 +1011,20 @@
 - 邻近材料。It proposes regularized generalized-conjugacy cuts and SDDP-type algorithms for stated multistage MINLP classes.。
 - 适用范围。Its value-function regularization and convergence assumptions are not a partial non-anticipativity method.。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context. no finite reusable component for the installed mathematics-skill contracts。版本 arXiv:1912.13278v5。页码或卷页 40。 [主来源](https://arxiv.org/abs/1912.13278)
+
 ## Zhuang_2017_Non-zero sum differential games of forward-backward stochast
 
 - 原件 9fc1c0487bf98f2c11e65fd480a84fd347636d3d7a2122677fad0d1df6fd4fd2。arXiv:1702.04883v1, 16 February 2017; the supplied title page also bears a 27 November 2024 date, so version chronology is inconsistent.。物理页 1, 2。
 - partial-information stochastic differential games。SHA-256 and 18 physical PDF pages verified; consulted pp. 1, 2.。
 - 邻近材料。It concerns maximum principles and verification for delayed forward-backward stochastic differential games under partial information.。
 - 适用范围。The source is outside the shared-nonanticipative MIP setting, and the conflicting dates require bibliographic repair before citation.。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。delayed FBSDE game model. not a reusable current control interface。版本 arXiv:1702.04883v1。页码或卷页 18。 [主来源](https://arxiv.org/abs/1702.04883)
 
 ## Şener_2026_Benders Decomposition with Partial Non-Anticipativity Relaxa
 
@@ -1863,6 +2087,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3. The source constructs a degree-four convex form in 272 variables that is not SOS and gives a counterexample boundary for SOS-based optimization. C03 retains the general nonnegative-versus-SOS distinction and contains no octonionic construction or claimed convex-to-SOS implication.。版本 Archived arXiv:2105.08432v2 (2021-06-11), 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2105.08432v2)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Counterexample boundary only: the degree-four 272-variable convex non-SOS form does not provide a C03 construction or a general convex-to-SOS implication.。版本 Archived arXiv:2105.08432v2 (2021-06-11).。页码或卷页 19。 [主来源](https://arxiv.org/abs/2105.08432v2)
+
 ## Best ℓ1-Approximation of Nonnegative Polynomials by Sums of Squares
 
 - 原件 916bf62c1502285e52c80d07e9e8d59faa7b23167a7da4bf0abc1965ab856040。arXiv:1012.3271v1 (15 Dec 2010)。物理页 1, 2。
@@ -1878,6 +2106,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read Theorem 2.1 and its proof on physical pp. 3-4. For f in R[x] and 2d at least deg f, the best coefficient-l1 approximation by an SOS polynomial of degree at most 2d has the stated nonnegative constant and pure-power correction. The proof uses the finite-degree SDP, compact dual feasible set and strict Gaussian moment sequence to establish Slater duality. C03 invokes exactly this theorem only as a boundary on coefficient-l1 approximation and retains its degree and norm conditions.。版本 Archived arXiv:1012.3271v1 (2010-12-15), 4 physical pages.。页码或卷页 4。 [主来源](https://arxiv.org/abs/1012.3271v1)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Re-read Theorem 2.1 and its proof on physical pp. 3-4. For f in R[x] and 2d at least deg f, the best coefficient-l1 approximation by an SOS polynomial of degree at most 2d has the stated nonnegative constant and pure-power correction. The proof uses the finite-degree SDP, compact dual feasible set and strict Gaussian moment sequence to establish Slater duality. C03 invokes exactly this theorem only as a boundary on coefficient-l1 approximation and retains its degree and norm conditions. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 uses this only for its stated finite-degree coefficient-l1 SOS approximation boundary, retaining degree and norm conditions.。版本 Archived arXiv:1012.3271v1 (2010-12-15), 4 physical pages.。页码或卷页 4。 [主来源](https://arxiv.org/abs/1012.3271v1)
 
 ## Second Order Conditions to Decompose Smooth Functions as Sum of Squares
 
@@ -1895,6 +2127,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3. The theorem gives differentiable square decompositions for regular nonnegative functions under local quadratic growth transverse to the zero set, including manifolds. C03 handles polynomial Gram and truncated moment certificates and does not apply this smooth-function result.。版本 Archived arXiv:2202.13729v1 (2022-02-28), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2202.13729v1)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 25-page extent were recomputed. The result is for smooth nonnegative functions under local quadratic growth transverse to the zero set. C03's polynomial Gram and truncated-moment interface does not apply it.。版本 Archived arXiv:2202.13729v1 (2022-02-28), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2202.13729v1)
+
 ## Simplification Methods for Sum-of-Squares Programs
 
 - 原件 74199b6aa25ecff5de556a30b3f0ad7fc0dae7fc2cb0152ab8925c0f4355e013。arXiv:1303.0714v2 (6 Mar 2013)。物理页 1, 2。
@@ -1911,6 +2147,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3. The source prunes monomials from a selected SOS formulation with Newton-polytope and zero-diagonal tests. C03 neither runs this preprocessing algorithm nor treats a smaller formulation as a proof that a polynomial is SOS.。版本 Archived arXiv:1303.0714v2 (2013-03-06), 7 physical pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1303.0714v2)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 7-page extent were recomputed. The source prunes monomials from a selected SOS formulation via Newton-polytope and zero-diagonal tests. C03 does not treat that preprocessing as a positivity proof.。版本 Archived arXiv:1303.0714v2 (2013-03-06), 7 physical pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1303.0714v2)
+
 ## Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups
 
 - 原件 2b3c6a1335269acdbe9ec9f6d23493693b84e358adbcb21ad8ddbd95acddcca7。PDF supplied without a preprint identifier on inspected pages。物理页 1, 2。
@@ -1925,6 +2165,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. Re-read local pp. 1-2: the sparse SOHS hierarchy and closed-form relaxation live in the finite group algebra C[G], with its involution and representation-theoretic nonnegativity. C03 supplies commutative polynomial/moment workflows only and invokes no finite-group-algebra result from this paper.。版本 Local arXiv:2207.08076v4 (2026-08-21. 25 physical pages), Jianting Yang, Ke Ye, Lihong Zhi, Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups. the checked manuscript is marked to appear in Foundations of Computational Mathematics.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2207.08076)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Context only. Re-read local pp. 1-2: the sparse SOHS hierarchy and closed-form relaxation live in the finite group algebra C[G], with its involution and representation-theoretic nonnegativity. C03 supplies commutative polynomial/moment workflows only and invokes no finite-group-algebra result from this paper. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 exposes commutative polynomial/moment certificates only. it imports no finite-group-algebra SOHS result.。版本 Local arXiv:2207.08076v4 (2026-08-21. 25 physical pages), Jianting Yang, Ke Ye, Lihong Zhi, Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups. the checked manuscript is marked to appear in Foundations of Computational Mathematics.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2207.08076)
 
 ## Strong Nonnegativity and Sums of Squares on Real Varieties
 
@@ -1942,6 +2186,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3. Strong nonnegativity is a scheme-theoretic condition that agrees locally with nonnegativity on nonsingular real varieties and yields obstructions for singular theta-body hierarchies. C03 has no real-variety or theta-body interface and does not invoke this result.。版本 Archived arXiv:1101.0826v2 (2011-10-16), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1101.0826v2)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Re-read pp. 1-3. Strong nonnegativity is a scheme-theoretic condition that agrees locally with nonnegativity on nonsingular real varieties and yields obstructions for singular theta-body hierarchies. C03 has no real-variety or theta-body interface and does not invoke this result. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no real-variety or theta-body interface and imports no strong-nonnegativity result.。版本 Archived arXiv:1101.0826v2 (2011-10-16), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1101.0826v2)
+
 ## Sums of Hermitian Squares and the BMV Conjecture
 
 - 原件 e4d2a984707159349d116511f72ca2b71fd3da5205961af799c6f971b220f55e。arXiv:0710.1074v4 (8 Aug 2008)。物理页 1, 2。
@@ -1958,6 +2206,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: noncommutative Hermitian-SOS trace arguments establish selected BMV coefficient cases (m<=13), not a general Hermitian or commutative SOS certificate.。版本 arXiv:0710.1074v4 (2008-08-08)。页码或卷页 21。 [主来源](https://arxiv.org/abs/0710.1074)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Context only: noncommutative Hermitian-SOS trace arguments establish selected BMV coefficient cases (m<=13), not a general Hermitian or commutative SOS certificate. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 does not import noncommutative BMV trace arguments as a general SOS certificate.。版本 arXiv:0710.1074v4 (2008-08-08)。页码或卷页 21。 [主来源](https://arxiv.org/abs/0710.1074)
+
 ## Sums of Squares over Totally Real Fields are Rational Sums of Squares
 
 - 原件 29d9cc78afbc0a9065d9008734e848ea57d2d1532605e49cb1ceb4b7b78345da。arXiv:0704.2824v4 (29 Aug 2008)。物理页 1, 2。
@@ -1972,6 +2224,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. Re-read local pp. 1-2: rational descent is conditional on a totally real coefficient field (and the stated number-of-squares bound). it is not a general rational Gram-matrix theorem. C03 has no linked exact-descent component and does not invoke this result.。版本 Local arXiv:0704.2824v4 (2008-08-29. 10 physical pages), C. J. Hillar, Sums of squares over totally real fields are rational sums of squares, Proceedings of the American Mathematical Society 137(3) (2009), 921-930, doi:10.1090/S0002-9939-08-09641-X.。页码或卷页 10。 [主来源](https://doi.org/10.1090/S0002-9939-08-09641-X)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 10-page extent were recomputed. The published rational-descent statement is conditional on a totally real coefficient field and its stated square-count bound. C03 does not invoke it as a general rational Gram-matrix rule.。版本 Archived arXiv:0704.2824v4 (2008-08-29). Published as C. J. Hillar, Proceedings of the American Mathematical Society 137(3) (2009), 921-930, DOI 10.1090/S0002-9939-08-09641-X.。页码或卷页 10。 [主来源](https://doi.org/10.1090/S0002-9939-08-09641-X)
 
 ## Symmetry in Turán Sums of Squares Polynomials from Flag Algebras
 
@@ -1989,6 +2245,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: symmetry-adapted flag-algebra SOS certificates are for Turan graph/hypergraph density problems and do not reduce to C03's general polynomial Gram workflow.。版本 arXiv:1507.03059v3 (2017-08-28)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1507.03059)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Context only: symmetry-adapted flag-algebra SOS certificates are for Turan graph/hypergraph density problems and do not reduce to C03's general polynomial Gram workflow. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no Turán flag-algebra symmetry certificate interface.。版本 arXiv:1507.03059v3 (2017-08-28)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1507.03059)
+
 ## Two-Person Additively-Separable Sum Games
 
 - 原件 7187cf38cad4e13f56416ecdf1bbb2745edbfb8841e3964f505f5a4ec3a35dcd。manuscript version dated 27 Sep 2025。物理页 1, 2。
@@ -2000,6 +2260,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。equilibrium characterization for the paper's additively separable two-player games through a pair of linear programs. It has no homogeneous polynomial positivity or moment-SOS certificate.。版本 arXiv:2507.19325 (2025)。页码或卷页 6。 [主来源](https://arxiv.org/abs/2507.19325)
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。equilibrium characterization for the paper's additively separable two-player games through a pair of linear programs. It has no homogeneous polynomial positivity or moment-SOS certificate. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 contains no two-player-game or LP-equilibrium component.。版本 arXiv:2507.19325 (2025)。页码或卷页 6。 [主来源](https://arxiv.org/abs/2507.19325)
 
 ## An Optimal Lower Bound for Smooth Convex Functions
 
@@ -2045,6 +2309,10 @@
 - 适用范围。Exact lower-bound construction and publication identity require further theorem-level verification.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Archive identity and author-copy version were rechecked. The paper's curvature-dependent Frank--Wolfe oracle lower bounds are not an operative source for the installed finite-measure test-vector/averaging workflow. no lower-bound transfer is made.。版本 Halbey, Roux and Pokutta, arXiv:2605.10595. local 24-page author copy. ZIB announcement records NeurIPS 2026 to appear, which is not treated as a final published version.。页码或卷页 24。 [主来源](https://arxiv.org/abs/2605.10595)
+
 ## Linear Lower Bounds and Conditioning of Differentiable Games
 
 - 原件 f704755564c800cdae48293312f5bbcd4a924d269daa21f2af9c48ef66127a02。arXiv:1906.07300v3 (15 Sep 2020)。物理页 1, 2。
@@ -2088,6 +2356,10 @@
 - 邻近材料。The paper addresses a combinatorial lower-bound question for spanning-tree extended formulations.。
 - 适用范围。Extension complexity is not the test-parameter/oracle lower-bound route represented by this skill.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Extension-complexity discussion of the spanning-tree polytope supplies no executable L01 parameter-test certificate.。版本 arXiv:1702.01424v1 (2017-02-05)。页码或卷页 9。 [主来源](https://arxiv.org/abs/1702.01424)
 
 ## Examples of inconsistency in optimization by expected improvement
 

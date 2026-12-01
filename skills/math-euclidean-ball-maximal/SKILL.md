@@ -27,6 +27,8 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 
 ## 完整有限原子水平集
 
+- 给定三维的两个有理正原子，用[双原子完整超水平集](references/two-atom-strict-superlevel-volume-3d.md)直接核对开球并集与透镜相交，用有理根包围严格计算体积和弱型比。
+- 平面圆盘的端点 Sobolev 正则性用[有符号半径带局部化](../math-centered-cube-endpoint-budget/references/signed-band-localization.md)核对有限带输入、局部可积性与绝对连续梯度。适用对象是二维中心圆盘的平均。
 - 实轴有理原子用[精确严格超水平集](references/exact-line-atomic-superlevel.md)枚举全部连续原子块，保留仅在端点相接的开区间孔洞，复算完整测度。
 - 给定多维原子子集，用[最小包围半径证书](references/atomic-capture-radius.md)判断其质量能否独立产生严格开球见证，区分直径门槛和多点几何。
 - [直径端点体积夹逼](references/atomic-level-ratio-diameter-bounds.md)给出归一化完整水平集的上下界。对多点见证，用两端点共同邻域的质量控制半径。单点见证用容斥控制重叠。切触的开透镜精确为空。

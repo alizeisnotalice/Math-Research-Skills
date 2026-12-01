@@ -1,6 +1,6 @@
 # 近期非 OpenAI 数学文献逐篇核对
 
-本页按八类主题收录实际归档的 99 份 PDF。来源属性分别为 Anthropic 官方 6 份、关联作者 4 份、其他 GitHub 作者 87 份和黎曼假设导读 2 份。每份标出固定的本机 SHA、页码、局部方法及依据。
+本页按八类主题收录实际归档的 100 份 PDF。来源属性分别为 Anthropic 官方 6 份、关联作者 4 份、其他 GitHub 作者 88 份和黎曼假设导读 2 份。每份标出固定的本机 SHA、页码、局部方法及依据。
 
 来源的 Lean 声称、人工复核与本机精确回放分别判定。需要采用一条断言时，从条目的原文定位和依赖出发。正式来源保留版本或题录，外部仓库链接用于定位发布入口。
 
@@ -74,6 +74,13 @@
 - 已采用构件。物理页 4, 5。A finite magma checker for the constancy consequence of an already verified universally quantified identity. It does not prove Lean certificate acceptance or benchmark coverage. [方法说明](../../math-l05-csp-sat-smt-encoding/references/one-occurrence-constancy-rewrite.md)。
 
 ## 数论、特殊函数与丢番图逼近
+
+### Z is Diophantine in Q, Version 22
+
+- 来源与本机版本。Elliot Glazer and attributed contributors，Version 22。856 页。SHA-256 为 `11b5217654f5f1f9476b19fcb387fc90498509ca62ad637a1b8bdf85274ef264`。 [固定发布](https://github.com/elliotglazer/diophantine-z-q/releases/tag/quartic-175-version-22)
+- 原文位置。摘要和版本目录。物理页 12 为 V22 起点，物理页 13–14 Lemma V22.2.1。
+- 依赖。摘要提出 175 元整系数四次方程的整数刻画，其中正向的全局整数到有理解断言援引 Bhargava–Burungale 预印本 Theorem 2.3，牵涉额外算术依赖。 [所引预印本](https://arxiv.org/abs/2611.16130v2)
+- 审阅状态。candidate，待核。只记录来源与作者主张。局部赋值障碍的显式见证可候选为有限工具，完整整数刻画及形式化证明仍待复核。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 

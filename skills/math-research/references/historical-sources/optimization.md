@@ -270,7 +270,11 @@
 - SOS-convex FSIPP。compact/rescaled polynomial cone (p.4); Theorems 3.1, 3.2, 4.1 (pp.8,10,15)。
 - 已有技能。Gives semidefinite relaxations and associated results for designated SOS-convex fractional semi-infinite polynomial models.。
 - 适用范围。Requires stated compact/rescaled domain, SOS-convexity, and positivity/qualification assumptions; hierarchy choices must be retained.。
-- 相关技能。[math-a01-fractional-normalization](../../../math-a01-fractional-normalization/SKILL.md)。
+- 相关技能。[math-b02-semi-infinite-exchange](../../../math-b02-semi-infinite-exchange/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。SOS-convex fractional semi-infinite polynomial SDP-hierarchy context. not an A01 fractional-normalization theorem and not a default exchange-method rule。定位 Theorem 3.1, physical pp. 8-9 (A1-A3 hierarchy convergence, lower bounds and extraction). Theorem 3.2, p. 10 (outer SDr). Theorem 4.1, pp. 15-16 (residual bound under A1/A4)。适用边界 Do not grant A01 theorem ownership or exchange-method operational credit. any positive B02 use must retain A1-A4 and the source's SOS-convex polynomial setting.。 物理页 28。 [主来源](https://doi.org/10.1007/s11590-023-01974-1)
 
 ## Distributed outer approximation of the intersection of ellipsoids
 
@@ -688,6 +692,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。The formal perfect-graph characterization concerns its specified graph polynomials and induced-subgraph quantifiers. It is not a generic moment/SOS feasibility or optimization certificate.。版本 Ahmadi–Dibek, SIAM Journal on Applied Algebra and Geometry 7 (2023), 685–715, DOI 10.1137/22M1530410. local arXiv:2110.08950v5.。页码或卷页 30。 [主来源](https://doi.org/10.1137/22M1530410)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 30-page extent were recomputed. The formal perfect-graph characterization concerns specified graph polynomials and induced-subgraph quantifiers, not generic moment/SOS feasibility or optimization certificates.。版本 Ahmadi and Dibek, local arXiv:2110.08950v5. Published in SIAM Journal on Applied Algebra and Geometry 7 (2023), 685-715, DOI 10.1137/22M1530410.。页码或卷页 30。 [主来源](https://doi.org/10.1137/22M1530410)
+
 ## Computation of Sum of Squares Polynomials from Data Points
 
 - 原件 6dda9eb6ba37d6c6547995ca4829dfcd78be9fa586722cf04751e32e4a68c5cb。local manuscript, 2018。物理页 3, 4。
@@ -703,6 +711,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3. Its numerical data-interpolation algorithm has coercivity and strict-convexity conclusions under the univariate Lukacs representation, while multivariate output is approximate after perturbation. C03 has no interpolation-data solver and does not rely on these numerical convergence claims.。版本 Archived arXiv:1812.02444v5 (2020-03-16), 23 physical pages. Published as Despres and Herda, SIAM Journal on Numerical Analysis, doi:10.1137/19M1273955.。页码或卷页 23。 [主来源](https://doi.org/10.1137/19M1273955)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Data-interpolation SOS reconstruction context only. its qualified numerical conclusions are not an installed C03 solver dependency.。版本 Archived arXiv:1812.02444v5 (2020-03-16). published SIAM Journal on Numerical Analysis, DOI 10.1137/19M1273955.。页码或卷页 23。 [主来源](https://doi.org/10.1137/19M1273955)
 
 ## Disjunctive Sum of Squares
 
@@ -728,6 +740,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Re-read pp. 1-3 and the stated minimal-degree theorem. Its low-rank conclusion assumes a nondegenerate irreducible real projective variety of minimal degree with dense real points. C03 has no projective-variety or minimal-degree route and does not use this theorem.。版本 Archived arXiv:1606.04387v2 (2017-03-04), 16 physical pages. Published as Blekherman, Plaumann, Sinn and Vinzant, International Mathematics Research Notices 2019(1), 33-54, doi:10.1093/imrn/rnx113.。页码或卷页 16。 [主来源](https://doi.org/10.1093/imrn/rnx113)
 
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Re-read pp. 1-3 and the stated minimal-degree theorem. Its low-rank conclusion assumes a nondegenerate irreducible real projective variety of minimal degree with dense real points. C03 has no projective-variety or minimal-degree route and does not use this theorem. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no projective-minimal-degree interface and imports no low-rank theorem.。版本 Archived arXiv:1606.04387v2 (2017-03-04), 16 physical pages. Published as Blekherman, Plaumann, Sinn and Vinzant, International Mathematics Research Notices 2019(1), 33-54, doi:10.1093/imrn/rnx113.。页码或卷页 16。 [主来源](https://doi.org/10.1093/imrn/rnx113)
+
 ## Positive Semidefinite and Sum of Squares Biquadratic Polynomials
 
 - 原件 2c37bb1f76571f695475ea033c8f65691b4f6a14b098267e664597df3952a91e。18 July 2025 manuscript, 24 physical pages。物理页 1, 2。
@@ -748,6 +764,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。The SOS collocation approximation is tied to nonlinear control energy functions and sampled HJB residuals. It supplies no general SOS convergence, positivity or stability certificate beyond the stated application.。版本 Adjerid--Borggaard, American Control Conference 2024, DOI 10.23919/ACC60939.2024.10644198. archive copy 8 pages.。页码或卷页 8。 [主来源](https://doi.org/10.23919/ACC60939.2024.10644198)
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。SOS energy-function approximation application adjacent to C03, not a generic moment/SOS finite certificate.。版本 Adjerid–Borggaard, American Control Conference 2024, DOI 10.23919/ACC60939.2024.10644198.。页码或卷页 8。 [主来源](https://doi.org/10.23919/ACC60939.2024.10644198)
+
 ## Sum of Squares Basis Pursuit with Linear and Second Order Cone Programming
 
 - 原件 2bb44ceed682d9f2f1db2288fd707f749b91773789bcdb6513fcc6f31311fb57。2015 preprint, 26 physical pages。物理页 1, 2, 7, 8。
@@ -762,6 +782,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. Re-read local pp. 1-2 and 7-8: basis-updated DSOS/SDSOS LP/SOCP bounds are monotone, while strict improvement needs the theorem's positive-definite iterate and strict-gap hypotheses and finite convergence is not established. C03 has no basis-pursuit LP/SOCP routine or invocation of these claims.。版本 Local arXiv:1510.01597v2 (2016-01-29. 26 physical pages), A. A. Ahmadi and G. Hall, Sum of Squares Basis Pursuit with Linear and Second Order Cone Programming, Contemporary Mathematics 685 (2017), 27-53.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1510.01597)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 26-page extent recomputed. The prior existing-context classification remains sound: the LP/SOCP DSOS/SDSOS basis-pursuit method is cited SOS context, not a new adopted certificate.。版本 Ahmadi and Hall, arXiv:1510.01597v2 (2015).。页码或卷页 26。 [主来源](https://arxiv.org/abs/1510.01597)
 
 ## Sum of squares certificates for stability of planar, homogeneous, and switched systems
 
@@ -778,6 +802,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only: SOS Lyapunov converse statements require the paper's homogeneous, planar, or switched-system hypotheses and do not provide a generic C03 positivity certificate.。版本 local 2017 manuscript. IEEE Transactions on Automatic Control 62(10), 5269-5274 (2017), DOI 10.1109/TAC.2016.2647253。页码或卷页 12。 [主来源](https://doi.org/10.1109/TAC.2016.2647253)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 12-page extent were recomputed. The cited SOS Lyapunov converses retain their homogeneous, planar, or switched-system hypotheses and do not give C03 a generic positivity certificate.。版本 Archived local 2017 manuscript. Published in IEEE Transactions on Automatic Control 62(10) (2017), 5269-5274, DOI 10.1109/TAC.2016.2647253.。页码或卷页 12。 [主来源](https://doi.org/10.1109/TAC.2016.2647253)
 
 ## Sum of Squares Submodularity
 
@@ -799,6 +827,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Version and overview scope checked. It is a pedagogical SOS survey and is not a primary theorem dependency for the finite C03 certificate interface.。版本 Bach–Cornacchia–Pesce–Piccioli, arXiv:2306.16255, 2023. The archived survey is 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2306.16255)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Pedagogical SOS overview. retained as bibliographic background, not a primary finite-certificate dependency.。版本 Bach, Cornacchia, Pesce and Piccioli, arXiv:2306.16255 (2023).。页码或卷页 19。 [主来源](https://arxiv.org/abs/2306.16255)
+
 ## A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs
 
 - 原件 1610c4a501d1f46d910a615f1f590a24b5bdf0667ea95b7ed8d50b43a688c302。arXiv:0907.4518v2, 2010-10-15。物理页 4, 5, 6。
@@ -813,6 +845,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。existing。context。
 - 复核处置。2026-12-01T10:40:04+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
 - 处置依据。Context only. Re-read local pp. 4-6: TH1 exactness is ideal/level dependent and the moment-matrix representation requires quotient-basis and truncation hypotheses. C03 contains no linked component or operational step that invokes this source. The archive paper has four authors, and the earlier heading for this SHA has been corrected to its binary-matroid and cuts title.。版本 Local arXiv:0907.4518v2 (2010-10-15. 23 physical pages): J. Gouveia, M. Laurent, P. A. Parrilo, R. Thomas, A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs, Mathematical Programming 133 (2012), doi:10.1007/s10107-010-0425-z.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s10107-010-0425-z)
+
+- 复核记录。2026-12-01T11:36:25+08:00。existing。context。
+- 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。Archive SHA-256 and 23-page extent recomputed. The prior existing-context classification is retained: the cited theta-body SDP hierarchy is relevant context only and supplies no new adopted skill theorem.。版本 Gouveia, Laurent, Parrilo and Thomas, arXiv:0907.4518v2 (2010-10-15).。页码或卷页 23。 [主来源](https://arxiv.org/abs/0907.4518)
 
 ## A Branch and Bound Algorithm for Multiobjective Optimization Problems Using General Ordering Cones
 
@@ -1114,6 +1150,10 @@
 - 适用范围。Control convergence-time claims do not furnish an adversarial lower-bound test family or branch-and-bound certificate; no L01/C04 theorem follows.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Predefined-time controller design is application context only. it does not produce lower-bound test parameters or a finite certificate.。版本 arXiv:2311.02473 (2023). DOI 10.1007/978-3-031-37089-2_3.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2311.02473)
+
 ## Lower Bounds for Shoreline Searching with 2 or More Robots
 
 - 原件 6d207bcba9ad4eb7341ff95155f3ffa1f64edf92a0084936b9bc2ed4f9e1289d。2020 manuscript, local PDF。物理页 1, 2。
@@ -1121,6 +1161,10 @@
 - 邻近材料。The paper proves competitive-ratio lower bounds for planar shoreline search with specified numbers of unit-speed robots.。
 - 适用范围。The geometric adversary and competitive model are specialized. Its constants cannot be imported as generic lower-bound test parameters for unrelated optimization problems.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../math-l01-lower-bound-test-parameters/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2001.04311v1。页码或卷页 15。 [主来源](https://arxiv.org/abs/2001.04311v1)
 
 ## Lower Bounds for the Fair Resource Allocation Problem
 
@@ -1142,6 +1186,10 @@
 - 适用范围。The result does not yield a lower bound for a supplied explicit submodular function, for a numerical solver, or for a maximal-operator construction. It depends on the oracle model, the algorithm quantifiers, and a family constructed after fixing the algorithm.。
 - 相关技能。[math-l02-adversarial-input-search](../../../math-l02-adversarial-input-search/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l02-adversarial-input-search@b6305524d42764b8593bea4c95f26ef836c0a7eda5056cb501a020d10f1c2639。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:2207.04342v1。页码或卷页 23。 [主来源](https://arxiv.org/abs/2207.04342v1)
+
 ## A Toolbox for Fast Interval Arithmetic in numpy with an Application to Formal Verification of Neural Network Controlled Systems
 
 - 原件 03282aa9acfadc13512dbb47a7fe8bf56ce8483293330938f80aaf3957051589。2023 anonymous-submission PDF, 8 physical pages。物理页 1, 2, 3。
@@ -1161,6 +1209,10 @@
 - 邻近材料。Constructs bases and cubature methods tailored to quadratic surfaces of revolution.。
 - 适用范围。Any cubature rule has geometry-, weight- and degree-specific exactness and cannot be used as a general interval certificate.。
 - 相关技能。[math-l03-rational-and-interval-certificates](../../../math-l03-rational-and-interval-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Published version and cited scope checked: quadratic-surface orthogonal polynomials give no rational/interval certificate method.。版本 Olver--Xu, Mathematics of Computation 89 (2020), 2847--2865, DOI 10.1090/mcom/3544. archived preprint arXiv:1906.12305.。页码或卷页 18。 [主来源](https://doi.org/10.1090/mcom/3544)
 
 ## RobustArithmetic: Verified Interval Arithmetic with Correctly Rounded Kernels
 
@@ -1222,6 +1274,10 @@
 - 适用范围。Its conclusions depend on the stated PDE, state-to-control map, dose functional, and threshold formulation. It supplies no generic adversarial-input or finite-search certificate.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。limited adjacent context only. not an operational dependency。版本 arXiv:1607.01655。页码或卷页 19。 [主来源](https://arxiv.org/abs/1607.01655)
+
 ## Lower Bound for a Polynomial on a Product of Hyperellipsoids Using Geometric Programming
 
 - 原件 843a48df6c822c8c6437e285b1547a30d075937734864304448be51e39022974。Local 10-page manuscript; publication identity not established from consulted pages。物理页 1, 2, 3, 4, 5。
@@ -1270,6 +1326,10 @@
 - 适用范围。It is neither a finite CSP/SAT/SMT encoding nor a theorem of robust constraint satisfaction. Assumption 1 requires closed-loop stability and existence of at least a local optimum, while the FDSA iteration and monitoring threshold are algorithmic choices. The case-study reduction cannot certify arbitrary controller performance.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Published process-control predictive filtering is adjacent only. it is not a finite CSP/SAT/SMT encoding or satisfiability certificate.。版本 Journal of Process Control 148 (2026), 103632, DOI 10.1016/j.jprocont.2026.103632.。页码或卷页 13。 [主来源](https://doi.org/10.1016/j.jprocont.2026.103632)
+
 ## KITAB: Evaluating LLMs on Constraint Satisfaction for Information Retrieval
 
 - 原件 45a163ceb8629c83de1dda6db16d0c2ab84ad1d62ffe64d92e0d3c226c75a553。2023 preprint, local PDF。物理页 1, 2。
@@ -1277,3 +1337,7 @@
 - 邻近材料。KITAB measures factual retrieval and constraint satisfaction by language models for list queries; it is not a formal CSP, SAT or SMT correctness method.。
 - 适用范围。Its model scores and benchmark prompts do not certify logical satisfiability, encoding completeness or solver soundness.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 arXiv:2310.15511v1。页码或卷页 23。 [主来源](https://arxiv.org/abs/2310.15511)

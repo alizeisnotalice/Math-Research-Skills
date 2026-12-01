@@ -15,3 +15,7 @@ python3 scripts/hbl_presentation_check.py examples/loomis_whitney_r2_bad_summary
 ```
 
 第二个命令应以非零状态退出：两个 θ 各自仍平衡，但 summary 的总质量为 `1/2`，不是有效表示。对实数（非有理）矩阵、近似秩、缺失边权或企图由失败输出断言 HBL 常数无穷的请求，应停止并另行使用可认证的区间/符号方法或理论论证。
+
+## 连续欧氏特例
+
+对二维 $(x,y,x-y)$ 的 Young 数据，可用[连续的有效 BL 门槛](references/effective-young-r2-gate.md)验证共同感知常数的充分条件与上界。有限离散表示按上面的输入另行核验。

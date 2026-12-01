@@ -27,6 +27,10 @@
 - 椭圆/超几何积分与 Feynman 主积分。摘要、§1。讨论不可一阶分解的二阶微分方程，并以超几何、椭圆及迭代积分表示三圈 Feynman 主积分
 - 归档定位。核心依赖积分分部约化、物理边界条件及特定微分方程；不产生 γ 或其有理逼近 已核实题名、作者、摘要范围；未审查物理积分计算细节
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。Feynman-integral/special-function context. no gamma linear-form component。版本 arXiv:1706.01299v1 (2017-06-05)。页码或卷页 68。 [主来源](https://arxiv.org/abs/1706.01299)
+
 ## EXT-0505 · Generalizations of a Cotangent Sum Associated to the Estermann Zeta Function
 
 - 原件。arXiv:1410.2145v1 (8 Oct 2014; manuscript dated 6 Jan 2018)。PDF 物理页 1, 2。SHA-256 111c7fb73d60c02e68741baebff350c565baf00a89e7c61244e50ad9d44a7e34。
@@ -78,6 +82,10 @@
 - 本次依据。The re-hashed 221-page Volume II(a) manuscript has a broad abstract list involving digamma, Barnes gamma and zeta derivatives, including a Hasse/Sondow-themed contents entry, but the inspected pages do not state a specialized Sondow integral or its denominator/error proof. The existing Sondow skill is based on a separately audited primary source, so this compilation cannot be substituted for it.。定位。physical pp.1--3; abstract and contents。全卷 221 页。后续条件。Audit the indicated II(a) sections and match a single displayed identity to the existing Sondow hypotheses, including all rationality and remainder claims.。
 - 复核记录。2026-11-26T19:33:26+08:00。scoped-reference。statement。
 - 本次依据。Physical pp. 16, 20, 137 and 210 give Hasse/Sondow-derived zeta and gamma identities as an expository compilation. The callable finite Hasse/Sondow route is already provided by math-sondow-log-fractional-certificate from an independently audited primary source。定位。physical pp. 16, 20, 137 and 210, Hasse/Sondow identities and bibliography。全卷 221 页。后续条件。For a new use, identify a single displayed identity and prove its convergence, parameter specialization, and any denominator or remainder assertion independently。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
+- 处置依据。This compendium preprint collects many zeta/harmonic-number identities. It is not the operative Sondow arXiv:math/0209070v2 double-integral proof used by the installed certificate, and it supplies no replacement denominator-exclusion gate.。版本 arXiv:0710.4023 (Volume II(a), archived 221 physical PDF pages).。页码或卷页 221。 [主来源](https://arxiv.org/abs/0710.4023)
 
 ## EXT-0519 · Apéry-Type Series and Colored Multiple Zeta Values
 
@@ -135,6 +143,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Rehashed the author manuscript and reread its contents around the Euler-constant and Hasse formulas. The source remains a broad expository collection. The current finite Gregory tools import neither its asymptotic estimates nor a denominator-growth argument.。版本 Connon, arXiv:0710.4032v2 (2008), 179-page author manuscript. no theorem from it is an installed dependency.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
 
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Archive SHA-256 and 179-page extent were recomputed. It remains a broad collection of zeta, binomial-coefficient and harmonic-number identities. the current Euler-constant skill invokes no particular result from it.。版本 Donal F. Connon, arXiv:0710.4032v2 (2008), archived 179-page author manuscript. No published-version dependency is used.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -188,12 +200,20 @@
 - Lorentz 气体自由程分布。摘要、Thm. 1。严格给出二维周期 Lorentz 气体小散射体极限中的自由程分布，并在 KS 熵常数项中出现 ζ(3)
 - 归档定位。ζ(3) 仅作为动力系统常数项；论证依赖 Farey/几何统计，不能迁移为 γ 无理性工具 仅核对主定理及出现 ζ(3) 的用途
 
+- 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。-。
+- 处置依据。adjacent context only. no existing skill route or portable finite certificate identified。版本 arXiv:math/0301270v6。页码或卷页 47。 [主来源](https://arxiv.org/abs/math/0301270)
+
 ## EXT-0541 · Continued Fraction Algorithms, Functional Operators, and Structure Constants
 
 - 原件。INRIA research report (1996)。PDF 物理页 1, 2。SHA-256 a22d8585ce592174e6e359f415d3f93829a885e213f2b9663c17f249a8ecc100。
 - 连分数动力学与转移算子综述。摘要。综述 Gauss 连分数变换的转移算子谱性质，以及 Euclid 算法、连续分式长度和相关结构常数的渐近
 - 版本与引用。依赖谱算子框架和概率平均模型；不涉及 γ 的非简单连分数递推或整化线性形式 仅身份及摘要范围核查；不将一般连分数动力学视作 γ 逼近证明
 - 相关入口。[math-gamma-continued-fraction-recurrence](../../../math-gamma-continued-fraction-recurrence/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
+- 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-gamma-continued-fraction-recurrence@5de359aaa5790fcbe45241140ad738c992ea16bc485697be9928609fe531261d。
+- 处置依据。citation-only: formal continued-fraction-algorithm source identity and cited context. no theorem interface is imported from the archived RR。版本 Flajolet--Vallée, Theoretical Computer Science 194 (1998), 1--34, DOI 10.1016/S0304-3975(97)00123-0. archived object is INRIA RR2931 (July 1996), not asserted text-equivalent。页码或卷页 35。 [主来源](https://doi.org/10.1016/S0304-3975%2897%2900123-0)
 
 ## EXT-0543 · The Distribution of Values of Zeta and L-functions
 
@@ -443,6 +463,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
 - 处置依据。Reread equations (19), (21), (27) and (31)–(32). The special-function representations depend on independently controlled zeros and tails and establish no arithmetic obstruction. The finite compiler does not use these expressions.。版本 Marek Wolf, arXiv:1904.09855v1 (2019). Published in CMST 31 (2025), 55–62.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855v1)
 
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-euler-constant-irrationality@279a494a960bbcd3b1451aae062134932efa89d57d6b7d5e3099ed0c98c712c1。
+- 处置依据。Formula collection scoped as Euler-gamma context only. it does not supply an irrationality proof or a routed finite certificate.。版本 Marek Wolf, arXiv:1904.09855v1 (2019). published CMST 31 (2025), 55–62.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855v1)
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
@@ -480,6 +504,10 @@
 - 多重正交多项式与 Hermite–Padé。Introduction formulas (1.1)–(1.5); Theorems 1–2。若同一 Pearson 多项式下的加权 Rodrigues 算子可交换，则所得 Q_n 是相应多重正交多项式；对所列经典权重，构造出的多项式满足 p+1 阶线性微分方程
 - 既有方法覆盖。可交换 Rodrigues 算子及分部积分边界条件是决定性条件；可作 Hermite–Padé 分母的结构背景 已核对一般定理及微分方程起始构造，未把本文所有 Bessel/Jacobi/Laguerre 家族逐一纳入现有 gamma 近似工具
 - 相关入口。[math-gamma-multiple-laguerre-approximants](../../../math-gamma-multiple-laguerre-approximants/SKILL.md)。
+
+- 复核记录。2026-12-01T11:36:25+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:36:25+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
+- 处置依据。Physical pp. 6 and 13 give Theorem 1 on commuting weighted Rodrigues operators and the start of the order p+1 differential-equation construction. They are structural multiple-orthogonality background only. the gamma skill operates its separately sourced finite Laguerre formula and does not adopt the paper’s family-wide construction.。版本 Local 28-page prepublication manuscript. Published metadata: Trans. Amer. Math. Soc. 355 (2003), no. 10, 3887–3914, DOI 10.1090/S0002-9947-03-03330-0. no page-by-page identity claim.。页码或卷页 28。 [主来源](https://doi.org/10.1090/S0002-9947-03-03330-0)
 
 ## EXT-0615 · Quasi-periodic standing wave solutions of gravity-capillary water waves
 

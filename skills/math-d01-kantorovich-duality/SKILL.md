@@ -59,6 +59,7 @@ description: 核验 Kantorovich 输运对偶及势函数，检查代价、可积
 ## 条件层与路径因果约束
 
 给定层标签或有限时间网格上的路径时，使用[有限信息约束输运](references/finite-information-transport.md)生成层匹配、单向因果或双向因果等式，并核对精确原始与对偶见证。
+给定有限标量条件律及已经构造的有理联合计划时，使用[有限条件鞅耦合证书](references/finite-conditional-martingale-coupling.md)逐层核对边缘、条件均值和 stop-loss 诊断。它只从明确计划推出条件凸序；不代替一般可测参数空间上的选择定理，也不从不等式自动构造耦合。
 
 ## 有限提升计划与普通耦合的区分
 

@@ -153,6 +153,7 @@ SPECIALTY_FIELDS = {
         'math-tube-maximal-transfer',
         'math-centered-cube-endpoint-budget',
         'math-euclidean-ball-maximal',
+        'math-short-directional-hilbert',
         'math-hbl-finite-presentation',
         'math-torus-packet-spectral-density',
         'math-cat0-inductive-barycenters',
