@@ -1,0 +1,9 @@
+{
+  "A": "7/13",
+  "E": "1/40",
+  "positive_witness": {
+    "kind": "compressed-todd-witness-summary",
+    "source_degree_L": 12,
+    "note": "Illustrative metadata only. The Farey optimizer does not reconstruct Todd weights."
+  }
+}

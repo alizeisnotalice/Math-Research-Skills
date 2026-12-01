@@ -32,6 +32,8 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 给定整数核并要核对谐和项的约分深度 | [素数幂分母证书](references/harmonic-denominator-prime-power.md)用最高素数幂的系数尾和精确认证 \(v_p(B)=-e\)。最高层消去后可提升模数，继续检测较浅的分母或确认局部整性。 |
 | 联合核验两支消对数整数形式 | [双形式分母排除](references/guillera-sondow-joint-denominator.md)核对逐支清分母、二阶行列式和严格绝对值上界。可用 Brent–McMillan 的精确包围收紧。 |
 | 给定 Sondow 整数向量、对数或分数部分 | [整核与递推路线](references/gamma-arithmetic-workflows.md)先确定整数关系与定号，再处理分母和无穷指标。 |
+| 给定平方型 Sondow 核 | 用[平方核统一间隙](references/sondow-gram-gap.md)核对正半定表示、对数行和归一化余项下界。 |
+| 构造带符号但正余项的消对数 Sondow 逼近，或给定严格有理夹逼 | 先用[带符号单元插值与 Todd 修正](references/sondow-cell-todd-corrections.md)核对正核、原始误差和分母。已有区间时用[单侧全局最优](references/sondow-one-sided-optimum.md)找使整数误差上界最小的分母。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 

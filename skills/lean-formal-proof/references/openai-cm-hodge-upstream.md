@@ -81,3 +81,18 @@ accepted it, or that the source theorem matches the paper.
 The pinned 4.34.1 environment confirmed the challenge and solution source declarations use the same binders and conclusion via their qualified names. The Solution delegates to MainSolution. The public workflow at the pinned source revision only locks pull requests, and no public target build receipt was found. [Pinned workflow](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/.github/workflows/lock-prs.yml)
 
 The targeted cache request completed but returned no artifact for this target. A source-header walk reaches 33,170 local modules and the Mathlib umbrella import. In an isolated build with the fixed manifest, the last logged completed package task was number 1,760. The 480-second attempt then terminated. A target theorem import and its axiom report, a Comparator result and a fresh target kernel replay remain unverified.
+
+On 2026-12-01 a bounded incremental run reused the isolated workspace
+with the fixed v4.34.1 toolchain, exact manifest, and verified dependency
+revisions. It ran the precise module facet with the local build cache
+download disabled:
+
+```sh
+LEAN_NUM_THREADS=6 lake --no-cache --no-ansi build +ComparatorChallenges.HodgeConjectureCMAbelianVarieties.Solution:olean
+```
+
+The 390-second run ended with an interrupt. The workspace kept 2,879
+Mathlib module files, up from 2,006, and two root-library modules.
+The target Solution file had yet to be produced. The axiom, Comparator,
+and target kernel reports remain pending. Resume the same module facet
+from those artifacts to retain the completed work.

@@ -21,6 +21,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 远端调和窗口、保持逆矩的修正或奇数乘数优化 | 依次查[远端支撑](../math-euler-constant-irrationality/references/harmonic-bulk-output.md)、[逆矩修正格](../math-euler-constant-irrationality/references/harmonic-inverse-grid.md)和[精确奇数乘数](../math-euler-constant-irrationality/references/harmonic-odd-minimum.md)，保留余项与算术条件。 |
 | 标准几何调和滤子、实逆幂与二进正幂消去 | 用[标准几何滤子](../math-euler-constant-irrationality/references/harmonic-two-place-filters.md)核对余项和既约分母。另加整数修正时单独核对新的实位移。 |
 | Hasse–Jacobi 消对数短平移与非零余项 | 用[短平移证书](../math-euler-constant-irrationality/references/hasse-jacobi-finite-shift-block.md)核对全部素数、相邻调和方程及精确变号根数。 |
+| 平方型 Sondow 核、带符号单元或最小正误差上界 | 分别用[平方核间隙](../math-euler-constant-irrationality/references/sondow-gram-gap.md)、[单元插值与 Todd 修正](../math-euler-constant-irrationality/references/sondow-cell-todd-corrections.md)及[单侧全局最优](../math-euler-constant-irrationality/references/sondow-one-sided-optimum.md)。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[局部到整体的格子证书](../math-l21-local-to-global-lattice-certificates/SKILL.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 从整数多项式核查谐和项的素数幂分母 | 用[素数幂余数](../math-euler-constant-irrationality/references/harmonic-denominator-prime-power.md)筛查约分后的深度。最高层消去时逐步提升模数。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
@@ -49,6 +50,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 低方差或临界近点对见证的完整观察并集 | 严格局部统计用[完整并集界](../math-euclidean-ball-maximal/references/full-witness-union-budgets.md)。临界情形可另查[凸核心与方向质量](../math-euclidean-ball-maximal/references/critical-convex-core-and-direction.md)和[势函数有向环](../math-euclidean-ball-maximal/references/critical-neighbor-potential.md)。 |
 | 球面次高斯输入捕获较大质量的真实层集 | 用[球面大质量预算](../math-euclidean-ball-maximal/references/spherical-large-mass-budget.md)检查给定捕获比例和可选半径截断。 |
 | 独立乘积、给定小半径上限的原子、有限混合团簇 | 分别用[连续半径乘积界](../math-euclidean-ball-maximal/references/product-input-radius-bounds.md)、[小半径捕获](../math-euclidean-ball-maximal/references/small-radius-capture-bounds.md)或[团簇标签熵](../math-euclidean-ball-maximal/references/cluster-label-entropy-budget.md)。保留绝对半径窗口和质量抽样。 |
+| 欧式球的位移搬运、热近峰见证或平滑比较 | 用[运输半径带](../math-euclidean-ball-maximal/references/transport-radius-band.md)或[热近峰并集](../math-euclidean-ball-maximal/references/near-peak-all-scale-budget.md)。先核对同尺度的缺额与原始阈值。 |
 | 中心球见证中的小直径质量核 | 用[锐直径阈值](../math-euclidean-ball-maximal/references/diameter-threshold-weak-one.md)核对常数 1 的适用门槛。单团相对半径不超过 1/2 时，可直接接到局部覆盖预算。 |
 | 中心球见证的局部小团覆盖与全半径上界 | 用[局部覆盖预算](../math-euclidean-ball-maximal/references/all-scale-local-cover-budget.md)计算给定团数、相对半径及捕获比例下的弱型比上界。 |
 | 欧式球列表的辅助测度刺穿或相交图的局部预算 | 全列表用[分数刺穿](../math-euclidean-ball-maximal/references/fractional-piercing-budget.md)，按开来源球相交做局部分组时用[图邻域预算](../math-euclidean-ball-maximal/references/graph-local-piercing.md)。 |

@@ -37,12 +37,14 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 有严格质量阈值的局部见证若包含低方差质量、或近距点对达到指定比例，用[完整合格见证并集](references/full-witness-union-budgets.md)。任一观察点可选择自己的合格见证。
 - 临界距离等于查询半径时，用[凸核心与方向质量](references/critical-convex-core-and-direction.md)处理局部对数凹、中心对称小球和等权正交立方体。有指定近邻关系时，用[势函数与有向环](references/critical-neighbor-potential.md)核对凸组合的距离门槛。
 - 球面概率已证各向次高斯且只研究捕获至少 \(\alpha\) 质量的见证时，用[球面大质量层集](references/spherical-large-mass-budget.md)比较全部半径和截断半径。高维极限需保留质量门槛。
+- 若使用热核比较，先查[平滑球核的两步逐点损失](references/ball-smoothing-heat-comparison.md)。有同尺度小热核缺额的真实见证才使用[全尺度近峰并集](references/near-peak-all-scale-budget.md)。
 
 ## 按来源结构和查询半径选上界
 
 - 独立乘积且 \(r\) 至少为给定常数乘 \(\sqrt n\) 时，用[连续半径乘积界](references/product-input-radius-bounds.md)。在固定非退化同分布情形，有限比例半径区间的整个并集为 \(\Theta(n^{-1/2})\)。等权符号立方体可另查指数捕获质量门槛。
 - 有正权原子坐标和查询半径上限 \(R\) 时，用[小半径捕获预算](references/small-radius-capture-bounds.md)，按实际原子质量抽样、核对交叠与局部捕获倍数。
 - 已知有限混合分量、支撑球和标签条件熵，且半径有限制 \(r_0\le r\le R\) 时，用[团簇标签熵界](references/cluster-label-entropy-budget.md)。标签熵和分量支撑扩张各自计费。
+- 有已证的位移耦合或逐源方向二阶矩时，用[运输与半径带比较](references/transport-radius-band.md)，同时保留球的半径变化和同一阈值下的误差。
 
 用固定距离球面平均交叠比较形状时，先用[双球反例](references/fixed-shift-spherical-overlap.md)检查该层是否允许对称重排。
 

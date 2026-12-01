@@ -1,0 +1,17 @@
+{
+  "mode": "directional-radius-transport",
+  "dimension": 2,
+  "radius": "2",
+  "delta": "1/4",
+  "tau": "1/2",
+  "b_upper": "1/4",
+  "source_groups": [
+    {
+      "source": ["0", "0"],
+      "displacements": [
+        {"vector": ["1/2", "0"], "probability": "1/2"},
+        {"vector": ["-1/2", "0"], "probability": "1/2"}
+      ]
+    }
+  ]
+}

@@ -127,6 +127,10 @@
 - 复核记录。2026-12-01T15:37:44+08:00。adjacent。context。
 - 复核处置。2026-12-01T15:37:44+08:00。adjacent-reviewed。math-euclidean-ball-maximal@19969577b505c6ef7f1ff9a05d2754fb8d41c8959e3c4ac5719bf4ef65a5b81b。
 
+- 复核记录。2026-12-01T16:05:31+08:00。adjacent。context。
+- 复核处置。2026-12-01T16:05:31+08:00。adjacent-reviewed。math-euclidean-ball-maximal@7dff7fcfc3e06c93489cfbd385bddf3f7742764b77ce37718c869fbc14fbe1b3。
+- 处置依据。新增半径带的质量搬运和全尺度热近峰工具，保留既有几何假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列

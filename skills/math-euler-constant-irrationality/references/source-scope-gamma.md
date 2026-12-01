@@ -552,6 +552,10 @@
 - 复核处置。2026-12-01T15:28:53+08:00。scoped-context-reviewed。math-euler-constant-irrationality@884608358c188f4c469c1fbbe2563da1088a8d6a3b0fe2d66f16a97027837d05。
 - 处置依据。保留既有显式方法，新增标准几何滤子、既约分母障碍和逆矩修正阈值。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T16:05:31+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T16:05:31+08:00。scoped-context-reviewed。math-euler-constant-irrationality@fda80c51a3d6d133b7a20b43fcbaf104466120d3983aff640c7845cb9cf7c6af。
+- 处置依据。新增平方核、带符号单元和单侧误差优化，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
@@ -779,3 +783,7 @@
 - 复核记录。2026-12-01T15:28:53+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T15:28:53+08:00。dependency-rechecked。math-euler-constant-irrationality@884608358c188f4c469c1fbbe2563da1088a8d6a3b0fe2d66f16a97027837d05。
 - 处置依据。保留既有显式方法，新增标准几何滤子、既约分母障碍和逆矩修正阈值。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T16:05:31+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T16:05:31+08:00。dependency-rechecked。math-euler-constant-irrationality@fda80c51a3d6d133b7a20b43fcbaf104466120d3983aff640c7845cb9cf7c6af。
+- 处置依据。新增平方核、带符号单元和单侧误差优化，既有代数及区间接口照常。此条沿用该来源既有版本、定位及数学用途。

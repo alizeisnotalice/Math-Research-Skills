@@ -16,6 +16,19 @@
 11 月 30 日实算复核了双矩阵博弈和组合拍卖 Prophet 两份修订稿的哈希。共享归档保留原始批次，修订稿字节位于可再生下载缓存。需要重新定位时，通过固定提交获取对应论文并核对表列哈希。 [固定发布目录](https://github.com/google-research/google-research/tree/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers)
 
 
+## 12 月 1 日官方目录核对
+
+官方目录在首发提交 4a7bc8ab0bc7 及本轮核对的 master 提交
+64170b92c64837f51cec8bae8ac48bf6da8e6b54 各列 10 个作品。其中六份
+11 月 25 日首发 PDF 都在本机归档。逐字节比较两个提交，同一批次
+有五份一致，双矩阵博弈更新为上文的固定修订。四篇较早作品中，
+组合拍卖论文也有上文登记的引文修订。该修订的来源卡已进入概率技能。
+[Fictitious Play](https://github.com/google-research/google-research/blob/64170b92c64837f51cec8bae8ac48bf6da8e6b54/cogentic_research_papers/fictitious_play_convergence/Fictitious_Play_Convergence.pdf)、
+[VC Sample Compression](https://github.com/google-research/google-research/blob/64170b92c64837f51cec8bae8ac48bf6da8e6b54/cogentic_research_papers/vc_sample_compression/Near_Quadratic_Sample_Compression.pdf) 及
+[Convex Games](https://github.com/google-research/google-research/blob/64170b92c64837f51cec8bae8ac48bf6da8e6b54/cogentic_research_papers/ce_convex_games/CE_in_Convex_Games.pdf)
+的 SHA-256 在两版之间一致，在已扫描本机文献总账中均无精确身份匹配。
+[官方固定目录](https://github.com/google-research/google-research/blob/64170b92c64837f51cec8bae8ac48bf6da8e6b54/cogentic_research_papers/README.md)
+
 ## 第三次蒸馏与实际验收
 
 本机的六份原件 SHA-256 和 274 个物理页已重新核对。以 Google Research 主分支解析到的固定提交 `3f540f420bfa` 重新获取原稿，五篇逐字节一致，双矩阵博弈的 41 页修订版哈希为 `32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337`。本轮核对的 Lemma 2.2 零和原始及对偶 LP 与推导在两版一致。六份原稿的说明仍将 Lean 4 工程指向伴随发布，本轮没有取得工程进行编译。[本轮核对的固定 Google Research 目录](https://github.com/google-research/google-research/tree/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers)

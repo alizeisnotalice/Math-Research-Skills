@@ -1,0 +1,11 @@
+{
+  "A": "7/13",
+  "E": "1/40",
+  "positive_witness": {
+    "kind": "sondow-todd-compressed",
+    "source_degree_L": 12,
+    "integer_weight_count": 1,
+    "max_integer_weight_bits": 2,
+    "effective_weights_sha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+  }
+}

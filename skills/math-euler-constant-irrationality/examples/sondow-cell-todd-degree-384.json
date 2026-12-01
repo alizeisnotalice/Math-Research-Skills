@@ -1,0 +1,10 @@
+{
+  "mode": "signed_cells",
+  "degree": 384,
+  "cells": [
+    {"n": 128, "weight": "8"},
+    {"n": 256, "weight": "-7"}
+  ],
+  "todd_q": 769,
+  "expected": {}
+}

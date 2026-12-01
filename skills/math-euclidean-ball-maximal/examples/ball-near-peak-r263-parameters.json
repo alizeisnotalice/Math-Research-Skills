@@ -1,0 +1,9 @@
+{
+  "dimension": 2,
+  "epsilon": "1/281474976710656",
+  "q": "1/16777216",
+  "relative_radius_t": "1/64",
+  "thin_band_s": "1/8",
+  "asymptotic_route": "r263",
+  "fixed_excess_beta": "23"
+}

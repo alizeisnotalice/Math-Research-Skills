@@ -1,0 +1,8 @@
+{
+  "dimension": 4,
+  "epsilon": "1/4096",
+  "q": "1/64",
+  "relative_radius_t": "1/16",
+  "thin_band_s": "1/16",
+  "asymptotic_route": "r261"
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "signed_cells",
+  "degree": 12,
+  "cells": [
+    {"n": 4, "weight": "3"},
+    {"n": 8, "weight": "-2"}
+  ],
+  "todd_q": 25,
+  "denominator_prime": 2,
+  "construct_todd": true,
+  "expected": {
+    "approximant": "2590449527703841/4487938430976000",
+    "raw_remainder_lower": "151/97297200",
+    "raw_remainder_upper": "53/741312",
+    "todd_target": "77204006357281/179517537239040",
+    "corrected_rational": "14/25",
+    "integer_scaled_residual_lower": "77210971395361/179517537239040",
+    "integer_scaled_residual_upper": "77524870901281/179517537239040",
+    "denominator_prime_actual_v_p": "14"
+  }
+}

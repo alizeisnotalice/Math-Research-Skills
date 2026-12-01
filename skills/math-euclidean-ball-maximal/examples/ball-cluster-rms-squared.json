@@ -1,0 +1,11 @@
+{
+  "ambient_dimension": 4,
+  "radius_lower": "2",
+  "radius_upper": "2",
+  "epsilon": "1/2",
+  "entropy_mode": "separated",
+  "rms_squared_upper": "1/16",
+  "components": [
+    {"weight": "1", "center": ["0", "0", "0", "0"], "support_radius": "1/4"}
+  ]
+}
