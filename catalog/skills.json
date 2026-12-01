@@ -638,16 +638,19 @@
     {
       "name": "math-euclidean-ball-maximal",
       "title": "中心欧式球极大算子",
-      "description": "研究 Lebesgue 测度上的中心欧式球 Hardy–Littlewood 极大算子端点。用精确证书核对接收区域弱型下界、全半径高度带、集中支撑上界及共享来源质量。",
+      "description": "研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套森林，以及由局部覆盖数给出的全半径上界。",
       "category": "research-specialists",
       "path": "skills/math-euclidean-ball-maximal/SKILL.md",
       "specialty": "analysis-geometry-pde",
-      "specialty_label": "调和、几何与泛函分析及 PDE"
+      "specialty_label": "调和、几何与泛函分析及 PDE",
+      "requires": [
+        "math-l03-rational-and-interval-certificates"
+      ]
     },
     {
       "name": "math-euler-constant-irrationality",
       "title": "欧拉常数无理性",
-      "description": "研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区间。按输入选择对数消去、正积分核、Padé 与递推逼近、整系数余项和分母分析，或审核 E/G 函数与算术 Gevrey 的取值转移。",
+      "description": "研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse–Jacobi 短平移的全素数消对数、变号根与非零余项，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。",
       "category": "research-specialists",
       "path": "skills/math-euler-constant-irrationality/SKILL.md",
       "specialty": "euler-gamma-pade",

@@ -898,6 +898,10 @@
 - 复核处置。2026-12-01T12:19:17+08:00。dependency-rechecked。math-euclidean-ball-maximal@abb059cce477d6911a14dea7b20fa4bd6de4d98176f7f5bc516aaf15bdc765ef。
 - 处置依据。原有球平均与弱型证书保留。径向频带抽样另有独立入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T13:12:53+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T13:12:53+08:00。dependency-rechecked。math-euclidean-ball-maximal@c48918968c177ad4f106a88226f8e782272cb8a77f99bd496e9de45c5700e39b。
+- 处置依据。既有球平均、有限原子和热核工具保留，新增临界球森林及含局部覆盖条件的全半径估计。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

@@ -1,0 +1,7 @@
+{
+  "dimension": 3,
+  "max_clusters": 4,
+  "relative_radius": "1/8",
+  "captured_fraction": "1/2",
+  "reference_ratio": 20
+}

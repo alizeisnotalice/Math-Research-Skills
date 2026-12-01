@@ -1,0 +1,11 @@
+{
+  "dimension": 2,
+  "alpha": "1",
+  "H": "2",
+  "balls": [
+    {"name": "root", "center": ["0", "0"], "radius": "8", "mass": "64"},
+    {"name": "left", "center": ["-3", "0"], "radius": "2", "mass": "4"},
+    {"name": "right", "center": ["3", "0"], "radius": "2", "mass": "4"},
+    {"name": "left-child", "center": ["-7/2", "0"], "radius": "1/2", "mass": "1/4"}
+  ]
+}

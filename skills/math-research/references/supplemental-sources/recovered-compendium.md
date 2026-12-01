@@ -155,6 +155,10 @@
 - 复核处置。2026-12-01T12:19:17+08:00。citation-only。math-euler-constant-irrationality@dbcc05bb8e3ca0d8b2ef7dbb52ebfb1527d6d20d39623142f80647b061de5779。
 - 处置依据。旧的单层余数输出、数值和引文入口复算保持一致。新增可选多层模数。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T13:12:53+08:00。citation。citation。
+- 复核处置。2026-12-01T13:12:53+08:00。citation-only。math-euler-constant-irrationality@7567582d4f58736581716ae089d030768616c4a6336063c877815a113183ab83。
+- 处置依据。既有级数区间、谐和分母与逼近接口保留，新增由项目推导的独立短平移鉴别路线。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -486,6 +490,10 @@
 - 复核记录。2026-12-01T12:19:17+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T12:19:17+08:00。scoped-context-reviewed。math-euler-constant-irrationality@dbcc05bb8e3ca0d8b2ef7dbb52ebfb1527d6d20d39623142f80647b061de5779。
 - 处置依据。旧的单层余数输出、数值和引文入口复算保持一致。新增可选多层模数。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:12:53+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T13:12:53+08:00。scoped-context-reviewed。math-euler-constant-irrationality@7567582d4f58736581716ae089d030768616c4a6336063c877815a113183ab83。
+- 处置依据。既有级数区间、谐和分母与逼近接口保留，新增由项目推导的独立短平移鉴别路线。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

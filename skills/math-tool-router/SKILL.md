@@ -12,7 +12,8 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | Lean 4 形式化、证明修复或模块重放 | 用 [Lean 4 形式化证明](../lean-formal-proof/SKILL.md) 核对工具链、构建目标和证明。 |
 | 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立目标命题、显式等价桥接及各自的公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
-| 欧拉常数的有理区间、连分数和对数线性形式 | 按所给输入选择 [欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)，运行相应的精确 Python 脚本。固定素数集的赋值矩和加权拟合走 Sondow 分支。给定非负核时用 Beta 矩收紧积分余项并核对精确对数系数。 对严格区间用 Farey 证书排除指定范围的小分母。 带符号核使用两侧余项，需构造给定次数的全部消对数多项式时用素赋值核坐标。递推近似走 Aptekarev 分支。有限谐和展开的余项和消对数阶数比较走 Euler–Maclaurin 分支。 |
+| 欧拉常数 γ 的无理性、严格区间或指定分母排除 | 由[欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)按目标分流。有理区间之后用 Farey 证书。整系数余项先查全对数消去、实际分母和非零性。 |
+| Hasse–Jacobi 消对数短平移与非零余项 | 用[短平移证书](../math-euler-constant-irrationality/references/hasse-jacobi-finite-shift-block.md)核对全部素数、相邻调和方程及精确变号根数。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[局部到整体的格子证书](../math-l21-local-to-global-lattice-certificates/SKILL.md)核对给定曲线点、局部方程或发布的多项式系数。 |
 | 从整数多项式核查谐和项的素数幂分母 | 用[素数幂余数](../math-euler-constant-irrationality/references/harmonic-denominator-prime-power.md)筛查约分后的深度。最高层消去时逐步提升模数。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
@@ -35,7 +36,9 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 有理多项式在有理区间上的严格定号 | 用[精确 Bernstein 系数](../math-l03-rational-and-interval-certificates/references/rational-polynomial-sign.md)核对显式分割及开闭端点。 |
 | 有限边连通概率、符号约束的区间及算术幂级数 | 给定独立边和接线规则用[精确连通概率](../probability-percolation-renormalization/references/openai-wave3.md)。核验严格上界记录用[有理区间](../math-l03-rational-and-interval-certificates/references/openai-semidecidable-bracketing.md)。核验有限 Taylor 前缀用[Mahler 的有限 Hankel 阶](../math-hankel-pade-certificates/references/mahler-function-transcendence-admission.md)。 |
 | 两个实轴有限概率律的 Wasserstein–1 | 用[单调耦合与 1-Lipschitz 势函数证书](../math-d01-kantorovich-duality/references/finite-scalar-wasserstein.md)精确比较有理原子律。 |
-| 中心欧式球极大算子的严格水平集或条件上界 | 用 [欧式球精确证书](../math-euclidean-ball-maximal/SKILL.md)核对距离、开球阈值、接收体积及来源质量。共点线族可检查方向谱和球面命中概率。有限原子完整水平集可用直径端点夹逼。给定分块时可检查共同牛顿势。图面来源可检查同半径捕获和变换体积。有限旋转轨道混合可核对开球质量、固定查询的全半径极值或阈值，以及指定接收区域的弱型下界与点态高度上界，或包围完整水平集体积。 |
+| 中心欧式球（欧氏球）极大算子的弱型端点 | 从[欧式球工具](../math-euclidean-ball-maximal/SKILL.md)分流。有限下界用严格见证和接收体积；条件上界先核对支撑、局部覆盖或来源重叠的量词。 |
+| 中心球见证的局部小团覆盖与全半径上界 | 用[局部覆盖预算](../math-euclidean-ball-maximal/references/all-scale-local-cover-budget.md)计算给定团数、相对半径及捕获比例下的弱型比上界。 |
+| 严格嵌套的单原子临界球 | 用[临界球森林](../math-euclidean-ball-maximal/references/critical-ball-forest.md)重建祖先关系，精确计算交叠二阶矩、子球体积比例与密节点深度。 |
 | 一维原子严格超水平集、指定多维原子开球捕获 | 用[一维精确并集](../math-euclidean-ball-maximal/references/exact-line-atomic-superlevel.md)或[最小包围半径](../math-euclidean-ball-maximal/references/atomic-capture-radius.md)比较严格阈值。 |
 | 指定阶数的多对数 Laurent–Padé 构造 | 用[Hankel–Padé 证书](../math-hankel-pade-certificates/SKILL.md)求正规化多项式及精确首项余量。 |
 | 分布型 OUQ 在给定支撑单元内合并原子 | 用[同分支原子合并](../math-l02-adversarial-input-search/references/ouq-supported-branch-merge.md)核对重心属于支撑及约束、目标变化。 |

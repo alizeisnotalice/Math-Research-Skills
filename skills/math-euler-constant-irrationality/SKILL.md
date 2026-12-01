@@ -1,6 +1,6 @@
 ---
 name: math-euler-constant-irrationality
-description: 研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区间。按输入选择对数消去、正积分核、Padé 与递推逼近、整系数余项和分母分析，或审核 E/G 函数与算术 Gevrey 的取值转移。
+description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse–Jacobi 短平移的全素数消对数、变号根与非零余项，也处理 Padé、谐和分母、递推逼近和特殊函数取值转移。
 ---
 
 # 欧拉常数无理性
@@ -12,6 +12,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区
 | 已有输入或目标 | 路线 |
 | --- | --- |
 | 需要高精度严格区间或核对特殊级数 | [区间与恒等式](references/finite-gamma-workflows.md)按误差类型分流。高精度独立核对用 [Brent–McMillan B1](references/brent-mcmillan-enclosure.md)。 |
+| 给定 Hasse–Jacobi 残差和连续短平移 | 用[短平移非零证书](references/hasse-jacobi-finite-shift-block.md)重算全部素数的对数系数、相邻调和条件和变号根。保留约分后的整化倍数与非零证据。搜索只给原始普通系数时，读[两种变换根数测试](references/hasse-jacobi-original-coefficient-tests.md)。 |
 | 从已认证的有理区间排除小分母 | [最小分母证书](references/minimum-denominator-interval.md)给出区间中分母最小的有理数及 Farey 父分数。可直接接入原始对数已消去的 Gregory 区间。 |
 | 给定有限谐和展开、整数权重和多个尺度 | [Euler–Maclaurin 消对数](references/log-cancelled-em-linear-form.md)核对素数赋值与整数余项。[阶数比较](references/log-cancelled-em-order-grid.md)对给定有限组合比较约分后的 \(\lvert q\gamma-p\rvert\)。 |
 | 给定 Guillera–Sondow 积分上的非负多项式 | [正积分核证书](references/guillera-sondow-positive-kernel.md)输出严格正余项界、精确谐和系数与需要消去的对数。 [Gregory 加权积分](references/guillera-sondow-gregory-enclosure.md)用有限个 Beta 矩收紧余项区间。 |
@@ -28,6 +29,8 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区
 ## γ 路线的证明门槛
 
 先消去额外的 \(\log\)、\(\zeta\) 或辅助常数，再在**同一个无穷指标子列**上证明整数形式的整性、非零性和趋零。若额外常数仍出现，保留实际线性形式并重述目标。固定有限算例只对列出的候选或分母有效。 [共享整数线性形式门槛](../math-integer-linear-form-rates/references/integer-linear-form-proof-gates.md)
+
+对于 Hasse–Jacobi 构造，逐个候选记录全部对数行、谐和项的实际分母和根数。先在同一族上证明足以压过整化成本的余项上界，再检查正侧变号根是否在无穷多组达到最小数。根数严格超过判据时保留未定；搜索中可用必要行筛除输入。
 
 ### Gregory 系数的严格有理区间
 
