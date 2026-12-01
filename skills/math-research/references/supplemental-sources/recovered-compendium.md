@@ -163,6 +163,10 @@
 - 复核处置。2026-12-01T13:28:51+08:00。citation-only。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T13:49:26+08:00。citation。citation。
+- 复核处置。2026-12-01T13:49:26+08:00。citation-only。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -502,6 +506,10 @@
 - 复核记录。2026-12-01T13:28:51+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T13:28:51+08:00。scoped-context-reviewed。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T13:49:26+08:00。scoped-context-reviewed。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

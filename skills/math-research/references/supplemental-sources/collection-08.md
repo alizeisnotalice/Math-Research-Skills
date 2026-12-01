@@ -166,6 +166,10 @@
 - 复核处置。2026-12-01T13:28:51+08:00。scoped-context-reviewed。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T13:49:26+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T13:49:26+08:00。scoped-context-reviewed。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -203,6 +207,10 @@
 - 复核记录。2026-12-01T13:28:51+08:00。citation。citation。
 - 复核处置。2026-12-01T13:28:51+08:00。citation-only。math-tool-router@dcbe251ca74dff6325088fec7ec98d572ba4929e63c4cae1f66600fefdcccf41。
 - 处置依据。既有调用保留，补充正矩、整数尾界与球族刺穿的新选路。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。citation。citation。
+- 复核处置。2026-12-01T13:49:26+08:00。citation-only。math-tool-router@20d01340d726a1a5db978c550c2e648fc24b81b97914681cd293b0d9ee71792a。
+- 处置依据。既有调用保留，新增小直径、Gregory 余项与有理赋值比较的决策。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -266,6 +274,10 @@
 - 复核记录。2026-12-01T13:28:51+08:00。citation。citation。
 - 复核处置。2026-12-01T13:28:51+08:00。citation-only。math-research@ac3c0a6f200e7f43c34e8614d0c7fc45ea250e9d2364cb616ca3eb539e28803f。
 - 处置依据。研究路由与来源说明更新，已有引用维持原版本与数学用途。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。citation。citation。
+- 复核处置。2026-12-01T13:49:26+08:00。citation-only。math-research@7eb2c9b50fcbea8bb48c67eafc023c4826361594f350227d613ff2a241a6458e。
+- 处置依据。研究路由和 V22 依赖说明更新，原引用保持既定版本与数学用途。此条沿用该来源既有版本、定位及数学用途。
 
 ## G39 · Transcendence of values of logarithms of E-functions
 
@@ -334,6 +346,10 @@
 - 复核记录。2026-12-01T13:28:51+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T13:28:51+08:00。scoped-context-reviewed。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T13:49:26+08:00。scoped-context-reviewed。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -452,6 +468,10 @@
 - 复核记录。2026-12-01T13:28:51+08:00。citation。citation。
 - 复核处置。2026-12-01T13:28:51+08:00。citation-only。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。citation。citation。
+- 复核处置。2026-12-01T13:49:26+08:00。citation-only。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -727,6 +747,10 @@
 - 复核处置。2026-12-01T13:28:51+08:00。scoped-context-reviewed。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T13:49:26+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T13:49:26+08:00。scoped-context-reviewed。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -791,6 +815,10 @@
 - 复核处置。2026-12-01T13:28:51+08:00。citation-only。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T13:49:26+08:00。citation。citation。
+- 复核处置。2026-12-01T13:49:26+08:00。citation-only。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -842,6 +870,10 @@
 - 复核处置。2026-12-01T13:28:51+08:00。adjacent-reviewed。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T13:49:26+08:00。adjacent。context。
+- 复核处置。2026-12-01T13:49:26+08:00。adjacent-reviewed。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -889,6 +921,10 @@
 - 复核记录。2026-12-01T13:28:51+08:00。adjacent。context。
 - 复核处置。2026-12-01T13:28:51+08:00。adjacent-reviewed。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。adjacent。context。
+- 复核处置。2026-12-01T13:49:26+08:00。adjacent-reviewed。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。
 
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
@@ -1071,3 +1107,7 @@
 - 复核记录。2026-12-01T13:28:51+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T13:28:51+08:00。scoped-context-reviewed。math-euler-constant-irrationality@fe72a4992e79dbec3294ba3a29d5eacf55ed540fffacb110b6a970e0187a7ea4。
 - 处置依据。原有区间、分母与逼近接口保留，新增 Laurent 矩区间和有理尾界。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T13:49:26+08:00。scoped-context-reviewed。math-euler-constant-irrationality@c2f499a64d5058a34c4515383ec9c86f87d4eb7b7242d716d3c840c47750475a。
+- 处置依据。既有 Hasse 与逼近范围保留，新增有符号余项包围和素数带工具。此条沿用该来源既有版本、定位及数学用途。

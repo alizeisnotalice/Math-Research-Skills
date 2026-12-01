@@ -17,6 +17,10 @@ description: 用有限商模的主分解拼接指定局部整格，并核对乘�
 - 用[有限 Monsky 检查器](references/monsky-finite-checker-usage.md)核对给定平方自由扭曲的 Legendre 行、二元核、横坐标平方类及有理点等式。
 - 用[稀疏四次平方和](references/sparse-quartic-sum-of-squares.md)独立展开二次残差，逐项核对给定四次式。指定 V22 原件的发布、定理使用和 Lean 范围见[发布证据](references/zq-v22-release-evidence.md)。
 
+- 用[投影接触点](references/zq-v22-projective-contact-transfer.md)核对原始齐次形式、镜像和例外素数。
+- 用[共同赋值槽](references/v22-shared-product-slot-valuation.md)及[缩放 Lucas 同余](references/zq-v22-lucas-transport.md)复核局部比较的具体输入。
+- 用[有效常数](references/zq-v22-effective-bounds.md)复算高度和标量比较的严格有理余量。实际供应者与其假设见[依赖复核](references/zq-v22-dependency-audit.md)。
+
 ## 可认证的局部拼接
 
 设 \(q=[R:O]\)，于是 \(qR\subset O\)。对每个有理素数 \(p\)，写

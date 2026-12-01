@@ -23,7 +23,7 @@ description: "统筹数学研究、证明核验与计算实验：按问题选择
 | ζ/L 函数、模形式、MZV 或特殊函数 | 从 [解析数论、L 函数、模形式与特殊函数](references/research-specialists.md#analytic-number-theory-special-functions) 选入口。 |
 | 指数对的 A/BA 递推和严格约束优化 | 用 [指数对轨道搜索](../math-exponent-pair-search/SKILL.md) 计算可行点和精确分支定界。 |
 | 微分或差分方程、递推、正交多项式或动力系统 | 从 [微分差分方程、递推与动力系统](references/research-specialists.md#differential-difference-dynamics) 选入口。 |
-| Lebesgue 上的中心欧式球极大算子和弱型端点 | 用 [中心欧式球专题](../math-euclidean-ball-maximal/SKILL.md)。接收区域查有限严格下界。可变小团查全半径覆盖预算。有限来源球列表可查全局和图邻域的分数刺穿预算。 |
+| Lebesgue 上的中心欧式球极大算子和弱型端点 | 用 [中心欧式球专题](../math-euclidean-ball-maximal/SKILL.md)。接收区域查有限严格下界。可变小团查全半径覆盖预算。小直径质量核可用常数 1 的锐阈值。有限来源球列表可查全局和图邻域的分数刺穿预算。 |
 | 极大算子、调和分析、共形/度量几何或 PDE | 从 [调和、几何与泛函分析及 PDE](references/research-specialists.md#analysis-geometry-pde) 选入口。 |
 | 代数几何、模空间、特殊点、p-adic 或非阿基米德几何 | 从 [代数几何、模空间、p-adic 与非阿基米德几何](references/research-specialists.md#algebraic-arithmetic-geometry) 选入口。 |
 | 群、表示、算子代数、同调或代数转移 | 从 [代数、表示论、算子代数与上同调](references/research-specialists.md#algebra-representation-operator-cohomology) 选入口。 |
@@ -45,7 +45,7 @@ description: "统筹数学研究、证明核验与计算实验：按问题选择
 | 给定蜂窝格有限区域及入边中点 | 用 [有符号边界通量](../math-honeycomb-finite-boundary-flux/SKILL.md) 枚举路径，在圆分域精确核验有限通量。 |
 | 概率模型、随机过程或概率论证明 | 按 [概率专题索引](references/probability.md) 选择；涉及对偶、区间等步骤再加读相应数学方法 |
 | 符号/数值计算、优化、计算辅助证明、绘图或设备算力 | 读 [数学工具引导](../math-tool-router/SKILL.md)，选择并实际调用合适的本机工具。 |
-| 欧拉常数 γ 的无理性、严格区间或有限分母排除 | 直接用 [欧拉常数专题](../math-euler-constant-irrationality/SKILL.md)。从短平移的非零性、Laurent 正矩区间和稀疏整数块的逆阶乘尾界中按输入选路。 |
+| 欧拉常数 γ 的无理性、严格区间或有限分母排除 | 直接用 [欧拉常数专题](../math-euler-constant-irrationality/SKILL.md)。从短平移的非零性、Laurent 正矩区间和稀疏整数块的逆阶乘尾界、Gregory 余项区间及素数整除中按输入选路。 |
 | 找论文、按清单下载或核对引用 | 只检索用 `academic-literature-search`；检索并下载或按清单获取用 `literature-search-download`；知网用 `cnki-search` |
 | 写数学研究论文 | `math-paper-writing`；一般学术文章用 `academic-paper-writing`；翻译用 `academic-paper-translator` |
 | 论文或技术说明的表达精简 | `anti-defensive-writing`，保留数学条件、证据范围和真实缺口 |

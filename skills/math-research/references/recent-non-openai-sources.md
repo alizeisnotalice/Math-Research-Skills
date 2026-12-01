@@ -83,6 +83,7 @@
 - 可核局部方法。采用三条有理方程的单向赋值障碍及给定曲线点的换元。输入 \(d\) 的平方类检查按原文使用 \(\mathbb Q_2\)，每个按原式缩放后的横坐标除以 \(d\) 仍须为有理平方。 [赋值障碍](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-local-valuation-obstruction.md) · [点到极点](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-native-pole-transfer.md)
 - 有限式子。对固定提交中 147 条二次残差独立求平方和，逐项核对 3,196 项、175 个坐标及首坐标规范。 独立解析固定 TeX 的 147 个标记行，核对行号、行名和每个系数与机器输入一致。 [稀疏证书](../../math-l21-local-to-global-lattice-certificates/references/sparse-quartic-sum-of-squares.md)
 - 形式化范围。上游固定合同是较早的大多项式条件存在命题。175 变量显式式子需要自己的定理声明和回放对象。 [发布证据与本机 Lean 局部验收](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-release-evidence.md)
+- 全局链的局部接口。已核对投影接触形式、共同赋值槽、缩放 Lucas 同余和 32 组常数比较。高度、正规模性以及素数和点的存在输入分列在依赖复核。 [依赖复核](../../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)
 - 审阅状态。candidate。完整整数刻画的全局证明与显式 175 变量目标的端到端 Lean 证明保留待核。
 
 ### A Diophantine definition of Z in Q
@@ -96,6 +97,10 @@
 - 复核记录。2026-12-01T13:28:51+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T13:28:51+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@30ed2e0996bb5dac2a71ac7a3c09691f933f43e57b2ec55aed4f02854d4341fc。
 - 处置依据。局部平方类按 V22 原文使用二进域条件，原 Monsky 点证书的适用范围保持一致。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T13:49:26+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T13:49:26+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@b1e8424207f92f4aaec7a9c9959dd4b9634ed68e39401f95392e8830e3dff94d。
+- 处置依据。新增投影、共同槽和 Lucas 局部组件，原 Monsky 点证书范围保持一致。此条沿用该来源既有版本、定位及数学用途。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 

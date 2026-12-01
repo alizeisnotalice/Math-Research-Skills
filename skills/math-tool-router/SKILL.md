@@ -14,8 +14,10 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
 | 欧拉常数 γ 的无理性、严格区间或指定分母排除 | 由[欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)按目标分流。有理区间之后用 Farey 证书。整系数余项先查全对数消去、实际分母和非零性。 |
 | Hasse 正 Laurent 块的矩区间，或普通系数整数块的尾界 | 矩数据用[正矩区间](../math-euler-constant-irrationality/references/hasse-laurent-next-moment.md)；稀疏整数候选用[逆阶乘尾界](../math-euler-constant-irrationality/references/hasse-dyadic-integer-blocks.md)。 |
+| Hasse 稀疏 Laurent 块的原始或既约误差区间 | 用[Gregory 余项包围](../math-euler-constant-irrationality/references/hasse-dyadic-gregory-remainder.md)核对有理矩、正交权重、有限尾项和变号。 |
+| Hasse 整数块的端点素数整除 | 用[素数带证书](../math-euler-constant-irrationality/references/hasse-dyadic-prime-band.md)核对原整系数对和给定窗口内的非零剩余类。 |
 | Hasse–Jacobi 消对数短平移与非零余项 | 用[短平移证书](../math-euler-constant-irrationality/references/hasse-jacobi-finite-shift-block.md)核对全部素数、相邻调和方程及精确变号根数。 |
-| 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[局部到整体的格子证书](../math-l21-local-to-global-lattice-certificates/SKILL.md)核对给定曲线点、局部方程或发布的多项式系数。 |
+| 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[局部到整体的格子证书](../math-l21-local-to-global-lattice-certificates/SKILL.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 从整数多项式核查谐和项的素数幂分母 | 用[素数幂余数](../math-euler-constant-irrationality/references/harmonic-denominator-prime-power.md)筛查约分后的深度。最高层消去时逐步提升模数。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
 | 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |
@@ -38,6 +40,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 有限边连通概率、符号约束的区间及算术幂级数 | 给定独立边和接线规则用[精确连通概率](../probability-percolation-renormalization/references/openai-wave3.md)。核验严格上界记录用[有理区间](../math-l03-rational-and-interval-certificates/references/openai-semidecidable-bracketing.md)。核验有限 Taylor 前缀用[Mahler 的有限 Hankel 阶](../math-hankel-pade-certificates/references/mahler-function-transcendence-admission.md)。 |
 | 两个实轴有限概率律的 Wasserstein–1 | 用[单调耦合与 1-Lipschitz 势函数证书](../math-d01-kantorovich-duality/references/finite-scalar-wasserstein.md)精确比较有理原子律。 |
 | 中心欧式球（欧氏球）极大算子的弱型端点 | 从[欧式球工具](../math-euclidean-ball-maximal/SKILL.md)分流。有限下界用严格见证和接收体积；条件上界先核对支撑、局部覆盖或来源重叠的量词。 |
+| 中心球见证中的小直径质量核 | 用[锐直径阈值](../math-euclidean-ball-maximal/references/diameter-threshold-weak-one.md)核对常数 1 的适用门槛。单团相对半径不超过 1/2 时，可直接接到局部覆盖预算。 |
 | 中心球见证的局部小团覆盖与全半径上界 | 用[局部覆盖预算](../math-euclidean-ball-maximal/references/all-scale-local-cover-budget.md)计算给定团数、相对半径及捕获比例下的弱型比上界。 |
 | 欧式球列表的辅助测度刺穿或相交图的局部预算 | 全列表用[分数刺穿](../math-euclidean-ball-maximal/references/fractional-piercing-budget.md)，按开来源球相交做局部分组时用[图邻域预算](../math-euclidean-ball-maximal/references/graph-local-piercing.md)。 |
 | 严格嵌套的单原子临界球 | 用[临界球森林](../math-euclidean-ball-maximal/references/critical-ball-forest.md)重建祖先关系，精确计算交叠二阶矩、子球体积比例与密节点深度。 |

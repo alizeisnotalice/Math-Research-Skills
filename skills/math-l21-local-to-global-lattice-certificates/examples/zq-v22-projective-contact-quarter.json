@@ -1,0 +1,9 @@
+{
+  "mobius": [-1568, 1127, 32, 77],
+  "old_contacts": ["infinity", "0", "1", "2401", "-343/32"],
+  "exception_primes": [2, 3, 5, 7, 11, 13, 17, 19, 23, 37, 41, 2399],
+  "include_reflections": true,
+  "t": "1/4",
+  "prime": 47,
+  "v22_contact_weight": true
+}

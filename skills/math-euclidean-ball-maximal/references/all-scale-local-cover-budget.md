@@ -5,7 +5,7 @@
  \frac{\alpha |G|^*}{W}\le \frac{C(n,H,\eta)}{\theta},\qquad
  C(n,H,\eta)=
  \begin{cases}
- \min\!\bigl\{(1+\eta)^n,\,4(1+\eta^2)^{n/2}\bigr\},&H=1,\\
+ \min\!\bigl\{(1+\eta)^n,\,4(1+\eta^2)^{n/2},\,\max(1,\min(2,2\eta))^n\bigr\},&H=1,\\
  3\bigl[1+\eta^2(2H)^{2/n}\bigr]^{n/2}+2\log(2H),&H\ge2.
  \end{cases}
 \]
@@ -19,6 +19,8 @@
 
 若 \(H=1\)，对真实来源交集按质量档贪心选不交代表。每个候选与已选代表共享来源点或自身入选，所得球覆盖常数在 \(\xi\downarrow1\) 时为 \((1+\eta)^n\)。也可沿同一归属构造使用 \(|x-y|^{-2n}\) 的全核。用 \(r^n<2\xi R_j^n\) 将 \(r^{-n}\) 支配为 \(2\xi R_j^n|x-y|^{-2n}\)。此时总费用为 \(t^n+4\xi t^n/(t^2-b^2)^n\)，取 \(t^2=b^2+(4\xi)^{1/n}\) 并令 \(\xi\downarrow1\)，得到 \(4(1+\eta^2)^{n/2}\)。
 
+当 \(H=1\)，实际来源交集的直径至多 \(\min(2,2\eta)r\)。若 \(\eta\le1/2\)，[小直径来源的锐常数](diameter-threshold-weak-one.md)立即给出系数 1。若直径比的上界 \(\xi=\min(2,2\eta)\) 大于 1，把查询半径乘 \(\xi\)，并把 \(\lambda\) 除以 \(\xi^n\)，仍保留原来的严格质量门槛。再用常数 1 的结果，得到系数 \(\xi^n\)。当 \(\theta<1\) 时，脚本按原阈值换算，返回这个系数除以 \(\theta\)。
+
 ## 使用
 
 从技能目录运行：
@@ -27,7 +29,7 @@
 python3 -B scripts/enclose_ball_local_cover_budget.py examples/ball-local-cover-multicluster.json
 ~~~
 
-JSON 提供 `dimension`、`max_clusters`、`relative_radius`，可选 `captured_fraction`（默认 1）、`root_bits`（默认 24）和 `log_terms`（默认 16）。数值用整数或有理字符串。脚本用整数幂比较核对根区间，用有理反双曲正切级数的尾界包围对数。`formula_intervals` 包围已证明的公式值，`restricted_weak_ratio_upper` 是向上舍入后的有效上界。若另一项证书对**同一测度、同一阈值**给出完整弱型比 \(T>0\) 的下界，可填 `reference_ratio`；输出 `restricted_fraction_upper_at_reference_ratio` 上界为 \(\min\{1,(C/\theta)/T\}\) 的向上保守值。
+JSON 提供 `dimension`、`max_clusters`、`relative_radius`，可选 `captured_fraction`（默认 1）、`root_bits`（默认 24）和 `log_terms`（默认 16）。数值用整数或有理字符串。脚本用整数幂比较核对根区间，用有理反双曲正切级数的尾界包围对数。`formula_intervals` 包围已证明的公式值，`restricted_weak_ratio_upper` 是有效上界。有理公式直接返回精确值，其余公式使用向上包围。若另一项证书对**同一测度、同一阈值**给出完整弱型比 \(T>0\) 的下界，可填 `reference_ratio`；输出 `restricted_fraction_upper_at_reference_ratio` 上界为 \(\min\{1,(C/\theta)/T\}\) 的向上保守值。
 
 当支撑在每次查询球内都有已证明的小球覆盖数，可取 \(\theta=1\)，从而控制该输入类的完整层集。搜索发散见证时，用相同比值下界找出剩余无法被少量集中团解释的体积。覆盖条件由调用者另行证明。脚本核验公式的数值包围。
 

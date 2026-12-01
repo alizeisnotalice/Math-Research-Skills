@@ -52,3 +52,5 @@ checks the algebraic step from a sum of squares equal to zero to vanishing of
 its component residuals, and the reverse implication. Lean 4.35.0 compiled the independent statement audit and replayed the lemma with its kernel checker. Its axiom closure contains only the standard three Lean axioms. The arithmetic expansion,
 the reusable algebra lemma and the complete integer characterization are separate
 claims. [Fixed Lean contract](https://github.com/elliotglazer/diophantine-z-q/blob/eb618fce9aac93acc9eafdafcaa6dd3ead0a3d8f/KERNEL_CONTRACT.json) · [Hosted run](https://github.com/elliotglazer/diophantine-z-q/actions/runs/46133152001)
+
+Read the [V22 dependency audit](zq-v22-dependency-audit.md) for the checked height, valuation, projective and Lucas transfers and their remaining premises.

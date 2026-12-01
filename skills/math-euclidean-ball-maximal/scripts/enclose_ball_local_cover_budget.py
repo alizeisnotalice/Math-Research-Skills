@@ -62,9 +62,12 @@ def certificate(data: dict) -> dict:
     if clusters == 1:
         linear = (1 + eta)**dimension
         other_lower, other_upper = half_power(1 + eta**2, dimension, bits)
+        diameter_factor = max(Fraction(1), min(Fraction(2), 2 * eta))
+        diameter_bound = diameter_factor**dimension
         bounds = {
             "single_cluster_cover": (linear, linear),
             "single_cluster_inversion": (4 * other_lower, 4 * other_upper),
+            "single_cluster_diameter": (diameter_bound, diameter_bound),
         }
     else:
         factor_lower, factor_upper = root_interval(
@@ -80,8 +83,10 @@ def certificate(data: dict) -> dict:
             ),
         }
 
-    components = {name: enclosing_dyadics(lo / theta, hi / theta, scale)
-                  for name, (lo, hi) in bounds.items()}
+    components = {
+        name: (lo / theta, hi / theta) if lo == hi else enclosing_dyadics(lo / theta, hi / theta, scale)
+        for name, (lo, hi) in bounds.items()
+    }
     best = min(components, key=lambda name: components[name][1])
     upper = components[best][1]
     result = {
