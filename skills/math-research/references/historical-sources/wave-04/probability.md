@@ -1468,6 +1468,9 @@
 - 已有技能。For a one-dimensional Langevin process with quadratic potential killed outside a position interval, the paper gives sharp two-sided transition-density estimates, long-time asymptotics, and uniform conditional ergodicity.。
 - 适用范围。The estimates are specific to quadratic potential and the interval (0,1); they are not a general hypoelliptic killed-semigroup bound.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Ramil's killed-Langevin transition-density estimates are a topical historical lead only. They are not a source for the general J02 killed-process definition, first-jump formula, or semigroup Duhamel gate, and no section is adopted.。版本 arXiv:2209.02378. archived PDF rehashed, 29 physical pages。页码或卷页 29。 [主来源](https://arxiv.org/abs/2209.02378)
 
 ## Exponential mixing properties for time inhomogeneous diffusion processes with killing
 
@@ -1476,6 +1479,9 @@
 - 已有技能。For elliptic time-periodic diffusions in a smooth bounded domain with hard or bounded soft killing, the source studies exponential stability/mixing of the nonabsorbed evolution and its branching-particle interpretation.。
 - 适用范围。Ellipticity, periodic coefficients, smooth boundary, and the stated hard/soft killing regularity are core assumptions; the results do not cover general discontinuous jump dynamics.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The Del Moral--Villemonais time-inhomogeneous killed-diffusion mixing paper is a topical historical lead only. Its conditioned-survival mixing estimates are not a premise of the current J02 first-jump or Duhamel statements, and no section is adopted.。版本 arXiv:1412.2627v3. archived PDF rehashed, 25 physical pages。页码或卷页 25。 [主来源](https://arxiv.org/abs/1412.2627)
 
 ## Exponential quasi-ergodicity for processes with discontinuous trajectories
 
@@ -1484,6 +1490,9 @@
 - 已有技能。The paper develops a weak Harnack-type survival comparison to obtain exponential convergence to quasi-stationary behavior for extinction processes with discontinuous paths, including piecewise deterministic examples.。
 - 适用范围。The survival-ratio comparison and the paper's accessibility/regularity assumptions are essential; discontinuous trajectories do not alone imply exponential quasi-ergodicity.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Velleret's discontinuous-trajectory quasi-ergodicity paper is a topical historical lead only. Its survival-ratio and quasi-ergodicity conclusions are not used in the current J02 general decomposition workflow, and no section is adopted.。版本 arXiv:1902.01441v6. archived PDF rehashed, 51 physical pages。页码或卷页 51。 [主来源](https://arxiv.org/abs/1902.01441)
 
 ## Fast Computation of Path Integrals of Killed Processes Using Confined Stochastic Bridges
 
@@ -1492,6 +1501,9 @@
 - 已有技能。For Ito processes killed at a boundary, the manuscript proposes a bridge-based estimator of path-integral expectations that samples exit times and locations rather than complete paths, with explicit ball examples.。
 - 适用范围。The method is computational and its claimed bias/cost properties depend on the confined-bridge density and domain; it is not a general exact simulation procedure.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The Monteiro--Tartakovsky confined-bridge numerical path-integral method is a topical historical lead only. J02 adopts no computational bridge estimator or theorem from it, and no preprint section is used.。版本 arXiv:2508.03671. archived PDF rehashed, 12 physical pages。页码或卷页 12。 [主来源](https://arxiv.org/abs/2508.03671)
 
 ## Fluctuations of Omega-killed level-dependent spectrally negative Levy processes
 
@@ -1500,6 +1512,9 @@
 - 已有技能。The preprint develops omega-killed level-dependent scale functions and states two-sided and one-sided exit/potential-measure results, including reflected models.。
 - 适用范围。The scope is level-dependent spectrally negative Levy dynamics; use requires its scale-function construction and cannot be extrapolated to generic killed generators.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The Palmowski--Şimşek--Papaioannou level-dependent omega-killed Lévy exit/resolvent paper is a topical historical lead only. No theorem, equation, or preprint section from it is invoked by the current J02 first-jump or bounded-perturbation Duhamel workflow.。版本 arXiv:2307.16721v3. archived PDF rehashed, 23 physical pages。页码或卷页 23。 [主来源](https://arxiv.org/abs/2307.16721)
 
 ## Fluctuations of Omega-killed spectrally negative Levy processes
 
@@ -1508,6 +1523,9 @@
 - 已有技能。The paper solves exit and resolvent problems for spectrally negative Levy processes killed at state-dependent rate omega, expressing identities through generalized scale functions.。
 - 适用范围。The fluctuation identities rely on spectral negativity and the omega-scale-function construction; they do not apply to two-sided jumps or arbitrary state-dependent killed processes.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The Li--Palmowski omega-killed spectrally negative Lévy fluctuation paper is a topical historical lead only. Its scale-function exit identities are not used to establish any current J02 first-jump, label-partition, or Duhamel assertion, so no preprint section is adopted.。版本 arXiv:1603.07967v3. archived PDF rehashed, 26 physical pages。页码或卷页 26。 [主来源](https://arxiv.org/abs/1603.07967)
 
 ## General approximation method for the distribution of Markov processes conditioned not to be killed
 
@@ -1556,6 +1574,9 @@
 - 已有技能。The paper quantifies changes in eigenfunctions and quasi-stationary distributions under bounded self-adjoint generator perturbations and a truncation-type unbounded killing perturbation.。
 - 适用范围。The perturbation estimates are Hilbert-space/spectral results; self-adjointness, eigenvalue isolation, and the exact perturbation class are required.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The Rudolf--Wang quasi-stationary perturbation paper is a topical historical lead only. It does not supply the common-domain bounded-difference semigroup hypothesis required by J02 step 3, and no result or preprint section is used.。版本 arXiv:2109.13819. archived PDF rehashed, 32 physical pages。页码或卷页 32。 [主来源](https://arxiv.org/abs/2109.13819)
 
 ## Scaling Limit of the Fleming-Viot Multi-Colour Process
 
@@ -1572,6 +1593,9 @@
 - 已有技能。For continuous-time Bienayme-Galton-Watson processes with immigration and culling killed at constant rate, the paper identifies harmonic functions and derives passage-time/explosion Laplace transforms in stated parameter regimes.。
 - 适用范围。The explicit conclusions require sufficiently large killing rate except in specified cases, and use a branching mechanism with immigration/culling rather than a generic killed CTMC.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Vidmar's killed branching-with-immigration harmonic-function study is a topical historical lead only. Its resolvent and first-passage results are not used to derive the J02 first-jump kernel formula or any other current assertion, and no section is adopted.。版本 arXiv:1908.04714v5. archived PDF rehashed, 19 physical pages。页码或卷页 19。 [主来源](https://arxiv.org/abs/1908.04714)
 
 ## Stochastic Approximation of the Paths of Killed Markov Processes Conditioned on Survival
 
@@ -1580,6 +1604,9 @@
 - 已有技能。The paper extends reinforced-process stochastic approximations from fixed-time quasi-stationary laws to pathwise laws of killed Markov processes conditioned on survival, with reducible-process quasi-limit consequences.。
 - 适用范围。The construction is discrete-time before any continuous-time discretization; survival conditioning, reinforcement, and reducibility cases must be stated rather than inferred from an ordinary Markov path law.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Tough's stochastic approximation for paths conditioned on survival is a topical historical lead only. The present J02 workflow uses no stochastic-approximation assertion or preprint section from this paper.。版本 arXiv:2112.02941v2. archived PDF rehashed, 12 physical pages。页码或卷页 12。 [主来源](https://arxiv.org/abs/2112.02941)
 
 ## Survival of homogeneous fragmentation processes with killing
 
@@ -1596,6 +1623,9 @@
 - 已有技能。For a metastable diffusion killed at a domain boundary, the paper states exponential long-time convergence of a Fleming-Viot particle system and uniform-in-time propagation of chaos estimates, uniformly in particle number.。
 - 适用范围。The claim is for the specified small-noise gradient diffusion and metastable hard-killing geometry; it should not be transferred to general killed processes without the coupling and spectral hypotheses.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The Journel--Monmarché hard-killing metastable Fleming--Viot convergence paper is a topical historical lead only. Current J02 states neither its coupling theorem nor a propagation-of-chaos result, and adopts no preprint section.。版本 arXiv:2207.02030. archived PDF rehashed, 31 physical pages。页码或卷页 31。 [主来源](https://arxiv.org/abs/2207.02030)
 
 ## Balayage, equilibrium measure, and Deny’s principle of positivity of mass for alpha-Green potentials
 
@@ -2299,6 +2329,9 @@
 - 已有技能。For the USF on Z^d, the paper states the exact almost-sure maximum of the minimum number of nonforest edges needed to join two vertices and derives the adjacency transition between dimensions 8 and 9, using stochastic dimension.。
 - 适用范围。This is the Z^d uniform-spanning-forest statement with its free/wired coincidence and lattice hypotheses, not a theorem for arbitrary networks or minimal spanning forests.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active USF component-distance and independent-copy domination boundary. no inference to minimal forests.。版本 Annals of Mathematics 160(2) (2004), 465–491. local read artifact arXiv:math/0107140v3。页码或卷页 28。 [主来源](https://doi.org/10.4007/annals.2004.160.465)
 
 ## Harmonic Dirichlet Functions on Planar Graphs
 
@@ -2307,6 +2340,9 @@
 - 已有技能。For a transient bounded-degree simple planar triangulation with a circle packing in a domain, the manuscript states a canonical bounded linear isomorphism between graph harmonic Dirichlet functions and the corresponding domain’s harmonic Dirichlet functions.。
 - 适用范围。The triangulation, bounded-degree, transience, planarity, and specified circle-packing-domain hypotheses are all substantive; this is not a general graph or generic electrical-network equivalence.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active planar harmonic-Dirichlet transport under double-circle-packing and bounded-geometry hypotheses. discrete/continuous energies are comparable, not identified.。版本 arXiv:1707.07751v2 (revised 2019-01-10). Discrete & Computational Geometry 61 (2019), 479–506。页码或卷页 25。 [主来源](https://doi.org/10.1007/s00454-019-00057-2)
 
 ## Indistinguishability of Collections of Trees in the Uniform Spanning Forest
 
@@ -2315,6 +2351,9 @@
 - 已有技能。The preprint states that any finite-modification-stable property of k-tuples of distinct USF components on Z^d is almost surely shared by all or none, with a stated extension to Liouville graphs whose USF components are one-ended.。
 - 适用范围。The conclusion requires the specified component-tuple, invariance/stability, and graph assumptions. It does not make arbitrary component observables indistinguishable.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Reviewed as tuple-level USF geometry context. no current method-guide step invokes its all-or-none theorem.。版本 Annales de l’Institut Henri Poincaré, Probabilités et Statistiques 56(2) (2020), 917–927. local read artifact arXiv:1810.06382v1。页码或卷页 14。 [主来源](https://doi.org/10.1214/19-AIHP988)
 
 ## Indistinguishability of the Components of Random Spanning Forests
 
@@ -2323,6 +2362,9 @@
 - 已有技能。The paper states indistinguishability of infinite FUSF components on Cayley graphs under its hypotheses and develops a weak-insertion-tolerance setting for FUSF/FMSF, with 0/1/infinity component-count conclusions in the described regime.。
 - 适用范围。It is conditional on the random-forest, invariance, and insertion-tolerance framework and does not imply the later stronger all-unimodular-network theorem without those assumptions.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active WIT and FUSF/FMSF indistinguishability gate. the nonlocal deletion boundary is retained.。版本 Annals of Probability 46(4) (2018), 2221–2242. local read artifact arXiv:1506.01370v3 (2016-02-04)。页码或卷页 18。 [主来源](https://doi.org/10.1214/17-AOP1225)
 
 ## Indistinguishability of Trees in Uniform Spanning Forests
 
@@ -2331,6 +2373,9 @@
 - 已有技能。The manuscript states indistinguishability of FUSF and WUSF components by invariant graph properties on unimodular random rooted networks, and states connected-or-infinitely-many FUSF components plus consequences when FUSF and WUSF differ.。
 - 适用范围。Unimodularity and invariantly defined properties are required; no statement follows for arbitrary nonunimodular graphs or noninvariant labels.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active FUSF/WUSF indistinguishability interface with unimodularity and finite expected root conductance retained.。版本 Probability Theory and Related Fields 168 (2017), 113–152. local read artifact arXiv:1506.00556v2。页码或卷页 43。 [主来源](https://doi.org/10.1007/s00440-016-0707-3)
 
 ## Induced Graphs of Uniform Spanning Forests
 
@@ -2347,6 +2392,9 @@
 - 已有技能。The work extends Aldous–Broder to transient graphs using random interlacements and states one-endedness results for WUSF components under weak anchored isoperimetry and transient unimodular random-rooted hypotheses, as well as an excessive-ends constancy result.。
 - 适用范围。The algorithm and conclusions require transience and the stated geometric/unimodular conditions; rough-isometry invariance is explicitly disproved rather than available as a transfer principle.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active interlacement Aldous–Broder and WUSF one-endedness interface. the orientation and wired/transient hypotheses are retained.。版本 Annals of Probability 46(2) (2018), 1170–1200. local read artifact arXiv:1512.08509v2。页码或卷页 25。 [主来源](https://doi.org/10.1214/17-AOP1203)
 
 ## Minimal Spanning Forests
 
@@ -2355,6 +2403,9 @@
 - 已有技能。The paper distinguishes FMSF and WMSF as weak limits of minimal spanning trees, states one-endedness of WMSF components on Cayley graphs when critical percolation lacks infinite clusters, and gives separate thin/thick conclusions for WMSF and FMSF.。
 - 适用范围。These are minimal-forest, edge-label, and percolation-threshold statements, not uniform-spanning-forest results; free and wired constructions cannot be interchanged.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Canonical active FMSF/WMSF, percolation, MTP, and conditional-resampling interface. free/wired models remain distinct.。版本 Annals of Probability 34(5) (2006), 1665–1692。页码或卷页 28。 [主来源](https://doi.org/10.1214/009117906000000269)
 
 ## Spanning Forests, Electrical Networks, and a Determinant Identity
 
@@ -2371,6 +2422,9 @@
 - 已有技能。For USF on Z^d, the manuscript studies the graph formed by contracting each forest tree and states distinct ubiquitous-subgraph behavior in every dimension above eight, refining the earlier every-four-dimensions diameter transition.。
 - 适用范围。The claims are for the component graph/hypergraph of the lattice USF in the stated dimensional ranges; they are not arbitrary-network connectivity or standard tree-distance assertions.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active component-graph domination and dimension-transition interface for polynomial-growth transitive USF. expressly not an MSF conclusion.。版本 Probability Theory and Related Fields 175 (2019), 141–208. local author preprint arXiv:1702.05780。页码或卷页 58。 [主来源](https://doi.org/10.1007/s00440-018-0884-3)
 
 ## The Components of the Wired Spanning Forest Are Recurrent
 
@@ -2379,6 +2433,9 @@
 - 已有技能。Morris proves that every WSF component is almost surely recurrent and introduces an effective-conductance martingale obtained by sequentially contracting/deleting edges of a conditioned finite UST.。
 - 适用范围。The theorem is specifically for wired spanning forests; it cannot be transferred to FUSF, a union of forests, or an induced component graph without a separate theorem.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active WSF conductance-martingale and recurrence boundary, including the fixed-edge conductance normalization.。版本 Probability Theory and Related Fields 125 (2003), 259–265。页码或卷页 7。 [主来源](https://doi.org/10.1007/s00440-002-0236-0)
 
 ## The Union of Independent USFs on Z^d Is Transient
 
@@ -2411,6 +2468,9 @@
 - 已有技能。The source studies wired cycle-breaking dynamics in the uniform-spanning-forest setting.。
 - 适用范围。Its conclusion is tied to the wired USF and specified graph/dynamical assumptions.。
 - 相关技能。[probability-forests-electrical-networks](../../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active transient reversible-network WUSF cycle-breaking and one-endedness gate, including the inverse-root-conductance condition.。版本 Annals of Probability 44(6) (2016), 3879–3892. local read artifact arXiv:1504.03928v1。页码或卷页 15。 [主来源](https://doi.org/10.1214/15-AOP1063)
 
 ## Invariance principles for homogeneous sums: Universality of Gaussian Wiener chaos
 
@@ -2866,6 +2926,9 @@
 - 已有技能。The paper uses graph-operation injections to obtain path-extremal zero-forcing-set counts for specified graph classes.。
 - 适用范围。Its injections are class and operation dependent. They do not establish global path extremality or propagation-time conclusions.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G28.02 graph-operation coefficient route. Rehashed v1 and rechecked the pp. 1--2 setup plus Section 3 leaf/hanging-cycle/cone/simplicial/hanging-path injections leading to outerplanar and threshold-class comparisons. The guide preserves the named operation and graph-class hypotheses. Bernoulli weighting is derived separately and there is no arbitrary-host extension.。版本 Archived arXiv:2405.01423v1 (2024. 17 physical pages). published Menon--Singh, Discrete Mathematics 348(8) (2025), 114516, doi:10.1016/j.disc.2025.114516.。页码或卷页 17。 [主来源](https://doi.org/10.1016/j.disc.2025.114516)
 
 ## IP models for minimum zero forcing sets, forts, and related graph parameters
 
@@ -2882,6 +2945,9 @@
 - 已有技能。It bounds maximal finite spanning time for a specified row-column Young-diagram growth rule.。
 - 适用范围。The result is about time after a finite spanning seed. It is not a minimum-seed theorem and cannot replace the distinct rectangle-supported seed interface.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G30 maximal-spanning-time interface. Rehashed v1 and rechecked pp. 1--5 for the exact Hamming row/column model and upper-bound proof setup, and pp. 16--17 for the enhanced/thin comparison used by the guide. The imported conclusion remains the stated mu(Z)<=2mn+5-type finite-time bound under its Young-diagram hypotheses, not a minimum-seed or arbitrary-plane theorem.。版本 Archived arXiv:1708.01855v1 (2017. 22 physical pages). published Gravner--Paguyo--Slivken, SIAM Journal on Discrete Mathematics 33(2) (2019), 976--993, doi:10.1137/17M1153807.。页码或卷页 22。 [主来源](https://doi.org/10.1137/17M1153807)
 
 ## Neighborhood growth dynamics on the Hamming plane
 
@@ -2890,6 +2956,9 @@
 - 已有技能。It introduces a Young-diagram governed Hamming-plane process and studies seed size and a scaling energy-entropy functional.。
 - 适用范围。The conclusions preserve the exact two-dimensional Hamming rule and stated seed support. They do not transfer to generic bootstrap or ordinary lattice percolation.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G30 finite-rectangle/plane interface. Rehashed v1 and rechecked the actual relied loci: exact Hamming row/column update definition (p. 4), finite seed-rectangle reduction and internal-span-to-plane implication (p. 13), and Theorem 2.8 uniform finite stabilization (pp. 19--20). The guide keeps the Young rule, finite-support and finite-rectangle gates. no generic lattice-bootstrap transfer is made.。版本 Archived arXiv:1609.07202v1 (2016. 55 physical pages). published Gravner--Sivakoff--Slivken, Electronic Journal of Combinatorics 24(4) (2017), P4.29, doi:10.37236/6400.。页码或卷页 55。 [主来源](https://doi.org/10.37236/6400)
 
 ## On the minimal forts of trees
 
@@ -2906,6 +2975,9 @@
 - 已有技能。The source gives a tree-specific induction and a finite enumeration base case for the number of minimal forts.。
 - 适用范围。The path extremal count is restricted to trees and does not transfer to arbitrary graph hosts or iid-zero-forcing probabilities without a separate coefficient argument.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G28.02 tree/forest count input. Rehashed v1 and rechecked Theorem 1 and its path-relative tree/forest recurrence route. The current skill deliberately attributes the all-n admission to the separately reviewed R15 integer-majorant correction rather than to the manuscript's finite computational base. a Bernoulli union bound still needs an independent minimum-fort-size premise.。版本 Archived arXiv:2605.07298v1 (2026. 20 physical pages). no journal version located in the authoritative preprint record.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2605.07298)
 
 ## Slow graph bootstrap percolation III: Chain constructions
 
@@ -2914,6 +2986,9 @@
 - 已有技能。It supplies lower-bound constructions for maximum graph-bootstrap stabilization time using specified graph-H chain constructions.。
 - 适用范围。The constructions and their accidental-copy exclusions are H-specific. They do not certify a sequential weak-saturation ordering or a universal slow-time statement.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G29.02/.05/.06 proper-chain construction route. Rehashed v1 and rechecked Definition 4.1 and Lemma 4.6 (proper H-chains/no-shortcut-to-synchronous-time implication), the linking mechanism in Section 5, and the stated vertex budget. The guide retains fixed H, embedding/no-shortcut hypotheses and C(H)n scale. it does not infer generic G29.07 scaling or same-n conclusions.。版本 Archived arXiv:2508.03835v1 (2025. 56 physical pages). no journal version located in the authoritative preprint record.。页码或卷页 56。 [主来源](https://arxiv.org/abs/2508.03835)
 
 ## The Maximum Length of Kr-Bootstrap Percolation
 
@@ -2930,6 +3005,9 @@
 - 已有技能。It proves coefficientwise path extremality for distance-hereditary graphs and states a split-decomposition reduction under its prime-bag hypothesis.。
 - 适用范围。The result needs the stated graph class. Coefficientwise bounds transfer to an iid initial-set probability only after the nonnegative binomial weighting is made explicit.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G28.02 coefficient-comparison route. Rehashed v2 and rechecked Theorems 1--3 across pp. 2--15: distance-hereditary path extremality, the hereditary unique-prime-bag reduction, and the stated bounded-prime-bag condition. Bernoulli polynomial weighting is a reader derivation. no all-graph path extremality or threshold theorem is admitted.。版本 Archived arXiv:2605.10836v2 (2026. 16 physical pages). published German, COCOON 2026, LNCS 16835 (2027), 409--422, doi:10.1007/978-981-92-3309-0_31.。页码或卷页 16。 [主来源](https://doi.org/10.1007/978-981-92-3309-0_31)
 
 ## The Saturation Time of Graph Bootstrap Percolation
 
@@ -2954,6 +3032,9 @@
 - 已有技能。It proves an upper bound for the maximum running time of synchronous F-bootstrap processes under its k-uniform hypergraph formulation.。
 - 适用范围。The Turán-density upper bound is an upper-time statement. It does not certify a matching lower construction, a weak-saturation number, or vertex infection.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G29 fixed-rule upper-time comparison. Rehashed v2 and rechecked the abstract/definition and main Turan-density theorem on pp. 1--3: for a k-graph F and e in E(F), M_F(n) is bounded by (pi(F-e)+o(1)) binom(n,k). The guide uses it only as an upper bound for synchronous F-bootstrap running time, never as a lower construction, weak-saturation count, or vertex-infection theorem.。版本 Archived arXiv:2604.22630v2 (2026. 8 physical pages). current authoritative record is the v2 preprint.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2604.22630)
 
 ## Weak saturation in graphs: a combinatorial approach
 
@@ -2978,6 +3059,9 @@
 - 已有技能。It gives an infinite family whose zero-forcing, connected-forcing, and total-forcing polynomials are nonunimodal.。
 - 适用范围。This is a negative structural boundary. It does not provide coefficientwise extremality or a probability threshold formula beyond the fixed-host counting identity.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G28.02 boundary. Rehashed the archived v1 and rechecked its relied complete construction: the explicit zero-forcing-polynomial family and t>=24 coefficient dip/rise (pp. 3--6). The current guide uses only this counterexample to reject universal coefficient unimodality on a fixed host. it is not a random-host, threshold, or typical-graph result.。版本 Archived arXiv:2611.11352v1 (2026. 7 physical pages). no journal version located in the authoritative preprint record.。页码或卷页 7。 [主来源](https://arxiv.org/abs/2611.11352)
 
 ## Zero forcing propagation time intervals and graphs with fixed propagation time
 
@@ -2986,6 +3070,9 @@
 - 已有技能。It treats realization of propagation times of minimum forcing sets for two explicitly named graph color-change rules.。
 - 适用范围。A forcing-set closure event is separate from synchronous propagation time. PSD forcing and its fixed-time classification cannot be substituted for standard forcing.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G28 auxiliary-timing gate. Rehashed v1 and rechecked Theorem 1.9(1) (standard fort-hitting restatement) and Lemma 5.1 on physical p. 13: under N[u] strictly contained in N[v] and seed V\{u,v}, standard zero forcing completes in exactly two synchronous rounds. The guide excludes PSD forcing, minimum-cardinality timing substitutions, Bernoulli claims, and G29 clock transfers.。版本 Archived arXiv:2511.16335v1 (2025. 16 physical pages). no journal version located in the authoritative preprint record.。页码或卷页 16。 [主来源](https://arxiv.org/abs/2511.16335)
 
 ## Zero Forcing with Random Sets
 
@@ -2994,6 +3081,9 @@
 - 已有技能。The source studies the probability that an iid initial set is a standard zero-forcing set, including tree extremality under its hypotheses.。
 - 适用范围。The randomization is only in the fixed host's initial vertex set. It does not cover random hosts, probabilistic forcing, or propagation-time equivalence.。
 - 相关技能。[probability-infection-witness-methods](../../../../probability-infection-witness-methods/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-infection-witness-methods@447a6b7ec6e01d1f5c2a16e02c0672a1dd41028464d07d882661cf7b59553d6e。
+- 处置依据。Active G28 fixed-host iid-initial-set method. Rehashed the archived v1 and rechecked the actual relied preprint loci: pp. 2, 8--9 (Theorem 1.1 first-force/degree witness) and pp. 12--15 (Theorem 1.4 proof chain). The installed guide retains fixed host, Bernoulli seed and stated degree/small-p hypotheses. it neither randomizes the host/update rule nor asserts a propagation-time equivalence.。版本 Archived arXiv:2208.12899v1 (2022. 22 physical pages). published Curtis--Gan--Haddock--Lawrence--Spiro, Discrete Mathematics 347(5) (2024), 113944, doi:10.1016/j.disc.2024.113944.。页码或卷页 22。 [主来源](https://doi.org/10.1016/j.disc.2024.113944)
 
 ## Cluster expansion for abstract polymer models. New bounds from an old approach
 
@@ -3829,6 +3919,9 @@
 - 已有技能。This is a finite LP-based bounding method for Boolean event functions, matching the existing finite moment/probability-duality scope.。
 - 适用范围。The source's basis and disaggregation claims require its specified information structure. It does not supply bounds when event-intersection inputs are missing or incompatible.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual G13.01/.02/.04 dependency. I re-read the report's normalized product-grid mixed-moment LP and full-grid polynomial dual: the active implementation must retain alpha=0, S0=1, y0 and the origin, and solve/check an interpolation system on every grid site. The printed Eq. (29) shortcut is excluded.。版本 Local file rehashed as Prékopa--Vizvári--Regős, RUTCOR Research Report RRR 21-97 (January 1998), 25 physical pages. the RUTCOR report listing is the primary record and no separate published replacement was identified.。页码或卷页 25。 [主来源](https://rutcor.rutgers.edu/1997.html)
 
 ## A Note on the Background of Several Bonferroni-Galambos-Type Inequalities
 
@@ -3837,6 +3930,9 @@
 - 已有技能。The source is relevant to sharp finite-event moment inequalities through the feasible range of count-function expectations.。
 - 适用范围。A chosen inequality still needs its particular moment inputs and convexity conditions. It does not certify bounds from arbitrary inconsistent moment data.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual restricted moment-geometry dependency. The source provides the finite expectation-range convex hull and supporting affine certificates for selected scalar event-count coordinates, subject to its moment and convexity inputs. It does not validate arbitrary inconsistent moments or a generic multiblock/labeled lift.。版本 Local file rehashed as the published Journal of Applied Probability 22(4) (1985), 836-843, DOI 10.2307/3213951. 9 physical pages.。页码或卷页 9。 [主来源](https://doi.org/10.2307/3213951)
 
 ## A Semidefinite Programming Approach to Optimal Moment Bounds for Convex Classes of Distributions
 
@@ -3845,6 +3941,9 @@
 - 已有技能。This supports the existing moment-polynomial-duality route when the distribution class admits the paper's conic representation and the stated duality conditions hold.。
 - 适用范围。Numerical SDP output does not by itself certify exact optimality. Structural distribution assumptions and Slater-type conditions cannot be dropped.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual restricted conic-moment dependency. The current notes use the working paper's distribution-class conic representation and its corrected Proposition 10 small-threshold branch only under the stated generator and duality conditions. Numerical SDP output alone, and unrestricted structural-class transfers, remain excluded.。版本 Local file rehashed as Popescu's INSEAD Working Paper 2004/30/TM (revised March 2004), 38 physical pages. The published citation is Mathematics of Operations Research 30(3) (2005), 632-657, DOI 10.1287/moor.1040.0137. the active scope remains the acquired working paper rather than a page-equivalence claim.。页码或卷页 38。 [主来源](https://doi.org/10.1287/moor.1040.0137)
 
 ## An Inequality for Probabilities
 
@@ -3893,6 +3992,9 @@
 - 已有技能。This supplies a finite-distributional-robustness reference for bounds over all compatible joint laws of a discrete cost vector.。
 - 适用范围。Its tractability claims depend on the described polytope representation and objective form. Fixed marginals do not imply an independence model.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual G13.01 dependency. I re-read the acquired v1's normalized finite-support atom LP for a worst-case event tail under specified discrete marginals and its pointwise marginal-indicator dual. Compact V-polytope, Bernoulli, PERT, and other nonadmitted formulas remain outside this interface.。版本 Local file rehashed as arXiv:2109.01591v1 (3 Sep 2021), 25 physical pages. published in SIAM Journal on Optimization 32(4) (2022), 2828-2858, DOI 10.1137/21M1442504.。页码或卷页 25。 [主来源](https://doi.org/10.1137/21M1442504)
 
 ## Fréchet optimal bounds on the probability of a union with supplementary information
 
@@ -3901,6 +4003,9 @@
 - 已有技能。The source supports finite LP-based Fréchet bounds when the stated bounds on simultaneous occurrence or event probabilities are included as constraints.。
 - 适用范围。Supplementary information must be encoded correctly and shown feasible. Its degree-one setting does not cover arbitrary higher-order data without a separate formulation.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual restricted finite-count LP dependency. The current use is the normalized count LP with supplied mean and tail cap, including the source-specific upper cap and feasibility requirements. Its degree-one supplementary-information setting does not cover arbitrary higher-order data.。版本 Local file rehashed as the published Statistics & Probability Letters 78(3) (2008), 311-319, DOI 10.1016/j.spl.2007.02.019. 9 physical pages.。页码或卷页 9。 [主来源](https://doi.org/10.1016/j.spl.2007.02.019)
 
 ## Improved Bounds on the Probability of a Union and on the Number of Events that Occur
 
@@ -3909,6 +4014,9 @@
 - 已有技能。For event count X, it refines Bonferroni-type bounds for P(X≥r) from intersections through order k+1 and distinguishes full individual intersections from aggregate S_j data.。
 - 适用范围。The refined formulas require the exact supplied intersection data and do not turn aggregate moments into arbitrary labeled k-wise constraints.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual restricted finite-event dependency. The acquired v1 supports the parity-directed truncation and ranked-intersection bound only with the theorem's stated r,k ranges and complete required inputs. The documented incorrect physical-p.7 table row is excluded, and aggregate moments are not promoted to arbitrary labelled k-wise constraints.。版本 Local file rehashed as arXiv:2505.12243v1 (18 May 2025), 7 physical pages. no later publication was identified.。页码或卷页 7。 [主来源](https://arxiv.org/abs/2505.12243)
 
 ## Lower Bounds on the Probability of a Finite Union of Events
 
@@ -3917,6 +4025,9 @@
 - 已有技能。This is a finite LP lower-bound interface when its specified first- and second-order aggregate data are available.。
 - 适用范围。The lower bounds do not recover the exact union probability in general, and arbitrary dependence consistent with inputs remains possible.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual narrow G13.01 dependency. The acquired v5 supports Theorem 5's achievable lower-bound LP using each event probability and its aggregate pair-intersection sum, with its additional count-layer constraints. It is not a degree-k Boolean dual and does not recover the exact union probability under arbitrary dependence.。版本 Local file rehashed as arXiv:1401.5543v5 (1 Feb 2019), 16 physical pages. published in SIAM Journal on Discrete Mathematics 30(3) (2016), 1437-1452, DOI 10.1137/15M100866X.。页码或卷页 16。 [主来源](https://doi.org/10.1137/15M100866X)
 
 ## On Bounding the Union Probability Using Partial Weighted Information
 
@@ -3941,6 +4052,9 @@
 - 已有技能。This is a complexity boundary for finite-event moment/atom linear programs. It prevents treating arbitrary partial-intersection input as a universally tractable exact probability-bound calculation.。
 - 适用范围。It is a hardness statement for its encoded input family, not a replacement for solving a supplied finite LP or a proof that every moment-bound problem is NP-hard.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual complexity-boundary dependency. The acquired v2 supports NP-hardness for generic feasible rational labelled-intersection union endpoints (including the stated small set-size regime). it blocks a universal tractability inference for the atom LP. It is not a hardness theorem for each structured count LP or an alternative to solving a supplied finite LP.。版本 Local file rehashed as arXiv:2605.03556v2 (10 Aug 2026), 21 physical pages. its published version is ESA 2026, LIPIcs 388, Article 129, DOI 10.4230/LIPIcs.ESA.2026.129.。页码或卷页 21。 [主来源](https://doi.org/10.4230/LIPIcs.ESA.2026.129)
 
 ## Probability bounds for n random events under (n − 1)-wise independence
 
@@ -3949,6 +4063,9 @@
 - 已有技能。This is a narrowly specified dependence model for sharp finite-event bounds and polynomial-time evaluation.。
 - 适用范围。It assumes (n−1)-wise independence. Pairwise or arbitrary partial intersection data do not meet that hypothesis.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual narrow finite-event dependency. The acquired v1 supports the sharp k-out-of-n bound interface only under (n-1)-wise independence, retaining the distinction between independence order ell=n-1 and tail threshold k. Pairwise or arbitrary partial-intersection data do not meet its hypothesis.。版本 Local file rehashed as arXiv:2211.01596v1 (3 Nov 2022), 18 physical pages. the matching published article is Operations Research Letters 51(1) (2023), DOI 10.1016/j.orl.2023.01.004.。页码或卷页 18。 [主来源](https://doi.org/10.1016/j.orl.2023.01.004)
 
 ## Reflection of Optimal Supports for k-wise Independent Bits
 
@@ -3981,6 +4098,9 @@
 - 已有技能。This is a finite-event LP reference for lower and upper bounds when the supplied event-intersection data meet the stated order restrictions.。
 - 适用范围。The bounds are about unspecified dependence compatible with the supplied information. They do not infer independence or identify a unique joint law.。
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual restricted finite-event LP dependency. The active route is its fixed-count-layer projection cuts with explicit scaled/unscaled variables and p0 normalization for stated partial-intersection data. It neither infers independence nor identifies a unique compatible joint law.。版本 Local file rehashed as the 17 Aug 2013 13-page author manuscript. the matching published work is Discrete Applied Mathematics 198 (2016), 232-240, DOI 10.1016/j.dam.2015.05.023.。页码或卷页 13。 [主来源](https://doi.org/10.1016/j.dam.2015.05.023)
 
 ## The Maximal Probability that k-wise Independent Bits are All 1
 
@@ -4165,6 +4285,9 @@
 - 已有技能。The existing entry uses the finite compact-front curvature identity obtained from cell Euler characteristic and polygon angle sums.。
 - 适用范围。It requires the stated finite cell decomposition and inner boundary curvature. Global classification, Cheeger estimates and a general planar profile are outside the admitted interface.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Citation/version and current interface rechecked: the active material is confined to the finite compact-front Descartes--Euler identity with its explicit inner-boundary curvature term. The manuscript's global classification/discharging branches are not used or promoted.。版本 Transactions of the American Mathematical Society 359 (2007), 3287-3300. DOI 10.1090/S0002-9947-07-04125-6. local 18-page author-hosted manuscript, not asserted byte-equivalent to the publisher version.。页码或卷页 18。 [主来源](https://doi.org/10.1090/S0002-9947-07-04125-6)
 
 ## An Isoperimetric Inequality and Pursuit-Evasion Games on Triangular Grid Graphs
 
@@ -4189,6 +4312,9 @@
 - 已有技能。The source is already admitted for the guarded induced-subgraph Euler/curvature identity and coarse crossing-edge Cheeger bounds, with a restricted regular-tessellation sphere recurrence.。
 - 适用范围。The source card excludes the printed singleton and tree branches. No exact outer-vertex profile or arbitrary-set extremality follows from its sphere recurrence.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。The preprint's definition/Euler-polygon/Theorem 1 route and regular sphere-counting section were individually checked for the current use: only the guarded curvature-to-crossing-edge Cheeger estimate and qualified regular-tessellation recurrence are active. Singleton, tree, spectral, and exact-profile claims remain excluded.。版本 arXiv:0903.4793v3 (2009), later Mathematische Zeitschrift 268 (2011). DOI 10.1007/s00209-010-0699-0. local object is the 18-page v3 preprint.。页码或卷页 18。 [主来源](https://arxiv.org/abs/0903.4793)
 
 ## Curvature, Geometry and Spectral Properties of Planar Graphs
 
@@ -4221,6 +4347,9 @@
 - 已有技能。The existing route uses the fixed-{p,q} tile-edge profile mechanism based on shared-edge maximization, spiral saturation and the repaired restricted dual descent.。
 - 适用范围。Several broad literal statements of the preprint are excluded. It does not prove a primal outer-vertex result, uniqueness, or a general compression principle.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Preprint sections on complete layers/spirals, Theorem 1.5, and the weak-dual descent were individually checked for the current fixed-regular-tessellation tile-edge use. The ledger retains the same-tessellation C(T) repair and explicitly keeps the broad printed lemma, Corollary 7.2, and classification claims out of scope.。版本 arXiv:2109.05331v1 (11 Sep 2021), later Discrete Mathematics 346 (2023). DOI 10.1007/s00026-022-00631-1. local object is the 28-page v1 preprint.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2109.05331)
 
 ## Isoperimetric Formulas for Hyperbolic Animals
 
@@ -4229,6 +4358,9 @@
 - 已有技能。The accepted interface is the exact large-n tile-edge-perimeter formula in a fixed regular {p,q} tessellation, including its Sturmian-word and spiral construction conditions.。
 - 适用范围。It counts all tile interfaces including hole boundaries. Initial endpoint claims and a transfer to vertex boundary, arbitrary planar graphs, or a fixed-volume outer profile are excluded.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Citation/version and current interface rechecked: active use is the stated n>n2 fixed-{p,q} tile-edge formula through its boundary-word/spiral route, together with the separately labelled O(1) repair. False initial endpoints and any all-n, outer-neighbour, or uniqueness assertion remain excluded.。版本 Graphs and Combinatorics (2025). DOI 10.1007/s00373-025-02900-1. local 23-page Springer version of record.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s00373-025-02900-1)
 
 ## Isoperimetric numbers and spectral radius of some infinite planar graphs
 
@@ -4237,6 +4369,9 @@
 - 已有技能。The finite-region Euler and incidence calculation supports the existing coarse dual crossing-edge Cheeger lower-bound interface.。
 - 适用范围。The broad fixed-boundary theorem is excluded by the skill's source audit. The method does not give a primal outer-vertex profile or a cardinality-preserving compression.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Citation/version and current interface rechecked: active use is the Sections 3--4 Euler/degree/boundary incidence reduction and safe Theorem 6.1 coarse raw dual edge-Cheeger bound. The unrestricted fixed-q statement and non-source repair remain excluded, so no unresolved claim is promoted.。版本 Mathematica Slovaca 42(4) (1992), 411-425. local 16-page DML scan (terms cover plus article).。页码或卷页 16。 [主来源](https://www.dml.cz/handle/10338.dmlcz/128596)
 
 ## Isoperimetrically Optimal Polygons in the Triangular Grid with Jordan-type Neighbourhood on the Boundary
 
@@ -4253,6 +4388,9 @@
 - 已有技能。The existing source card uses the right-most-circuit encoding between finite induced open-cluster sets and ambient edge cuts.。
 - 适用范围。It is only a contour/edge-cut interface for supercritical bond percolation on Z². It is not an outer-vertex profile or a general planar isoperimetric theorem.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Preprint sections on right-most paths/circuits and the proof of the contour correspondence were individually checked against the current use: only the finite connected open-cluster outer-medial contour encoding and the two stated boundary inequalities are active. Profile, concentration, and literal local-bound repairs remain excluded/pending.。版本 arXiv:1211.0745v2 (14 Jan 2015), published in Communications on Pure and Applied Mathematics 68 (2015). local object is the 40-page v2 preprint.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1211.0745)
 
 ## Limit of the Wulff crystal when approaching criticality for isoperimetry in 2D percolation
 
@@ -4269,6 +4407,9 @@
 - 已有技能。Its restricted saturation and lattice-structure arguments support the existing square-lattice vertex-boundary interface.。
 - 适用范围。The route is limited to its named Euclidean lattice and boundary statistic. It does not identify all minimizers in other graphs or imply hyperbolic, edge, or tile-boundary results.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Citation/version and current interface rechecked: active use is restricted to the Z^2 l1 distinct-outside-neighbour canonical diagonal-box equality/excess characterization and its guarded saturation support. Cone, hyperbolic, edge/face/tile, and global-minimal-set-graph claims remain excluded.。版本 Electronic Journal of Combinatorics 28(3) (2021), P3.57. DOI 10.37236/10055. local published 32-page PDF.。页码或卷页 32。 [主来源](https://doi.org/10.37236/10055)
 
 ## Polyiamonds and Polyhexes with Minimum Site-Perimeter and Achievement Games
 
@@ -4277,6 +4418,9 @@
 - 已有技能。The exact triangular- and hexagonal-cell fixed-perimeter capacity formulas are already recorded as a narrowly bounded planar-isoperimetry interface.。
 - 适用范围。The boundary counts distinct unoccupied side-neighbor cells, including holes. It does not establish all-size inverse attainment, arbitrary planar profiles, or game conclusions.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Citation/version and current interface rechecked: retain only the fixed distinct outside-cell site-perimeter capacity formulas and their one-sided inverse bounds for connected triangular/hexagonal animals, with the ledger's stated corrections and hole/duality guards. no all-size inverse or edge-cut substitution is active.。版本 Electronic Journal of Combinatorics 17(1) (2010), R65. DOI 10.37236/337. local version of record.。页码或卷页 14。 [主来源](https://doi.org/10.37236/337)
 
 ## Sharp isoperimetric inequalities for infinite plane graphs with bounded vertex and face degrees
 
@@ -4293,6 +4437,9 @@
 - 已有技能。The existing source card retains the connected triangular-lattice Euler and bond/triangle-incidence subinterface used to compare auxiliary area and perimeter quantities.。
 - 适用范围。The accepted interface excludes the paper's sharp N^{3/4} shape law, full minimizer classification, and any general planar or outside-vertex transfer.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Citation/version and current interface rechecked: retain the connected triangular-lattice bond/triangle/Euler auxiliary inequalities only, with the imported theta_n dependency explicit and the h=0 reverse-equality guard. The sharp N^(3/4), Wulff, and global minimizer branches remain outside active use.。版本 Journal of Nonlinear Science 27 (2017), 627-660. DOI 10.1007/s00332-016-9346-1. local Springer version of record.。页码或卷页 34。 [主来源](https://doi.org/10.1007/s00332-016-9346-1)
 
 ## Site percolation and isoperimetric inequalities for plane graphs
 
@@ -4309,6 +4456,9 @@
 - 已有技能。The source contributes the existing exact capacity route for the four-neighbor internal occupied-cell boundary on finite square-cell subsets.。
 - 适用范围。Internal, outside and edge boundaries differ. The accepted use does not assert shape uniqueness, an exterior-boundary theorem, or transfer beyond the square lattice.。
 - 相关技能。[probability-planar-isoperimetry](../../../../probability-planar-isoperimetry/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-planar-isoperimetry@793ae23354afd67405077d8ecf7c1b23330c4667b79c2d864390fd444f2912f2。
+- 处置依据。Citation/version and current interface rechecked: current use is only the numeric occupied/internal square-cell boundary capacity and attained inverse after the separately recorded Gupta-based erosion audit. source shape, connectedness, exterior, and density branches are not promoted.。版本 Acta Universitatis Palackianae Olomucensis, Mathematica 40(1) (2001), 63-77. local 16-page DML scan (terms cover plus article).。页码或卷页 16。 [主来源](https://www.dml.cz/handle/10338.dmlcz/120441)
 
 ## Matroid Prophet Inequalities
 
@@ -4839,6 +4989,9 @@
 - 已有技能。The paper applies noncommutative independent-sum estimates to Lp norm comparisons for random matrices and symmetric subspaces.。
 - 适用范围。The bounds require the specified noncommutative Lp algebra and p-range. They do not yield a commutative tensor injective-norm result without a separate reduction.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Current W12-020 source re-read at PDF pp. 9–15: conditioned row/column and diagonal strong-Lp Rosenthal/Burkholder inequalities under its independence/filtration hypotheses. no cross-2 Orlicz modular endpoint is claimed.。版本 arXiv:0705.1952v1。页码或卷页 38。 [主来源](https://arxiv.org/abs/0705.1952)
 
 ## Noncommutative Khintchine Inequalities in Interpolation Spaces of Lp-Spaces
 
@@ -4863,6 +5016,9 @@
 - 已有技能。The source treats weak Orlicz spaces as interpolation classes and states weak Phi-moment martingale inequalities in its noncommutative setting.。
 - 适用范围。Weak-Orlicz conclusions are not strong Lp estimates, and the Phi-index and trace-algebra requirements remain necessary.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Current W12-023 source re-read at PDF pp. 12–16: weak-Orlicz martingale/Khintchine estimates in separated index regimes. it does not supply the common all-threshold cross-2 decomposition.。版本 arXiv:1006.0091v2。页码或卷页 17。 [主来源](https://arxiv.org/abs/1006.0091)
 
 ## On the Injective Norm of Sums of Random Tensors and the Moments of Gaussian Chaoses
 
@@ -4887,6 +5043,9 @@
 - 已有技能。The paper gives a covering-number based order bound for the spectral norm of a random tensor under its subgaussian-entry assumption.。
 - 适用范围。The displayed spectral norm is the Euclidean tensor operator norm and should not be relabelled as a general ell-p injective norm or a noncommutative estimate.。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Current W12-007 source re-read at PDF pp. 1–3: the covering proof gives a subgaussian independent-entry tensor spectral-norm bound only. it does not transfer to an arbitrary correlated Gaussian series.。版本 arXiv:1407.1870v1。页码或卷页 5。 [主来源](https://arxiv.org/abs/1407.1870)
 
 ## Large Fringe Trees for Random Trees with Given Vertex Degrees
 
@@ -5209,6 +5368,9 @@
 - 已有技能。The notes collect proofs and scoped statements for bridge decompositions and the exact honeycomb connective constant.。
 - 适用范围。Lecture-note coverage does not prove discrete curve convergence to SLE. Each lattice, observable and asymptotic conclusion must retain its stated hypotheses.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S006 method compendium: strict Z^d bridge/polygon and honeycomb scalar arguments are retained with their model gates. its finite-volume integral/continuous-time weak-SAW sections stay separate, and cited lace/RG details are not promoted to independently verified proofs. It supplies no honeycomb curve tightness, DMP, convergence, or SLE identification.。版本 Archived original rehashed as arXiv:1206.2092v1 (11 Jun 2012), 73 physical pages. published as the single proceedings contribution in Clay Mathematics Proceedings 15 (2012), 395–467, not a whole-book read.。页码或卷页 73。 [主来源](https://arxiv.org/abs/1206.2092)
 
 ## Locality of Connective Constants
 
@@ -5217,6 +5379,9 @@
 - 已有技能。The source proves locality of connective constants when the graphs satisfy the required quasi-transitivity and unimodular graph-height hypotheses.。
 - 适用范围。Agreement on finite rooted balls alone is insufficient. The theorem has explicit graph-action and height-function assumptions.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S011 graph-SAW interface: bridge-constant equality/locality is retained only for infinite connected locally finite simple quasi-transitive graphs with the stated unimodular height function, bounded height increment and orbit-connector controls. The checked opening and theorem pages exclude rooted-ball agreement alone and any curve-limit transfer.。版本 Archived original rehashed as arXiv:1412.0150v5 (18 Aug 2018), 25 physical pages. published in Discrete Mathematics 341(12) (2018), 3483–3497, DOI 10.1016/j.disc.2018.08.013.。页码或卷页 25。 [主来源](https://doi.org/10.1016/j.disc.2018.08.013)
 
 ## Logarithmic correction for the susceptibility of the 4-dimensional weakly self-avoiding walk: a renormalisation group analysis
 
@@ -5233,6 +5398,9 @@
 - 已有技能。The source supplies rigorous lower bounds for the hypercubic-lattice SAW connective constant via its loop-erasure/restoration construction.。
 - 适用范围。The numerical lower bounds are dimension- and computation-specific. They do not identify the exact connective constant or transfer to arbitrary transitive graphs.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S018 restricted interface: deterministic hypercubic loop-erasure/restoration and taboo-loop Green-function lower bounds, with memory convention and finite-Green-function gates. The checked source/erratum preserve the d=2 uncertified numerical caveat, correction of tables, and distinction between diagonal return Green functions and susceptibility. no random-cluster or curve-limit transfer.。版本 Archived original rehashed as arXiv:hep-lat/9302003v1 (11 Feb 1993), 35 physical pages. published in Journal of Statistical Physics 72 (1993), 479–517, DOI 10.1007/BF01048021. The separate 1995 erratum was checked as same-work correction evidence, not a second source.。页码或卷页 35。 [主来源](https://doi.org/10.1007/BF01048021)
 
 ## Quantitative sub-ballisticity of self-avoiding walk on the hexagonal lattice
 
@@ -5249,6 +5417,9 @@
 - 已有技能。For the stated nearest-neighbour SAW on Z^d, d>=2, the preprint gives an explicit decay formulation for ballistic displacement events.。
 - 适用范围。This preprint's theorem remains tied to Z^d and its quantitative analysis of the earlier proof. It does not cover arbitrary transitive graphs or continuum SLE.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S026 restricted interface: Theorem 1.2 supplies quantitative maximum-displacement/bridge-renewal bounds for uniform nearest-neighbour Z^d SAW only at n>=n0(v), with its explicit T(v). The checked pp.1–4 retain the literal Theorem 1.4 log-log all-T>=1 defect (undefined at 1 and negative at 2), so no repaired small-T statement, SLE, or percolation transfer is adopted.。版本 Archived original rehashed as arXiv:2610.40520v1 (29 Oct 2026), 33 physical pages. unrefereed preprint, with no journal publication asserted.。页码或卷页 33。 [主来源](https://arxiv.org/abs/2610.40520)
 
 ## SAWs, trails, kites, patterns
 
@@ -5257,6 +5428,9 @@
 - 已有技能。Under its vertex-transitivity and height-function assumptions, the paper relates strict inequality of SAW and trail constants to a graph pattern criterion.。
 - 适用范围。The route depends on a stated pattern theorem and height-function conditions. It supplies neither a general graph algorithm nor a planar scaling-limit result.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S029 restricted interface: retain only fixed-endpoint K_d coefficients, the distinct Sigma/Sigma1/Sigma-minus SAW–trail encodings, and prime-bridge B=Q/(1-Q) where Q<1. The checked pp.7–10 and 21–31 leave the boundary-to-radius steps (3.17/5.23), omitted trail proof, cited positive-frequency/Hammersley–Welsh inputs, and strict Theorems 1.2/4.7/6.1 as unresolved/source-stated rather than certified.。版本 Archived original rehashed as arXiv:2611.00816v1 (31 Oct 2026), 34 physical pages. unrefereed author preprint, with no journal version asserted.。页码或卷页 34。 [主来源](https://arxiv.org/abs/2611.00816)
 
 ## Self-avoiding walk is sub-ballistic
 
@@ -5265,6 +5439,9 @@
 - 已有技能。For each d>=2 and every positive speed threshold, the paper proves an exponential upper bound for the maximum displacement of uniform n-step SAW on Z^d.。
 - 适用范围。This is the nonquantitative model-specific result used by later refinements. It does not provide a planar SLE limit or bounds on a different walk law.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S007 bridge-renewal/diamond-point interface: asymptotic sub-ballisticity for uniform rooted strict nearest-neighbour SAW on Z^d, d>=2, with maximum path displacement. The literal prefactor-free all-n display fails at n=1,v=1/2, so the retained method is only the sufficiently-large-n form (or a separately proved finite prefactor), never a curve/SLE result.。版本 Archived original rehashed as arXiv:1205.0401v1 (2 May 2012), 27 physical pages. published in Communications in Mathematical Physics 324(2) (2013), 401–423, DOI 10.1007/s00220-013-1811-1.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1205.0401)
 
 ## Self-avoiding walk on the hypercube
 
@@ -5281,6 +5458,9 @@
 - 已有技能。The paper relates graph-height functions, bridge growth and connective constants to stated amenability and transitivity assumptions.。
 - 适用范围。Amenability alone does not imply every height-function property. The results distinguish elementary amenable and Grigorchuk-group cases.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S021 graph/group interface: amenability, graph-height, spectral-bottom and girth connective-constant tools only for the specified infinite locally finite connected transitive simple graphs and Cayley-group hypotheses. The checked source scopes exclude treating amenability alone as a height-function theorem or transferring deterministic graph results to Euclidean random environments/SLE.。版本 Archived original rehashed as arXiv:1510.08659v2 (24 Nov 2015), 27 physical pages. published in Electronic Journal of Combinatorics 24(4) (2017), P4.38, DOI 10.37236/6577.。页码或卷页 27。 [主来源](https://doi.org/10.37236/6577)
 
 ## Self-avoiding walks and polygons on hyperbolic graphs
 
@@ -5289,6 +5469,9 @@
 - 已有技能。The self-avoiding-walk skill already uses the stated regular-tessellation polygon interface, including the relevant finite Euler and contour ingredients.。
 - 适用范围。The model fixes a regular hyperbolic tessellation. It does not establish a result for arbitrary planar graphs, general SLE, or a universal polygon enumeration law.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S022 auxiliary interface: hyperbolic tessellation SAW/SAP growth and the conditional vertex-transitive implication mu_p<mu_w => ballisticity. The checked theorem pages retain the regular-tessellation model and conditional gap. no hyperbolic metric estimate is transferred to honeycomb Euclidean SAW, C108, or SLE.。版本 Archived original rehashed as arXiv:1908.00127v2 (25 Aug 2022), 35 physical pages. published in Journal of Graph Theory 106 (2024), 435–473, DOI 10.1002/jgt.23087. The read arXiv manuscript is not asserted page-equivalent to the publisher version.。页码或卷页 35。 [主来源](https://doi.org/10.1002/jgt.23087)
 
 ## Self-avoiding walks and the Fisher transformation
 
@@ -5313,6 +5496,9 @@
 - 已有技能。For the hexagonal lattice, the source proves the exact connective constant using its discrete parafermionic observable.。
 - 适用范围。The observable is lattice-specific. The paper states a conjectural SLE consequence separately and does not prove discrete curve convergence.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S001 interface: the finite simply connected honeycomb parafermionic observable/bridge argument gives the exact scalar connective constant sqrt(2+sqrt(2)). The checked theorem pages retain the midpoint/domain convention and the paper's SLE discussion as conjectural. no tightness, DMP, or curve identification is adopted.。版本 Archived original rehashed as arXiv:1007.0575v2 (27 Jun 2011), 11 physical pages. published in Annals of Mathematics 175(3) (2012), 1653–1665, DOI 10.4007/annals.2012.175.3.14.。页码或卷页 11。 [主来源](https://doi.org/10.4007/annals.2012.175.3.14)
 
 ## The critical fugacity for surface adsorption of self-avoiding walks on the honeycomb lattice is 1+sqrt(2)
 
@@ -5321,6 +5507,9 @@
 - 已有技能。For the stated honeycomb half-plane adsorption model, the source proves the critical surface fugacity value 1+sqrt(2).。
 - 适用范围。The exact value uses the particular honeycomb observable and boundary convention. It does not transfer to other lattices or generic polymer adsorption.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual restricted W23S016 interface: n=0 honeycomb half-plane adsorption and the parafermionic boundary identity establish the critical surface fugacity 1+sqrt(2). The checked source pages 1–3 retain the honeycomb boundary convention and bridge-height input. this is not a bulk-lattice curve/SLE method.。版本 Archived original rehashed as arXiv:1109.0358v5 (24 Sep 2013), 25 physical pages. published as Communications in Mathematical Physics 326 (2014), 727–754, DOI 10.1007/s00220-014-1896-1.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1109.0358)
 
 ## The Hammersley-Welsh bound for self-avoiding walk revisited
 
@@ -5329,6 +5518,9 @@
 - 已有技能。The paper gives a simplified proof of the classical stretched-exponential SAW counting bound and an o(sqrt(n)) improvement conditional on sub-ballisticity input.。
 - 适用范围。The result is for Z^d with the stated count normalization. The o(sqrt(n)) improvement relies on the indicated sub-ballisticity theorem and is not a universal graph estimate.。
 - 相关技能。[probability-self-avoiding-walks-and-sle](../../../../probability-self-avoiding-walks-and-sle/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-self-avoiding-walks-and-sle@8a26879579e65a31595a39786168a3a871ba510cff1adba28f43407ae7d89ece。
+- 处置依据。Actual W23S014 restricted bridge-tail/counting interface for nearest-neighbour Z^d SAW. The source's literal positive-phi all-n endpoint statement has the recorded n=m=1 counterexample, so only the asymptotic/appropriately prefactored transfer and explicitly conditional refinements remain usable. no silent repair or generic graph claim is admitted.。版本 Archived original rehashed as arXiv:1708.09460v3 (22 Nov 2017), 9 physical pages. published as Electronic Communications in Probability 23 (2018), Article 5, DOI 10.1214/17-ECP94. The archived preprint, not a page-equivalence claim for the journal PDF, was read.。页码或卷页 9。 [主来源](https://arxiv.org/abs/1708.09460)
 
 ## Weighted self-avoiding walks
 

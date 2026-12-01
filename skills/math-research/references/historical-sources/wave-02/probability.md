@@ -2646,6 +2646,9 @@
 - 已有技能。For a power series with nonnegative coefficients summing at most one, the paper gives an exact p-coin factory; its fast-factory lower bound gives E[N]≥(f'(p))²/[p(1-p)f(p)(1-f(p))] under its differentiability assumptions.。
 - 适用范围。Coefficient sign/sum conditions, iid input coins, and the paper's fast-factory condition are essential. The lower bound is not a universal expected-cost formula for arbitrary factories.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active nonnegative-power-series factory route: local Algorithm 1 and its exactness/cost discussion were reread. use remains limited to the nonnegative summable coefficient representation.。版本 arXiv:1612.08923v5 (2018-12-18). Stochastic Processes and their Applications 129(11) (2019), 4366–4384。页码或卷页 21。 [主来源](https://arxiv.org/abs/1612.08923)
 
 ## Bernoulli Factories and Black-Box Reductions in Mechanism Design
 
@@ -2662,6 +2665,9 @@
 - 已有技能。The article uses Bernoulli factories to derive duality relations for broad genetics models, with Wright–Fisher diffusions having general drift and Allen–Cahn equations with nonlinear forcing as examples.。
 - 适用范围。This is a model-specific duality construction; a factory interface must still verify its drift/forcing representation and the allowed random primitives before use in another simulation problem.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active Keane–O’Brien residual-mixture interface: local §2 and Eq. (2) were reread. it requires supplied residual arrays and η_k, and remains a mixture of finite factories rather than a generic executable constructor.。版本 Theoretical Population Biology 156 (2024), 40–45. final open-access publisher version。页码或卷页 6。 [主来源](https://doi.org/10.1016/j.tpb.2024.01.002)
 
 ## Bernoulli Factories for Flow-Based Polytopes
 
@@ -2678,6 +2684,9 @@
 - 已有技能。Given weights factorized as known positive ci times an available Bernoulli coin of probability bi, the Bernoulli race samples an ancestor exactly proportional to bici; the paper analyzes an O(N)-type implementation with alias preprocessing.。
 - 适用范围。This is categorical resampling, not a scalar Bernoulli factory; exactness needs valid coins and positive proposal weights, while runtime depends on acceptance probability and cost model.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active exact categorical Bernoulli-race route: local Proposition 2/race section was reread. the retained claim is the stated c_i b_i/Σc_jb_j output with its geometric success clock.。版本 arXiv:1903.00939v1. AISTATS 2019 conference version。页码或卷页 19。 [主来源](https://arxiv.org/abs/1903.00939)
 
 ## Combinatorial Bernoulli Factories
 
@@ -2686,6 +2695,9 @@
 - 已有技能。For polytopes P⊂[0,1]^n, it develops vertex-valued factories with expectation x and identifies affine sections of the cube as the relevant feasible class, using Bernstein-polynomial/race constructions.。
 - 适用范围。The output is a vertex-valued vector, often with external randomness. Distinguish interior a.s.-termination from strong boundary/uniform-tail claims; it is not a scalar f(p)-coin theorem.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active structured-output race route: local Lemma 2.4/Corollary 2.6/Theorem 2.8 were reread. use requires nonnegative Bernstein monomials, positive total weight for a.s. termination, and the stated balance identity.。版本 Bernoulli 29(2) (2023), 1246–1274. local arXiv:2011.03865v2 (2024-02-20) version。页码或卷页 42。 [主来源](https://doi.org/10.3150/22-BEJ1520)
 
 ## Designing perfect simulation algorithms using local correctness
 
@@ -2694,6 +2706,9 @@
 - 已有技能。It formulates the Fundamental Theorem of Perfect Simulation: a recursive probabilistic sampler is exact when it terminates almost surely and is locally correct after recursive calls are replaced by target-law oracles; the paper lists applications including Bernoulli factories.。
 - 适用范围。Local correctness must be proved for the actual recursive calls and target law, and almost-sure termination is a separate requirement from an expected-runtime bound.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active recursion correctness gate: local Theorem 1 was reread. local correctness is used only together with a.s. finite recursion, and does not establish finite expected runtime.。版本 arXiv:1907.06748v1 (2019-07-15. local PDF version 2019-07-17)。页码或卷页 18。 [主来源](https://arxiv.org/abs/1907.06748)
 
 ## Efficient Bernoulli factory MCMC for intractable posteriors
 
@@ -2702,6 +2717,9 @@
 - 已有技能。The manuscript presents exact portkey Barker-type MCMC accept/reject schemes for intractable posteriors, using two stable Bernoulli factories and relying on usable local upper or lower target-density bounds.。
 - 适用范围。The asserted efficiency needs the required local density bounds and the paper's MCMC setting; it does not turn a generic unbiased likelihood estimator into an exact Bernoulli-factory acceptance coin.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active two-coin/portkey Barker route: local Algorithms 2–3 and Theorem 2 were reread. exact output law is retained only with its local bounds and geometric-loop clock.。版本 arXiv:2004.07471v3 (revised 2021-04-23. local title page 2021-04-26). Biometrika (2021), asab031。页码或卷页 22。 [主来源](https://doi.org/10.1093/biomet/asab031)
 
 ## Exact Sampling for Intractable Probability Distributions via a Bernoulli Factory
 
@@ -2718,6 +2736,9 @@
 - 已有技能。For a closed interval inside (0,1), the paper states that real-analytic target functions admit exact simulations with exponentially decaying input-toss tails, and that fast simulation implies analyticity on open subdomains.。
 - 适用范围。The result is interval-scoped and targets values in (0,1); behavior at boundary parameters and construction costs require the later proof machinery.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active Bernstein-envelope/stopping route: local Proposition 3 was reread. use retains compatible lower/upper arrays, coefficient/event conditions, and the separately stated stopping-tail interface.。版本 arXiv:math/0309222v5. Annals of Applied Probability 15(1A) (2005), 93–115。页码或卷页 23。 [主来源](https://arxiv.org/abs/math/0309222)
 
 ## From the Bernoulli Factory to a Dice Enterprise via Perfect Sampling of Markov Chains
 
@@ -2726,6 +2747,9 @@
 - 已有技能。The paper constructs factories for rational probability maps by perfect sampling of ladder Markov chains; the installed source card restricts its use to a verified closed-positive-denominator, nonnegative-representation subclass and records its CFTP cost clock.。
 - 适用范围。Do not apply the literal open-simplex rational-map claim without checking the stronger ladder representation conditions; update counts do not by themselves include die-only auxiliary-uniform generation cost.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active recursive perfect-sampling route: local Corollary 3.7 and Eq. (12) were reread. exactness relies on the supplied fine connected scalar ladder and common monotone update, not a generic finite-mean-runtime claim.。版本 arXiv:1912.09229v2. Annals of Applied Probability 32(1) (2022), 327–359。页码或卷页 40。 [主来源](https://arxiv.org/abs/1912.09229)
 
 ## Functions Arising by Coin Flipping
 
@@ -2750,6 +2774,9 @@
 - 已有技能。For f(p)=Cp on p≤(1−ε)/C, it states a uniform expected-flip upper bound 9.5 C/ε and a matching-order lower bound for ε≤1/2, so the stated construction is constant-factor optimal.。
 - 适用范围。The factory has the explicit safety margin Cp≤1−ε and i.i.d. p-coin input; it cannot be applied when f approaches one without the required slack.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active bounded-martingale linear-factory route: local §2 transition-kernel construction was reread. source exactness remains conditional on a.s. absorption and does not silently supply stronger tails.。版本 arXiv:1308.1562v2 (2014-07-18. local PDF version 2018-03-12). Combinatorics, Probability and Computing 25(4) (2016), 577–591。页码或卷页 18。 [主来源](https://arxiv.org/abs/1308.1562)
 
 ## New coins from old, smoothly
 
@@ -2782,6 +2809,9 @@
 - 已有技能。The paper gives impossibility results for generic conversion of unbiased estimators into a.s.-nonnegative unbiased estimators, while isolating bounded-support f-factory conditions where additional information permits construction.。
 - 适用范围。Its output is a nonnegative real unbiased estimator for iid inputs, not automatically a Bernoulli bit. Preserve support information, auxiliary randomness, and the target function class.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active output-contract boundary: local Theorem 3.1 was reread. it characterizes nonnegative unbiased estimators and supports only a separately specified independent Bernoulliization, not relabeling an estimator as a bit.。版本 arXiv:1309.6473v4 (2015-04-01). Annals of Statistics 43(2) (2015), 769–784。页码或卷页 17。 [主来源](https://arxiv.org/abs/1309.6473)
 
 ## Optimal linear Bernoulli factories for small mean problems
 
@@ -2790,6 +2820,9 @@
 - 已有技能。It gives a linear Cp factory tuned to small Cp with approximately C expected input flips to first order, and describes an extension to simulate a bounded multivariate linear form Σ C_i p_i.。
 - 适用范围。The claimed first-order optimality is restricted to the stated small-mean regime; the target linear form must remain a valid probability over its specified domain.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active logistic linear-factory route: local Lemmas 1–2 were reread. exact logistic output and expected p-coin count retain the source’s C,r parameter and clock.。版本 arXiv:1507.00843v2 (2016-09-27). Methodology and Computing in Applied Probability 19 (2017), 631–645。页码或卷页 21。 [主来源](https://arxiv.org/abs/1507.00843)
 
 ## Scalable Bernoulli Factory MCMC for Intractable Marginalised Posteriors
 
@@ -2806,6 +2839,9 @@
 - 已有技能。The source discusses construction and checking of random digit streams and uses the logistic-map recurrence to explain why theoretical distribution properties can fail under finite-precision roundoff.。
 - 适用范围。The inspected pages are historical exposition, not an exact Bernoulli-factory theorem; bibliographic identity beyond title/author needs a separate catalog check.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active auxiliary-randomness extraction boundary: the complete local reprint was reread for pair-rejection fair-bit extraction. its exact geometric pair cost remains separate from p-coin factory cost.。版本 National Bureau of Standards Applied Mathematics Series 12 (1951), 36–38. local reprint pp. 768–770。页码或卷页 3。 [主来源](https://doi.org/10.6028/NBS.AMS.12)
 
 ## Analysis of Boolean Functions
 

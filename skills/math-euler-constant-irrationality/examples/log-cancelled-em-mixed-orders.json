@@ -1,0 +1,7 @@
+{
+  "candidate": "truncations",
+  "terms": [
+    {"n": 2, "c": 2, "order": 0},
+    {"n": 4, "c": -1, "order": 2}
+  ]
+}

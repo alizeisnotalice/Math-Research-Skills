@@ -215,6 +215,9 @@
 - 已有技能。For matched bases, the stage-wise restricted dual bound is no larger than the nonanticipativity-dual bound; the construction is basis dependent.。
 - 适用范围。Only stated scenario-based MSMIP and restricted spaces are covered; not unrestricted strong duality.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: Lagrangian dual decision rules and their restricted-dual bound comparison are not used by the current A04 procedure. The installed route makes no strong-duality or generic policy-bound claim from this model-specific framework.。版本 Local file rehashed as arXiv:2001.00761v2 (15 Aug 2022), 59 physical pages. published as Operations Research 72(2) (2024), DOI 10.1287/opre.2022.2366.。页码或卷页 59。 [主来源](https://doi.org/10.1287/opre.2022.2366)
 
 ## Multistage Distributionally Robust Mixed-Integer Programming with Decision-Dependent Moment-Based Ambiguity Sets
 

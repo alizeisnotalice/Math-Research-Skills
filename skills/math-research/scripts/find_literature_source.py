@@ -38,6 +38,7 @@ REVIEW_OUTCOMES = {
     "citation-only": ("citation", "citation"),
     "adjacent-reviewed": ("adjacent", "context"),
     "dependency-rechecked": ("scoped-reference", "dependency"),
+    "scoped-context-reviewed": ("scoped-reference", "context"),
     "existing-method-rechecked": ("existing", "dependency"),
     "existing-context-reviewed": ("existing", "context"),
 }

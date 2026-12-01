@@ -42,6 +42,11 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 用[牛顿势体积预算](references/atomic-newton-volume-budget.md)合计排除球体积与外部势层集。共享的分块输入须满足每块的支撑和实际质量。
 - 用户给定相对边缘宽度时，用[精确尺度搜索](references/newton-margin-scale.md)把候选尺度和证明区间交回体积检查器。尺度最优性限于给定分块和相对宽度。
 
+## 图面上的同半径捕获
+
+- 对有限个有理仿射函数的逐点最大值或最小值，用[共同椭球差商](references/affine-envelope-ellipsoid.md)核对每个斜率所需的半正定余量。共同矩阵允许降秩。
+- 用[图面收缩证书](references/ellipsoid-graph-same-radius-transfer.md)逐项核对开球见证在同一半径下保留的来源和雅可比。给定共同矩阵时，可先[优化变换参数](references/graph-contraction-lambda.md)，再检查所选查询。若要传递连续层集的弱型界，仍需换元与底测度的密度估计。
+
 ## 证据范围
 
 一般弱型用 \(\alpha|\{M_B^c\mu>\alpha\}|/\mu(\mathbb R^d)\)。限制弱型只比较特征函数的相应比值。原子证书与小支撑的光滑化余量可转成有限 \(L^1\) 下界，特征函数模型另需构造。强 \(L^p\) 和离散格点球的结论须核对底空间与指数再引用。

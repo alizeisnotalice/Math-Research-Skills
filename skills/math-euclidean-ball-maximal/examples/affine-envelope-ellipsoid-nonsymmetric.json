@@ -1,0 +1,6 @@
+{
+  "dimension": 2,
+  "envelope": "max",
+  "affine_pieces": [{"id": "x", "slope": ["1", "0"], "intercept": "0"}],
+  "ellipsoid_matrix": [["1", "1/3"], ["0", "1"]]
+}

@@ -800,6 +800,9 @@
 - 已有技能。It introduces a node formulation for multistage stochastic programs with decision-dependent uncertainty that avoids an explicit nonanticipativity-constraint listing.。
 - 适用范围。The exact algorithm advertised is only for a special case, and the formulation still depends on its information-node model.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: the endogenous-uncertainty node formulation is not called by A04. A04 explicitly requires constructing and checking its own information blocks rather than importing this model-specific replacement for explicit nonanticipativity constraints.。版本 Local file rehashed as arXiv:2102.07131v1 (14 Feb 2021), 22 physical pages.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2102.07131)
 
 ## Column Generation for Multistage Stochastic Mixed-Integer Nonlinear Programs with Discrete State Variables
 
@@ -808,6 +811,9 @@
 - 已有技能。It proposes column generation for multistage stochastic mixed-integer nonlinear programs with discrete state variables.。
 - 适用范围。The source targets its stated discrete-state MINLP class rather than an unrestricted multistage integer programme.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: column generation for discrete-state multistage stochastic MINLP is not called by A04. Its decomposition assumptions supply no generic equality-graph or sparse nonanticipativity certificate.。版本 Local file rehashed as arXiv:2406.05052v2 (8 Mar 2025), 31 physical pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2406.05052)
 
 ## Computationally Efficient Solution of Mixed Integer Model Predictive Control Problems via Machine Learning Aided Benders Decomposition
 
@@ -816,6 +822,9 @@
 - 已有技能。It proposes a Benders-decomposition approach aided by machine learning for online mixed-integer MPC problems.。
 - 适用范围。The claimed computational benefit is algorithm- and training-distribution specific.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: machine-learning-aided Benders decomposition for mixed-integer MPC is not used by A04 and does not certify nonanticipative equality coverage or a global sparse constraint minimum.。版本 Local file rehashed as arXiv:2309.16508v1 (28 Sep 2023), 12 physical pages.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2309.16508)
 
 ## Convex Quadratic Sets and the Complexity of Mixed Integer Convex Quadratic Programming
 
@@ -824,6 +833,9 @@
 - 已有技能。It studies dimension reduction for mixed-integer convex quadratic sets and complexity questions for mixed-integer convex quadratic programming.。
 - 适用范围。The conclusions retain the stated quadratic-set and integer-dimension restrictions.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: convex-quadratic-set dimension and complexity results are not used by the current A04 information-history, equality-graph, or indicator-bound workflow.。版本 Local file rehashed as arXiv:2311.00099v2 (2 Feb 2024), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2311.00099)
 
 ## Distributionally Risk-Receptive and Robust Multistage Stochastic Integer Programs and Interdiction Models
 
@@ -840,6 +852,9 @@
 - 已有技能。The source gives fixed-parameter algorithms for multistage stochastic integer programs with bounded primal treedepth, organised by a rooted-forest matrix structure.。
 - 适用范围。Algorithmic guarantees depend on the stated structural parameter; they are not a general-purpose MIP solver guarantee.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: fixed-parameter algorithms for multistage stochastic matrices with bounded primal treedepth are not invoked by the A04 modelling-and-connectivity procedure.。版本 Local file rehashed as arXiv:2012.11742v1 (21 Dec 2020), 23 physical pages.。页码或卷页 23。 [主来源](https://arxiv.org/abs/2012.11742)
 
 ## FMIP: Joint Continuous-Integer Flow for Mixed-Integer Linear Programming
 
@@ -856,6 +871,9 @@
 - 已有技能。It learns strategies for parametric MILPs arising in MPC and quantifies suboptimality of computed solutions using LP partitions and certificates.。
 - 适用范围。The certificate and prediction scope are tied to the trained parametric-MILP strategy class.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: the learned parametric-MILP MPC strategy and its LP-partition certificate are not invoked by A04. They provide neither a nonanticipativity-equality construction nor a big-M or global minimum-edge certificate.。版本 Local file rehashed as arXiv:2303.12152v2 (23 Mar 2023), 6 physical pages.。页码或卷页 6。 [主来源](https://arxiv.org/abs/2303.12152)
 
 ## Multistage Robust Discrete Optimization via Quantified Integer Programming
 
@@ -864,6 +882,9 @@
 - 已有技能。The paper treats multistage robust discrete decisions through quantified integer programming, addressing reaction after information becomes available.。
 - 适用范围。Quantifier structure and discrete uncertainty model must be retained; this does not justify arbitrary stochastic formulations.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: quantified-integer encoding of multistage robust discrete optimization is not an A04 step. The current procedure neither constructs quantified formulations nor transfers its search-tree guarantees to scenario-block equality graphs.。版本 Local file rehashed as arXiv:2009.12256v2 (10 Feb 2021), 31 physical pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2009.12256)
 
 ## Multistage Robust Mixed-Integer Optimization Under Endogenous Uncertainty
 
@@ -872,6 +893,9 @@
 - 已有技能。It models decision-dependent uncertainty sets in a multistage robust mixed-integer optimisation framework.。
 - 适用范围。Its robust formulation and solution approach retain their stated endogenous-uncertainty assumptions.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: multistage robust mixed-integer optimization with endogenous uncertainty is not invoked by A04. Its decision-rule reformulations and robustness assumptions do not establish the installed scenario-block equality or minimum-edge claims.。版本 Local file rehashed as arXiv:2008.11633v1 (26 Aug 2020), 30 physical pages.。页码或卷页 30。 [主来源](https://arxiv.org/abs/2008.11633)
 
 ## Serkov_2017_Unlocking of predicate_ application to non-anticipating sele
 
@@ -896,6 +920,9 @@
 - 已有技能。It gives mathematical-programming formulations of influence diagrams with conditional information revelation and decision-dependent uncertainty.。
 - 适用范围。The modelling benefit depends on the influence-diagram information structure and does not remove formulation-size issues.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: influence-diagram formulations with conditional information revelation are not an A04 operational component. They do not replace A04's explicit scenario-block connectivity check or validate a generic MIP formulation.。版本 Local file rehashed as arXiv:2304.02338v4 (18 Jun 2025), 40 physical pages.。页码或卷页 40。 [主来源](https://arxiv.org/abs/2304.02338)
 
 ## The Mixed Integer Trust Region Problem
 
@@ -912,6 +939,9 @@
 - 已有技能。It studies two-stage robust programs with decision-dependent uncertainty and mixed-integer recourse, deriving relaxations and a column-and-constraint-generation approach.。
 - 适用范围。Its guarantees and reformulations require the paper’s bounded discrete sets and recourse/uncertainty hypotheses.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: the two-stage robust mixed-integer decision-dependent-uncertainty algorithms are not an active A04 dependency. The installed procedure does not claim their recourse relaxations, C&CG convergence, or robust-to-stochastic transfer.。版本 Local file rehashed as arXiv:2312.13607v1 (21 Dec 2023), 39 physical pages.。页码或卷页 39。 [主来源](https://arxiv.org/abs/2312.13607)
 
 ## Funke_2019_Farkas certificates and minimal witnesses for probabilistic
 
@@ -1582,6 +1612,9 @@
 - 已有技能。The thesis investigates adapting stochastic search to real-time dynamic weighted constraint satisfaction.。
 - 适用范围。This is a heuristic dynamic-search source; neither a negative search result nor a current assignment establishes general UNSAT or optimality.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not execute DMaxWalkSat or RDMaxWalkSat. Dynamic weighted stochastic local search is adjacent heuristic context only. Its empirical solution quality and anytime behavior do not supply a completeness, optimality, or UNSAT-proof guarantee for an L05 encoding.。版本 Archived 187-page document matches Hasseler, arXiv:1507.06045 (2015). No refereed final version was located in this review.。页码或卷页 187。 [主来源](https://arxiv.org/abs/1507.06045)
 
 ## An iterative Constraint Programming approach to integrate maximum workload constraints in preemptive jobshop scheduling
 
@@ -1598,6 +1631,9 @@
 - 已有技能。It presents asynchronous partial overlay (APO), described as a complete distributed algorithm for distributed CSPs.。
 - 适用范围。Distributed ownership, privacy, and asynchronous coordination are extra assumptions; the cited completeness claim should not be treated as a local SAT/SMT proof trace.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not use APO. Its original completeness assertion is not adopted: the later CompAPO analysis identifies a termination counterexample for APO and supplies modifications. Thus this source remains historical distributed-CSP context and cannot support an L05 completeness or solver-certificate claim.。版本 Archived PDF is arXiv:1109.6052v1 (2011), a repost of Mailler and Lesser, Journal of Artificial Intelligence Research 25 (2006), 529-576, DOI 10.1613/jair.1786.。页码或卷页 48。 [主来源](https://doi.org/10.1613/jair.1786)
 
 ## Constraint Satisfaction over Generalized Staircase Constraints
 
@@ -1606,6 +1642,9 @@
 - 已有技能。It defines generalized staircase binary constraints, including down- and up-staircase forms, as tractable CSP subclasses and studies their structural properties.。
 - 适用范围。The tractability statement applies to the named staircase class; arbitrary table constraints do not inherit it without verifying the defining monotonicity pattern.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not invoke generalized staircase constraints or arc-consistency sufficiency. The DS and US tractability distinction is useful background only. It cannot discharge L05's requirement to prove the particular translation, rounding, solver output, or UNSAT certificate used in a request.。版本 Archived 14-page preprint matches arXiv:1304.5051 (2013). No refereed final version was located in this review.。页码或卷页 14。 [主来源](https://arxiv.org/abs/1304.5051)
 
 ## Constraint-based sequence mining using constraint programming
 
@@ -1614,6 +1653,9 @@
 - 已有技能。It formulates constraint-based sequence mining in CP, identifies four constraint categories, and gives an exists-embedding global constraint plus a broader alternative formulation.。
 - 适用范围。The specialized embedding constraint and dataset-support semantics need their stated modeling assumptions; this is not a universal sequence-mining solver claim.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not depend on either sequence-mining formulation or its exists-embedding global constraint. Those application-specific CP formulations are context only and do not supply a general SAT or SMT encoding equivalence or an independently checkable UNSAT certificate.。版本 Archived 20-page preprint. Published as Negrevergne and Guns, CP/AI/OR 2015, pp. 288-305, DOI 10.1007/978-3-319-18008-3_20.。页码或卷页 20。 [主来源](https://doi.org/10.1007/978-3-319-18008-3_20)
 
 ## Constructing Magic Squares: An Integer Constraint Satisfaction Problem and a Fast Approach
 
@@ -1630,6 +1672,9 @@
 - 已有技能。It describes a declarative CP-SAT workforce-scheduling framework with 29 listed constraints, including breaks, coverage, equity, temporal granularity, stability, and cross-midnight patterns.。
 - 适用范围。The coverage is a framework specification; correctness and scalability for each configurable constraint require an executable model and solver evidence.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not use CP-WSP's workforce-scheduling variables, 14 hard constraints, 15 soft objectives, or benchmark results. It is application-specific CP-SAT context. Its claimed configurations do not validate a general encoding or provide proof traces for arbitrary L05 instances.。版本 Archived 9-page preprint is Patel, Deodhar, Birru, arXiv:2607.05177v1 (2026). No published version was located in this review.。页码或卷页 9。 [主来源](https://arxiv.org/abs/2607.05177)
 
 ## Efficient Digital Quadratic Unconstrained Binary Optimization Solvers for SAT Problems
 
@@ -1638,6 +1683,9 @@
 - 已有技能。The paper gives a 3-SAT-to-QUBO conversion with ancillary variables and derives recovery of satisfied and violated original clauses from the transformed Max-2-SAT clause count, subject to the stated zero-ancillary condition.。
 - 适用范围。The conversion/recovery statement does not turn heuristic QUBO output into a SAT certificate; every decoded assignment must still be substituted into the original formula.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not cite or execute this 3-SAT to Max-2-SAT to QUBO reduction. The paper's conversion and numerical QUBO comparisons are adjacent solver-design context only. They neither establish a general SAT or SMT proof-trace interface nor replace L05's per-instance encoding and UNSAT-certificate gates.。版本 Archived 11-page 2024 preprint. Published version: Fong, Song, Yosifov, New Journal of Physics 27 (2025) 013027, DOI 10.1088/1367-2630/ada572.。页码或卷页 11。 [主来源](https://doi.org/10.1088/1367-2630/ada572)
 
 ## Efficient Implementation of the Global Cardinality Constraint with Costs
 
@@ -1662,6 +1710,9 @@
 - 已有技能。The published paper studies phase transitions associated with tractable subclasses in constraint satisfaction and Bayesian-network inference.。
 - 适用范围。A tractability classification does not replace a concrete encoding, finite-domain declaration, or solver proof trace for an individual instance.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill has no treewidth or random-CSP phase-transition step. Gao's bounded-treewidth threshold discussion is background for when a structural algorithm may be practical, not a soundness or completeness certificate for an encoded finite CSP, SAT, or SMT instance.。版本 Archived 7-page preprint matches arXiv:1212.2485 (2012). No refereed final version was located in this review.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1212.2485)
 
 ## Possibilistic Constraint Satisfaction Problems or ‘How to handle soft constraints?’
 
@@ -1670,6 +1721,9 @@
 - 已有技能。It formalizes possibilistic CSPs to distinguish hard constraints from soft constraints with differing necessity/importance.。
 - 适用范围。Soft constraint semantics and aggregation must be retained; this does not authorize treating a weighted preference as a hard satisfiability condition.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill distinguishes hard feasibility from weighted preferences but does not rely on possibilistic CSP semantics, necessity-valued constraints, or its search procedures. This is soft-constraint background only and does not turn a preference score into a feasibility, optimality, or UNSAT certificate.。版本 Archived 8-page 2013 arXiv republication of Schiex's UAI 1992 paper, pp. 268-275, DOI 10.1016/b978-1-4832-8287-9.50041-4.。页码或卷页 8。 [主来源](https://arxiv.org/abs/1303.5427)
 
 ## Solution Dominance over Constraint Satisfaction Problems
 
@@ -1702,6 +1756,9 @@
 - 已有技能。The paper studies variational-inference/survey-propagation methods intended to estimate approximate marginals for CSP variable assignments.。
 - 适用范围。Approximate marginals are not satisfying assignments or UNSAT proofs; L05 requires explicit finite encodings and independently checkable witnesses.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not use survey propagation, streamlining constraints, or the reported random-k-SAT experiments. These are heuristic search context only. Approximate marginals and improved benchmark success cannot certify a finite encoding, a satisfying assignment until checked, or an UNSAT conclusion.。版本 Archived 12-page preprint. Published as Grover, Achim, Ermon, Advances in Neural Information Processing Systems 31 (NeurIPS 2018).。页码或卷页 12。 [主来源](https://proceedings.neurips.cc/paper_files/paper/2018/hash/02ed812220b0705fabb868ddbf17ea20-Abstract.html)
 
 ## Symmetries of Symmetry Breaking Constraints
 
@@ -1710,6 +1767,9 @@
 - 已有技能。It observes that symmetries acting on symmetry-breaking constraints can themselves select representatives and gives two dynamic symmetry-handling methods designed to reduce conflict with static breaking.。
 - 适用范围。The pages establish a symmetry-breaking setting, not a universal propagation-strength or completeness result for arbitrary encodings.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill contains no symmetry-breaking or model-restart step. Applying a symmetry to symmetry-breaking constraints is adjacent search guidance only. It does not prove equivalence of an arbitrary encoding, preserve an optimization objective without a separate argument, or certify solver UNSAT output.。版本 Archived 8-page manuscript matches Katsirelos and Walsh's 2009 SymCon workshop paper, with preprint record arXiv:0909.3276.。页码或卷页 8。 [主来源](https://arxiv.org/abs/0909.3276)
 
 ## The Regularization of Small Sub-Constraint Satisfaction Problems
 
@@ -1718,3 +1778,6 @@
 - 已有技能。It replaces sub-CSPs by locally consistent regular-membership constraints to strengthen propagation while aiming to reduce propagation cost.。
 - 适用范围。The transformation’s preservation and inference strength depend on the local-consistency and regular-constraint setup; no generic correctness claim is imported.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not use sub-CSP regularization or regular membership constraints. The preprocessing proposal is adjacent propagation context only. Its experiments cannot establish preservation of a particular SAT or SMT instance without an explicit equivalence proof.。版本 Archived 11-page preprint matches Löffler, Liu, Hofstedt, arXiv:1908.05907v1 (2019). No refereed final version was located in this review.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1908.05907)

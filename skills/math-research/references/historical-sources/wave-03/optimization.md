@@ -463,6 +463,9 @@
 - 已有技能。Unifies multilevel mixed-integer linear optimization with multistage stochastic mixed-integer recourse models and focuses algorithmic development on their shared two-stage structure.。
 - 适用范围。The unification is model-structural; shared-variable and information-set equalities still require explicit construction and verification in a concrete scenario model.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: the structural framework for multistage and multilevel MILP is not a current A04 inference. Concrete information sets and shared-variable equalities still have to be built and verified by the installed A04 procedure.。版本 Local file rehashed as arXiv:2104.09003v1 (19 Apr 2021), 45 physical pages.。页码或卷页 45。 [主来源](https://arxiv.org/abs/2104.09003)
 
 ## Adversarial Reinforcement Learning: A Duality-Based Approach to Solving Optimal Control Problems
 
@@ -487,6 +490,9 @@
 - 已有技能。Proposes a fused ultrametric Gromov-Wasserstein discrepancy for scenario trees and states Hölder-type value stability while tracking marginal fidelity and non-anticipativity.。
 - 适用范围。The stability is tied to its distance and model assumptions, not an exact universal tree construction.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: this scenario-tree approximation manuscript is not invoked by the current A04 procedure. The installed route calls only the separately pinned P-56 information-block connectivity criterion and expressly does not adopt a generic scenario-tree stability theorem.。版本 Local file rehashed as arXiv:2609.36963v1 (29 Sep 2026), 24 physical pages. the local title page identifies Candelieri, Seyedi, and Archetti.。页码或卷页 24。 [主来源](https://arxiv.org/abs/2609.36963)
 
 ## Normalization of ReLU Dual for Cut Generation in Stochastic Mixed-Integer Programs
 
@@ -495,6 +501,9 @@
 - 已有技能。The source normalizes an extended-space ReLU dual used to represent nonanticipativity and generate mixed-integer cuts, proving under its formulation that normalized cuts are tight and Pareto-optimal in the original state space.。
 - 适用范围。The claims concern the paper's ReLU-dual construction and its convergence assumptions; they do not authorize arbitrary shared-decision MIP cuts or a proof that a relaxation is integral.。
 - 相关技能。[math-a04-shared-nonanticipative-mip](../../../../math-a04-shared-nonanticipative-mip/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Context only: normalized ReLU-dual cuts are not implemented or invoked by A04. The current route retains information-block equality connectivity and model-specific big-M or indicator validation, not a general cut-generation, tightness, or Pareto-optimality claim.。版本 Local file rehashed as arXiv:2602.05974v1 (5 Feb 2026), 32 physical pages.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2602.05974)
 
 ## On Zero-Sum Optimal Stopping Games
 
@@ -1477,6 +1486,9 @@
 - 已有技能。The authors define practical decentralized-CSP criteria for networked variables and state that their stochastic solver finds a solution in almost surely finite time when one exists.。
 - 适用范围。The guarantee and model are specifically decentralized CSPs with the paper's communication/interference assumptions; it is not a blanket SAT/SMT completeness claim.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not invoke the communication-free learning algorithm. The almost-sure finite-time statement is conditional on the decentralized CSP model and a satisfiable input. It is not a general L05 solver or proof-trace guarantee, so no current method claim depends on it.。版本 Archived 11-page preprint matches arXiv:1103.3240 (2011). Published as Duffy, Bordenave, Leith, IEEE/ACM Transactions on Networking 21(4) (2013), 1298-1308, DOI 10.1109/TNET.2012.2222923.。页码或卷页 11。 [主来源](https://doi.org/10.1109/TNET.2012.2222923)
 
 ## Decomposition of the NVALUE Constraint
 
@@ -1509,6 +1521,9 @@
 - 已有技能。It formulates MAX-SAT/weighted partial MAX-SAT SDP and SOS relaxations, identifies rank-two feasibility as a satisfiability guarantee for its formulation, and embeds the bounds in branch-and-bound experiments.。
 - 适用范围。The stated guarantee is for the paper's monomial basis and rank condition; SOS/SDP relaxation outputs alone are not general SAT or SMT proof traces.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not use this SOS-SDP branch-and-bound method. It is adjacent MAX-SAT optimization context. Relaxation bounds and heuristic SDP solves must not be treated as satisfiability or UNSAT certificates without their own exact certificate and direction checks.。版本 Archived 39-page preprint matches arXiv:2302.06931 (2023). Published version: Sinjorgo and Sotirov, INFORMS Journal on Computing, DOI 10.1287/ijoc.2023.0036.。页码或卷页 39。 [主来源](https://doi.org/10.1287/ijoc.2023.0036)
 
 ## Pattern-Based Constraint Satisfaction and Logic Puzzles
 
@@ -1525,6 +1540,9 @@
 - 已有技能。For a fixed number of variables and piecewise-linear cost functions, the paper presents a polynomial-time algorithm that finds the infimum and decides whether it is attained as a proper minimum.。
 - 适用范围。Its tractability statement has fixed-variable and piecewise-linear hypotheses; it does not license a general VCSP/SAT solver claim or replace a returned witness/certificate.。
 - 相关技能。[math-l05-csp-sat-smt-encoding](../../../../math-l05-csp-sat-smt-encoding/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。Rehashed archived PDF. The live L05 skill does not call the fixed-variable piecewise-linear VCSP algorithm. Its infimum versus attained-minimum distinction is compatible with L05's warning that an infimum of zero is not a SAT certificate, but no theorem from this paper is used as a route dependency.。版本 Archived 10-page preprint matches Bodirsky, Mamino, Viola, arXiv:2003.00963 (2020). No refereed final version was located in this review.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2003.00963)
 
 ## Successive Convexification for Trajectory Optimization with Continuous-Time Constraint Satisfaction
 

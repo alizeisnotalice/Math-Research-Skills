@@ -1,0 +1,9 @@
+{
+  "base_dimension": 2,
+  "lambda": "1",
+  "H": [["1/4", "0"], ["0", "1/9"]],
+  "query": {"base": ["0", "0"], "graph_value": "0", "height": "1/2"},
+  "radius": "1",
+  "atoms": [{"id": "x", "base": ["1/2", "0"], "graph_value": "1/4", "mass": "2"}],
+  "claimed_squared_inverse_jacobian_cap": "2"
+}

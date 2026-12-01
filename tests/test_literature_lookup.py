@@ -100,6 +100,16 @@ class ReviewRecordsTests(unittest.TestCase):
             source("unrouted.md", f"- 复核记录。{FIRST}。existing。dependency。",
                    f"- 复核处置。{FIRST}。existing-method-rechecked。-。")
 
+    def test_scoped_context_keeps_scoped_status_without_actual_dependency(self):
+        route = f"math-euler-constant-irrationality@{'9' * 64}"
+        entry = source("context.md", "- 依赖复核。旧条目。",
+                       f"- 复核记录。{FIRST}。scoped-reference。context。",
+                       f"- 复核处置。{FIRST}。scoped-context-reviewed。{route}。")
+        self.assertEqual(entry.classification, "scoped-reference")
+        self.assertEqual(entry.review_disposition, "scoped-context-reviewed")
+        self.assertFalse(entry.dependency_rechecked)
+        self.assertFalse(entry.adoption_recorded)
+
     def test_review_requires_time_zone(self):
         with self.assertRaisesRegex(ValueError, "requires a time zone"):
             source("invalid.md", "- 复核记录。2026-11-26T12:00:00。citation。citation。")

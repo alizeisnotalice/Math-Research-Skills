@@ -28,6 +28,9 @@
 - 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
 - 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
 - 处置依据。Citation-index context only. Re-read local physical pp. 1, 14, and 18: this is a Beukers-integral candidate-search framework, and no selected parameter tuple is supplied with a reproducible telescoping certificate, proved integer normalization, and normalized decay. The current Wave31 skill invokes no selected tuple or proof artifact from this paper.。版本 Local PDF rehashed as arXiv:2101.08308v1 (20 Jan 2021), 21 pages. arXiv currently lists v1 only and no journal reference.。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308)
+- 复核记录。2026-12-01T09:17:46+08:00。citation。citation。
+- 复核处置。2026-12-01T09:17:46+08:00。citation-only。math-euler-constant-irrationality@74b4525d9f02aa06acabfd3314c9618dc69331f6ce4859ad95e5d4045ffff079。
+- 处置依据。Beukers-integral computer-search context only. no candidate, integrality lemma, or preprint section is used by the Wave33 tools.。版本 arXiv:2101.08308v1 (R. Dougherty-Bliss, C. Koutschan, D. Zeilberger, 2021-01-20)。页码或卷页 21。 [主来源](https://arxiv.org/abs/2101.08308v1)
 
 ## EXT-0013 · Irrationality Measures, Irrationality Bases, and a Theorem of Jarnik
 
@@ -4644,6 +4647,9 @@
 - E-函数线性形式显式下界。§2 Theorems 1–2; §4 determinant proof。对满足指定有理微分方程的 E-函数族，在有理非奇异点给出显式线性形式/逼近距离下界，并用对偶行列式转移。
 - 既有方法覆盖。须验证 E-函数算术增长、与 1 的线性独立、微分系统分母及取值点 T(a)≠0；常数依赖这些输入。 现有 γ skill 已将 E/G 函数路线列为准入审计，未逐项重算本文常数。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:17:46+08:00。scoped-context-reviewed。math-euler-constant-irrationality@74b4525d9f02aa06acabfd3314c9618dc69331f6ce4859ad95e5d4045ffff079。
+- 处置依据。Current use is historical explicit E-function linear-form theorem. Further adoption requires construct gamma in the exact E-function class and independently verify system, functional independence, evaluation point, constants, and a gamma linear form.。版本 Bull. Austral. Math. Soc. 25 (1982), 37-69, DOI 10.1017/S0004972700005037。页码或卷页 physical pp. 37-41/local pp.1-5, Theorems 1-2。 [主来源](https://doi.org/10.1017/S0004972700005037)
 
 ## EXT-0598 · New Problems in the Theory of Transcendental Polyadic Numbers
 
@@ -4659,6 +4665,9 @@
 - 版本与引用。下载件为预印本版本；任何可迁移结论还需逐条核对最终版本及其 Siegel–Shidlovskii/微分 Galois 输入。 未做预印本依赖审计，故不采纳为技能规则。
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第六批定向筛选。existing。SHA and 15 physical pages match the HAL hal-03327786v1 manuscript. Its order-two E-function/Siegel-problem discussion is already covered by the E-function admission and regular-point routes in math-euler-constant-irrationality; this copy does not add a gamma-specific construction. 定位。Physical pp.1--3 and p.9, introduction and main-results discussion.。全卷 15 页。 后续条件。For any result beyond the existing route, verify the cited final proceedings version and the exact Siegel--Shidlovskii or differential-Galois dependency used.
+- 复核记录。2026-12-01T09:17:46+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:17:46+08:00。scoped-context-reviewed。math-euler-constant-irrationality@74b4525d9f02aa06acabfd3314c9618dc69331f6ce4859ad95e5d4045ffff079。
+- 处置依据。Current use is E-function structural context only. Further adoption requires strict E-function/minimal irreducible order-two certificate. even then no finite linear-form or remainder-sign conclusion.。版本 HAL hal-03327786v1. Springer Proc. Math. Stat. 373 (2021), 473-488, DOI 10.1007/978-3-030-84304-5_21。页码或卷页 local pp. 2-5, especially Theorem 2 p.4。 [主来源](https://hal.science/hal-03327786)
 
 ## EXT-0605 · Arithmetic properties of the values of some hypergeometric F-series
 

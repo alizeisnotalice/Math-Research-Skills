@@ -21,6 +21,8 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性。构造或审计
 
 要解释同一个素数为何在约分前后有不同阶数，用[阶乘归一化](references/aptekarev-factorial-normalized-pair.md)核对整数对及比值分解，再用[有限位素数进消去](references/aptekarev-padic-cancellation.md)比较两个有理项的单位留数。全部所选位消去时，有限位结论保留为未判定，另记精确约分的结果。
 
+要比较不同尺度和截断阶，先用[严格调和数余项](references/euler-maclaurin-harmonic-envelope.md)包住各项 \(\gamma+\log n\)。[有限对数消去](references/log-cancelled-em-linear-form.md)逐素数核对对数项，并以实际约分后的分母计整数余项。对给定阶数组合可用[有限搜索](references/log-cancelled-em-order-grid.md)认证最小值，必要时用独立的 B1 区间分离相邻候选。
+
 ## 按输入路由
 
 - **Sondow 分数部分或对数线性形式：** 用 [Sondow 证书](../math-sondow-log-fractional-certificate/SKILL.md)；有限 \(n\) 只排除列明的有理分母，门槛必须在无穷子列上证明。

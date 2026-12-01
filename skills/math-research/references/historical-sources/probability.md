@@ -477,6 +477,9 @@
 - 已有技能。Theorem 2.6 proves a fluctuation CLT for the unnormalized empirical Fleming--Viot estimator under hard killing, with an explicit variance formula.。
 - 适用范围。The Feller/killing regularity and function-space assumptions are integral. The theorem is for a fixed deterministic final time and does not certify arbitrary particle resampling schemes.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。context。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。The Delyon--Cérou--Guyader--Rousset Fleming--Viot hard-killing CLT is a topical historical lead only. Current J02 makes no particle-system CLT claim and uses no result or preprint section from this paper.。版本 arXiv:1709.06771v1. archived PDF rehashed, 38 physical pages。页码或卷页 38。 [主来源](https://arxiv.org/abs/1709.06771)
 
 ## Freidlin-Wentzell type exit-time estimates for time-inhomogeneous diffusions and their applications
 
@@ -723,6 +726,9 @@
 - 已有技能。The source studies an iterated von Neumann construction for unbiased bits from a biased coin and states asymptotic efficiency relative to entropy.。
 - 适用范围。No claim about a Bernoulli factory follows merely from this identity. Any implementation must retain the source’s iid coin, stopping and output-independence requirements.。
 - 相关技能。[probability-bernoulli-factory](../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active finite-block fair-bit/exchangeable-word extraction source: local Proposition 1 was reread on article pp. 2–5. use remains conditional on the stated exchangeability and output-length interface.。版本 Annals of Statistics 20(1) (1992), 590–597. local JSTOR scan has 1 terms page plus 8 article pages。页码或卷页 9。 [主来源](https://projecteuclid.org/journals/annals-of-statistics/volume-20/issue-1/Iterating-von-Neumanns-Procedure-for-Extracting-Random-Bits/10.1214/aos/1176348521.full)
 
 ## On Simulating a Class of Bernstein Polynomials
 
@@ -731,6 +737,9 @@
 - 已有技能。For a prescribed number N of iid Ber(p) calls plus independent auxiliary randomness, the source proves exact simulability precisely for degree-N Bernstein polynomials with coefficients in [0,1]. Algorithm A accepts by head count and an independent uniform threshold.。
 - 适用范围。This is a fixed-call theorem. It does not supply a random-stopping factory, a cost-tail bound, or the p-only integer event-count criterion. The existing Bernoulli-factory skill already carries this exact interface and source card.。
 - 相关技能。[probability-bernoulli-factory](../../../probability-bernoulli-factory/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Active fixed-depth Bernstein interface: local Algorithm A and Proposition 2.1 were reread. auxiliary-uniform coefficient randomization is distinct from the integer no-auxiliary event-count condition.。版本 ACM TOMACS 22(2) (2012), Article 12. complete five-page author manuscript。页码或卷页 5。 [主来源](https://doi.org/10.1145/2133390.2133396)
 
 ## Tree Algorithms for Unbiased Coin Tossing with a Biased Coin
 
@@ -958,6 +967,9 @@
 - 已有技能。The source supplies the mass-transport definition and the equivalence of involution invariance with unimodularity. Its return-probability comparison needs an R-coupling of unimodular weighted networks and equal endpoint edge weights.。
 - 适用范围。A random weak limit of finite uniformly rooted networks is unimodular, while the converse is explicitly open in the source. Fixed-graph rooting uses connectedness, a unimodular automorphism group, and the finite stabilizer sum in (3.3). No arbitrary graph-invariance or forest conclusion follows.。
 - 相关技能。[probability-forests-electrical-networks](../../../probability-forests-electrical-networks/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。Active MTP, fixed-graph root-law, and WMSF end-theorem gate. the automorphism and finite-normalizer assumptions remain explicit.。版本 Electronic Journal of Probability 12 (2007), Paper 54, 1454–1508. local author manuscript dated 2005-12-28。页码或卷页 66。 [主来源](https://doi.org/10.1214/EJP.v12-463)
 
 ## Scaling limits of loop-erased random walks and uniform spanning trees
 
@@ -1580,6 +1592,9 @@
 - 已有技能。Theorem 1.2 controls the norm of a linear image of an independent mean-zero unit-variance subgaussian vector, serving as a basic tensor concentration interface.。
 - 适用范围。The theorem assumes independent subgaussian coordinates and uses operator/Hilbert--Schmidt norms. It cannot be used for arbitrary correlated tensors or nonlinear observables without further work.。
 - 相关技能。[probability-random-matrix-tensor](../../../probability-random-matrix-tensor/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Current W12-008 source re-read at PDF pp. 1–4 and its proof route: concentration for simple random tensors under the stated independent/random-factor model. no correlated Gaussian-series or general lp transfer is made.。版本 arXiv:1905.00802v5。页码或卷页 19。 [主来源](https://arxiv.org/abs/1905.00802)
 
 ## A central limit theorem for almost local additive tree functionals
 

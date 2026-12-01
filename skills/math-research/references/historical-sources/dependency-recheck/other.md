@@ -274,6 +274,9 @@
 - 相关技能。[probability-moment-polynomial-duality](../../../../probability-moment-polynomial-duality/SKILL.md)
 - 其余依赖。For a new application, specify the bounded variables, exact k-wise order, mean/variance, deviation regime, and the relevant ceiling/floor branch; no further identity recovery is needed.
 - [主来源 1](https://epubs.siam.org/doi/10.1137/S089548019223872X) · [主来源 2](https://www.cs.umd.edu/~srin/PDF/ch-bounds.pdf)
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。Actual auxiliary limited-independence dependency. The active route is the bounded/binary-sum moment tail interface with the source's ceiling in Eq. (3)/Theorems 1--2 and floor conventions in Theorem 5. It does not establish an exact joint-law factorization, pointwise polynomial dual, or LP certificate.。版本 Local file rehashed as the 31-page author PDF of Schmidt--Siegel--Srinivasan, published in SIAM Journal on Discrete Mathematics 8(2) (1995), 223-250, DOI 10.1137/S089548019223872X.。页码或卷页 31。 [主来源](https://doi.org/10.1137/S089548019223872X)
 
 ## Universal Closest Refinement on Measurable Bipartite Relations
 

@@ -1,0 +1,15 @@
+{
+  "dimension": 2,
+  "envelope": "min",
+  "affine_pieces": [
+    {"id": "x", "slope": ["1", "0"], "intercept": "0"},
+    {"id": "half_y", "slope": ["0", "1/2"], "intercept": "0"},
+    {"id": "zero", "slope": ["0", "0"], "intercept": "0"}
+  ],
+  "ellipsoid_matrix": [["1", "0"], ["0", "1/4"]],
+  "claimed_trace_cap": "5/4",
+  "sample_pairs": [
+    {"left": ["2", "0"], "right": ["0", "2"], "claimed_left_active_piece": "zero", "claimed_right_active_piece": "zero"},
+    {"left": ["-2", "0"], "right": ["0", "-2"], "claimed_left_active_piece": "x", "claimed_right_active_piece": "half_y"}
+  ]
+}

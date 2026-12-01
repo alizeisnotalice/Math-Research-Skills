@@ -99,6 +99,9 @@
 - 复核记录。2026-12-01T08:40:21+08:00。citation。citation。
 - 复核处置。2026-12-01T08:40:21+08:00。citation-only。math-euler-constant-irrationality@86c96982589493c881eb54f06fb0a6266e46b25431daefe0f6a55331f7496af9。
 - 处置依据。Citation-index context only. Re-read local physical pp. 1-3, 101, and 152: this volume records generalized Euler-constant/Hasse identities, but the inspected formulas provide neither a one-sided finite remainder nor integer scaling and denominator-growth data. The current Wave31 skill calls no formula from Volume VI, including its new Sondow, Aptekarev, finite-prime-fit, Padé, and interval paths.。版本 Local PDF rehashed as arXiv:0710.4032v2 (17 Feb 2008 UTC. title page dated 18 Feb 2008), 179 pages. the arXiv record identifies v2 as current and describes it as mainly expository with corrections and additional material.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
+- 复核记录。2026-12-01T09:17:46+08:00。citation。citation。
+- 复核处置。2026-12-01T09:17:46+08:00。citation-only。math-euler-constant-irrationality@74b4525d9f02aa06acabfd3314c9618dc69331f6ce4859ad95e5d4045ffff079。
+- 处置依据。Expository harmonic/zeta identities only. no section is an active dependency of the Wave33 finite enclosure tools.。版本 arXiv:0710.4032v2 (Donal F. Connon, revised 2008-02-17)。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032v2)
 
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
@@ -340,6 +343,9 @@
 - Euler--Mascheroni 常数的特殊函数表达。Abstract; equations (19), (21), (27), (31)--(32); Appendix。由 li(μ)=0、Ramanujan 级数和 cosine integral 的零点写出 γ 的多组级数/积分表达；文中数值验证的是这些恒等式的收敛，而非 γ 的有理性结论
 - 既有方法覆盖。恒等式依赖 logarithmic/cosine integral 的级数与 μ 或 Ci 零点的准确求值；快速数值需独立误差界，且表达中含其他未知常数时不产生无理性判别 核对公式、例子和附录 PARI 脚本说明；未独立执行数值程序或认证零点/余项，不能将其“新表达”作为 γ 无理性进展
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
+- 复核记录。2026-12-01T09:17:46+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T09:17:46+08:00。scoped-context-reviewed。math-euler-constant-irrationality@74b4525d9f02aa06acabfd3314c9618dc69331f6ce4859ad95e5d4045ffff079。
+- 处置依据。Current use is representation and numerical-experiment context only. Further adoption requires primary proof plus independently oriented finite tail enclosure. no numerical table or asymptotic substitution is a sign certificate.。版本 arXiv:1904.09855v1. later CMST 31 (2025), 55-62, DOI 10.12921/cmst.2025.0000010。页码或卷页 local pp. 1-2, 6-8, 10-11。 [主来源](https://arxiv.org/abs/1904.09855v1)
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

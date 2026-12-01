@@ -67,6 +67,9 @@
 - 适用范围。It is an unpublished v1 and applies to centered Gaussian scalar coordinates and positive absolute powers. It does not establish the Wishart determinant GPI, arbitrary nonlinear Gaussian functionals, negative/mixed exponents without the separate hypotheses, or determinant lower-orthant association。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2609.20234)
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Current W12-032 source re-read at PDF pp. 2–5: asserted positive-exponent product inequality for scalar jointly Gaussian coordinates. Wishart block determinants and lower-orthant events remain outside that theorem's scope.。版本 arXiv:2609.20234v1。页码或卷页 17。 [主来源](https://arxiv.org/abs/2609.20234)
 
 ## A Reformulation of the Discrete Convexity Conjecture via k-Thresholds
 
@@ -541,6 +544,9 @@
 - 其余依赖。Recover the precise published/e-print version and proof of Bailly et al. (2026), Corollary 3.3 forward implication supplying the Wishart Stein identity (3.1), before treating the recursion as independently verified rather than source-conditional。
 - 已采用构件。非负整数幂的精确矩由高斯分部积分与自由度多项式延拓独立推出。Wishart Stein 刻画及非整数幂另按原条件核验。[使用说明](../../../../probability-random-matrix-tensor/references/wishart-polynomial-moments.md)
 - [主来源 1](https://arxiv.org/abs/2607.03984)
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Current W12-031 source re-read at PDF pp. 4–6: Stein recursion for nonnegative integer joint moments of disjoint Wishart principal minors. it remains an exact-computation subfamily, not a proof of the GPI sign claim or a real-exponent result.。版本 arXiv:2607.03984v1。页码或卷页 9。 [主来源](https://arxiv.org/abs/2607.03984)
 
 ## Parabolic-hyperbolic splitting in support propagation for stochastic porous media equations
 
@@ -960,6 +966,9 @@
 - 适用范围。The source concerns self-adjoint finite-dimensional independent summands; non-self-adjoint use is only through the stated dilation/singular-value reduction. It does not give a complex-eigenvalue claim, arbitrary dependence, or a Hausdorff comparison to the free model; its Theorem 2.16 is a different one-sided inclusion。
 - 相关技能。[probability-random-matrix-tensor](../../../../probability-random-matrix-tensor/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2201.05142) · [主来源 2](https://doi.org/10.1007/s00039-024-00692-9)
+- 复核记录。2026-12-01T09:17:46+08:00。existing。dependency。
+- 复核处置。2026-12-01T09:17:46+08:00。existing-method-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Current W12-011 source re-read at PDF pp. 8–13: covariance-matched Gaussian universality for independent self-adjoint matrix sums. it remains a matrix-specific C120 comparison rather than a general tensor type-2 estimate.。版本 arXiv:2201.05142v3. Geom. Funct. Anal. 34(6) (2024), 1734–1838, DOI 10.1007/s00039-024-00692-9。页码或卷页 89。 [主来源](https://arxiv.org/abs/2201.05142)
 
 ## Viscosity Solutions of Stochastic Hamilton–Jacobi–Bellman Equations with Jumps
 
