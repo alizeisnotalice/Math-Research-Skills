@@ -1,0 +1,7 @@
+{
+  "constraint_upper": "3",
+  "objective": {"quadratic": "2", "linear": "-17", "constant": "40"},
+  "candidate_x": "3",
+  "candidate_multiplier": "5",
+  "penalty_parameter": "7/3"
+}

@@ -27,6 +27,8 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 
 ## 完整有限原子水平集
 
+- 实轴有理原子用[精确严格超水平集](references/exact-line-atomic-superlevel.md)枚举全部连续原子块，保留仅在端点相接的开区间孔洞，复算完整测度。
+- 给定多维原子子集，用[最小包围半径证书](references/atomic-capture-radius.md)判断其质量能否独立产生严格开球见证，区分直径门槛和多点几何。
 - [直径端点体积夹逼](references/atomic-level-ratio-diameter-bounds.md)给出归一化完整水平集的上下界。对多点见证，用两端点共同邻域的质量控制半径。单点见证用容斥控制重叠。切触的开透镜精确为空。
 - 原子用顶点标签给出时，先用[正交立方体支撑](references/orthogonal-cube-support.md)核对平移、旋转、尺度与 Hamming 距离。稀疏高维输入从双计数公式得到全锚点费用，高维时仅计算实际支撑锚点的局部账本。
 - 只需一对球的中心交集时，用[透镜包含](references/pair-lens-container.md)核对给定半径和体积比例。重叠多时，改用接收盒细分以利用实际几何。

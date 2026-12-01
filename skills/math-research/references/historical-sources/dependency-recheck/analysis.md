@@ -26,6 +26,10 @@
 - 其余依赖。None; a commutator-specific harmonic-analysis skill would need the full published hypotheses and endpoint statements。
 - [主来源 1](https://doi.org/10.2969/jmsj/06720581) · [主来源 2](https://arxiv.org/abs/1210.6778)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。The source proves pointwise estimates for BMO maximal commutators of the Hardy--Littlewood operator. It is outside the skill's ordered orthogonal partial-sum L^2 interface, so the preserved route is contextual only.。版本 Agcayazi--Gogatishvili--Koca--Mustafayev, arXiv:1210.6778v2 (11 June 2013).。页码或卷页 13。 [主来源](https://arxiv.org/abs/1210.6778)
+
 ## Almost Everywhere Convergence of Mock Fourier Series for the Middle-Fourth Cantor Measure
 
 - 原件 c0bccdafb2038f83254f1b0c3c9e6bd8b473515b7fc59102f027f39a557ce1e2。local arXiv:2607.27796v2 (31 Aug 2026), 15 physical pages。物理页 12, 13, 14。
@@ -91,6 +95,10 @@
 - 已采用构件。在给定逐因子阻尼与导数条件下，核对有限权重对称和及维数无关符号界。 [math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/references/product-derivative-certificate.md)
 - 其余依赖。Implement a rational/interval checker for supplied u_j,c and affine factor bounds, then connect it to F02 only for tensor multiplier tasks that expose those hypotheses.
 - [主来源 1](https://arxiv.org/abs/2609.24030) · [主来源 2](https://arxiv.org/html/2609.24030v1)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Reread Lemma 2.1 and Propositions 3.1–4.1 on physical pp. 3–8. The installed finite-product derivative transfer uses only the checked Lemma 2.1 factor estimate and Proposition 3.1 product differentiation under supplied factor bounds. The discrete cube maximal and interpolation conclusions require additional hypotheses and remain outside that component.。版本 Mirek–Szarek–Wróbel, arXiv:2609.24030v1 (21 September 2026), 9-page preprint.。页码或卷页 9。 [主来源](https://arxiv.org/abs/2609.24030)
 
 ## Distance Stability for the Integral Hardy and Carleman Inequalities
 
@@ -375,6 +383,10 @@
 - 适用范围。G04 concerns scalar Fourier projections indexed by disjoint frequency intervals (and separately spatial-tree packing), whereas this source has no interval-projection square-function theorem or tree/Carleson transfer. It is not an active support for G04's stated p-range or overlap restrictions。
 - 相关技能。[math-g04-rubio-de-francia-square-function-scope-check](../../../../math-g04-rubio-de-francia-square-function-scope-check/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2008.07810)
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。Reread the radial uncentered maximal continuity theorem, realizing-ball step and P1–P5 framework on physical pp. 1–2, 10 and 25–26. The source lacks a frequency-interval square-function or tree/Carleson transfer, so it remains adjacent to G04.。版本 Carneiro–González-Riquelme–Madrid, arXiv:2008.07810v1 (18 August 2020), 38-page preprint.。页码或卷页 38。 [主来源](https://arxiv.org/abs/2008.07810)
 
 ## Symmetric Gamma Function: An Autonomous Definition via Negative-Axis Integral Representation
 

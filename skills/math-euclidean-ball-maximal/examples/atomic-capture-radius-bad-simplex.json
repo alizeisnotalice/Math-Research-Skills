@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "position": [
+        0,
+        0
+      ],
+      "mass": "1/3"
+    },
+    {
+      "position": [
+        4,
+        0
+      ],
+      "mass": "1/3"
+    },
+    {
+      "position": [
+        2,
+        3
+      ],
+      "mass": "1/3"
+    }
+  ],
+  "tau": 1,
+  "support_indices": [
+    0,
+    1
+  ]
+}

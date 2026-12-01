@@ -8,17 +8,29 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。论文标题中的 Balayage 拼写更正，登记在 J03 的文献记录。 [方法或引用说明](../../../math-j03-nonlocal-balayage-exit-measure/references/provenance.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。Citation-level correction notice only. it supplies no reusable J03 exit-measure theorem.。版本 Correction, Potential Analysis (2020), DOI 10.1007/s40315-020-00307-y。页码或卷页 1。 [主来源](https://doi.org/10.1007/s40315-020-00307-y)
+
 ## Boolean Functions with small Spectral Norm
 
 - 原件 ea96527d0ec40775b74cded25f21ab6d782c019239ab8d4cd401d4180a37856f。arXiv:math/0605524v2；GAFA 18 (2008), 144–162。物理页 1, 3。 [正式来源或版本](https://doi.org/10.1007/s00039-008-0654-y)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。保留原稿 Theorem 1.3 的有限初等 Abel 2 群、Boolean 取值与 Fourier l1 谱范数口径。 [方法或引用说明](../../../probability-boolean-fourier-invariance/references/green-sanders-small-spectral-norm.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。Published version and finite elementary Abel-2-group spectral-norm citation scope checked.。版本 Green and Sanders, arXiv:math/0605524v2. GAFA 18 (2008), 144-162, 17 physical PDF pages.。页码或卷页 17。 [主来源](https://doi.org/10.1007/s00039-008-0654-y)
+
 ## Critical Exponents, Conformal Invariance and Planar Brownian Motion
 
 - 原件 f6350b184be8d7ab84abec6f3365a67a98654a1e65931d85f9f4971e2943a644。本机 arXiv:math/0007042v1；正式为 ECM 文集 (2001), 87–103。物理页 1。 [正式来源或版本](https://doi.org/10.1007/978-3-0348-8266-8_8)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。综述身份明确，具体 Brownian 与 SLE 结果沿原始论文引用。 [方法或引用说明](../../../probability-brownian-potential-fractals/references/historical-publication-versions.md)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。Published version and survey citation scope checked. Specific Brownian and SLE estimates remain with their cited primary papers.。版本 Lawler, Schramm and Werner, arXiv:math/0007042v1. European Congress of Mathematics (2001), 87-103, 17 physical PDF pages.。页码或卷页 17。 [主来源](https://doi.org/10.1007/978-3-0348-8266-8_8)
 
 ## Intersection Exponents and the Multifractal Spectrum for Measures on Brownian Paths
 
@@ -90,6 +102,10 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。按 (3.1)–(3.7)、Proposition 3.1 与 Theorem 3.2 分别定位有限支撑乘子、弱对偶和稳定全对偶条件。 [方法或引用说明](../../../math-b02-semi-infinite-exchange/references/dc-infinite-duality-citation.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。DC infinite-program Lagrange-duality paper. Its specialized constraint qualifications do not alter the installed semi-infinite exchange certificate.。版本 Fang--Chen, Fixed Point Theory and Applications 2013, article 269.。页码或卷页 16。 [主来源](https://doi.org/10.1186/1687-1812-2013-269)
+
 ## A polynomial bound in Freiman's theorem
 
 - 原件 6fdf29c98cf7ae77f7e791b21552224408cc0ad75e1d7acf04b28fd5aa92cd29。25 页作者稿，正式发表 Duke Math. J. 113 (2002), 399–419。物理页 5, 8, 12。 [正式来源或版本](https://doi.org/10.1215/S0012-7094-02-11331-3)
@@ -103,11 +119,19 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。核对讲稿 Theorem 1.3 与频率局部化设置。正式引文与本机讲稿页码分别保留。 [方法或引用说明](../../../math-tube-maximal-transfer/references/historical-schrodinger-maximal-scope.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-tube-maximal-transfer@046a64187c1ad642d32ad12b9663a7c129f7b998a60fabfdfb7d180e6ac0af28。
+- 处置依据。The local Bourbaki manuscript was rehashed and its Theorem 1.3 frequency-localized Schrödinger setting reread. It remains the established citation-level scope record for the tube-maximal skill, with no new transferred estimate asserted here.。版本 Hickman, Astérisque 446 (2023), 285–363. local Bourbaki lecture manuscript, 72 pages.。页码或卷页 72。 [主来源](https://www.bourbaki.fr/TEXTES/Exp1205-Hickman.pdf)
+
 ## Sharp L2 estimate of Schrödinger maximal function in higher dimensions
 
 - 原件 749501f55ea564f2bd55104a50892afa71dd3ce7d06bde24cd2074ddcd783567。20 页预发表稿，正式出版 Ann. of Math. 189 (2019), 837–861。物理页 1–3, 6, 20。 [正式来源或版本](https://annals.math.princeton.edu/2019/189-3/p04)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。核对本机 Theorems 1.2、1.6 的时间、维数、频率与相位范围。正式引用按 Annals。 [方法或引用说明](../../../math-tube-maximal-transfer/references/historical-schrodinger-maximal-scope.md)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-tube-maximal-transfer@046a64187c1ad642d32ad12b9663a7c129f7b998a60fabfdfb7d180e6ac0af28。
+- 处置依据。Checked Theorems 1.2 and 1.6 against the local manuscript and the Annals record. The source is retained as a citation for its stated Schrödinger maximal regularity result and supplies no Euclidean-ball maximal transfer.。版本 Du–Zhang, Annals of Mathematics 189 (2019), 837–861. local 20-page prepublication manuscript.。页码或卷页 20。 [主来源](https://annals.math.princeton.edu/2019/189-3/p04)
 
 ## Hausdorff dimension and conformal dynamics, III: Computation of dimension
 
@@ -164,6 +188,10 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。确认标量主值积分模型、齐次核与角向抵消。F07 的向量值调用还须匹配同一线性算子。 [方法或引用说明](../../../math-f07-marcinkiewicz-zygmund-vector-extension/references/calderon-zygmund-scalar-citation.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-f07-marcinkiewicz-zygmund-vector-extension@8eeb518811daf9fa6bbae53c4f8f46342e42d048de6e454bf5c74bdfc90d133a。
+- 处置依据。Rehashed journal scan. It supplies the scalar principal-value homogeneous-kernel setting and angular cancellation context. The F07 vector extension requires a separately matched linear operator.。版本 Calderón–Zygmund, Acta Mathematica 88 (1952), 85–139, DOI 10.1007/BF02392130.。页码或卷页 55。 [主来源](https://doi.org/10.1007/BF02392130)
+
 ## Total outer-connected domination in trees
 
 - 原件 50de7d62a0921f7d534069a65de479e0e997c4dd43d355583b9975e79e1caf04。DMGT 30 (2010), 377–383，期刊版。物理页 1–2。 [正式来源或版本](https://doi.org/10.7151/dmgt.1500)
@@ -176,6 +204,10 @@
 - 原件 5ce453490368b1f133a29c910c25bf0b13de15cd9f70a203cf976e3372fd76d5。arXiv:1306.1877v2；J. ACM 63(1) (2016), article 1。物理页 1–2。 [正式来源或版本](https://doi.org/10.1145/2724704)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。区分全局确定性通信上界与已给矩形和限制秩的检查。 [方法或引用说明](../../../math-logrank-rectangle-rank-halving/references/lovett-root-rank-version-scope.md)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-logrank-rectangle-rank-halving@edb5ed250f064eaff7fe56250330a5ac9d73adf8b090c18abea6ea72439255fb。
+- 处置依据。Published version and finite communication-complexity citation scope checked. The general root-rank theorem does not by itself certify a supplied rectangle decomposition.。版本 Lovett, arXiv:1306.1877v2. Journal of the ACM 63(1) (2016), article 1, 10 physical PDF pages.。页码或卷页 10。 [主来源](https://doi.org/10.1145/2724704)
 
 ## Influence of Proficiency and L2 Experience on Dynamic Spectral Cue Utilization in L2 Vowel Perception and Production
 
@@ -207,6 +239,10 @@
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。保留 canonical Bernoulli 模型、有界期望上确界及分解范围。 [方法或引用说明](../../../probability-concentration-chaining/references/historical-decomposition-scope.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Rehashed local PDF. It supplies the Bernoulli-process boundedness and decomposition context. No particular theorem is imported by the current source-register route.。版本 Bednorz–Latała, local 2013 preprint. Published Annals of Mathematics 180(3) (2014), 1167–1203, DOI 10.4007/annals.2014.180.3.8.。页码或卷页 38。 [主来源](https://doi.org/10.4007/annals.2014.180.3.8)
+
 ## Upper and Lower Bounds for Stochastic Processes: Decomposition Theorems
 
 - 原件 2a0c8295e7358095c352ae036760fc9dbdb45e97d1458657de0242fe96ec2555。2021 第二版标记重印本；2014 与 2021 出版记录单列。物理页 1–2。 [正式来源或版本](https://doi.org/10.1007/978-3-030-82595-9)
@@ -221,3 +257,7 @@
 - 原件 681b6f3d947f71c023f3d1090e7aa33fd7e302647a6dfb6e69bd272363b6f462。First Edition 标记 2024-05-20 阅读副本。物理页 1–2。 [正式来源或版本](https://doi.org/10.1017/9781009490672)
 - 复核记录。2026-11-30T18:12:28+08:00。citation。citation。
 - 引用核对。教材背景。正式引用依实际使用的版次，当前技能 P031 另指第二版。 [方法或引用说明](../../../probability-concentration-chaining/references/historical-decomposition-scope.md)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。Citation-level textbook background for concentration/chaining. it is not a route-specific proof dependency in this receipt.。版本 High-Dimensional Probability, first edition (2024)。页码或卷页 301。 [主来源](https://doi.org/10.1017/9781009490672)

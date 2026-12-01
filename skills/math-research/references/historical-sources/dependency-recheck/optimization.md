@@ -49,6 +49,10 @@
 - 其余依赖。No current B01 assertion was found to rely on this manuscript, so no active-skill defect is triggered. Incorporation would require a separately checkable sufficient condition for the relevant slice equality/closedness and a full translation of the target's topology and dual cones。
 - [主来源 1](https://arxiv.org/abs/2601.10390)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。Theorem 4.1 and Theorems 4.5–4.8 citation scope reread. Their strong-duality and attainment conclusions retain slice equality, feasibility, topology and closure hypotheses absent from the finite B01 interface.。版本 arXiv:2601.10390v1, 2026. The archived manuscript is 26 physical pages.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2601.10390)
+
 ## Augmentation Approaches for Mixed Integer Programming
 
 - 原件 d9b756f8eea5f0231655aed07b96f43ce6375d5238eecdbd4afb37a1abdf6a9b。arXiv:2507.08525v2 (29 Sep 2025), local 25-page PDF。物理页 1, 2, 3, 10, 11, 12, 15, 20, 21, 22。
@@ -79,6 +83,10 @@
 - 其余依赖。No active A04 claim relies on this paper. Reuse would require proving an analogous feasible repair and finite cost bound for the target model, plus checking whether the local file is byte-identical to arXiv v1 if exact source identity is needed。
 - [主来源 1](https://arxiv.org/abs/2608.14105)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。The partial-nonanticipativity Benders repair is specific to bounded clean-energy storage recursion and exogenous purchase. It does not establish the skill's general graph-connectivity characterization or a generic correction theorem.。版本 arXiv:2608.14105v1, submitted 2026-08-14. archive copy 30 pages.。页码或卷页 30。 [主来源](https://arxiv.org/abs/2608.14105)
+
 ## Causal Optimal Transport and Its Links to Enlargement of Filtrations and Continuous-Time Stochastic Optimization
 
 - 原件 e6358fcb0f1598334408a9e27b2a8e28f2122f391b338b74fbbe573b018f1498。local arXiv:1611.02610v2 (12 Dec 2017), 33 physical pages。物理页 4, 5, 25。
@@ -91,6 +99,10 @@
 - 已采用构件。The finite-path implementation encodes causal and reverse-causal prefix constraints with exact marginal masses, then checks the primal and LP dual. [math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/references/finite-information-transport.md)
 - 其余依赖。For continuous-path use, establish the filtration and weak-continuity requirements in the applicable version.
 - [主来源 1](https://arxiv.org/abs/1611.02610) · [主来源 2](https://doi.org/10.1016/j.spa.2019.08.009)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Rechecked causal-kernel and disintegrated-causality definitions on local pp. 4–5 and causal duality assumptions on p. 25. The installed exact implementation is limited to explicit finite path laws and rational LP witnesses.。版本 Acciaio, Backhoff Veraguas and Zalashko, arXiv:1611.02610v2, 12 December 2017. Published Stochastic Processes and their Applications 130(5) (2020), 2918–2953, DOI 10.1016/j.spa.2019.08.009.。页码或卷页 33。 [主来源](https://doi.org/10.1016/j.spa.2019.08.009)
 
 ## Conditional Optimal Transport on Function Spaces
 
@@ -265,6 +277,10 @@
 - 已采用构件。显式有限正原子的非边理想检查、极大团分解和局部矩重组，其有限证明独立。[使用说明](../../../../math-b03-generalized-moments/references/ideal-sparse-finite-guide.md)
 - [主来源 1](https://arxiv.org/abs/2209.09573) · [主来源 2](https://doi.org/10.1007/s10107-023-01993-x)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Active B03 finite ideal-sparse decomposition guide. Reread local pp. 11–12: Proposition 6 gives equivalent clique-measure reformulation and Theorem 7 gives ξ_t ≤ ξ_t^isp ≤ val, with convergence only under Archimedeanity and condition (7).。版本 Mathematical Programming 205 (2024), 703–744. DOI 10.1007/s10107-023-01993-x. local arXiv:2209.09573v2 copy dated 2023-07-11.。页码或卷页 37。 [主来源](https://doi.org/10.1007/s10107-023-01993-x)
+
 ## Facial structure of copositive and completely positive cones over a second-order cone
 
 - 原件 5f9131bfa83088d87854d91842ca15c71752e137db9929e4d02f3c9b6b6e8341。Local arXiv:2502.04006v2 PDF dated 17 Apr 2026; independently SHA-256 matched and counted 40 physical pages.。物理页 3, 10, 15, 20。
@@ -311,6 +327,10 @@
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)
 - [主来源 1](https://arxiv.org/abs/2512.24910)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The reread theorem gives a conditional-limit tilted product law only for independent log-concave integer variables with the paper's moment and no-condensation conditions. It is not a D02 entropy-duality dependency.。版本 Cator–Groeneboom–Hendrickx, Markov Processes and Related Fields 32 (2026), 63–77. local arXiv:2512.24910v3.。页码或卷页 14。 [主来源](https://arxiv.org/abs/2512.24910)
+
 ## Isoperimetric Problems Related to Extremal Diameter Graphs in 3D: Theoretical and Numerical Aspects
 
 - 原件 e112ec7f105cf4cf7fcf6aa1008cbd7668460072730e6fd7e982bee8a397c618。Local arXiv:2608.26395v1 PDF; independently SHA-256 matched and counted 30 physical pages.。物理页 7, 8, 10, 11, 12, 15, 16, 20, 21, 28。
@@ -338,6 +358,10 @@
 - 其余依赖。No active A04 claim relies on this paper. Any implementation needs an exact local-revision check against arXiv v3, convexity and approximation-error controls for the learned proximal map, and a convergence/residual analysis for the modified ADMM rather than the unmodified consensus iteration。
 - [主来源 1](https://arxiv.org/abs/2607.12775)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。The finite-scenario consensus constraint is a special MPC model. Its learned proximal replacement has empirical accuracy evidence and does not establish the arbitrary-history nonanticipativity construction or solver correctness required by A04.。版本 Tran--Nguyen--Nghiem, arXiv:2607.12775v3 (2026-11-11). no publisher version located in the checked primary record.。页码或卷页 6。 [主来源](https://arxiv.org/abs/2607.12775)
+
 ## Lower Bound for a Polynomial on a Product of Hyperellipsoids Using Geometric Programming
 
 - 原件 843a48df6c822c8c6437e285b1547a30d075937734864304448be51e39022974。arXiv:2510.03105v1 (3 Oct 2025)。物理页 1, 2, 3, 4, 5。
@@ -362,6 +386,10 @@
 - 其余依赖。Keep any finite causal-OT construction separate; an HJMOT installation would need an explicit variable-intermediate-marginal encoding and a per-instance proof of the source's coercivity/twist hypotheses.
 - [主来源 1](https://arxiv.org/abs/2512.14072)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The hierarchical-jump transport uniqueness proof needs variable-marginal encoding, coercivity, local control and sequential twist. These hypotheses do not follow from the finite fixed-marginal Kantorovich interface.。版本 arXiv:2512.14072v3, 25 Jun 2026. archive copy 22 pages.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2512.14072)
+
 ## Multistage Distributionally Robust Mixed-Integer Programming with Decision-Dependent Moment-Based Ambiguity Sets
 
 - 原件 d385bcf78de7640dcc31dbdfca79dbe59db48ea33c720efe7860ceb5c8272d28。Local PDF is arXiv:2002.12518v3 (2020-09-25); its SHA-256 and 39 physical pages were verified。物理页 1, 5, 8, 12, 13, 14, 15, 37, 39。
@@ -374,6 +402,10 @@
 - 其余依赖。No active A04 claim depends on this paper. A separate DRO implementation would need a complete state/filtration contract, nonemptiness (and Type-3 Slater) certificates at every feasible state, verified variable bounds for every McCormick product, and an independent SDDiP convergence argument。
 - [主来源 1](https://arxiv.org/abs/2002.12518) · [主来源 2](https://link.springer.com/article/10.1007/s10107-020-01580-4)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-a04-shared-nonanticipative-mip@a6f3389d9215f49eb6c39413e56e74053064a11610099249fcd493d1d252781a。
+- 处置依据。Published version and the source's finite-support decision-dependent DRO formulations were checked. Its Type 1–3 ambiguity sets, Slater conditions, McCormick products, and SDDiP cuts do not provide A04's finite information-block connectivity certificate.。版本 Yu et al., Mathematical Programming 196 (2022), 1025–1064, DOI 10.1007/s10107-020-01580-4. local arXiv:2002.12518v3.。页码或卷页 39。 [主来源](https://doi.org/10.1007/s10107-020-01580-4)
+
 ## New Extremal Principles with Applications to Stochastic and Semi-infinite Programming
 
 - 原件 ff08a2dba86a58558e9434e2ee4f13e8f057ce0759c8f4e70f604e0ed27c8830。arXiv:1911.10850v3 (22 Jul 2020), 26 physical pages; SHA verified。物理页 1, 2, 23, 24, 25。
@@ -385,6 +417,10 @@
 - 相关技能。[math-b02-semi-infinite-exchange](../../../../math-b02-semi-infinite-exchange/SKILL.md)
 - 其余依赖。If a future variational KKT diagnostic is desired, first encode and check local minimality, normal regularity, measurable CHIP, and the required normal-cone representation; otherwise retain it as an adjacent citation only。
 - [主来源 1](https://arxiv.org/abs/1911.10850)
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。Theorem 7.1 gives a local normal-cone condition under normal regularity, measurable CHIP and closure requirements. It supplies neither a global separation oracle nor a restricted-master convergence statement.。版本 arXiv:1911.10850v3, 22 Jul 2020. archive copy 26 pages.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1911.10850)
 
 ## New Outer Approximation Algorithms for Nonsmooth Convex MINLP Problems
 
@@ -589,6 +625,10 @@
 - 其余依赖。Use only after the target has real-line marginals, µ≤cdν, the stated Wr and cost conditions, and a supermartingale coupling constraint. For generic static OT, vector measures, or jump-semimartingale SOT, retain the model-specific D01 sources instead。
 - [主来源 1](https://arxiv.org/abs/2603.27940)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The reread preprint proves a one-dimensional weak supermartingale transport approximation under decreasing-convex order and stated r-moment/cost assumptions. This differs from the generic static positive-coupling Kantorovich-duality route.。版本 Deng–Mou–Pammer, arXiv:2603.27940v2 (2026).。页码或卷页 30。 [主来源](https://arxiv.org/abs/2603.27940)
+
 ## Sum of Squares Decompositions and Rank Bounds for Biquadratic Forms
 
 - 原件 a260d9a8da70b44cb94ef3671bf04c937eabd6e544c875cf1ba1b450b7b04aa7。Local PDF arXiv:2601.04965v3, dated 21 January 2026, 32 physical pages, SHA-256 a260d9a8da70b44cb94ef3671bf04c937eabd6e544c875cf1ba1b450b7b04aa7.。物理页 1, 10, 11, 12, 13, 14, 26, 27。
@@ -693,6 +733,10 @@
 - 其余依赖。If a later task needs the quantum limit, audit the full 2021 Lewin--Nam--Rougerie proof and map its exact hypotheses and conclusion before adding an active route.
 - [主来源 1](https://arxiv.org/abs/1805.03506) · [主来源 2](https://arxiv.org/pdf/1805.03506)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Rehashed four-page announcement. Pages 1–3 define the Bose-gas free energy and announce a limiting theorem while deferring proof. D02’s finite Gibbs identity has no operational quantum-field-limit dependency here.。版本 arXiv:1805.03506v1, 4 May 2018, 4 physical pages.。页码或卷页 4。 [主来源](https://arxiv.org/abs/1805.03506)
+
 ## The Unified Separation Condition: A General Constraint Qualification for Smooth and Nonsmooth Optimization
 
 - 原件 3ddb21fea039dbe46d48d0da0c34b7d61bcf9753e03c11ce5d25934a6e1aceeb。arXiv:2609.16981v1, 15 September 2026; local 16-page PDF hash and physical page count independently recomputed.。物理页 5, 6, 7, 8, 9, 10。
@@ -723,6 +767,10 @@
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)
 - 其余依赖。If a control-specific tool is proposed, independently check that its dynamics, endpoint convention, genericity regime, and all Lemma 1 case tests match pp. 9-14 before use。
 - [主来源 1](https://arxiv.org/abs/2007.02398) · [主来源 2](https://doi.org/10.1051/cocv/2022007)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Published scope and cited reduction checked. The finite Hausdorff tests and reconstruction apply only to the paper's chained-power time-optimal control system with its genericity cases.。版本 ESAIM: COCV 28 (2022), article 15. archived preprint arXiv:2007.02398v1. The archived PDF is 27 physical pages.。页码或卷页 27。 [主来源](https://doi.org/10.1051/cocv/2022007)
 
 ## Two-Thread Coverage MCTS for SAT and XSAT
 

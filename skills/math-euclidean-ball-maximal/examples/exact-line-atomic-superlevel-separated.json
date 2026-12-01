@@ -1,0 +1,8 @@
+{
+  "tau": 2,
+  "atoms": [
+    {"position": 0, "mass": 1},
+    {"position": 2, "mass": 1}
+  ],
+  "queries": [1, 0]
+}

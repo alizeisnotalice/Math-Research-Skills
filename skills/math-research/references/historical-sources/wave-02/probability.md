@@ -665,6 +665,11 @@
 - 邻近材料。For the final ignorant proportion of the classical Maki--Thompson model, the stated full MDP has speed b_n^2 and quadratic rate only when b_n tends to infinity and b_n^2 log n tends to zero; the latter removes a far-right endpoint obstruction.。
 - 适用范围。The endpoint condition is substantive, as the paper demonstrates from the exact final-size law. This cannot be represented as a generic Gaussian MDP for population processes.。
 
+- 调用入口。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Theorem 1.1 and Remark 1.2 were reread. The final-size MDP needs b_n^2 log n -> 0 and is model-specific. H01 cites it as a direct specialized model route, so the source inventory needs an existing-context route rather than an empty adjacent row. 版本 Wang--Yang, arXiv:2605.08629v1 (2026-05-09)。物理页 14。 [主来源](https://arxiv.org/abs/2605.08629v1)
+
 ## Moderate deviations of hitting times of a family of density-dependent Markov chains
 
 - 原件 11ddba594e8d67b8f973dbc91a8aa77d3ab0631798773cd717fa0b7ff6693a87。arXiv:2110.04577v2 (14 Jun 2022)。物理页 1。
@@ -764,6 +769,10 @@
 - Open problems in kernelized Bernoulli bandits。Abstract and §1 (PDF pp.1–2)。
 - 邻近材料。This is explicitly an open-problem note: it asks for tight regret/concentration theory for RKHS kernelized bandits with Bernoulli observations and distinguishes it from subgaussian-noise analyses.。
 - 适用范围。It supplies no claimed solution to install; a Bernoulli variable being subgaussian does not itself yield tight Bernoulli-specific kernel-bandit results.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。The note states the direct-mean Bernoulli RKHS open problem and is cited to define that target. It supplies no operational regret or concentration theorem. 版本 arXiv:2407.06321v1 (2024-07-08)。物理页 6。 [主来源](https://arxiv.org/abs/2407.06321v1)
 
 ## Optimal Aggregation of Blocks into Subproblems in Linear Programs with Block-Diagonal Structure
 
@@ -1187,6 +1196,10 @@
 - 适用范围。The consulted opening pages contain no theorem statement or assumptions suitable for certifying a reusable transport result; treat it as a bibliographic/teaching citation only.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The local lecture notes introduce optimal transport. The consulted opening material contains no transport duality theorem with hypotheses adequate for the finite exact Kantorovich certificate.。版本 Vandegriffe, arXiv:2010.04291v1, 8 October 2020 special-lecture notes.。页码或卷页 21。 [主来源](https://arxiv.org/abs/2010.04291)
+
 ## A large deviation approach to optimal transport
 
 - 原件 b1d52f465cede9e1bd5b56b8d538a63ef73791bb3f71e5f445ff1f752a182393。arXiv:0710.1461v1 (8 Oct 2007)。物理页 1, 2, 3, 7。
@@ -1194,6 +1207,10 @@
 - 已有技能。For empirical terminal measures constructed from independently perturbed deterministic starting sites, the paper identifies the transport cost as the rate function of a doubly indexed LDP; the stated theorem covers the specified cost induced by the underlying k-LDP.。
 - 适用范围。This is an asymptotic, ordered (n then k) statement with its topology and construction fixed. It is not a finite-sample transport bound and does not establish an LDP for arbitrary dependent transport samples.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Read the large-deviation transport construction and Theorem 2.9 on local pp. 1–3 and 7. The result has its own ordered asymptotic limits and topology and is not a finite primal-dual transport certificate.。版本 Léonard, arXiv:0710.1461v1, 8 October 2007.。页码或卷页 35。 [主来源](https://arxiv.org/abs/0710.1461v1)
 
 ## A Smooth Variational Principle on Wasserstein Space
 
@@ -1203,6 +1220,10 @@
 - 适用范围。This is a smooth-variational-principle construction, not a general Kantorovich primal-dual theorem; its differentiability framework and Gaussian regularization must be retained.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The smooth gauge construction on Wasserstein space has its own Gaussian-regularized sliced-distance differentiability framework. It is not a general Kantorovich primal--dual theorem.。版本 Bayraktar--Ekren--Zhang, Proceedings of the American Mathematical Society 151 (2023), 4089--4098, DOI 10.1090/proc/16466. archived preprint arXiv:2209.15028v2.。页码或卷页 7。 [主来源](https://doi.org/10.1090/proc/16466)
+
 ## A Survey of the Schrödinger Problem and Some of Its Connections with Optimal Transport
 
 - 原件 984cf900e88f24d0ac66b9b5470fba809e7c1f53f60088c606718b186f820383。arXiv:1308.0215v1 (2013-08-01)。物理页 1, 2, 6。
@@ -1211,6 +1232,10 @@
 - 适用范围。This is entropic/path-space transport, not ordinary cost-minimizing OT. Existence and factorization require the cited conditions; the survey should not be used as an unconditional bridge-to-Wasserstein theorem.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The local survey was rehashed and its abstract, introduction, and stated Schrödinger-bridge entropy-minimization scope reread. It remains a citation for entropic path-space transport under its reference-process and marginal hypotheses, without a direct ordinary Kantorovich-duality component.。版本 Léonard, arXiv:1308.0215v1 (1 Aug 2013), 40 physical pages.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1308.0215)
+
 ## A Unified Approach to Informed Trading via Monge-Kantorovich Duality
 
 - 原件 97e6ade18c497ebedb7bf4d5a032f9eb3b236339f978b3328ed80fc1d3a101c3。arXiv:2210.17384v1 (31 Oct 2022; source PDF)。物理页 1, 2。
@@ -1218,6 +1243,10 @@
 - 邻近材料。Recasts a generalized Kyle model as terminal optimization with distributional constraints and uses transport potentials/maps together with filtering BSPDEs.。
 - 适用范围。The result is tied to its market-model, filtering, and distributional-constraint setup; the source pages do not certify a portable static OT duality component.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。generalized Kyle-model analysis combining transport maps, filtering, and a backward SPDE. Its distributional constraints and market model do not instantiate the finite rational transport interface.。版本 arXiv:2210.17384v1 (2022-10-31)。页码或卷页 26。 [主来源](https://arxiv.org/abs/2210.17384)
 
 ## Conditional Optimal Transport on Function Spaces
 
@@ -1235,6 +1264,10 @@
 - 适用范围。The source stresses that standard topological hypotheses fail and that full Strassen equivalence can fail. It therefore supplies a scoped irregular-order diagnostic, not a blanket stochastic-domination criterion.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Eventual-domination couplings for irregular preorders are a diagnostic comparison only. They do not justify a blanket Strassen or Kantorovich transfer for the route's general measurable relation.。版本 Jaffe, arXiv:2509.21616v3 (2025)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2509.21616)
+
 ## Data Denoising with Self Consistency, Variance Maximization, and the Kantorovich Dominance
 
 - 原件 30456786df962f6d2f4e8432eb75867401b4d2f1045774af58619040dc4b8abe。arXiv:2502.02925v2 (31 Jan 2026; source PDF)。物理页 1, 2。
@@ -1242,6 +1275,10 @@
 - 邻近材料。Defines a denoising problem with a martingale coupling and identifies it with variance maximization over structured measures below the data in convex order.。
 - 适用范围。Its equivalence uses the chosen domain and martingale/convex-order formulation; it neither supplies general unconstrained OT duality nor makes Kantorovich dominance interchangeable with convex order.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。denoising through convex-order or Kantorovich-dominance constrained distributional optimization. Its domain-dependent existence and robustness results do not provide a finite primal-dual Kantorovich certificate.。版本 SIAM Journal on Mathematics of Data Science (2026), DOI 10.1137/25M1746379. archived preprint arXiv:2502.02925.。页码或卷页 26。 [主来源](https://doi.org/10.1137/25M1746379)
 
 ## Decomposition of the Kantorovich Problem and Wasserstein Distances on Simplexes
 
@@ -1262,6 +1299,10 @@
 - 邻近材料。It gives transport-cost bounds through negative Sobolev norms, including an absolutely-continuous setting with explicit convex-cost assumptions.。
 - 适用范围。These are quantitative energy estimates, not a general primal-dual theorem. The stated hypotheses include finite moments and absolute continuity; they cannot be substituted for D01 feasibility, duality, or attainment checks.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。energy estimates for Kantorovich transport under convex costs and Sobolev-type norms. The functional-analytic assumptions and nonfinite estimates do not yield an exact finite transport primal-dual certificate.。版本 arXiv:2512.18324v1 (2025-12-20)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2512.18324)
 
 ## Entropic Optimal Transport: Convergence of Potentials
 
@@ -1327,6 +1368,10 @@
 - 适用范围。Once the cost depends on the plan or its disintegrations the objective is no longer linear; classical primal-dual OT arguments cannot be imported without its separate hypotheses.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The nonlinear objective can depend on a plan and conditional laws. It is therefore outside the linear positive-coupling and duality interfaces recorded by D01.。版本 Popova, Algebra i Analiz 36 (2024), 165--194, with English translation St. Petersburg Mathematical Journal 36 (2025), 619--639. archived preprint arXiv:2212.10473v1.。页码或卷页 21。 [主来源](https://www.mathnet.ru/eng/aa1931)
+
 ## On the Duality Theory for the Monge--Kantorovich Transport Problem
 
 - 原件 2167864047ce6985c3e1f74eb527e3ac0d02a1bf91914da3e9b0976884c6dce4。arXiv:1010.5403v1 (2010-10-26)。物理页 1, 7。
@@ -1355,6 +1400,10 @@
 - 适用范围。Cylindrical restriction is precisely the issue under study; it cannot be assumed solely because the ambient spaces are infinite-dimensional. The source's later hypotheses and approximation argument are required.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。D01 provenance records cylindrical-function duality context. the installed duality route does not invoke a proof step from the source.。版本 arXiv:1504.02600v1。页码或卷页 10。 [主来源](https://arxiv.org/abs/1504.02600v1)
+
 ## On the Uniqueness of Kantorovich Potentials
 
 - 原件 0e5373a3987f1c35b2994b0c7312c6da320b4827fc8ecba6cf24fabfbb0fd820。arXiv:2201.08316v2。物理页 1, 2。
@@ -1375,6 +1424,10 @@
 - 适用范围。The uniqueness statement is for its specific density constraint and reference measure eta. It does not imply uniqueness for unconstrained couplings, and its measurable-cost assumptions must be retained.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Citation-level context for a density-constrained Kantorovich uniqueness result. its sharp non-degeneracy setting is not a general D01 duality rule.。版本 arXiv:2401.07067 (2024 preprint)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2401.07067)
+
 ## Optimal Transportation of Processes with Infinite Kantorovich Distance: Independence and Symmetry
 
 - 原件 ae12699e83abfb2ea65572497ea81f397ee5a8d05c285815985c76b502bfcede。arXiv:1303.7255v3 (29 Nov 2015; source PDF)。物理页 1, 2。
@@ -1382,6 +1435,10 @@
 - 邻近材料。Studies transport mappings on R-infinity when the usual l2 Kantorovich distance is infinite, with product, exchangeable, stationary, and symmetric settings.。
 - 适用范围。The construction is for specified infinite-dimensional structures and may not be interpreted as a finite-cost Monge minimizer when the Kantorovich distance is infinite.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Version and cited scope checked. The source studies transport maps in infinite-dimensional product, exchangeable and stationary settings where ordinary Kantorovich distance is infinite. These structural assumptions do not transfer to D01's finite two-marginal certificates.。版本 Archived arXiv:1303.7255v3 (2015). published in Kyoto Journal of Mathematics 57(2) (2017), 293–324, DOI 10.1215/21562261-3821819.。页码或卷页 26。 [主来源](https://doi.org/10.1215/21562261-3821819)
 
 ## Parseval's Identity and Optimal Transport Maps
 
@@ -1391,6 +1448,10 @@
 - 适用范围。The conclusion is tied to a common copula and the paper's transformed family. It is not a certificate for an arbitrary multivariate OT map or a Kantorovich dual potential.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。The source's explicit maps require a common copula or its restricted orthonormal-transformation construction. It does not produce a general multivariate optimal map or a Kantorovich dual certificate.。版本 Ghaffari–Walker, Statistics and Probability Letters 161 (2020), 108737. local arXiv:1801.03516v3.。页码或卷页 9。 [主来源](https://arxiv.org/abs/1801.03516)
+
 ## Quantified Cramér-Wold Continuity Theorem for the Kantorovich Transport Distance
 
 - 原件 b3962211270a8d3eeecd9cf8a9b48432839ceae8624966cde587f73c22d38c5c。arXiv:2412.10276v3 (13 Jan 2026; source PDF)。物理页 1, 2。
@@ -1398,6 +1459,10 @@
 - 已有技能。For Rd-valued X,Y with p>1 moment bound b, gives W1(X,Y) ≤ 18 b^(1−α) supθ W1(<X,θ>,<Y,θ>)^α, α=1/(2dp/(p−1)+2).。
 - 适用范围。The reverse projection estimate is explicitly dimension- and moment-dependent; it is not an unrestricted replacement for Kantorovich duality or for arbitrary Wasserstein orders.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Context only: local PDF pp. 1–2 was reread. It gives a dimension-dependent quantitative Cramer–Wold W1 comparison, not the route's finite primal/dual Kantorovich certificate.。版本 arXiv:2412.10276v3 (2025 preprint)。页码或卷页 11。 [主来源](https://arxiv.org/abs/2412.10276)
 
 ## Relative Optimal Transport
 
@@ -1419,6 +1484,10 @@
 - 适用范围。The source itself says the marginal structure differs from classical OT. It cannot be silently identified with D01's positive two-marginal coupling or its vector-neutral-plan model; detailed assumptions of each SOT theorem remain to be audited.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Version and cited scope checked. Simultaneous transport concerns vector-valued measures and componentwise coverage constraints, whose duality differs from ordinary fixed-marginal transport. D01 does not instantiate the required reservoir or vector-valued model.。版本 Archived arXiv:2201.03483v3 (2024).。页码或卷页 50。 [主来源](https://arxiv.org/abs/2201.03483)
+
 ## Stochastic Monge-Kantorovich Problem and Its Duality
 
 - 原件 4cbb0b4b1477398ffc43af1bdf539a19517a13680b1bef7f6835a47ac67b4c30。arXiv:1001.0094v3 (12 Feb 2010)。物理页 1, 2。
@@ -1439,6 +1508,10 @@
 - 适用范围。The uniqueness mechanism uses its specific stratification/extremality and absolute-continuity hypotheses. It does not certify D01 for arbitrary costs, singular marginals, or constrained/path couplings.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Version and stated use checked. The source's stratified uniqueness theorem needs its layered smooth-support and absolute-continuity hypotheses, which are absent from the general transport route.。版本 Archived arXiv:2404.13616v1 (2024-04-21), 25 physical PDF pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2404.13616v1)
+
 ## The Fundamental Theorem of Weak Optimal Transport
 
 - 原件 cf4106429915f4a29b6b5d433c53028694884c472785b9c70cb8c0c9cccb7553。arXiv:2501.16316v1 (27 Jan 2025)。物理页 1, 2, 15。
@@ -1455,6 +1528,10 @@
 - 适用范围。The source is specifically a martingale, convex-constraint problem. Its introductory recall of Strassen uses finite first moments and convex order; it does not license an unconstrained transport-duality assertion.。
 - 相关技能。[math-d01-kantorovich-duality](../../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Context only: local PDF p. 1 was reread. It treats martingale transport with bounded quadratic variation and domain constraints. those added constraints are outside the route's generic finite Kantorovich-duality template.。版本 arXiv:1804.04283v3 (16 Mar 2020)。页码或卷页 23。 [主来源](https://arxiv.org/abs/1804.04283)
+
 ## A large deviation principle for empirical measures on Polish spaces: Application to singular Gibbs measures on manifolds
 
 - 原件 36a550eed430f569d9cc87a38aa495947a46c71d7262a5e5ab9e98989e0356ad。arXiv:1703.02680v3 (12 September 2018)。物理页 1, 2, 3, 4, 6。
@@ -1462,6 +1539,10 @@
 - 已有技能。Under stability and macroscopic lower/upper-limit assumptions for Gibbs energies on a Polish space, it derives a Laplace principle and an empirical-measure LDP with free-energy rate W+β^{-1}D(·‖π), normalized by its infimum.。
 - 适用范围。Applicability depends on checking the paper’s stability and approximation hypotheses for the specific interaction; it is not an automatic singular-kernel theorem.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。D02 provenance classifies the empirical-measure LDP paper as adjacent context, not a source of an active Gibbs-entropy duality proof obligation.。版本 arXiv:1703.02680v3。页码或卷页 23。 [主来源](https://arxiv.org/abs/1703.02680v3)
 
 ## A large-deviation view on dynamical Gibbs-non-Gibbs transitions
 
@@ -1471,6 +1552,10 @@
 - 适用范围。This is a model-specific dynamical Gibbs/non-Gibbs framework, not a generic finite-dimensional entropy-duality recipe; the stored copy is an early arXiv version.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Context only: local PDF pp. 1 and 11 were reread. Its spin-flip dynamical Gibbs/non-Gibbs action functional is model-specific and does not provide the route's general Gibbs-entropy duality gate.。版本 arXiv:1005.0147v1 (2 May 2010). published Moscow Math. J. 10 (2010), 687–711。页码或卷页 24。 [主来源](https://doi.org/10.17323/1609-4514-2010-10-4-687-711)
+
 ## A Remark on Gibbs Measures with Log-Correlated Gaussian Fields
 
 - 原件 38728ddb6b27321d560c5b518ff1b81a51e343fdffbb3973b6ffe1328005822a。arXiv:2012.06729v3 (26 Apr 2024; source PDF)。物理页 1, 2。
@@ -1478,6 +1563,10 @@
 - 邻近材料。For log-correlated Gaussian fields on a torus, studies focusing interactions; it states non-normalizability for the quartic case and discusses construction for the cubic case.。
 - 适用范围。The conclusions depend on renormalization, field dimension, interaction sign/degree, and the log-correlated Gaussian base law; they are not a general Gibbs variational or entropy-duality result.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Version and cited scope checked. Log-correlated torus Gaussian fields, renormalization and focusing interaction determine the results on normalizability. The source is not a generic finite Gibbs entropy-duality certificate.。版本 Archived arXiv:2012.06729v3 (2024). published in Forum of Mathematics, Sigma 12 (2024), e50, DOI 10.1017/fms.2024.28.。页码或卷页 41。 [主来源](https://doi.org/10.1017/fms.2024.28)
 
 ## Concurrent Donsker-Varadhan and Hydrodynamical Large Deviations
 
@@ -1487,6 +1576,10 @@
 - 适用范围。The entropy/rate functional is model-specific to exclusion dynamics and conservation laws; it does not establish the finite-reference-measure Gibbs entropy identity in D02.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。large deviations for weakly asymmetric exclusion on a torus via variational convergence of a Donsker-Varadhan functional. The hydrodynamic scaling and empirical-process hypotheses are outside the finite Gibbs/KL duality contract.。版本 Annals of Probability 51 (2023), 1298-1341, DOI 10.1214/22-AOP1619. archived preprint arXiv:2111.05892v1.。页码或卷页 45。 [主来源](https://doi.org/10.1214/22-AOP1619)
+
 ## Dynamical Gibbs Variational Principles for Irreversible Interacting Particle Systems with Applications to Attractor Properties
 
 - 原件 e81d5cee1efa516e2a2486153fc0380d11add81425257f493c8d0502fb4a112d。arXiv:2205.02738v2 (29 Sep 2025; source PDF)。物理页 1, 2, 12, 38, 39。
@@ -1495,6 +1588,10 @@
 - 适用范围。This is an infinite-lattice interacting-particle theorem with detailed nondegeneracy, stationarity, translation-invariance, and specification assumptions; entropy monotonicity alone does not imply its conclusion.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The irreversible interacting-particle-system variational principle is contextual. It does not supply the route's finite-state Gibbs entropy duality or its equality conditions.。版本 Jahnel and Köppl, Annals of Applied Probability 33(6A) (2023), 4570–4607, archive arXiv:2205.02738。页码或卷页 41。 [主来源](https://doi.org/10.1214/22-AAP1926)
+
 ## Fully Probabilistic Design for Optimal Transport
 
 - 原件 fdafe397c888ad5a0acc034b81fb2e594d1f9e16ac6aa72c938b4a384a6bab68。arXiv:2212.13912v1 (2022-12-19)。物理页 1, 4。
@@ -1502,6 +1599,10 @@
 - 已有技能。Theorem 1 identifies its fully probabilistic-design optimizer with an entropy-regularized OT optimizer when the ideal density is the stated extended Gibbs kernel proportional to exp(-c/epsilon) times a dominating reference density.。
 - 适用范围。The claim assumes prescribed marginals, domination by phi, nonnegative cost, and epsilon>0. It is a signed negative-exponent convention and cannot be mixed with D02's positive-exponent variational formula without rescaling the potential.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Read the entropy-regularized transport identification in Theorem 1 on local p. 4. It uses prescribed marginals, a dominating reference density, nonnegative cost and epsilon greater than zero with a negative-exponent convention.。版本 Boufelja Y., Quinn, Corless and Shorten, arXiv:2212.13912v1, 19 December 2022.。页码或卷页 5。 [主来源](https://arxiv.org/abs/2212.13912v1)
 
 ## Gibbs Conditioning Principle for Log-Concave Independent Random Variables
 
@@ -1519,6 +1620,10 @@
 - 适用范围。The file combines thesis and arXiv cover material. No general D02 entropy-duality claim is certified here; any pressure or variational theorem must be located with its subshift and potential hypotheses.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Version and cited symbolic-subshift context checked. No pressure or variational theorem is imported without the source's subshift and potential hypotheses.。版本 Kimura, master's thesis with arXiv:2008.13727v1 cover copy, 97 physical PDF pages.。页码或卷页 97。 [主来源](https://arxiv.org/abs/2008.13727v1)
+
 ## Gibbs point process approximation: Total variation bounds using Stein's method
 
 - 原件 08b661f0e607bb88cd1db3ae0002533b567d6e5d9b479aff5bc55bafdb0f3052。arXiv:1207.3096v3 (12 Sep 2014); Annals of Probability 42 (2014), 1911–1951, DOI 10.1214/13-AOP895。物理页 1, 2。
@@ -1526,6 +1631,10 @@
 - 邻近材料。Schuhmacher and Stucki state total-variation approximation bounds for two Gibbs point processes, derived through Stein factors from a spatial birth–death coupling and the Georgii–Nguyen–Zessin equation.。
 - 适用范围。The claimed bounds are for the paper's Gibbs-process and coupling assumptions; they are not a Gibbs variational/entropy-duality theorem.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The spatial birth-death coupling and Stein-factor total-variation bounds are for specified Gibbs point processes. They do not establish the finite Gibbs variational identity certified by D02.。版本 Schuhmacher--Stucki, Annals of Probability 42 (2014), 1911--1951, DOI 10.1214/13-AOP895. archive copy 42 pages.。页码或卷页 42。 [主来源](https://doi.org/10.1214/13-AOP895)
 
 ## Gibbs Posterior Convergence and the Thermodynamic Formalism
 
@@ -1535,6 +1644,10 @@
 - 适用范围。This is dependent-data thermodynamic formalism, not a universal Bayesian consistency theorem. Compactness/lower semicontinuity and the model/observation hypotheses are required, while full posteriors need not concentrate on a subset of the latent space.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Citation-level source on Gibbs posterior convergence for mixing subshifts. it is not an iid KL/entropy-duality interface.。版本 arXiv:1901.08641v1. Ann. Appl. Probab. 32 (2022), 461–496。页码或卷页 43。 [主来源](https://doi.org/10.1214/21-AAP1685)
+
 ## Gibbs Principle with Infinitely Many Constraints: Optimality Conditions and Stability
 
 - 原件 aab3febd683b6f0c2d4e7c0855f697b917b53050c9e50c39330e22466091c80d。arXiv:2410.20858v1 (28 Oct 2024)。物理页 1, 2。
@@ -1542,6 +1655,10 @@
 - 已有技能。The paper extends Gibbs conditioning to infinitely many linear equality constraints and potentially nonconvex nonlinear inequalities, states a conditional LDP in a Wasserstein-type topology and optimality conditions, and treats stability only in the convex case; its applications include constrained Schrödinger bridges and diffusion path laws.。
 - 适用范围。This is not the finite-constraint Gibbs variational formula. Infinite constraints, the topology, and the conditional-LDP assumptions are substantive; nonlinear constraints are not assumed convex, whereas the stated stability result is.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Read the abstract, constraint classes and conditional-LDP framing on local pp. 1–2. Infinite equality constraints, nonconvex inequalities and topology-specific stability hypotheses lie outside the finite Gibbs variational interface.。版本 Chaintron and Conforti, arXiv:2410.20858v1, 28 October 2024.。页码或卷页 48。 [主来源](https://arxiv.org/abs/2410.20858v1)
 
 ## Invariant Gibbs Dynamics for the Dynamical Sine-Gordon Model
 
@@ -1551,6 +1668,10 @@
 - 适用范围。These are renormalized SPDE results with different parameter ranges for measure and dynamics; they do not establish a generic Gibbs entropy duality or permit extending hyperbolic invariance to beta^2<4pi.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The source constructs a renormalized sine-Gordon Gibbs measure and hyperbolic SPDE dynamics in distinct beta ranges. These SPDE results do not yield a generic finite Gibbs entropy duality.。版本 Oh–Robert–Sosoe–Wang, arXiv:2001.09275v1 (2020).。页码或卷页 15。 [主来源](https://arxiv.org/abs/2001.09275)
+
 ## Nonlocal Cubic Density Gibbs Measures from Bosonic Gibbs States with Three-Body Interactions
 
 - 原件 edc40a3344388076da66acc7766e84bcadf3351e3b1aa50168c6277e29a6e517。arXiv:2607.23041v2。物理页 1, 2。
@@ -1558,6 +1679,10 @@
 - 已有技能。The preprint studies a high-temperature mean-field limit of bosonic Gibbs states on a torus with renormalized nonlocal three-body interactions, claiming convergence of relative free energies and fixed-order reduced density matrices; the approach uses density channels and coherent-state variational methods.。
 - 适用范围。The result is limited to the specified torus models in dimensions two and three, with an interaction smallness condition in dimension three. It does not yield a generic relative-entropy variational principle outside that quantum/classical scaling.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。D02 provenance classifies the bosonic Gibbs-state density construction as adjacent. no active D02 derivation relies on this preprint's proof.。版本 arXiv:2607.23041v2。页码或卷页 52。 [主来源](https://arxiv.org/abs/2607.23041v2)
 
 ## Parameter Estimation for Gibbs Distributions
 
@@ -1567,6 +1692,10 @@
 - 适用范围。This is an algorithmic oracle model with H in {0} union [1,n] and stated accuracy/failure parameters, not a proof of a Gibbs variational formula or a generic sampler-to-counter reduction.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The sampler-query model estimates discrete Gibbs partition/count information under its oracle, range, accuracy, and failure assumptions. It does not establish the finite Gibbs variational identity used by D02.。版本 Harris–Kolmogorov–Mossel, arXiv:2007.10824v11 (2024).。页码或卷页 37。 [主来源](https://arxiv.org/abs/2007.10824)
+
 ## Regularity and Stability for the Gibbs Conditioning Principle on Path Space via McKean-Vlasov Control
 
 - 原件 c90434af82c1c07475ce33a17633fff862b6feb0492578007e50986d3de46215。arXiv:2410.23016v2 (7 Jan 2025; source PDF)。物理页 1, 2, 6, 7。
@@ -1574,6 +1703,10 @@
 - 邻近材料。Relates a path-space Gibbs-conditioning variational problem to a McKean-Vlasov control problem and states optimality conditions under exponential integrability, Lipschitz/elliptic coefficients, functional derivatives, and qualification.。
 - 适用范围。The control conclusion is conditional on all listed path-space assumptions and a constraint qualification; it cannot be reduced to the elementary Gibbs variational identity.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The path-space McKean--Vlasov control conclusion assumes exponential integrability, Lipschitz and elliptic coefficients, functional derivatives and a constraint qualification. It cannot be reduced to D02's elementary Gibbs identity.。版本 arXiv:2410.23016v2, 7 Jan 2025. archive copy 46 pages.。页码或卷页 46。 [主来源](https://arxiv.org/abs/2410.23016)
 
 ## The Interacting 2D Bose Gas and Nonlinear Gibbs Measures
 
@@ -1591,6 +1724,10 @@
 - 适用范围。The equivalence is a spatial point-process result with Delaunay geometry, stationarity, temperedness, and potential conditions. It is not evidence for the finite-reference-measure KL identity in D02.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The local manuscript was rehashed and its free-energy/Delaunay Gibbs setting reread. The published variational result requires stationary planar point processes, bounded triangle potential and a weak long-range condition, so it remains citation context outside the finite-reference-measure KL identity used by D02.。版本 Dereudre–Georgii, Electronic Journal of Probability 14 (2009), 2438–2462, DOI 10.1214/EJP.v14-713. local 25-page manuscript.。页码或卷页 25。 [主来源](https://doi.org/10.1214/EJP.v14-713)
+
 ## Variational Description of Gibbs-Non-Gibbs Dynamical Transitions for Spin-Flip Systems with a Kac-Type Interaction
 
 - 原件 9eedddee2f54a2494c42bdcfa3940ff724254603183e8001c5cafac4ee8ac30a。arXiv:1309.3667v1 (14 Sep 2013; source PDF dated 5 Aug 2021)。物理页 1, 2。
@@ -1598,6 +1735,10 @@
 - 邻近材料。Connects Gibbs-non-Gibbs transitions of Kac-interaction spin-flip dynamics to bifurcations of minimizers of an endpoint-conditioned trajectory large-deviation rate function.。
 - 适用范围。Its variational statement concerns a Kac model and dynamical bad profiles; it does not supply a general entropy-duality formula or a generic Gibbs-conditioning criterion.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Gibbs-non-Gibbs transitions for Kac-type spin-flip dynamics through global rate-function minimizers. It relies on the specified Kac scaling and trajectory large deviations rather than a finite Gibbs variational identity.。版本 arXiv:1309.3667v1 (2013-09-14), revised manuscript dated 2021-08-05.。页码或卷页 18。 [主来源](https://arxiv.org/abs/1309.3667)
 
 ## Variational principle for Gibbs point processes with finite range interaction
 
@@ -1607,6 +1748,10 @@
 - 适用范围。This is an infinite-volume continuum point-process result; the routed skill only certifies a separately derived finite-probability Gibbs identity, so it is not evidence for its general extension.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The continuum finite-range Gibbs variational principle concerns infinite-volume point processes and specific entropy plus mean energy. It does not extend the finite-probability identity used by D02.。版本 arXiv:1506.05000v1, 16 Jun 2015. archive copy 10 pages.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1506.05000)
+
 ## Variational Principle for Weakly Dependent Random Fields
 
 - 原件 164104115ff39b690d2769d7ccf22bda71e887b1afb0118752b271b9dc6b2103。arXiv:1907.05414v3 (27 Mar 2021; source PDF)。物理页 1, 2, 7, 8, 10, 11。
@@ -1615,6 +1760,10 @@
 - 适用范围。The claimed variational principle still requires weak dependence and model-specific almost-Gibbs verification; it must not be used for arbitrary nonquasilocal specifications or to assert every minimizer is Gibbs without those checks.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The max-entropy variational principle for specified weakly dependent random fields is contextual. Its lattice-field hypotheses do not yield the route's finite Gibbs entropy duality.。版本 Lammers and Tassy, arXiv:1907.05414v1 (2019)。页码或卷页 22。 [主来源](https://arxiv.org/abs/1907.05414)
+
 ## Variational Principle for Weighted Porous Media Equation
 
 - 原件 36222c7192b45cc447d04c03959c1e8b3f50fe3b8e3956cf999850deab794ea9。arXiv:1310.3098v1 (2013-10-11)。物理页 1, 2, 4。
@@ -1622,6 +1771,10 @@
 - 邻近材料。The paper characterizes weighted porous-media dynamics as critical points of a stochastic-flow energy under divergence-free variations.。
 - 适用范围。Its variational principle is not a Gibbs relative-entropy/free-energy duality. The conclusion depends on the incompressible diffusion-flow setting and q>=2, so it supplies no D02 partition-function certificate.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The source is a stochastic-flow variational characterization of weighted porous-media dynamics. It does not provide the finite partition-function and relative-entropy identity implemented by D02.。版本 Antoniouk--Arnaudon, Comptes Rendus Mathematique 352 (2014), 31--34, DOI 10.1016/j.crma.2013.11.014. archived preprint arXiv:1310.3098v1.。页码或卷页 5。 [主来源](https://doi.org/10.1016/j.crma.2013.11.014)
 
 ## A Weak Dynamic Programming Principle for Zero-Sum Stochastic Differential Games with Unbounded Controls
 
@@ -1643,6 +1796,10 @@
 - 适用范围。Despite an inverse-temperature interpretation for beta diffusions, this is a finite-free-probability/Jacobi-process result, not an applicable Gibbs free-energy variational certificate.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Version and cited scope checked. Finite and free S-transforms of Jacobi processes, their PDE and high-dimensional limit are a distinct noncommutative probability model. The inverse-temperature terminology does not supply a D03 free-energy variational certificate.。版本 Archived arXiv:2511.02758v3 (2025).。页码或卷页 36。 [主来源](https://arxiv.org/abs/2511.02758)
+
 ## Free Burnside Groups of Large Odd Exponent Have Cost 1
 
 - 原件 7f851d98e154151e0cf5ba59b5d4c438fd5a23e9c5b3eb14c0d403451e399142。local 15-page manuscript; version label absent on cover。物理页 1, 2。
@@ -1663,6 +1820,10 @@
 - 适用范围。The formula is confined to the stated high-temperature/small-parameter regime and this bipartite spherical normalization; the source itself notes that low-temperature extension needs new ideas.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。high-temperature spherical bipartite spin-glass variational formula and low-energy complexity analysis. It requires the spin-glass covariance and spherical model, not the parameterized free-energy input contract.。版本 Journal of Statistical Physics 157 (2014), 40-59. archived preprint arXiv:1405.2321v1.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1405.2321)
+
 ## Free Energy and Phase Transition for 2D Directed Polymers with Critical Spatial Correlations
 
 - 原件 25b1a814b6261eccaf5a544d2c50a8be925e9e200046c596de4c301dc7db4386。local 35-page manuscript; version label absent on cover。物理页 1, 4, 5, 6, 7。
@@ -1679,6 +1840,10 @@
 - 适用范围。The formula is tied to the sparse quadratic Gaussian Gibbs law and its distributional fixed point; it does not give a general parameterized-free-energy method, and the paper labels it submitted rather than a published source.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。The limiting free energy is tied to the diluted quadratic spin-glass model, its symmetric finite-second-moment disorder, and its fixed-point law. It does not provide D03's general parameterized-free-energy interface.。版本 Biswas–Sen, arXiv:2201.09918v2 (2023).。页码或卷页 37。 [主来源](https://arxiv.org/abs/2201.09918)
+
 ## Large deviation results for triangular arrays of semiexponential random variables
 
 - 原件 ec4001f75a4575f0333b1e18053bfe41fd4e1f411d55a59b81195df6c0aa45c4。Manuscript dated 20 October 2020。物理页 1, 2, 3。
@@ -1686,6 +1851,10 @@
 - 已有技能。For centered row-wise i.i.d. triangular arrays, its maximal-jump theorem gives a logarithmic tail asymptotic at scale N_n^α under semiexponential-tail and variance hypotheses; the introduction distinguishes Gaussian, transition, and one-big-jump regimes.。
 - 适用范围。The conclusion is tied to the stated triangular-array tail uniformity and α>(1+ε)^{-1}; it does not supply a universal convex free-energy rate function.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。D03 provenance classifies the semiexponential triangular-array LDP as adjacent context, not an active free-energy formula or proof dependency.。版本 Journal of Applied Probability 59 (2022), 515–532. arXiv:2010.09276 archive copy.。页码或卷页 20。 [主来源](https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/largedeviation-results-for-triangular-arrays-of-semiexponential-random-variables/680ED1EF1189B2495343F5C4DC50F78F)
 
 ## On the TAP Free Energy in the Mixed p-Spin Models
 
@@ -1695,6 +1864,10 @@
 - 适用范围。The constraint depends on the Parisi minimizer and the thermodynamic limit; this specialized spin-glass representation must not be promoted to a finite-dimensional or arbitrary-beta free-energy identity.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Context only: local PDF pp. 1 and 11 were reread. The TAP variational formula is for mixed p-spin models with its Parisi/pure-state hypotheses, not the route's transferable parameterized-free-energy workflow.。版本 arXiv:1709.03468v2 (12 Jan 2019)。页码或卷页 35。 [主来源](https://arxiv.org/abs/1709.03468)
+
 ## The Generalized TAP Free Energy
 
 - 原件 4d7ce6a1673e7a83e24e4442bc0b4e780bd32df7d62ac7074e2b5b79f60dfb18。arXiv:1812.05066v3 (2020-10-19)。物理页 1, 8, 9, 10, 11。
@@ -1702,6 +1875,10 @@
 - 引用核对。For mixed p-spin Ising models it defines a TAP correction by an infimum over order parameters and gives an asymptotic free-energy representation at overlaps in the support of the Parisi measure, plus associated TAP-state equations.。
 - 适用范围。This is not a generic free-energy duality: it is asymptotic in N, probabilistic, and restricted by the spin-glass model and overlap/Parisi-measure conditions. Finite-N or arbitrary-beta transfer needs a separate argument.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。The mixed p-spin TAP representation is asymptotic and tied to its Parisi-measure and overlap assumptions. It is a related variational citation and does not supply the finite parameterized-free-energy interface.。版本 Chen, Panchenko and Subag, arXiv:1812.05066v3, 19 October 2020.。页码或卷页 62。 [主来源](https://arxiv.org/abs/1812.05066)
 
 ## The TAP-Plefka Variational Principle for the Spherical SK Model
 
@@ -1747,6 +1924,10 @@
 - 适用范围。This is a constrained SPDE existence theorem on a bounded three-dimensional domain. It supplies no parameterized free-energy variational bound, and all noise/boundary assumptions are essential.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。The published weak-solution theorem concerns a constrained stochastic LLG equation with anisotropy on a bounded three-dimensional domain. It does not provide a parameterized free-energy variational bound.。版本 Brzezniak--Li, Applied Mathematics Research eXpress (2016), 334--375, DOI 10.1093/amrx/abw003. archived preprint arXiv:1403.5220v2.。页码或卷页 38。 [主来源](https://doi.org/10.1093/amrx/abw003)
+
 ## Concentration of empirical entropy and transfer entropy for non-regular chains with unbounded memory
 
 - 原件 7fbbe1fb802a810b06155570f6f2657c2ffe10f51ad808b8d36d845367ea7b27。2026 manuscript。物理页 1, 2, 25, 26。
@@ -1754,6 +1935,10 @@
 - 已有技能。For stationary finite-alphabet g-chains with a coupling-from-the-past assumption, it gives nonasymptotic concentration of plug-in entropy and transfer-entropy estimators around their expectations; uniform non-nullness and exponential β-mixing additionally control bias for logarithmic block lengths.。
 - 适用范围。The bounds concern the specified stationary finite-alphabet, unbounded-memory model and require its coupling/mixing hypotheses; the version is an unverified 2026 manuscript.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../../math-d04-entropy-chain-rule/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。Context only: local PDF pp. 1 and 25 were reread. Its entropy/transfer-entropy concentration relies on finite alphabet, coupling-from-the-past and additional non-nullness/mixing conditions, not a general entropy chain rule.。版本 arXiv:2609.32713 (2026 preprint)。页码或卷页 49。 [主来源](https://arxiv.org/abs/2609.32713)
 
 ## Entropy of absorbed Markov chains
 
@@ -1763,6 +1948,10 @@
 - 适用范围。The stated construction depends on a substochastic/absorbed chain and quasi-stationary assumptions; it is not a proof of D04's general KL chain rule.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../../math-d04-entropy-chain-rule/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。Entropy representations for absorbed Markov chains depend on substochastic dynamics, quasi-stationarity, and the resurrected-chain construction. They do not prove D04's general KL chain rule.。版本 Martínez, arXiv:1910.00990v1 (2019).。页码或卷页 24。 [主来源](https://arxiv.org/abs/1910.00990)
+
 ## Explicit error bounds for lazy reversible Markov Chain Monte Carlo
 
 - 原件 53de48777b40535b3033be3ae9e4264e899c3c2398c68ab701b88a43b15487ef。arXiv:0805.3587v2 (16 Jan 2011)。物理页 1, 2。
@@ -1770,6 +1959,10 @@
 - 邻近材料。Rudolf considers burn-in MCMC estimation of an integral and advertises explicit nonasymptotic error bounds for lazy reversible chains under conductance and initial-density conditions.。
 - 适用范围。This is an MCMC error analysis, not an entropy-chain-rule source; the particular error constants and hypotheses were not rederived here.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../../math-d04-entropy-chain-rule/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。The paper gives nonasymptotic MCMC integration error bounds for lazy reversible chains under conductance and initial-density assumptions. It is not a standard-Borel KL chain-rule source.。版本 Rudolf, Journal of Complexity 25 (2009), 11--24, DOI 10.1016/j.jco.2008.05.005. archived preprint arXiv:0805.3587v2.。页码或卷页 16。 [主来源](https://doi.org/10.1016/j.jco.2008.05.005)
 
 ## Lumpings of Markov chains, entropy rate preservation, and higher-order lumpability
 
@@ -1779,6 +1972,10 @@
 - 适用范围。It treats stationary finite-state projection/lumping questions, not the general regular-conditional-kernel KL chain rule; formal bibliographic version remains unverified.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../../math-d04-entropy-chain-rule/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。Version and cited scope checked. Finite-state Markov lumping and entropy-rate preservation use transition-graph and stationarity hypotheses. They do not establish the general conditional-KL chain rule maintained by D04.。版本 Archived arXiv:1212.4375 (2012). published in Journal of Applied Probability 51 (2014), 1114–1132, DOI 10.1239/jap/1421763331.。页码或卷页 30。 [主来源](https://doi.org/10.1239/jap/1421763331)
+
 ## Ricci curvature of finite Markov chains via convexity of the entropy
 
 - 原件 d9b583073e816bbfdc59b194169746f8b3801b1579ad7ed7f7a125038ce10364。arXiv:1111.2687v2 (22 Jun 2012)。物理页 1, 2。
@@ -1787,6 +1984,10 @@
 - 适用范围。Its curvature/transport framework is not a source for the standard-Borel KL conditional-chain-rule identity implemented by D04.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../../math-d04-entropy-chain-rule/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。discrete Ricci curvature defined by geodesic entropy convexity for reversible finite Markov chains. Its nonstandard transport metric and curvature framework do not establish an entropy chain rule.。版本 arXiv:1111.2687v2 (2012-06-22)。页码或卷页 39。 [主来源](https://arxiv.org/abs/1111.2687)
+
 ## The Coupling/Minorization/Drift Approach to Markov Chain Convergence Rates
 
 - 原件 ad25d8954e69e0dd8679c76a3f12a68187f28204ec7c50028a61351eafdf0ef5。arXiv:2008.10675v4 (2 Sep 2021)。物理页 1, 2。
@@ -1794,6 +1995,10 @@
 - 邻近材料。This review introduces finite-state eigenvalue analysis and coupling, minorization, and drift approaches to quantitative Markov-chain convergence rates.。
 - 适用范围。It is a pedagogical convergence-rate review and does not establish the conditional relative-entropy decomposition used by D04.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../../math-d04-entropy-chain-rule/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。The pedagogical MCMC review covers eigenvalue, coupling, minorization and drift convergence methods. It does not prove the conditional relative-entropy decomposition in D04.。版本 arXiv:2008.10675v4, 2 Sep 2021. archive copy 14 pages.。页码或卷页 14。 [主来源](https://arxiv.org/abs/2008.10675)
 
 ## Aggregated occupation measures and linear programming approach to constrained impulse control problems
 
@@ -1862,6 +2067,10 @@
 - 邻近材料。For the paper's fibre-laydown process, Theorem 2.1 gives an explicit expected rectangular occupation-time expression, which the paper uses as an input to parameter estimation and numerical tests.。
 - 适用范围。This is a model-specific expectation and inverse-fitting procedure, not a general flow-conservation LP or a certified identification theorem. Its Gaussian/error-function formula must not be carried to other processes.。
 - 相关技能。[math-e01-occupation-measure-flow-lp](../../../../math-e01-occupation-measure-flow-lp/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
+- 处置依据。The expected rectangular occupation-time formula and inverse fitting are specific to the fibre-laydown model. They do not establish a general occupation-flow LP or certified parameter identification theorem.。版本 Bock--Gotz--Liyanage, International Journal of Advances in Engineering Sciences and Applied Mathematics 10 (2018), 2--8, DOI 10.1007/s12572-018-0203-3. archived preprint arXiv:1112.3550v1.。页码或卷页 10。 [主来源](https://doi.org/10.1007/s12572-018-0203-3)
 
 ## Peak Estimation of Time Delay Systems using Occupation Measures
 
@@ -1935,6 +2144,10 @@
 - 适用范围。The large-deviation examples do not turn the general theorem into a stochastic-control result. Reuse requires checking each of the paper's continuity/containment and Hamiltonian structural conditions.。
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。Context only: local PDF pp. 1 and 21 were reread. Its bootstrapping comparison theorem has its own unbounded-control, growth, and equicontinuity assumptions and is not the route's nonlocal HJB supersolution proof source.。版本 arXiv:1912.06579v3 (20 Nov 2020). published NoDEA 28 (2021), article 22。页码或卷页 44。 [主来源](https://doi.org/10.1007/s00030-021-00680-0)
+
 ## Dynamic Programming Principle for One Kind of Stochastic Recursive Optimal Control Problem and Hamilton-Jacobi-Bellman Equations
 
 - 原件 f753b206f4fe5fc650494ff767c3a41d97b4ad0b94f1057d653a39eb7924c324。arXiv:0704.3775v1 (2007-04-28)。物理页 1, 3, 5, 20。
@@ -1943,6 +2156,10 @@
 - 适用范围。The reflection/obstacle and recursive BSDE cost are essential; this does not establish an ordinary additive-cost HJB result or a jump/process-with-memory theorem.。
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。Read the reflected-BSDE control assumptions and obstacle-HJB conclusion on local pp. 1, 3, 5 and 20. Reflection, recursive BSDE cost and the Lipschitz and compact-control assumptions remain indispensable.。版本 Wu and Yu, arXiv:0704.3775v1, 28 April 2007.。页码或卷页 31。 [主来源](https://arxiv.org/abs/0704.3775v1)
+
 ## Recursive stochastic differential games with non-Lipschitzian generators and viscosity solutions of Hamilton-Jacobi-Bellman-Isaacs equations
 
 - 原件 52c559c636f61c9d2f57e2d8fa1a45ee9836c5c4f22cb9d217f8f4ce75fd2061。arXiv:2404.12129v1 (18 Apr 2024)。物理页 1, 2。
@@ -1950,6 +2167,10 @@
 - 已有技能。This source studies recursive zero-sum games with BSDE generators that are monotone with polynomial growth in the Y variable rather than Lipschitz; its opening claims a dynamic-programming principle and viscosity HJBI characterization under those conditions.。
 - 适用范围。It is a local recursive-game/BSDE setting, not the audited nonlocal stable-noise E02 source. Generator sign, controls/information, BSDE solvability and the particular viscosity comparison hypotheses must be checked independently.。
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。The recursive stochastic differential game treats a non-Lipschitz BSDE and HJBI viscosity solutions. It is context, not a proof of the route's nonlocal HJB supersolution interface.。版本 arXiv:2404.12129v1 (2024)。页码或卷页 33。 [主来源](https://arxiv.org/abs/2404.12129)
 
 ## Remarks on Viscosity Super-Solutions of Quasi-Variational Inequalities
 
@@ -1966,6 +2187,10 @@
 - 已有技能。For a controlled diffusion it constructs stochastic sub- and supersolution envelopes and identifies the value function as the viscosity solution via a comparison principle, avoiding a prior dynamic-programming proof.。
 - 适用范围。The stochastic source is a controlled diffusion; applicability depends on the paper's well-posedness, boundary/terminal, and comparison assumptions. It is not a ready-made result for jump, path-dependent, or merely measurable dynamics.。
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。E02 index marks this stochastic-Perron paper as an existing contextual source. current nonlocal-HJB supersolution instructions contain no invoked proof portion from it.。版本 arXiv:1212.2170v4。页码或卷页 21。 [主来源](https://arxiv.org/abs/1212.2170v4)
 
 ## Central limit theorem and Self-normalized Cramér-type moderate deviation for Euler-Maruyama Scheme
 
@@ -2011,6 +2236,10 @@
 - 适用范围。The result is governed by its ε_m, γ_m, δ_m and block-size conditions; boundedness and the stated projective controls cannot be dropped.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Direct H01 model-specific route: its stationary bounded-sequence result requires its mixing or contracting-Markov/quantile-coupling hypotheses and cannot be promoted to a generic independent triangular-array Cramér theorem.。版本 Fan, Comptes Rendus Mathématique 357(5) (2019), 463–477, DOI 10.1016/j.crma.2019.05.003. archive PDF: 19 physical pages.。页码或卷页 19。 [主来源](https://doi.org/10.1016/j.crma.2019.05.003)
+
 ## Cramér type moderate deviations for trimmed L-statistics
 
 - 原件 5b332eff97c0d1944a0c952c055c970dd2b22cfed297b71a021b4bccd8af4518。arXiv:1608.05015v1 (17 August 2016)。物理页 1, 2, 3, 4。
@@ -2054,6 +2283,10 @@
 - 已有技能。For the paper’s Euler–Maruyama SDE setting and smooth test statistic, it proves a normalized normal-tail ratio bound uniformly through x≤η^{-3/4}, then gives Berry–Esseen and self-normalized counterparts.。
 - 适用范围。It relies on the paper’s SDE ergodicity/regularity assumptions and η→0 regime; it is not a general dependent-sequence theorem.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。The source studies normalized and self-normalized Cramér-type deviations for Euler–Maruyama SDE statistics. Its ergodicity, smooth-test and vanishing-step assumptions make it a model-specific context reference rather than a general triangular-array tail component.。版本 Fan–Hu–Xu, arXiv:2209.06475v3, 18 May 2023。页码或卷页 21。 [主来源](https://arxiv.org/abs/2209.06475)
 
 ## Cramér-type moderate deviations under local dependence
 
@@ -2122,6 +2355,10 @@
 - 已有技能。The source addresses self-normalized martingale tails. Its recalled martingale conditions control the predictable quadratic variation relative to B_n² by δ_n and impose conditional (2+ρ)-moments relative to conditional variance with γ_n; it is not an iid result.。
 - 适用范围。The source’s stated moderate-deviation range and error parameters were not fully proof-checked here. Do not replace conditional variance or (2+ρ)-moment assumptions by unconditional moments.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Published method source: self-normalized Cramér-type moderate-deviation bounds for martingales under its stated conditional moment/normalization hypotheses and relative-error range.。版本 Bernoulli 31(1) (2025), 130–161. DOI 10.3150/24-BEJ1722。页码或卷页 24。 [主来源](https://doi.org/10.3150/24-BEJ1722)
 
 ## A Sequential Monte Carlo Approach to Computing Tail Probabilities in Stochastic Models
 
@@ -2513,6 +2750,10 @@
 - 适用范围。It is a Poisson scan-statistic model, not an automatic instance of the Gaussian Chan–Lai conditions; the intensity, mark law, scan geometry, and local limit must be checked separately.。
 - 相关技能。[math-k01-chan-lai-asymptotically-gaussian-fields](../../../../math-k01-chan-lai-asymptotically-gaussian-fields/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-k01-chan-lai-asymptotically-gaussian-fields@6c4f1002132752ec81450f302ff70265bcb3c1702d5847f72cb793194b520a03。
+- 处置依据。The source analyzes extreme tails of marked Poisson moving sums over a fixed scanning set by change of measure and local random-field analysis. It is not an automatic instance of the Gaussian-field conditions in K01.。版本 Chan, arXiv:0708.2764v1, 21 August 2007。页码或卷页 18。 [主来源](https://arxiv.org/abs/0708.2764)
+
 ## Approximation of Supremum of Max-Stable Stationary Processes and Pickands Constants
 
 - 原件 fa2b99ddfcf1d7e6c5d51367465570248ccc1939dbcd5058cc863a48a0a60556。arXiv:1712.04243v3 (4 Dec 2019); manuscript dated 5 Dec 2019。物理页 1, 2, 5, 6。
@@ -2652,6 +2893,10 @@
 - 引用核对。The published paper proves the linear A2 weighted L2 estimate for general Calderón–Zygmund operators through random dyadic representation and dyadic-shift estimates.。
 - 适用范围。This is an L2(A2) statement with the paper’s kernel/operator hypotheses; it supplies no automatic weak-(1,1), vector-valued, or endpoint conclusion.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../../probability-analytic-endpoint-methods/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。Citation-level published weighted Calderón–Zygmund bound. its weighted strong-type scope does not itself certify an endpoint transfer.。版本 Ann. of Math. 175 (2012), 1473–1506。页码或卷页 34。 [主来源](https://doi.org/10.4007/annals.2012.175.3.9)
 
 ## Adaptation to Misspecified Kernel Regularity in Kernelised Bandits
 
@@ -3055,6 +3300,10 @@
 - 适用范围。It is a reference map rather than a source for a new bounded transfer here; cite the appropriate primary theorem for exact constants, feedback model, and quantifiers.。
 - 相关技能。[probability-bandit-information-bounds](../../../../probability-bandit-information-bounds/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-bandit-information-bounds@f2b13d25142eef0346bf6821511c5cc1d4d8221bb5688b1738a4c5812892f02e。
+- 处置依据。The survey covers stochastic and adversarial bandit regret models. It remains bibliographic background because exact constants and feedback assumptions require the cited primary theorem.。版本 Bubeck and Cesa-Bianchi, arXiv:1204.5721v2, 3 November 2012 survey.。页码或卷页 130。 [主来源](https://arxiv.org/abs/1204.5721)
+
 ## The KL-UCB Algorithm for Bounded Stochastic Bandits and Beyond
 
 - 原件 8cde52518fdb9e1403c8a3b43547c84536f94f6e88fbf17a4074eb23fb85bf4d。JMLR Workshop and Conference Proceedings 19 / COLT 2011。物理页 1, 2。
@@ -3369,6 +3618,10 @@
 - 适用范围。It is a survey rather than a primary proof source; use it to locate primary results, not to certify a quoted bound or extremal-order theorem without checking the cited source.。
 - 相关技能。[probability-bernoulli-extremal-orders](../../../../probability-bernoulli-extremal-orders/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。Rehashed published survey. It defines and surveys the independent heterogeneous Bernoulli-sum model. It is not a primary proof certificate for any extremal-order bound used by the skill.。版本 Tang–Tang, Statistical Science 38(1) (2023), 108–119, DOI 10.1214/22-STS852.。页码或卷页 12。 [主来源](https://doi.org/10.1214/22-STS852)
+
 ## The stochastic precedence ordering with applications in sampling and testing
 
 - 原件 2cf17f30c80458a2dcf19f959c3bd883face28d133ecf73379dcfd4b26a35966。Journal of Applied Probability 41 (2004)。物理页 1, 2。
@@ -3616,6 +3869,10 @@
 - 适用范围。Only the statement and source identity were checked here, not its proof; its 2026 preprint status and factorization/unbiased-ratio assumptions must be verified before any implementation or asymptotic claim is relied upon.。
 - 相关技能。[probability-bernoulli-factory](../../../../probability-bernoulli-factory/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-bernoulli-factory@be58ecd01101501dea46b7a807491683499d192cce14ae52e1611b6b4eecd4a1。
+- 处置依据。Version and stated factorized-likelihood scope checked. No proof or asymptotic result is used by the current Bernoulli-factory skill.。版本 Scalable Bernoulli Factory MCMC for Intractable Marginalised Posteriors, arXiv:2505.05438v3, 42 physical PDF pages.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2505.05438v3)
+
 ## Various Techniques Used in Connection With Random Digits
 
 - 原件 662943f84a8c0808159755e874cf3470f3e411043eb980a31df0f7392ec6aa4a。historical article; publication date/volume not visible on consulted pages。物理页 1, 2。
@@ -3743,6 +4000,10 @@
 - 引用核对。This scan identifies the published Annals source and its low-influence invariance/noise-stability topic, suitable as a bibliographic anchor for the existing route.。
 - 适用范围。No theorem or hypotheses were legible on the two consulted physical pages, so this card deliberately makes no substantive invariance or optimality claim.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../../probability-boolean-fourier-invariance/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。Citation-level published low-influence noise-stability/invariance result. this audit records bibliographic scope only.。版本 Ann. of Math. 171 (2010), 295–341。页码或卷页 50。 [主来源](https://doi.org/10.4007/annals.2010.171.295)
 
 ## On K-wise Independent Distributions and Boolean Functions
 

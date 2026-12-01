@@ -16,6 +16,7 @@ description: 研究欧拉–马歇罗尼常数 γ 的无理性或认证有理区
 | 给定有限谐和展开、整数权重和多个尺度 | [Euler–Maclaurin 消对数](references/log-cancelled-em-linear-form.md)核对素数赋值与整数余项。[阶数比较](references/log-cancelled-em-order-grid.md)对给定有限组合比较约分后的 \(\lvert q\gamma-p\rvert\)。 |
 | 给定 Guillera–Sondow 积分上的非负多项式 | [正积分核证书](references/guillera-sondow-positive-kernel.md)输出严格正余项界、精确谐和系数与需要消去的对数。 [Gregory 加权积分](references/guillera-sondow-gregory-enclosure.md)用有限个 Beta 矩收紧余项区间。 |
 | 给定带符号的积分多项式 | [带符号 Gregory 区间](references/guillera-sondow-signed-gregory.md)分别控制两侧余项。原始对数消去后，按归一化方向核对整数形式的符号或零值。 |
+| 构造指定次数内全部消对数的多项式 | [Guillera–Sondow 消对数基](references/guillera-sondow-log-kernel.md)按整数的素因子生成全部有理核坐标，反向检查给定多项式并提取约化整数形式。 |
 | 给定 Sondow 整数向量、对数或分数部分 | [整核与递推路线](references/gamma-arithmetic-workflows.md)先确定整数关系与定号，再处理分母和无穷指标。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |

@@ -1,0 +1,10 @@
+{
+  "operation": "compile",
+  "max_log_argument": 12,
+  "kernel_coordinates": {
+    "1": "1",
+    "4": "2",
+    "6": "-1",
+    "12": "3"
+  }
+}

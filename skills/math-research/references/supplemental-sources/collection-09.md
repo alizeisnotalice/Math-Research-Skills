@@ -15,3 +15,7 @@
 - 二维中心正方形极大算子弱型常数的核比较与周期测度证书。Theorems 1.2–1.3（pp.1–2）；Theorem 2.2（p.3）；§§3–5（pp.4–8）；Lemmas 6.1–6.2及 Theorem 1.3 证明（pp.8–9）；Appendix B（p.11）。在二维轴平行中心正方形对象中，条件性核比较把可采纳偶 L1 核的半积分转成 c₂ 上界；本稿给出参数 α=47/40、R=33/20、h=1/32 的核并声称 1.7027237335≤c₂≤3.59123，另以有限周期原子测度给下界。该几何和证明义务不能直接迁移至高维方体。
 - 既有方法覆盖。数值上下界的决定性步骤是外部证书：核的 C1–C4 全域符号检查、精确矩形并集面积，以及对应 Lean/Arb 程序。PDF 说明这些材料在 Zenodo/GitHub；本次未获取或重放证书，故只保留条件性工作流。 已核对本文对象、条件性比较定理、参数和证书依赖；未重放外部 Lean/Arb/精确算术证书，未验证本哈希与现有索引副本是否逐字相同，也未把二维结论外推。
 - 相关入口。[math-centered-cube-endpoint-budget](../../../math-centered-cube-endpoint-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
+- 处置依据。Theorems 1.2–1.3, the conditional kernel comparison, and the stated external Lean and Arb certificate dependencies were checked. The installed route keeps the result conditional and does not transfer it beyond centred squares in dimension two.。版本 Tomar, Bounds for the weak type (1,1) constant of the centred maximal operator over squares, hexagon:2611.00479v1 (2026). archive copy has 12 physical pages.。页码或卷页 12。 [主来源](https://hexagonmath.org/pdf/2611.00479v1)

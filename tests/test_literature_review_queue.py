@@ -46,6 +46,25 @@ class ReviewQueueTests(unittest.TestCase):
             entry.write_text("Modified method.\n")
             self.assertNotEqual(skill_fingerprint(repository, name), before)
 
+    def test_research_route_digest_ignores_a_self_routing_review(self):
+        with tempfile.TemporaryDirectory() as temp:
+            repository = Path(temp)
+            name = "math-research"
+            ledger = repository / "skills" / name / "references/supplemental-sources/collection-08.md"
+            ledger.parent.mkdir(parents=True)
+            original = "# Periods\n- 引用与范围。文献仅用于定义。\n"
+            ledger.write_text(original)
+            fingerprint = skill_fingerprint(repository, name)
+            receipt = (
+                "\n- 复核记录。2026-12-01T11:03:00+08:00。citation。citation。\n"
+                f"- 复核处置。2026-12-01T11:03:00+08:00。citation-only。{name}@{fingerprint}。\n"
+                "- 处置依据。核对原文。\n"
+            )
+            ledger.write_text(original + receipt)
+            self.assertEqual(skill_fingerprint(repository, name), fingerprint)
+            ledger.write_text(original.replace("定义", "定理") + receipt)
+            self.assertNotEqual(skill_fingerprint(repository, name), fingerprint)
+
     def test_existing_review_keeps_existing_status_and_reopens_changed_use(self):
         route = "probability-prophet-online-selection"
         other = "math-e04-snell-envelope-optimal-stopping"

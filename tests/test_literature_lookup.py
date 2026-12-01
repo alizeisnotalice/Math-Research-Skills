@@ -139,6 +139,30 @@ class ReviewRecordsTests(unittest.TestCase):
                 self.assertEqual(result[0].classification, "installed")
                 self.assertTrue(result[0].adoption_recorded)
 
+    def test_cogentic_review_requires_a_matching_table_row_and_keeps_adoption(self):
+        skill = "math-logrank-rectangle-rank-halving"
+        route = f"{skill}@{'8' * 64}"
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp) / "math-research/references"
+            directory.mkdir(parents=True)
+            book = directory / "google-cogentic-2026-11-25.md"
+            review = (
+                f"## Example\n- 原件。SHA-256 {SHA}。\n"
+                f"- 复核记录。{FIRST}。existing。dependency。\n"
+                f"- 复核处置。{FIRST}。existing-method-rechecked。{route}。\n"
+            )
+            row = f"| file.pdf | 3 | {SHA} | Example | {skill} | 已采用构件 |\n\n"
+            book.write_text(row + review)
+            with patch.object(lookup, "SKILLS", Path(temp)):
+                result = lookup.search(["cogentic"], SHA, [], None)[SHA]
+                self.assertEqual(len(result), 2)
+                self.assertEqual(result[0].review_disposition, "existing-method-rechecked")
+                self.assertTrue(result[0].adoption_recorded)
+                self.assertTrue(result[0].dependency_rechecked)
+                self.assertIn(row.strip(), result[0].evidence)
+                book.write_text(review)
+                self.assertFalse(lookup.search(["cogentic"], SHA, [], None))
+
     def test_version_relation_retains_version_class_and_no_adoption(self):
         reviewed = source("archive-version.md",
                           f"- 复核记录。{FIRST}。version-only。citation。",

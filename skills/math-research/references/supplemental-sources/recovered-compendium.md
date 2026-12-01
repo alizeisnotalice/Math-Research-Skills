@@ -17,6 +17,10 @@
 - Apéry ζ(3) 的模形式/镜像对称解释。摘要、§1.1、式 (1.1)–(1.10)。解释 Apéry 数满足的三阶递推与 Γ1(6) 模形式及 K3 Picard–Fuchs 算子的联系，并构造 Yukawa 耦合/瞬子展开
 - 版本与引用。结论依赖已知 Apéry 分母界和 Beukers–Peters K3 对应；文中没有给出 γ 的整数线性形式或整化步骤 仅作已知 ζ(3) 背景的版本与引用核对，未逐节复核镜像对称推导
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and introductory scope checked. The Apéry ζ(3) modular and mirror-symmetry exposition does not provide a gamma integer-linear-form or denominator component.。版本 arXiv:1911.02608v4, 2021. The archived manuscript is 16 physical pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1911.02608)
+
 ## EXT-0501 · Iterated Elliptic and Hypergeometric Integrals for Feynman Diagrams
 
 - 原件。arXiv:1706.01299v1 (5 Jun 2017)。PDF 物理页 1, 2。SHA-256 598530cffece449cb92d695d32e9c53726f579eb1d20f9a66eea22a198604912。
@@ -28,6 +32,10 @@
 - 原件。arXiv:1410.2145v1 (8 Oct 2014; manuscript dated 6 Jan 2018)。PDF 物理页 1, 2。SHA-256 111c7fb73d60c02e68741baebff350c565baf00a89e7c61244e50ad9d44a7e34。
 - Estermann ζ 函数的余切和分布。摘要、Def. 1.1、§1.1。研究归一化余切和的极限分布、矩与渐近式，关联 Estermann ζ 函数和 Nyman–Beurling RH 判据
 - 版本与引用。依赖余切和的互反与矩估计；与 γ 的 Padé/分母消去没有可直接复用的连接 版本日期在首页元数据中不一致，故未据此断言发表状态；未核验其矩估计证明
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and abstract-scope check. The cotangent-sum distribution result uses reciprocity and moment estimates and supplies no current installed tool component.。版本 arXiv:1410.2145v1, 2014. The archived manuscript is 78 physical pages.。页码或卷页 78。 [主来源](https://arxiv.org/abs/1410.2145)
 
 ## EXT-0506 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume I
 
@@ -45,6 +53,10 @@
 - BBP 级数的多重校正与连分数加速。摘要、§1、§2。对 π、Catalan 常数和 π² 的 BBP 型尾和构造有限连分数校正并给误差界；γ 仅列为动机中的基本常数
 - 版本与引用。方法起点是已给定 proper BBP 项与尾和差分方程；该文没有 γ 的该类级数或整系数线性形式 仅复核方法适用条件和所举常数，未把数值加速误当作无理性证明
 - 相关入口。[math-gamma-continued-fraction-recurrence](../../../math-gamma-continued-fraction-recurrence/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-gamma-continued-fraction-recurrence@5de359aaa5790fcbe45241140ad738c992ea16bc485697be9928609fe531261d。
+- 处置依据。The multiple-correction construction concerns stated BBP tails for pi, Catalan's constant and pi squared. Gamma appears only as motivation, so the paper supplies no gamma recurrence or arithmetic linear form.。版本 Cao and You, arXiv:1410.5514v1, 21 October 2014.。页码或卷页 21。 [主来源](https://arxiv.org/abs/1410.5514)
 
 ## EXT-0517 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume II(b)
 
@@ -72,6 +84,10 @@
 - 原件。arXiv:2111.10998v3 (12 Apr 2022)。PDF 物理页 1, 2。SHA-256 f1541133a87c04e911ca2d38d67246a8decb3035734c59317a0c25cf00c2bcab。
 - 中心二项式 Apéry 和与 level-4 CMZV。摘要、§1、式 (1.1)–(1.4)。以迭代积分与 Fourier–Legendre 展开，将含多重 t-调和和的 Apéry 型级数表达为 level-4 彩色多重 ζ 值的实/虚部
 - 版本与引用。依赖 CMZV 代数关系和所构造的迭代积分；作者只称可能启发无理性问题，未提供某个 γ 线性形式的分母、非零或衰减 已检查定义与作者对无理性范围的限定，未审计全部恒等式证明
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and cited scope checked. The Apéry-type series to level-four colored-MZV identities provide neither a gamma denominator estimate, a nonvanishing form, nor a decay theorem.。版本 Archived arXiv:2111.10998v3, 12 Apr 2022. 34 physical pages.。页码或卷页 34。 [主来源](https://arxiv.org/abs/2111.10998)
 
 ## EXT-0520 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume V
 
@@ -115,6 +131,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。citation-only。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。The reread volume collects zeta, binomial-coefficient, and harmonic-number series and integrals. The current routed skill does not invoke a particular result from it, so it remains a bibliography citation only. Wave 37 current-route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived author manuscript, 179 pages. No published-version dependency was used.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Rehashed the author manuscript and reread its contents around the Euler-constant and Hasse formulas. The source remains a broad expository collection. The current finite Gregory tools import neither its asymptotic estimates nor a denominator-growth argument.。版本 Connon, arXiv:0710.4032v2 (2008), 179-page author manuscript. no theorem from it is an installed dependency.。页码或卷页 179。 [主来源](https://arxiv.org/abs/0710.4032)
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -148,11 +168,19 @@
 - Riemann ζ 数值计算综述。首页摘要。综述 Riemann ζ 函数在不同复域的实用数值求值公式、速度选择和 value recycling
 - 版本与引用。面向浮点计算的算法依赖目标精度与复域条件，不能为 γ 的整性、非零或无理性提供证明 文本提取编码损坏，已由原 PDF 首页视觉核对题名、作者、日期与摘要；未审计算法章节
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Numerical zeta-evaluation survey. Formula selection depends on complex domain and target precision, and is not evidence for arithmetic nonvanishing or irrationality.。版本 Borwein--Bradley--Crandall, Journal of Computational and Applied Mathematics 121 (2000), 247--296. local CECM-98-118 report copy.。页码或卷页 68。 [主来源](https://doi.org/10.1016/S0377-0427%2800%2900336-8)
+
 ## EXT-0537 · Central Binomial Sums, Multiple Clausen Values and Zeta Values
 
 - 原件。arXiv:hep-th/0004153v1 (22 Apr 2000)。PDF 物理页 1, 2。SHA-256 fbf978ad955a3b20f4852a8462f4d3908901502c6637c635c9a604131436f5c5。
 - 中心二项式和、Clausen 值与 Apéry 和。摘要、§1、式 (1)–(2)。研究非交错/交错中心二项式和与六次单位根多对数、Clausen 值的关系，含 A(3)=2ζ(3)/5 的经典实例
 - 版本与引用。部分关系按作者说明来自整数关系实验，严格结论须区分已证和经验式；没有 γ 的有理逼近机制 未逐个核实所称 proved 与 experimentally determined 结果
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Central-binomial and Clausen-value identities. The paper mixes proved and experimental relations and provides no Euler-constant approximation route.。版本 Borwein--Broadhurst--Kamnitzer, Experimental Mathematics 10 (2001), 25--34. local arXiv:hep-th/0004153v1.。页码或卷页 17。 [主来源](https://doi.org/10.1080/10586458.2001.10504426)
 
 ## EXT-0540 · The Distribution of the Free Path Lengths in the Periodic Two-Dimensional Lorentz Gas in the Small-Scatterer Limit
 
@@ -173,6 +201,10 @@
 - ζ/L 函数值分布综述。摘要、§1。概述临界线 ζ 值、族中心 L 值、矩和极值的分布及随机矩阵启发的猜想
 - 版本与引用。结果依赖 Selberg 型定理、GRH 条件上界与矩猜想；并非特殊值 ζ(k) 或 γ 的可构造线性形式 只作综述文献的版本/范围核对，未把其猜想性内容当作可部署构件
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。survey of zeta and L-function value distributions with conjectural and conditional context. no special-value or Euler-constant linear-form component。版本 arXiv:2112.03389v1 (2021-12-06)。页码或卷页 49。 [主来源](https://arxiv.org/abs/2112.03389v1)
+
 ## EXT-0546 · Iterated Integrals and Multiple Polylogarithm at Algebraic Arguments
 
 - 原件。arXiv:2201.01676v4 (18 Aug 2026)。PDF 物理页 1, 2, 6, 14, 35。SHA-256 7a54a7cbbe32053ada9b84b9ef937e16e905caaa5ad0a97ea3ba4ca02a11dfca。
@@ -189,6 +221,10 @@
 - 原件。arXiv:1902.06277v3 (7 May 2025)。PDF 物理页 1, 2。SHA-256 c55e32d91f7d2bbf6ef3608adbd21824be8ffd4965cf585c70260fc7498d0c2a。
 - 连分数动力学与模符号分布。摘要、§1、§1.1。用转移算子研究有理数集合上的模分割函数，证明极限高斯分布、剩余类等分布及模 p 非消失应用
 - 版本与引用。依赖有限指数子群、Gauss 映射的谱分析和统计平均；不构造 γ 的收敛分式或整数线性形式 只核对预印本身份与主结果范围，未核验 Dolgopyat 型谱估计
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and cited scope checked. The modular-symbol distribution result depends on finite-index subgroups and transfer-operator spectral estimates and supplies no gamma approximation certificate.。版本 Archived arXiv:1902.06277v3, 7 May 2025. 49 physical pages.。页码或卷页 49。 [主来源](https://arxiv.org/abs/1902.06277)
 
 ## EXT-0551 · Two hypergeometric tales and a new irrationality measure of zeta(2)
 
@@ -207,6 +243,10 @@
 - 原件。arXiv:math/0306292v1 (19 Jun 2003; 首页核对)。PDF 物理页 1, 2, 3, 6。SHA-256 5f41e074cc01ce196a60df09c793f7cd2a1ece3024418307b68f5376753438f7。
 - 紧群自同构周期点增长。Abstract; Lemma 1; Theorem 2。对任意 C∈[0,∞] 构造紧群自同构，使有限周期点数 F_n 的 (log F_n)/n 极限为 C；构造先由 Möbius 反演把周期轨道数转为 F_n
 - 版本与引用。正无穷/有限 C 的构造使用算术级数中的素数存在、有限域本原根及直积；对象不是有限维环面自同构的一般熵分类 核对摘要、周期点恒等式和主构造开端；未审计各素数选择和紧群直积细节，也与常数逼近工具无直接接口
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Published identity and theorem scope checked. The compact-group construction uses arithmetic prime choices and infinite products, outside current finite certificate routes.。版本 Ward, Proceedings of the American Mathematical Society 133 (2005), 45–50. archived preprint arXiv:math/0306292v1. The archived PDF is 6 physical pages.。页码或卷页 6。 [主来源](https://arxiv.org/abs/math/0306292)
 
 ## EXT-0553 · Interpolated sequences and critical L-values of modular forms
 
@@ -233,6 +273,10 @@
 - 循环图 Dirac/Laplace zeta 与零点极限。Abstract; Theorem 1; Corollaries 2 and 6; Theorem 10。对循环图 C_n 的 Dirac zeta 函数证明在三块区域的紧集收敛，并据此说明相应 Laplace zeta 零点远离紧集中的临界线外区域；同时由有限三角函数和式恢复 Basel 值
 - 版本与引用。关键为 Hurwitz zeta/Birkhoff 求和、Rolle 型误差分析和 Hurwitz 定理；“根趋临界线”是特定有限图族的极限陈述 核对主收敛定理、离散 Basel 推论及临界带段落；未复核附录 K-derivative 估计，不能推出 Riemann 假设或一般谱 zeta 结论
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Circular-graph Dirac and Laplace zeta convergence result. It does not transfer to the Riemann zeta function or a general spectral-zeta computation.。版本 Knill, local arXiv:1312.4239v1.。页码或卷页 24。 [主来源](https://arxiv.org/abs/1312.4239)
+
 ## EXT-0557 · From Euler to AI: Unifying Formulas for Mathematical Constants
 
 - 原件。arXiv:2502.17533v4 (17 Mar 2026); NeurIPS 2025 标注（首页核对）。PDF 物理页 1, 2, 3, 31, 58, 82。SHA-256 f9a49dfcce4350cd795ef2aaff985bbcac1bbaa8fe7f77e05634f7e5660db7d3。
@@ -255,6 +299,10 @@
 - 原件。Mathematica Scandinavica 101 (2007), 104--122（首页核对）。PDF 物理页 1, 2, 3, 8, 16, 19。SHA-256 86251a279f401b6243a54b8c1a1ecd065007e6a2f059e4320f51236578b4a220。
 - q-常数线性形式与无理度。Abstract; Theorems 1--3; §§2--5。对整数 q 且 q 不为 0、±1 的 π_q、λ_q、β_q，分别给出不超过 6.50379809...、3.89810036...、3.94020382... 的无理度上界
 - 版本与引用。证明通过 q-函数函数方程、Hermite--Padé 型积分/线性形式、整系数与 Chudnovsky 型判别；q 必须满足定理的整数条件 该正式发表版本按引文/版本层级核对；未重算 q-有理函数分母、渐近常数或 Chudnovsky 引理，且不涉及经典 γ
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Published version and stated q-constant irrationality-measure scope checked. Its Hermite–Padé and arithmetic-denominator proof is not a result about classical Euler's constant.。版本 Bundschuh–Zudilin, Mathematica Scandinavica 101 (2007), 104–122. The archived PDF is 19 physical pages.。页码或卷页 19。 [主来源](https://doi.org/10.7146/math.scand.a-15034)
 
 ## EXT-0560 · Effective Error Bounds in Euler-Maclaurin-Based Quadrature Schemes
 
@@ -280,6 +328,10 @@
 - P1 有理动力系统共同前周期点。Abstract; Theorems 1.1, 1.4, 1.5, 1.9。对每个 d≥2，在 Rat_d×Rat_d 的 Zariski 开稠密部分给出共同前周期点数的一致上界，并以 pairwise bifurcation measure 的非零性和刚性 repeller 为关键
 - 版本与引用。结论依赖 Yuan--Zhang 等分布理论及复动力稳定性；上界只对避开代数坏集的一般对成立 核对主定理及其条件、关键动力学机制；未核验 adelic 交理论和 bifurcation-measure 证明，且不提供可执行常数
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。uniform bound for common preperiodic points only on the stated Zariski-open dynamical parameter locus. no executable constant or active route。版本 arXiv:2212.13215v2 (2023-02-14)。页码或卷页 38。 [主来源](https://arxiv.org/abs/2212.13215v2)
+
 ## EXT-0581 · Distinguished Categories and the Zilber-Pink Conjecture
 
 - 原件。首页稿本；未见 arXiv/DOI 版本标识。PDF 物理页 1, 3, 5, 6, 37, 45, 46。SHA-256 40dde12f7d4cfddb2786e487dcba67961eabe7d368caa04b3f8b17694fdfbb78。
@@ -296,11 +348,19 @@
 - 复阿贝尔簇 Zilber--Pink 的基变换归约。Abstract; Theorem 1.5; Corollary 1.6; §5。证明特征 0 任意代数闭域上阿贝尔簇的 Zilber--Pink（维数至多 m）可归约到其与 Qbar-定义部分相应的陈述；低维/低余维给出无条件推论
 - 版本与引用。归约使用最优子簇、缺陷及 isogeny/base-change 结构；主结果仍以代数数域上的 ZP 断言为前提 核对主归约、低维推论及证明入口；未验证引用的 LGO/HP 结果或将条件性归约转成独立 ZP 证明
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Conditional reduction of Zilber--Pink for complex abelian varieties to the algebraic-number case. It imports special-subvariety and trace hypotheses with no active finite instance.。版本 Barroero--Dill, local arXiv:1909.01271.。页码或卷页 21。 [主来源](https://arxiv.org/abs/1909.01271)
+
 ## EXT-0584 · Counting special points: Logic, Diophantine geometry and transcendence theory
 
 - 原件。讲义/综述稿（首页未见版本号或 DOI）。PDF 物理页 1, 2, 9, 11, 14, 16, 18。SHA-256 59414edf02ebfd532407ffe584606eb472811aa1fe0632f26ede627d15b3bfd2。
 - o-minimal 计数与特殊点方法综述。Abstract; §§2--4; Theorem 3.9; Theorem 4.3。综述 Pila--Wilkie 的可定义集有理点计数、代数部分分离与重参数化，并解释其与 Manin--Mumford、André--Oort 及椭圆曲线族同时扭点问题的组合方式
 - 版本与引用。应用必须分别建立相关覆盖/参数化的 o-minimal 可定义性、代数部分描述和 Galois 轨道下界；本文是路线说明而非可直接运行的证明器 核对方法章节和代表性定理；未对任一具体特殊点问题重建可定义性或高度计数常数
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and cited scope checked. The survey explains Pila--Wilkie counting and special-point applications, while each application still requires its own definability, algebraic-part, and Galois-orbit arguments.。版本 Thomas Scanlon lecture survey, local PDF has 20 physical pages. no DOI or numbered version appears on its first page.。页码或卷页 20。 [主来源](https://math.berkeley.edu/~scanlon/papers/csp.pdf)
 
 ## EXT-0587 · Hypertranscendence of solutions of Mahler equations
 
@@ -335,11 +395,19 @@
 - 复核记录。2026-11-26T18:35:59+08:00。citation。citation。
 - 本次依据。This is a methodological survey of auxiliary functions; it does not supply a source-independent height, integrality, zero-order, and analytic-bound certificate for an implementation.。定位。Contents and Sections 1--5, especially interpolation determinants。全卷 38 页。后续条件。Use an original theorem after fixing the function space, arithmetic lattice, vanishing conditions, analytic upper bound, and arithmetic lower bound.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
+- 处置依据。This survey maps auxiliary-function and interpolation-determinant methods. It contains no instantiated integrality, height, vanishing and analytic-bound certificate for the integer-linear-form tool.。版本 Waldschmidt, arXiv:0908.4024v1, 27 August 2009 survey.。页码或卷页 38。 [主来源](https://arxiv.org/abs/0908.4024)
+
 ## EXT-0597 · Algebraic independence of an Airy function, its derivative, and antiderivative
 
 - 原件。首页稿本；未见期刊/预印本版本标识。PDF 物理页 1, 3, 4, 5。SHA-256 a84b5ba71f3392e15221b6bbca8f731b2acc1d91c7faa55637ad99cd7f92924c。
 - Airy 方程解及原函数的代数独立性。Abstract; Theorem 1; Corollary 1。证明任一非零 Airy 方程解 u、其导数 u' 与任一原函数 U 在 C(z) 上代数独立，并给出 Siegel--Shidlovskii 与微分 Galois 两条解释
 - 版本与引用。结果专用于 u''=zu 的非零解；证明依赖对数导数的超越性及 Shidlovskii 引理 核对完整短文的定理与证明骨架；未将其推广到一般二阶方程或数值 Airy 评值
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and theorem scope checked. The Airy-equation algebraic-independence result is specific to nonzero Airy solutions and requires the stated differential-Galois or Siegel–Shidlovskii input.。版本 Bornemann, arXiv:2502.11852, 2025. The archived manuscript is 5 physical pages.。页码或卷页 5。 [主来源](https://arxiv.org/abs/2502.11852)
 
 ## EXT-0604 · On Algebraic Independence of Solutions of Generalized Hypergeometric Equations
 
@@ -371,11 +439,19 @@
 - 复核处置。2026-12-01T10:40:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。Reread the formula/experimental-determination preprint. It provides expressions and numerical observations, but no selected formula with a certified zero, tail bound, or integer-linear-form consequence for the present route.。版本 Archived arXiv:1904.09855v1 (2019), 11 pages. no published-version dependency used.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855)
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Reread equations (19), (21), (27) and (31)–(32). The special-function representations depend on independently controlled zeros and tails and establish no arithmetic obstruction. The finite compiler does not use these expressions.。版本 Marek Wolf, arXiv:1904.09855v1 (2019). Published in CMST 31 (2025), 55–62.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1904.09855v1)
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
 - 一维几乎周期 Schrödinger 算子综述。Introduction; Theorems 2.4, 4.4, 6.1, 7.1--7.2; §9。综述一维连续/离散几乎周期 Schrödinger 算子的谱、积分态密度、gap labeling、Cantor 谱、Gordon 势无本征值及 almost Mathieu 的对偶性/局域化现象
 - 版本与引用。各结论针对明确的势类、频率和耦合条件，并依赖 KAM、遍历/迹公式或 Gordon 重复条件；这是 1982 年时点的综述 核对综述中的代表性定理及假设；未更新后续四十余年文献，也不形成当前算子谱计算工具
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。historical review of one-dimensional almost-periodic Schrodinger operators. representative spectral statements retain their potential, frequency and coupling hypotheses and have no current tool route。版本 Barry Simon, Advances in Applied Mathematics 3(4) (1982), 463-490. DOI 10.1016/S0196-8858(82)80018-3。页码或卷页 28。 [主来源](https://doi.org/10.1016/S0196-8858%2882%2980018-3)
 
 ## EXT-0612 · Painlevé-type differential equations for the recurrence coefficients of semi-classical orthogonal polynomials
 
@@ -394,6 +470,10 @@
 - 调和 Maass 形式综述。Abstract; §2, Theorem 2.2。讲义式综述调和 Maass 形式与分拆、q 级数、奇异模数等应用；第 2 节以 Durfee 方块给出分拆生成函数恒等式
 - 版本与引用。应用性陈述依赖所引 Bringmann、Bruinier 等结果；本篇没有为欧拉常数问题给出独立可移植的证明算法 只核对身份、摘要及一处示例定理；未审阅全书式综述的各应用版本
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。harmonic-Maass-form expository chapter with an application theorem. no active installed skill route or Euler-constant construction。版本 Ken Ono, Current Developments in Mathematics 2008, published 2009. archived 108-page chapter。页码或卷页 108。 [主来源](https://uva.theopenscholar.com/ken-ono/publications/unearthing-visions-master-harmonic-maass-forms-and-number-theory)
+
 ## EXT-0614 · Multiple orthogonal polynomials for classical weights
 
 - 原件。Transactions of the AMS manuscript; exact final publication version unconfirmed。PDF 物理页 1, 2, 6, 13。SHA-256 69e9977f5748364b5401e0712f6bd6e9f5eb9b180a11a2f8aeb1e81e5fea3039。
@@ -406,6 +486,10 @@
 - 原件。arXiv:1602.02411v2 (2018-04-12)。PDF 物理页 1, 3, 6。SHA-256 0ababf911722327c3c45449fa7368badb7491301f29e244add9ad3b39c89c125。
 - 重力毛细水波与 Nash–Moser/KAM。Title page; contents; equations (1.3)–(1.6)。研究周期方向深水的重力—毛细波方程，把自由边界问题写成含 Dirichlet–Neumann 算子的 Hamilton 系统，并以退化 KAM/Nash–Moser 方案处理
 - 归档定位。需水波方程、可逆性与小除数的长篇专门估计；并非欧拉常数或数论计算的直接组件 仅核对物理模型和目录级方法，未审查 185 页迭代估计
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The gravity-capillary standing-wave result uses a long Nash--Moser and KAM small-divisor argument. No operational component for the present catalog was identified.。版本 Berti--Montalto, arXiv:1602.02411v2 (2018-04-12)。页码或卷页 185。 [主来源](https://arxiv.org/abs/1602.02411)
 
 ## EXT-0618 · Infinite Families of Exact Sums of Squares Formulas, Jacobi Elliptic Functions, Continued Fractions, and Schur Functions
 
@@ -424,6 +508,10 @@
 - paramodular 阿贝尔簇。Abstract; Conjecture 1.1; §7.3 and §8。提出 End_Q(A)=Z 的有理阿贝尔曲面与权 2 paramodular non-lift 的对应猜想，并以有限平坦群概形和除法域约束奇导数情形；第 8 节明确修正原猜想
 - 版本与引用。核心是猜想及特定半稳定/极化假设，不是可直接认证的通用计算步骤 已核对 v4 修订和局部判别式论证片段；未核对该猜想的后续证明或反例
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。paramodular abelian-variety conjecture and odd-conductor restrictions, including an amended conjecture. no general certified computation。版本 arXiv:1004.4699v4 (2018-04-09)。页码或卷页 55。 [主来源](https://arxiv.org/abs/1004.4699v4)
+
 ## EXT-0622 · Frequency map analysis and quasiperiodic decompositions
 
 - 原件。arXiv:math/0305364v3 (2003-06-27), proceedings version。PDF 物理页 1, 3, 23。SHA-256 7a8d34ad05cbdb13f01cdf9f67194adcdf797378f79aad9f1acbfb9f0d71cde0。
@@ -437,6 +525,10 @@
 - 原件。arXiv:1708.00677v4 (2019-02-02)。PDF 物理页 1, 2, 6。SHA-256 68a33b6885e55277f8966957495257103fc3352c7592de61ed17654bc6e1ee2f。
 - Möbius 不相关与遍历权重。Abstract; Theorems 1.1–1.3; examples。对零拓扑熵且遍历分量至多可数的系统，证明 Möbius/Liouville 加权的对数平均为零，并推出 Liouville 块复杂度超线性
 - 版本与引用。结论严格限于对数平均及零熵/可数遍历分量（或相应 genericity）；不能替代完整 Sarnak 猜想 核对主定理、条件和示例范围；未逐审结构定理与其引用的 Tao 恒等式
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Logarithmically averaged Mobius/Liouville disjointness for stated zero-entropy ergodic systems. It has no active mathematical-tool dependency.。版本 Frantzikinakis--Host, local arXiv:1708.00677v4.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1708.00677)
 
 ## EXT-0626 · An extension of quantitative nondivergence and applications to Diophantine exponents
 
@@ -481,17 +573,29 @@
 - motivic periods 讲义。Introduction; definitions of period map and coaction sections。以 Betti/de Rham 比较同构编码代数积分周期，作为 Feynman 振幅与 motivic period 的定义性讲义
 - 版本与引用。其 coaction 与范畴表述依赖动机范畴及所引用的比较/函子结构；非可直接数值认证算法 核对导论和定义性位置，未审阅全部范畴构造与例子
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。motivic-period lecture notes whose comparison and coaction constructions depend on the stated motivic category. no numerical certification interface。版本 arXiv:1512.06410v3 (2017-02-22)。页码或卷页 66。 [主来源](https://arxiv.org/abs/1512.06410v3)
+
 ## EXT-0637 · The Mahler measure of algebraic numbers: a survey
 
 - 原件。arXiv:math/0701397v2 (2008-01-28)。PDF 物理页 1, 2, 3, 22。SHA-256 8adb228e63181516fa09b41b512e4b24ad9db18e49658d3bdfef61e0d0511c28。
 - Mahler 测度与 Lehmer 问题综述。Definition (1)–(5); §§2–3。综述整数多项式/代数数的 Mahler 测度、height 与 Lehmer 问题；由 Jensen 公式给出根在单位圆外的乘积表达，并列明已知下界与计算工作
 - 版本与引用。为综述，具体下界/分类均来自引文；Lehmer 问题仍非该文所解决 已核对定义、Lehmer 多项式和综述结构；未逐一核对参考文献中的下界
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and cited scope checked. This Mahler-measure survey records definitions and lower-bound literature but does not independently establish the surveyed bounds or solve Lehmer's problem.。版本 Archived arXiv:math/0701397v2, 28 Jan 2008. 28 physical pages.。页码或卷页 28。 [主来源](https://arxiv.org/abs/math/0701397)
+
 ## EXT-0638 · Preperiodic points and unlikely intersections
 
 - 原件。arXiv:0911.0918v3 (2010-12-14)。PDF 物理页 1, 2, 10。SHA-256 18879850dbf85fbccf469188cc4229141d9949c65314fa95bca333f68b389a42。
 - 算术动力系统与预周期点。Theorems 1.1–1.2; Theorem 2.8。对 z^d+c，a,b 同时预周期的参数集合无限当且仅当 a^d=b^d；并证明两有理函数共有无限预周期点当且仅当预周期点集相同，关键输入是 Berkovich adelic 小高度点等分布
 - 版本与引用。定理限于次数至少 2，并依赖 product-formula field、容量 1 的 adelic 集及等分布定理 已核对主结论和等分布输入；未逐审非阿基米德势论与后续加强结论
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Arithmetic-dynamical preperiodic-intersection theorem. The proof uses adelic potential theory and equidistribution, with no current finite interface or caller.。版本 Baker--DeMarco, local arXiv:0911.0918v3.。页码或卷页 26。 [主来源](https://arxiv.org/abs/0911.0918)
 
 ## EXT-0639 · On Liouville's theory of elementary functions
 
@@ -507,6 +611,10 @@
 - Feynman periods 与 motivic coaction。Definition (1.3); Theorem 1.1; §2 coaction example。计算至 11 loop 的原始对数发散 φ4 图周期并提出其为 Galois coaction comodule 的猜想；zig-zag 图周期是奇 ζ 值的有理倍数，文中展示 ζ(5,3) 的 coaction 化简
 - 版本与引用。大部分全局结构为猜想且数值/符号计算附在 ancillary files；不能把它作为一般 MZV 线性独立性证明 核对定义、已陈述 zig-zag 定理和一项 coaction 计算；未核验 ancillary data 或全部 loop 枚举
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。motivic-coaction discussion for phi4 periods, with global structural claims and ancillary enumerations outside an installed finite certificate。版本 arXiv:1603.04289v2 (2017-05-18)。页码或卷页 32。 [主来源](https://arxiv.org/abs/1603.04289v2)
+
 ## EXT-0645 · Linear independence of monomials of multizeta values in positive characteristic
 
 - 原件。arXiv:1207.2326v4 (2014-05-01)。PDF 物理页 1, 2, 5, 12。SHA-256 d2a8138a6d45dc8f826a60f1c24528342cdb7a8fb3f2bc90d0f2a7db9955ddcc。
@@ -520,6 +628,10 @@
 - 原件。arXiv:1304.7071v1 (2013-04-26)。PDF 物理页 1, 2, 12。SHA-256 0f0c1c4e90ae447d3b59e7a9658d0bf10e20b2d3e29f0c159efaaa598e22206c。
 - 嵌套和与迭代积分综述。Abstract; §1; equations (50)–(55)。讲义概览 harmonic/S/cyclotomic sums、对应迭代积分及 shuffle/stuffle 代数；列出在特定字母表与权重上 MZV 基的已计算计数和 Hoffman {2,3} 基的历史状态
 - 版本与引用。多处为当时的计算验证或引用结果，且物理 Feynman 语境的函数类不等于任意特殊函数积分 核对摘要、层次图和一处基计数；未检验所述软件包、基表或后续年代的定理更新
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and cited scope checked. These lectures survey nested sums, iterated integrals, and shuffle/stuffle relations for Feynman-integral function classes. No software table, basis count, or reusable theorem was adopted.。版本 Archived arXiv:1304.7071v1, 26 Apr 2013. 30 physical pages.。页码或卷页 30。 [主来源](https://arxiv.org/abs/1304.7071)
 
 ## EXT-0649 · Mahler measure, links and homology growth
 

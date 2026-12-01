@@ -88,6 +88,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The exact homogeneous Mahler gap propagation is already a live, source-matched reference in math-hankel-pade-certificates, references/badziahin-mahler-gap-transfer.md, including its global nonvanishing and periodicity gates.。定位。Theorem 1 (pp. 1--2), Lemmas 1--4 (pp. 5, 8--10), and Proposition 2 (pp. 10--16)。全卷 19 页。后续条件。Use the existing route only after proving the homogeneous Mahler equation, all evaluation nonvanishing conditions, and eventual cancellation periodicity.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。Direct finite Mahler gap-transfer source. The checked reusable part is the reduced-image gap step. the global exponent formula remains gated by the homogeneous equation, nonrationality, convergence point, and all-orbit nonvanishing.。版本 Badziahin, Journal de Théorie des Nombres de Bordeaux 31(2) (2019), 431–453, DOI 10.5802/jtnb.1090. archived arXiv:1806.02946v1 has 19 physical pages.。页码或卷页 19。 [主来源](https://doi.org/10.5802/jtnb.1090)
+
 ## On the irrationality exponent of the regular paperfolding numbers
 
 - 原件 445fa2a978d9674e1840046636d2faa73c10c6487fd0c2d8fa430afd8789ec21。Yingjun Guo, Wen Wu and Zhixiong Wen, arXiv:1310.2138v1, 8 October 2013, 25 pages.。物理页 1, 2, 3, 20, 21。
@@ -95,3 +99,7 @@
 - 已有技能。The paper is a predecessor-level instance of the existing Hankel–Padé route. Its nonzero adjacent Hankel subsequence with ratio tending to one yields exponent 2 for the stated functional equation, and the paperfolding application supplies μ(F(1/b))=2.。
 - 适用范围。The result requires an infinite nonzero determinant subsequence, not merely a finite determinant calculation. Its particular functional equation and b>=2 condition are essential. It concerns a paperfolding value, not Euler's constant.。
 - 相关技能。[math-hankel-pade-certificates](../../../math-hankel-pade-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。Theorem 1 and the Padé construction require an integer functional equation, an infinite nonzero adjacent Hankel-determinant subsequence, and b at least 2. The paperfolding proof supplies the 10i+1 subsequence. The finite skill checks only specified Hankel and Padé identities and retains the infinite-subsequence gate.。版本 Guo–Wu–Wen, arXiv:1310.2138v1, 8 October 2013。页码或卷页 25。 [主来源](https://arxiv.org/abs/1310.2138)

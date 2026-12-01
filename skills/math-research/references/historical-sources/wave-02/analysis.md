@@ -184,6 +184,10 @@
 - 引用核对。Develops a multiscale route from quantitative nonlinearity (QNL), verified under stated MNL/UNI alternatives, to power Fourier decay for equilibrium states of parabolic C^{1+alpha} IFSs with overlaps.。
 - 适用范围。This is a specialized dynamical-system framework with regularity, tail and nonlinearity conditions; the multiscale mechanism still requires a separately verified QNL certificate.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。The manuscript's title, authors and parabolic-overlap framework match the canonical arXiv record. The archive has no version banner. The cited result is limited to that QNL/MNL framework. 版本 Leclerc--Paukkonen--Sahlsten, arXiv:2505.15468v3. local author manuscript has no version banner。物理页 48。 [主来源](https://arxiv.org/abs/2505.15468)
+
 ## Frozen Gaussian Approximation for High Frequency Wave Propagation in Periodic Media
 
 - 原件 bfd8ca8afef7e3469ab5d2d31d05434f4ab90face2725ee8b5c3f4306fd1bd75。arXiv:1504.08051v3 (5 Jun 2016)。物理页 1, 2。
@@ -743,6 +747,10 @@
 - 适用范围。This finite one-dimensional partition identity is not a maximal-kernel estimate and does not supply F01's two-winner mapping or branch completeness.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。Citation-level finite interval-partition arithmetic/geometric-mean invariant. it does not establish the F01 kernel audit.。版本 arXiv:1203.4617v1。页码或卷页 5。 [主来源](https://arxiv.org/abs/1203.4617)
+
 ## Asymptotic and exponential decay in mean square for delay geometric Brownian motion
 
 - 原件 a2729ae5e1d78f10eb3e4bb4f8cb6a2c92fa476a6f203f1cb462e40149153a14。arXiv:2005.03752v2 (20 Mar 2021)。物理页 1, 2, 3, 4, 8。
@@ -799,6 +807,10 @@
 - 适用范围。This is a finite positive-sequence mean inequality. It does not supply the private GP-BRANCH kernel, candidate-winner map, or a maximal-function conclusion; retain all of those as separate inputs to F01.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。F01 index records the mixed arithmetic-geometric mean inequality as adjacent inequality context. no active two-winner audit uses its argument.。版本 arXiv:1305.3403v1。页码或卷页 5。 [主来源](https://arxiv.org/abs/1305.3403v1)
+
 ## Smoothing inequalities for corner-type bilinear averages: geometric characterization and applications
 
 - 原件 1624eb80b06225c458ee2b5aa2349924ac6d29585c90738175a91f8d779020db。arXiv:2410.15791v2 (2026-07-18)。物理页 1, 2。
@@ -830,6 +842,10 @@
 - 已有技能。For positive x,y the paper states that shifted harmonic and geometric means are Bernstein functions on t>-min{x,y}, and develops integral representations under that domain convention.。
 - 适用范围。The result is about two-variable scalar means and complete monotonicity. It gives no branch-selection or common-input argument for F01.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。Read the Bernstein-function and integral-representation setup on local p. 1. It concerns positive scalar two-variable means and supplies neither the common-input nor branch-selection argument used by the installed finite audit.。版本 Qi and Li, arXiv:1301.6430v1, 28 January 2013.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1301.6430v1)
 
 ## Sparse domination of Calderón–Zygmund operators by mean oscillations
 
@@ -875,6 +891,10 @@
 - 适用范围。The statement is about finite positive sequences with fixed moments; it is not a theorem about F01's geometric mean kernel, spatial maximal operator, or two-winner branches.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。The local manuscript was rehashed and its abstract and finite-sequence AM–GM variance setting reread. Its sharp moment-constrained sequence bounds do not establish the geometric kernel or two-winner assertions in F01.。版本 Rodin, arXiv:1409.0162 (2014). local manuscript dated 26 Aug 2015, 11 pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1409.0162)
+
 ## A note on the HRT conjecture and a new uncertainty principle for the short-time Fourier transform
 
 - 原件 339239bfb93d5350b0b177b8ef8c062e8e5cabcd4d69a07de3fbbc6583d0f512。arXiv:1911.12241v1 (27 Nov 2019)。物理页 1, 2, 3, 5。
@@ -906,6 +926,10 @@
 - 已有技能。The paper characterizes strict positive definiteness on products of complex spheres through the index set of positive coefficients in a disc-polynomial expansion, requiring intersections with products of arithmetic progressions.。
 - 适用范围。This supports a bounded spectral-support/positive-definiteness check only after the sphere, expansion, and coefficient hypotheses are supplied. It is not a positivity theorem for arbitrary Euclidean product or cube kernels.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Strict positive definiteness on products of complex spheres is contextual. Its disc-polynomial arithmetic-progression characterization does not prove the route's tensor Fourier positivity or square supremum statement.。版本 Castro, Massa and Peron, Positivity 23 (2019), 853–874, archive arXiv:1803.06264v1。页码或卷页 22。 [主来源](https://doi.org/10.1007/s11117-018-00641-5)
 
 ## Entire approximations for a class of truncated and odd functions
 
@@ -1155,6 +1179,10 @@
 - 适用范围。These are polynomial derivative estimates on the disk, not F03 Hilbert–Schmidt block norms or a radial-layer square-sum theorem.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The source proves sharp radial-derivative bounds for Zernike disk polynomials. These estimates do not provide a Hilbert–Schmidt radial-layer square-envelope theorem.。版本 Janssen, arXiv:1910.07250v1, 16 October 2019.。页码或卷页 8。 [主来源](https://arxiv.org/abs/1910.07250)
+
 ## Sliding inverse problems for radial Dirac and Schrödinger equations
 
 - 原件 0bf72c6f3c9f6a969e2e17c18f20745383d2b901061f3e61dd2ac604fa544bad。arXiv:1302.2078v1 (28 Jan 2013)。物理页 1, 2, 3, 4, 5。
@@ -1243,6 +1271,10 @@
 - 适用范围。Any F04 use must first identify a nonnegative self-adjoint Dunkl realization, measure, domain, and semigroup normalization. The unit-ball potential theory here is not automatically the Euclidean Poisson--Gamma square-function setting.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Context only: local PDF pp. 1 and 4 were reread. The Dunkl-Laplacian Green and Poisson theory is a different operator setting and cannot justify the route's classical square-function step.。版本 arXiv:1607.08746v1 (29 Jul 2016). published Potential Anal. 48 (2018), 337–360。页码或卷页 25。 [主来源](https://doi.org/10.1007/s11118-017-9638-6)
+
 ## Poisson's formula with principal value integrals and some special Gradshteyn and Ryzhik integrals
 
 - 原件 a130250eeccaceeb63c99d46b15482dd01f6fd721f9d379c1e93bd49461ec19a。author manuscript dated 3 Mar 2015 (PDF p. 1)。物理页 1。
@@ -1250,6 +1282,10 @@
 - 已有技能。For bounded holomorphic functions on the right half-plane, the paper applies Poisson's formula to real and imaginary boundary integrals and announces a principal-value version for selected singular cases.。
 - 适用范围。This is a complex half-plane representation with bounded-holomorphic and boundary-value hypotheses. It is not the self-adjoint Poisson--Gamma square identity and does not justify an Abel limit without separate verification.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Read the right-half-plane Poisson formula and principal-value extension on local p. 1. Bounded holomorphic and boundary-value assumptions do not give the self-adjoint Poisson–Gamma Abel square identity.。版本 Boyadzhiev, Scientia Series A Mathematical Sciences 25 (2014), 27–35.。页码或卷页 13。 [主来源](https://revistas.usm.cl/scientia/article/view/217)
 
 ## The Catalan number of the second kind and a related integral
 
@@ -1274,6 +1310,10 @@
 - 已有技能。For a non-doubling reference measure, finiteness of the displayed A2 characteristic yields weighted L2 boundedness of martingale transforms and a linear A2 unconditional-basis estimate.。
 - 适用范围。The result is an L2 weighted martingale-difference theorem with its filtration/reference-measure hypotheses; it is not an arbitrary outer-Lp or stopping-tree bound.。
 - 相关技能。[math-g02-outer-lp-size-and-tree-stopping](../../../../math-g02-outer-lp-size-and-tree-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-g02-outer-lp-size-and-tree-stopping@04b90616e75e4b6146ac90b3e4a7729a542c416a83b5c064ded98089d6d65b5a。
+- 处置依据。Published context: weighted non-homogeneous martingale multipliers formulated in outer measure spaces. useful vocabulary but not the route's standalone outer-size/tree-stopping theorem.。版本 Adv. Math. 285 (2015), 1155–1188. DOI 10.1016/j.aim.2015.08.019。页码或卷页 26。 [主来源](https://doi.org/10.1016/j.aim.2015.08.019)
 
 ## On Convex Bodies and Log-Concave Probability Measures with Unconditional Basis
 

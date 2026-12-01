@@ -150,6 +150,10 @@
 - 其余依赖。No action for the current route. A separate measure-valued/common-noise workflow would need an explicit generator and test-function translation before this source can be reused.
 - [主来源 1](https://arxiv.org/abs/2310.14446)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。The reread work gives a common-noise measure-valued stochastic HJB viscosity framework with Brownian generators and a special test class. It cannot be identified with E02's finite-dimensional nonlocal Lévy HJB contract.。版本 Cheung–Possamaï–Tan, arXiv:2310.14446v1 (2023).。页码或卷页 41。 [主来源](https://arxiv.org/abs/2310.14446)
+
 ## A zero-one law for swap-invariant events in uniform spanning forests
 
 - 原件 9a743a44e1ee84a5adb0a50edf45ec38484a4f410aef1c112e170e3b0eecfa8c。arXiv:2610.00938v1, local PDF dated 2 October 2026。物理页 1, 3, 4, 5, 6, 7。
@@ -263,6 +267,10 @@
 - 其余依赖。No E03 activation without a separately proved mapping from its shared-budget tree hypotheses to this RL model and a quantified approximation error for the practical loss。
 - [主来源 1](https://arxiv.org/abs/2609.15987)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e03-tree-bellman-cross-layer-budget@63a0339ede3142c2a9f7d69d88a98de3e366a9173a54e936667d47af4fbed2c8。
+- 处置依据。The reread exact policy-mirror-descent statement applies only to bounded-length autoregressive terminal-reward rollout states under its support and finite-KL assumptions. The practical BPO loss includes approximation steps and does not yield E03's shared-budget tree result.。版本 Song et al., arXiv:2609.15987v1 (2026).。页码或卷页 19。 [主来源](https://arxiv.org/abs/2609.15987)
+
 ## Bellman-sufficient Information Complexity
 
 - 原件 51edc37950a7a94e9f9ef7f1729af8bc6bc463f9a820c23d3a9475163d54f63f。Local PDF metadata identifies arXiv:2606.11171v10, 77 pages。物理页 1, 2, 10, 11, 13, 16, 17, 18, 20, 21, 22, 24, 25, 26, 27, 28, 31, 33, 34, 40, 52, 58, 59, 60, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73。
@@ -274,6 +282,10 @@
 - 相关技能。[math-e03-tree-bellman-cross-layer-budget](../../../../math-e03-tree-bellman-cross-layer-budget/SKILL.md)
 - 其余依赖。If considered later, re-read canonical v11 and prove a specific reduction from E03’s tree model to the paper’s Bellman-sufficient state and all calibration/admissibility hypotheses。
 - [主来源 1](https://arxiv.org/abs/2606.11171)
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e03-tree-bellman-cross-layer-budget@63a0339ede3142c2a9f7d69d88a98de3e366a9173a54e936667d47af4fbed2c8。
+- 处置依据。The Bellman-sufficient information-risk construction requires its own sequential state, admissibility, calibration and growth assumptions. It does not establish E03's shared-source tree capacity or terminal-potential telescope.。版本 Local arXiv:2606.11171v10. current official record arXiv:2606.11171v11, 15 Nov 2026. archive copy 77 pages.。页码或卷页 77。 [主来源](https://arxiv.org/abs/2606.11171)
 
 ## Benign landscapes for synchronization on spheres via normalized Laplacian matrices
 
@@ -541,6 +553,10 @@
 - 其余依赖。For a broader application, locate and verify an exit-kernel theorem for the intended process and exterior-data convention。
 - [主来源 1](https://arxiv.org/abs/1806.07433) · [主来源 2](https://doi.org/10.1016/j.spa.2019.11.006)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-j03-nonlocal-balayage-exit-measure@1054198e87c8622a8519da440ab0772c796d490addd55d422d5335fb6e30d536。
+- 处置依据。The local manuscript was rehashed and its pp. 3–8 stable two-sided exit analysis reread. The result concerns a one-dimensional spectrally positive strictly stable process and does not provide the generic nonlocal exit-measure transfer claimed by no current J03 entry.。版本 Chi, Stochastic Processes and their Applications 130(7) (2020), 3967–3989, DOI 10.1016/j.spa.2019.11.006. local arXiv:1806.07433v1 manuscript, 17 pages.。页码或卷页 17。 [主来源](https://doi.org/10.1016/j.spa.2019.11.006)
+
 ## Learning Decision Trees Using the Fourier Spectrum
 
 - 原件 38413e97bcb74ec2305f7afb2601515e074afcbb5ab20f65e0ebe74551f02920。local 22-page author manuscript; physical pages are reverse-ordered and page text is scan-corrupted。物理页 1, 2, 22。
@@ -553,6 +569,10 @@
 - 其余依赖。For a theorem-level import beyond the publisher abstract, recover a legible author/journal PDF and verify the reversed physical-page mapping, the correlated within-batch membership-query estimator, Lemma 5.1, and the stated runtime parameters。
 - [主来源 1](https://doi.org/10.1137/0222080) · [主来源 2](https://www.cs.princeton.edu/courses/archive/spr07/cos522/KushilevitsMansour.pdf)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The local manuscript was rehashed. Its scan text remains corrupted, while the primary record identifies the membership-query Fourier learner. The installed Boolean-Fourier skill records it as background and does not rely on it for the separate support lower-bound interfaces.。版本 Kushilevitz–Mansour, SIAM Journal on Computing 22(6) (1993), 1331–1348, DOI 10.1137/0222080. local reverse-ordered 22-page author manuscript.。页码或卷页 22。 [主来源](https://doi.org/10.1137/0222080)
+
 ## Martingales and Path-Dependent PDEs via Evolutionary Semigroups
 
 - 原件 e801673de1568690c19b0372a8ed46ed04b1f25dca17bd1978e3147a76f209d7。arXiv:2507.01845v1 (2 Jul 2025), 36 physical pages; SHA-matched local PDF。物理页 1, 3, 4, 5, 19, 20, 21, 26, 27。
@@ -564,6 +584,10 @@
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)
 - 其余依赖。Any adoption into I02 should first map the target process to the paper’s path-space expectation operator and verify the required adaptedness, Bb/L1 or Cb assumptions; otherwise cite a standard projection/compensator theorem suited to that process。
 - [主来源 1](https://arxiv.org/abs/2507.01845) · [主来源 2](https://link.springer.com/article/10.1007/s00028-026-01236-4) · [主来源 3](https://doi.org/10.1007/s00028-026-01236-4)
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Local Theorem 4.10 and Theorem 6.3 proof portions were reread. They establish the source's E-martingale and evolutionary-semigroup equivalence under its adapted integrability and semigroup assumptions, not an unrestricted Doob-Meyer theorem.。版本 Denk, Kunze and Kupper, arXiv:2507.01845v1. Journal of Evolution Equations 26 (2026), article 99, 36 physical PDF pages.。页码或卷页 36。 [主来源](https://doi.org/10.1007/s00028-026-01236-4)
 
 ## On K-wise Independent Distributions and Boolean Functions
 
@@ -603,6 +627,10 @@
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)
 - 其余依赖。For a reusable E04 component, independently verify the published version's full approximation theorem and retain every diffusion/filtration assumption; do not replace the finite discrete Snell recursion with this source。
 - [主来源 1](https://arxiv.org/abs/2503.02514) · [主来源 2](https://doi.org/10.1080/07362994.2026.2701255)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Rehashed local PDF. The cited equality of stopping-time classes is for the paper’s finite-horizon Lipschitz Brownian diffusion, natural-completed filtration and approximation argument. The finite discrete Snell recursion does not rely on it.。版本 Local arXiv:2503.02514v1, 18 physical pages. Published Stochastic Analysis and Applications 44(6) (2026), 799–823, DOI 10.1080/07362994.2026.2701255.。页码或卷页 18。 [主来源](https://doi.org/10.1080/07362994.2026.2701255)
 
 ## On Wilks' Problem: Exact Recursive Formulas via Stein's Method for the Joint Moments of Disjoint Principal Minors of Wishart Random Matrices
 
@@ -644,6 +672,10 @@
 - 其余依赖。Any active DDE peak claim must prove the original-problem-to-LP exactness separately or retain the direction P*<=p* and the history/consistency constraints。
 - [主来源 1](https://arxiv.org/abs/2303.12863) · [主来源 2](https://ieeexplore.ieee.org/document/10384165) · [主来源 3](https://doi.org/10.1109/CDC49753.2023.10384165)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
+- 处置依据。The exact local preprint portions pp. 7–9 and 19 were reread. They give a trajectory-to-measure upper relaxation and measure/function-program duality for the stated finite-horizon delay DDE, while Conjecture 3.1 leaves relaxation exactness open. The current E01 finite flow-LP tool does not depend on this delayed-state theorem.。版本 Miller–Korda–Magron–Sznaier, 62nd IEEE Conference on Decision and Control (2023), 5294–5300, DOI 10.1109/CDC49753.2023.10384165. local arXiv:2303.12863v3, 34 pages.。页码或卷页 34。 [主来源](https://doi.org/10.1109/CDC49753.2023.10384165)
+
 ## Phase Transitions in Edge-Weighted Exponential Random Graphs: Near-Degeneracy and Universality
 
 - 原件 151a6887b0bec45379e4e50e8972c37e2d49b8d77c1477f77c4a7a5c0e3a74b8。Local arXiv:1706.02163v2, 21 pages, dated 23 Feb 2018; journal-manuscript layout。物理页 1, 7, 8, 10, 15, 16。
@@ -683,6 +715,10 @@
 - 其余依赖。No E02 integration is indicated. A separate numerical-HJB skill would need to state its discrete scheme, boundary treatment, policy regularity, and exact-evaluation assumptions。
 - [主来源 1](https://arxiv.org/abs/2604.10191)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。The active preprint's stated deterministic stationary discounted semi-discrete policy iteration was reread at the fixed-policy contraction and vanishing-viscosity results. It requires positive discount, bounded Lipschitz data, artificial viscosity and exact policy evaluation, and does not validate E02's stochastic nonlocal supersolution interface.。版本 Archived arXiv:2604.10191v2 (2026).。页码或卷页 32。 [主来源](https://arxiv.org/abs/2604.10191)
+
 ## Probability Distributions on Cladograms
 
 - 原件 e100126d88b6abadd23d3060ef4ba6a2adbddadfc14aa0d8813436115fc94272。local 20-page PDF has encoding-corrupted extraction; its physical p. 1 was inspected but is not legible as theorem evidence。物理页 1。
@@ -706,6 +742,10 @@
 - 相关技能。[probability-analytic-endpoint-methods](../../../../probability-analytic-endpoint-methods/SKILL.md)
 - 其余依赖。For any new use, bind the exact 47-page arXiv source and check the target manifold, doubling/Poincare/heat-gradient assumptions, operator output and strict p-range; a separate endpoint argument is required for any weak-type transfer。
 - [主来源 1](https://arxiv.org/abs/math/0411374) · [主来源 2](https://doi.org/10.1016/j.ansens.2004.10.003)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。Identity-recovered derivative preview of a manifold Riesz-transform strong-Lp/good-lambda result. the live endpoint route treats it only as auxiliary, not a scalar weak-(1,1) theorem.。版本 Assigned 17-page generated AEP-023 preview. recovered source arXiv:math/0411374v1, Ann. Sci. Éc. Norm. Supér. 37 (2004), 911–957。页码或卷页 17。 [主来源](https://doi.org/10.1016/j.ansens.2004.10.003)
 
 ## Reflection of Optimal Supports for k-wise Independent Bits
 
@@ -735,6 +775,10 @@
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)
 - 其余依赖。Use only in a future dedicated impulse-QVI workflow after fixing the intervention operator and proving its compatibility with the intended nonlocal generator.
 - [主来源 1](https://arxiv.org/abs/2010.12738)
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。The source concerns the intervention obstacle and comparison definition for first-order impulse-control QVIs. It does not supply the nonlocal Levy-HJB transfer required by E02.。版本 Zhou--Feng--Yong, arXiv:2010.12738v2. no formal version found in the checked primary record.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2010.12738)
 
 ## Saddlepoint Approximation to the Distribution of the Absorption Time of the Diffusion under Resetting and Reflection
 
@@ -835,6 +879,10 @@
 - 其余依赖。To adopt it as a general compensation dependency, provide a theorem covering the intended filtration, predictable integrand, compensator, integrability/localization, and any Fubini/exit convention。
 - [主来源 1](https://arxiv.org/abs/2508.04647) · [主来源 2](https://journals.aps.org/prx/abstract/10.1103/9ncx-4pgr)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。Rehashed local PDF. It gives a model-specific counted-transition identity. It does not establish J04’s general random-measure compensation, stochastic Fubini or exit-settlement contracts.。版本 Local 44-page manuscript. Published Physical Review X 16, 021038 (2026), DOI 10.1103/9ncx-4pgr. accepted e-print arXiv:2508.04647v3.。页码或卷页 44。 [主来源](https://journals.aps.org/prx/abstract/10.1103/9ncx-4pgr)
+
 ## Stochastic filtering of a pure jump process with predictable jumps and path-dependent local characteristics
 
 - 原件 feb30426b68c574f33c9ed473fcf956e581094063f0cea4961c89f816ecd604e。Local 39-page PDF identified as arXiv:2004.12944v3; expected SHA-256 verified against the shared PDF。物理页 1, 5, 6, 7, 18, 19, 20, 21。
@@ -877,6 +925,10 @@
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)
 - 其余依赖。If using the measure-target jump result, retain Hypothesis 1, continuous nonnegative intensity, bounded solutions, and its particular operator T; separately prove any relation to an E02 state-space jump kernel。
 - [主来源 1](https://arxiv.org/abs/2306.04283) · [主来源 2](https://ems.press/journals/aihpc/articles/14298327) · [主来源 3](https://doi.org/10.4171/AIHPC/138)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。Published measure-valued stochastic transport/HJB comparison result on its torus model. the live E02 route does not rely on it as a general nonlocal-HJB theorem.。版本 arXiv:2306.04283v2 (21 May 2024). Ann. Inst. H. Poincaré Anal. Non Linéaire 42 (2025), no. 6, 1543–1600。页码或卷页 52。 [主来源](https://doi.org/10.4171/AIHPC/138)
 
 ## T-product Tensor Expander Chernoff Bound
 
@@ -1003,6 +1055,10 @@
 - 其余依赖。If a local-source identity is required, acquire the author-hosted/IEEE PDF and compare SHA or visually compare rendered pages; read the full source before upgrading any theorem-specific use。
 - [主来源 1](https://www.ma.huji.ac.il/~kalai/kkl.pdf) · [主来源 2](https://ieeexplore.ieee.org/document/21923)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。The source is retained as a bounded Boolean-cube influence citation. Existing separate dependency notes retain the primary theorem scope. this unreadable local file supplies no further operational proof evidence.。版本 Kahn, Kalai and Linial, FOCS 1988 extended abstract, DOI 10.1109/SFCS.1988.21923. The local 16-page file is font-encoded and its byte identity was not matched to the primary source.。页码或卷页 16。 [主来源](https://doi.org/10.1109/SFCS.1988.21923)
+
 ## The solution infinite horizon noncooperative differential game with nonlinear dynamics without the Hamilton-Jacobi-Bellman equation
 
 - 原件 834c600bcf013121f5d970ee89cde42c6e00212b358487fb44d3b17967539ee2。Local PDF is arXiv:0901.1383v2 (31 Jan 2009), 65 pages; its 432 KB size and 2009-01-31 metadata agree with the official v2 record。物理页 1, 2, 14, 15, 16, 18, 19, 26, 29, 64, 65。
@@ -1014,6 +1070,10 @@
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)
 - 其余依赖。No activation: any future use would need the primary source for reference [20], an assumption-by-assumption verification, and a demonstrated bridge to the E02 nonlocal supersolution setting。
 - [主来源 1](https://arxiv.org/abs/0901.1383)
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。The deterministic differential-game proposal avoids HJB equations and imports its large-deviation assertion from another reference. It supplies neither the nonlocal HJB comparison step nor a checked proof of that external claim.。版本 arXiv:0901.1383v2, 31 Jan 2009. archive copy 65 pages.。页码或卷页 65。 [主来源](https://arxiv.org/abs/0901.1383)
 
 ## The Unfair 0-1 Polynomial Problem and High-Degree Trinomials
 
@@ -1106,3 +1166,7 @@
 - 相关技能。[math-h05-chernoff-hoeffding-bernstein](../../../../math-h05-chernoff-hoeffding-bernstein/SKILL.md)
 - 其余依赖。No active H05 operational conclusion depends on this paper; it remains a cited narrow comparison. Any adoption needs an application-specific check of all Theorem 3.1 hypotheses。
 - [主来源 1](https://arxiv.org/abs/2603.08308) · [主来源 2](https://www.mdpi.com/1099-4300/28/5/536)
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-h05-chernoff-hoeffding-bernstein@aafe38fda1eafb7bc44e11d75464de61969f8d1a08870c82275a8f4e401408d0。
+- 处置依据。Rehashed local PDF. The weighted loss exponent uses i.i.d. laws, factorized nonnegative context weights, finite positive weighted affinities and log-likelihood integrability. The generic H05 concentration certificate has no operational use of this theorem.。版本 Local arXiv:2603.08308v3, 30 physical pages. Published Entropy 28(5) (2026), 536, DOI 10.3390/e28050536.。页码或卷页 30。 [主来源](https://doi.org/10.3390/e28050536)

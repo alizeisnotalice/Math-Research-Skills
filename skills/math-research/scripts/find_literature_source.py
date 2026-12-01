@@ -338,8 +338,18 @@ def source_occurrences(selected: list[str]):
             continue
         for path in paths:
             lines = path.read_text(encoding="utf-8").splitlines()
-            if prefix is None:
-                yield from table_occurrences(path, lines, collection)
+            if collection == "cogentic":
+                table = list(table_occurrences(path, lines, collection))
+                yield from table
+                by_identity = {(item.sha256, item.classification): item for item in table}
+                for item in section_occurrences(path, lines, collection, "- 原件"):
+                    base = by_identity.get((item.sha256, item.classification))
+                    if base and item.review_disposition:
+                        yield replace(
+                            item,
+                            evidence=f"{item.evidence}\n{base.evidence}",
+                            adoption_recorded=base.adoption_recorded,
+                        )
             else:
                 yield from section_occurrences(path, lines, collection, prefix)
 

@@ -121,6 +121,10 @@
 - 邻近材料。For multiplicity at least one half, the paper identifies bounded W-invariant harmonic functions as constants and the full bounded harmonic-function space as dimension |W|.。
 - 适用范围。The conclusions concern the stated root system, multiplicity condition, and Heckman–Opdam process; they do not provide a generic Markov-chain convergence rate.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The bounded harmonic-function classification assumes the specified root system, multiplicity threshold, and Heckman–Opdam process. It gives no generic Markov-chain convergence-rate certificate.。版本 Schapira, arXiv:0809.4232v2 (21 Oct 2008).。页码或卷页 8。 [主来源](https://arxiv.org/abs/0809.4232)
+
 ## Bounding Fixed Points of Set-Based Bellman Operator and Nash Equilibria of Stochastic Games
 
 - 原件 bc6722194997423ea271fec6a4ef3aa85e32a69e1ae70d8da6fa048709edb977。2020 manuscript PDF; no archival identifier on consulted pp. 1–2。物理页 1, 2。
@@ -163,6 +167,10 @@
 - 邻近材料。For explicit upwind finite-volume schemes with Sobolev velocity fields and integrable data, the paper gives order-one-half weak convergence in a Kantorovich–Rubinstein distance using a probabilistic scheme interpretation.。
 - 适用范围。This is a numerical-PDE result on Cartesian meshes and weak transport metrics; it is not a probability concentration or LDP result.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The one-half weak transport convergence rate is for explicit Cartesian upwind schemes with rough transport coefficients, not a probability concentration tool.。版本 Schlichting and Seis, arXiv:1606.09156v2 (2017).。页码或卷页 29。 [主来源](https://arxiv.org/abs/1606.09156)
+
 ## Deep Neural Networks Can Provably Solve Bellman Equations for Markov Decision Processes Without the Curse of Dimensionality
 
 - 原件 5bf2ffd4737931e24fda0aea8aeba83a8250576972aa1ce74328808a3bac20d0。arXiv:2506.22851v1 (28 Jun 2025)。物理页 1, 2。
@@ -190,6 +198,10 @@
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Relates finite-horizon odds-problem dynamic-programming recurrences to a dual linear-programming formulation for optimal stopping.。
 - 适用范围。It is limited to the odds/secretary stopping formulation and does not provide a common-budget potential on a tree.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The odds-problem dynamic and linear programs are tied to sequential success-selection objectives. No transferable exact branch certificate for a current route was specified.。版本 Kurokawa and Matsui, arXiv:2107.13146v1 (2021). archived manuscript has 12 physical PDF pages.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2107.13146)
 
 ## Dynamic Programming Deconstructed: Transformations of the Bellman Equation and Computational Efficiency
 
@@ -222,6 +234,10 @@
 - Continuous scan statistics and extreme spacings。Abstract and scan-statistic definitions, physical pp. 1–2.。
 - 邻近材料。The preprint presents closed forms for selected linear and circular scan-statistic distributions, including Pc(N−1;N,w), Pc(3;N,w), and P(3;N,w).。
 - 适用范围。It covers only the explicitly named scan-statistic regimes under iid uniform points; general scan-statistic formulas are not claimed.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The preprint gives closed forms for three named scan-statistic regimes with iid uniform points. It does not provide a general scan-statistic tool or an active dependency.。版本 Yuan, arXiv:2604.25360v1, 2026。页码或卷页 9。 [主来源](https://arxiv.org/abs/2604.25360)
 
 ## Exact Convergence Rate Analysis of the Independent Metropolis-Hastings Algorithms
 
@@ -258,6 +274,10 @@
 - 邻近材料。Constructs and proves uniqueness of a class of symmetric Bayesian equilibria in a diffusion-driven strategic exit game with private values.。
 - 适用范围。It is an economic optimal-stopping game, not an exit-distribution or balayage result.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The equilibrium construction for a private-information stochastic exit game remains tied to its diffusion, payoff, and belief-process assumptions.。版本 Kwon and Palczewski, arXiv:2210.01610v2, 5 October 2023.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2210.01610)
+
 ## Exit problems associated with affine reflection groups
 
 - 原件 09eb6e2b9fd5c86c6e09f9ea3f9243f66dc3b6d29773d84bacf52bcf965c0e3d。arXiv:0707.2009v2 (2008; PDF dated 2018-10-24)。物理页 1, 2。
@@ -265,12 +285,20 @@
 - 邻近材料。Obtains first-exit-time formulas for Brownian motion in affine Weyl alcoves, with Pfaffian forms in many cases and expected-exit-time results in type A.。
 - 适用范围。This is continuous Brownian reflection-group geometry; it provides no jump overshoot or exterior-data/balayage rule.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Gives affine-Weyl-alcove Brownian exit formulas, including Pfaffian cases and type-A expected exit times. The construction requires the specified affine reflection geometry and is not an installed finite exit-process interface.。版本 Doumerc and Moriarty, archived arXiv:0707.2009v2. published version DOI 10.1007/s00440-008-0171-9.。页码或卷页 34。 [主来源](https://doi.org/10.1007/s00440-008-0171-9)
+
 ## Exit Time Analysis For Kesten’s Stochastic Recurrence Equations
 
 - 原件 1895e3f0d543453e9b89d357c15ca0af82ca112f5b73393d05e3902d52e6d10f。2025 manuscript (no identifier on inspected title page)。物理页 1, 2。
 - stochastic-processes。pp. 1–2, abstract and recurrence definition。
 - 邻近材料。Studies exit-time scaling for Kesten stochastic recurrences, finding polynomial or logarithmic growth according to the Lyapunov-exponent sign.。
 - 适用范围。It is a discrete recurrence asymptotic, not a nonlocal Dirichlet/balayage construction.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The exit-time asymptotics are for the scalar Kesten recurrence under its Lyapunov and moment assumptions. They are not a nonlocal Dirichlet or balayage component.。版本 arXiv:2503.05219v1, 7 Mar 2025。页码或卷页 56。 [主来源](https://arxiv.org/abs/2503.05219v1)
 
 ## Exit times for multivariate autoregressive processes
 
@@ -311,6 +339,10 @@
 - 邻近材料。Defines a Bellman operator acting on sets of discounted-MDP value functions under compact cost uncertainty and states a contraction-based fixed-point result.。
 - 适用范围。The conclusion relies on finite discounted MDP data and the particular complete metric-space construction.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 4-page PDF rechecked. The fixed-point result is for a contraction on a set of discounted-MDP value functions with compact cost uncertainty. Its metric construction is not an explicit finite Bellman or occupation-measure certificate.。版本 arXiv:2001.04535v2, 1 Mar 2020。页码或卷页 4。 [主来源](https://arxiv.org/abs/2001.04535)
+
 ## Forts, (fractional) zero forcing, and Cartesian products of graphs
 
 - 原件 94ca6f7a130cb4740ab39c1a059e61aac2c9cbdc6936bc29953f8bd0cf659bb7。arXiv:2310.17904v3; local PDF 25 pages。物理页 1, 2。
@@ -324,6 +356,10 @@
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Introduces forward/backward Bellman recurrences into EM for decentralized POMDP planning to avoid an infinite-horizon forward–backward calculation.。
 - 适用范围。This concerns the source’s DEC-POMDP latent-variable/EM construction; the claimed efficiency does not provide a general Bellman identity.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Forward and backward Bellman recurrences are used inside the paper's decentralized POMDP EM construction and do not constitute a general Bellman identity.。版本 Tottori--Kobayashi, Entropy 23 (2021), 551, DOI 10.3390/e23050551. archived arXiv:2103.10752。页码或卷页 28。 [主来源](https://doi.org/10.3390/e23050551)
 
 ## From killed BBM with drift to BBM: the extremal process
 
@@ -403,6 +439,10 @@
 - 邻近材料。For continuous-state linear systems, claims multiple Bellman/HJB solutions with only one yielding stable optimal feedback, and proposes a positive-definite architecture.。
 - 适用范围。The stated multiplicity is model-specific and the neural construction needs its stability/positive-definiteness hypotheses; this does not overturn standard finite discounted-MDP uniqueness.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The continuous-state linear-system Bellman multiplicity statement and positive-definite network architecture depend on the stated control model. They do not alter finite discounted MDP or certified HJB interfaces.。版本 arXiv:2503.02171v2, 6 Mar 2025。页码或卷页 23。 [主来源](https://arxiv.org/abs/2503.02171v2)
+
 ## Isomorphism Theorems between Models of Mixed Choice (Revised)
 
 - 原件 4495d55e125fb7e2209fad9e12006f4c9f7c096ed5303f913671e7ad84eb2b84。arXiv:2411.13500v2 (27 Jun 2025)。物理页 1, 2。
@@ -423,6 +463,10 @@
 - lattice max-flow limits。Model and flow constant pp.1–2, theorem development in the subsequent lattice-box sections.。
 - 邻近材料。It studies iid lattice edge capacities and surface-order maximum flows.。
 - 适用范围。Max flow/min cut and lattice first-passage geometry are separate from spatial-route network maxima and reflected-diffusion coupling.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The iid lattice max-flow surface-order limits are distinct from the present first-passage and stochastic-network interfaces.。版本 Zhang, arXiv:0710.4589v4 (2016).。页码或卷页 52。 [主来源](https://arxiv.org/abs/0710.4589)
 
 ## Limit Theorems for the Alloy-type Random Energy Model
 
@@ -516,6 +560,10 @@
 - 邻近材料。The paper studies existence, uniqueness, and mass conservation for signed measure-valued solutions of a class of Wiener-sheet stochastic evolution equations, including regularized two-dimensional vorticity models.。
 - 适用范围。Its Wiener-sheet and signed-measure PDE setting is not a jump compensation or Carleson occupancy interface; use needs the source-specific coefficients and solution topology.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The signed-measure Wiener-sheet evolution theory relies on its coefficients and solution topology and yields no current jump-compensation or occupancy component.。版本 Rémillard--Vaillancourt, Stochastic Processes and their Applications 124 (2014), 101--122, DOI 10.1016/j.spa.2013.07.003. archived arXiv:1307.4024v1。页码或卷页 23。 [主来源](https://doi.org/10.1016/j.spa.2013.07.003)
+
 ## On Steiner Symmetrizations for First Exit Time Distributions
 
 - 原件 6a16d5e6e1e03522ac2b47f5c983b1912ae0865058ad88e0174b71f44dd96a85。arXiv:2303.09547v5 (2023)。物理页 1, 2。
@@ -547,6 +595,10 @@
 - stochastic-processes。pp. 1–2, abstract and introduction。
 - 邻近材料。Obtains joint Laplace transforms involving last exit, process value and occupation time for spectrally negative Lévy processes.。
 - 适用范围。Last exit and occupation-time transforms are distinct from first geometric exit distributions used by J03.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The last-exit transform identities require the source spectrally negative Levy process, scale functions and occupation-time setup. They do not give a generic finite killed-process certificate.。版本 Li, Yin and Zhou, arXiv:1606.04622v1 (2016). archived manuscript has 16 physical PDF pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1606.04622)
 
 ## On the path-independence of the Girsanov transformation for stochastic evolution equations with jumps in Hilbert spaces
 
@@ -807,6 +859,10 @@
 - 邻近材料。Relates concentration of the Euclidean norm on an isotropic symmetric convex body to approximately Gaussian one-dimensional marginals.。
 - 适用范围。Its weak-law concentration hypothesis and marginal CLT objective do not supply the skill’s weak/strong moment, centroid-body, or transport interfaces.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The abstract and opening concentration hypothesis concern approximately Gaussian one-dimensional marginals of isotropic symmetric convex bodies. This does not supply an input-bounded certificate for the installed routes.。版本 Anttila, Ball and Perissinaki, Transactions of the American Mathematical Society 355 (2003), 4723–4735. the archived item is the supplied 21-page manuscript.。页码或卷页 21。 [主来源](https://doi.org/10.1090/S0002-9947-03-03085-X)
+
 ## The Colomo–Pronko conjecture for frozen-corner alternating sign matrices
 
 - 原件 c01f42e71c8c695722ba4d0c880dba9361d84869bb0f8151c8416c7c8497906f。2026 manuscript; supplied PDF。物理页 1, 2。
@@ -850,6 +906,10 @@
 - 邻近材料。Claims spectral/eigenfunction descriptions of survival, exit-time moments and joint exit-time/boundary laws for selected planar OU domains.。
 - 适用范围。This is an unversioned 2026 continuous-diffusion manuscript; its boundary-hit law does not address jump overshoot to the full exterior.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The preprint develops selected planar Ornstein–Uhlenbeck exit laws. Its continuous boundary-hit setting has no checked transfer to installed jump or discrete-exit tools.。版本 Guillaume, arXiv:2609.21685, 2026。页码或卷页 36。 [主来源](https://arxiv.org/abs/2609.21685)
+
 ## The Minkowski–Bellman Equation
 
 - 原件 6fe50cce6a04eba7f10ff9c37396884efde1e4d2075da4d8eabc17fd31f36504。arXiv:2008.13010v1 (29 Aug 2020)。物理页 1, 2。
@@ -871,6 +931,10 @@
 - 邻近材料。Describes a polynomial patchwise numerical approximation to a stationary infinite-horizon HJB value/control pair and states an error bound under a smooth strict-Lyapunov assumption.。
 - 适用范围。Its convergence/error result depends on smooth dynamics, strict control convexity, and a smooth strict Lyapunov value; it is not a generic Bellman recursion certificate.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The patchy numerical approximation and its accuracy theorem require smooth dynamics, strict convexity and a smooth strict Lyapunov value. The paper supplies no generic exact Bellman certificate.。版本 arXiv:1207.4232v1, 17 Jul 2012。页码或卷页 50。 [主来源](https://arxiv.org/abs/1207.4232v1)
+
 ## The Probabilistic Method, 4th ed.
 
 - 原件 6cc1093cacfd1dd09b4526cdc0827aa91169cbe05e223834a1b258893720f508。Alon and Spencer, copyrighted table-of-contents excerpt, 6 physical pages。物理页 1, 2。
@@ -888,6 +952,11 @@
 - Poisson spatial-network shape theorem。Theorem 1 p.4, subadditive argument pp.7–10, missing-value extension pp.11–15.。
 - 引用核对。It states an L1 pair-summed directional shape conclusion under the uniform L2 route-sum hypothesis.。
 - 适用范围。The version-date mismatch remains recorded, and the result is a typical-window average rather than a fixed-origin or maximum-route estimate.。
+
+- 调用入口。[probability-random-spatial-tree-geometry](../../../../probability-random-spatial-tree-geometry/SKILL.md)。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。probability-random-spatial-tree-geometry@6e501dfba1832ba42b17ce02039ff3408046796afa10651207e1443e4e25d876。
+- 处置依据。Theorem 1, its L2 pair-sum hypothesis, and the missing-value subadditive proof route were reread in the complete card. The skill uses it only for a typical Poisson-pair boundary and expressly rejects an iid-star maximum transfer. 版本 Aldous, arXiv:0911.5301v1. title-page and arXiv dates differ。物理页 16。 [主来源](https://arxiv.org/abs/0911.5301v1)
 
 ## The Speed of a Biased Walk on a Galton–Watson Tree without Leaves is Monotonic with Respect to Progeny Distributions for High Values of Bias
 
@@ -923,6 +992,11 @@
 - SIRSN axioms and binary-hierarchy overview。Definitions and finiteness statistics pp.1–3; construction overview and references p.4.。
 - 引用核对。It fixes the SIRSN framework and its one-route finiteness statistics.。
 - 适用范围。This overview defers technical proof to longer work and does not provide a maximum-over-endpoints estimate.。
+
+- 调用入口。[probability-random-spatial-tree-geometry](../../../../probability-random-spatial-tree-geometry/SKILL.md)。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。probability-random-spatial-tree-geometry@6e501dfba1832ba42b17ce02039ff3408046796afa10651207e1443e4e25d876。
+- 处置依据。The complete four-page overview was reread. It supplies the SIRSN axioms and one-route finiteness statistics, while deferring technical proofs and supplying no iid-star maximum estimate. 版本 Aldous--Ganesan, PNAS 110 (2013), 8782--8785。物理页 4。 [主来源](https://doi.org/10.1073/pnas.1304329110)
 
 ## Unavoidable collections of balls for isotropic Levy processes
 
@@ -973,12 +1047,21 @@
 - 邻近材料。For scalar BSDEs with a general terminal time and integrable unbounded stochastic coefficients, the preprint states weighted-Lp existence, uniqueness, extremal-solution, and comparison results under its stochastic growth and continuity conditions.。
 - 适用范围。This is an unverified 2026 preprint; every conclusion depends on its weighted-space, stopping-time, and coefficient assumptions and is outside the current martingale-expansion route.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The weighted-Lp BSDE existence, uniqueness and comparison statements depend on the source’s stopping-time, weighted-space, and stochastic coefficient hypotheses. No finite transferable component was isolated.。版本 Zhang, Zhu and Fan, arXiv:2608.00420v1 (1 Aug 2026).。页码或卷页 31。 [主来源](https://arxiv.org/abs/2608.00420)
+
 ## Which Connected Spatial Networks on Random Points Have Linear Route-Lengths?
 
 - 原件 f67857d710b6060a6e2f46196b0c3021260982acdd3cc21f937e68e1ed51492b。Author manuscript dated 22 Jun 2021, associated arXiv:0911.5296 submission record.。物理页 1, 2, 5, 16, 22。
 - frozen-core connectedness and linear Poisson pair sums。Definitions pp.1–4, Theorem 1 pp.5–16, relative-neighborhood application in the later section.。
 - 引用核对。It proves a linear expectation bound for Poisson pair sums under asymptotic essential connectedness of the frozen core.。
 - 适用范围。The author-date and arXiv-date differ; the conclusion is a pair-sum and cannot be transferred to a fixed-origin iid-star maximum.。
+
+- 调用入口。[probability-random-spatial-tree-geometry](../../../../probability-random-spatial-tree-geometry/SKILL.md)。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。probability-random-spatial-tree-geometry@6e501dfba1832ba42b17ce02039ff3408046796afa10651207e1443e4e25d876。
+- 处置依据。Theorem 1, Corollary 2, and the frozen-core/asymptotic-essential-connectedness proof route were reread. The card limits its use to Poisson pair sums and rejects fixed-origin iid-star maxima. 版本 Aldous author manuscript dated 2021-06-22. associated arXiv:0911.5296 record。物理页 22。 [主来源](https://arxiv.org/abs/0911.5296)
 
 ## Zeroes and Extrema of Functions via Random Measures
 

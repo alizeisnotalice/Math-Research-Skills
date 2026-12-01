@@ -116,6 +116,7 @@ def skill_fingerprint(repository: Path, name: str) -> str:
         "math-euler-constant-irrationality": "references/source-scope-gamma.md",
         "math-research": "references/openai-sources/review-dispositions.md",
     }
+    ledger_records = tuple(label.encode() for label in ("- 复核记录。", "- 复核处置。", "- 处置依据。"))
     digest = sha256()
     for path in sorted(root.rglob("*")):
         relative = path.relative_to(root).as_posix()
@@ -123,7 +124,14 @@ def skill_fingerprint(repository: Path, name: str) -> str:
             digest.update(relative.encode())
             digest.update(b"\0")
             with path.open("rb") as stream:
-                digest.update(file_digest(stream, "sha256").digest())
+                if name == "math-research" and relative.startswith("references/") and path.suffix == ".md":
+                    # A review may route to this very skill. Dated receipts
+                    # must not enter the digest that they contain.
+                    content = b"\n".join(line for line in stream.read().splitlines()
+                                         if line.strip() and not line.startswith(ledger_records))
+                    digest.update(sha256(content).digest())
+                else:
+                    digest.update(file_digest(stream, "sha256").digest())
     return digest.hexdigest()
 
 

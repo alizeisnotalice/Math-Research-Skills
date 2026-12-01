@@ -133,3 +133,44 @@
 
 - 本轮构件复核。Lemma 2.2(3) degree-truncated child sum, restricted to an integer D2 dividing 2mD1 so exponentiation produces an exact integer product certificate. It excludes deck equality, non-reconstructibility, the entropy obstruction, and the linear-density reconstruction theorem.。 [math-edge-deck-reconstruction-audit](../../math-edge-deck-reconstruction-audit/references/degree-truncated-child-sum.md)
 - 采用范围。local original = Google fixed release 4a7bc8ab0bc770e71a259b7966c500496b99010a; current master d726dacd9a94e2aef5554e51f5e5de0ae5d97149 has identical 47-page PDF SHA-256 170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196。物理页 physical pp. 8--10 of 47。 [主来源](https://github.com/google-research/google-research/blob/d726dacd9a94e2aef5554e51f5e5de0ae5d97149/cogentic_research_papers/edge_reconstruction/paper.pdf)
+## An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games
+
+- 原件。SHA-256 ed65664e8817e323a1613f95f4fc98689719c86fb2708974bb69cc1edc139485。
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-bimatrix-kite-mixing@21b175e97c25a3543fe18e777912d216ed3796d920c40d034a1848dc82ed8045。
+- 处置依据。Method dependency limited to the exact rational LP and mixing branch used by the route: local PDF pp. 1 and 7–10 were reread, including the primal-dual rational certificate and case mixing. This receipt does not independently promote the full 1/5 theorem beyond that scoped dependency.。版本 Google Research Cogentic research-paper draft, local 41-page source。页码或卷页 41。 [主来源](https://github.com/google-research/google-research/tree/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers/bimatrix_nash_equilibrium)
+
+## Unconditional Edge Reconstruction of Simple Graphs of Linear Density
+
+- 原件。SHA-256 170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196。
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-edge-deck-reconstruction-audit@427967cb5e9ce5b42b3cf8a056f6ba0d77b3b39f55fd5bb6c4d9bbc95a205be6。
+- 处置依据。Re-read physical pages 8–10, including Lemma 2.2(1) and Lemma 2.3. These are active finite counting components, limited to the stated no-isolate and edge-count hypotheses and not the paper's linear-density reconstruction theorem.。版本 Google Research Cogentic fixed release 4a7bc8ab0bc770e71a259b7966c500496b99010a (2026)。页码或卷页 47。 [主来源](https://github.com/google-research/google-research/commit/4a7bc8ab0bc770e71a259b7966c500496b99010a)
+
+## Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time
+
+- 原件。SHA-256 fba12f4d5e98152d52226887c4af2606039725f898bffecbc8a4d91ccaf9d0d7。
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-l03-rational-and-interval-certificates@c1589f25ac9df0543dc3f194301c02dcd7ada00191050aae8ff3123d328ecf5b。
+- 处置依据。Reread Lemma 6.3(2) on physical pp. 30--31. The installed finite component is limited to determinant-one row operations modulo M, rejection of a nonunit pivot, and the stated span certificate before exponent recovery. It does not certify the complete discrete-logarithm algorithm or its asymptotic analysis.。版本 Google Research, Discrete Logarithms in Finite Fields of Fixed Characteristic, fixed source commit 4a7bc8ab0bc7. archived PDF is 36 physical pages.。页码或卷页 36。 [主来源](https://github.com/google-research/google-research/blob/4a7bc8ab0bc7/cogentic_research_papers/discrete_logarithm/paper.pdf)
+
+## Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction
+
+- 原件。SHA-256 0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993。
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-l16-prime-sieve-certified-transfers@24beff985e5434704a0664bb047c228f83acc79f08b4257d8d902f16ed0352b3。
+- 处置依据。Method source: deterministic subexponential integer factoring and quadratic-nonresidue construction. use only its explicitly proved finite sieve, exponent-splitting, and certificate transfers under their stated input conditions.。版本 Google Cogentic research manuscript/release (2026-11-25 archive snapshot)。页码或卷页 59。 [主来源](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/integer_factorization)
+
+## Unconditional Integer Factorization in Time L_N[1/3, O(1)]
+
+- 原件。SHA-256 9ac07593ca90c0f315af0b0214320823a43e7c905e6700948261ebb09a4d537d。
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-l16-prime-sieve-certified-transfers@24beff985e5434704a0664bb047c228f83acc79f08b4257d8d902f16ed0352b3。
+- 处置依据。Theorem 1.1 was reread. It claims an unconditional zero-error Las Vegas uniform multitape factorization algorithm with complete factorization verified by AKS primality tests and direct multiplication. The skill uses only explicitly presented finite arithmetic certification interfaces and does not certify the paper’s complete asymptotic proof.。版本 Google Cogentic, Unconditional Integer Factorization in Time L_N[1/3, O(1)], archived release paper, 54 pages。页码或卷页 54。 [主来源](https://github.com/google-research/google-research/tree/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers)
+
+## Breaking the Square-Root Barrier for the Log-Rank Conjecture
+
+- 原件。SHA-256 9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9。
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-logrank-rectangle-rank-halving@edb5ed250f064eaff7fe56250330a5ac9d73adf8b090c18abea6ea72439255fb。
+- 处置依据。Active preprint dependency reread: Appendix Proposition A.3 (pp. 35–36) supplies the finite complementary-block rank split and conditional rank-halving recursion. Theorem 1.1's global high-rank structural claim remains outside the callable scope.。版本 Google Research Cogentic manuscript, fixed Git commit 3f540f420bfa (archived PDF identical to prior 4a7bc8ab0bc7 copy). archive PDF: 37 physical pages.。页码或卷页 37。 [主来源](https://github.com/google-research/google-research/tree/3f540f420bfa/cogentic_research_papers/logrank_conjecture)

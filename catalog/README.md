@@ -1,6 +1,6 @@
 # 数学研究技能目录
 
-共 298 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
+共 299 个可调用入口。目录按职责分类，保留原技能名。标有兼容入口的技能转入对应主流程。
 
 ## 研究总入口
 
@@ -304,6 +304,7 @@
 | [probability-renewal-palm-coupling](../skills/probability-renewal-palm-coupling/SKILL.md) | Analyze renewal and Palm sampling, queue recurrence and stationary limits, and couplings that establish exact or total-variation convergence. |
 | [probability-sde-discretization-deviations](../skills/probability-sde-discretization-deviations/SKILL.md) | Audit exact finite fixed-step Milstein updates, the Euler increments at the same coefficient jets, and empirical-measure martingale scale. Use for SDE-discretization deviation arguments with a stated numerical scheme, not for generic diffusion well-posedness or a global CLT. |
 | [probability-self-avoiding-walks-and-sle](../skills/probability-self-avoiding-walks-and-sle/SKILL.md) | Analyze rigorous self-avoiding-walk growth and graph methods, and audit proposed links from planar lattice walks to continuum SLE. |
+| [probability-similarity-kernel-entropy](../skills/probability-similarity-kernel-entropy/SKILL.md) | Certify the entropy loss of a finite positive probability law under a deterministic coarse-graining with a transported similarity kernel. |
 | [probability-spectral-perturbation-certificates](../skills/probability-spectral-perturbation-certificates/SKILL.md) | Audit finite reversible chains and finite-dimensional spectral families for gap, crossing, derivative, response, or rigorously enclosed eigenvalue claims. |
 | [probability-stationary-law-interfaces](../skills/probability-stationary-law-interfaces/SKILL.md) | Prove or audit stationary laws for Markov environments, tree flows, interacting systems, and drift-jump processes through generator, flux, coupling, Palm, regeneration, or prefix methods. |
 | [probability-stochastic-geometry-localization](../skills/probability-stochastic-geometry-localization/SKILL.md) | Prove or audit Poisson growing-ball coverage and spatial-network localization claims while checking the point-process model, observable, and transfer conditions. |

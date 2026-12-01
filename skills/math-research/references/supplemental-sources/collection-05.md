@@ -17,12 +17,20 @@
 - 既有方法覆盖。格点计数到经验过程、Donsker/KMT 近似以及 Brownian bridge 的迭代对数律；不是一般上界证书。 正式论文仅作版本/结论核对；没有逐审 KMT 与 LIL 的外部证明。现有专项技能已要求同一中心化、归一化和全尺度弱端点核验。
 - 相关入口。[math-centered-cube-endpoint-budget](../../../math-centered-cube-endpoint-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
+- 处置依据。The high-dimensional centered-cube weak (1,1) lower-bound statement and its Donsker-based scope were checked. It remains a context source because the installed route audits supplied endpoint budgets instead of transferring the paper's asymptotic layer argument.。版本 Aubrun, Confluentes Mathematici 1(2) (2009), 169–179. archived 11-page PDF matches the version of record.。页码或卷页 11。 [主来源](https://doi.org/10.1142/S1793744209000067)
+
 ## Centered_Cube/Iakovlev_Stromberg_Maximal_Function_Cubes_High_Dimensions.pdf · Lower bounds for the weak type (1,1) estimate for the maximal function associated to cubes in high dimensions
 
 - 原件。Mathematical Research Letters 20 (2013), DOI 10.4310/MRL.2013.v20.n5.a7。PDF 物理页 1, 2, 3, 11, 12。SHA-256 76827e09e5d4ef0122945c35ba1c88881001900511aa858d44bec7306bfa02af。
 - 高维中心立方体极大算子下界。§2 theorem；§§3--5；Appendix B Lemma 2。对同一中心立方体极大算子证明 A_d≥c d^(1/4)。构造整数格点乘积测度，以坐标偏中心层给出超水平集，再限制为有限测度并平滑为 L1 函数。
 - 既有方法覆盖。偏中心坐标的组合计数、层交叠估计、有限截断和原子到 L1 的平滑迁移；严格/非严格阈值与几何归一化须保留。 正式论文仅核对主结论和迁移步骤；未逐审全部层交叠常数。现有专项技能已有原子下界、严格超水平集与平滑桥的审计门。
 - 相关入口。[math-centered-cube-endpoint-budget](../../../math-centered-cube-endpoint-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
+- 处置依据。The paper proves the high-dimensional centered-cube weak-(1,1) lower bound A_d at least c d^(1/4). It is background for the centered-cube project and does not furnish an executable endpoint-budget certificate.。版本 Iakovlev--Strömberg, Mathematical Research Letters 20 (2013), 907--918, DOI 10.4310/MRL.2013.v20.n5.a7.。页码或卷页 12。 [主来源](https://doi.org/10.4310/MRL.2013.v20.n5.a7)
 
 ## Derrida_Retaux/Chen_Hu_Shi_Sustainability_Probability.pdf · The sustainability probability for the critical Derrida–Retaux model
 
@@ -31,6 +39,10 @@
 - 既有方法覆盖。关键路线是层级树中的 pivotal-vertex 恒等式、open paths 与中间代分析；本次只核对引言所列定理和路线，未逐审证明依赖。 预印本 v1；因未提议从中新增组件，未对全部证明依赖逐条验收。现有固定二叉 DR 工具只可用于其精确模型，m/初值/指数矩条件须另行匹配。
 - 相关入口。[math-discrete-proof-transfer](../../../math-discrete-proof-transfer/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。Theorem A, Theorem 1.2 and the pivotal/open-path route were checked. The installed transfer remains limited to the exact m-ary integer-valued critical recursion and the stated exponential-moment condition.。版本 Chen, Hu and Shi, arXiv:2108.05610v1 (2021). archive copy has 48 physical pages.。页码或卷页 48。 [主来源](https://arxiv.org/abs/2108.05610)
+
 ## Derrida_Retaux/Chen_etal_A_Max_Type_Recursive_Model.pdf · A max-type recursive model: some properties and open questions
 
 - 原件。本地 arXiv:1705.04787v2（2019-06-26）；书目列正式章节 DOI 10.1007/978-981-15-0302-3_6，未逐页比对。PDF 物理页 1, 2, 3, 4, 5, 6, 7, 8。SHA-256 616cefe3bbbd7ca6b52ea34b649d22b072c030f10837a313cd0f967ac81ef929。
@@ -38,12 +50,20 @@
 - 既有方法覆盖。生成函数精确递推及其在 s=m 的导数不变量/乘积估计；猜想不能当作可调用结论。 仅核对本地 v2 的主定理、猜想标签和生成函数恒等式；正式章节版本及技术性乘积估计证明未逐项复核。
 - 相关入口。[math-discrete-proof-transfer](../../../math-discrete-proof-transfer/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。Rehashed v2 and rechecked Theorems 1-3 and equations (7)-(19). The exact fixed-offspring generating-function recurrence and derivative invariant remain usable only under the stated moment assumptions. The n^-2 survival, conditional geometric limit, and related asymptotics stay labelled conjectural.。版本 Chen et al., arXiv:1705.04787v2, 25 physical PDF pages. The cited chapter record is DOI 10.1007/978-981-15-0302-3_6.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1705.04787)
+
 ## Derrida_Retaux/Chen_etal_Derrida_Retaux_Conjecture.pdf · The Derrida–Retaux conjecture on recursive models
 
 - 原件。本地 arXiv:1907.01601v3（2020-05-03），首页为 Submitted to the Annals of Probability；期刊版未逐页比对。PDF 物理页 1, 2, 3, 4。SHA-256 6b59863dff962960dffefafe99620f49ab276fca1a559cf61404ae01c82ce4ed。
 - DR 自由能临界本质奇性。Thm.A；Thm.1.1--1.3；§1.2。对混合初值的固定 m 递推，有限 E[(X0*)^3m^X0*] 时证明自由能在 p↓p_c 的指数尺度为 exp(−(p−p_c)^(−1/2+o(1)))；重尾尾指数 2<α≤4 和 α=2 时给出不同的本质奇性尺度。
 - 既有方法覆盖。临界判据后，证明使用正则性、XY coupling/bridge inequality、层级树 open paths 与截尾；本次未核对这些技术引理的完整证明链。 预印本 v3；不把所述尺度转移到随机子代、实值初值或不同尾类。现有固定二叉 DR 路由保留模型、正则性和版本核对门。
 - 相关入口。[math-discrete-proof-transfer](../../../math-discrete-proof-transfer/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。The stated essential-singularity scales are for the fixed-m recursive model under its regularity and tail hypotheses. The installed fixed-binary transfer route retains those model gates and does not extend them to random offspring, real initial data, or other tail classes.。版本 Chen--Dagard--Derrida--Hu--Lifshits--Shi, Annals of Probability 49 (2021), 637--670, DOI 10.1214/20-AOP1457. archived arXiv:1907.01601v3 has 48 physical PDF pages.。页码或卷页 48。 [主来源](https://doi.org/10.1214/20-AOP1457)
 
 ## Derrida_Retaux/Collet_Eckmann_Glaser_Martin_Spin_Glass_CERN.pdf · Study of the iterations of a mapping associated to a spin glass model
 
@@ -60,6 +80,10 @@
 - 版本与引用。该文主要汇总既有结果和猜想；树/open-path 表示及重尾分支依赖被引用的原始论文，非本综述的新证明组件。 不把综述中的预测转成技能定理；正式版本和所引用原始定理须在实际采用时分别核对。
 - 相关入口。[math-discrete-proof-transfer](../../../math-discrete-proof-transfer/SKILL.md)。
 - 第五批定向筛选。no_new_component。Version identity is verified as Mosc. Math. J. 20(4) (2020), 695–709, DOI 10.17323/1609-4514-2020-20-4-695-709, but this article is a review of results and conjectures, not a new independently deployable proof component. 后续条件。When a claimed DR fact is needed, verify the original cited theorem and its exact offspring/initial-law hypotheses.
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。Rehashed review article. Its stated results and conjectures concern the toy depinning model. It directs any claimed Derrida–Retaux theorem to its original cited proof and creates no new transfer dependency for the fixed binary model.。版本 Local arXiv:2005.10208v1. Published Mosc. Math. J. 20(4) (2020), 695–709, DOI 10.17323/1609-4514-2020-20-4-695-709.。页码或卷页 17。 [主来源](https://doi.org/10.17323/1609-4514-2020-20-4-695-709)
 
 ## Derrida_Retaux/Li_Zhang_Generalized_DR_Asymptotic.pdf · Asymptotic behavior of the generalized Derrida–Retaux recursive model
 

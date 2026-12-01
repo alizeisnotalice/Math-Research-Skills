@@ -684,3 +684,191 @@
 - 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T10:40:04+08:00。dependency-rechecked。math-geometric-pde-reductions@8ba9c549e1e097e8664beebd557bf9c1e2557c077f87ede34e25386373acb125。
 - 处置依据。proposed-only weighted Cartan-box calculus. no installed executable claim。版本 OpenAI current preprint archived 2026-09-24。页码或卷页 73。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/quasi-isometric-recognition-of-virtually-polycyclic-groups-September-24-2026/paper.pdf)
+## Radius of comparison equals half the mean dimension
+
+- 原件。SHA-256 1097583ea21e73e4d81bc4364e046312b7d4b37bbed7ab94b50206d81fec6be6。
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The p.22 extended-real inference is elementary only after the companion compression inequality and Niu comparison bound. The substantive transfer has no standalone input-parameterized certificate.。版本 OpenAI, Radius of comparison equals half the mean dimension, September 2026 manuscript in the archived OpenAI source set.。页码或卷页 24。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Radius-of-comparison-equals-half-the-mean-dimension-September-25-2026/paper.pdf)
+
+## The spherical magnetization law for the three-dimensional quantum Heisenberg ferromagnet
+
+- 原件。SHA-256 07b4a3f530849ff7b470b878aef0fd90c21322532ee2b4f47b0acf6cfd749d2f。
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The finite SU(2) conditional-component calculation is tied to a separate recorded family. The spherical limit also uses source-specific boundary coloring and spectral-tail arguments, so it supplies no standalone transferable certificate.。版本 OpenAI Math manuscript, The spherical magnetization law for the three-dimensional quantum Heisenberg ferromagnet, 5 October 2026.。页码或卷页 47。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-spherical-magnetization-law-for-the-three-dimensional-quantum-Heisenberg-ferromagnet-October-5-2026/spherical-magnetization.pdf)
+
+## Polynomial removal fails for ordered binary matrices
+
+- 原件。SHA-256 120f7749fe55baa4ae10b6c40963bc7d8ef31c37a8e0bfe6c17cd520146c0647。
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The explicit 66-by-66 ordered binary-matrix counterexample is source-specific. Its anchor, mode and dummy-row construction does not define an input-parameterized removal certificate.。版本 OpenAI manuscript, 25 Sep 2026, repository revision 3344da59991ed94f9ba711217b29c1d760badfa6。页码或卷页 12。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Polynomial-removal-fails-for-ordered-binary-matrices-September-25-2026/paper.pdf)
+
+## An algebra of infinite little finitistic dimension
+
+- 原件。SHA-256 1fb7f827f59dcca0f391c279c346e4e8bc941880c24ec30fe1cba2e9a319f89c。
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The finite-dimensional counterexample to the little finitistic-dimension conjecture is representation theory context and supplies no bounded mathematical tool interface in the installed routes.。版本 OpenAI manuscript dated 23 September 2026, 24 physical PDF pages.。页码或卷页 24。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-algebra-of-infinite-little-finitistic-dimension-September-23-2026/paper.pdf)
+
+## Bounded klt complements for Fano contractions
+
+- 原件。SHA-256 d50937326c7cb11549cc75d8daf5cd57656f85cf52f52a7cf551c22104482c67。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。Physical pages 3–6 retain a bounded local klt-complement reduction only when the threshold, normalized-volume, MMP and trace inputs are supplied. No generic finite complement certificate is used.。版本 OpenAI manuscript, 25 Sep 2026, local 93-page PDF.。页码或卷页 93。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Bounded-klt-complements-for-Fano-contractions-September-25-2026/Bounded-klt-complements-for-Fano-contractions-September-25-2026.pdf)
+
+## Asymptotic midpoint uniform convexity and unbounded diamond distortion in a reflexive tree space
+
+- 原件。SHA-256 1e08111eaf334a068d25387a687d1236aa74d5775890fa2d6f978b7a3bde5d66。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-asymptotic-midpoint-moduli@99d13aae2ff342539443d00c0e8c3ced764071fb0e0c540b788d7eb665c9a1b3。
+- 处置依据。Lemma 3.2 and equation (3.1) apply only after arbitrary-height bounded weakly-null branching trees and the specified equivalent-norm comparison have been certified. The skill preserves those gates.。版本 OpenAI manuscript, 27 Sep 2026, local 12-page PDF.。页码或卷页 12。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Asymptotic-midpoint-uniform-convexity-and-unbounded-diamond-distortion-in-a-reflexive-tree-space-September-27-2026/manuscript.pdf)
+
+## The abelianity conjecture for special compact Kähler manifolds
+
+- 原件。SHA-256 dfbf9ad2335b9d20dedd8a2ae527ebb45b74155a976acc6d284dd851144e22b8。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-cohomological-transfer@604c1f0293f5db998e7f8bb44972f33afa9d7a6e7c2cadc14942171addeb7f64。
+- 处置依据。The stated cohomological transfer is conditional on its supplied maximal-Albanese extension, torsion-character reduction and H2-injectivity data. The route records these as source-specific hypotheses.。版本 OpenAI manuscript, 23 Sep 2026, local 50-page PDF.。页码或卷页 50。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-abelianity-conjecture-for-special-compact-Kahler-manifolds-September-23-2026/paper.pdf)
+
+## Topological triviality of mu-constant families of surface singularities
+
+- 原件。SHA-256 133a57483691850c2e22906e53e0b662047c1d6caf262418ac509d6b4fd1a928。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。Theorem 1.1 and Sections 7–10 provide a conditional transfer for a verified holomorphic mu-constant family of isolated C3 hypersurface singularities. The needed family and right-triviality hypotheses remain supplied inputs.。版本 OpenAI manuscript, 24 Sep 2026, local 37-page PDF.。页码或卷页 37。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Topological-triviality-of-mu-constant-families-of-surface-singularities-September-24-2026/main.pdf)
+
+## Conditional good minimal models for compact Kähler fourfolds
+
+- 原件。SHA-256 eebddaadef6935c3072a8c1eb556a002bbab27788c337bbba2f9e579bc81b6d3。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。Rehashed the current manuscript and checked physical pp.8-13. Its fourfold conclusion is conditional on orbifold subadditivity, pseudo-effective MMP, and abundance after nonvanishing. The divisor ledger can only replay supplied finite intersection data, so these global inputs remain contextual.。版本 OpenAI manuscript dated 6 October 2026, 139 physical PDF pages.。页码或卷页 139。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Conditional-good-minimal-models-for-compact-Kahler-fourfolds-October-6-2026/paper.pdf)
+
+## Uniform excess charge for Coulomb molecules and the outer radius of neutral atoms
+
+- 原件。SHA-256 5abedb3de1f8ed28c500a0bb91ddf1cc1f31d8ac4ae4aecc6b28c5cef4aeeacf。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Rehashed the current manuscript and checked the scoped interface on physical pp.11-17. Coulomb duality, IMS localization, and density comparisons require the declared analytic comparison hypotheses. They do not turn a finite SDP lift into the source's molecular excess-charge theorem.。版本 OpenAI manuscript dated 24 September 2026, 84 physical PDF pages.。页码或卷页 84。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Uniform-excess-charge-for-Coulomb-molecules-and-the-outer-radius-of-neutral-atoms-September-24-2026/paper.pdf)
+
+## A hyperbolic group with no geometric CAT(0) action
+
+- 原件。SHA-256 124f55b0821cc7f18c1b64600b5e5157d939bbc4a6f66294dc1456fc633eb264。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-cat0-inductive-barycenters@719910271e8151619327ef38c288d2321cea2502b6d4afd294b30192ba325410。
+- 处置依据。Rehashed the current manuscript and checked the finite barycenter component on physical p.28. The routed calculation requires a certified complete CAT(0) cone, the barycenter variance inequality, and independent draws. It does not establish the paper's group action, ultralimit, or contradiction framework.。版本 OpenAI manuscript dated 25 September 2026, 43 physical PDF pages.。页码或卷页 43。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-hyperbolic-group-with-no-geometric-CAT0-action-September-25-2026/paper.pdf)
+
+## The Hilbert–Smith conjecture in every finite dimension
+
+- 原件。SHA-256 e55fa13f40b4c35a98414519ca90d85c17bdd77c9a0b92aa6369eae8046782eb。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-cohomological-transfer@604c1f0293f5db998e7f8bb44972f33afa9d7a6e7c2cadc14942171addeb7f64。
+- 处置依据。Rehashed the current manuscript and checked physical pp.2 and 39-40. The retained finite fixed-lattice contradiction requires a jointly continuous Z_p action on the stated connected finite-dimensional manifold and supplied character-class data. The skill does not certify these global hypotheses.。版本 OpenAI manuscript dated 23 September 2026, 46 physical PDF pages.。页码或卷页 46。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Hilbert-Smith-conjecture-in-every-finite-dimension-September-23-2026/paper.pdf)
+
+## Uniform Permanence in Weakly Reversible Mass-Action Systems
+
+- 原件。SHA-256 69edba6a8946a5517aae4b2add648ff9782069abe6409f7ecd31a82428853f07。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。Rehashed the current manuscript and checked Lemma 2.1, Corollary 2.2, and Proposition 3.1 on physical pp.3-9. The route retains only a finite affine-minimum trapping plateau for a supplied weakly reversible mass-action stoichiometric class. Uniform permanence is not certified by the finite HJB interface.。版本 OpenAI manuscript dated 5 October 2026, 13 physical PDF pages.。页码或卷页 13。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Uniform-Permanence-in-Weakly-Reversible-Mass-Action-Systems-October-5-2026/permanence.pdf)
+
+## The Margulis–Platonov conjecture over number fields
+
+- 原件。SHA-256 545dc0b02e847a4cc226ba5959a13396f2aa3be2e4f710ca07004a9c1a1a4600。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-algebraic-transfer-certificates@5988beb276f7c1f36dd75272a44bd4d068fe3ea872b637c099d70fc686b1e558。
+- 处置依据。Theorem 1.1, section 1.3 and Proposition 2.3 only reduce a supplied finite-index normal-subgroup branch to a finite local defect. Elimination of that defect remains a separate hypothesis for the installed finite transfer checker.。版本 OpenAI Math preprint, September 23 2026, 78 physical PDF pages.。页码或卷页 78。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Margulis-Platonov-conjecture-over-number-fields-September-23-2026/paper.pdf)
+
+## QMA-hardness of continuum Coulomb energy with unit nuclear charges
+
+- 原件。SHA-256 d817c071169eb58cf10d5223ce89b9072342a6d8673ef3b09f1c73cf413b8b98。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-c01-semidefinite-lifting@c65a4a504ae593e5fcda43ebcbe912fd33d213a921895698f8f3fa55c9828852。
+- 处置依据。Proposition 3 provides the cited Gram orthonormalization and IMS residual context. The installed interface stays conditional on a supplied finite-mode Gram and IMS contract and makes no continuum Coulomb hardness claim.。版本 OpenAI Math preprint, September 24 2026, 22 physical PDF pages.。页码或卷页 22。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/QMA-hardness-of-continuum-Coulomb-energy-with-unit-nuclear-charges-September-24-2026/QMA-hardness-of-continuum-Coulomb-energy-with-unit-nuclear-charges-September-24-2026.pdf)
+
+## An Artin group with no geometric CAT(0) action
+
+- 原件。SHA-256 42a55e77bec64b365f0a37d92c7f0dd020a65a3418483cfc8b824d7d13ae8549。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-cat0-inductive-barycenters@719910271e8151619327ef38c288d2321cea2502b6d4afd294b30192ba325410。
+- 处置依据。Section 2 supplies a CAT(0) four-point comparison and finite-diagram approximation context. A genuine metric action and the source-specific affine mirror and sector hypotheses remain external gates for the installed diagnostic.。版本 OpenAI Math preprint, September 23 2026, 29 physical PDF pages.。页码或卷页 29。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/An-Artin-group-with-no-geometric-CAT-0-action-September-23-2026/paper.pdf)
+
+## Purely cosmetic surgery on knots in the three-sphere
+
+- 原件。SHA-256 ee916c92b825a8686ddfa5cf1970c320d611899212992da40ca56791bd79fa3d。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-cohomological-transfer@604c1f0293f5db998e7f8bb44972f33afa9d7a6e7c2cadc14942171addeb7f64。
+- 处置依据。The cited finite square-zero-label filtration and cap-period/gluing identities remain conditional on the source instanton-chain, cap, orientation, and gluing hypotheses. They do not by themselves authorize a cosmetic-surgery conclusion.。版本 OpenAI Math preprint, September 23 2026, 144 physical PDF pages.。页码或卷页 144。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Purely-Cosmetic-Surgery-on-Knots-in-the-Three-Sphere-September-23-2026/paper.pdf)
+
+## A two-dimensional area law from a global spectral gap
+
+- 原件。SHA-256 91e272a2245ad0bd922be670e023ee76d9afa2564c8e309915070a2f42479153。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。The finite conditional-entropy mixture and empty-cut factorization are cited only as finite entropy components. The route does not transfer the paper's two-dimensional area-law conclusion.。版本 OpenAI Math preprint, September 24 2026, 90 physical PDF pages.。页码或卷页 90。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/paper.pdf)
+
+## Integral Donovan Finiteness over Witt Vectors
+
+- 原件。SHA-256 ab8478191fa023afb324800e025504e0436cc0f189cca5189203b69444ee4156。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-f2-group-ring-cancellation@7dc08107cb25b3479be5a081193055836b6c5d1b4f1e749ec696ff1a1ffb2844。
+- 处置依据。The cited normalized crossed orders and fixed Witt-order finite gradings remain scoped because complete-order and Morita hypotheses do not yield a finite-support or coefficient certificate for the installed finite checker.。版本 OpenAI Math preprint, September 25 2026, 22 physical PDF pages.。页码或卷页 22。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Integral-Donovan-Finiteness-over-Witt-Vectors-September-25-2026/main.pdf)
+
+## Numerical Semiampleness of Nef Adjoint Divisors
+
+- 原件。SHA-256 b3f337e5dc5b1eda3afe298c6b97ff5eade266947e89021accfb331a3c9048c3。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。Physical pp. 1–6 and the existing finite divisor-ledger scope were checked. Numerical semiampleness uses global MMP and induction inputs, while the installed route remains limited to supplied finite divisor equalities and inequalities.。版本 OpenAI, Numerical Semiampleness of Nef Adjoint Divisors (3 Oct 2026). archived 37-page manuscript matches the listed identity.。页码或卷页 37。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Numerical-Semiampleness-of-Nef-Adjoint-Divisors-October-3-2026/paper.pdf)
+
+## Ambiently homeomorphic isolated hypersurface germs in ℂ⁴ with multiplicities four and five
+
+- 原件。SHA-256 7b9c31dcfb1ba9b7c68b7ec31829963eebffcd6171a8139c26c20ee6c60e3b16。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-algebraic-transfer-certificates@5988beb276f7c1f36dd75272a44bd4d068fe3ea872b637c099d70fc686b1e558。
+- 处置依据。The recorded physical pp. 24–30 scope was checked. The mod-four gluing, local splitting and strong-approximation correction remain source-specific and do not yield a generic finite algebraic-transfer certificate.。版本 OpenAI, Ambiently homeomorphic isolated hypersurface germs in C4 with multiplicities four and five (27 Sep 2026). archived 32-page manuscript matches the listed identity.。页码或卷页 32。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Ambiently-homeomorphic-isolated-hypersurface-germs-in-C4-with-multiplicities-four-and-five-September-27-2026/paper.pdf)
+
+## Counterexamples to weak chromatic splitting: sphere kernels and descent exponents
+
+- 原件。SHA-256 f646b6facb641430247503dbf66178811726f0d0f3080f44e1bb48ac1cc7c2f4。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-cohomological-transfer@604c1f0293f5db998e7f8bb44972f33afa9d7a6e7c2cadc14942171addeb7f64。
+- 处置依据。The physical p. 4 completion-factorization scope was checked. The route remains conditional on supplied positive Morava-K locality and does not establish the source's sphere kernel, descent exponents or chromatic splitting conclusion.。版本 OpenAI, Counterexamples to weak chromatic splitting: sphere kernels and descent exponents (27 Sep 2026). archived 29-page manuscript matches the listed identity.。页码或卷页 29。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Counterexamples-to-weak-chromatic-splitting-sphere-kernels-and-descent-exponents-September-27-2026/paper.pdf)
+
+## The Partition Principle does not imply Choice
+
+- 原件。SHA-256 7101fb4828d8d2ba26e000ee813f467bc38fb974f00ed38d8da37926e4386005。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。Lemma 7.1 and the recorded quotient/model-deduction scope were checked. The finite transfer interface requires the source's ordinal-choice and presentation hypotheses and does not prove its set-theoretic consistency conclusion.。版本 OpenAI, The Partition Principle does not imply Choice (24 Sep 2026). archived 44-page manuscript matches the listed identity.。页码或卷页 44。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/partition-principle-without-choice.pdf)
+
+## Global Spherical Shells on Minimal Surfaces of Class VII
+
+- 原件。SHA-256 d441e45f773bce9fc3728c7de5f2cfb21fcb92849c9e8403561a787c335f4aae。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-ag-divisor-intersection-ledger@c5d7afb3971e5e218848d1ccb0e2d332f40ebe84000dadf1e42555f30dd6839e。
+- 处置依据。The stated Theorem 1.1 and Lemma 2.2 intersection reduction were checked against the catalogued manuscript. Its class-VII and supplied surface-data hypotheses remain explicit in the installed ledger route.。版本 OpenAI Math manuscript, Global Spherical Shells on Minimal Surfaces of Class VII, September 2026. archive copy has 39 physical pages.。页码或卷页 39。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Global-Spherical-Shells-on-Minimal-Surfaces-of-Class-VII-September-24-2026/paper.pdf)
+
+## Global quantum geometric Langlands at irrational level
+
+- 原件。SHA-256 8d9bc135865dbc97a76efbf10fd7b9631bbe1107bd87c467b64db60eb3f229f1。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-algebraic-transfer-certificates@5988beb276f7c1f36dd75272a44bd4d068fe3ea872b637c099d70fc686b1e558。
+- 处置依据。Lemma 12.2, equations (12.3) and (13.3)–(13.5), and Theorem 13.5 were checked. The installed route remains conditional on supplied functors, adjunctions, dualities, and coherent comparison data.。版本 OpenAI Math manuscript, Global quantum geometric Langlands at irrational level, October 2026. archive copy has 119 physical pages.。页码或卷页 119。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Global-quantum-geometric-Langlands-at-irrational-level-October-4-2026/quantum-langlands.pdf)
+
+## Tame Hecke Eigensheaves with Several Marked Points
+
+- 原件。SHA-256 fb3f3a7a4115f5ec312f24d5f4020b68acb41fd5c672bdc9b5802ad2a86fb259。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-cohomological-transfer@604c1f0293f5db998e7f8bb44972f33afa9d7a6e7c2cadc14942171addeb7f64。
+- 处置依据。Theorem 1.1 and Theorems 4.1–4.2 were checked. The route remains restricted to the stated marked-curve, SL_n, p>n, tame-unipotent Hecke-eigen setting.。版本 OpenAI Math manuscript, Tame Hecke Eigensheaves with Several Marked Points, October 2026. archive copy has 40 physical pages.。页码或卷页 40。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Tame-Hecke-Eigensheaves-with-Several-Marked-Points-October-5-2026/Tame-Hecke-Eigensheaves-with-Several-Marked-Points.pdf)
+
+## Arithmetic classification and non-Pisot singularity for Bernoulli convolutions
+
+- 原件。SHA-256 d7c67b840e4422308a315ddebfa30f7eaddf8dde07affa3954afa84ac63034a2。
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。The binary-prefix, affine-tail, and geometric-neighbour interface on pages 3–5 and 9–10 was checked. The finite entropy route retains all explicit marginal and selection hypotheses.。版本 OpenAI Math manuscript, Arithmetic classification and non-Pisot singularity for Bernoulli convolutions, October 2026. archive copy has 36 physical pages.。页码或卷页 36。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/paper.pdf)

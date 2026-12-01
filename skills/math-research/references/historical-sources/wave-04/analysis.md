@@ -87,6 +87,10 @@
 - 邻近材料。Sets up bounded Vilenkin groups and their orthonormal Fourier system to estimate Vilenkin–Fourier coefficients.。
 - 适用范围。This Walsh/Vilenkin harmonic-analysis setting does not provide a tensor Fourier-positivity or soft-square-supremum method.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Vilenkin-Fourier coefficient estimates concern a specific bounded Vilenkin group setting. No tensor-Fourier positivity certificate follows from the stated result.。版本 Tephnadze, arXiv:1410.7075v1 (2014). archived manuscript has 8 physical PDF pages.。页码或卷页 8。 [主来源](https://arxiv.org/abs/1410.7075)
+
 ## A polynomial Carleson operator along the paraboloid
 
 - 原件 a1951ee67da9da6b2980b1a478f18311e8f9a165744ced8cf5bf7eda20db3d71。arXiv:1505.03882v1 (2015)。物理页 1, 2。
@@ -114,6 +118,10 @@
 - harmonic-number approximation。PDF pp.1–2, historical introduction and Euler–Maclaurin expansion。
 - 邻近材料。Motivates a quadratic approximation to harmonic numbers from Euler–Maclaurin asymptotics and the Euler constant.。
 - 适用范围。This is scalar asymptotic approximation, not a quadratic-form or directional-tree method; it is not evidence for the Euler-constant skills without their specific formulae and remainder analysis.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。This scalar harmonic-number approximation motivates an Euler–Maclaurin expansion but has no checked remainder contract for the Euler-constant tools.。版本 Villarino, arXiv:2204.09226v1, 2022。页码或卷页 5。 [主来源](https://arxiv.org/abs/2204.09226)
 
 ## A Realization of Measurable Sets as Limit Points
 
@@ -149,6 +157,10 @@
 - analysis。pp. 1–2, abstract and contents。
 - 邻近材料。Surveys BMO, John–Nirenberg, Campanato, Riesz-type, and vanishing function spaces and lists open questions.。
 - 适用范围。It is a survey rather than evidence for an ellipsoid implementation.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。This is a survey of John--Nirenberg-type spaces and open questions. It is contextual background without an imported ellipsoid or finite BMO certificate.。版本 arXiv:2108.01511v1, 3 Aug 2021。页码或卷页 65。 [主来源](https://arxiv.org/abs/2108.01511v1)
 
 ## Absolute Continuity of Non-Homogeneous Self-Similar Measures
 
@@ -193,6 +205,10 @@
 - 邻近材料。A 2026 preprint supplies an analytic proof that feasible Brascamp-Lieb and quiver data can be approximated by geometric data through a capacity/normalization argument.。
 - 适用范围。This is classical/quiver Brascamp-Lieb theory, not the N02 PL/BBL slice route; only selected proof pages were checked.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the analytic normalization construction on physical pp. 1–2 and 5, 9–10. Geometric approximation of classical and quiver Brascamp–Lieb data is outside the continuous marginal/slice and centered-ball interfaces.。版本 Mirei Watanabe, arXiv:2606.26500v1 (2026), 16-page preprint.。页码或卷页 16。 [主来源](https://arxiv.org/abs/2606.26500)
+
 ## An Application of the Supremum Cosine Angle Between Multiplication Invariant Spaces in L2(X;H)
 
 - 原件 661b8e849d063c676f8868fa3c185697e1835559d61198a7c2b5fa14a8ee5760。arXiv:2211.15238v1。物理页 1, 2。
@@ -221,12 +237,20 @@
 - 邻近材料。Obtains higher-order residue implications for two-variable Pick functions from asymptotic remainder assumptions.。
 - 适用范围。Complex-analysis boundary asymptotics do not supply an extreme-point construction.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Julia–Carathéodory result controls boundary asymptotics for two-variable Pick functions. Its operator-moment hypotheses do not produce an extreme-point construction or finite moment-program certificate.。版本 Pascoe, arXiv:1605.08707v1 (2016). published Proceedings of the Edinburgh Mathematical Society 61 (2018), 647–660, DOI 10.1017/S0013091517000396.。页码或卷页 12。 [主来源](https://doi.org/10.1017/S0013091517000396)
+
 ## An Infinitely Differentiable Function with Compact Support: Definition and Properties
 
 - 原件 16c61683cb2dc149b39ec669854cda49544bf8c2c2314b7a4983d909ed3a4d59。manuscript; publication/version not stated in consulted pp. 1-2。物理页 1, 2。
 - explicit smooth compactly supported functions。PDF pp. 1-2, stated construction problem.。
 - 邻近材料。Constructs the unique bump satisfying a dyadic self-similar derivative equation and records support, positivity, and dyadic rational-value properties.。
 - 适用范围。This construction does not supply a maximal or square-function estimate.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The dyadic self-similar bump construction establishes support, positivity and rational dyadic values. It gives no maximal-operator or square-function estimate without additional analysis.。版本 arXiv:1702.05442v1, 17 Feb 2017。页码或卷页 11。 [主来源](https://arxiv.org/abs/1702.05442v1)
 
 ## An invitation to harmonic analysis associated with semigroups of operators
 
@@ -249,6 +273,10 @@
 - 邻近材料。It studies generalized-resolvent analogues for Hilbert-space differential expressions with nonlinear Nevanlinna dependence on the spectral parameter.。
 - 适用范围。This overlaps the preceding specialized operator-relation literature but not the routed L2 Schur-test workflow.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The generalized-resolvent construction depends on Hilbert-space differential expressions and nonlinear Nevanlinna spectral dependence. It does not furnish an L2 spectral-parameter Schur test.。版本 Khrabustovskyi, arXiv:1305.4287v1 (18 May 2013).。页码或卷页 30。 [主来源](https://arxiv.org/abs/1305.4287)
+
 ## Analytic Automorphism Group and Similar Representation of Analytic Functions
 
 - 原件 af87a66372948cb1f9ebb39a273b8e610c45c1be1628b37c5147f6b443c94111。arXiv:2209.03852v4。物理页 1, 2。
@@ -270,12 +298,20 @@
 - 邻近材料。Characterizes the closure of I(BMO) in the Zygmund seminorm and studies related Zygmund measures and Sobolev intersections.。
 - 适用范围。The Zygmund function class is unrelated to Marcinkiewicz-Zygmund vector inequalities.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Zygmund-class distance to BMO primitives has no exact finite certificate or current maximal-operator dependency.。版本 Nicolau and Soler i Gibert, Journal of the London Mathematical Society 100 (2019).。页码或卷页 27。 [主来源](https://doi.org/10.1112/jlms.12267)
+
 ## Approximation of Generalized Poisson Integrals by Interpolation Trigonometric Polynomials
 
 - 原件 3052ab9d275f080a3c2394aa2fdd35c2ab50598ce3a5eb4b18bfc48fcd57bd4e。arXiv:2303.05568v2 (4 Oct 2023)。物理页 1, 2。
 - approximation of generalized Poisson integrals。Bilingual abstract and opening section, physical pp. 1–2。
 - 邻近材料。It gives asymptotically unimprovable interpolation Lebesgue-type inequalities and pointwise approximation bounds for generalized Poisson-integral classes in terms of best trigonometric approximation.。
 - 适用范围。This is an approximation-theory result; its Poisson terminology does not imply the routed gamma/Abel square-function method.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The interpolation inequalities apply to periodic generalized Poisson integrals and source-specific approximation classes. They do not establish the installed Poisson-Gamma Abel square-function claims.。版本 Serdyuk and Stepaniuk, arXiv:2303.05568v2 (2023). archived manuscript has 26 physical PDF pages.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2303.05568)
 
 ## Arguments of Zeros of Highly Log Concave Polynomials
 
@@ -302,6 +338,10 @@
 - 邻近材料。The paper connects the cross-entropy estimator with a zero-variance rare-event approximation for finite-state Markov chains and gives a sufficient condition for asymptotic optimality.。
 - 适用范围。It uses cross entropy as an importance-sampling tool, rather than proving an entropy chain rule.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 13-page PDF rechecked. The paper uses cross entropy for rare-event importance sampling of finite Markov chains and gives a sufficient asymptotic-optimality condition. It is not an entropy chain-rule proof or finite exact simulator certificate.。版本 arXiv:1003.1950v1, 9 Mar 2010. manuscript dated 20 Nov 2018。页码或卷页 13。 [主来源](https://arxiv.org/abs/1003.1950)
+
 ## Asymptotics of Solutions of Differential Equations with a Spectral Parameter
 
 - 原件 0413e4e85adafaee8bcfa203e792a6af4d9ece89a85d4003596a8a264bf6d240。arXiv:2204.07505v1 (17 Mar 2022)。物理页 1, 2。
@@ -309,12 +349,20 @@
 - 邻近材料。Constructs Birkhoff-type solutions for higher-order ODEs and first-order systems with a spectral parameter for direct and inverse spectral applications.。
 - 适用范围。No integral-kernel L2 estimate, weighting, or Schur-test constant is established.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Birkhoff-type spectral-parameter ODE asymptotics are a source-specific inverse-spectral construction, without a transferable finite kernel or Schur-test certificate.。版本 Yurko, arXiv:2204.07505v1 (2022-03-17)。页码或卷页 17。 [主来源](https://arxiv.org/abs/2204.07505)
+
 ## Attaining the Exponent 5/4 for the Sum-Product Problem in Finite Fields
 
 - 原件 0a37caf19167e76ad3fa7ca7f86eb56c89bddb9cee3a25dba6b03157b953ed2e。arXiv:2103.08252v3 (2 Apr 2021)。物理页 1, 2。
 - analysis。PDF pp. 1–2, abstract and finite-field sum-product setup。
 - 邻近材料。The source proves a finite-field sum-product lower bound with exponent 5/4 under the stated size restriction.。
 - 适用范围。Finite-field incidence/additive-combinatorics estimates are not a parameter-dependent oscillatory-integral remainder.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 11-page PDF rechecked. The finite-field sum-product exponent 5/4 uses the stated small-set regime and incidence/additive-combinatorics arguments. It does not yield a portable finite additive certificate under the existing integer-set interfaces.。版本 arXiv:2103.08252v3, 2 Apr 2021。页码或卷页 11。 [主来源](https://arxiv.org/abs/2103.08252)
 
 ## Automorphic Density Estimates and Optimal Approximation Exponents
 
@@ -351,6 +399,10 @@
 - 邻近材料。Uses atomic decompositions to obtain Hardy- and weak-Hardy-space boundedness of parameterized Marcinkiewicz integrals under Dini or Hormander-type kernel regularity.。
 - 适用范围。This is a scalar endpoint singular-integral result; it does not state a Marcinkiewicz-Zygmund vector-valued extension.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The variable-kernel Marcinkiewicz endpoint bounds use Hardy-space atoms and Dini or Hormander regularity. They do not supply a vector-valued or Euclidean-ball maximal-operator transfer.。版本 Li, arXiv:1711.09613v1 (2017).。页码或卷页 11。 [主来源](https://arxiv.org/abs/1711.09613)
+
 ## Bounds for anisotropic Carleson operators
 
 - 原件 a5e71d6462d19992fc37cf179ab4dd44d250ab6e9ae166c6df91187e470867c9。arXiv:1710.10962v1 (2017)。物理页 1, 2。
@@ -386,12 +438,20 @@
 - 邻近材料。Characterizes generalized John domains through higher-dimensional connectivity and bounded-turning properties under stated assumptions.。
 - 适用范围。The use of “John” is geometric-domain terminology, not the John–Löwner ellipsoid construction.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 15-page PDF rechecked. It characterizes generalized John domains through homological bounded turning under stated geometric assumptions. It does not concern the John–Löwner ellipsoid construction.。版本 arXiv:1710.02050v4, 31 Aug 2022。页码或卷页 15。 [主来源](https://arxiv.org/abs/1710.02050)
+
 ## Classical and uniform exponents of multiplicative p-adic approximation
 
 - 原件 207cc255a616a182978b2f0594ea2dabdef0bffddec33180f00afba118b3d384。arXiv:2105.11779v1 (2021)。物理页 1, 2。
 - number theory。pp. 1-2, abstract and definitions。
 - 邻近材料。Studies classical, multiplicative, and uniform irrationality exponents for p-adic numbers, including their attainable ratio range.。
 - 适用范围。It has no direct van der Corput or geometric-remainder interface.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The p-adic multiplicative irrationality exponents and their attainable ratios concern a distinct local-field approximation problem.。版本 Bugeaud, arXiv:2105.11779v1 (2021).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2105.11779)
 
 ## Classical Discrete Operators on Variable ell-p(Z) Spaces
 
@@ -428,12 +488,20 @@
 - 邻近材料。It proposes polyconvolution associated with the Kontorovich–Lebedev transform and Fourier integrals, stating a Watson-type transform, L2 unitarity/inversion, Plancherel-type results, and weighted Lp inequalities.。
 - 适用范围。Its integral-transform theory is not a Poisson–Gamma Abel square-function result; theorem conditions were not inferred past the abstract.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Kontorovich-Lebedev and Fourier polyconvolution construction has transform-specific function-space assumptions. It is not a certified instance of the installed Poisson-Gamma square-function methods.。版本 Tuan, arXiv:2503.10243v1 (2025). archived manuscript has 16 physical PDF pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/2503.10243)
+
 ## Compositional statistical mechanics, entropy and variational inference
 
 - 原件 1d7e429904e88c5ec45e35c3d1fc8134f75f73efc38705096cb7611e37e902b4。arXiv:2403.16104v1 (24 Mar 2024; dated 26 Mar 2024)。物理页 1, 2。
 - categorical statistical mechanics。Abstract and opening section, physical pp. 1–2。
 - 邻近材料。This SYCO contribution surveys a compositional/category-theoretic formulation of rigorous statistical mechanics using measurable maps and Markov kernels, including Gibbs phases as invariants of poset representations.。
 - 适用范围。It is a conceptual survey/proceedings manuscript, not a bounded operational entropy-chain method.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The categorical statistical-mechanics survey gives no bounded operational entropy-chain certificate under current skills.。版本 Sergeant-Perthuis, arXiv:2403.16104v1 (2024-03-24)。页码或卷页 29。 [主来源](https://arxiv.org/abs/2403.16104)
 
 ## Conformal Weldings in the Loewner Equation and Weil–Petersson Quasislit-Disks
 
@@ -484,6 +552,10 @@
 - 邻近材料。Constructs counterexamples showing several one-tree potential-energy estimates fail on a bi-tree, while recording a weaker surrogate maximum principle on bi-trees.。
 - 适用范围。The objects are potential-theoretic product trees, not the finite directional-capture structure of G03; the counterexamples should not be transferred without a mapping.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Constructs failures of one-tree potential estimates on bi-trees and gives a weaker maximum-principle surrogate. The counterexamples depend on the bi-tree model and do not instantiate an installed tree certificate.。版本 Mozolyako and Volberg, archived arXiv:2109.00021v2.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2109.00021)
+
 ## Diophantine exponents for mildly restricted approximation
 
 - 原件 4155fd2a7d9c6d0b982de5964a4caeb8f0adbb601bbb541efa015725f17bdd82。arXiv:0709.0854v1 (2007)。物理页 1, 2。
@@ -491,12 +563,20 @@
 - 邻近材料。Studies spectra and Hausdorff dimensions for Diophantine exponents when denominator vectors are restricted to rectangular cones.。
 - 适用范围。This approximation problem is not an oscillatory-integral remainder method.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The paper studies spectra and Hausdorff dimensions of Diophantine exponents under rectangular-cone restrictions. It does not supply an oscillatory-integral remainder or integer-linear-form certificate.。版本 Bugeaud–Kristensen, arXiv:0709.0854v1 (2007). published Arkiv för Matematik 47 (2009), 243–266, DOI 10.1007/s11512-008-0074-0.。页码或卷页 20。 [主来源](https://doi.org/10.1007/s11512-008-0074-0)
+
 ## Directional Differentiability of the Generalized Metric Projection in Banach Spaces
 
 - 原件 31004a952c4b82f627db3c97b69f0aa5ce7eb4bf3efa788190fc9fda34d8a262。2023 manuscript。物理页 1, 2。
 - Banach-space generalized metric projection。PDF pp. 1–2。
 - 邻近材料。Gives directional-derivative representations of Alber’s generalized projection for balls, cones/subspaces, and cylinders in uniformly convex and smooth Banach spaces.。
 - 适用范围。The results depend on those geometry and set-class assumptions.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The directional generalized-projection formulas require uniformly convex and uniformly smooth Banach geometry and the displayed constraint classes.。版本 Li, arXiv:2311.01561v1, 2 November 2023.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2311.01561)
 
 ## Discrete Nonlinear Hölder–Brascamp–Lieb Inequalities: a Local Approach
 
@@ -515,6 +595,10 @@
 - analysis。PDF pp. 1–2, publication metadata and abstract。
 - 邻近材料。The published article classifies Hahn and dual-Hahn polynomial recurrence pairings and discusses finite-oscillator applications.。
 - 适用范围。Orthogonal-polynomial recurrences are not, without additional analysis, a uniform stationary-phase remainder result.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Hahn and Racah recurrence classifications construct finite oscillators but do not give a routed exact recurrence certificate for the current skills.。版本 Oste and Van der Jeugt, SIGMA 12 (2016), 003.。页码或卷页 27。 [主来源](https://doi.org/10.3842/SIGMA.2016.003)
 
 ## Dressing for Generalised Linear Hamiltonian Systems Depending Rationally on the Spectral Parameter and Some Applications
 
@@ -537,6 +621,10 @@
 - 邻近材料。Defines and studies dual, tight, and Parseval J-frames compatible with an indefinite inner product.。
 - 适用范围。Frame duality in Krein spaces is not a convex-extreme-point technique.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Dual and Parseval J-frames are defined for Krein spaces with an indefinite inner product. This is outside the existing convex-extreme-point and finite certificate interfaces.。版本 Giribet, arXiv:1703.03660v1 (10 Mar 2017).。页码或卷页 19。 [主来源](https://arxiv.org/abs/1703.03660)
+
 ## Dynamical entropy of probability measures on infinite product spaces
 
 - 原件 aeb02eb29c6b168c4059d1592de589d6f9121b93bbfbb8f1a8f68fe21eb95418。arXiv:2110.01541v4 (28 Oct 2024)。物理页 1, 2。
@@ -557,6 +645,10 @@
 - eigenfunction expansions with nonlinear spectral parameter。Abstract and introduction, physical pp. 1–2。
 - 邻近材料。It obtains eigenfunction expansions for operator differential equations with nonlinear Nevanlinna spectral dependence and uses generalized resolvent/Weyl-type operator functions.。
 - 适用范围。The abstract supplies no reusable L2 Schur-test estimate; use would require the paper’s full operator hypotheses.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The eigenfunction expansions assume nonlinear Nevanlinna spectral dependence and generalized-resolvent structure. The inspected work supplies no standalone L2 Schur-test bound.。版本 Khrabustovskyi, arXiv:1307.5460v1 (2013).。页码或卷页 25。 [主来源](https://arxiv.org/abs/1307.5460)
 
 ## Eigenfunctions Expansion for Discrete Symplectic Systems with General Linear Dependence on Spectral Parameter
 
@@ -596,6 +688,10 @@
 - 邻近材料。Establishes stated Markov-p-convexity and sharpness ranges for graded nilpotent/Carnot groups, yielding non-bi-Lipschitz embedding consequences.。
 - 适用范围。Metric embedding theory is outside convex-hull extreme-point scope.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Proves Markov-p-convexity and sharp nonembedding ranges for specified graded nilpotent and Carnot groups. The metric group and Markov-convexity setup has no current finite certificate contract.。版本 Gartland, Journal of Functional Analysis 279 (2020), 108697, DOI 10.1016/j.jfa.2020.108697. archived arXiv:1909.12399.。页码或卷页 36。 [主来源](https://doi.org/10.1016/j.jfa.2020.108697)
+
 ## Euclidean Forward-Reverse Brascamp-Lieb Inequalities: Finiteness, Structure and Extremals
 
 - 原件 04ee5556099890e4d62667f76295918175fb985c1b5b193db6926afe3f67cb8f。arXiv:1907.12723v2 (29 Aug 2019)。物理页 1, 2。
@@ -627,6 +723,10 @@
 - positive eigenfunctions for fractional evolution equations。pp. 1–2, abstract and introduction。
 - 邻近材料。Uses compact Mittag–Leffler operator families, a positive cone, and a Birkhoff–Kellogg theorem to obtain positive mild eigenpairs under stated conditions.。
 - 适用范围。Fractional evolution/Perron-type existence is not a convex-hull method.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The positive eigenpair theorem assumes a compact positive semigroup, a Banach lattice, a Caratheodory nonlinearity and a nonlocal condition. It is a fractional evolution existence result without a reusable finite certificate here.。版本 arXiv:2605.01059v2, 12 May 2026。页码或卷页 14。 [主来源](https://arxiv.org/abs/2605.01059v2)
 
 ## Exponent-one Blockers and a Mordell-Weil Construction of Euler Bricks
 
@@ -667,12 +767,20 @@
 - 邻近材料。It characterizes quasi-extreme contractive Drury–Arveson multipliers and states that they are extreme points of the multiplier-algebra unit ball.。
 - 适用范围。Extreme-point structure supplies neither a quantitative deficit nor distance-to-extremizer stability estimate.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The quasi-extreme multiplier characterization belongs to Drury–Arveson multiplier theory and has no active route in this repository.。版本 Jury and Martin, Proceedings of the American Mathematical Society 146 (2018), 4501–4515. local arXiv:1608.04327v1.。页码或卷页 17。 [主来源](https://doi.org/10.1090/PROC/14062)
+
 ## Extremal of Log Sobolev Inequality and W Entropy on Noncompact Manifolds
 
 - 原件 1142e2f5889f14f1a7bdc275077eaef7df6b1091eeff4f35d8e729e64d9e53d3。arXiv:1105.1544v1 (8 May 2011)。物理页 1, 4, 15。
 - existence of log-Sobolev extremals on noncompact manifolds。Abstract, Theorem 1.1, and existence proof conclusion, PDF pp. 1, 4, 15。
 - 邻近材料。For complete connected noncompact manifolds with bounded geometry, it states existence of a smooth log-Sobolev extremal under λ<λ∞ and nonexistence phenomena when the condition fails.。
 - 适用范围。It addresses existence and decay under geometry-at-infinity assumptions, not a quantitative deficit-to-distance stability theorem.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Existence and nonexistence of log-Sobolev extremals require complete noncompact manifolds with bounded geometry and a condition at infinity. These geometry and compactness hypotheses are outside present finite entropy tools.。版本 Zhang, Journal of Functional Analysis 263 (2012), 2051–2101, DOI 10.1016/j.jfa.2012.07.005. archived arXiv:1105.1544v1.。页码或卷页 44。 [主来源](https://doi.org/10.1016/j.jfa.2012.07.005)
 
 ## Extremals for alpha-Strichartz inequalities
 
@@ -736,6 +844,10 @@
 - analysis; median maximal operators。pp. 1–2, abstract, introduction, and median definition。
 - 邻近材料。Defines fractional medians and associated maximal operators using rearrangements, with mapping properties and a BV-to-L^{n/(n-1),1} application.。
 - 适用范围。Median-based maximal operators are not maximal partial sums, and no Menshov–Rademacher transfer was established.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the fractional-median definition and stated mapping properties on physical pp. 1–2. Rearrangement-defined median maximal operators do not provide a centered Euclidean-ball average or finite atom certificate.。版本 Yohei Tsutsui, arXiv:2407.17700v1 (25 July 2024), 13-page preprint.。页码或卷页 13。 [主来源](https://arxiv.org/abs/2407.17700)
 
 ## Frames on Krein Spaces
 
@@ -806,6 +918,10 @@
 - symbolic dynamics and Gibbs property。Abstract and §1, physical pp. 1–2。
 - 邻近材料。For hereditary closures of B-free subshifts, the manuscript characterizes when the maximal-entropy measure has the Gibbs property in terms of atomicity of the Mirsky measure and records a tautness consequence.。
 - 适用范围。It concerns topological/dynamical entropy, not an entropy chain-rule calculation.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The source studies Gibbs properties of maximal-entropy measures for hereditary B-free subshifts. Its entropy notion and dynamical model do not supply a maximal-average or Euclidean-ball certificate.。版本 Kułaga-Przymus--Lemańczyk, arXiv:2004.07643v2 (15 March 2024).。页码或卷页 19。 [主来源](https://arxiv.org/abs/2004.07643)
 
 ## Higher Moments of the Pair Correlation Function for Sato-Tate Sequences
 
@@ -878,6 +994,10 @@
 - 邻近材料。Proves a weak-integral version of analytic-family interpolation for multilinear operators on metric measure spaces.。
 - 适用范围。It concerns operator-norm interpolation, not measurable selection.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The analytic-family multilinear interpolation theorem has operator-family and metric-measure hypotheses. It is distinct from measurable selection and no finite verifier follows from the reviewed setup.。版本 arXiv:2107.00290v2, 18 Jan 2022。页码或卷页 19。 [主来源](https://arxiv.org/abs/2107.00290v2)
+
 ## Invariant Subspaces of Analytic Perturbations
 
 - 原件 882d8717f80be0a2e8fe50281dff5d4715146a816d8049bf8fc5be66e3b72359。arXiv:2107.05052v1 (11 Jul 2021)。物理页 1, 2。
@@ -891,6 +1011,10 @@
 - inverse Sturm-Liouville spectral data。physical pp. 1-2, Abstract and introduction。
 - 邻近材料。Uses one spectrum plus a sequence of signs to state uniqueness, reconstruction, and solvability conditions for a Sturm-Liouville inverse problem with a parameter-dependent boundary condition.。
 - 适用范围。It is an inverse boundary-value problem, not an L2 spectral-parameter Schur estimate.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The inverse Sturm–Liouville reconstruction uses non-separated spectral-parameter boundary conditions and prescribed spectral data.。版本 Nabiev, arXiv:1903.05338v1, 13 March 2019.。页码或卷页 15。 [主来源](https://arxiv.org/abs/1903.05338)
 
 ## Inverse Spectral Problems for Tridiagonal N by N Complex Hamiltonians
 
@@ -906,12 +1030,20 @@
 - 邻近材料。Derives estimates for iterated commutators of multilinear maximal square functions with Lipschitz symbols under Dini-type kernel assumptions.。
 - 适用范围。Multilinear commutator bounds are not the LPR inequality itself.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the published abstract and introductory hypotheses on physical pp. 1–2. Multilinear maximal-square-function commutators with Dini kernels and Lipschitz symbols provide no finite centered-ball component.。版本 Si–Xue–Zhang, Taiwanese Journal of Mathematics 24 (2020), 1117–1138, DOI 10.11650/tjm/200101. local copy has 22 physical pages.。页码或卷页 22。 [主来源](https://doi.org/10.11650/tjm/200101)
+
 ## J-Frame Sequences in Krein Space
 
 - 原件 0d59d37c7127deba836a40746f69021e21d6b63f152c30f09b3335fac8d1f378。arXiv:1609.08658v1 (27 Sep 2016)。物理页 1, 2。
 - projected J-frames in Krein spaces。pp. 1–2, abstract and introduction。
 - 邻近材料。Gives conditions under which projections of a J-frame remain J-frames and defines J-frame sequences.。
 - 适用范围。No bounded convex-set/extreme-point reduction is supplied.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The projected J-frame conditions and J-frame sequences are Krein-space statements. They do not yield a bounded convex-set or extreme-point reduction.。版本 Karmakar, arXiv:1609.08658v1 (27 Sep 2016).。页码或卷页 11。 [主来源](https://arxiv.org/abs/1609.08658)
 
 ## J-fusion frame for Krein spaces
 
@@ -926,6 +1058,10 @@
 - generalized Schur polynomials and orthogonal polynomials。physical pp. 1-2, Abstract and formula setup。
 - 邻近材料。Extends Jacobi-Trudy and Giambelli determinant formulas to generalized Schur polynomials associated with a sequence of one-variable orthogonal polynomials.。
 - 适用范围。Its Schur terminology is combinatorial/algebraic, unrelated to Schur tests for L2 operator bounds.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Jacobi–Trudy and Giambelli formulas are for generalized Schur polynomials from orthogonal-polynomial sequences. Their Schur terminology does not provide an L2 Schur-test interface.。版本 Sergeev, arXiv:0905.2557v2 (10 Jun 2009).。页码或卷页 9。 [主来源](https://arxiv.org/abs/0905.2557)
 
 ## John–Nirenberg Inequalities for Parabolic BMO
 
@@ -961,6 +1097,10 @@
 - analysis。pp. 1–2, abstract and introduction。
 - 邻近材料。Establishes equivalences among the John-domain property, Korn inequalities, and divergence solvability for domains satisfying a separation property.。
 - 适用范围。The result concerns domain geometry under a separation condition, not John–Löwner ellipsoids.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 20-page PDF rechecked. The theorem equates John-domain geometry, Korn inequalities, and divergence solvability under a separation property. This domain notion of John is unrelated to the current John–Löwner ellipsoid certificate contract.。版本 arXiv:1603.01047v2, 20 Jun 2017。页码或卷页 20。 [主来源](https://arxiv.org/abs/1603.01047)
 
 ## Las funciones booleanas y el lema de Bonami
 
@@ -1018,12 +1158,20 @@
 - 邻近材料。Constructs multislice chordal Loewner chains with prescribed boundary attraction points using close-to-convex functions and harmonic measure.。
 - 适用范围。The paper is conformal mapping theory, not a Löwner-ellipsoid dependency; construction details were not proof-audited.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 58-page PDF rechecked. It constructs multi-slit chordal Loewner chains from close-to-convex functions and harmonic measure. The conformal-mapping construction is not a Löwner-ellipsoid dependency or finite certificate.。版本 arXiv:2606.15990v1, 14 Jun 2026。页码或卷页 58。 [主来源](https://arxiv.org/abs/2606.15990)
+
 ## Loewner Functions for Bilinear Systems
 
 - 原件 2d005e2e696e97051531fc90f5e7c35b9fa7ef875ef963ba7c21a0a5bcc97121。2023 manuscript PDF; no preprint identifier visible on p. 1。物理页 1, 2。
 - analysis。pp. 1–2, abstract and introduction。
 - 邻近材料。Builds Loewner-function model-reduction machinery for bilinear systems and compares it with interpolatory bilinear frameworks.。
 - 适用范围。This systems-theory Loewner framework is distinct from the Löwner ellipsoid.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The bilinear Loewner construction depends on transfer data, truncation, and model-equivalence hypotheses outside the installed finite certificates.。版本 Kergus, Gosea, Petreczky, arXiv:2311.06125v1, 10 November 2023.。页码或卷页 14。 [主来源](https://arxiv.org/abs/2311.06125)
 
 ## Log-concavity and log-convexity of series containing multiple Pochhammer symbols
 
@@ -1147,6 +1295,10 @@
 - 邻近材料。Proves an Lp sampling inequality for generalized nonnegative algebraic polynomials with restricted zeros on an arc, with a constant independent of the arc and sampling parameters.。
 - 适用范围。This is a scalar polynomial discretization inequality, not a vector-valued operator extension with randomized norm comparison.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。States an Lp sampling inequality for generalized nonnegative algebraic polynomials on a circular arc under restricted-zero assumptions. The statement does not give an exact coefficient or sampling certificate usable by installed skills.。版本 Kobindarajah, International Journal of Science and Research 10 (2021), local five-page article.。页码或卷页 5。 [主来源](https://www.ijsr.net/archive/v10i1/SR21104231232.pdf)
+
 ## Maximal Ergodic Theorems for Operators with Finite Peripheral Spectrum
 
 - 原件 e0c9430fc19335c0580da11b567685d752510ef46e7d967d7036127641522db2。manuscript (2026); publication/version not stated in consulted pp. 1-2。物理页 1, 2。
@@ -1168,6 +1320,10 @@
 - 邻近材料。It studies ideals and maximal ideals of the ring of real measurable functions and associated measurable-space reconstruction properties.。
 - 适用范围。Algebraic ideals of measurable functions do not supply a measurable-selection theorem.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the abstract and measurable-function ring definitions on physical pp. 1–2. Algebraic maximal ideals do not provide a measurable-selection, maximal-operator, or Euclidean-ball calculation.。版本 Estaji–Dargahdam–Yousefpour, arXiv:1803.06271v1 (16 March 2018), 17-page preprint.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1803.06271)
+
 ## Maximal surface area of a convex set in R^n with respect to log-concave rotation invariant measures
 
 - 原件 7dccc2305656ef73f191864235dac9f7865c364ad8b6d91b45339e66a333fe37。arXiv:1308.4202v2 (2014)。物理页 1, 2。
@@ -1175,12 +1331,20 @@
 - 邻近材料。Relates maximal convex-set Minkowski surface area under rotation-invariant log-concave measures to radial mean and variance.。
 - 适用范围。It is a geometric perimeter problem rather than a marginal-integral inequality.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The source bounds Minkowski surface area of convex sets for rotation-invariant log-concave measures. Surface-area asymptotics are not a centered-ball maximal average or level-set-volume tool.。版本 Livshyts, arXiv:1308.4202v2 (5 September 2014).。页码或卷页 26。 [主来源](https://arxiv.org/abs/1308.4202)
+
 ## Maximal surface area of polytopes with respect to log-concave rotation invariant measures
 
 - 原件 85c26d63539cab85afef1013c5b780530cbe936a689b8870e909c578b3688af2。arXiv:1409.4452v1 (2014)。物理页 1, 2。
 - analysis。pp. 1-2, abstract and introduction。
 - 邻近材料。Gives facet-count dependent upper and near-matching lower bounds for surface area of polytopes under radial log-concave measures.。
 - 适用范围。This is a convex-geometric perimeter estimate, not a PL/BBL assertion.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The paper studies log-concave rotational surface area of polytopes by facet count. It offers no centered Euclidean-ball maximal or finite-volume certificate.。版本 Livshyts, arXiv:1409.4452v1 (15 September 2014).。页码或卷页 16。 [主来源](https://arxiv.org/abs/1409.4452)
 
 ## Measurability of Functions Mapping a Charge Space into a Uniform Space
 
@@ -1268,6 +1432,10 @@
 - 邻近材料。A 2026 preprint establishes a mixed-norm quadrilinear inequality via restricted weak type and a tensor-product transference principle, and relates a broader conjecture to Kakeya.。
 - 适用范围。Mixed norms have no classical Brascamp-Lieb characterization and are outside N02's PL/BBL scope; only cited proof sections were read.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The source establishes mixed-norm Brascamp--Lieb regimes and their Kakeya connections. It provides no finite centered-ball maximal operator component.。版本 Zhang, arXiv:2608.17952v2 (18 August 2026).。页码或卷页 17。 [主来源](https://arxiv.org/abs/2608.17952)
+
 ## Multifractal Analysis of the Convergence Exponent in Continued Fractions
 
 - 原件 d6f334a047e74bf83bb8ef236cc353d80c439b8db8bf5792aec6e68de01d32e6。author manuscript dated 2019; no preprint identifier visible on inspected first page。物理页 1, 2。
@@ -1296,6 +1464,10 @@
 - 邻近材料。The paper derives affine Pólya–Szegö and sharp affine Sobolev inequalities, specifies equality families involving translations and invertible linear maps, and develops a BV affine-Sobolev stability route.。
 - 适用范围。Its affine energy, BV regularity, and geometric distances are specialized; importing its estimates requires the exact stated hypotheses and its cited centroid/projection stability inputs.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The affine Pólya–Szegö and affine Sobolev stability statements require the source’s BV affine energy, equality family, and geometric distance hypotheses. No portable finite certificate was isolated.。版本 Nguyen, arXiv:1506.07335v3 (4 Aug 2016).。页码或卷页 29。 [主来源](https://arxiv.org/abs/1506.07335)
+
 ## New concavity and convexity results for symmetric polynomials and their ratios
 
 - 原件 62a8595814fb94678d4895cf514ec30dd127bac0480c0d917f3dfe12de9aeaeb。arXiv:1803.10141v1 (2018)。物理页 1, 2。
@@ -1316,6 +1488,10 @@
 - analysis。pp. 1–2, abstract and introduction。
 - 邻近材料。Defines a John–Nirenberg–Campanato-type function space and gives equivalent maximal-function and commutator characterizations.。
 - 适用范围。This is harmonic-analysis terminology rather than John-domain or Löwner-ellipsoid geometry.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The paper introduces John--Nirenberg--Campanato spaces and characterizes a special case through maximal functions and commutators. It does not give a centered Euclidean-ball weak endpoint or finite receiver-volume method.。版本 Hu--Tao--Yang, arXiv:2207.00917v1 (2 July 2022).。页码或卷页 32。 [主来源](https://arxiv.org/abs/2207.00917)
 
 ## Non-Commutative Measure Theory: Henkin and Analytic Functionals on C*-Algebras
 
@@ -1338,12 +1514,20 @@
 - 邻近材料。Gives analytic parameter log-concavity/log-convexity results and Turanian bounds for the normalized incomplete beta function.。
 - 适用范围。It concerns a special-function parameter family, not log-concave marginal integration.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The parameter log-concavity, log-convexity, and Turanian inequalities concern a normalized incomplete-beta family. They do not provide log-concave marginal integration in the installed tools.。版本 Karp, arXiv:1509.05120v1 (2015).。页码或卷页 17。 [主来源](https://arxiv.org/abs/1509.05120)
+
 ## On a Complex-analytic Approach to Stationary Measures on S1 with Respect to the Action of PSU(1,1)
 
 - 原件 21071ec2fb7fd3edd374460a6c327e1170f91286acd6fbcd29deb8622eb5b5dc。arXiv:2403.11065v2。物理页 1, 2。
 - stationary measures and complex analysis。PDF pp. 1–2。
 - 邻近材料。Uses Cauchy transforms and generalized analytic continuation to classify stationary measures for the stated Mobius action.。
 - 适用范围。It is limited to circle dynamics and Fuchsian-group hypotheses.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The complex-analytic classification of stationary measures for PSU(1,1) actions has model-specific hypotheses and no active installed dependency.。版本 Kosenko, arXiv:2403.11065v2, 17 April 2025.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2403.11065)
 
 ## On a Criterion of Uniform Distribution
 
@@ -1436,6 +1620,10 @@
 - 邻近材料。Studies maximal convolutions by dilations of compactly supported measures, adding endpoint and local Lp-Lq results and tracking Frostman growth.。
 - 适用范围。This is a dilation maximal theorem, not the interval Littlewood-Paley square-function framework.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The preprint proves endpoint and local bounds for dilation maximal operators under Fourier-decay and Frostman hypotheses. Its measure class and L^p-to-L^q conclusions do not yield a finite centered-ball weak-type certificate.。版本 Ham--Kah--Lee--Li, arXiv:2602.03465v1 (3 February 2026).。页码或卷页 25。 [主来源](https://arxiv.org/abs/2602.03465)
+
 ## On Separation of Level Sets for a Pair of Quadratic Functions
 
 - 原件 d13f2d85764ea8e2b582f292a2b9977c16bbefefa45175670bd15148ea068731。arXiv:2012.10308v2 (2021-01-13)。物理页 1, 2。
@@ -1449,6 +1637,10 @@
 - gamma and zeta factorial-series expansions。Abstract and introduction, physical pp. 1–2。
 - 邻近材料。It develops falling-factorial expansions for Euler’s gamma and the Riemann zeta function using Faà di Bruno, Bell/potential/Mittag-Leffler polynomials and special-number identities, with convergence-rate analysis.。
 - 适用范围。These are series-expansion techniques, not the Poisson/Gamma/Abel square-function method of the routed skill.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Develops falling-factorial expansions for the Euler Gamma function and zeta function. It studies the Gamma function rather than a linear form in Euler–Mascheroni constant, and no certified gamma-constant enclosure follows from the displayed expansions.。版本 Rządkowski, Journal of Computational and Applied Mathematics 236 (2012), 3710–3719, DOI 10.1016/j.cam.2011.08.020. archived arXiv:1007.1955v2.。页码或卷页 15。 [主来源](https://doi.org/10.1016/j.cam.2011.08.020)
 
 ## On the Analytic Wavelet Transform
 
@@ -1470,6 +1662,10 @@
 - existence of positive-definite extremal functions。Abstract and introduction, PDF pp. 1–2。
 - 邻近材料。For a locally compact Abelian group and closed finite-measure Ω, it states existence of an extremal positive-definite function for the Delsarte problem.。
 - 适用范围。Existence under closed-Ω assumptions does not give a quantitative stability estimate or identify near-extremizers.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。It proves existence of Delsarte extremizers under closed finite-measure support assumptions. It provides no quantitative stability or finite certificate for an installed route.。版本 Ramabulana, arXiv:2407.04410v5, 2024。页码或卷页 11。 [主来源](https://arxiv.org/abs/2407.04410)
 
 ## On the Existence of Finite Critical Trajectories in a Family of Quadratic Differentials
 
@@ -1556,6 +1752,10 @@
 - 邻近材料。Establishes stated weighted compactness for commutators of a Schrodinger Littlewood-Paley g function and semigroup maximal function.。
 - 适用范围。It relies on Schrodinger potential and specialized weight/CMO classes, beyond the LPR interval setting.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the Schrödinger square-function definition and compactness hypotheses on physical pp. 1–2. Its potential, weighted CMO and semigroup assumptions prevent a direct use in the Euclidean-ball or interval-projection skills.。版本 Wang–Xue–Zhang, arXiv:2205.01964v1 (4 May 2022), 16-page preprint.。页码或卷页 16。 [主来源](https://arxiv.org/abs/2205.01964)
+
 ## Operator convexity in Krein spaces
 
 - 原件 450c1548496c5e64e67d062853fc17cc0e1d7f310eca315ad742d92dccd9f4ae。arXiv:1401.3238v1 (14 Jan 2014)。物理页 1, 2。
@@ -1590,6 +1790,10 @@
 - analysis。PDF pp. 1–2, abstract and elliptic-curve construction。
 - 邻近材料。The paper attaches an elliptic curve to a Pythagorean pair and studies double and quadratic pythapotence through ranks.。
 - 适用范围。This arithmetic-geometry construction has no stated oscillatory-integral or phase-remainder content.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The source connects pythagorean pairs to elliptic-curve ranks and pythapotence. It has no stated oscillatory-integral or phase-remainder interface.。版本 Halbeisen and Hungerbühler, Journal of Number Theory 233 (2022), 467–480. archived arXiv:2101.08163v1.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2101.08163)
 
 ## Parabolic John–Nirenberg Spaces with Time Lag
 
@@ -1644,6 +1848,10 @@
 - 邻近材料。Characterizes a uniform J-Parseval fusion-frame case and constructs new J-tight fusion frames.。
 - 适用范围。The source’s indefinite-frame setting is outside the target convex-hull method.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。J-fusion frames require an indefinite Krein-space decomposition and do not yield the finite Hilbert-space convex or frame certificate routes.。版本 Karmakar, Hossein and Paul, Advances in Operator Theory 2 (2017), 215-227.。页码或卷页 15。 [主来源](https://doi.org/10.22034/aot.1612-1070)
+
 ## Quadratic Conservation Laws and Collineations: A Discussion
 
 - 原件 70ed78025ff8d58e7d2c677b0d09aca113e8c41cdfc1112209f34e7a47af2c4f。arXiv:1807.09721v1 (2018-07-25)。物理页 1, 2。
@@ -1657,6 +1865,10 @@
 - quantum fidelity in Krein and S-spaces。pp. 1–2, contents and introduction locator。
 - 邻近材料。Develops proposed fidelity notions for J-quantum states and S-spaces, including Uhlmann-type analogues according to the contents.。
 - 适用范围。Opening pages do not establish a connection to convex-hull algorithms; the source is an indefinite-quantum-information manuscript.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 29-page PDF rechecked. The manuscript defines fidelity for Krein and S-space quantum states and lists Uhlmann-type results. Indefinite quantum-state hypotheses and channels have no verified interface with the finite convex or operator certificates currently installed.。版本 arXiv:2606.09939v2, 30 Jun 2026。页码或卷页 29。 [主来源](https://arxiv.org/abs/2606.09939)
 
 ## Quiver Brascamp–Lieb Inequalities
 
@@ -1675,6 +1887,10 @@
 - clone Schur functions and random Fibonacci words。physical pp. 1-2, Abstract and introduction。
 - 邻近材料。Characterizes Fibonacci-positive specializations of clone Schur functions and links them with total positivity, Stieltjes moment sequences, set partitions, and orthogonal polynomials.。
 - 适用范围。The word “Schur” denotes symmetric-function theory rather than the Schur test; no relevant L2 spectral-parameter operator estimate follows.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Clone Schur functions, Young-Fibonacci coherent measures and their asymptotics are specialized representation-probability constructions. No finite certificate interface was identified.。版本 Petrov and Scott, Forum of Mathematics, Sigma 14 (2026), e15. archived copy matches arXiv:2412.21126v2 and has 92 physical PDF pages.。页码或卷页 92。 [主来源](https://doi.org/10.1017/fms.2025.10165)
 
 ## Real Analyticity of Composition Is Shy
 
@@ -1696,6 +1912,10 @@
 - analysis。pp. 1-2, abstract and Theorem 1。
 - 邻近材料。Defines a lattice-regularized Brascamp-Lieb constant and identifies its polynomial growth rate from dimension deficits, with a multilinear Kakeya application.。
 - 适用范围。Regularized classical Brascamp-Lieb data are distinct from the current PL/BBL slice conditions.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the abstract, Brascamp–Lieb data definition and Theorem 1. This is a lattice-regularized classical Brascamp–Lieb and multilinear Kakeya framework. It has no certified centered-ball maximal, finite receiver-volume, or current skill interface.。版本 Dominique Maldague, arXiv:1904.06450v4 (5 February 2021), 18-page preprint.。页码或卷页 18。 [主来源](https://arxiv.org/abs/1904.06450)
 
 ## Relations of the spaces A^p(Ω) and C^p(∂Ω)
 
@@ -1732,12 +1952,20 @@
 - 邻近材料。States sharp Poincaré and Poincaré–Sobolev ranges on bounded John domains for Choquet–Lorentz integrals.。
 - 适用范围。It proves analytic inequalities on a pre-assumed John domain, not a John–Löwner ellipsoid result.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Choquet-Lorentz Poincare-Sobolev inequalities use Hausdorff contents on bounded John domains. Their geometric hypotheses and capacities do not furnish a certificate for the installed finite tools.。版本 Huang, Cheng and Xu, arXiv:2311.15224v4 (2024). archived manuscript has 23 physical PDF pages.。页码或卷页 23。 [主来源](https://arxiv.org/abs/2311.15224)
+
 ## Sharp Results in the Integral-Form John–Nirenberg Inequality
 
 - 原件 08513c2ea20beee2a1e29afd2be9f5541b125a13600c8cbd5a94c09f50df00f1。arXiv:0709.4332v2 (8 Oct 2011)。物理页 1, 2。
 - analysis。pp. 1–2, abstract and introduction。
 - 邻近材料。Uses explicit Bellman functions to obtain sharp constants and validity ranges for an integral-form BMO John–Nirenberg inequality.。
 - 适用范围。It is a BMO Bellman-function result rather than a John–Löwner ellipsoid method.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 37-page PDF rechecked. Its abstract and main-results section derive sharp integral-form BMO John–Nirenberg constants through explicit Bellman functions. Those BMO mean-oscillation hypotheses do not provide a John–Löwner ellipsoid or finite certificate transfer.。版本 arXiv:0709.4332v2, 8 Oct 2011。页码或卷页 37。 [主来源](https://arxiv.org/abs/0709.4332)
 
 ## Similarity-Sensitive Entropy under Representation Change and Inference
 
@@ -1752,6 +1980,10 @@
 - maximal approximation by Taylor partial sums。physical pp. 1-2, Abstract and Taylor-series setup。
 - 邻近材料。Investigates simultaneous-maximal approximation properties of Taylor partial sums for functions analytic on a disk.。
 - 适用范围。Analytic Taylor remainder approximation is not an orthogonal-series maximal partial-sum estimate with Menshov-Rademacher logarithmic loss.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the published abstract and Taylor-series setup on physical pp. 1–2. Simultaneous maximal approximation of analytic Taylor partial sums has no transfer to Euclidean-ball maximal averages or an existing finite geometric certificate.。版本 Israfilov–Celik–Dilsizoglu, Proceedings of the Institute of Mathematics and Mechanics 48(2) (2022), 274–284, DOI 10.30546/2409-4994.48.2.2022.274. local copy has 11 physical pages.。页码或卷页 11。 [主来源](https://doi.org/10.30546/2409-4994.48.2.2022.274)
 
 ## Singular Brascamp-Lieb: A Survey
 
@@ -1799,12 +2031,20 @@
 - 邻近材料。Uses multi-frequency Calderon-Zygmund decomposition and discretization to improve estimates for maximal multipliers.。
 - 适用范围。Its finite-frequency maximal-multiplier setting is not the arbitrary-interval LPR inequality.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。This concerns multi-frequency Calderón--Zygmund decompositions and L^p bounds for Fourier multipliers. The ordered frequency setting has no reusable centered-ball level-set certificate.。版本 Krause, arXiv:1402.1804v1 (8 February 2014).。页码或卷页 19。 [主来源](https://arxiv.org/abs/1402.1804)
+
 ## Some remarks about the maximal perimeter of convex sets with respect to probability measures
 
 - 原件 451ea4d527c3b1c3ea0dd94572992be9be587f8b1a16d80e473f180e92d8ab4d。arXiv:1904.06814v2 (2019)。物理页 1, 2。
 - analysis。pp. 1-2, abstract and Theorem 1.1。
 - 邻近材料。Provides lower and upper maximal-perimeter estimates for broad probability-measure classes, including isotropic log-concave measures.。
 - 适用范围。The perimeter sensitivity quantity does not supply a PL/BBL marginal mechanism.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the abstract and Theorem 1.1 on physical pp. 1–2. Maximal perimeter estimates for convex sets under probability measures do not yield a centered-ball maximal volume, weak-type, or Brascamp–Lieb marginal certificate.。版本 Galyna Livshyts, arXiv:1904.06814v2 (30 April 2019), 16-page preprint.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1904.06814)
 
 ## Spaces of Besov-Sobolev Type and a Problem on Nonlinear Approximation
 
@@ -1819,6 +2059,10 @@
 - Jacobi-matrix absolutely continuous spectral density。Abstract and introduction, physical pp. 1–2。
 - 邻近材料。It considers a Moszynski class of Jacobi matrices and states that the spectral density is equivalent to a positive continuous function away from a possible singularity at zero.。
 - 适用范围。This is spectral-density asymptotics for a special Jacobi class, not a transferable L2 Schur-test method.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。It identifies spectral-density behavior for a special class of Jacobi matrices. This is not a reusable L2 Schur-test component.。版本 Ianovich, arXiv:1912.11439v1, 2019。页码或卷页 5。 [主来源](https://arxiv.org/abs/1912.11439)
 
 ## Spectral Estimate for Stable Signals with P-Adic Time and Optimal Selection of Smoothing Parameter
 
@@ -1847,6 +2091,10 @@
 - differential Galois theory for spectral Schrodinger operators。physical pp. 1-2, Abstract and introduction。
 - 邻近材料。Constructs spectral Picard-Vessiot fields for algebro-geometric second-order Schrodinger operators after treating the spectral parameter as algebraic over the constants.。
 - 适用范围。The spectral parameter is algebraic-Galois data; no L2 operator kernel, measure, or Schur-test estimate is supplied.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 29-page PDF rechecked. The opening spectral Picard–Vessiot construction treats algebro-geometric Schrödinger operators with an algebraic spectral parameter. It supplies no finite operator-kernel, measure, or certified spectral input matching an installed tool.。版本 arXiv:1708.00431v3, 9 Feb 2021。页码或卷页 29。 [主来源](https://arxiv.org/abs/1708.00431)
 
 ## Spectral Problems in Inhomogeneous Media, Spectral Parameter Power Series and Transmutation Operators
 
@@ -1883,6 +2131,10 @@
 - 邻近材料。It develops affine-logic stability, including non-forking and preservation under direct integrals of measurable fields.。
 - 适用范围。This uses the model-theoretic notion of stability, not a quantitative inequality deficit or distance to equality cases.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Develops stability and nonforking in affine logic and preservation under direct integrals. Its semantic and model-theoretic assumptions do not match a finite proof-certificate interface.。版本 Ben Yaacov and Ibarlucía, Model Theory 5 (2026), 1–34, DOI 10.2140/mt.2026.5.1. archived arXiv:2503.10506.。页码或卷页 29。 [主来源](https://doi.org/10.2140/mt.2026.5.1)
+
 ## Stability of extremal hyperplane projections of balls in ell_p^n(R)
 
 - 原件 c1b3b61ec81c7bee2c24912608a0a1404ba8993d175e9ddd14c8b399705e6020。2026 manuscript; no stable external identifier visible on pp. 1–4。物理页 1, 2, 3, 4。
@@ -1904,6 +2156,10 @@
 - 邻近材料。Connects second-moment spectra of selected Lévy–Loewner evolutions with eigenvalues of tridiagonal matrices and Fuchsian systems.。
 - 适用范围。This conformal-evolution usage of Loewner is unrelated to Löwner ellipsoids.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Levy-Loewner beta-spectrum reduction to a tridiagonal eigenvalue problem is model-specific and has no current SLE or orthogonal-polynomial certificate route.。版本 Loutsenko and Yermolayeva, Journal of Physics A 52 (2019), 435202.。页码或卷页 11。 [主来源](https://doi.org/10.1088/1751-8121/ab40e4)
+
 ## Strong and Weak-type Estimates for Radial Weighted Bergman Projections
 
 - 原件 aa9be517e41515237a55b2365f6f7e8e830e36fe2800b43fc8e07c88595bce79。2026 manuscript。物理页 1, 2。
@@ -1917,6 +2173,10 @@
 - subdifferentials of noncontinuous convex suprema。Abstract and introduction, PDF pp. 1–2。
 - 邻近材料。It uses compactification and upper-semicontinuous regularization to give subdifferential formulas for pointwise suprema, with semi-infinite-programming applications.。
 - 适用范围。Topological compactification for convex subdifferentials is not the measurable-graph/argmax theorem needed by M04.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Compactification and upper-semicontinuous regularization for convex supremum subdifferentials do not establish the measurable graph or selector assumptions needed by current tools.。版本 Correa--Hantoute--López, arXiv:2004.01173v1 (2020-04-02)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2004.01173)
 
 ## Support functions and mean width for alpha-concave functions
 
@@ -1967,6 +2227,10 @@
 - 邻近材料。Defines alternative Gaussian singular integrals and states Lp(Gaussian) boundedness for 1<p<infinity together with weak-(1,1) boundedness.。
 - 适用范围。Gaussian-measure singular integrals are not outer-Lp tree estimates; the paper's operator and measure assumptions must remain in place.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Lp and weak-(1,1) boundedness statements concern alternative Gaussian singular integrals under Gaussian measure. They do not provide an outer-Lp tree or Euclidean-ball component.。版本 arXiv:1912.07752v2, 20 Jun 2020。页码或卷页 25。 [主来源](https://arxiv.org/abs/1912.07752v2)
+
 ## The Capacity of Quiver Representations and Brascamp-Lieb Constants
 
 - 原件 195f7fffb4bd25433e0917b0b5cd26323789de99abd933b0b0ffae8cae3aa4fe。arXiv:1905.04783v3 (22 Apr 2021)。物理页 1, 2, 3, 4。
@@ -1984,6 +2248,10 @@
 - analysis。PDF pp. 1–2, abstract and initial definitions。
 - 邻近材料。The paper develops Chebyshev analogues of powers, radicals, and exponents and applies them to field extensions.。
 - 适用范围。The terminology does not furnish a usable oscillatory-integral or geometric-remainder theorem.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Chebyshev-radical analogy and unramified-extension applications do not provide a current finite arithmetic certificate.。版本 Smith, arXiv:1209.2760v1, 13 September 2012.。页码或卷页 68。 [主来源](https://arxiv.org/abs/1209.2760)
 
 ## The Critical Exponent Is Computable for Automatic Sequences
 
@@ -2034,6 +2302,10 @@
 - 邻近材料。Computes exact John–Nirenberg constants for BMO^p in the displayed range using sharp Bellman-function estimates.。
 - 适用范围。It does not concern ellipsoid construction or convex-body geometry.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The exact BMO^p John--Nirenberg constants use specialized Bellman functions and A-infinity weight estimates. No ellipsoid construction or finite reusable interface is supplied.。版本 arXiv:1506.04969v1, 16 Jun 2015。页码或卷页 27。 [主来源](https://arxiv.org/abs/1506.04969v1)
+
 ## The John–Nirenberg Inequality with Sharp Constants
 
 - 原件 9796b339a45f7f491cfa9eae5cd0d97ddaa4cc9afe6c1d823d238f8a1016fa0f。arXiv:1303.3310v1 (13 Mar 2013)。物理页 1, 2。
@@ -2073,6 +2345,10 @@
 - 邻近材料。Computes the squeezing function on annuli and applies a Loewner differential equation on annuli to related lower bounds.。
 - 适用范围。Conformal Loewner analysis is unrelated to the route’s ellipsoid method.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Published squeezing-function formula for planar doubly connected domains. Its Schottky–Klein and Komatu-Loewner hypotheses do not supply a reusable finite certificate for the installed skills.。版本 Ng, Tang and Tsai, Mathematische Annalen 380 (2021), 1741–1766. archived manuscript corresponds to arXiv:2007.10010.。页码或卷页 26。 [主来源](https://doi.org/10.1007/s00208-020-02046-w)
+
 ## The Strong Matrix Weighted Maximal Operator
 
 - 原件 2fe24e11d2e6a900b8105463c66dc208139bf58ef74650f939331cc49f41bee9。arXiv:2306.03858v2 (2024)。物理页 1, 2。
@@ -2080,12 +2356,20 @@
 - 邻近材料。It proves boundedness of a strong Christ–Goldberg maximal operator and records a bi-parameter matrix-weighted Rubio de Francia extrapolation theorem.。
 - 适用范围。Matrix weights and strong maximal operators require separate hypotheses from scalar Rubio de Francia square functions.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Reread the abstract, matrix-weight definition and stated main results on physical pp. 1–3. Matrix-weighted strong maximal operators and bi-parameter extrapolation have distinct data and hypotheses from the scalar Euclidean-ball workflow.。版本 Emil Vuorinen, arXiv:2306.03858v2 (2 July 2024), 14-page preprint.。页码或卷页 14。 [主来源](https://arxiv.org/abs/2306.03858)
+
 ## The Uniform Quantitative Weighted Bounds for Fractional Type Marcinkiewicz Integrals and Commutators
 
 - 原件 32dc0bc6760e1dfdaf5d834609a14ca5a28a025b072b1601f28e3bcef82199bc。arXiv:2502.06322v1 (10 Feb 2025)。物理页 1, 2。
 - weighted fractional Marcinkiewicz integrals and commutators。physical pp. 1-2, Abstract and operator definition。
 - 邻近材料。Obtains weighted Lebesgue-space bounds uniform in the fractional parameter beta for fractional Marcinkiewicz integrals and their BMO commutators.。
 - 适用范围。This is a scalar weighted estimate; it is neither a tree-Carleson square-function audit nor a Marcinkiewicz-Zygmund vector extension.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The weighted fractional Marcinkiewicz-integral bounds and commutators concern source-specific weights and kernels. They do not provide the vector-extension audit required by installed routes.。版本 Wu and Liu, arXiv:2502.06322v1 (2025). archived manuscript has 26 physical PDF pages.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2502.06322)
 
 ## The Weyl Transform of a Smooth Measure on a Real-analytic Submanifold
 
@@ -2175,6 +2459,10 @@
 - 邻近材料。It derives subdifferential formulas for a pointwise supremum of convex functions, including a version under continuity at a domain point.。
 - 适用范围。Convex subdifferential identities do not by themselves prove measurability of a value function or a legal maximizing selector.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Valadier-like subdifferential formulas for convex pointwise suprema require their continuity and closure hypotheses. They do not furnish measurable argmax selection.。版本 Correa--Hantoute--Pérez-Aros, arXiv:1707.03782v1 (2017-07-12)。页码或卷页 27。 [主来源](https://arxiv.org/abs/1707.03782)
+
 ## Vector Valued Bilinear Calderón-Zygmund Operators with Kernels of Dini's Type in Variable Exponents Herz-Morrey Spaces
 
 - 原件 d37a63fdbccb112c2c8903efefecab36016c2b540374fe4b48e526f1c55c73c1。AIMS Mathematics 8(11) (2023), DOI:10.3934/math.20231310。物理页 1, 2。
@@ -2189,12 +2477,20 @@
 - 邻近材料。Reports numerical visualization of four limit cycles in selected near-integrable quadratic polynomial systems and explains sensitivity of parameter choices.。
 - 适用范围。Numerical phase-portrait evidence is not a finite directional-capture certificate and does not prove a general limit-cycle theorem.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The paper reports simulations of four limit cycles in selected quadratic systems. It gives no finite certificate for a current dynamical-systems route.。版本 Yu and Zeng, arXiv:2002.09987v1, 2020。页码或卷页 14。 [主来源](https://arxiv.org/abs/2002.09987)
+
 ## Weak Type Estimates for Functions of Marcinkiewicz Type with Fractional Integrals of Mixed Homogeneity
 
 - 原件 1fe8be94bcb65f5f1b68e440aa748420600c4101eed23622553453ad714b6e00。arXiv:1708.07343v1 (24 Aug 2017)。物理页 1, 2。
 - anisotropic fractional Marcinkiewicz square functions。physical pp. 1-2, Abstract and anisotropic dilation setup。
 - 邻近材料。Proves an endpoint weak-type estimate for mixed-homogeneity fractional Marcinkiewicz square functions under non-isotropic dilations.。
 - 适用范围。The result is a scalar endpoint estimate and supplies neither the randomized vector inequality nor its exponent range.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The checked endpoint estimate concerns anisotropic fractional Marcinkiewicz square functions under the paper's dilation and kernel assumptions. It supplies no Euclidean-ball or installed vector-valued maximal-operator transfer.。版本 Sato, arXiv:1708.07343v1 (2017). published Mathematical Scandinavica 125 (2019), 135–162, DOI 10.7146/math.scand.a-114725.。页码或卷页 21。 [主来源](https://doi.org/10.7146/math.scand.a-114725)
 
 ## Weak Type Estimates of Marcinkiewicz Integrals on the Weighted Hardy and Herz-Type Hardy Spaces
 
@@ -2231,6 +2527,10 @@
 - 邻近材料。Gives a parameter-difference criterion for certain hypergeometric functions to enter the Laguerre-Pólya class and relates the question to Stieltjes moment sequences and continued fractions.。
 - 适用范围。The entire-function criterion is unrelated to outer-measure Lp sizes or tree stopping.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The parameter-difference criterion for hypergeometric Laguerre--Polya membership is an entire-function result. It is outside outer-measure Lp and tree-stopping inputs.。版本 arXiv:2204.01045v1, 3 Apr 2022。页码或卷页 10。 [主来源](https://arxiv.org/abs/2204.01045v1)
+
 ## Wild Conductor Exponents of Curves
 
 - 原件 da1e643edac86203156d959813614195a6f005829af5c795127bc44924646675。author manuscript dated 2024; no preprint identifier visible on inspected first page。物理页 1, 2。
@@ -2260,6 +2560,10 @@
 - 适用范围。The positivity threshold is for this specific two-dimensional hexagonal geometry, not arbitrary radial or tensor kernels.。
 - 相关技能。[math-f02-tensor-fourier-positivity-soft-square-supremum](../../../../math-f02-tensor-fourier-positivity-soft-square-supremum/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f02-tensor-fourier-positivity-soft-square-supremum@520962dee8ef2bcdcfda741c780ba8aa8015759c09741b0df4608e99a4131c1f。
+- 处置依据。Context only: local PDF pp. 1 and 7 were reread. Its regular-hexagon Fourier kernel and Riesz-mean positivity are geometry-specific and do not establish the route's tensor-Fourier soft-square supremum step.。版本 arXiv:1508.07615 (2015 preprint)。页码或卷页 13。 [主来源](https://arxiv.org/abs/1508.07615)
+
 ## A characterization of maximal operators associated with radial Fourier multipliers
 
 - 原件 b1e338a64e73173a4fb222dbd6a31abc9e9707b4f51f0ac1052955794c01447d。arXiv:1501.07669v2 (30 Aug 2016)。物理页 1, 2。
@@ -2267,6 +2571,10 @@
 - 已有技能。Gives a necessary-and-sufficient kernel condition for boundedness of maximal operators associated with frequency-localized radial multipliers on stated radial Lorentz/Lp ranges.。
 - 适用范围。The characterization has dimension, radiality, support, and exponent restrictions displayed in Theorem 1.1.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。F03 index records radial-Fourier maximal-operator characterization context. no active Hilbert–Schmidt radial-layer square-envelope proof invokes the source.。版本 arXiv:1501.07669v2。页码或卷页 9。 [主来源](https://arxiv.org/abs/1501.07669v2)
 
 ## Square functions and maximal operators associated with radial Fourier multipliers
 
@@ -2276,6 +2584,10 @@
 - 适用范围。The results concern the radial multiplier and specified endpoint framework; they are not a general Rubio de Francia square-function theorem.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。Read the endpoint radial square-function and maximal-operator overview on local pp. 1–2. Its radial-multiplier framework is distinct from the installed Hilbert–Schmidt radial-layer envelope.。版本 Lee, Rogers and Seeger, arXiv:1207.6582v1, 27 July 2012.。页码或卷页 30。 [主来源](https://arxiv.org/abs/1207.6582v1)
+
 ## The variation of the maximal function of a radial function
 
 - 原件 93ddb3461c657eae99a9c75bd66b62ca654ab95cb0e8448a2566e9fbd19de600。arXiv:1702.00669v1 (2 Feb 2017)。物理页 1, 2。
@@ -2283,6 +2595,10 @@
 - 已有技能。States the W1,1 variation estimate for the non-centered Hardy–Littlewood maximal operator restricted to radial functions in R^n.。
 - 适用范围。It is radial-only and does not resolve the general W1,1 maximal-function problem noted in the introduction.。
 - 相关技能。[math-f03-hilbert-schmidt-radial-layer-square-envelope](../../../../math-f03-hilbert-schmidt-radial-layer-square-envelope/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f03-hilbert-schmidt-radial-layer-square-envelope@ee9126313d2ddecde4878e0486e867a2f48df903da0c150a4bdc37f3c40a1255。
+- 处置依据。The source proves a W^{1,1} variation estimate for the non-centered Hardy--Littlewood maximal function on radial inputs. It does not establish the installed Hilbert--Schmidt radial-layer square-envelope contract.。版本 Luiro, Arkiv för Matematik 56 (2018), 147--161, DOI 10.4310/ARKIV.2018.v56.n1.a9. local copy arXiv:1702.00669v1.。页码或卷页 16。 [主来源](https://doi.org/10.4310/ARKIV.2018.v56.n1.a9)
 
 ## A Refinement of a Double Inequality for the Gamma Function
 
@@ -2292,6 +2608,10 @@
 - 适用范围。The inequality is interval-specific and its sharp exponents follow from the stated quotient; it should not be extrapolated outside (0,1).。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。F04 index records a Gamma-function inequality as historical context only. it is not an input to the active Poisson/Gamma/Abel square-function method.。版本 arXiv:1001.1495v2。页码或卷页 8。 [主来源](https://arxiv.org/abs/1001.1495v2)
+
 ## Integral Representations and Complete Monotonicity Related to the Remainder of Burnside’s Formula for the Gamma Function
 
 - 原件 7fd188d19d641ef331e3f447214030d84155ed246ececa44d9280e3a9d35c6d9。arXiv:1403.0278v1 (2 Mar 2014)。物理页 1, 2。
@@ -2299,6 +2619,10 @@
 - 已有技能。It establishes integral representations and (logarithmic) complete-monotonicity results for functions associated with the remainder in Burnside’s gamma formula.。
 - 适用范围。The claims depend on the specifically normalized remainder functions; the exact parameter domains and converse assertions require later theorem pages.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Complete monotonicity for a Burnside-formula remainder is Gamma-function context. It does not provide the route's Poisson, Abel or square-function estimate.。版本 Qi and Guo, arXiv:1403.0278v1 (2014)。页码或卷页 15。 [主来源](https://arxiv.org/abs/1403.0278)
 
 ## Limit Formulas for Ratios of Derivatives of the Gamma and Digamma Functions at Their Singularities
 
@@ -2308,6 +2632,10 @@
 - 适用范围。Only singularity limits under the paper’s derivative orders are in scope; this is not a general analytic-continuation recipe.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Derivative-ratio limits at Gamma and digamma singularities are contextual special-function facts. They do not furnish the route's Poisson-Gamma Abel square-function bounds.。版本 Qi and Guo, arXiv:1202.4240v1 (2012)。页码或卷页 3。 [主来源](https://arxiv.org/abs/1202.4240)
+
 ## Some Properties of Extended Remainder of Binet’s First Formula for Logarithm of Gamma Function
 
 - 原件 2a7785ff823502182045c4f5aa8ff8585bf1e64b6a3f533817f7baa907e02e17。arXiv:0904.1118v2 (10 Jul 2010)。物理页 1, 2。
@@ -2316,6 +2644,10 @@
 - 适用范围。The stated properties concern its explicit parameterized remainders; signs and parameter ranges must be retained from the full theorem statements.。
 - 相关技能。[math-f04-poisson-gamma-abel-square-function](../../../../math-f04-poisson-gamma-abel-square-function/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f04-poisson-gamma-abel-square-function@abc76e26f914405b9915eda7d4507a1bbfa2f63c60c35c50ceddf73703c42a45。
+- 处置依据。Context only: local PDF pp. 1 and 4 were reread. Its extended Binet-remainder inequalities and complete-monotonicity statements do not yield the route's Poisson/Gamma/Abel square-function estimate.。版本 arXiv:0904.1118v2 (10 Jul 2010)。页码或卷页 8。 [主来源](https://arxiv.org/abs/0904.1118)
+
 ## Some New (Hp-Lp) Type Inequalities for Weighted Maximal Operators of Partial Sums of Walsh-Fourier Series
 
 - 原件 18796aa07f3281d8be4aafaef07c733f11a9d24039d7dc82338c5797b52a326b。Positivity 27 (2023), article 38; published online 16 May 2023。物理页 1, 2, 7, 8。
@@ -2323,6 +2655,10 @@
 - 已有技能。For 0<p<1, proves weighted maximal Walsh-Fourier partial-sum bounds from dyadic Hp to Lp and demonstrates sharpness through atom-based counterexamples.。
 - 适用范围。This is a Walsh/martingale-Hardy result with its specified weights; it neither states the general orthogonal Menshov-Rademacher inequality nor transfers automatically to arbitrary systems.。
 - 相关技能。[math-f06-menshov-rademacher-maximal-partial-sums](../../../../math-f06-menshov-rademacher-maximal-partial-sums/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。The published paper proves weighted H^p-to-L^p bounds for Walsh--Fourier partial-sum maximal operators. Its martingale-Walsh hypotheses do not provide the skill's finite orthogonal Menshov--Rademacher certificate.。版本 Baramidze--Persson--Tephnadze, Positivity 27 (2023), Article 38, DOI 10.1007/s11117-023-00989-3.。页码或卷页 14。 [主来源](https://doi.org/10.1007/s11117-023-00989-3)
 
 ## Sparse bounds for maximal rough singular integrals
 
@@ -2339,6 +2675,10 @@
 - 已有技能。Under the classical log-squared coefficient condition, promotes partial sums of arbitrary orthonormal expansions to geometric 2-rough processes; for systems with the Hardy property it records a log-weight improvement.。
 - 适用范围。The strengthened conclusion needs the stated rough-path construction, and the log improvement is conditional on the Hardy property rather than general orthogonality.。
 - 相关技能。[math-f06-menshov-rademacher-maximal-partial-sums](../../../../math-f06-menshov-rademacher-maximal-partial-sums/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。The source strengthens Menshov–Rademacher through a geometric 2-rough-process construction. Its Hardy-property improvement has additional hypotheses, while the skill’s finite binary-block estimate uses only ordered L2 orthogonality.。版本 Lyons–Yang, arXiv:1109.1072v2, 7 October 2013, supplied manuscript dated 24 September 2018。页码或卷页 37。 [主来源](https://arxiv.org/abs/1109.1072)
 
 ## A Matrix Weighted Bilinear Carleson Lemma and Maximal Function
 
@@ -2800,6 +3140,10 @@
 - 适用范围。Extraction on p. 2 is corrupted; no independently verifiable theorem or new reusable method is attributed.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。The local expository article was rehashed and its identity and stated Hahn–Banach topic checked. The extracted proof text is corrupted and no new reusable separation result is attributed to it.。版本 Gupta, International Journal of Research Publication and Reviews 6(6) (2025), 5873–5882, DOI 10.55248/gengpi.6.0625.2199. local 10 pages.。页码或卷页 10。 [主来源](https://doi.org/10.55248/gengpi.6.0625.2199)
+
 ## How Incomputable Is the Separable Hahn-Banach Theorem?
 
 - 原件 aa9be8d188660afd549ba87fde94d7f73c3a997eb3fb6876e8c76d4a2c96ef2a。arXiv:0808.1663v3 (20 Jan 2009)。物理页 1, 2。
@@ -2895,6 +3239,10 @@
 - 引用核对。The article surveys functional-analysis problems and applications motivated by Hahn--Banach-type theorems.。
 - 适用范围。It is a broad survey; no individual result is adopted without targeted verification.。
 - 相关技能。[math-m02-separation-support-certificate](../../../../math-m02-separation-support-certificate/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-m02-separation-support-certificate@6977c594277acadc3d6b1a72d7c59dea81a3b49d1c2d72345175f64370069a8d。
+- 处置依据。Citation-level Hahn–Banach-related functional-analysis survey. it does not provide a targeted M02 support certificate.。版本 arXiv:1310.3382v1. Adv. Fixed Point Theory 5 (2015), 1–29。页码或卷页 29。 [主来源](https://arxiv.org/abs/1310.3382)
 
 ## Spectral-Free Methods in the Theory of Hereditarily Indecomposable Banach Spaces
 
@@ -3120,6 +3468,10 @@
 - 邻近材料。The source derives functional Prékopa–Leindler and Borell–Brascamp–Lieb-type consequences from Brunn–Minkowski inequalities and develops discrete Z^d analogues.。
 - 适用范围。The active N02 route is a continuous, explicitly normalized marginal/slice workflow; its discrete model and its uninspected proof dependencies are not imported.。
 - 相关技能。[math-n02-log-concave-marginal-inequalities](../../../../math-n02-log-concave-marginal-inequalities/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-n02-log-concave-marginal-inequalities@dbee8913880855e8cd8025c56c251be4ed258442051bdcea020162804aeacd9d。
+- 处置依据。Reread the abstract and discrete Z^d framework on physical pp. 1–2. The discrete Brunn–Minkowski to PL/BBL consequences are not the continuous normalized marginal/slice route of N02, and the source imports discrete Brunn–Minkowski inputs not replayed here.。版本 Peter van Hintum, arXiv:2511.04806v2 (2025), 11-page preprint.。页码或卷页 11。 [主来源](https://arxiv.org/abs/2511.04806)
 
 ## Addendum to “Arithmetic Exponent Pairs for Algebraic Trace Functions and Applications”
 

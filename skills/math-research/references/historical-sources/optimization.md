@@ -224,6 +224,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current math-a01-fractional-normalization reference han-2020-submodularity.md already implements the exact single-ratio finite predicate, including the b0>0 scope boundary and direct second-difference cross-check.。定位。Theorem 1 pp.5--6, Proposition 1 p.6, and the b0=0/nonmonotone boundary pp.7--8.。全卷 18 页。后续条件。For use, supply one ratio, a downward-closed feasible family, nonnegative numerators, positive bi, and b0>0. Multiple-ratio sums and greedy guarantees remain separate.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-a01-fractional-normalization@3e95d343108745900955b7385935ce50f19c555dcfe1dce62fef171dba6b8fcd。
+- 处置依据。Rechecked Theorem 1 and Proposition 1 on local pp. 5–7. The installed exact single-ratio finite predicate uses its one-ratio, downward-closed family and positive-denominator hypotheses only.。版本 Han, Gómez and Prokopyev, arXiv:2012.07235v1, 14 December 2020. Published version Journal of Global Optimization 84(1) (2022), 77–93, DOI 10.1007/s10898-022-01131-5.。页码或卷页 18。 [主来源](https://doi.org/10.1007/s10898-022-01131-5)
+
 ## Fractional Euler-Lagrange differential equations via Caputo derivatives
 
 - 原件 aeb2e7c1677804e9534697fd2e6f0964e09498a53b26e0236cb29c2c4f5ec9f3。arXiv:1109.0658v1, 3 September 2011, 10 physical pages。物理页 1, 2。
@@ -231,6 +235,10 @@
 - 邻近材料。The paper treats necessary Euler–Lagrange conditions involving left and right Caputo derivatives, including endpoint and integral constraints.。
 - 适用范围。It is a fractional-variational source, not evidence for finite-dimensional fractional normalization or Charnes–Cooper transformations. Fractional integration-by-parts and boundary hypotheses must be retained.。
 - 相关技能。[math-a01-fractional-normalization](../../../math-a01-fractional-normalization/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-a01-fractional-normalization@3e95d343108745900955b7385935ce50f19c555dcfe1dce62fef171dba6b8fcd。
+- 处置依据。Version and cited scope checked. Caputo Euler--Lagrange necessary conditions with fractional integration-by-parts and endpoint assumptions are outside the finite-dimensional positive-denominator normalization contract.。版本 Almeida--Malinowska--Torres, chapter in Fractional Dynamics and Control (2012), DOI 10.1007/978-1-4614-0457-6_9. archived copy arXiv:1109.0658v1.。页码或卷页 10。 [主来源](https://doi.org/10.1007/978-1-4614-0457-6_9)
 
 ## Homogenization and inverse problems for fractional diffusion equations
 
@@ -240,6 +248,10 @@
 - 适用范围。It does not furnish a general fractional normalization transformation or a convex fractional-programming certificate. The coefficient, geometry, and observation assumptions must remain explicit.。
 - 相关技能。[math-a01-fractional-normalization](../../../math-a01-fractional-normalization/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-a01-fractional-normalization@3e95d343108745900955b7385935ce50f19c555dcfe1dce62fef171dba6b8fcd。
+- 处置依据。Version and cited scope checked. The paper homogenizes a specified time-fractional diffusion equation and studies its inverse problem under periodic coefficient, bounded-domain and observation assumptions. It supplies no general fractional-program normalization or finite certificate.。版本 Archived arXiv:2303.01798v1 (2023). published in Fractional Calculus and Applied Analysis 26 (2023), 2118–2165.。页码或卷页 34。 [主来源](https://arxiv.org/abs/2303.01798)
+
 ## Semidefinite Programming Relaxations for Fractional Semi-Infinite Polynomial Programming
 
 - 原件 9b209dd1268468de1d8e8779bb54af2761b58b84577cad2585e7ce0f2f1298f0。local manuscript, 2020。物理页 1, 7, 11, 13, 21。
@@ -247,6 +259,10 @@
 - 已有技能。Develops SDP relaxations for FSIPP, including stated exactness/convergence results under denominator, qualification, and structural hypotheses.。
 - 适用范围。Positive-denominator and constraint assumptions are material; special exactness theorems do not apply to arbitrary FSIPPs.。
 - 相关技能。[math-a01-fractional-normalization](../../../math-a01-fractional-normalization/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-a01-fractional-normalization@3e95d343108745900955b7385935ce50f19c555dcfe1dce62fef171dba6b8fcd。
+- 处置依据。Read the model assumptions and Theorems 3.2, 4.2 and 5.2 at local pp. 1, 7, 11, 13 and 21. They require the paper’s polynomial, denominator, qualification and SOS structure, which the finite ratio checker does not invoke.。版本 Guo, local manuscript titled Semidefinite Programming Relaxations for Fractional Semi-Infinite Polynomial Programming, 2020. Related preprint On Solving a Class of Fractional Semi-infinite Polynomial Programming Problems, arXiv:2008.01256.。页码或卷页 39。 [主来源](https://arxiv.org/abs/2008.01256)
 
 ## Semidefinite Relaxations for SOS-Convex Fractional Semi-Infinite Polynomial Programming
 
@@ -275,6 +291,10 @@
 - 邻近材料。Theorem 2.2 says differentiability of distance at x combined with strict convexity of ν yields a unique best ν-approximation. Later results concern semialgebraicity and critical correspondences under the paper's extra irreducibility and stratification hypotheses.。
 - 适用范围。It provides neither an outer-relaxation map nor an optimization error budget. Differentiability and strict convexity cannot be omitted, and the ν-distance-degree construction requires the stated irreducible algebraic and Whitney-stratification conditions.。
 - 相关技能。[math-a02-outer-relaxation-budget](../../../math-a02-outer-relaxation-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。best approximation to a closed semialgebraic set under a semialgebraic norm. Its uniqueness and distance-degree results require differentiability, strict convexity, and its stated stratification hypotheses, rather than an outer-relaxation inclusion or error budget.。版本 arXiv:1412.3178v3 (2016-01-10)。页码或卷页 16。 [主来源](https://arxiv.org/abs/1412.3178)
 
 ## Computational Methods for Extremal Steklov Problems
 
@@ -339,6 +359,10 @@
 - 适用范围。Its game dynamics, function spaces and model assumption are not a general Farkas or Lagrange-duality qualification condition.。
 - 相关技能。[math-b01-lagrange-farkas](../../../math-b01-lagrange-farkas/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b01-lagrange-farkas@1b0b5b2a3dbab0e9bff6cdbccf8c5dc26ac946930ba03d5bff83a3f0d57aa218。
+- 处置依据。infinite-dimensional vaccination-game duality under the paper's Assumption S and function-space model. It does not provide a finite Farkas alternative or a reusable constraint qualification for the B01 input contract.。版本 arXiv:2005.12162v1 (2020-05-25)。页码或卷页 16。 [主来源](https://arxiv.org/abs/2005.12162)
+
 ## On strong duality, theorems of the alternative, and projections in conic optimization
 
 - 原件 e21610dbff83e53aa89cf3cbb10ec309ea27fd2fadcb02a66cdc428d5cb2826d。arXiv:2009.06550v3, 16 Nov 2021。物理页 1, 2, 9。
@@ -358,6 +382,10 @@
 - 邻近材料。The source estimates the calmness modulus of an argmin map under simultaneous objective and continuous right-hand-side perturbations, with an exact finite-constraint result.。
 - 适用范围。It assumes canonical perturbations, a compact Hausdorff index space and the paper's solution hypotheses. It gives no exchange-algorithm convergence or finite-sampling certificate.。
 - 相关技能。[math-b02-semi-infinite-exchange](../../../math-b02-semi-infinite-exchange/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06。
+- 处置依据。The local manuscript's compact-Hausdorff indexed linear semi-infinite sensitivity result concerns calmness of an argmin map under canonical perturbations. It supplies no exchange discretization or finite sampled-constraint certificate.。版本 Cánovas et al., arXiv:1310.5760v1 (2013).。页码或卷页 21。 [主来源](https://arxiv.org/abs/1310.5760)
 
 ## Exact SDP relaxations for a class of quadratic programs with finite and infinite quadratic constraints
 
@@ -422,6 +450,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The current math-b03-generalized-moments finite-moment-face-guide.md already exposes the finite listed-atom rank/midpoint certificate and records this exact local v1 PDF versus current online-draft distinction.。定位。Abstract and finite-atomic/extreme-face setup pp.1--2; current B03 reference limits its use to the paper's finite-dimensional shared consequences.。全卷 17 页。后续条件。The caller must fully enumerate atoms and supply only affine constraints or separately encode active inequalities; no Borel-measure or Moment--SOS conclusion follows.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Rechecked the finite-atomic extreme-face setup on local pp. 1–2. The installed rank and rational-midpoint test is restricted to fully listed atoms and affine constraints, retaining the distinction between the local draft and online version.。版本 Henrion, Kružík and Weis, arXiv:2606.21391v1, 19 June 2026. Local draft dated 23 June 2026.。页码或卷页 17。 [主来源](https://arxiv.org/abs/2606.21391v1)
+
 ## Generalized truncated moment problems with unbounded sets
 
 - 原件 75a1e84b124307ee9858142e7c2cd90f703f48e5503a1dc79ddfd0c49ee0e70a。arXiv:2208.00354v1, 31 Jul 2022。物理页 1, 2。
@@ -441,6 +473,10 @@
 - 已有技能。Supplies a quantified positivity/moment framework that belongs to B03's SOS boundary checks.。
 - 适用范围。Requires the fixed measure with support Q, its multivariate Carleman condition and archimedeanness. It is not an unrestricted robust-optimization certificate.。
 - 相关技能。[math-b03-generalized-moments](../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。B03 provenance records quantified moment/Positivstellensatz scope, but the active finite ideal-sparse construction relies on the Korda–Laurent–Magron–Steenkamp source instead.。版本 arXiv:2401.12359v2。页码或卷页 29。 [主来源](https://arxiv.org/abs/2401.12359v2)
 
 ## The discrete moment problem with nonconvex shape constraints
 
@@ -473,6 +509,10 @@
 - 适用范围。The rationality/complexity constraint is extra structure beyond B03's general moment cone.。
 - 相关技能。[math-b03-generalized-moments](../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。The rational-density complexity constraint and singular-boundary parametrization add structure beyond the general moment-cone and finite-atomic interfaces of B03.。版本 arXiv:1504.03626v4, 3 Jul 2015. archive copy 25 pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1504.03626)
+
 ## The multidimensional truncated moment problem: the moment cone
 
 - 原件 dbf5b46fca0494a489c81d172d10c692d1b3b8a02b3dd36795a6c740c8308898。arXiv:1809.00584v1, 3 Sep 2018。物理页 1, 2, 9, 11。
@@ -480,6 +520,10 @@
 - 已有技能。Gives the finite-atomic moment-cone framework already guarded by B03. The paper records a representing measure with at most the number of test functions.。
 - 适用范围。Atomic count and face claims depend on the specified measurable function system and positive representing measures. Existing B03 must retain its separate strong-duality and closure gates.。
 - 相关技能。[math-b03-generalized-moments](../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Read the moment-cone setup on local pp. 1–2 and the stated Richter and face portions beginning pp. 9 and 11. Atomic-count conclusions depend on the chosen measurable function system and positive representing measures.。版本 Di Dio and Schmüdgen, arXiv:1809.00584v1, 3 September 2018.。页码或卷页 34。 [主来源](https://arxiv.org/abs/1809.00584v1)
 
 ## The Unified Separation Condition: A General Constraint Qualification for Smooth and Nonsmooth Optimization
 
@@ -588,6 +632,10 @@
 - 适用范围。Every-order PSD conditions are necessary and sufficient only under the stated measure hypotheses. The hierarchy is asymptotic and supplies upper bounds, not a finite-level copositivity certificate or rate.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Re-read the noncompact positivity proof through Theorems 3.2, 3.3 and 4.1. It is the route's active localizing-moment method, conditional on support, integrability and generalized Carleman assumptions and not a finite-level exactness claim.。版本 Lasserre, SIAM Journal on Optimization 21(3) (2011), 864–885, archive arXiv:1009.0125v1。页码或卷页 14。 [主来源](https://doi.org/10.1137/100806990)
+
 ## Copositive Matrices with Ordered Off-Diagonal Entries
 
 - 原件 05990838c18871a47d433307d452dcc18e9c528011a686a602b1f3e30c08218e。2026 manuscript, 17 physical pages。物理页 1, 2, 5, 13。
@@ -603,6 +651,10 @@
 - 引用核对。The paper introduces perfect copositive matrices and reports an application to rational certificates for completely positive matrices.。
 - 适用范围。The source is useful provenance for a special certificate family. It does not provide a general completely-positive membership algorithm from the reviewed pages.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。published provenance for perfect copositive matrices and a special rational completely-positive certificate family. C02 does not use it as a general membership procedure。版本 Dannenberg--Schurmann, Communications in Mathematics 31 (2023), 137-156. DOI 10.46298/cm.11141。页码或卷页 20。 [主来源](https://doi.org/10.46298/cm.11141)
 
 ## The Angle of 3 by 3 Copositive Matrices
 
@@ -631,6 +683,10 @@
 - 邻近材料。The manuscript reports an SOS characterization of perfect graphs through specific graph-associated nonnegative polynomials, together with graph-built non-SOS families.。
 - 适用范围。The inspected material gives no generic SOS optimization interface. Any adoption must use the source's particular graph polynomial and induced-subgraph quantifiers.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。The formal perfect-graph characterization concerns its specified graph polynomials and induced-subgraph quantifiers. It is not a generic moment/SOS feasibility or optimization certificate.。版本 Ahmadi–Dibek, SIAM Journal on Applied Algebra and Geometry 7 (2023), 685–715, DOI 10.1137/22M1530410. local arXiv:2110.08950v5.。页码或卷页 30。 [主来源](https://doi.org/10.1137/22M1530410)
 
 ## Computation of Sum of Squares Polynomials from Data Points
 
@@ -688,6 +744,10 @@
 - 适用范围。No HJB residual or stability certificate was checked here. Transfer requires the paper's nonlinear-system, energy-function and approximation assumptions.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。The SOS collocation approximation is tied to nonlinear control energy functions and sampled HJB residuals. It supplies no general SOS convergence, positivity or stability certificate beyond the stated application.。版本 Adjerid--Borggaard, American Control Conference 2024, DOI 10.23919/ACC60939.2024.10644198. archive copy 8 pages.。页码或卷页 8。 [主来源](https://doi.org/10.23919/ACC60939.2024.10644198)
+
 ## Sum of Squares Basis Pursuit with Linear and Second Order Cone Programming
 
 - 原件 2bb44ceed682d9f2f1db2288fd707f749b91773789bcdb6513fcc6f31311fb57。2015 preprint, 26 physical pages。物理页 1, 2, 7, 8。
@@ -735,6 +795,10 @@
 - 适用范围。Use as background only. Individual algorithmic or convergence claims require their cited primary source and its precise assumptions.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。Version and overview scope checked. It is a pedagogical SOS survey and is not a primary theorem dependency for the finite C03 certificate interface.。版本 Bach–Cornacchia–Pesce–Piccioli, arXiv:2306.16255, 2023. The archived survey is 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2306.16255)
+
 ## A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs
 
 - 原件 1610c4a501d1f46d910a615f1f590a24b5bdf0667ea95b7ed8d50b43a688c302。arXiv:0907.4518v2, 2010-10-15。物理页 4, 5, 6。
@@ -757,6 +821,10 @@
 - 邻近材料。The manuscript is a specialized preference restriction that targets a cone-efficient portion of a Pareto set.。
 - 适用范围。Cone dominance only has the claimed meaning after the ordering cone, decision domain, and lower-bound construction are fixed. It does not certify ordinary Pareto efficiency for discarded boxes that remain Pareto-relevant under the original orthant order.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Version and cited scope checked. Cone-dominance discarding deliberately computes only the preference-restricted efficient set under a specified ordering cone. It does not certify ordinary Pareto efficiency of boxes discarded under a larger cone.。版本 Archived arXiv:2405.10500v1 (2024). published in European Journal of Operational Research 326(1) (2025), 28–41, DOI 10.1016/j.ejor.2025.04.045.。页码或卷页 23。 [主来源](https://doi.org/10.1016/j.ejor.2025.04.045)
 
 ## A Geometric Branch and Bound Method for a Class of Robust Maximization Problems of Convex Functions
 
@@ -782,6 +850,10 @@
 - 适用范围。The reported gains arise from specified test families. No general exact node bound or proof-certificate interface follows from the adaptive choices.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Adaptive multiobjective node and variable selection is benchmarked for its integer-programming setting. It does not provide a general exact bound or proof-certificate interface for C04.。版本 arXiv:2312.12192v1, 19 Dec 2023. archive copy 29 pages.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2312.12192)
+
 ## An ellipsoidal branch and bound algorithm for global optimization
 
 - 原件 aec71cadd9f56fdab46423ddca2cf91c7b8a3bf86dd7e2c8455e22d4802fe5cc。Hager--Phan manuscript dated 2009, 19 physical pages。物理页 1, 2, 3。
@@ -806,6 +878,10 @@
 - 适用范围。This is a biobjective performance strategy. Hypervolume and scalarization choices require the source model and do not establish a general B&B correctness rule beyond the maintained node-bound invariants.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Version and cited scope checked. Scalarizations and hypervolume criteria augment a biobjective integer branch-and-bound implementation. Correctness remains conditional on the paper's lower and upper node-bound invariants and does not yield a generic B&B certificate.。版本 Archived arXiv:2301.11974v2 (2023). published in Mathematical Methods of Operations Research 100 (2024), 85–121, DOI 10.1007/s00186-024-00854-3.。页码或卷页 32。 [主来源](https://doi.org/10.1007/s00186-024-00854-3)
+
 ## Basis Reduction, and the Complexity of Branch-and-Bound
 
 - 原件 d3ca9e7e3e081918b633ccd1aedda10558baa50c7505f669caa155d31ec32904。arXiv:0907.2639v2, 27 July 2009。物理页 1, 5, 10, 11。
@@ -814,6 +890,10 @@
 - 适用范围。It does not guarantee that basis reduction makes an arbitrary MIP easy, does not prove a worst-case B&B bound, and does not make a floating-point reduced basis a certificate. The probability model, reformulation, direction order, and stated size threshold are essential.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。The RKZ or LLL reformulation conclusions are average-case results for random integer matrices with explicit size and width hypotheses. They are not worst-case BnB certificates for arbitrary MIPs.。版本 arXiv:0907.2639v2, 27 Jul 2009. archive copy 16 pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/0907.2639)
+
 ## Branch and Bound in Mixed Integer Linear Programming Problems: A Survey of Techniques and Trends
 
 - 原件 2d230e96b5235f02de92ae04b8dca2cc131642a64e3e58b8e70767b520fc2540。2021 survey manuscript, 29 physical pages。物理页 1, 2, 3。
@@ -821,6 +901,10 @@
 - 引用核对。This is a survey source for branching, node selection, pruning and cut selection, including learning-based policies.。
 - 适用范围。It is background only. It supplies no independently scoped theorem, implementation contract or correctness certificate beyond the underlying cited methods.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。The archive copy is a survey of learned MILP branch-and-bound policies. Its opening four-component taxonomy is background for the finite exact branch partition tool and supplies no executable correctness certificate.。版本 Huang et al., arXiv:2111.06257, 2021 survey manuscript.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2111.06257)
 
 ## Branch-and-bound for biobjective mixed-integer linear programming
 
@@ -862,6 +946,10 @@
 - 适用范围。It does not certify polynomial behavior for a given deterministic MILP, changing constraint dimension, or arbitrary node-selection policy.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Rehashed local PDF. The result concerns variable branching in a stated random binary-IP model with a fixed constraint count. It supplies no deterministic branch-and-bound certificate or general node-policy guarantee used by the finite coherent-system tool.。版本 Local arXiv:2007.15192 manuscript, 17 physical pages. Published SODA 2021, 579–591, DOI 10.1137/1.9781611976465.35.。页码或卷页 17。 [主来源](https://doi.org/10.1137/1.9781611976465.35)
+
 ## Compressing Branch-and-Bound Trees
 
 - 原件 517b37b72548ef9bb7c01c9d10d5233a3996f53d53742bea9465509167bf24c8。Extended author manuscript, described on PDF p. 1 as extending the IPCO 2023 short version。物理页 1, 5。
@@ -870,6 +958,10 @@
 - 适用范围。The source does not turn a learned or heuristic compression into a validity certificate. Any transfer needs the original node relaxations, an exact disjunction cover, and a recomputation of the retained-tree dual bound.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。post-hoc compression of an already valid integer-program branch-and-bound dual certificate. A replacement disjunction or deleted leaf still needs the original relaxation and recomputed bound, so learned or heuristic compression is not a C04 branch certificate.。版本 Mathematical Programming 210 (2025), 669-694. Local file is an extended author manuscript. arXiv:2211.02727.。页码或卷页 24。 [主来源](https://doi.org/10.1007/s10107-024-02080-5)
+
 ## Learning to Dive in Branch and Bound
 
 - 原件 92a05ebbdab4c4810d6f0e77b937227b2fca07e916b6df19d8131343cc687fe3。2023 machine-learning research paper, 14 physical pages; inspected PDF does not establish a formal publication version。物理页 1, 2。
@@ -877,6 +969,10 @@
 - 邻近材料。The paper concerns an application-specific learned primal heuristic that seeks feasible solutions, thereby potentially improving incumbent bounds.。
 - 适用范围。A diving heuristic has no authority to prune a node or certify an optimum. Its empirical improvements do not transfer to arbitrary instances, distributions, solvers, or random seeds.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。The learned L2Dive procedure is a primal heuristic for MILP instances. Its empirical incumbent improvements do not authorize pruning or certify a C04 branch-and-bound optimum.。版本 Paulus–Krause, NeurIPS 2023. local arXiv:2301.09943 source copy.。页码或卷页 14。 [主来源](https://proceedings.neurips.cc/paper_files/paper/2023/file/6bbda0824bcc20749f21510fd8b28de5-Paper-Conference.pdf)
 
 ## Lower bound on size of branch-and-bound trees for solving lot-sizing problem
 
@@ -918,6 +1014,10 @@
 - 适用范围。The reported performance is neither a global MIP optimality theorem nor a branch-and-bound correctness proof. A trained policy must leave valid relaxations, covers, bound calculations, and termination checks intact.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。This is an empirical learned branching study for selected CVRP and bin-packing distributions. It does not prove global BnB optimality or replace valid relaxations, pruning, and termination certificates.。版本 Naguib--Yousef--Traore--Mamun, arXiv:2310.09986v1 (2023-10-15). no publisher version found in the checked primary record.。页码或卷页 17。 [主来源](https://arxiv.org/abs/2310.09986)
+
 ## Reference-Point-Based Branch and Bound Algorithm for Multiobjective Optimization
 
 - 原件 f47854600849e70a809d3549c5657573c6ec010b4f52c87e49b4d8b728daca82。Undated manuscript, 20 physical pages; received/accepted fields are blank。物理页 1, 2。
@@ -926,6 +1026,10 @@
 - 适用范围。A reference point is part of the mathematical input. The source does not give a general Pareto-set certificate, and an epsilon-efficient conclusion needs the paper's box bounds, discard test, continuity, and tolerance conditions.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。The reference-point multiobjective search requires the stated reference point, box bounds, discard test, continuity, and epsilon tolerance. It does not provide a general Pareto certificate for the C04 finite optimization interface.。版本 Wu–Yang, arXiv:2302.13470 (2023).。页码或卷页 20。 [主来源](https://arxiv.org/abs/2302.13470)
+
 ## Shaping and Trimming Branch-and-bound Trees
 
 - 原件 f5acc87285f8c7a3a03a2d3cc5db90b45277dcdb75c80b06513b0a6192c4cd18。manuscript dated 2021-11-10, 15 physical pages。物理页 1, 3, 4。
@@ -933,6 +1037,10 @@
 - 邻近材料。It proposes offshoots with variable reordering and removal of unnecessary dive variables as an implementation-oriented tree-shaping method.。
 - 适用范围。Its empirical tree reductions are not a universal complexity or global-bound certificate. Correctness depends on retaining valid node disjunctions and pruning bounds.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。Offshoot tree shaping and trimming are implementation techniques for MILP. Their reported tree reductions do not give a universal complexity or bound-validity certificate for C04.。版本 Christophel--Polik, arXiv:1709.01583v1 (2017-09-05). archived manuscript dated 2021-11-10.。页码或卷页 15。 [主来源](https://arxiv.org/abs/1709.01583)
 
 ## Sub-Exponential Lower Bounds for Branch-and-Bound with General Disjunctions
 
@@ -958,6 +1066,10 @@
 - 适用范围。Heuristic lower or upper bounds need independent validity before pruning. The stated global-convergence claim depends on the full bounding, subdivision, and epsilon-efficiency assumptions and cannot be inferred from numerical Pareto plots.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。The hybrid nonconvex multiobjective framework uses metaheuristics to seek bounds. Correct pruning still depends on independently valid node bounds and epsilon-efficiency assumptions, so it does not add a C04 certificate.。版本 Wu--Yang, arXiv:2212.04624v1 (2022-12-09). no publisher version found in the checked primary record.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2212.04624)
+
 ## YORDLE: An Efficient Imitation Learning for Branch and Bound
 
 - 原件 cae1d2a50e7a1ed08fb73910e5c7588c443a234ac18ea1f3162a72d2285cbb66。2022 ML4CO competition paper, 10 physical pages; no archival publication identity established from inspected PDF。物理页 1, 2。
@@ -966,6 +1078,10 @@
 - 适用范围。The source supplies no correctness, complexity, or transferable optimality guarantee for a learned brancher. Valid B&B lower bounds and the exhaustive branch cover must remain independently verified.。
 - 相关技能。[math-c04-branch-and-bound](../../../math-c04-branch-and-bound/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。ML4CO imitation-learning branching heuristic. Its competition performance and learned branching policy preserve neither exhaustive tree coverage nor an independently checkable dual bound.。版本 arXiv:2202.01896 (2022)。页码或卷页 10。 [主来源](https://arxiv.org/abs/2202.01896)
+
 ## Lp-error Bounds of Two and Three-point Quadrature Rules for Riemann--Stieltjes Integrals
 
 - 原件 dafe9e4aebc83a8c0e4e208c1a9f9154cffe68f0a5579b50c4e4124007703b96。arXiv:1812.10674v1, 2018-12-27, 13 physical pages。物理页 1, 5, 8。
@@ -973,6 +1089,10 @@
 - 邻近材料。The paper derives Lp bounds for its parameterized two- and three-point Riemann--Stieltjes rules under Hölder or Lipschitz and variation/derivative hypotheses.。
 - 适用范围。It concerns Riemann--Stieltjes data and analytical norms. It does not provide the endpoint-vanishing Euler--Maclaurin decomposition or rational finite-input certificate used by the installed quadrature skill.。
 - 相关技能。[math-euler-maclaurin-quadrature-certificates](../../../math-euler-maclaurin-quadrature-certificates/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-euler-maclaurin-quadrature-certificates@7f4fc4c0926a2bef242dc5f8fb34d7469687347a5bfd20ddc3f223f2a667db75。
+- 处置依据。The Riemann--Stieltjes Lp inequalities require their Hölder or Lipschitz and variation or derivative assumptions. They do not provide the endpoint-vanishing Euler--Maclaurin rational finite-input certificate.。版本 arXiv:1812.10674v1, 27 Dec 2018. archive copy 13 pages.。页码或卷页 13。 [主来源](https://arxiv.org/abs/1812.10674)
 
 ## A Lower Bound for the Optimization of Finite Sums
 
@@ -1090,6 +1210,10 @@
 - 适用范围。Performance claims are implementation- and benchmark-dependent, not mathematical certificates.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../math-l04-mathematical-programming-workflow/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。Citation-level floating-point SDP-solver workflow and benchmark source. it is not an exact rational certificate or universal L04 stopping guarantee.。版本 arXiv:2207.13862v2 (manuscript dated 10 November 2023)。页码或卷页 22。 [主来源](https://arxiv.org/abs/2207.13862)
+
 ## L1 penalization of volumetric dose objectives in optimal control
 
 - 原件 ef30187b2b7fea40bc5b8ae8fedc1c8e4224cd7e647b7309eb2e65c77d8bcebc。Local 19-page 2018 manuscript。物理页 1, 2。
@@ -1113,6 +1237,10 @@
 - 引用核对。This is a taxonomy and literature guide for ML-assisted B&B decisions. It helps locate source-specific algorithms and benchmarks.。
 - 适用范围。A survey statement cannot substitute for the theorem or experiment of an underlying paper. It adds no general correctness proof or performance guarantee to learned solver components.。
 - 相关技能。[math-l04-mathematical-programming-workflow](../../../math-l04-mathematical-programming-workflow/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-l04-mathematical-programming-workflow@e3940ddba4edd6d5618df394d38e5dc11cffb9e2a94f68e0b38c853d14d56e3d。
+- 处置依据。The published survey catalogues learned MILP branch-and-bound components and benchmarks. It contributes neither a solver-specific optimality certificate nor a performance guarantee to the mathematical-programming workflow.。版本 Scavuzzo, Aardal, Lodi and Yorke-Smith, Mathematical Programming 217 (2026), 123–166, DOI 10.1007/s10107-024-02130-y. Local copy is the 32-page preprint.。页码或卷页 32。 [主来源](https://doi.org/10.1007/s10107-024-02130-y)
 
 ## Outer Approximations of Core Points for Integer Programming
 

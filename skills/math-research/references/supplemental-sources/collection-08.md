@@ -49,12 +49,20 @@
 - 归档定位。电路评测、搜索实现与量子模型前提未复核。 未审计实验数据或把附录规则外推为通用量子算法。
 - 第六批定向筛选。adjacent。The verified preprint is an empirical LLM-plus-evolutionary quantum-circuit search framework. Its Appendix A decoder rule is architecture-specific and not a general mathematical tool. 定位。Abstract p.1; reversible walk/decoder discussion p.29; Theorem A.6 equation (A11) p.46.。全卷 46 页。 后续条件。A reusable component would require a declared circuit-state representation, gate semantics, and independent evaluator contract.
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The LLM-plus-evolutionary circuit search and architecture-specific appendix decoder rule are empirical quantum-computing material, outside the mathematical tool routes.。版本 OpenAI, arXiv:2610.22367 (2026).。页码或卷页 46。 [主来源](https://arxiv.org/abs/2610.22367)
+
 ## A21 · Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams
 
 - 原件。arXiv:2610.00583, preprint under review。PDF 物理页 1, 9。SHA-256 d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e。
 - multi-agent empirical evaluation。Abstract; Conclusion (physical p.9)。在四类共享资源环境和多模型实验中比较单协调者与分用户代理，报告多代理协作可出现性能下降。
 - 归档定位。结论依赖所列场景、提示和评价协议，未复现实验。 经验性 AI 协作研究，不是数学工具构件。
 - 第六批定向筛选。citation。This under-review empirical multi-agent study reports scenario-dependent coordination failures, not a transferable mathematical proof or computation primitive. 定位。Abstract and experimental setting p.1; safety/implications discussion p.9.。全卷 63 页。 后续条件。Reproduction would require the 77 scenario prompts, model versions, evaluation protocol, and raw episode data.
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and cited scope checked. This empirical multi-agent evaluation depends on its scenarios, prompts, model versions, and assessment protocol and supplies no mathematical proof component.。版本 Archived arXiv:2610.00583, under review. 63 physical pages.。页码或卷页 63。 [主来源](https://arxiv.org/abs/2610.00583)
 
 ## A25 · Lowered crossover points of Anthropic's subexponential 3-SAT algorithm
 
@@ -134,6 +142,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。The source proves hypergeometric 3F2 transformations and contiguous-relation families. The Gregory additions supply no matched gamma integral, arithmetic denominator bound, or nonzero shrinking linear form, so this remains scoped context. Wave 37 current-route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Krattenthaler and Rivoal, arXiv:math/0502276v1 (2005), 26 pages. No final version was used for a dependency.。页码或卷页 26。 [主来源](https://arxiv.org/abs/math/0502276)
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Reread Theorems 1–2. The hypergeometric 3F2 transformations still lack a matched gamma integral family, arithmetic denominator bound, and nonzero shrinking form. The current finite compiler is not such a family.。版本 Krattenthaler–Rivoal, arXiv:math/0502276v1 (2005).。页码或卷页 26。 [主来源](https://arxiv.org/abs/math/0502276)
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -143,6 +155,10 @@
 - 第五批定向筛选。unresolved。The PDF identifies its concrete automatic outputs as external Maple packages; those packages and their generated certificates are not in the assigned raw bundle, so the claimed automated proof/measure dependencies cannot be checked here. 后续条件。Acquire the cited ALLADI/GAT/BEUKERS/SALIKHOV package sources and representative output certificates; then screen their exact recurrences and integrality bounds.
 - 复核记录。2026-11-26T18:35:59+08:00。citation。citation。
 - 本次依据。This is the arXiv v1 text with a 2021 journal reference. It explicitly presents four external Maple packages and distinguishes automatic discovery from proof completion; those packages and their generated integrality, error, and nonvanishing certificates are absent here.。定位。1, 2。全卷 10 页。后续条件。Acquire pinned ALLADI/GAT/BEUKERS/SALIKHOV sources and concrete outputs before screening any constant-specific certificate.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-tool-router@27237436ef91c58ee599acd83e539dcf4663a77d31d7ed74f5d4f9de38ee038a。
+- 处置依据。Version and experimental-search workflow scope checked. The cited external packages and generated certificates are absent, so no automated irrationality claim is adopted.。版本 Kauers and Koutschan, arXiv:1912.10381v1 (2019-12-22), 10 physical PDF pages.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1912.10381v1)
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -175,6 +191,10 @@
 - 相关入口。[math-research](../../../math-research/SKILL.md)。
 - 第六批定向筛选。citation。Kontsevich--Zagier is a survey and status source for periods. It explicitly presents conjectural equality verification and does not supply a γ-specific transfer. 定位。Title p.1; abstract and survey scope p.2; introductory conjectural-status discussion p.4.。全卷 38 页。 后续条件。A proposed period identity must be checked against the relevant primary integral/motive source.
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-research@2ae376914345046d64be2d38229674d4fed1bc9357c99c5d88c7964ff5688c4d。
+- 处置依据。Rehashed IHES survey. It defines periods and records conjectural equality verification. It supplies no gamma-specific arithmetic transfer or decision procedure.。版本 Kontsevich–Zagier, Periods, IHES/M/01/22 (May 2001), 38 physical pages.。页码或卷页 38。 [主来源](https://archives.ihes.fr/document/M_01_22.pdf)
+
 ## G39 · Transcendence of values of logarithms of E-functions
 
 - 原件。Mathematische Annalen 394 (2026), accepted 2025-11-12; local article PDF。PDF 物理页 1, 2。SHA-256 86669c0103d2a589c9a45970734a9ebac47c737382c015fa026b546960c0301d。
@@ -190,6 +210,10 @@
 - modular forms and arithmetic holonomicity。Theorem 1.0.1 (physical p.1); contents (p.2)。在文中指定的上半平面全纯、有限指标子群变换及 cusp 亚纯条件下，证明整系数分数 q 幂级数模形式来自 congruence subgroup。
 - 版本与引用。定理适用取决于全部模形式/边界假设；与 γ 线性形式没有已核验桥梁。 已核对正式版本和主定理陈述，不外推为任意递推序列的分母结论。
 - 第六批定向筛选。citation。The formally published unbounded-denominators theorem concerns modular forms and congruence coverings. No verified bridge connects its hypotheses to γ linear forms. 定位。Published Theorem 1.0.1 p.1 and its modular-lambda reformulation p.2.。全卷 76 页。 后续条件。Need a candidate modular form with the complete upper-half-plane, finite-index transformation, cusp-meromorphy, and integral Puiseux hypotheses.
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。The unbounded-denominators theorem is for modular forms satisfying full transformation and cusp hypotheses. No verified bridge connects them to current arithmetic linear forms.。版本 Calegari--Dimitrov--Tang, Journal of the American Mathematical Society 38 (2025), 627--702.。页码或卷页 76。 [主来源](https://doi.org/10.1090/jams/1053)
 
 ## G41 · Arithmetic holonomy bounds and effective Diophantine approximation
 
@@ -214,6 +238,10 @@
 - 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T10:40:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。The source gives arithmetic-holonomy methods for Apéry-limit constructions and selected algebraic targets. The Gregory additions provide no gamma holonomy certificate, denominator control, or admissible remainder estimate, so this remains scoped context. Wave 37 current-route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Calegari, Dimitrov and Tang, arXiv:2510.04156, later ICM 2026 proceedings, 20-page archived ICM-style copy.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Archive SHA-256 and page count were recomputed. Theorem 1.1 and the Apéry-limit setup are arithmetic-holonomy context. No gamma generating function, holonomy certificate, denominator control, or admissible remainder estimate is supplied by the current skill, including the finite signed or log-free Gregory additions.。版本 Calegari, Dimitrov and Tang, arXiv:2510.04156, archived 20-page ICM-style copy.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2510.04156)
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -309,6 +337,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。citation-only。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。The reread preprint concerns special values of L-series derivatives and generalized Stieltjes constants under its own hypotheses. No installed gamma route invokes its conditional formulas or estimates. it remains a bibliography citation only. Wave 37 current-route check: the generic Farey minimum-denominator certificate adds no use of this source. disposition unchanged.。版本 Archived arXiv:1809.06921v1 (2018), 11 pages. No published-version dependency was used.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1809.06921)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Rehashed the archived preprint and reread Theorems 1.1-1.2. The generalized Stieltjes conclusions retain the Gun-Ram Murty-Rath conjecture and concern gamma_1(a,p), not ordinary Euler gamma. No current compiler or finite enclosure invokes them.。版本 Chatterjee and Gun, arXiv:1809.06921v1 (2018), published in Acta Arithmetica 185 (2018), 133-148, DOI 10.4064/aa170615-13-3.。页码或卷页 11。 [主来源](https://doi.org/10.4064/aa170615-13-3)
+
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
 - 原件。arXiv:2610.09093v1 (2026-10-06), prepared for JHEP。PDF 物理页 1, 2, 3。SHA-256 45c8d3eaecb57f220a444192220464af64f00e3a15cab1d50c4719f62e934382。
@@ -353,6 +385,10 @@
 - 版本与引用。其数学条目是各题的外部定义与 Lean 任务，论文不提供可迁移的通用证明机制。 未逐题审计 68 个形式化任务、模型运行或基准版本。
 - 第六批定向筛选。citation。This is a Lean benchmark/evaluation report for 68 externally specified open problems, rather than a mathematical proof component. 定位。Abstract and benchmark protocol p.1; problem-list appendix pages 8--9.。全卷 12 页。 后续条件。Individual benchmark problems require their own source statements, Lean artifacts, and proof review.
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and benchmark-protocol scope checked. This is a Lean evaluation report for externally specified open problems and does not supply a mathematical proof component.。版本 arXiv:2609.25050, 2026. The archived report is 12 physical pages.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2609.25050)
+
 ## O30 · GPT, the Counterexample Machine
 
 - 原件。PDF dated Aug. 2026; publication status not established from source。PDF 物理页 1, 3, 19。SHA-256 3e79d9cf748c0589ef4dc9ce68ad37ae6c1085e6c9319c29dee767dc59f3380d。
@@ -366,6 +402,10 @@
 - secondary survey of AI-generated mathematics。Abstract; selected family discussions。二次综述尝试把 OpenAI 发布材料拆成引理、构造、不等式和证明机制，并明确把有效性与新颖性留作后续核验；它是线索索引而非独立证明来源。
 - 版本与引用。所有“instrument”均依赖被综述的原始论文；作者也未以本文替代原始论证。 未逐项复核其 38 个问题族与原稿之间的对应关系。
 - 第六批定向筛选。citation。This is a secondary survey that labels its extracted instruments as requiring later validity and novelty review. It is an index, not an independent proof source. 定位。Abstract p.1; survey organization p.2; family table p.8; Hilbert--Smith survey discussion p.22.。全卷 56 页。 后续条件。Use the original OpenAI manuscript for each claimed instrument; do not adopt survey prose as a theorem interface.
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Version and cited scope checked. This secondary survey expressly leaves validity and novelty of its extracted instruments to the cited original manuscripts.。版本 Archived arXiv:2610.17090. 56 physical pages.。页码或卷页 56。 [主来源](https://arxiv.org/abs/2610.17090)
 
 ## O32 · On the proof of Falconer distance conjecture
 
@@ -535,12 +575,20 @@
 - 复核处置。2026-12-01T10:40:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7,math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
 - 处置依据。Mahler-value specialization needs a homogeneous Mahler equation, a regular algebraic evaluation point, and orbit nonsingularity. It remains background beside the installed Mahler admission route, with no gamma realization. signed Gregory intervals satisfy none of these gates.。版本 Adamczewski and Faverjon, arXiv:1508.07158v2 (2016), 46 pages. archived tutorial preprint.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1508.07158)
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574,math-hankel-pade-certificates@d59f81332a04d16fea70234d3c01f45c7b27eed6b21c1870ae38bc6b17de3831。
+- 处置依据。Rehashed both archived copies and reread its Mahler specialization discussion and Theorem 3.1. The transfer requires a homogeneous Mahler equation, regular algebraic evaluation, and full-orbit nonsingularity. No gamma realization or route from finite log-free forms satisfies those conditions.。版本 Adamczewski and Faverjon, arXiv:1508.07158v2 (2016), 46-page tutorial preprint.。页码或卷页 46。 [主来源](https://arxiv.org/abs/1508.07158)
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
 - Diophantine and transcendence problem survey。Abstract; contents; selected approximation discussion。这是一份 2004 年问题综述，覆盖丢番图方程、逼近、超越、height 等；它可作历史问题定位，不能当作当前状态或新证明工具。
 - 版本与引用。各开放问题与结果依赖被引用文献，且二十余年后状态可能已变化。 未做逐题现代文献更新，也未将其开放问题直接用于现有研究路线。
 - 第六批定向筛选。citation。Physical pp. 1--2 identify a 2004 open-problem survey; it supplies historical problem taxonomy, not a current theorem or a gamma approximation/linear-form construction. The checked p. 17 discussion concerns Waring and Mahler/Z-number questions, not Euler's constant. 定位。Abstract and contents, physical p. 1; example discussion, physical p. 17.。全卷 58 页。 后续条件。For any listed open problem, use a current primary result and separately verify whether it concerns the target constant.
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。2004 survey of open Diophantine and transcendence problems. It provides historical taxonomy rather than a current theorem or executable construction.。版本 Waldschmidt, local arXiv:math/0312440v2.。页码或卷页 58。 [主来源](https://arxiv.org/abs/math/0312440)
 
 ## P16 · Galois theory, motives and transcendental numbers
 
@@ -571,6 +619,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。citation-only。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。Reread the motive/Galois survey: its transcendence implications are explicitly conjectural and it gives no Euler--Mascheroni integer-linear form. The current finite Gregory interval has no motive transfer, so retain citation only.。版本 André, arXiv:0805.2569v1 (2008), 13 pages. no refereed replacement used for a claim.。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Archive SHA-256 and 13-page extent were recomputed. The local pp. 7–10 place period-Galois consequences under Grothendieck’s period conjecture and provide no Euler–Mascheroni realization or integer linear form. The finite Gregory compiler has no motivic-period transfer.。版本 Yves André, arXiv:0805.2569v1 (2008).。页码或卷页 13。 [主来源](https://arxiv.org/abs/0805.2569)
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -598,6 +650,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。Reread the 1-period monograph. It treats algebraic differential 1-form periods and their relations. the signed-Gregory finite rational enclosure provides neither a covered period representation nor a compatible integer-form theorem.。版本 Huber and Wüstholz, arXiv:1805.10104v8 (2022), final draft near Cambridge Tracts in Mathematics 227 (2022), DOI 10.1017/9781009019729.。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Rehashed the v8 monograph and reread its abstract and 1-motive period setup. It concerns algebraic differential 1-form periods along algebraic paths. The current gamma routines provide neither a covered period realization nor a compatible integer-form theorem.。版本 Huber and Wüstholz, arXiv:1805.10104v8 (2022), Cambridge Tracts in Mathematics 227 (2022), DOI 10.1017/9781009019729.。页码或卷页 237。 [主来源](https://arxiv.org/abs/1805.10104)
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -622,6 +678,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。adjacent-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。The reread source classifies exponential-period notions, but the current gamma route has no verified exponential-period representation, denominator mechanism, or small integer linear form. The signed Gregory enclosure is finite interval machinery and does not bridge those gates.。版本 Archived arXiv:2007.08280v4 (2025), 72 pages. the arXiv record says the article is to appear in Annales de l'Institut Fourier.。页码或卷页 72。 [主来源](https://arxiv.org/abs/2007.08280)
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Rehashed the preprint and reread Theorems 0.1 and 12.4. It compares notions of exponential period through rapid-decay and de Rham constructions. No verified exponential-period realization, denominator mechanism, or small integer linear form for gamma is supplied.。版本 Commelin, Habegger and Huber, arXiv:2007.08280v4 (2025), 72-page preprint.。页码或卷页 72。 [主来源](https://arxiv.org/abs/2007.08280)
+
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
 - 原件。arXiv:2609.15294v1 (2026-09-14)。PDF 物理页 1, 2, 3。SHA-256 8ababca8ca341314e929a25f4b89030bbafe8935356a6329349b4cbb014423f8。
@@ -635,6 +695,10 @@
 - modular-function transcendence survey。Introduction; Théorème 1。综述 Schneider 的代数点 j 值定理、Mahler 型问题与 Ramanujan Eisenstein 级数值的超越度结果。
 - 版本与引用。它主要转述 Schneider、Barré-Sirieix–Diaz–Gramain–Philibert 与 Nesterenko 的定理；没有 γ 的线性形式或误差尺度。 目标读段为引言与第一定理；未核对全部历史引文版本。
 - 第六批定向筛选。citation。The checked pages are a Bourbaki survey introduction and a statement of Schneider's algebraic-point j-value theorem. Its modular-function results are attributed to the cited primary works and provide no Euler-constant approximation or linear-form tool. 定位。Survey identity, physical p. 1; introduction and Schneider theorem, physical pp. 2--3.。全卷 37 页。 后续条件。If modular-function transcendence is needed, use the cited primary theorem with matching hypotheses.
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。Published survey identity and Schneider-theorem citation scope checked. It does not provide an Euler-constant linear-form or approximation procedure.。版本 Astérisque 245 (1997), 105–140. The archived survey is 37 physical pages.。页码或卷页 37。 [主来源](https://www.numdam.org/item/AST_1997__245__105_0/)
 
 ## P27 · On the criteria for linear independence of Nesterenko, Fischler and Zudilin
 
@@ -651,6 +715,10 @@
 - modular-form transcendence survey。Theorems 1.1, 3.1–3.2。讲解 Ramanujan 微分方程、Nesterenko 的代数独立性及其对 j 值和椭圆周期的解释。
 - 版本与引用。主结论是对既有 Nesterenko 与 Mahler 型结果的说明，D-property/zero lemma 路线要求专门微分系统；未构造 γ 的所需对象。 未审计该讲义的完整证明草图和全部参考文献。
 - 第六批定向筛选。citation。This is an expository source for Nesterenko, Mahler, and modular-form transcendence. The displayed results concern q, Eisenstein-series and modular values; the paper points readers to the primary source and supplies no target-specific gamma construction. 定位。Theorem 1.1 and exposition status, physical pp. 1--2; Theorems 3.1--3.2, physical p. 8.。全卷 27 页。 后续条件。Use the underlying primary theorem only after matching a target object to its differential-system hypotheses.
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。-。
+- 处置依据。expository account of modular-form transcendence results whose differential-system and zero-lemma hypotheses have no instantiated Euler-constant object。版本 arXiv:2011.14401v1 (2020)。页码或卷页 27。 [主来源](https://arxiv.org/abs/2011.14401v1)
 
 ## P29 · Linear independence measures for Chowla–Selberg periods
 
@@ -751,3 +819,7 @@
 - 复核记录。2026-12-01T10:40:04+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T10:40:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。Published report citation/version checked. It treats arithmetic-holonomy bounds for 1, zeta(2), and L(2, chi_-3), with no gamma construction. signed Gregory intervals provide none of the needed Apéry data, continuation, or independence hypotheses.。版本 Oberwolfach Report 14/2026, DOI 10.4171/OWR/2026/14, 70 pages. archived workshop exposition.。页码或卷页 70。 [主来源](https://doi.org/10.4171/OWR/2026/14)
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Reread the introduction, C.4 Theorem 0.1, C.6 and D.1 Proposition 2.3. The report explains the 1, zeta(2), L-value argument while retaining its underlying arithmetic-holonomy dependencies. No gamma-specific construction is supplied by the current route.。版本 Arbeitsgemeinschaft: Arithmetic Holonomy Bounds and Applications to Irrationality, Oberwolfach Report 14/2026.。页码或卷页 70。 [主来源](https://doi.org/10.4171/OWR/2026/14)

@@ -384,6 +384,10 @@
 - 适用范围。This ratio problem does not determine the F01 geometric-mean kernel or its two-winner branch/coupling conditions.。
 - 相关技能。[math-f01-geometric-mean-kernel-two-winner-audit](../../../math-f01-geometric-mean-kernel-two-winner-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-f01-geometric-mean-kernel-two-winner-audit@834ac8efa98fd4d62a56f2ace79b290c5c1da25eacf9d8ef8e0589ee928af1c7。
+- 处置依据。The source's sharp ratio optimization for power, arithmetic, and geometric means reduces its specified n-variable inequality to one variable. It does not determine F01's geometric-mean kernel or two-winner coupling conditions.。版本 Aliyev, arXiv:2405.11947 (2024).。页码或卷页 23。 [主来源](https://arxiv.org/abs/2405.11947)
+
 ## Uncentered fractional maximal functions and mean oscillation spaces associated with dyadic Hausdorff content
 
 - 原件 795cb9a5894d667511e76122034e01204f156a2dbfd37cb6d6c211731338f93c。arXiv:2506.23206v1, 29 June 2025, local 32-page preprint。物理页 1, 2。
@@ -471,6 +475,10 @@
 - 适用范围。Analytic boundary values and the required spectral measures are essential. The paper does not establish an arbitrary real-kernel L2 Schur estimate.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。Reread pp. 1--3. The analytic boundary-value and double-operator-integral setting is a scope boundary for the real weighted row/column L2 Schur test. It supplies no two-sided row/column estimate for the installed interface.。版本 Aleksandrov--Peller, arXiv:2506.15173v1, 18 Jun 2025. archived manuscript is 10 physical pages.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2506.15173)
+
 ## Bounds on the Hermite spectral projection operator
 
 - 原件 da29ea828df3fc9bf1153feb77f1a47d9f192d2ff9c62092e5042fe4223e634a。arXiv:2210.03385v1, 7 Oct 2022。物理页 1, 2。
@@ -495,6 +503,10 @@
 - 适用范围。The isometric identification still requires the source's measure or spectral-measure framework. It does not turn an arbitrary bounded kernel into a Schur multiplier.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。The preprint compares discrete, measure and spectral-measure Schur multipliers with Haagerup tensor products. It is context for the route because the finite two-sided weighted Schur test in the skill is independently stated and does not follow from an arbitrary bounded kernel.。版本 Aleksandrov–Peller, arXiv:2410.22523v1, 29 October 2024。页码或卷页 13。 [主来源](https://arxiv.org/abs/2410.22523)
+
 ## Integrals of Lipschitz–Hankel Type, Legendre Functions, and Table Errata
 
 - 原件 2ab8924c2060cb5362b62845d94f1df1a6d77ed9ca6086caa4fa58147aca6ed0。arXiv:1509.08963v3, 14 Dec 2015。物理页 1, 2。
@@ -510,6 +522,10 @@
 - 已有技能。The source proves structural results for Schur multipliers of S_p when p≤1 and introduces sufficient tensor-product classes W_p.。
 - 适用范围。The results concern the stated Schatten ranges and multiplier definitions. They do not supply a two-sided weighted row/column Schur test or a uniform spectral-parameter bound without additional kernel estimates.。
 - 相关技能。[math-f05-l2-spectral-parameter-schur-test](../../../math-f05-l2-spectral-parameter-schur-test/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-f05-l2-spectral-parameter-schur-test@39cc3ec88cdeaff5a132be2b0c774ce1f3f4120efdb6ead178294c5d60c9b968。
+- 处置依据。Reread pp. 1--3. The results concern Schur multipliers of Schatten classes for p<=1 and sufficient tensor-product classes, not the installed real-kernel weighted row/column L2 test.。版本 Aleksandrov--Peller, arXiv:1910.06891v2, 18 Oct 2019. archived manuscript is 21 physical pages.。页码或卷页 21。 [主来源](https://arxiv.org/abs/1910.06891)
 
 ## Uniform weighted inequalities for the Hankel transform transplantation operator
 
@@ -543,6 +559,10 @@
 - 适用范围。This is not the elementary Rademacher-Menshov inequality for a finite ordered orthogonal system. The assumed measure-space restriction estimate, exponent range and parameter geometry must be checked before use.。
 - 相关技能。[math-f06-menshov-rademacher-maximal-partial-sums](../../../math-f06-menshov-rademacher-maximal-partial-sums/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。The paper proves multi-parameter maximal Fourier restriction and a Menshov--Paley--Zygmund-type result. The F06 entry does not invoke a theorem from it for its finite orthogonal-prefix certificate, so the retained route is citation only.。版本 Bulj--Kovač, arXiv:2208.08111v2 (26 October 2022).。页码或卷页 16。 [主来源](https://arxiv.org/abs/2208.08111)
+
 ## Marcinkiewicz averages of smooth orthogonal projections on sphere
 
 - 原件 b8221b56e5cf23f7a851d125a949b7f2fb03cbc05853947fd6195b74b3fffbd0。Local 24-page 2021 manuscript; publication identity not established from consulted pages。物理页 1, 2。
@@ -567,6 +587,10 @@
 - 适用范围。The range 0<s<1, the disk geometry and the named analytic spaces are not interchangeable with a generic tent or dyadic-tree Carleson condition.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。The local preprint was rehashed and its stated 0<s<1 disk s-Carleson and Mobius-invariant-space setup reread. It remains a citation because those geometric and analytic hypotheses do not supply a generic tent or dyadic-tree condition for G01.。版本 Bao–Ye, Indagationes Mathematicae 34 (2023), 1338–1354, DOI 10.1016/j.indag.2023.06.005. local arXiv:2208.03706v2, 18 pages.。页码或卷页 18。 [主来源](https://doi.org/10.1016/j.indag.2023.06.005)
+
 ## BMO functions and balayage of Carleson measures in the Bessel setting
 
 - 原件 f306c878aed8c49897d10d391cb8a3966d3543616e3038b469d0a0bb38c55eaa。arXiv:1804.05668v1, 16 April 2018, local 27-page preprint。物理页 1, 2, 4, 5。
@@ -574,6 +598,10 @@
 - 引用核对。The paper studies an odd BMO space on R and Bessel-Poisson balayage, with a characterization specialized to lambda>0 and the Bessel operator.。
 - 适用范围。It does not establish a box/tent criterion for arbitrary base spaces, the TC-A4 square-function interface, or an unqualified classical Carleson theorem.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。The Bessel-Poisson balayage characterization uses the odd BMO space and Bessel operator with lambda greater than zero. It is cited context and does not give an unrestricted box-and-tent criterion.。版本 Almeida, Betancor, Castro, Fariña and Rodríguez-Mesa, arXiv:1804.05668v1, 16 April 2018.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1804.05668)
 
 ## Carleson Measures, Vanishing Mean Oscillation and Critical Points
 
@@ -583,6 +611,10 @@
 - 适用范围。This is a disk-specific v1 result. It gives no generic Carleson embedding equivalence or a direct test for arbitrary measures and base geometries.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Citation-level source for its disk/VMO critical-point setting. it is not a generic G01 Carleson embedding certificate.。版本 arXiv:2509.26338v1。页码或卷页 20。 [主来源](https://arxiv.org/abs/2509.26338)
+
 ## Some Carleson measures for the Hilbert-Hardy space of tube domains over symmetric cones
 
 - 原件 24b5f6b432ae982af94f10d64f20ac07e14daf18fa6ad1e6a8940362bc5a0ddf。arXiv:1710.11237v1, 30 October 2017, local 23-page preprint。物理页 1, 2。
@@ -590,6 +622,10 @@
 - 引用核对。The paper characterizes radial Carleson measures for a Hilbert-Hardy space on tube domains over symmetric cones and reduces selected derivative embeddings in a three-dimensional light-cone case.。
 - 适用范围。The source is confined to its tube-domain, cone and Hilbert-Hardy structures. It does not give a generic box/tent criterion or replace reproducing-kernel normalization checks.。
 - 相关技能。[math-g01-carleson-measure-box-and-tent-test](../../../math-g01-carleson-measure-box-and-tent-test/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-g01-carleson-measure-box-and-tent-test@7e87389f33c502d7f50e6046fff3cb5e0d05ddf4345ddcb2cf3351f7e7d372c0。
+- 处置依据。Version and tube-domain citation scope checked. Its symmetric-cone Hilbert-Hardy result does not yield a generic box or tent criterion.。版本 Békollé, arXiv:1710.11237v1 (2017-10-30), 23 physical PDF pages.。页码或卷页 23。 [主来源](https://arxiv.org/abs/1710.11237v1)
 
 ## Endpoint sparse bounds for Walsh-Fourier multipliers of Marcinkiewicz type
 
@@ -623,6 +659,10 @@
 - 适用范围。The theorem is conditional on the paper's modulation axioms and doubling geometry. A Lean claim in the abstract is not a local formal-proof check, and this source does not certify the current deterministic TC-A4 interface.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Version and stated metric-Carleson scope checked. The source needs its modulation axioms and doubling geometry, and does not certify the TC-A4 interface.。版本 Becker, arXiv:2508.05563v1, 49 physical PDF pages.。页码或卷页 49。 [主来源](https://arxiv.org/abs/2508.05563v1)
+
 ## Directional square functions
 
 - 原件 122275ac56feea17b2f4f4a0a704e4864b364873f9a99217bdf5a7e4b37bba11。2020 paper PDF, local version。物理页 1, 2, 3, 4, 9。
@@ -650,6 +690,10 @@
 - 引用核对。The stated main bounds concern variational Carleson operators for functions taking values in r0-intermediate UMD Banach spaces and reduce them to outer-space wave-packet embeddings.。
 - 适用范围。The scope does not turn a deterministic Carleson packing tree into a UMD variational operator theorem. The UMD, exponent, variation and wave-packet assumptions remain essential.。
 - 相关技能。[math-g05-tree-carleson-square-function-tc-a4-audit](../../../math-g05-tree-carleson-square-function-tc-a4-audit/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-g05-tree-carleson-square-function-tc-a4-audit@3431aa4abc6603773c27ed67eadaf548b37414f929603c1e0b2aed08daba08af。
+- 处置依据。Rehashed preprint. The variational Carleson bounds require intermediate UMD spaces, stated exponent and variation ranges, and outer-space wave-packet embeddings. It does not turn the deterministic tree audit into a UMD operator theorem.。版本 Local arXiv:2003.02742v2, 36 physical pages. Published Journal of the London Mathematical Society 105(3) (2022), 1363–1417, DOI 10.1112/jlms.12512.。页码或卷页 36。 [主来源](https://doi.org/10.1112/jlms.12512)
 
 ## Separating maps between commutative Banach algebras
 
@@ -687,6 +731,10 @@
 - 适用范围。Any stability transfer needs the exact p-range, symbol class, subordination relation and deficit normalization. It does not supply a generic near-extremizer theorem for unrelated variational problems.。
 - 相关技能。[math-m03-near-extremizer-stability](../../../math-m03-near-extremizer-stability/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-m03-near-extremizer-stability@f4b7b06ba62aef582220dade292806766f908c18abce04c5ecc95d7057058400。
+- 处置依据。The source's martingale and Fourier-multiplier stability estimates require stated p ranges, differential subordination and deficit normalizations. It is not a general near-extremizer stability theorem.。版本 Bañuelos and Osękowski, Journal de Mathématiques Pures et Appliquées 119 (2018), 1–44, DOI 10.1016/j.matpur.2018.09.001. Local copy is arXiv:1609.08672v1.。页码或卷页 42。 [主来源](https://doi.org/10.1016/j.matpur.2018.09.001)
+
 ## An Elementary Proof of Representation of Submodular Function as a Supremum of Measures on σ-Algebra with Totally Ordered Generating Class
 
 - 原件 b5e29db2521b2dd2e59a728b73a1191829012a38c4fe6eded75f436e29bcd1a9。arXiv:2406.18174v1, 26 Jun 2024, 9 physical pages。物理页 1, 2, 5, 6, 7, 8, 9。
@@ -697,6 +745,10 @@
 - 已采用构件。有限原子代数上的支配测度构造与指定子集取等。一般 σ-代数的扩张仍按原定理核查。[使用说明](../../../math-b02-semi-infinite-exchange/references/polymatroid-base-separation.md)
 - 复核记录。2026-11-26T18:11:16+08:00。existing。statement。
 - 本次依据。The finite atomic calibration and its source boundary are already documented in math-b02-semi-infinite-exchange, references/polymatroid-base-separation.md. The general sigma-algebra extension remains outside a generic selector API.。定位。Theorem 4 (p. 5) and its construction/proof (pp. 6--8)。全卷 9 页。后续条件。For a general sigma-algebra, retain the source's totally ordered generator and two sequential-continuity hypotheses, including the theorem's B subset A orientation.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-b02-semi-infinite-exchange@f19c24922745cadb6ec20bfec00db9c1735878d8fd570efa077d2acb103dbc06,math-m04-measurable-supremum-selection@16b61d44e8c7f26d4ecbb4cb34816427c90429386b897251693d219651e1e5da。
+- 处置依据。Method dependency for the finite ordered-generator component only: local PDF pp. 1 and 5–6 rechecked Theorem 4 for finite continuous nondecreasing submodular set functions, with B subset A and a totally ordered generating class. It does not establish a general measurable-supremum selection theorem.。版本 arXiv:2406.18174v1 (26 Jun 2024). published J. Math. Sci. Univ. Tokyo 31 (2024), 1–14。页码或卷页 9。 [主来源](https://arxiv.org/abs/2406.18174)
 
 ## Composition of analytic paraproducts
 

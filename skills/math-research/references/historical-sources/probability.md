@@ -43,6 +43,10 @@
 - 适用范围。This is not a standalone Kantorovich duality proof. A use must specify the entropic reference, marginals, support geometry, convergence mode, and the theorem's regularity assumptions.。
 - 相关技能。[math-d01-kantorovich-duality](../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。Version and cited scope checked. It treats the vanishing-entropic-regularization geometry and large deviations of couplings under stated Polish-space, cost and entropy-reference assumptions. It is not a standalone ordinary Kantorovich-duality proof.。版本 Archived arXiv:2102.04397 (2021). published in Duke Mathematical Journal 171(16) (2022), 3363–3400, DOI 10.1215/00127094-2022-0035.。页码或卷页 35。 [主来源](https://doi.org/10.1215/00127094-2022-0035)
+
 ## Kantorovich distance via spanning trees: Properties and algorithms
 
 - 原件 1916e2fb2533346280269931d57d1bca3945c09517b8abb63482dec0c6e189ea。Bigot–Fredes 2026 manuscript, 37 pp.; local copy has no arXiv identifier on its first page.。物理页 1, 3, 10, 17。
@@ -65,6 +69,10 @@
 - 适用范围。These are topology and barycenter statements on completely regular or Frechet spaces. They are not a general Kantorovich primal-dual theorem or an arbitrary transport existence criterion.。
 - 相关技能。[math-d01-kantorovich-duality](../../../math-d01-kantorovich-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d01-kantorovich-duality@9ab509a0ac89cc1930db2e4a3d88a2af131a199b385f5f0161d2368cbdf46ad9。
+- 处置依据。KR-type topologies and barycenter convergence are stated on completely regular or Frechet spaces with tightness and integrability conditions. They do not supply a general primal-dual or transport-existence theorem.。版本 arXiv:2208.02346v1, 3 Aug 2022. archive copy 16 pages.。页码或卷页 16。 [主来源](https://arxiv.org/abs/2208.02346)
+
 ## Gibbs measures over permutations of point processes with low density
 
 - 原件 751770f15949e7a4523e196b199add4602b69838c5ffa0711be7028df4cf1921。arXiv:1904.03952v1, 2019-04-08, 25 pp.。物理页 1, 2。
@@ -73,6 +81,10 @@
 - 适用范围。It is a model-specific infinite-volume Gibbs construction. It does not provide the general Gibbs variational/relative-entropy duality used by D02.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../math-d02-gibbs-entropy-duality/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。This is a model-specific infinite-volume Gibbs construction for low-density spatial permutations. It does not establish the general D02 variational or relative-entropy duality.。版本 Armendariz--Ferrari--Frevenza, arXiv:1904.03952v1 (2019-04-08). no formal version located in the checked primary record.。页码或卷页 25。 [主来源](https://arxiv.org/abs/1904.03952)
+
 ## Lagrangian Navier-Stokes diffusions on manifolds: variational principle and stability
 
 - 原件 9cb8dd7808bb8b49da0af8cce58a2377cc0992d93ad9e36213cac25eb15af6c8。arXiv:1004.2176v1, 13 April 2010, 24 physical pages。物理页 1, 2。
@@ -80,6 +92,10 @@
 - 邻近材料。The source develops a variational principle and stability/rotation analysis for stochastic Lagrangian Navier–Stokes trajectories on manifolds.。
 - 适用范围。Its stochastic-fluid action principle is outside the finite Gibbs entropy-duality interface. Manifold geometry and diffusion hypotheses prevent direct transfer.。
 - 相关技能。[math-d02-gibbs-entropy-duality](../../../math-d02-gibbs-entropy-duality/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d02-gibbs-entropy-duality@569c84d3bd64d1ae45569482ca1f19ec855bc13b60be38df49339a788666a824。
+- 处置依据。Version and cited scope checked. The stochastic variational principle characterizes Navier–Stokes diffusions on compact manifolds under its smooth divergence-free flow framework. It lies outside the finite Gibbs duality interface.。版本 Archived arXiv:1004.2176 (2010). published in Bulletin des Sciences Mathématiques 136 (2012), 857–881, DOI 10.1016/j.bulsci.2012.06.007.。页码或卷页 24。 [主来源](https://doi.org/10.1016/j.bulsci.2012.06.007)
 
 ## Bridging Freidlin--Wentzell large deviations theory and stochastic thermodynamics
 
@@ -101,6 +117,10 @@
 - 适用范围。The infinite lattice, compact spin manifold, translation invariance, and interaction assumptions are substantive. It does not establish the parameterized finite-dimensional free-energy interface without a separate reduction.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。The result is an infinite-volume gradient flow on translation-invariant continuous-spin lattice measures under specific interaction assumptions. It does not reduce to D03's finite-dimensional parameterized free-energy interface.。版本 Herry--Leble, arXiv:2502.06500v1 (2025-02-10). no publisher version found in the checked primary record.。页码或卷页 59。 [主来源](https://arxiv.org/abs/2502.06500)
+
 ## Hausdorff and packing spectra, large deviations, and free energy for branching random walks in R^d
 
 - 原件 d2d03f550668683bed84bd74b9dd970a7a2247dd4f178b156ac2166adc09332e。arXiv:1305.2034v2, 20 Mar 2014, 56 physical pages。物理页 1, 2, 3, 4, 5。
@@ -108,6 +128,10 @@
 - 邻近材料。The article links branching-random-walk level-set dimensions, large deviations, and a model-specific free-energy function, allowing general increment distributions subject to its branching construction.。
 - 适用范围。It is not the D03 one-dimensional defect-chain free-energy estimate. Any transfer must establish the supercritical branching model, the relevant domain of the log-Laplace/free-energy function, and the stated level-set observable.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。The branching-random-walk multifractal spectrum and free-energy results require its supercritical branching model and level-set observable. They do not give D03's one-dimensional defect-chain estimate.。版本 arXiv:1305.2034v2, 20 Mar 2014. archive copy 56 pages.。页码或卷页 56。 [主来源](https://arxiv.org/abs/1305.2034)
 
 ## The Free Energy of an Enriched Continuous Random Energy Model in the Weak Correlation Regime
 
@@ -129,6 +153,10 @@
 - 适用范围。It has no source-verified entropy-chain, projection or rigorous stationary-law theorem usable by the existing mathematical skills. Keep as contextual reading until a precise statistical model and result are identified.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../math-d04-entropy-chain-rule/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。The applied first-order Markov survey-response model has no source-verified entropy-chain, projection or stationary-law theorem that could extend D04.。版本 arXiv:2403.17982v1, 24 Mar 2024. archive copy 20 pages.。页码或卷页 20。 [主来源](https://arxiv.org/abs/2403.17982)
+
 ## On mixing of Markov chains: Coupling, spectral independence, and entropy factorization
 
 - 原件 f57822b994a57c0862ebea45ae2a4251249882c64668f223ffb2529135bb47a5。arXiv:2103.07459v1, 2021-03-12, 42 pp.。物理页 1, 3, 4, 5, 6。
@@ -137,6 +165,10 @@
 - 适用范围。The results require the spin-system state space, feasible pinnings, marginal bounds and theorem-specific spectral/coupling hypotheses. They do not supply a general entropy chain rule.。
 - 相关技能。[math-d04-entropy-chain-rule](../../../math-d04-entropy-chain-rule/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-d04-entropy-chain-rule@cef8825098617c39fa7467405a9a86bce30aabc5ef7757f7dc881d92eaf48e9c。
+- 处置依据。The mixing and modified log-Sobolev results require the paper's finite spin system, feasible pinnings, marginal bounds, and spectral/coupling hypotheses. They are not an entropy chain rule for arbitrary distributions.。版本 Blanca et al., arXiv:2103.07459v1 (2021).。页码或卷页 42。 [主来源](https://arxiv.org/abs/2103.07459)
+
 ## Late levels of nested occupancy scheme in random environment
 
 - 原件 b9e72f8116a5d4d3c78f99bfffc7721ab77e91a015112aa0b8c4415007545014。arXiv:2106.04843v1, 9 Jun 2021。物理页 1, 2, 4。
@@ -144,6 +176,10 @@
 - 邻近材料。The source studies late occupancy levels in a random environment generated by a weighted branching process, with random box probabilities across generations.。
 - 适用范围。The model is not a controlled finite-horizon flow LP. Occupancy asymptotics do not by themselves yield E01 conservation constraints or policy recovery.。
 - 相关技能。[math-e01-occupation-measure-flow-lp](../../../math-e01-occupation-measure-flow-lp/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e01-occupation-measure-flow-lp@7c7fda836f81d3a554ba5a976dfbbfae2c7e4f48cc0c95aac76195073e77de60。
+- 处置依据。Version and cited scope checked. Nested occupancy in a random environment is governed by a weighted branching process and asymptotic regimes. It is not a controlled finite-horizon occupation-measure flow LP.。版本 Archived arXiv:2106.04843 (2021). published in Stochastic Models 38(1) (2022), 130–166, DOI 10.1080/15326349.2021.1984948.。页码或卷页 37。 [主来源](https://doi.org/10.1080/15326349.2021.1984948)
 
 ## Truncated Hausdorff Moment Problem and Analytic Solution of the Time-Optimal Problem for One Class of Nonlinear Control Systems
 
@@ -160,6 +196,10 @@
 - 邻近材料。In its linear-Gaussian risk-sensitive game, the verification argument uses a C1,2 candidate and a vanishing stochastic-integral condition; the paper identifies particular no-regret consequences when the equilibrium measure is minimal.。
 - 适用范围。The result is a model-specific portfolio game with Riccati solvability and admissibility hypotheses. It cannot be exported as a general minimal-martingale-measure or HJB statement.。
 - 相关技能。[math-e02-nonlocal-hjb-supersolution](../../../math-e02-nonlocal-hjb-supersolution/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
+- 处置依据。risk-sensitive asset management via a two-person stochastic differential game and the Follmer-Schweizer measure. Its portfolio, martingale-measure, and short-selling assumptions do not construct a nonlocal HJB supersolution.。版本 Journal of Applied Probability 52(3) (2015), 703-717, DOI 10.1239/jap/1445543841. archived preprint arXiv:1407.6649v2.。页码或卷页 15。 [主来源](https://doi.org/10.1239/jap/1445543841)
 
 ## Stochastic Fokker-Planck PIDE for conditional McKean-Vlasov jump diffusions and applications to optimal control
 
@@ -203,6 +243,10 @@
 - 邻近材料。Theorem 2.1 constructs an equilibrium liquidation strategy under a finite state space and an a.s. limiting state, after ordinary or randomized stopping can fail to have an equilibrium.。
 - 适用范围。An equilibrium liquidation strategy is not the Snell-envelope optimum. The finite state, limiting-state, mean-standard-deviation objective, and divisible stopping-right setup cannot be replaced by a general adapted reward process.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Version and cited scope checked. Mean-standard-deviation liquidation equilibria in the discrete infinite-horizon model are distinct from Snell-envelope optimal stopping. The finite-state, limiting-state and divisible stopping-right hypotheses remain essential.。版本 Archived arXiv:1802.08358 (2018). published in SIAM Journal on Financial Mathematics 10(3) (2019), 667–697, DOI 10.1137/18M1216432.。页码或卷页 28。 [主来源](https://doi.org/10.1137/18M1216432)
 
 ## Capacity of the range of random walk: moderate deviations in dimensions 4 and 5
 
@@ -378,6 +422,10 @@
 - 适用范围。This decomposition requires the stated innovation hypothesis and L2 setting. It provides no conditional exponential moments, so it cannot replace Bernstein or Freedman hypotheses.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Preprint context: representation/decomposition of martingales with independent increments. it does not establish the route's ordered conditional Bernstein moment assumption.。版本 arXiv:2406.18716 (2024 preprint)。页码或卷页 11。 [主来源](https://arxiv.org/abs/2406.18716)
+
 ## Existence and uniqueness for reflected BSDE with multivariate point process and right upper-semi-continuous obstacle
 
 - 原件 120bd514c6d6879fb31b90a308e1af73b4b692174f0385f6fca54fb913cb3586。arXiv:2310.00190v1 (2023), 16 pp.。物理页 1, 2。
@@ -549,6 +597,10 @@
 - 适用范围。These implications require the paper’s measurable coefficient, driving-noise, solution-space, and compatibility conditions. They are not automatic for an arbitrary compensated jump integral.。
 - 相关技能。[math-j04-jump-compensation-fubini-exit-settlement](../../../math-j04-jump-compensation-fubini-exit-settlement/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。The Yamada–Watanabe implications require the source's jump-SDE solution-space, noise and compatibility framework. They are cited background for compensation interfaces and no theorem is imported into the tool.。版本 Barczy, Li and Pap, arXiv:1312.4485v3, 29 November 2014.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1312.4485)
+
 ## Ergodicity of Conditional McKean-Vlasov Jump Diffusions
 
 - 原件 68829d79f31828508a5c1bed3f76914edd5a56c2e269fefef2c586f3d07632a7。2025 preprint, 24 pp.。物理页 1, 2。
@@ -637,6 +689,10 @@
 - 适用范围。The supplied pages do not establish a sharp constant, vector extension, non-doubling transfer or a theorem for arbitrary rough kernels.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../probability-analytic-endpoint-methods/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。Published version and cited weak-type scope checked. The paper supplies a classical Calderón-Zygmund proof route, without the broader endpoint transfers excluded by the current skill.。版本 Stockdale, arXiv:1812.11392. Journal of Mathematical Analysis and Applications 487(2) (2020), 124016, 12 physical PDF pages.。页码或卷页 12。 [主来源](https://doi.org/10.1016/j.jmaa.2020.124016)
+
 ## A dimension-free weak-type (1,1) bound for the vector Riesz transform on R^n
 
 - 原件 851f98e114adcc7dd19c9c0ff9b479e0866345ef8c0afda2ed5d7fca75437278。arXiv:2608.18068v1, local 12-page preprint。物理页 1, 2。
@@ -644,6 +700,10 @@
 - 引用核对。Theorem 1.1 states a dimension-independent vector weak-(1,1) upper bound with constant 2. The stated route uses a fractional-Laplacian obstacle decomposition rather than scalar-coordinate estimates.。
 - 适用范围。Only the statement and its named obstacle input were checked. The source is a 2026 v1 preprint and does not certify a sharp constant, a scalar endpoint transfer, weighted variants, or the full proof chain.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../probability-analytic-endpoint-methods/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。The local v1 states a dimension-free vector Riesz-transform weak type estimate via a fractional-obstacle argument. Its proof is not an active dependency of the analytic endpoint tool and does not transfer to the tool's other models.。版本 Ouyang, Spector and Stockdale, arXiv:2608.18068v1, 2026 preprint.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2608.18068)
 
 ## A proof of the weak (1,1) inequality for singular integrals with non doubling measures based on a Calderon-Zygmund decomposition
 
@@ -676,6 +736,10 @@
 - 引用核对。The principal theorem relates a weak estimate for a Riesz-transform setting to a martingale-transform estimate with a numerical comparison constant.。
 - 适用范围。The source predates and does not by itself give the modern vector weak-(1,1) statement, an optimal numerical constant, or a transfer across distinct filtrations and operator normalizations.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../probability-analytic-endpoint-methods/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。The local journal article was rehashed and its principal Riesz/martingale weak-estimate comparison reread. It does not itself give the current modern vector weak-(1,1) normalization or a transfer across filtrations.。版本 Varopoulos, Annales de l'Institut Fourier 31(1) (1981), 257–264. local journal PDF, 9 pages.。页码或卷页 9。 [主来源](https://www.numdam.org/item/AIF_1981__31_1_257_0/)
 
 ## A variant of Yano’s extrapolation theorem on Hardy spaces
 
@@ -736,6 +800,10 @@
 - 引用核对。The paper proves weak-(1,1) estimates for a special decomposable class of rough homogeneous kernels.。
 - 适用范围。It does not establish weak-(1,1) for every mean-zero L log L angular kernel, nor a vector-valued or weighted endpoint conclusion.。
 - 相关技能。[probability-analytic-endpoint-methods](../../../probability-analytic-endpoint-methods/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d。
+- 处置依据。Rehashed local PDF. The theorem is weak type (1,1) for a special class of rough homogeneous Calderón–Zygmund kernels. It gives no general weighted, vector-valued or arbitrary L log L endpoint conclusion.。版本 Stefanov, Studia Mathematica 147(1) (2001), 1–8, DOI 10.4064/sm147-1-1.。页码或卷页 13。 [主来源](https://doi.org/10.4064/sm147-1-1)
 
 ## A Non-asymptotic Approach to Best-Arm Identification for Gaussian Bandits
 
@@ -845,6 +913,10 @@
 - 适用范围。The constants depend on epsilon and the product-uniform model is essential. The statement does not furnish an efficient coalition-finding algorithm or a result for arbitrary input measures.。
 - 相关技能。[probability-boolean-fourier-invariance](../../../probability-boolean-fourier-invariance/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+- 处置依据。Rehashed local manuscript. Its coalition statement assumes independent uniform residual coordinates and fixed error. It is neither an efficient coalition algorithm nor a Boolean Fourier invariance theorem used operationally by the skill.。版本 arXiv:2609.16401, 14 September 2026, local 18-page manuscript.。页码或卷页 18。 [主来源](https://arxiv.org/abs/2609.16401)
+
 ## Boolean Functions Whose Fourier Transform Is Concentrated on the First Two Levels
 
 - 原件 7c88ad69256ea8315b4695f0424f7c9279c675bbf7113275b497f14abf0731c9。Ehud Friedgut, Gil Kalai and Assaf Naor, 12-page paper scan。物理页 1, 2。
@@ -909,6 +981,10 @@
 - 适用范围。The higher-dimensional statement is explicitly described as a proof sketch in the inspected text. No unproved sketch is admitted as a reusable theorem, and all conclusions concern Euclidean Brownian motion.。
 - 相关技能。[probability-brownian-potential-fractals](../../../probability-brownian-potential-fractals/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-brownian-potential-fractals@c1b3fb8fa006606794d3933ee62de2e032e2855f42499c2bc817dc051e045ee4。
+- 处置依据。The local monograph was rehashed and the stated planar cut-line and higher-dimensional comparison results reread. The higher-dimensional statement is only a proof sketch in the inspected text, so no reusable theorem is added.。版本 Bass–Burdzy, Cutting Brownian Paths, Memoirs of the American Mathematical Society 137(657) (1999). local 99-page monograph.。页码或卷页 99。 [主来源](https://www.ams.org/memo/0657/)
+
 ## A short proof of the Dvoretzky–Kiefer–Wolfowitz–Massart inequality
 
 - 原件 eef2ee7975d2bb8309e871a15f68052cf7c47a76b269b168f5e2244e79d5e30e。Henry W. J. Reeve, arXiv:2403.16651v1 (2024), 11 pp.。物理页 1, 2, 3, 5, 8。
@@ -928,6 +1004,10 @@
 - 引用核对。This is a pedagogical source deriving the Bernoulli entropy rate and introducing the Cramer transform. It is appropriate for notation or background only.。
 - 适用范围。Exercises and informal derivations are not a source for a new quantitative or uniform large-deviation interface. Any application must independently verify the actual iid or process-level theorem used.。
 - 相关技能。[probability-concentration-chaining](../../../probability-concentration-chaining/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-concentration-chaining@8560732028fc23c7359f7b6c0ea1d4555b37dcad9741c7ed717b253d4f118f13。
+- 处置依据。The notes develop introductory Bernoulli and Cramér large deviations. They are pedagogical background and do not certify a quantitative chaining or process-level large-deviation interface.。版本 Konarovskyi, An Introduction to Large Deviations, course notes dated 16 February 2021.。页码或卷页 51。 [主来源](https://www.math.uni-leipzig.de/~konarovskyi/teaching/2020/LDP_UH/pdf/LDP.pdf)
 
 ## Concentration
 

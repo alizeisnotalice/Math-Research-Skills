@@ -14,12 +14,20 @@
 - 依赖与状态。Bessel-function identity for gamma / finite Taylor sums and optimal asymptotic truncation / Theorem 1 excludes rounding and log(n)-evaluation error published-scoped-numeric-only
 - 调用入口。[Brent–McMillan 区间](brent-mcmillan-enclosure.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。Theorem 1 and Corollary 2 certify numerical error for the Brent–McMillan algorithm. They supply no arithmetic linear form or irrationality criterion.。版本 Brent and Johansson, Mathematics of Computation 84 (2015), 2351–2359, DOI 10.1090/S0025-5718-2015-02931-7. The archived copy is arXiv:1312.0039v1.。页码或卷页 10。 [主来源](https://doi.org/10.1090/S0025-5718-2015-02931-7)
+
 ### 04 · An asymptotic expansion for the error term in the Brent-McMillan algorithm for Euler's constant
 
 - 版本与身份。local arXiv:1809.04342v2 (16 Feb 2019), 9 pp; published R. B. Paris, Journal of Mathematics Research 11(3) (2019), 60-66, doi:10.5539/jmr.v11n3p60. SHA-256 为 `ac75af081586e59595491e6da33b8ca5064783fd38c3ebd7c89044566a4ae75f`。
 - 本机原文定位。\['local PDF p.6, Theorem 1 (3.7); p.7, Theorem 2 (4.2)', 'published J. Math. Research 11(3) (2019), 60-66, Theorems 1-2'\]
 - 核对范围。Derives asymptotic expansions as x-&gt;+infinity for the optimally truncated Bessel-product remainder and the resulting Brent-McMillan error. It refines numerical error analysis only; it neither states nor implies irrationality of gamma.
 - 依赖与状态。terminant-function asymptotics/hyperasymptotics / optimal truncation N=x or 2x / asymptotic expansion for I_0(2x)^{-2} published-scoped-numeric-only
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The two asymptotic error expansions refine Brent–McMillan numerical analysis. They do not introduce a classical gamma irrationality criterion.。版本 Paris, Journal of Mathematics Research 11 (2019), 60–66, DOI 10.5539/jmr.v11n3p60. The archived copy is arXiv:1809.04342v2.。页码或卷页 9。 [主来源](https://doi.org/10.5539/jmr.v11n3p60)
 
 ### 09 · Approximation Of Logarithm, Factorial And Euler Mascheroni Constant Using Odd Harmonic Series
 
@@ -48,6 +56,10 @@
 - 本机原文定位。local PDF pp. 1–10 (dated 11 Nov 2008), especially p. 1 integral identities; formula catalogue, not theorem/proof text
 - 核对范围。Unrefereed collection of integral, series, product, and continued-fraction formulae for γ; individual identities are not independently proved in this document.
 - 依赖与状态。The document attributes individual formulae to its bibliography, but gives no derivations sufficient to audit them here. / Any formula selected for a tool must be rechecked against its cited primary source or independently proved. blocker: bibliography/lead only; do not ingest catalogue formulas as certified skill rules.
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。This is a formula catalogue whose listed integral and series identities have no derivations sufficient for theorem-level reuse. It remains a bibliography and context source.。版本 Gourdon--Sebah web manuscript, revision dated 2008-11-11. No refereed primary version was identified.。页码或卷页 10。 [主来源](https://numbers.computation.free.fr/Constants/Gamma/gammaFormulas.pdf)
 
 ### 15 · Euler's constant: Euler's work and modern developments
 
@@ -94,6 +106,10 @@
 - 核对范围。This is a 2010 workshop presentation surveying computation and Ramanujan-related formulas. It explicitly states that irrationality/transcendence of γ was not known; it is not a primary proof source or a new irrationality criterion.
 - 依赖与状态。presentation-level review of continued fractions and computation rather than a self-contained theorem/proof dependency presentation-audited; background only, no proof component selected
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The slides survey Ramanujan-related formulas and computational history and explicitly retain the open status of irrationality. They are not a proof-bearing primary source.。版本 Brent, CARMA Workshop presentation, 8 July 2010. The local 66-page slide deck is the checked source.。页码或卷页 66。 [主来源](https://maths-people.anu.edu.au/~brent/pd/Euler_CARMA_10.pdf)
+
 ### 47 · Some new algorithms for high-precision computation of Euler's constant
 
 - 版本与身份。Formal citation and DOI checked; local file is a later author-hosted one-page abstract, not the 1980 full text. SHA-256 为 `e4290e83059ffd586850d06c1b474b93d7dc22bf2362abe946e04bc6593da7dc`。
@@ -134,6 +150,10 @@
 - 依赖与状态。Thomae transformation and the hypergeometric-to-series identity / partial-fraction linear forms in 1,gamma,logarithms / double-integral equality / Sondow's 2003 Beukers-integral criterion published-scoped-conditional
 - 调用入口。[有理核的线性形式](../../math-sondow-log-fractional-certificate/references/rational-kernel-linear-form.md)
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
+- 处置依据。Proposition 1, Lemmas 2--3, and Theorem 1 were reread. They supply the installed conversion from rational kernels to linear forms and retain the source fractional-part condition for any irrationality inference.。版本 Sondow with Zlobin, Mathematica Slovaca 59(3) (2009), 307--314. Local text is arXiv:math/0211075v4.。页码或卷页 7。 [主来源](https://doi.org/10.2478/s12175-009-0127-2)
+
 ### 04 · Metrical irrationality results related to values of the Riemann zeta-function
 
 - 版本与身份。Jaroslav Hančl and Simon Kristensen, arXiv:1802.03946v1, 12 Feb 2018, 19 pp. The local file is a preprint and no formal publication is asserted here. SHA-256 为 `6f0ff21275b0c347c0b6dc9665860b13906b12ca766a3f12587301aac70b36d9`。
@@ -150,12 +170,20 @@
 - 核对范围。Establishes the displayed binomial-coefficient infinite product for e^gamma and hypergeometric/integral representations. It provides representations and numerical evaluation routes, not an irrationality statement for gamma or e^gamma.
 - 依赖与状态。Thomae hypergeometric transformation / digamma integral / beta integral / double-integral representation of gamma preprint-scoped-representation-only
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The local proof pages establish an infinite product for exp(gamma) and related hypergeometric representations. They supply no integer-form decay or irrationality conclusion.。版本 Sondow, arXiv:math/0306008, 2003. No journal version was verified.。页码或卷页 5。 [主来源](https://arxiv.org/abs/math/0306008)
+
 ### 07 · An irrationality measure for Liouville numbers and conditional measures for Euler's constant
 
 - 版本与身份。local arXiv:math.NT/0307308 (23 Jul 2003), 12 pp; no formal journal publication located in the checked author/arXiv records. Local conditional proof chain checked at pp.7-11. SHA-256 为 `a91aebbac1ee54ae0acb6d24b44d68f5b4d658d86e0ea88eba6a6c0e416c0ab8`。
 - 本机原文定位。\['local PDF p.8, Theorem 1; p.9, Theorem 3; pp.10-11, conditional exponent results', 'arXiv:math.NT/0307308 (23 Jul 2003)'\]
 - 核对范围。Theorem 1 conditionally concludes that gamma is irrational and has irrationality base beta(gamma)&lt;=2e if lim_n log(log S_n)/n=0; later results impose other explicit hypotheses and, in places, additionally assume gamma irrational. The paper offers numerical evidence for hypotheses, not their proof.
 - 依赖与状态。Sondow's Beukers-integral criterion d_{2n}I_n={log S_n} / Stirling and prime-number-theorem asymptotics / conditional approximation lemmas for irrationality bases/exponents preprint-scoped-conditional
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The gamma statements are conditional on unproved asymptotic premises for the specified fractional-part quantities. The source provides no unconditional irrationality result or finite component for the present routes.。版本 Sondow, An irrationality measure for Liouville numbers and conditional measures for Euler's constant, arXiv:math/0307308.。页码或卷页 12。 [主来源](https://arxiv.org/abs/math/0307308)
 
 ### 12 · Criteria for Irrationality of Euler's Constant
 
@@ -174,6 +202,10 @@
 - 核对范围。Proves γ=∫_\[0,1\]^2 (1−x)/((1−xy)(−log(xy))) dxdy, alongside the alternating analogue for log(4/π); its final theorem concerns a ζ* integral identity, not an irrationality result for γ.
 - 依赖与状态。Termwise integration/geometric expansion and the standard Γ(s)ζ*(s) integral in local pp. 4–5. / The article explicitly describes Beukers integrals only as analogy; no transfer of Apéry irrationality is established. candidate: validated integral-representation component; not an irrationality certificate.
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The double-integral representation of gamma and the zeta-star identity are representations and numerical-analysis context. The source gives no denominator, nonvanishing, or decay argument for irrationality.。版本 Sondow, American Mathematical Monthly 112 (2005), 61–65, DOI 10.1080/00029890.2005.11920168. The archived copy is a 2004 manuscript.。页码或卷页 6。 [主来源](https://doi.org/10.1080/00029890.2005.11920168)
+
 ### 14 · Euler's constant, q-logarithms, and formulas of Ramanujan and Gosper
 
 - 版本与身份。Published primary: Jonathan Sondow and Wadim Zudilin, Ramanujan J. 12 (2006), no. 2, 225–244, doi:10.1007/s11139-006-0075-1; local file is arXiv v1 (2003-04-02), described by the authors as an extended preprint. SHA-256 为 `80b8fdd56e422cb559f4e0dda4fb38e81eaa512f976ec7285a0918252fa04342`。
@@ -181,6 +213,10 @@
 - 核对范围。For its explicitly defined I_{n,m}, L_{n,m} and range 2^(n−1)≤m≤2^(n+1), proves the stated fractional-part equality d_{2n}L_{n,m} mod 1 = d_{2n}I_{n,m}; develops q=2/3 formulae and asymptotics. It does not assert an unconditional irrationality proof for γ.
 - 依赖与状态。The local proof derives the representation through Lemmas 1–7, then invokes the prime-number-theorem growth of d_N to ensure 0&lt;d_{2n}I_{n,m}&lt;1 (p. 9). / It explicitly builds on Sondow's earlier criteria; its q&gt;3 damping obstruction is Lemma 14 (local pp. 22–23). q-对数值和几何指数尾可用有理区间计算。分数部分判据保留指标范围、整数性和渐近前提。
 - 调用入口。[q-对数路线](../../math-sondow-log-fractional-certificate/references/q-logarithm-path.md)
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
+- 处置依据。The reread q-logarithm identities and finite rational-function series support the installed directed finite interval branch. The fractional-part criterion retains its index, integrality, and asymptotic hypotheses.。版本 Sondow--Zudilin, The Ramanujan Journal 12(2) (2006), 225--244. Local text is arXiv:math/0304021v1.。页码或卷页 23。 [主来源](https://doi.org/10.1007/s11139-006-0075-1)
 
 ### 21 · Generalizations of Guillera-Sondow's double integral formulas
 
@@ -191,6 +227,10 @@
 - 调用入口。[高维正积分](../../math-sondow-log-fractional-certificate/references/double-integral-extensions.md)
 - 复核记录。2026-11-26T18:11:16+08:00。scoped-reference。statement。
 - 本次依据。The full preprint proof of the m-dimensional Lerch identities and the gamma positive-integral specialization is already source-pinned in the installed math-sondow-log-fractional-certificate reference. It is a representation/positive-kernel interface, not an irrationality criterion.。定位。local arXiv:math/0606287v3 pp.1-2, Theorems 3-4; p.3, Example 2; pp.3-5, proof via simplex substitution and analytic continuation。全卷 6 页。后续条件。Existing interface only: any later denominator or irrationality use needs a separately derived finite rational/integer transform, nonvanishing, and shrinking bound.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
+- 处置依据。Theorems 1--4 and their Lerch-transcendent hypotheses were reread. They support the installed integral-representation branch only and provide no arithmetic clearing, nonzero form, or irrationality deduction.。版本 Zlobin, arXiv:math/0606287v3, 2006. No journal version was verified.。页码或卷页 6。 [主来源](https://arxiv.org/abs/math/0606287v3)
 
 ### 22 · Integrals Over Polytopes, Multiple Zeta Values and Polylogarithms, and Euler's Constant
 
@@ -223,12 +263,20 @@
 - 复核记录。2026-11-26T19:04:42+08:00。scoped-reference。statement。
 - 本次依据。The paper uses Sondow's identity and fractional-part criterion, already exposed by math-sondow-log-fractional-certificate with exact finite weights and directed logarithm bounds. Its claimed all-n Lemma 3 is only computer checked through n=200 in the source, Lemma 4 invokes another conjectured formula, and the final fractional-part conclusion replaces d_{2n} by an asymptotic inside braces. Exact rational recomputation confirms equation (37) through n=1000, which remains finite evidence rather than the omitted proof.。定位。physical pp. 1--9, Sondow criterion (8), Lemma 3 and equations (37)--(38), Lemma 4 and equations (42), (46)--(47), final equations (55)--(60)。全卷 10 页。后续条件。Any irrationality route still needs an all-n proof of the required identities, an exact scaled integer form, nonvanishing, and a justified Sondow fractional-part bound along an infinite subsequence.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@afd8fc34989a4695b0541056eabc834035a6b56dfa0ea1c68f5d9919146a1391。
+- 处置依据。The source asserts an irrationality conclusion from Sondow's criterion, but its stated all-n inputs are replaced by finite computations and conjectural or numerical steps. The installed route may use it only as an explicit rejection guard.。版本 Suman, arXiv:2312.00295v1, 2023. No formal version was verified.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2312.00295)
+
 ### 44 · Rebuttal of Kowalenko's paper as concerns the irrationality of Euler's constant
 
 - 版本与身份。Primary record checked: local file is arXiv:1202.3093v4. SHA-256 为 `6b0edd98b5d2337dfe5683e50626c61c189c75d51fb440b1cf68b9431bd2244e`。
 - 本机原文定位。Local arXiv PDF pp.1-3: abstract; sections 2-3. arXiv:1202.3093v4 (2012-04-05).
 - 核对范围。A claim audit/counterargument: it identifies the invalid inference in Kowalenko's asserted proof and concludes that irrationality of gamma remains open. It also records that the alleged rational series representation was known; it supplies no positive irrationality certificate.
 - 依赖与状态。The rebuttal depends only on explicit counterexamples to the claimed digit/randomness and positive-series arguments. It must be used as a negative guardrail, not as a source of a proof or an approximation method. guardrail-rebuttal
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The three-page rebuttal identifies a defective irrationality argument and confirms that Euler-constant irrationality remains open. It supplies a negative guardrail, not an operational proof component.。版本 Coffey--Sondow, arXiv:1202.3093v4, 2012. No formal version was asserted by the checked source record.。页码或卷页 3。 [主来源](https://arxiv.org/abs/1202.3093v4)
 
 ### 56 · Vacca-type series for values of the generalized-Euler-constant function and its derivative
 
@@ -251,6 +299,10 @@
 - 本轮构件复核。Local hash, header and Theorem 1 were rechecked. Its proof route depends on the Meijer-G residue identity, CMF state vectors, dual-convergence criterion and asymptotic strong recessivity. The paper labels the broader trajectory family conjectural and gives no cleared-integer-form irrationality step, so no duplicate component was added here.。 [math-gamma-meijer-cmf](../../math-gamma-meijer-cmf/SKILL.md)
 - 采用范围。arXiv:2610.13919v1, 2026-10-09。物理页 32; local pp. 8-20。 [主来源](https://arxiv.org/abs/2610.13919v1)
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-gamma-meijer-cmf@42a6310dbf3cd902a35e2fac39af6715084734788aa6b24bfa634582f2863223。
+- 处置依据。The local Theorems 1–3 construct a Meijer-G and CMF approximation framework. Its claimed trajectory family remains conjectural and it gives no denominator-cleared small nonzero form, so the existing finite recurrence route is not enlarged.。版本 Kalisch, Monderer, Leibtag, Weinbaum and Kaminer, An Infinite Family of Apéry-like Recurrences for Euler's Constant, arXiv:2610.13919v1.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2610.13919v1)
+
 ### 08 · Application of Padé Approximation to Euler’s constant and Stirling’s formula
 
 - 版本与身份。local HAL hal-02017852v3 (submitted 9 Aug 2019), 18 pp; published Marc Prévost and Tanguy Rivoal, The Ramanujan Journal 54(1) (2021), 177-195, doi:10.1007/s11139-019-00201-9. SHA-256 为 `947724ac14cd2e703f46d5d920a26458c799a4685d191c91a1a58850d847ff93`。
@@ -258,6 +310,10 @@
 - 核对范围。Gives an effective Padé error bound for the digamma expansion and resulting fast convergent approximations to gamma; local p.4 explicitly says these approximations cannot prove irrationality because of log(n) and denominator growth.
 - 依赖与状态。Stieltjes-integral representations for digamma/log-Gamma / near-diagonal Padé approximants / orthogonal-polynomial error identity and comparison published-scoped-numeric-only
 - 调用入口。[正矩 Padé](../../math-gamma-multiple-laguerre-approximants/references/legendre-pade-moments.md)
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
+- 处置依据。The pp.6--12 positive moment, Pade remainder, and stated bounds were reread for the installed finite moment branch. The source itself records that its approximations do not prove irrationality because of logarithms and denominator growth.。版本 Prevost--Rivoal, The Ramanujan Journal 54(1) (2021), 177--195. Local text is HAL hal-02017852v3.。页码或卷页 18。 [主来源](https://doi.org/10.1007/s11139-019-00201-9)
 
 ### 24 · Legendre modified moments for Euler's constant
 
@@ -278,6 +334,10 @@
 - 复核记录。2026-11-30T23:29:22+08:00。scoped-reference。statement。
 - 本轮构件复核。Local hash and header rechecked. The source uses Aptekarev approximants, Meijer-G/hypergeometric constructions and creative telescoping. It does not establish a denominator-cleared small nonzero form for gamma, so no additional irrationality component was adopted.。 [math-gamma-continued-fraction-recurrence](../../math-gamma-continued-fraction-recurrence/references/source-and-scope.md)
 - 采用范围。arXiv:1010.1420v3, 2013-12-29; J. Number Theory 133(2) (2013)。物理页 16; local pp. 8-15。 [主来源](https://arxiv.org/abs/1010.1420v3)
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-gamma-continued-fraction-recurrence@5de359aaa5790fcbe45241140ad738c992ea16bc485697be9928609fe531261d。
+- 处置依据。The actual pp.8--12 give equation (21), the two second-order recurrences, and the continued-fraction conversion used by the installed recurrence interface. They do not prove its denominators sufficient for gamma irrationality.。版本 Hessami Pilehrood--Hessami Pilehrood, Journal of Number Theory 133(2) (2013). Local text is arXiv:1010.1420v3.。页码或卷页 16。 [主来源](https://doi.org/10.1016/j.jnt.2012.08.016)
 
 ### 31 · On linear forms containing the Euler constant
 
@@ -344,6 +404,10 @@
 - 调用入口。[Gamma 多 Laguerre 矩](../../math-gamma-multiple-laguerre-approximants/references/legendre-pade-moments.md)
 - 复核记录。2026-11-26T18:11:16+08:00。scoped-reference。statement。
 - 本次依据。The Rivoal Gamma-derivative moment/recurrence data are already routed by math-gamma-multiple-laguerre-approximants/references/legendre-pade-moments.md and comparison.md, including the paper-specific published citation and scope boundary.。定位。physical pp. 1--5, 8; Theorems 1--2, Corollary 1, Proposition 1; Trans. Amer. Math. Soc. 361 (2009), 6115--6149, DOI 10.1090/S0002-9947-09-04905-8。全卷 37 页。后续条件。Use the existing Gamma-moment route with its stated normalization; any irrationality claim must overcome the source's explicit factorial-height versus subexponential-error obstruction.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@65596530c0ef9f7484363c9594a39d0ac59f413b07d74f135ff1f674d66620f1。
+- 处置依据。Theorem 1 gives subexponential rational approximations to log(x)+gamma and Theorem 2 gives simultaneous approximations. The paper itself records that factorial-height denominators prevent an irrationality consequence, so the existing recurrence route remains scope-bound.。版本 Rivoal, Transactions of the American Mathematical Society 361 (2009), 6115–6149, DOI 10.1090/S0002-9947-09-04905-8.。页码或卷页 37。 [主来源](https://doi.org/10.1090/S0002-9947-09-04905-8)
 
 ### 42 · Rational approximations for values of the digamma function and a denominators conjecture
 
@@ -412,6 +476,10 @@
 - 复核处置。2026-12-01T10:40:04+08:00。scoped-context-reviewed。math-euler-constant-irrationality@25ec6359fb91dd98dbc67043dfcd660fa43de0b37efae9fe412cc000d02a27f7。
 - 处置依据。Reread the finite-multiple-zeta/finite-adelic analogue paper. It explicitly distinguishes its finite analogues from the unresolved real gamma irrationality problem. its Gregory coefficients do not transfer to the current classical rational-tail enclosure.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025), published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281. both archived copies match.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ca902c707f052d94cd1eda0124184ff4c279390d502da6843760821364963574。
+- 处置依据。Rehashed both archive copies and reread the abstract and introduction. The paper explicitly studies finite analogues and keeps real-gamma irrationality unresolved. Its finite-ring framework and correspondence conjecture do not transfer to the current classical finite enclosures.。版本 Kaneko, Matsusaka and Seki, arXiv:2401.09935v2 (2025), published in IMRN 2025(2), rnae281, DOI 10.1093/imrn/rnae281.。页码或卷页 14。 [主来源](https://doi.org/10.1093/imrn/rnae281)
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
@@ -439,6 +507,10 @@
 - 本机原文定位。local PDF p. 1, Main Theorem and Corollaries 1.2–1.3; pp. 13–14, proofs of those corollaries
 - 核对范围。It constructs explicit integral/binomial sequences a_m/b_m→−δ for the Euler–Gompertz constant δ, not γ. Corollary 1.2 follows by differentiating the stated uniform limit and using the identity for ∫x^k e^(−x)/(x+1)dx. No denominator-versus-error estimate sufficient for irrationality is asserted or obtained, and its conjectural digamma formula is not a theorem.
 - 依赖与状态。uniformity in the proof of Theorem 1.1 before differentiation (PDF pp. 3, 13) / the integral identity in Lemma 3.1 used in Corollary 1.2 (PDF p. 13) / growth/nonvanishing required for irrationality is absent; Conjecture 1.4 remains unselected preprint-audited; δ-approximation component only, metadata-date conflict retained and no irrationality dependency accepted
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The main theorem constructs approximants to the Euler–Gompertz constant delta. The source has no theorem that transfers the construction to Euler's constant gamma or yields an irrationality conclusion.。版本 Bolbachan, Rational approximants for the Euler–Gompertz constant, arXiv:1104.4721v2.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1104.4721)
 
 ### 43 · Rational function approximations of the special function e^x E_1(x) and applications to irrationality of Euler-Gompertz constant delta
 
@@ -468,6 +540,10 @@
 - 核对范围。Theorem 1.2 says at most one member of the indicated infinite archimedean set {gamma} union {psi(r/n)} is algebraic; this does not decide whether gamma itself is algebraic. Theorems 1.3-1.8 concern p-adic Euler-Lehmer constants and p-adic digamma values in C_p, including distinctness and 'at most one algebraic' assertions, so they are not archimedean gamma irrationality results.
 - 依赖与状态。Keep the domains separate: the classical digamma identity is archimedean, whereas the p-adic function uses log_p, a fixed embedding into C_p, and its own Euler-Lehmer constants. Selected results rely on the cited Murty-Saradha inputs; no cross-domain transfer is justified. guardrail-archimedean-padic
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The archimedean at-most-one-algebraic statement concerns a family containing gamma, while the remaining theorems concern p-adic constants. Neither isolates a classical gamma irrationality conclusion.。版本 Chatterjee and Gun, Acta Arithmetica 162 (2014), 199–213, DOI 10.4064/AA162-2-4. The archived copy is arXiv:1308.6451v1.。页码或卷页 13。 [主来源](https://doi.org/10.4064/AA162-2-4)
+
 ### 52 · The generalized-Euler-constant function γ(z) and a generalization of Somos's quadratic recurrence constant
 
 - 版本与身份。Local PDF identifies arXiv:math/0610499v1 (2006-10-16); primary published version: J. Sondow and P. Hadjicostas, Journal of Mathematical Analysis and Applications 332(1) (2007), 292–314, DOI 10.1016/j.jmaa.2006.10.064. SHA-256 为 `bfb366f2eb7595081072b9a8c43804794e162bc92faa75d9ad2af1e67a8b340d`。
@@ -475,12 +551,20 @@
 - 核对范围。Defines γ(z)=Σ_{n≥1}z^{n−1}(1/n−log((n+1)/n)) for \|z\|≤1, with γ(1)=γ and γ(−1)=log(4/π). Theorem 1 gives polylogarithm series; Theorem 13/root-of-unity formulas and Theorem 16 derivative formulas are exact identities. They do not establish irrationality of γ or of the displayed special values.
 - 依赖与状态。Proofs use absolutely convergent rearrangements and analytic continuation via the Lerch transcendent; root-of-unity evaluations use the Weierstrass product for Γ, and derivative evaluations use the Kinkelin–Bendersky hyperfactorial/Barnes G machinery. candidate — exact generalized-Euler-constant/roots-of-unity identity toolkit only; preserve the γ(z), base, and Γ/Barnes scope and do not promote it to an irrationality result.
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The checked theorem pages define the generalized Euler-constant function and root-of-unity identities. They do not yield an irrationality statement for Euler's constant or its displayed special values.。版本 Sondow--Hadjicostas, Journal of Mathematical Analysis and Applications 332(1) (2007), 292--314. Local text is arXiv:math/0610499v1.。页码或卷页 26。 [主来源](https://doi.org/10.1016/j.jmaa.2006.10.064)
+
 ### 53 · Transcendence of generalized Euler-Kronecker constants
 
 - 版本与身份。Local source is arXiv:2402.13138 (8 pp); primary version verified as N. Kandhil and R. Lunia, Bulletin of the Australian Mathematical Society 109(3) (2024), 464–470, DOI 10.1017/S0004972723000631 (online 2023-07-10). SHA-256 为 `ab88b3f19e96e87f0ae83c2266fbf137dd2b838076cf43ec3c122fcbaba41e86`。
 - 本机原文定位。08:G55; local PDF pp. 1–7, especially Theorem 1.2 and Lemmas 2.3, 3.2–3.3
 - 核对范围。For a fixed number field K and prime-ideal subsets Ω_i satisfying the stated summability and finite asymmetric-difference hypotheses, Theorem 1.2 proves that at most one γ_K(Ω_i)/δ_K(Ω_i) is algebraic. The K=Q specialization is a family statement; it neither proves γ irrational nor applies to arbitrary generalized-Euler data without its hypotheses.
 - 依赖与状态。The local proof chain is explicit: ideal-counting/partial summation gives Lemma 2.2; finite/infinite Ω formulae give Lemma 3.2/Corollary 3.3; subtracting two alleged algebraic values reduces to logarithms of rationals and invokes Lindemann's theorem plus unique factorisation. candidate — narrowly use the Euler–Kronecker family separation theorem with all Ω/K hypotheses recorded; no direct Euler-constant irrationality claim.
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。Theorem 1.2 concerns a constrained family of Euler--Kronecker constants over a number field. Its at-most-one-algebraic conclusion does not decide Euler's constant.。版本 Kandhil--Lunia, Bulletin of the Australian Mathematical Society 109(3) (2024), 464--470. Local text is arXiv:2402.13138v1.。页码或卷页 8。 [主来源](https://doi.org/10.1017/S0004972723000631)
 
 ### 54 · Transcendental values of the digamma function
 
@@ -500,12 +584,20 @@
 - 核对范围。For Diamond's p-adic constants, Theorem 1 (prime q) gives at most one algebraic member of {γ_p,γ_p(r,q)}. Theorem 2 gives transcendence of ψ_p(r/p)+γ_p when q=p, and of p^N/(p^N−1)H'_N(r/q)+γ_p when q≠p with p^N≡1 mod q. It is not a theorem about classical γ or Morita's Γ_p without the stated identification.
 - 依赖与状态。Uses Diamond's p-adic log-gamma/digamma setup, p-adic Hurwitz zeta/L-functions and Okada non-vanishing, cyclotomic-unit multiplicative independence, and Kaufman's p-adic linear-forms-in-logarithms result. candidate — p-adic-only module; keep prime/modulus, Diamond-function, and logarithm-normalization hypotheses explicit.
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The theorems concern Diamond's p-adic digamma values and p-adic Euler constants. They cannot be transferred to the classical archimedean Euler constant without a separate identification.。版本 Murty and Saradha, Acta Arithmetica 133 (2008), 349–362, DOI 10.4064/aa133-4-4.。页码或卷页 14。 [主来源](https://doi.org/10.4064/aa133-4-4)
+
 ### 57 · Continued Fractions and Irrationality Measures for Chowla–Selberg Gamma Quotients
 
 - 版本与身份。Local PDF metadata: arXiv:2510.00215v5, dated 2026-09-29. Author publication list describes an Algebra & Number Theory version as ‘to appear’; no journal VoR treated as verified here. SHA-256 为 `c2746cbbdb3c30b9c44741fe728573b42ad56ad16cba150020421ebb944928fc`。
 - 本机原文定位。08:P39-02; local PDF pp. 1–3, 16–19, 20–25; actual PDF heading and arXiv metadata
 - 核对范围。This is not the bundled P39 title. It defines CS(D) and proves explicit irrationality-measure bounds for 20 listed Chowla–Selberg gamma quotients/algebraic multiples; e.g. Theorem 6.2 gives μ(CS(−3))&lt;5.548, μ(CS(−7))&lt;5.282, and qualifying bounds for other CS(D). It does not concern Euler's γ, arbitrary Γ values, or p-adic quotients.
 - 依赖与状态。Preprint proof chain inspected: hypergeometric/CM evaluations and continued fractions (Sections 4–6) supply rational approximants; Lemma 1.2 turns decay plus denominators into measures; Theorem 7.3 gives denominator control and Proposition 7.7 uses prime-distribution asymptotics. Theorem 6.2 depends on this whole chain, not just numerical CF recognition. candidate — preprint theorem may be used only for the named CS(D) quotients and its stated irrationality-measure bounds after retaining its complete denominator/CM hypotheses; title corrected from the mixed P39 bundle.
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The explicit irrationality-measure bounds apply to named Chowla–Selberg Gamma quotients under the source's continued-fraction and denominator arguments. They do not concern Euler's constant gamma.。版本 Cohen and Zudilin, Continued Fractions and Irrationality Measures for Chowla–Selberg Gamma Quotients, arXiv:2510.00215v5.。页码或卷页 29。 [主来源](https://arxiv.org/abs/2510.00215)
 
 ### 58 · Variations on a theme of Apéry
 
@@ -525,6 +617,10 @@
 - 本机原文定位。local scanned 8-page lecture slides, pp. 1–8; no numbered proposition/proof recoverable from this scan
 - 核对范围。Expository lecture connecting γ to an exponential-motive extension and period conjectures; the slide deck is not a formal-paper proof source.
 - 依赖与状态。The slides state they are based on joint work with Peter Jossen; the substantive construction/proofs are in the separate local Exponential motives preprint (SHA 7da885c162606b3c7a2b377d532e59097e51a6856c7f9ba75071d559d2e5ebf5), §12.8. / No standalone proof pages or independently auditable theorem are present in this scanned talk file. blocker: use only as a pointer to the Fresán–Jossen preprint; do not distill it as a proof-bearing skill source.
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。The scanned slides are an expository pointer to joint work with Jossen and contain no independently auditable theorem proof. The conditional exponential-period consequences remain outside the operational gamma routes.。版本 Fresán, Euler's constant and exponential motives, lecture slides dated 2024-06-03. No refereed version was verified.。页码或卷页 8。 [主来源](https://javier.fresan.perso.math.cnrs.fr/beijing.pdf)
 
 ### 19 · Exponential Motives（及专论 Euler's constant and exponential motives）
 
@@ -554,6 +650,10 @@
 - 核对范围。Unconditionally, Theorem 1 relates the value rings G, E, D for arithmetic Gevrey orders 0,-1,1. The statements on Gamma derivatives at nonintegral algebraic points, Gompertz delta, and Euler gamma not lying in E are conditional: Theorem 2 assumes E cap D=Q, while Theorem 3/Corollary 1 assume Conjecture 2. This paper does not prove irrationality of Euler's constant gamma.
 - 依赖与状态。Preserve three distinct Gevrey regimes: E-functions (order -1), analytic continuations of G-functions (0), and divergent E-functions/renormalized values D (1), with a specified non-anti-Stokes summation direction. Selected arithmetic conclusions require exactly the stated conjecture(s), so no conditional consequence may enter an unconditional gamma skill. conditional-framework
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。Theorems 2--3 impose E cap D or Conjecture 2. They give a conditional arithmetic-Gevrey framework and no unconditional Euler-constant irrationality criterion.。版本 Fischler--Rivoal, arXiv:2301.13518v1, 2023. The local 18-page preprint is the checked text.。页码或卷页 18。 [主来源](https://arxiv.org/abs/2301.13518v1)
+
 ### 48 · Séries Gevrey de type arithmétique, II. Transcendance sans transcendance
 
 - 版本与身份。Formal primary version checked: Ann. of Math. 151 (2000), 741-756; local file is arXiv:math/0003239v1. SHA-256 为 `676b0f33a59c84107bf0607fcfc22b1b7b019f346880207cf19de5ede75a6fe8`。
@@ -561,12 +661,20 @@
 - 核对范围。Part II studies values of holonomic arithmetic Gevrey series of nonzero order. Theorem 2.1.1 applies to an order s&lt;0 series with algebraic/denominator growth and a minimal annihilator, under vanishing at an algebraic point at every infinite place; it yields a local solution basis. Its Lindemann-Weierstrass and E-function consequences are structural results, not a result on Euler's constant gamma.
 - 依赖与状态。Its proofs explicitly build on Part I's singularity/purity theorems and distinguish arithmetic Gevrey orders below zero from positive-order divergent series, including p-adic summability phenomena. Do not identify formal p-adic equalities such as sum n n!=-1 with an archimedean gamma statement. foundational-framework
 
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。Part II is a structural theorem for holonomic arithmetic Gevrey series under its stated order, annihilator, and algebraic-point hypotheses. It does not provide such a verified representation for gamma.。版本 André, Annals of Mathematics 151 (2000), 741–756. The archived copy is arXiv:math/0003239v1.。页码或卷页 16。 [主来源](https://arxiv.org/abs/math/0003239)
+
 ### 49 · Séries Gevrey de type arithmétique, I. Théorèmes de pureté et de dualité
 
 - 版本与身份。Formal primary version checked: Ann. of Math. 151 (2000), 705-740; local file is arXiv:math/0003238v1. SHA-256 为 `6f2b59f64f44cf46904d9013a505ab57160695975ca96b797560f606854a9ef4`。
 - 本机原文定位。Local arXiv PDF pp.1-4: introduction, purity and duality theorems. Formal article: Annals of Mathematics 151 (2000), 705-740; arXiv:math/0003238v1.
 - 核对范围。Part I defines arithmetic and Nilsson-Gevrey series and proves purity/duality for a minimal polynomial-coefficient differential operator. For s not equal to 0 it controls nontrivial singularities and exchanges order s at 0 with -s at infinity; for s=0 it is the G-function/Fuchsian regime. These are conditional-on-hypotheses structural tools, not a gamma irrationality theorem.
 - 依赖与状态。Application requires a verified holonomic arithmetic (Nilsson-)Gevrey representation, minimal annihilator, correct sign/order s, and the specified sector/Stokes qualification in the duality statement. The use of p-adic analysis for the s=0/G-operator portion cannot be silently replaced by an archimedean statement. foundational-framework
+
+- 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。-。
+- 处置依据。Part I proves purity and duality for arithmetic Nilsson–Gevrey series. Its hypotheses require a verified differential operator, order, and sector data, none of which turns this source into a theorem on Euler's constant.。版本 André, Annals of Mathematics 151 (2000), 705–740. The archived copy is arXiv:math/0003238v1.。页码或卷页 36。 [主来源](https://arxiv.org/abs/math/0003238)
 
 ### 59 · Generalized Eta constants from Gumbel moments
 

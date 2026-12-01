@@ -23,6 +23,10 @@
 - 邻近材料。The result is a matrix concentration theorem for strongly Rayleigh laws with spanning-tree application.。
 - 适用范围。It requires negative-dependence and matrix hypotheses outside the scalar H05 interface.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The matrix Chernoff bound is for strongly Rayleigh distributions and spanning-tree sparsifiers. It requires negative dependence structure absent from generic Chernoff-Hoeffding inputs.。版本 Kyng, Song and Zhang, arXiv:1810.08345v1 (2018). archived manuscript has 31 physical PDF pages.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1810.08345)
+
 ## A Note on Talagrand’s Variance Bound in Terms of Influences
 
 - 原件 c9eb1c702efb826eef81db7f118c01e4c83b7a0247ab45eca7856477c219ff86。local PDF stamped arXiv:1007.0677v3 (26 July 2011) but internally dated 29 March 2022。物理页 1, 2。
@@ -142,6 +146,10 @@
 - 邻近材料。The abstract assumes jointly Gaussian entries, a norm bound, and a global bilinear small-ball condition.。
 - 适用范围。It is a singular-value result for random matrices. K04 does not supply its global matrix hypotheses.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The paper assumes global matrix small-ball and norm conditions to bound least singular values. No installed route supplies those matrix hypotheses.。版本 Nie, arXiv:2111.05553, 2021。页码或卷页 42。 [主来源](https://arxiv.org/abs/2111.05553)
+
 ## Matrix Chernoff concentration bounds for multipartite soft covering and expander walks
 
 - 原件 aa59c110650c143fc8235d035f53a08705386ebee5c67d37f68396429eb4bbc6。arXiv:2504.04067v1 (2025)。物理页 1, 2。
@@ -191,6 +199,10 @@
 - 邻近材料。The opening describes star-VRJP, time-change partial exchangeability, and mixtures of Markov processes.。
 - 适用范围。Reinforcement, graph involution, and randomization distinguish it from a prescribed-rate jump generator.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The star-VRJP uses reinforcement, graph involution, and randomization. Those ingredients are absent from the finite jump-generator interfaces.。版本 Sabot and Tarrès, arXiv:2102.08988v3, 2024。页码或卷页 57。 [主来源](https://arxiv.org/abs/2102.08988)
+
 ## Weighted Chernoff Information and Optimal Loss Exponent in Context-Sensitive Hypothesis Testing
 
 - 原件 d71c2862a1947b0bcef83dde64f1762a5471925b2ab00ee0ca8709807cbec967。Local manuscript dated 2026-05-12; no canonical preprint identifier on inspected pp.1–2。物理页 1, 2。
@@ -218,6 +230,10 @@
 - 适用范围。This is specific to the spherical mixed p-spin setting; finite-size error and interpolation hypotheses must be read from the proof pages.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Spherical spin-glass free-energy convergence is model-specific context. It does not prove the route's parameterized free-energy workflow for other models.。版本 Subag, Journal of Statistical Physics 189 (2022), article 29, archive arXiv:2203.09291。页码或卷页 13。 [主来源](https://doi.org/10.1007/s10955-022-02988-2)
+
 ## Free Energy Subadditivity for Symmetric Random Hamiltonians
 
 - 原件 6f3263203fbe8e51ab67da091daf2b349ed206352c68a9cc00af3d0e9942a49d。arXiv:2208.11279v3 (14 Mar 2023)。物理页 1, 2。
@@ -225,6 +241,10 @@
 - 已有技能。For compact state spaces with transitive compact-group action and invariant Hamiltonian law, the paper states a subadditivity property of expected free energy in the Hamiltonian law, including Gaussian-temperature and quantum extensions.。
 - 适用范围。The result depends on its group invariance and reference measure; tightness and model-specific corollaries need the later proof sections.。
 - 相关技能。[math-d03-parameterized-free-energy](../../../../math-d03-parameterized-free-energy/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-d03-parameterized-free-energy@7c8ad7a2601e224b8d9c3a30210d7ea202102f6a533ccde19e5493fcf60e9dba。
+- 处置依据。Context only: local PDF p. 1 was reread. The subadditivity statement requires a compact space with a transitive compact-group action and invariant random-Hamiltonian law, so it is not a generic route dependency.。版本 arXiv:2208.11279v3 (14 Mar 2023). published J. Math. Phys. 64 (2023), 043302。页码或卷页 16。 [主来源](https://doi.org/10.1063/5.0124718)
 
 ## Contractivity of Bellman Operator in Risk Averse Dynamic Programming with Infinite Horizon
 
@@ -234,6 +254,10 @@
 - 适用范围。Contraction and convergence are conditional on the source’s risk functional and assumptions; this does not cover arbitrary time-consistent or time-inconsistent risk criteria.。
 - 相关技能。[math-e03-tree-bellman-cross-layer-budget](../../../../math-e03-tree-bellman-cross-layer-budget/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e03-tree-bellman-cross-layer-budget@63a0339ede3142c2a9f7d69d88a98de3e366a9173a54e936667d47af4fbed2c8。
+- 处置依据。The contraction proof concerns a support-bounded coherent conditional risk measure in infinite-horizon dynamic programming. It does not establish the route's tree Bellman cross-layer budget invariant.。版本 Kopa and Šmíd, Operations Research Letters 51(2) (2023), 133–136, archive arXiv:2208.01990。页码或卷页 6。 [主来源](https://doi.org/10.1016/j.orl.2023.01.008)
+
 ## PhiBE: A PDE-based Bellman Equation for Continuous Time Policy Evaluation
 
 - 原件 8cb0b8ea1de62a3a814df6c40105bc067f5dc1d51ee91a5d0cfe57f4bb117acb。2024 author manuscript。物理页 1, 2。
@@ -241,6 +265,10 @@
 - 已有技能。Formulates continuous-time policy evaluation from discretely observed data through a PDE Bellman equation, motivated by the bias of a purely discrete-time Bellman approximation to an unknown SDE.。
 - 适用范围。The accuracy assertion depends on smooth continuous-time dynamics and the paper’s sampling assumptions; it is not a generic replacement for all discrete RL Bellman equations.。
 - 相关技能。[math-e03-tree-bellman-cross-layer-budget](../../../../math-e03-tree-bellman-cross-layer-budget/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e03-tree-bellman-cross-layer-budget@63a0339ede3142c2a9f7d69d88a98de3e366a9173a54e936667d47af4fbed2c8。
+- 处置依据。E03 index records PhiBE as Bellman-equation context. no installed tree-Bellman cross-layer budget step imports the PDE policy-evaluation proof.。版本 Journal of Machine Learning Research 27 (2026), 1–68. preprint arXiv:2405.12535 archive line.。页码或卷页 66。 [主来源](https://jmlr.org/papers/v27/24-0734.html)
 
 ## A Class of Recursive Optimal Stopping Problems with Applications to Stock Trading
 
@@ -346,6 +374,10 @@
 - 适用范围。The source targets an uncontrolled-state class; time inconsistency remains material outside that reformulation and publication status is not established here.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Read the finite-horizon uncontrolled-state mean-field stopping formulation on local pp. 1–2. The state process is unaffected by stopping and time consistency is restored only after the stated enlarged-state construction.。版本 Cosso and Perelli, arXiv:2503.04269v1, 6 March 2025.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2503.04269v1)
+
 ## Non-linear PDE Approach to Time-Inconsistent Optimal Stopping
 
 - 原件 dfc1112f365e7e9998daa23f023249b9c2c456eb95158e90847d7af066615de7。arXiv:1510.05766v3。物理页 1, 2。
@@ -353,6 +385,10 @@
 - 已有技能。Transforms a class of objectives nonlinear in expected stopping time into standard control with an auxiliary state/value function and characterizes the auxiliary problem by a viscosity PDE.。
 - 适用范围。The transformation covers the paper’s nonlinear expectation-time objective class, not arbitrary forms of time inconsistency.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Read the auxiliary-state transformation and viscosity-PDE scope on local pp. 1–2. It addresses the paper’s nonlinear expected-stopping-time objectives and does not cover arbitrary time inconsistency.。版本 Miller, arXiv:1510.05766v3.。页码或卷页 18。 [主来源](https://arxiv.org/abs/1510.05766v3)
 
 ## On the Monotonicity of the Stopping Boundary for Time-Inhomogeneous Optimal Stopping Problems
 
@@ -394,6 +430,10 @@
 - 已有技能。Reduces finite-horizon stopping for semi-Markov processes, including terminal costs, to an explicitly constructed semi-Markov decision process to obtain existence and computation results.。
 - 适用范围。The reduction is finite-horizon and semi-Markov-specific; it does not state a general result for arbitrary non-Markov processes.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。E04 index records the finite-horizon semi-Markov stopping paper as context. the installed Snell-envelope route does not reuse its proof.。版本 arXiv:2107.07510v1。页码或卷页 27。 [主来源](https://arxiv.org/abs/2107.07510v1)
 
 ## Optimal Stopping under Adverse Nonlinear Expectation and Related Games
 
@@ -460,6 +500,10 @@
 - 适用范围。This is a benchmarking/application setting for randomized optimization, adjacent to stochastic stopping theory rather than a general Snell-envelope method.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。benchmarking randomized heuristic optimizers using a solver-call cost and an optimal stopping formulation. Its empirical performance-distribution assumptions do not supply a finite posterior-tree or Snell-envelope certificate.。版本 Physical Review Applied 6 (2016), 054016, DOI 10.1103/PhysRevApplied.6.054016. archived preprint arXiv:1608.05764.。页码或卷页 21。 [主来源](https://doi.org/10.1103/PhysRevApplied.6.054016)
+
 ## Randomized Policy Optimization for Optimal Stopping
 
 - 原件 95407fb7bb5ab4573a212a4e9f182a9cc866ddccfdc99d6d39f6a39ba1ea398e。2022 working-paper PDF。物理页 1, 2。
@@ -479,6 +523,10 @@
 - 已有技能。Restricts stopping to Poisson intervention times and solves the recursive objective using a penalized BSDE with jumps and a Jacod–Pham-type decomposition between intervention times.。
 - 适用范围。Both Poisson timing and the jump/recursive structure are substantive restrictions; the method is not an unrestricted stopping rule.。
 - 相关技能。[math-e04-snell-envelope-optimal-stopping](../../../../math-e04-snell-envelope-optimal-stopping/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e04-snell-envelope-optimal-stopping@437983a36c2f7a1c01cdd286cbc6af8579dd91736dcb3d61e2f4cbbc2abf2515。
+- 处置依据。Poisson-constrained recursive stopping uses penalized BSDEs with jumps and a Jacod–Pham decomposition. It is context and does not prove the route's general Snell-envelope stopping assumptions.。版本 Liang, Wei, Wu and Xu, SIAM Journal on Control and Optimization 63(4) (2025), 2734–2762, archive arXiv:2407.17975。页码或卷页 29。 [主来源](https://doi.org/10.1137/24M1680301)
 
 ## Risk Sensitive Optimal Stopping
 
@@ -522,6 +570,10 @@
 - 已有技能。Defines measurable locally convex spaces for i.i.d. random vectors and states a weak large-deviations principle for empirical means, including an upper bound for convex sets and entropy/Fenchel–Legendre identification.。
 - 适用范围。This is a locally-convex measurable-space extension with a weak LDP and convex-set upper-bound scope; it does not assert a full LDP in every topological vector space.。
 - 相关技能。[math-h01-uniform-cramer-moderate-deviations](../../../../math-h01-uniform-cramer-moderate-deviations/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。Reread pp. 1--5. The weak large-deviations principle and convex-set upper bound require the paper's measurable locally convex setting for iid empirical means. They do not yield the installed uniform Cramer moderate-deviation certificate.。版本 Petit, arXiv:1103.4416v1, 22 Mar 2011. archived manuscript is 38 physical pages.。页码或卷页 38。 [主来源](https://arxiv.org/abs/1103.4416)
 
 ## From uniform renewal theorem to uniform large and moderate deviations for renewal-reward processes
 
@@ -1003,6 +1055,10 @@
 - 适用范围。The theory requires the stated activity-index and truncation/rescaling assumptions; it is not a finite-sample conditional Bernstein guarantee.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。The local preprint was rehashed and its high-frequency Ito-semimartingale limit-theorem scope reread. It is citation context because the activity-index, truncation and rescaling model does not yield the finite conditional Bernstein certificate implemented by I01.。版本 Todorov–Tauchen, Annals of Applied Probability 24(5) (2014), 1850–1888, DOI 10.1214/13-AAP965. local arXiv:1407.0518v1, 40 pages.。页码或卷页 40。 [主来源](https://doi.org/10.1214/13-AAP965)
+
 ## Measures and Integrals in Conditional Set Theory
 
 - 原件 0bdf979d2d4967d1c459cfb3319fce71594de41913eba41df2f3920c62bf92a4。arXiv:1701.02661v3 (20 Mar 2018)。物理页 1, 2。
@@ -1021,6 +1077,10 @@
 - 引用核对。Yu studies conditional Pearson correlation, correlation ratio, and maximal correlation, and uses conditional maximal correlation to define an information-correlation function and derive a noninteractive-simulation impossibility result.。
 - 适用范围。The paper concerns conditional dependence measures, not concentration of ordered increments; the exact functional definitions and simulation conditions must be retained.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Conditional Pearson, correlation-ratio and maximal-correlation results concern noninteractive simulation. They do not yield a Bernstein inequality for ordered conditional increments.。版本 Yu, arXiv:1811.03918, revised manuscript dated 28 May 2019.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1811.03918)
 
 ## On Distributions of Exponential Functionals of the Processes with Independent Increments
 
@@ -1041,6 +1101,10 @@
 - 适用范围。The asserted results concern the paper’s nonlinear SPDE assumptions and boundary conditions; they are not general martingale or conditional-Bernstein bounds.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Rehashed local PDF. The source studies continuity moduli and small-ball laws for nonlinear parabolic SPDEs under stated boundary conditions. It has no conditional-Bernstein proof role in I01.。版本 arXiv:2508.05032, local preprint PDF, 48 physical pages.。页码或卷页 48。 [主来源](https://arxiv.org/abs/2508.05032)
+
 ## Persistence of Sums of Correlated Increments and Clustering in Cellular Automata
 
 - 原件 26e984d1403fd3960420b2e87ac52cec83faa3af935e83db7c16bf1d5eee8987。manuscript (2017 in source inventory; no identifier visible on inspected page)。物理页 1, 2。
@@ -1060,6 +1124,10 @@
 - 适用范围。Association is a dependence-order property, not a conditional Bernstein inequality; Gaussian equivalence is only within the stated Gaussian class.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Version and association scope checked. Block association is a dependence-order property and does not imply I01 conditional centering or moment assumptions.。版本 Jakubowski and Karłowska-Pik, arXiv:1009.3743v2 (2011-02-04), 19 physical PDF pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1009.3743v2)
+
 ## Product Space for Two Processes with Independent Increments under Nonlinear Expectations
 
 - 原件 8568bb7a0afcc69d9e6005cd2fcbb4d85055c10e8ec3317ab917792e6f66f066。arXiv:1601.05507v1 (21 Jan 2016); manuscript dated 14 Oct 2018。物理页 1, 2。
@@ -1067,6 +1135,10 @@
 - 引用核对。Using discretization, the authors construct a nonlinear expectation on a product space so that two given independent-increment processes can be represented as one process with independent increments.。
 - 适用范围。The construction is in the nonlinear/G-expectation framework and is not an ordered-increment Bernstein estimate; the differing arXiv and manuscript dates should not be treated as publication metadata.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Citation-level nonlinear-expectation product-space framework. it is not an ordinary conditional Bernstein inequality.。版本 arXiv:1601.05507v1。页码或卷页 12。 [主来源](https://arxiv.org/abs/1601.05507)
 
 ## Spectral Conditions for Equivalence of Gaussian Random Fields with Stationary Increments
 
@@ -1103,6 +1175,10 @@
 - 适用范围。This is a financial optimization result for the specified conditional-independence model and power utility, not a generic conditional-increment tail bound.。
 - 相关技能。[math-i01-ordered-increment-conditional-bernstein](../../../../math-i01-ordered-increment-conditional-bernstein/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i01-ordered-increment-conditional-bernstein@fbb7fd747facd65325c93784250065e1a30a5930366c53cd0cb310257c1a8096。
+- 处置依据。Published identity and cited scope checked. Conditional independence in the financial power-utility model supplies no conditional Bernstein moment assumptions.。版本 Kallsen and Muhle-Karbe, arXiv:0911.3608v1, Annals of Applied Probability 20 (2010), 2162-2177, 16 physical PDF pages.。页码或卷页 16。 [主来源](https://doi.org/10.1214/10-AAP680)
+
 ## Weighted Gaussian Approximations for Increments of the Uniform Empirical and Quantile Processes: Fixed-Endpoint Extensions to the Finite-Count Scale
 
 - 原件 81afa2f95543677bde92e52edea6f06fa53baa3a126513761e7112699efa4156。preprint (2026 in source inventory; no identifier visible on inspected pages)。物理页 1, 2。
@@ -1134,6 +1210,10 @@
 - 适用范围。Absolute continuity is not automatic from Doob--Meyer; the filtration, stopping-time type, and representation assumptions must be checked.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Absolutely-continuous-compensator conditions are relevant filtration context, but no Janson theorem is an active I02 callable assertion. a compensator density still requires the stated filtration and stopping-time hypotheses.。版本 arXiv:1005.3053v1 (2010). archive PDF: 17 physical pages.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1005.3053)
+
 ## Andô-Douglas Type Characterization of Generalized Conditional Expectations, Optional Projections and Predictable Projections
 
 - 原件 1972bc057c1492d29f9697b6d1a99bbeb53e1d46020703847555a56799b8f7f7。arXiv:1402.1155v2 (24 Mar 2014)。物理页 1, 2。
@@ -1153,6 +1233,10 @@
 - 适用范围。The result is tied to the Boltzmann–Enskog collision kernel and functional-analytic criteria; it does not give a generic density theorem for jump processes.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。The local preprint was rehashed and its Boltzmann–Enskog McKean–Vlasov collision setting reread. Its Besov-density and full-support conclusions are model-specific and are not a generic filtration or compensator identity.。版本 Ennis–Rüdiger–Sundar, arXiv:2410.21528v2 (29 Jan 2025), 36 pages.。页码或卷页 36。 [主来源](https://arxiv.org/abs/2410.21528)
+
 ## European Options in Market Models with Multiple Defaults: the BSDE Approach
 
 - 原件 5aaa1a10e0eb16b062f97d2c0e3da0c1b9f0f20b01f94e89e2fdbb7f17eb2c72。preprint dated 6 Jan 2026。物理页 1, 2。
@@ -1161,6 +1245,10 @@
 - 适用范围。The representation distinguishes predictable from optional finite-variation terms and is model-specific; this 2026 preprint is not a universal default-intensity result.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Citation-level multiple-default BSDE market-model source. no active I02 theorem dependency was identified.。版本 arXiv:2601.01250。页码或卷页 40。 [主来源](https://arxiv.org/abs/2601.01250)
+
 ## First Passage through a Continuous Barrier: Pathwise Decomposition, Random-Time Structure, and Compensators
 
 - 原件 8a3e1145e87a9c0385be8a68beaa608d86da4f344f5dbc85521877c6ca4a680b。draft dated March 2026, under review。物理页 1, 2。
@@ -1168,6 +1256,10 @@
 - 引用核对。The draft proposes a fourfold pathwise decomposition of barrier crossing by a càdlàg adapted process and relates the components to accessibility, predictability, and compensator structure.。
 - 适用范围。It is an under-review draft; conclusions depend on the stated barrier/path assumptions and should not be treated as a settled general first-passage theorem.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。The draft's barrier-crossing decomposition and compensator statements remain conditional on its path, barrier and semimartingale hypotheses. The current filtration tool does not use it as an operational proof dependency.。版本 Guillaume, arXiv:2604.03125, March 2026 draft under review.。页码或卷页 36。 [主来源](https://arxiv.org/abs/2604.03125)
 
 ## Information-Based Approach: Pricing of a Credit Risky Asset in the Presence of Default Time
 
@@ -1188,6 +1280,10 @@
 - 已有技能。For its weighted-sum construction and Hurst/order restrictions, the paper turns cancellation in a compensated sum into a Skorohod-type Riemann sum and proves a limit theorem with an SDE-approximation application.。
 - 适用范围。The asymptotic statement depends on the exact discretisation, scaling, and regularity/Hurst assumptions; it is not a universal convergence theorem for compensated stochastic sums.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。The source converts a specified compensated weighted sum into a Skorohod-type Riemann sum under its discretization, roughness and scaling assumptions. It does not give a general optional-projection or compensator identity.。版本 Liu, arXiv:2401.16338v1, 29 January 2024。页码或卷页 42。 [主来源](https://arxiv.org/abs/2401.16338)
 
 ## Minimal Kullback--Leibler Divergence for Constrained Levy--Ito Processes
 
@@ -1219,6 +1315,10 @@
 - 引用核对。The preprint reduces a class of quadratic BSDEJs with inhomogeneous affine Volterra jump drivers to generalized Riccati–Volterra equations and applies the construction to continuous-time mean–variance selection.。
 - 适用范围。The claimed tractability is explicit only up to solving the associated Riccati–Volterra system and relies on the paper’s affine/driver hypotheses; it remains a 2026 preprint.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。Rehashed local PDF. Its quadratic BSDEJ solution reduction depends on affine Volterra jump drivers and a Riccati–Volterra system. It is a cited model-specific comparison, not a compensator or projection lemma used by I02.。版本 arXiv:2604.01300, local 2 September 2026 preprint, 42 physical pages.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2604.01300)
 
 ## On Jump Measures of Optional Processes with Regulated Trajectories
 
@@ -1313,6 +1413,10 @@
 - 适用范围。The results are within the stated sublinear G-expectation, controlled-jump, and coefficient hypotheses; they are not conventional filtration-compensator identities.。
 - 相关技能。[math-i02-filtration-projections-compensators](../../../../math-i02-filtration-projections-compensators/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-i02-filtration-projections-compensators@15b03135c31b7ecb02d75d697fa6633a9b9fd8107ee2054c69c258d5ad49fbd5。
+- 处置依据。The local preprint was rehashed and its relaxed G-stochastic controlled-jump setting reread. The G-chattering and maximum-principle claims retain their sublinear-expectation and coefficient conditions and are not conventional compensator identities.。版本 Gherbal–Redjil–Kebiri, arXiv:2111.01895v1 (2 Nov 2021), 27 pages.。页码或卷页 27。 [主来源](https://arxiv.org/abs/2111.01895)
+
 ## A Fourth Moment Inequality for Functionals of Stationary Processes
 
 - 原件 97ab2e2e7bcc5e069066c956da721b90d2e7bdca007c7066861c55ed94a82e6f。arXiv:0806.2980v3 (2008-10-16), manuscript dated 2021-11-11。物理页 1, 3, 4。
@@ -1332,6 +1436,10 @@
 - 已有技能。Establishes strong limit theorems for triangular Pólya-urn colour counts with explicit n^α log^γ n normalizations, and moment convergence for balanced urns under corresponding moment assumptions.。
 - 适用范围。The results use the triangular urn structure and stated replacement/moment conditions; the limiting variable need not have an identified law.。
 - 相关技能。[math-i03-fourth-moment-suffix-maximal-comparison](../../../../math-i03-fourth-moment-suffix-maximal-comparison/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。Reread pp. 1--5. The triangular Polya-urn limit and moment results require its colour graph, replacement, normalization, and moment assumptions. They do not provide a suffix fourth-moment maximal comparison.。版本 Janson, arXiv:2402.01299v2, 21 Mar 2024. archived manuscript is 84 physical pages.。页码或卷页 84。 [主来源](https://arxiv.org/abs/2402.01299)
 
 ## An Improved Complex Fourth Moment Theorem
 
@@ -1353,6 +1461,10 @@
 - 适用范围。The criterion relies on the required pure-point spectral and chaos assumptions; it is not automatically available for every Markov semigroup.。
 - 相关技能。[math-i03-fourth-moment-suffix-maximal-comparison](../../../../math-i03-fourth-moment-suffix-maximal-comparison/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。Published version and pp. 1--5 were checked. The abstract Markov-operator fourth-moment criterion assumes chaos eigenfunctions, iterated gradients, and the required pure-point spectral structure. Those hypotheses are absent from the finite suffix-maximal comparison interface.。版本 Ledoux, Annals of Probability 40(6) (2012), 2439--2459, DOI 10.1214/11-AOP685. archived copy is arXiv:1210.7587v1 and has 22 physical pages.。页码或卷页 22。 [主来源](https://doi.org/10.1214/11-AOP685)
+
 ## Classical and Free Fourth Moment Theorems: Universality and Thresholds
 
 - 原件 9320657b808fa46decca0179e0dade7555ae896eb5a6e473ca23f262b575154e。arXiv:1407.6216v1 (23 Jul 2014)。物理页 1, 2。
@@ -1373,6 +1485,10 @@
 - 适用范围。It requires the two summands to have differing parity and uses the stated q/free-chaos setting; it does not cover arbitrary same-parity mixtures.。
 - 相关技能。[math-i03-fourth-moment-suffix-maximal-comparison](../../../../math-i03-fourth-moment-suffix-maximal-comparison/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。Preprint context: fourth-moment analysis for double q-Wigner chaos. its noncommutative chaos setting does not furnish the commutative martingale suffix-maximal step.。版本 arXiv:2511.20875 (2025 preprint)。页码或卷页 16。 [主来源](https://arxiv.org/abs/2511.20875)
+
 ## Entropy and the Fourth Moment Phenomenon
 
 - 原件 be939c0a79ff601377ad053bef9954efb1d321055ea0c11d4fbd17081ff7a582。arXiv:1304.1255v2 (17 Aug 2013), manuscript dated 14 Sep 2018。物理页 1, 2。
@@ -1380,6 +1496,10 @@
 - 已有技能。Bounds relative entropy of perturbed random vectors through Stein factors and obtains multidimensional entropic and total-variation rates for Gaussian-chaos components using Carbery–Wright control.。
 - 适用范围。The application assumes the stated Gaussian-field chaotic structure and regularity; it is not an entropy bound for arbitrary vector distributions.。
 - 相关技能。[math-i03-fourth-moment-suffix-maximal-comparison](../../../../math-i03-fourth-moment-suffix-maximal-comparison/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。Published context: entropy/Fourth-Moment results for Gaussian chaoses, not a finite-time fourth-moment martingale suffix-maximal comparison.。版本 J. Funct. Anal. 266(5) (2014), 3170–3207. DOI 10.1016/j.jfa.2013.09.017。页码或卷页 32。 [主来源](https://doi.org/10.1016/j.jfa.2013.09.017)
 
 ## Explicit Formulas for the Joint Third and Fourth Central Moments of the Multinomial Distribution
 
@@ -1449,6 +1569,10 @@
 - 适用范围。Requires all generating-polynomial roots to obey one of the two specified geometries; it is not a result for arbitrary lattice laws.。
 - 相关技能。[math-i03-fourth-moment-suffix-maximal-comparison](../../../../math-i03-fourth-moment-suffix-maximal-comparison/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。Cyclotomic-generating-function normal approximation is fourth-moment context only. it does not establish I03's suffix maximal comparison for the routed input.。版本 Electronic Communications in Probability 30 (2025), DOI 10.1214/25-ECP673. archived arXiv:2401.09418v1 has 16 physical pages.。页码或卷页 16。 [主来源](https://doi.org/10.1214/25-ECP673)
+
 ## Stein's Method, Malliavin Calculus, Dirichlet Forms and the Fourth Moment Theorem
 
 - 原件 b2ad2461dd58ad158a159b48d14cc3307a20f097b6210a23ae2521ab1ecf6cbd。arXiv:1404.4784v2 (2014-11-20), chapter manuscript dated 2018-09-05。物理页 1, 2, 3。
@@ -1489,6 +1613,10 @@
 - 适用范围。Applies to standardized sequences in a fixed Wiener chaos; the rate statement is not a generic Berry–Esseen estimate.。
 - 相关技能。[math-i03-fourth-moment-suffix-maximal-comparison](../../../../math-i03-fourth-moment-suffix-maximal-comparison/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。The paper concerns total-variation convergence rates in a fixed Wiener chaos and a Breuer–Major illustration. It neither supplies the skill’s ordered suffix-maximal inequality nor applies outside the stated chaos setting.。版本 Nourdin–Peccati, arXiv:1305.1527v1, 7 May 2013, supplied manuscript dated 27 November 2024。页码或卷页 10。 [主来源](https://arxiv.org/abs/1305.1527)
+
 ## Universality and Fourth Moment Theorem for Homogeneous Sums: Orthogonal Polynomials and Apolarity
 
 - 原件 10848d5a46e7a47897b82f176a75a06467369045681a7c3f757798bcca8d89ec。doctoral thesis, 2013/2014; arXiv:1705.03294v1 (9 May 2017)。物理页 1, 2。
@@ -1508,6 +1636,10 @@
 - 已有技能。Analyzes the optimal moment order for Chebyshev confidence bounds for binomial sample estimates and gives a fourth-moment rule of thumb that can reduce the required sample size relative to the second moment.。
 - 适用范围。The calculation is tailored to binomial estimation and the chosen confidence/tolerance setting; it is not a general fourth-moment CLT.。
 - 相关技能。[math-i03-fourth-moment-suffix-maximal-comparison](../../../../math-i03-fourth-moment-suffix-maximal-comparison/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-i03-fourth-moment-suffix-maximal-comparison@911d327ebfc819204d65c1765e256cc88d3ecaad202996d41f45f32d3cd29a52。
+- 处置依据。This note compares second and fourth Chebyshev moments for a binomial-estimation design. It does not establish a suffix-maximum comparison or a fourth-moment central-limit theorem.。版本 Jennings-Shaffer–Skinner–Waymire, arXiv:1711.07288v1, 20 November 2017。页码或卷页 6。 [主来源](https://arxiv.org/abs/1711.07288)
 
 ## Wigner Chaos and the Fourth Moment
 
@@ -1661,6 +1793,10 @@
 - 适用范围。Construction and calibration conditions were not proof-audited, so this is an identity-and-scope citation only.。
 - 相关技能。[math-j01-inhomogeneous-jump-generator](../../../../math-j01-inhomogeneous-jump-generator/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-j01-inhomogeneous-jump-generator@b3bb074d9be26ea376e604c836e1136bc4eb724c14704137fbc0ef8790818f45。
+- 处置依据。Rehashed local PDF. It studies inversion of pure-jump Markovian projections to calibrated local intensities under its construction conditions. The source remains identity-and-scope context because those conditions were not adopted by J01.。版本 arXiv:2412.04589, local manuscript dated 25 November 2025, 32 physical pages.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2412.04589)
+
 ## Long run control of nonhomogeneous Markov processes
 
 - 原件 b67984eba11757b294b86aea2cf2a2b0b7a34921db43a56ea11b540ecd072675。arXiv:2506.15542v1 (18 Jun 2025)。物理页 1, 2。
@@ -1741,6 +1877,10 @@
 - 适用范围。This is a continuous one-dimensional diffusion killed at a level; it is a scoped killed-process reference, not a general jump first-event decomposition.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Version and Bessel killed-diffusion scope checked. Its exit-density result does not provide a general jump first-event decomposition.。版本 Serafin, arXiv:1505.07551v1, 15 physical PDF pages.。页码或卷页 15。 [主来源](https://arxiv.org/abs/1505.07551v1)
+
 ## Explicit and sharp two-sided estimates for the killed Langevin process
 
 - 原件 1b1a52781529e4ccc1a6da0fc769a2b683216fe06047d9331bb884cb073fa29d。manuscript dated 6 Mar 2023。物理页 1, 2。
@@ -1815,6 +1955,10 @@
 - 适用范围。The conclusion is conditional on the two explicit feasibility assumptions and particle interaction construction; it is not available when rebirth accumulation can occur.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Reread pp. 1--5. Fleming--Viot approximation of a survival-conditioned law assumes nonexplosion of rebirths and positive finite-time survival. It does not furnish the installed killed-process Duhamel/first-jump identity.。版本 Villemonais, arXiv:1106.0878v3, 3 Apr 2013. archived manuscript dated 2018 is 33 physical pages.。页码或卷页 33。 [主来源](https://arxiv.org/abs/1106.0878)
+
 ## Hydrodynamic limit of exclusion processes with killing on weighted Riemannian manifolds via a graph discretization
 
 - 原件 a45587da330b71eaba2f68fa10d931d602d64107e66810898609cbf4fb79337b。manuscript dated 2026 (no archival identifier on inspected pages)。物理页 1, 2。
@@ -1822,6 +1966,10 @@
 - 已有技能。The manuscript states convergence of graph-discretized killed exclusion-process empirical density fields to the bounded weak solution of a manifold heat equation with killing potential, assuming stochastic completeness.。
 - 适用范围。This hydrodynamic statement depends on the graph approximation, scaling, weighted manifold, and stochastic completeness; it is not a generic killed-Markov-process semigroup formula.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Preprint context: hydrodynamic limits for exclusion processes with killing on weighted manifolds via graph discretization. no used first-jump/Duhamel proof for the route's Markov-process interface.。版本 arXiv:2609.06892 (2026 preprint)。页码或卷页 40。 [主来源](https://arxiv.org/abs/2609.06892)
 
 ## On harmonic function for the killed process upon hitting zero of asymmetric Lévy processes
 
@@ -1831,6 +1979,10 @@
 - 适用范围。It treats killing on hitting a fixed point; it does not establish J02's general first-jump kernel or Duhamel identity.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Published context: harmonic functions for an asymmetric Lévy process killed at zero, not the route's general first-jump/Duhamel formula.。版本 J. Math-for-Industry 5 (2013), 17–24. arXiv:1211.5955。页码或卷页 18。 [主来源](https://arxiv.org/abs/1211.5955)
+
 ## On the Semimartingale Nature of Feller Processes with Killing
 
 - 原件 e4ae749a82455eaac2d5235fac144ef85f829ce122d67b3fd040b8d0c82822a1。arXiv:1008.2279v2, 4 May 2012。物理页 1, 2。
@@ -1839,6 +1991,10 @@
 - 适用范围。It clarifies killing mechanisms only. First-jump kernel factorization and Duhamel need their separate assumptions.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Feller-process killing and semimartingale characteristics clarify killing mechanisms only. they do not prove the routed first-jump/Duhamel factorization.。版本 Schnurr, Stochastic Processes and their Applications 122(7) (2012), 2758–2780, DOI 10.1016/j.spa.2012.04.009. archived arXiv:1008.2279v2 has 22 physical pages.。页码或卷页 22。 [主来源](https://doi.org/10.1016/j.spa.2012.04.009)
+
 ## Optimal stopping of the stable process with state-dependent killing
 
 - 原件 8e45e6d8f140f773745a1cfe08d1f4aabb1212eab32e5f541820ee4ed0338b54。arXiv:2207.03610v3 (28 Feb 2024)。物理页 1, 2。
@@ -1846,6 +2002,10 @@
 - 已有技能。For a stable Levy process killed at a self-similar state-dependent rate, the paper characterizes an optimal stopping solution through an associated self-similar Markov process and identifies a first-entry interval rule.。
 - 适用范围。The conclusion uses the particular power-law killing rate and gain function; it is not an arbitrary Levy optimal-stopping template.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。State-dependent killing and stable-process stopping are application context. They do not furnish J02's first-jump kernel factorization or its Duhamel assumptions.。版本 Bernoulli 31(1) (2025), 609–629, DOI 10.3150/24-BEJ1741. archived arXiv:2207.03610v3 has 25 physical pages.。页码或卷页 25。 [主来源](https://doi.org/10.3150/24-BEJ1741)
 
 ## Perturbation theory for killed Markov processes and quasi-stationary distributions
 
@@ -1865,6 +2025,10 @@
 - 已有技能。For Fleming-Viot particles associated with reflected diffusion and soft catalyst killing, the paper states that rescaled genetic information converges as N tends to infinity to the population-genetics Fleming-Viot process, with a hard-boundary extension.。
 - 适用范围。The two different Fleming-Viot objects and time scaling t maps to Nt must be distinguished; the source assumes its reflected-diffusion/catalyst dynamics.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Reread pp. 1--5 and Theorem 1.4 context. The scaling result is for normally reflected diffusion with soft catalyst killing and time rescaling t maps to Nt. It is not a generic killed-process first-jump/Duhamel formula.。版本 Tough, arXiv:2110.05049v2, 31 Jul 2023. archived manuscript is 44 physical pages.。页码或卷页 44。 [主来源](https://arxiv.org/abs/2110.05049)
 
 ## Some harmonic functions for killed Markov branching processes with immigration and culling
 
@@ -1895,6 +2059,10 @@
 - 已有技能。For homogeneous fragmentation killed at an exponential barrier, the source uses additive and multiplicative martingales to analyze survival/extinction and decay of the largest fragment.。
 - 适用范围。The barrier, fragmentation dislocation law, and parameter range permitting survival are intrinsic; it is not a universal quasi-stationary result for arbitrary killing.。
 - 相关技能。[math-j02-killed-process-duhamel-first-jump](../../../../math-j02-killed-process-duhamel-first-jump/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j02-killed-process-duhamel-first-jump@9e71b10f36ca96a24e39248f322f5601be323be78112f5a1081b71d89924df31。
+- 处置依据。Reread pp. 1--5. The additive and multiplicative martingale arguments concern homogeneous fragmentation with an exponential killing barrier and its survival range. They do not establish a general killed-process first-jump formula.。版本 Knobloch--Kyprianou, arXiv:1104.5078v3, 20 Aug 2012. archived manuscript dated 2018 is 19 physical pages.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1104.5078)
 
 ## Uniform convergence of the Fleming-Viot process in a hard killing metastable case
 
@@ -1971,6 +2139,10 @@
 - 适用范围。Depends on the completeness/geometric and potential assumptions developed in the paper; not a generic Euclidean jump-process formula.。
 - 相关技能。[math-j04-jump-compensation-fubini-exit-settlement](../../../../math-j04-jump-compensation-fubini-exit-settlement/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。The published manifold diffusion/Hessian formula is not a Euclidean jump-compensation or exit-settlement identity, so it remains contextual only.。版本 Li, Stochastic Partial Differential Equations and Related Fields (2018), 345–357, DOI 10.1007/978-3-319-74929-7_22. archived arXiv:1710.05169v1 has 12 physical pages.。页码或卷页 12。 [主来源](https://doi.org/10.1007/978-3-319-74929-7_22)
+
 ## Stochastic Burgers PDEs with Random Coefficients and a Generalization of the Cole–Hopf Transformation
 
 - 原件 856730f44e740a8f54a20c5617022507ba28cbda6fbc5e5c9ace16c6e7dc0fbc。arXiv:1106.1976v2 (6 Mar 2013); author accepted-manuscript version。物理页 1, 2。
@@ -1978,6 +2150,10 @@
 - 已有技能。Treats forward and backward random Burgers equations with stochastic coefficients: forward equations reduce pathwise via Cole–Hopf, while backward equations are linked to FBSDEs and a generalized transform.。
 - 适用范围。Claims depend on the coefficient and FBSDE assumptions developed in the paper; this does not give a general Cole–Hopf transform for arbitrary SPDE noise.。
 - 相关技能。[math-j04-jump-compensation-fubini-exit-settlement](../../../../math-j04-jump-compensation-fubini-exit-settlement/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。Published context: random-coefficient stochastic Burgers equations and a Cole–Hopf generalization. it does not prove the generic jump-compensation/Fubini settlement interface.。版本 Stochastic Process. Appl. 123(8) (2013), 3239–3272. DOI 10.1016/j.spa.2013.03.001。页码或卷页 50。 [主来源](https://doi.org/10.1016/j.spa.2013.03.001)
 
 ## Stochastic Calculus for Pathwise Observables of Markov-Jump Processes: Unification of Diffusion and Jump Dynamics
 
@@ -1995,6 +2171,10 @@
 - 适用范围。The construction does not claim uniqueness and needs the stated noise-index, kernel, and coefficient-growth assumptions.。
 - 相关技能。[math-j04-jump-compensation-fubini-exit-settlement](../../../../math-j04-jump-compensation-fubini-exit-settlement/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。The paper constructs solutions to nonlinear heavy-tailed stochastic heat equations and related Volterra equations under its noise-index, kernel and coefficient-growth conditions. It explicitly leaves uniqueness open and supplies no unrestricted compensation or stochastic-Fubini transfer.。版本 Chong, arXiv:1602.00257v2, 18 November 2016。页码或卷页 20。 [主来源](https://arxiv.org/abs/1602.00257)
+
 ## Small-time expansions for state-dependent local jump-diffusion models with infinite jump activity
 
 - 原件 2a71f6e03aaaaf75388341fcead9195535f1a9aa923464754676dc78ad48fa1c。2015 manuscript/PDF dated 2018-10-15。物理页 1, 2, 3。
@@ -2002,6 +2182,10 @@
 - 引用核对。Develops second-order small-time tail expansions for a state-dependent jump-diffusion; p. 2 explicitly interprets nu(X_{t-},r) as a pre-jump state-dependent intensity in a special case.。
 - 适用范围。It is useful adjacent evidence for state-dependent jump rates, but it defines neither the user's private frozen-coordinate contract nor an iterated-compensation convergence theorem.。
 - 相关技能。[math-j05-frozen-coordinate-iterated-compensation-interface](../../../../math-j05-frozen-coordinate-iterated-compensation-interface/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-j05-frozen-coordinate-iterated-compensation-interface@289acdfd3ae0a53e88b452818f3c7fbe96944b11098f019443c7cce72cbb27db。
+- 处置依据。Version and state-dependent jump-diffusion scope checked. The local source does not define the frozen-coordinate contract or prove its iterated-compensation convergence.。版本 Figueroa-López and Luo, arXiv:1505.04459, 34 physical PDF pages.。页码或卷页 34。 [主来源](https://arxiv.org/abs/1505.04459)
 
 ## Extremes of Gaussian non-stationary processes and maximal deviation of projection density estimates
 
@@ -2011,6 +2195,10 @@
 - 适用范围。The local covariance/variance assumptions and normalization control the conclusion; it is not a generic Gaussian supremum inequality.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Preprint context: maxima of smooth non-stationary Gaussian processes and projection-density estimates. it does not provide the route's reusable Pickands–Piterbarg double-sum reduction.。版本 arXiv:2005.11249 (2020 preprint)。页码或卷页 34。 [主来源](https://arxiv.org/abs/2005.11249)
+
 ## Extremes of vector-valued locally additive Gaussian fields with application to double crossing probabilities
 
 - 原件 6e1957d358d6b9bff5b7bdb31450bea609d0882efca2b5541f4594566b244604。arXiv:2401.05527v1 (10 Jan 2024)。物理页 1, 2。
@@ -2018,6 +2206,10 @@
 - 引用核对。The paper extends a double-sum approach to a stated class of vector-valued locally additive Gaussian fields and applies it to double-crossing probabilities.。
 - 适用范围。The vector-field covariance/local-additivity hypotheses replace scalar Gaussian comparison tools and must be checked; this is not a universal extension of Slepian or Borell-TIS.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。The local preprint was rehashed and its vector-valued locally additive Gaussian-field double-sum setting reread. The covariance and local-additivity hypotheses are indispensable, so it remains citation context rather than a universal extension of the K02 scalar interface.。版本 Ievlev–Kriukov, arXiv:2401.05527v1 (10 Jan 2024), 52 pages.。页码或卷页 52。 [主来源](https://arxiv.org/abs/2401.05527)
 
 ## On maxima of chi-processes over threshold dependent grids
 
@@ -2051,6 +2243,10 @@
 - 适用范围。Uniform-grid spacing regimes and the source's stationarity/correlation assumptions determine the conclusion; it is not a finite-sample grid approximation guarantee.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Multivariate stationary Gaussian max-discretisation gives regime-specific context. It is not an active proof of K02's double-sum overlap estimate or a finite-sample grid-to-supremum guarantee.。版本 Journal of Mathematical Analysis and Applications 409(1) (2014), 299–314, DOI 10.1016/j.jmaa.2013.07.022. archived arXiv:1405.2457v1 has 19 physical pages.。页码或卷页 19。 [主来源](https://doi.org/10.1016/j.jmaa.2013.07.022)
+
 ## Poisson limit theorem for the number of excursions above high and medium levels by Gaussian stationary sequences
 
 - 原件 b403fe449e634e16421560e6b7afa95b7cc7f00a486bc64d75a2dfb1c8372e35。arXiv:2309.00925v1 (2 Sep 2023)。物理页 1, 2。
@@ -2058,6 +2254,10 @@
 - 引用核对。The manuscript approximates high- and medium-level exceedance point processes of a stationary Gaussian sequence by a Poisson cluster point process.。
 - 适用范围。Threshold scaling, covariance conditions, and the point-process topology are integral; it does not assert independent Poisson exceedances in every stationary Gaussian sequence.。
 - 相关技能。[math-k02-pickands-piterbarg-double-sum](../../../../math-k02-pickands-piterbarg-double-sum/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-k02-pickands-piterbarg-double-sum@a30f9617cd3d6565d6b7b1212b50b24c7c188ad732cb679949e3b134120cb0d4。
+- 处置依据。Citation-level Gaussian stationary-sequence excursion Poisson-limit result. it is not a K02 double-sum dependency.。版本 arXiv:2309.00925v1。页码或卷页 7。 [主来源](https://arxiv.org/abs/2309.00925)
 
 ## Convergence Rate of Sample Mean for φ-Mixing Random Variables with Heavy-Tailed Distributions
 
@@ -2347,6 +2547,10 @@
 - 适用范围。This is a recent unverified manuscript and a convexity/Minkowski-sum statement, not directly the product/Gaussian convex concentration theorem implemented in K05; no transfer is certified.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Rehashed local PDF. It claims a Gaussian Minkowski-sum convexity result. This distinct recent manuscript has no direct transfer to K05’s product/Gaussian convex-concentration certificate.。版本 arXiv:2605.10908v1, 11 May 2026, local 22-page manuscript.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2605.10908)
+
 ## Sharp Bounds for the Concentration of the Resolvent in Convex Concentration Settings
 
 - 原件 acdeff108292877fe42d56041f362e4846aecc322e32b212807569015cc6b694。arXiv:2201.00284v1, 2 January 2022。物理页 1, 2。
@@ -2355,6 +2559,10 @@
 - 适用范围。The skill records the required convex-concentration hypothesis and matrix setup only. It does not derive either one.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。Preprint context: resolvent concentration under a convex-concentration assumption. it is an application that assumes, rather than establishes, the route's general Talagrand convex-concentration result.。版本 arXiv:2201.00284 (2022 preprint)。页码或卷页 24。 [主来源](https://arxiv.org/abs/2201.00284)
+
 ## Talagrand Inequality at Second Order and Application to Boolean Analysis
 
 - 原件 7b7d7721fb5b84fda6f1292fc756d6e01eac96729b6244671ae9bc1fb3bf14ef。arXiv:1801.08931v3 (21 Oct 2019)。物理页 1, 2。
@@ -2362,6 +2570,10 @@
 - 引用核对。This note extends a discrete-cube Talagrand inequality to second order and derives a Boolean-function alternative involving either a large single-coordinate influence or a large pair influence; it also discusses a Gaussian analogue.。
 - 适用范围。Second-order influences and the stated semigroup/hypercontractive argument are not a general K05 convex concentration rule; retain cube/Gaussian setting and its quantitative parameters.。
 - 相关技能。[math-k05-talagrand-convex-concentration](../../../../math-k05-talagrand-convex-concentration/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-k05-talagrand-convex-concentration@55d203f824ecd02ec49de6214cab77b4517b73257da401c96b5e08255454b8b5。
+- 处置依据。The second-order Talagrand statement applies to the discrete cube and its specified Gaussian analogue. It does not establish a general convex concentration rule.。版本 Tanguy, arXiv:1801.08931v3, 21 October 2019.。页码或卷页 19。 [主来源](https://arxiv.org/abs/1801.08931)
 
 ## Uniform Log-Sobolev Inequalities for Mean Field Particles with Flat-Convex Energy
 

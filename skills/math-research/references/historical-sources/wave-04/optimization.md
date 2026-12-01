@@ -16,6 +16,10 @@
 - 邻近材料。It gives a necessary condition for an extended weighted generalized fractional optimal-control problem.。
 - 适用范围。Necessary fractional-control conditions do not give a parameter-search certificate for L02.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Establishes a weak Pontryagin condition for the paper's weighted generalized fractional operators. The integration-by-parts, admissible-control and operator hypotheses are not a finite certificate offered by current skills.。版本 Zine, Lotfi, Torres and Yousfi, Results in Control and Optimization 14 (2024), 100356, DOI 10.1016/j.rico.2023.100356. archived arXiv:2312.10086v1.。页码或卷页 7。 [主来源](https://doi.org/10.1016/j.rico.2023.100356)
+
 ## A priori error estimates for optimal control problems governed by the transient Stokes equations and subject to state constraints pointwise in time
 
 - 原件 b29f71bc2849ed15166752e93c6bddc544b4a4956113dfbee72b0dd34108a493。2021 journal-formatted manuscript; exact journal identity not verified from reviewed pages。物理页 1, 2。
@@ -29,6 +33,10 @@
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It combines smoothing, acceleration, and homotopy in a primal-dual framework for nonsmooth composite convex minimization.。
 - 适用范围。Convergence-rate machinery is not a substitute for feasible adversarial examples and exact objective recomputation.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The smoothing, acceleration and homotopy framework is a rate result for nonsmooth composite convex minimization. It cannot replace exact feasible-example or objective-recomputation certificates.。版本 arXiv:1507.06243v7, 22 Feb 2018。页码或卷页 35。 [主来源](https://arxiv.org/abs/1507.06243v7)
 
 ## A Study on the Block Relocation Problem: Lower Bound Derivations and Strong Formulations
 
@@ -125,6 +133,10 @@
 - 邻近材料。The paper considers distributed minimization of a sum of convex interval-valued objective functions subject to global convex constraints over a time-varying network.。
 - 适用范围。Stochastic zeroth-order convergence is distinct from certified finite-precision interval arithmetic; no L03 transfer is made.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 30-page PDF rechecked. The work studies distributed stochastic zeroth-order optimization of convex interval-valued objectives. Its expectation-rate result is not an outward-rounded finite interval proof method.。版本 arXiv:1904.13070v1, 30 Apr 2019。页码或卷页 30。 [主来源](https://arxiv.org/abs/1904.13070)
+
 ## Dominance Regions of Pursuit-Evasion Games in Non-Anticipative Information Patterns
 
 - 原件 c009c84bc0459e373fce2101b33c6cc0bdf5dd4c4a60d0f03f9037b2466da195。arXiv:2502.02932v1。物理页 1, 2。
@@ -152,6 +164,10 @@
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It proposes a Bayesian optimization criterion balancing predictive and energy costs in design optimization.。
 - 适用范围。The preprint gives no checked universal counterexample or exact adversarial-search certificate for L02.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Adds measured computational energy to a Bayesian-optimization design criterion. The claimed tradeoff is experiment- and surrogate-model-dependent and supplies no exact mathematical certificate.。版本 Plat, Saves, Bartoli, Lefebvre and Morlier, archived arXiv:2609.31638.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2609.31638)
 
 ## Evaluating the quality of tourist agendas customized to different travel styles
 
@@ -187,6 +203,10 @@
 - dynamic iteration for port-Hamiltonian systems。SHA-256 and 27 physical PDF pages verified; consulted pp. 1, 2.。
 - 邻近材料。It proposes a monotone error-decreasing operator-splitting iteration for stated infinite-dimensional port-Hamiltonian systems.。
 - 适用范围。Dissipative-system iteration is unrelated to a Lagrange–Farkas certificate.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。This monotone operator-splitting iteration is formulated for infinite-dimensional port-Hamiltonian systems. It has no Lagrange–Farkas certificate transfer.。版本 Farkas et al., arXiv:2302.01195v1, 2023。页码或卷页 27。 [主来源](https://arxiv.org/abs/2302.01195)
 
 ## Fast Switching in Mixed-Integer Model Predictive Control
 
@@ -277,12 +297,20 @@
 - 邻近材料。The authors give necessary and sufficient characterizations for interval B-tensors and interval double B-tensors.。
 - 适用范围。The paper's tensor-class predicates do not provide an audited rounding or all-domain residual certificate.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Necessary and sufficient predicates for interval B tensors remain a specialized tensor-class result. The paper does not supply a general exact interval arithmetic or optimization certificate.。版本 Ye–Song, arXiv:2601.12217v1 (2026).。页码或卷页 28。 [主来源](https://arxiv.org/abs/2601.12217)
+
 ## Interval Observer of Minimal Error Dynamics
 
 - 原件 1287c2b9ad4420fbcd3da64aa0f8060b323864ec92ef7f227e7f9a5d7e7bfa22。arXiv:1905.02918v1 (2019-05-08)。物理页 1, 2。
 - interval systems and certificates。pp. 1–2, abstract。
 - 邻近材料。It proposes a nonlinear interval observer with convergence claims in the absence of disturbances and ultimate bounds under bounded disturbances.。
 - 适用范围。An interval observer is not an outward-rounded arithmetic or primal-dual proof certificate.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 5-page PDF rechecked. The nonlinear interval observer gives state-estimation convergence and ultimate bounds under its disturbance model. It is unrelated to directed rational arithmetic or primal-dual proof certificates.。版本 arXiv:1905.02918v1, 8 May 2019。页码或卷页 5。 [主来源](https://arxiv.org/abs/1905.02918)
 
 ## Interval Optimization Problems on Hadamard Manifolds
 
@@ -304,6 +332,10 @@
 - Software for robust output regulation of linear PDE systems。pp. 1–2, abstract and introduction。
 - 邻近材料。RORPack is introduced as an open-source Python package for robust output tracking and disturbance rejection for linear PDE systems.。
 - 适用范围。This controls-specific software introduction is not a general mathematical-programming solve-and-verify workflow.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The RORPack introduction documents robust output regulation software for specified linear PDE systems, rather than a portable exact certificate.。版本 Paunonen, arXiv:1902.09949v1, 27 February 2019.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1902.09949)
 
 ## Jiang_2024_A Generalized Version of Chung's Lemma and its Applications
 
@@ -332,6 +364,10 @@
 - mixed-integer nonlinear MPC。PDF pp. 1–2, title/abstract and opening setup.。
 - 邻近材料。It learns a cost-to-go component for mixed-integer nonlinear MPC arising from hybrid dynamics, disjoint constraints, or discrete controls.。
 - 适用范围。The short conference-style source does not certify a general MIP method or nonanticipative formulation.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 4-page PDF rechecked. It proposes learned cost-to-go approximation for mixed-integer nonlinear MPC. The short model-specific method gives no general MIP optimum or nonanticipative decision certificate.。版本 arXiv:2401.12562v1, 23 Jan 2024。页码或卷页 4。 [主来源](https://arxiv.org/abs/2401.12562)
 
 ## Learning with Logical Constraints but without Shortcut Satisfaction
 
@@ -397,12 +433,20 @@
 - 邻近材料。The manuscript relates interval regret to dynamic regret in non-stationary online learning.。
 - 适用范围。An interval time window in a regret definition is unrelated to interval arithmetic or rational numeric certification.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 29-page PDF rechecked. The online-learning result separates interval and dynamic regret, then gives a surrogate-loss reduction. Its interval is a time-window metric and has no interval-arithmetic certificate role.。版本 arXiv:2609.34423v1, 28 Sep 2026。页码或卷页 29。 [主来源](https://arxiv.org/abs/2609.34423)
+
 ## Open-loop Pareto-Nash equilibria in multi-objective interval differential games
 
 - 原件 0d62b382c66a5d9f410e369fe4942629652dbb3ca25dd93fa6a0984c2c911009。2024 manuscript; verified 23-page PDF, no journal identity asserted.。物理页 1, 2。
 - Interval-valued differential games and Pareto-Nash equilibria。pp. 1–2, abstract and model introduction。
 - 邻近材料。The source studies n-player differential games whose integral and terminal payoffs are interval-vector-valued and formulates open-loop Pareto-Nash questions.。
 - 适用范围。An interval-valued payoff is not a validated interval-arithmetic enclosure; it supplies no rounding, residual, or certificate procedure for L03.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Defines interval-vector open-loop Pareto–Nash equilibrium and derives existence and Pontryagin-type conditions for its interval differential-game model. No current finite game input realizes its interval order and Hamiltonian hypotheses.。版本 Li, Zou, Li and Feng, archived arXiv:2409.04012.。页码或卷页 23。 [主来源](https://arxiv.org/abs/2409.04012)
 
 ## Optimal control of a heroin epidemic mathematical model
 
@@ -424,6 +468,10 @@
 - anticipating portfolio optimisation。PDF pp. 1–2, title/abstract and opening setup.。
 - 邻近材料。It compares portfolio optima obtained using Russo–Vallois, Ayed–Kuo, and Hitsuda–Skorokhod integrals in an insider-information model.。
 - 适用范围。The framework is explicitly anticipative stochastic calculus rather than multistage mixed-integer optimisation.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The anticipating-integral portfolio comparison depends on its insider-information market model and selected stochastic integration notions.。版本 Escudero and Ranilla-Cortina, Mathematics 9 (2021), 75. local arXiv:2007.02316v3.。页码或卷页 21。 [主来源](https://doi.org/10.3390/math9010075)
 
 ## Optimality Conditions for Fractional Variational Problems with Dependence on a Combined Caputo Derivative of Variable Order
 
@@ -474,12 +522,20 @@
 - 邻近材料。It establishes a maximum-principle framework for rough stochastic controls, including non-anticipative and anticipative controls via a flow transformation.。
 - 适用范围。Pathwise rough-SDE control is outside a shared nonanticipative MIP formulation.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The rough stochastic Pontryagin maximum principle depends on rough-path controls, adjoints and source regularity. It does not repair generic nonanticipative MIP separation or duality conditions.。版本 Horst and Xia, arXiv:2503.22959v2 (2025). archived manuscript has 32 physical PDF pages.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2503.22959)
+
 ## Positive Definiteness and Stability of Interval Tensors
 
 - 原件 07c0ce26f845e9f632e0f563feb1e4bc4e0018f4738522f9ca0f4c120e352293。2025 manuscript; verified 18-page PDF.。物理页 1, 2。
 - Positive definiteness and Hurwitz stability for interval tensors。pp. 1–2, abstract and introductory definition。
 - 邻近材料。The source introduces auxiliary tensors and states equivalent conditions for positive definiteness and Hurwitz stability of interval tensors.。
 - 适用范围。These symbolic tensor criteria require their own hypotheses and do not instantiate L03's verified arithmetic/LP/dual-certificate workflow.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Interval-tensor positive-definiteness and Hurwitz-stability equivalences require the source auxiliary-tensor hypotheses and do not instantiate a finite LP or interval certificate.。版本 Ye--Song, arXiv:2509.11540 (2025-09-15)。页码或卷页 18。 [主来源](https://arxiv.org/abs/2509.11540)
 
 ## Probabilistic Satisfaction of Temporal Logic Constraints in Reinforcement Learning via Adaptive Policy-Switching
 
@@ -520,12 +576,20 @@
 - 邻近材料。The abstract describes an epsilon-constraint method with adaptive mode elimination for a project time-cost model.。
 - 适用范围。It is multi-objective MILP, not a non-anticipative stochastic-programming construction.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The epsilon-constraint and adaptive-mode-elimination method is a project time-cost multi-objective MILP procedure. It does not establish a nonanticipative stochastic-programming construction.。版本 Aminbakhsh, Creative Construction Conference 2023, DOI 10.3311/CCC2023-054. archived PDF is 9 pages.。页码或卷页 9。 [主来源](https://doi.org/10.3311/CCC2023-054)
+
 ## Second-Order Subdifferential: Extremal Problems for Operator Inclusions
 
 - 原件 0b77d170526c5515495749168881bb5436a14a5f418abb24be1952826ba9b342。Baku State University Preprint No. 1 (2017)。物理页 1, 2。
 - second-order subdifferentials。PDF pp. 1–2, title/abstract and opening setup.。
 - 邻近材料。The Russian preprint states second-order optimality conditions for minimization and necessary/sufficient extremum conditions for operator inclusions.。
 - 适用范围。The inspected front matter does not identify a concentration-compactness mechanism or a reusable finite-dimensional template.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The Baku title page, author, year and scope match the author record for second-order subdifferentials and extremal operator inclusions. The historical record has no live route or independent finite certificate.。版本 M. A. Sadygov, Baku State University preprint no. 1 (2017). authoritative author record arXiv:1710.07469。页码或卷页 108。 [主来源](https://arxiv.org/abs/1710.07469)
 
 ## Self-Supervised Learning of Iterative Solvers for Constrained Optimization
 
@@ -534,12 +598,20 @@
 - 邻近材料。The source trains a predictor and iterative solver for fast constrained optimization in control applications.。
 - 适用范围。A learned solver’s performance is not a rigorous counterexample-search certificate.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The learned warm-start iterative solver is an algorithmic training and benchmark framework, with no exact optimizer certificate supplied by the source.。版本 Lüken and Lucia, manuscript with cited Results in Control and Optimization article 100751 (2026).。页码或卷页 19。 [主来源](https://doi.org/10.1016/j.rico.2026.100751)
+
 ## Sparse Perturbations for Improved Convergence in Stochastic Zeroth-Order Optimization
 
 - 原件 1720a7ad94e1b5e2451ec5c2d9c168b66b90dca7d90caa1a159153d0b2a60d85。2020 manuscript; publication identity not verified from consulted pages。物理页 1, 2。
 - optimization and control。pp. 1–2, abstract。
 - 邻近材料。It studies sparse perturbations intended to improve stochastic zeroth-order optimization convergence.。
 - 适用范围。The method is heuristic/algorithmic optimization rather than a reproducible adversarial input construction.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Analyzes sparse random perturbations for nonconvex stochastic zeroth-order optimization. The improvement is an expectation/convergence statement with stochastic-oracle and stepsize assumptions, rather than a finite optimality certificate.。版本 Ohta, Berger, Sokolov and Riezler, archived arXiv:2006.01759.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2006.01759)
 
 ## Stochastic Maximum Principle for Optimal Control of Infinitely Delayed Systems of Functional Type in Infinite Dimensions
 
@@ -548,12 +620,20 @@
 - 邻近材料。It derives necessary and sufficient maximum principles for infinite-dimensional stochastic evolution equations with functional infinite delay using a non-anticipative path derivative and an anticipated adjoint equation.。
 - 适用范围。Its non-anticipativity is analytic/pathwise and does not supply a shared nonanticipative mixed-integer formulation.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The infinite-delay stochastic maximum principle is an analytic pathwise-control theorem and does not yield a shared nonanticipative finite-programming formulation.。版本 Cheng--Hu--Wu, arXiv:2605.24650v1 (2026-05)。页码或卷页 37。 [主来源](https://arxiv.org/abs/2605.24650)
+
 ## Successive Convexification for Nonlinear Model Predictive Control with Continuous-Time Constraint Satisfaction
 
 - 原件 17cd9397c0b8b5ae06aaa7420d4791aedd7971803b1fd7423b66c677d0f7c365。2024 manuscript; PDF front matter has no verified venue。物理页 1, 2。
 - constraint-programming。PDF pp. 1–2, abstract and opening problem/model formulation.。
 - 邻近材料。It proposes successive convexification for nonlinear MPC, reformulating path constraints and running cost through augmented dynamics and using multiple shooting.。
 - 适用范围。Continuous-time trajectory constraints and convexification assumptions lie outside finite discrete CSP/SAT/SMT solving.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Archive SHA and 9-page PDF rechecked. The source uses successive convexification, augmented dynamics, and multiple shooting for continuous-time constrained MPC. Its trajectory assumptions do not provide a finite discrete CSP, SAT, or SMT certificate.。版本 arXiv:2405.00061v1, 26 Apr 2024。页码或卷页 9。 [主来源](https://arxiv.org/abs/2405.00061)
 
 ## Sum of Squares Decompositions for Structured Biquadratic Forms
 
@@ -575,6 +655,10 @@
 - dynamic-programming-and-control。Title, abstract, and introductory setup, pp. 1–2。
 - 邻近材料。Combines null-space transformation with sampling Kaczmarz-Motzkin iterations for mixed linear equality/inequality constraints and states expected post-processing and trainability claims.。
 - 适用范围。The neural approximation and benchmark claims require its linear-constraint representation and later proofs; they are not general CSP certificates.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。Uses SVD null-space reduction and sampling Kaczmarz–Motzkin updates for input-dependent neural constraints. Performance and trainability claims require randomized iteration, tolerance and network assumptions not represented by an exact linear-feasibility certificate.。版本 Zhu, Zhang, Ren and Hou, AAAI-26 paper. extended archived version arXiv:2512.10461.。页码或卷页 18。 [主来源](https://arxiv.org/abs/2512.10461)
 
 ## Taherinassaj_2023_A Non-Convex Separation Through an Alternative Proof for the
 
@@ -639,6 +723,10 @@
 - 邻近材料。It formulates a two-scale mechanical lattice optimization problem constrained by buckling behavior.。
 - 适用范围。Engineering topology optimization is not an adversarial input or counterexample search procedure for L02.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The two-scale buckling formulation is an engineering topology-optimization model with homogenization and finite-element assumptions. It does not constitute a general adversarial input search certificate.。版本 Hübner–Wein–Stingl, arXiv:2303.08710v1 (2023).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2303.08710)
+
 ## unk_2021_On a New Constraint Reduction Heuristic Using Improved Bisec
 
 - 原件 92997826f8fdee143bdfa23b375abb733f6e888550eecb00a492a3a0e03e90ce。International Journal of Analysis and Applications 19 (2021), 65–76; DOI 10.28924/2291-8639-19-2021-65.。物理页 1, 2。
@@ -664,12 +752,20 @@
 - 邻近材料。The paper studies variational reformulations of generalized Nash games when preferences are not ordered.。
 - 适用范围。Its use of a variational formulation does not create a moment constraint or generalized moment-program structure.。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The variational reformulation concerns generalized Nash games with non-ordered preferences and requires its joint-convexity and preference assumptions.。版本 Sultana and Valecha, arXiv:2302.08702v1, 17 February 2023.。页码或卷页 21。 [主来源](https://arxiv.org/abs/2302.08702)
+
 ## Verifiable Criteria and Properties for Interval B_RIπ-Tensors
 
 - 原件 265453111d1c4d77ffbb62778e23536e42f20b3ee13cb4a3fb6e463ee98f935a。2026 manuscript; verified 21-page PDF.。物理页 1, 2。
 - Verifiable criteria for interval tensor classes。pp. 1–2, abstract and introductory definitions。
 - 邻近材料。The manuscript introduces interval B_RIπ-tensors and proposes two practical criteria for their verification.。
 - 适用范围。The word verifiable refers to the specialized tensor criteria; it does not establish an implementation-level directed-rounding certificate for L03.。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。-。
+- 处置依据。The specialized interval B tensor tests concern an interval tensor class. They do not provide directed rounding or an all-domain residual certificate for the installed finite verification tools.。版本 Ye–Song, arXiv:2606.00475v1 (2026).。页码或卷页 21。 [主来源](https://arxiv.org/abs/2606.00475)
 
 ## Vladimir_2017_A Quillen Adjunction Between Algebras and Operads, Koszul Du
 
@@ -1175,6 +1271,10 @@
 - 适用范围。Filtering moment parametrizations do not prove positivity, representability, or optimization certificates for generalized moment problems.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。The published filter uses power and generalized logarithmic moments to parameterize a density surrogate. Its filtering parametrization does not certify a supplied generalized moment sequence's positivity, representability, or extremal optimization result.。版本 Wu–Lindquist, Automatica 166 (2024), 111748, DOI 10.1016/j.automatica.2024.111748. local arXiv:2211.13383 source copy.。页码或卷页 17。 [主来源](https://doi.org/10.1016/j.automatica.2024.111748)
+
 ## A Weaker Regularity Condition for the Multidimensional nu-Moment Problem
 
 - 原件 06dbd1e1b3e574785087f4edb438addf85501a0bb3c3764931fdb4a101e4146c。PDF pp. 1--2 show title/authors; publication identity not independently verified.。物理页 1, 2。
@@ -1195,6 +1295,10 @@
 - 适用范围。The control construction does not by itself yield a semidefinite moment relaxation or a general measure-reconstruction guarantee.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。The paper uses power moments for a specified discrete-time Fokker--Planck control construction. It does not prove a general semidefinite moment relaxation, strong duality, or measure-reconstruction statement used by B03.。版本 Wu--Lindquist, arXiv:2308.14315v1 (2023-08-28). no formal version established from the checked primary record.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2308.14315)
+
 ## Moment Relaxations of Optimal Power Flow Problems: Beyond the Convex Hull
 
 - 原件 ab3e7532bb324b7bc67c5806908f2bb850e84b59fa0db458e9ab21d1a7822439。arXiv:1612.02519v1 (8 Dec 2016)。物理页 1, 2。
@@ -1203,6 +1307,10 @@
 - 适用范围。Any use must retain the polynomial OPF formulation and relaxation order; an OPF relaxation does not certify general moment-problem exactness.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。The optimal-power-flow moment relaxation is a domain-specific application. It is not a proof of the route's general generalized-moment construction or convergence scope.。版本 Molzahn and Hiskens, arXiv:1612.02519v1 (2016)。页码或卷页 5。 [主来源](https://arxiv.org/abs/1612.02519)
+
 ## Moment-Based Ensemble Control
 
 - 原件 71440609e6e30463acbda22b6da39be48c9f5a2cd2fd8f0e3ff2bff50c98587c。PDF pp. 1--2 show IEEE-style manuscript; publication identity not independently verified.。物理页 1, 2。
@@ -1210,6 +1318,10 @@
 - 邻近材料。It considers control of a continuum of parametrically varying dynamical systems using moment-based descriptions.。
 - 适用范围。Control moments and underactuated ensemble dynamics are not a generalized moment optimization certificate or a representability theorem.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。Version and cited scope checked. The source develops moment-feedback ensemble control and an equivalence for its parametrically varying dynamical-system model. It is not a finite generalized-moment optimization or representability certificate.。版本 Archived arXiv:2009.02646v1 (2020).。页码或卷页 31。 [主来源](https://arxiv.org/abs/2009.02646)
 
 ## Moment-SoS Methods for Optimal Transport Problems
 
@@ -1230,6 +1342,10 @@
 - 邻近材料。It treats time-inconsistent stochastic-control objectives involving a mean and higher central moments and seeks open- and closed-loop equilibrium controls.。
 - 适用范围。Objective moments in a control problem are not a truncated-moment feasibility or moment-SOS relaxation result.。
 - 相关技能。[math-b03-generalized-moments](../../../../math-b03-generalized-moments/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-b03-generalized-moments@967829be50934c80367265e6069b92a5b4ec411fff6daf09c9f03ac2631bd2e2。
+- 处置依据。time-inconsistent stochastic control with higher terminal moments, equilibrium PDE systems, and forward-backward SDEs. These equilibrium and regularity assumptions do not reduce to a finite generalized moment problem certificate.。版本 arXiv:2412.13521v2 (2025-01-30)。页码或卷页 31。 [主来源](https://arxiv.org/abs/2412.13521)
 
 ## On the Uniqueness Result of Theorem 6 in Relative Entropy and the Multivariable Multidimensional Moment Problem
 
@@ -1267,6 +1383,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。context only: AKKT-based CQ for continuous-time nonlinear programming. no current B04 operational step cites or uses it。版本 arXiv:2605.29898v1 (2026-05-28)。页码或卷页 24。 [主来源](https://arxiv.org/abs/2605.29898)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed context source. The continuous-time nonlinear-programming asymptotic-KKT qualification has no current B04 operational use. No finite-table saddle certificate was present in this skill during this review, so this source’s scope remains unchanged.。版本 Archived arXiv:2605.29898v1 (2026-05-28).。页码或卷页 24。 [主来源](https://arxiv.org/abs/2605.29898)
+
 ## A New Constraint Qualification for Mixed Constrained Optimal Control
 
 - 原件 7e4210d55770468d060cd726797704dd293c9be3c58d825d236c719ace92c90f。PDF pp. 1--2 show a 2026 manuscript; no verified archival identity.。物理页 1, 2。
@@ -1278,6 +1398,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. Its mixed-constrained optimal-control qualification and weak maximum-principle setting are application-specific background. B04 has no control dynamics or costate construction and does not use a conclusion from this manuscript.。版本 Archived 25-page manuscript dated 2026. No verified archival identifier is recorded for the supplied manuscript.。页码或卷页 25。 [主来源](https://arxiv.org/search/?query=A+New+Constraint+Qualification+for+Mixed+Constrained+Optimal+Control&searchtype=all)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF. The mixed-constrained optimal-control qualification and weak maximum-principle framework require the paper's dynamics, costates and mixed constraints. No B04 operation has those inputs, including the scalar cone saddle certificate.。版本 Moreira et al., archived 25-page manuscript dated 2026. No verified archival identifier appears in the supplied copy.。页码或卷页 25。 [主来源](https://arxiv.org/search/?query=A+New+Constraint+Qualification+for+Mixed+Constrained+Optimal+Control&searchtype=all)
 
 ## A new problem qualification based on approximate KKT conditions for Lipschitzian optimization with application to bilevel programming
 
@@ -1291,6 +1415,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The Lipschitz and bilevel approximate-KKT qualification provides context for B04's requirement to state model and convergence assumptions. B04 has no bilevel reduction and does not apply the paper's approximate-KKT theorem.。版本 Archived arXiv:2407.16422v2, dated 2025-02-26. Its approximate-KKT result is not an active dependency of B04.。页码或卷页 35。 [主来源](https://arxiv.org/abs/2407.16422v2)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed context source. The approximate-KKT qualification is tied to Lipschitzian bilevel optimization. B04 has no bilevel reduction and does not apply the paper’s approximate-KKT theorem.。版本 Archived arXiv:2407.16422v2 (2025-02-26).。页码或卷页 35。 [主来源](https://arxiv.org/abs/2407.16422v2)
+
 ## Bilateral Facial Reduction: Qualification-Free Subdifferential Calculus and Exact Duality
 
 - 原件 54e55ea1dac55a6c7ff31c4ea19ce38cae4ad161ab4e19111aa6ea744bc1e722。dated manuscript (11 Feb 2026)。物理页 1, 2。
@@ -1302,6 +1430,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The bilateral facial-reduction manuscript motivates qualification-free convex-duality context. B04 does not use its claimed subdifferential calculus or exact-duality theorem because their theorem-level closure and domain assumptions have not been incorporated into the current finite-dimensional PPS and FRA workflow.。版本 Archived 29-page manuscript dated 2026-02-11. No public archival identifier was established from the archived source card.。页码或卷页 29。 [主来源](https://arxiv.org/search/?query=Bilateral+Facial+Reduction+Qualification-Free+Subdifferential+Calculus+and+Exact+Duality&searchtype=all)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Bilateral facial reduction motivates qualification-free convex-duality context. Its closure, domain, and subdifferential hypotheses remain absent from B04's finite conic-LP/PPS/FRA and finite-table saddle interfaces. Context only.。版本 Archived 29-page manuscript dated 2026-02-11. No exact archival identifier was established from the local source card.。页码或卷页 29。 [主来源](https://arxiv.org/search/?query=Bilateral+Facial+Reduction+Qualification-Free+Subdifferential+Calculus+and+Exact+Duality&searchtype=all)
 
 ## Constraint Qualification for Generic Parameter Families of Constraints in Optimization
 
@@ -1315,6 +1447,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。context only: generic parameter-family CQ classification. no current B04 operational step cites or uses it。版本 arXiv:2510.02381v1 (2025-09-30)。页码或卷页 53。 [主来源](https://arxiv.org/abs/2510.02381)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF. The generic parameter-family CQ claims require the source's parameter topology and transversality conditions. B04 accepts specified finite input data, so this remains context and the scalar cone saddle certificate does not provide the required genericity statement.。版本 Hamada and Lygeros, arXiv:2510.02381v1, 2025-09-30.。页码或卷页 53。 [主来源](https://arxiv.org/abs/2510.02381)
+
 ## Constraint Qualifications and Gradient Flows for Block Vanishing Constraint Problems
 
 - 原件 b466ca5a2d0f48b6cf078ff974e899153366ae9792a147272be2862c33ae44b2。dated manuscript (18 Sep 2026)。物理页 1, 2。
@@ -1326,6 +1462,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The block-vanishing constraint and gradient-flow discussion provides context only. B04 does not formulate MP-BVC dynamics or use the manuscript's qualification or flow results as a conic-duality certificate.。版本 Archived 38-page manuscript dated 2026-09-18. No verified archival identifier is recorded for the supplied manuscript.。页码或卷页 38。 [主来源](https://arxiv.org/search/?query=Constraint+Qualifications+and+Gradient+Flows+for+Block+Vanishing+Constraint+Problems&searchtype=all)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed context source. The block-vanishing constraint and gradient-flow model has its own dynamics and qualification hypotheses. B04 does not formulate MP-BVC dynamics or use this manuscript as a conic-duality certificate.。版本 Archived 38-page manuscript dated 2026-09-18. No version of record was established in this refresh.。页码或卷页 38。 [主来源](https://arxiv.org/search/?query=Constraint+Qualifications+and+Gradient+Flows+for+Block+Vanishing+Constraint+Problems&searchtype=all)
 
 ## Constraint Qualifications and Optimality Conditions for Nonconvex Semi-Infinite and Infinite Programs
 
@@ -1339,6 +1479,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The paper is background for the distinct topology, normal-cone and index-set requirements of nonconvex semi-infinite and infinite programs. B04 does not infer its optimality conditions or constraint qualifications from finite-dimensional cone data.。版本 Archived arXiv:1103.3862v2, dated 2011-03-22. The current B04 finite-dimensional route has no dependency on this infinite-programming preprint.。页码或卷页 28。 [主来源](https://arxiv.org/abs/1103.3862v2)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed context source. The paper’s nonconvex semi-infinite and infinite-programming CQs depend on its topology, normal-cone construction and index set. The finite-dimensional B04 route does not infer its optimality conditions from finite cone data.。版本 Archived arXiv:1103.3862v2 (2011-03-22).。页码或卷页 28。 [主来源](https://arxiv.org/abs/1103.3862v2)
+
 ## Constraint Qualifications and Optimality Conditions in Bilevel Optimization
 
 - 原件 36f1e66af2617ca6e29a4d048377a5eca9f8dfd0d27d9fbfb8800702391fb151。arXiv:1910.04072v1 (9 Oct 2019)。物理页 1, 2。
@@ -1349,6 +1493,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. Its generalized-equation/MPCC and RCPLD conclusions are tied to bilevel lower-level structure. B04 does not infer them from its conic-LP facial-reduction gates, so this remains adjacent context.。版本 Archived arXiv:1910.04072v1 (2019-10-09). published as a chapter in Bilevel Optimization (2020), pp. 227–251, DOI 10.1007/978-3-030-52119-6_8.。页码或卷页 23。 [主来源](https://doi.org/10.1007/978-3-030-52119-6_8)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。The generalized-equation/MPCC and RCPLD conclusions require bilevel lower-level structure. Current B04 finite conic interfaces do not infer them. Context only.。版本 Archived arXiv:1910.04072v1 dated 2019-10-09. Published chapter in Bilevel Optimization (2020), 227–251, DOI 10.1007/978-3-030-52119-6_8.。页码或卷页 23。 [主来源](https://doi.org/10.1007/978-3-030-52119-6_8)
 
 ## Convex minimization problems with weak constraint qualifications
 
@@ -1361,6 +1509,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-method-rechecked。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. Its intrinsic-topology conjugate-duality route is directly relevant to B04's weak-CQ/duality scope and remains a direct source. The current card nevertheless does not substitute its extended-dual theorem for the stated finite-dimensional PPS/FRA prerequisites, nor use it to justify a general minimax exchange.。版本 Archived arXiv:0710.1463v1 (2007-10-08). published Journal of Convex Analysis 17(1) (2010), 321–348, DOI 10.68381/jca17024.。页码或卷页 24。 [主来源](https://doi.org/10.68381/jca17024)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF and reread the extended saddle-point construction in archived pp. 4–8, Section 2, together with dual representation Proposition 5.26 on pp. 22–23. It remains direct weak-CQ/duality context only under its convexity, intrinsic topology and exact dual-pair hypotheses. The current finite PPS/FRA gates and scalar cone saddle certificate do not substitute this extended-dual theorem or justify a general minimax exchange.。版本 Léonard, Journal of Convex Analysis 17(1) (2010), 321–348, DOI 10.68381/jca17024. Archived PDF is arXiv:0710.1463v1.。页码或卷页 24。 [主来源](https://doi.org/10.68381/jca17024)
+
 ## Enhanced Fritz John Stationarity, New Constraint Qualifications and Local Error Bound for Mathematical Programs with Vanishing Constraints
 
 - 原件 147806078db8746e414f50b582e5c188548ec3a8b97ed55354376e5e9392985e。arXiv:1805.02186v3 (29 Nov 2018)。物理页 1, 2。
@@ -1372,6 +1524,10 @@
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The enhanced Fritz–John, generalized-quasinormality, and error-bound statements are for MPVC constraints. B04 neither models the MPVC geometry nor invokes one of its theorems, hence this is adjacent context only.。版本 Archived arXiv:1805.02186v3 (2018-11-29). published Journal of Mathematical Analysis and Applications 472(1) (2019), 1042–1077, DOI 10.1016/j.jmaa.2018.11.063.。页码或卷页 32。 [主来源](https://doi.org/10.1016/j.jmaa.2018.11.063)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF. Its enhanced Fritz–John, generalized-quasinormality and error-bound conclusions require the MPVC vanishing-constraint geometry. The finite B04 cone/PPS/FRA workflow and its current scalar cone saddle certificate do not model MPVC constraints or invoke this result.。版本 Khare, Journal of Mathematical Analysis and Applications 472(1) (2019), 1042–1077, DOI 10.1016/j.jmaa.2018.11.063. Archived PDF is arXiv:1805.02186v3.。页码或卷页 32。 [主来源](https://doi.org/10.1016/j.jmaa.2018.11.063)
+
 ## Feasible-Set Reshaping for Constraint Qualification in Optimization-Based Control
 
 - 原件 30c5a89578e1a9dc8d5e81daad7b51312c8e283408341a4c7027d4958df963e1。PDF supplied without a preprint identifier on inspected pages。物理页 1, 2。
@@ -1382,6 +1538,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. Feasible-set reshaping establishes LICQ for a state-dependent optimization-based control construction. the B04 skill contains no control-system projection construction and treats it as adjacent context.。版本 Archived 8-page preprint/conference-style manuscript. current public preprint arXiv:2512.12600 (submitted 2025-12-14). no separate formal publication was located in the check.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2512.12600)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF. The feasible-set reshaping construction establishes LICQ for a state-dependent optimization-based control model. B04 has neither a control-system projection construction nor a stated theorem from this manuscript, and the scalar cone saddle check does not supply those missing dynamics.。版本 Wu et al., archived 8-page manuscript. Current public record arXiv:2512.12600, submitted 2025-12-14.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2512.12600)
 
 ## On an Exact Penalty Result and New Constraint Qualifications for Mathematical Programs with Vanishing Constraints
 
@@ -1395,6 +1555,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The MPVC exact-penalty result and its tailored weak qualification are background for B04's model-specificity warnings. The current conic LP workflow neither represents vanishing constraints nor applies this penalty theorem.。版本 Archived arXiv:1806.00632v2, dated 2018-06-08, with archived PDF dated 2021-11-04. Its MPVC theorem is not used by the B04 implementation.。页码或卷页 14。 [主来源](https://arxiv.org/abs/1806.00632v2)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。The exact-penalty theorem is tailored to MPVCs and its stated weak qualification. Current B04 finite conic interfaces neither represent vanishing constraints nor use the penalty result. Context only.。版本 Archived arXiv:1806.00632v2 dated 2018-06-08. Archived PDF dated 2021-11-04.。页码或卷页 14。 [主来源](https://arxiv.org/abs/1806.00632v2)
+
 ## On Constraint Qualifications for MPECs with Applications to Bilevel Hyperparameter Optimization for Machine Learning
 
 - 原件 e6636a44d4216fa1e40c05418bb5bd52796f19640e1beab2cc8f08b410d42372。PDF pp. 1--2 show a 2025 manuscript; publication identity not independently verified.。物理页 1, 2。
@@ -1406,6 +1570,10 @@
 - 复核记录。2026-12-01T10:16:52+08:00。existing。context。
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。context only: MPEC-specific CQs and bilevel hyperparameter application. no current B04 operational step cites or uses it。版本 arXiv:2508.12850v2 (2026-05-13)。页码或卷页 30。 [主来源](https://arxiv.org/abs/2508.12850)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF. Its MPEC and bilevel hyperparameter-optimization qualifications retain complementarity and lower-level regularity assumptions. The B04 finite cone route has no such model and does not use an MPEC theorem.。版本 Li et al., arXiv:2508.12850v2, 2026-05-13.。页码或卷页 30。 [主来源](https://arxiv.org/abs/2508.12850)
 
 ## On Constraint Qualifications of a Nonconvex Inequality
 
@@ -1419,6 +1587,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。context only: generalized normal-cone/subdifferential CQs for one nonconvex inequality. scoped theorem/proof read, not used by current B04 steps。版本 arXiv:1703.03966v1 (2017-03-11)。页码或卷页 20。 [主来源](https://arxiv.org/abs/1703.03966)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed context source. The generalized normal-cone and subdifferential CQ for one nonconvex inequality is not a convex facial-reduction rule. B04 uses none of its theorem statements.。版本 Archived arXiv:1703.03966v1 (2017-03-11).。页码或卷页 20。 [主来源](https://arxiv.org/abs/1703.03966)
+
 ## On Strong Second-Order Optimality Conditions under Relaxed Constant Rank Constraint Qualification
 
 - 原件 b5061932bde67653953a89470ef72f2409edd592a82b48bff8a1431d50907a28。dated manuscript (28 Apr 2022)。物理页 1, 2。
@@ -1430,6 +1602,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The relaxed constant-rank second-order conditions are background for distinguishing first-order facial reduction from nonlinear second-order analysis. B04 does not invoke the manuscript's second-order result or its exact regularity assumptions.。版本 Archived 11-page manuscript dated 2022-04-28. No verified archival identifier is recorded in the source card.。页码或卷页 11。 [主来源](https://arxiv.org/search/?query=On+Strong+Second-Order+Optimality+Conditions+under+Relaxed+Constant+Rank+Constraint+Qualification&searchtype=all)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Relaxed constant-rank second-order conditions are distinct from the first-order finite facial-reduction and finite-table saddle checks in B04. The manuscript's regularity assumptions are not instantiated. Context only.。版本 Archived 11-page manuscript dated 2022-04-28. No verified archival identifier is recorded in the local source card.。页码或卷页 11。 [主来源](https://arxiv.org/search/?query=On+Strong+Second-Order+Optimality+Conditions+under+Relaxed+Constant+Rank+Constraint+Qualification&searchtype=all)
 
 ## On the linear independence constraint qualification in disjunctive programming
 
@@ -1443,6 +1619,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The abstract linear-independence qualification for disjunctive constraints is background for separating model-specific CQ geometry from conic facial reduction. B04 does not construct its disjunctive tangent or normal objects and therefore retains no result from this paper as an executable gate.。版本 Archived arXiv:1902.01614v2, dated 2019-06-28. The routed skill does not depend on a disjunctive-programming theorem from this preprint.。页码或卷页 35。 [主来源](https://arxiv.org/abs/1902.01614v2)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF. The linear-independence qualification belongs to a disjunctive tangent and normal geometry. B04 does not construct that geometry, and neither its cone/FRA gates nor the scalar cone saddle certificate applies the paper's theorem.。版本 Mehlitz, arXiv:1902.01614v2, 2019-06-28.。页码或卷页 35。 [主来源](https://arxiv.org/abs/1902.01614v2)
+
 ## R-regularity of set-valued mappings under the relaxed constant positive linear dependence constraint qualification with applications to parametric and bilevel optimization
 
 - 原件 c068c093fce7acbe98049a438fa836941d2faca9826c626b6e55f06464064865。arXiv:2005.06768v2 (16 Dec 2020)。物理页 1, 2。
@@ -1454,6 +1634,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. Relaxed-CPLD R-regularity for parametric and bilevel optimization is background for keeping solution-map structure explicit. B04 does not use its Lipschitzian regularity conclusion as a generic facial-reduction or minimax rule.。版本 Archived arXiv:2005.06768v2, dated 2020-12-16. B04 does not depend on the preprint's set-valued-map regularity theorem.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2005.06768v2)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Relaxed-CPLD R-regularity is a set-valued map result for parametric and bilevel optimization. It is not used as a generic facial-reduction, minimax, or finite-table saddle rule. Context only.。版本 Archived arXiv:2005.06768v2 dated 2020-12-16.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2005.06768v2)
 
 ## Regularity lost: the fundamental limitations and constraint qualifications in the problems of elastoplasticity
 
@@ -1467,6 +1651,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。context only: elastoplasticity failures of regularity/Slater-type hypotheses. no current B04 operational step cites or uses it。版本 arXiv:2412.13068v2 (2025-10-14)。页码或卷页 69。 [主来源](https://arxiv.org/abs/2412.13068)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed context source. Its elastoplasticity failures of regularity and Slater-type hypotheses are model-specific. Current B04 neither represents the elasticity operator framework nor cites its conclusions.。版本 Archived arXiv:2412.13068v2 (2025-10-14).。页码或卷页 69。 [主来源](https://arxiv.org/abs/2412.13068)
+
 ## Relations between Abs-Normal NLPs and MPCCs. Part 2: Weak Constraint Qualifications
 
 - 原件 2117bb76927eccd0815f95086ff8e7cd9289afbad82881facd02b23c5de86ef7。Journal of Nonsmooth Analysis and Optimization 2 (2021), 10.46298/jnsao-2021-6973, as printed on p. 1.。物理页 1, 2。
@@ -1477,6 +1665,10 @@
 - 复核记录。2026-12-01T08:40:21+08:00。existing。context。
 - 复核处置。2026-12-01T08:40:21+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. The Abadie/Guignard kink-CQ transfer is specific to abs-normal NLP and counterpart MPCC reformulations. B04's conic-LP facial-reduction workflow does not instantiate those formulations or depend on its theorems.。版本 Archived journal version: Journal of Nonsmooth Analysis and Optimization 2 (2021), article 6673, DOI 10.46298/jnsao-2021-6673. preprint arXiv:2007.14653.。页码或卷页 22。 [主来源](https://doi.org/10.46298/jnsao-2021-6673)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。The source transfers weak CQs between abs-normal NLP and MPCC reformulations. Current B04 finite conic-LP/PPS/FRA checks have neither formulation. Context only.。版本 Archived journal version. Journal of Nonsmooth Analysis and Optimization 2 (2021), article 6673, DOI 10.46298/jnsao-2021-6673. Related preprint arXiv:2007.14653.。页码或卷页 22。 [主来源](https://doi.org/10.46298/jnsao-2021-6673)
 
 ## Relaxed Constant Positive Linear Dependence Constraint Qualification for Disjunctive Systems
 
@@ -1490,6 +1682,10 @@
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. RCPLD for a finite union of polyhedral convex disjunctive sets supplies context on specialized qualification geometry. B04 does not encode a disjunctive union or transfer the source's regularity conclusions.。版本 Archived arXiv:2204.09869v4, dated 2023-03-05. No RCPLD theorem from this preprint is used as a B04 gate.。页码或卷页 36。 [主来源](https://arxiv.org/abs/2204.09869v4)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed archived PDF. RCPLD here concerns a finite union of polyhedral convex disjunctive sets. The B04 route does not encode this union or transfer its regularity conclusion, and the scalar cone saddle certificate does not add such a representation.。版本 Xu and Ye, arXiv:2204.09869v4, 2023-03-05.。页码或卷页 36。 [主来源](https://arxiv.org/abs/2204.09869v4)
+
 ## Revisiting the Constant-Rank Constraint Qualification for Second-Order Cone Programs
 
 - 原件 fa917f015b567bbf654e6c76bf9090034b6a4f8683f0d62f7bc4478f55e53096。PDF pp. 1--2 show a 2026 manuscript; no verified archival identity.。物理页 1, 2。
@@ -1502,6 +1698,10 @@
 - 复核处置。2026-12-01T10:16:52+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。context only: CRCQ in linear second-order cone programs. no current B04 operational step cites or uses it。版本 arXiv:2604.00365v1 (2026-04-01)。页码或卷页 19。 [主来源](https://arxiv.org/abs/2604.00365)
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。SOCP constant-rank qualification depends on the second-order cone geometry and precise rank condition. No B04 finite conic or finite-table saddle step cites or uses it. Context only.。版本 Archived arXiv:2604.00365v1 dated 2026-04-01.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2604.00365)
+
 ## Tight error bounds for log-determinant cones without constraint qualifications
 
 - 原件 64858020345729aa8f2582f7ba8e914557fbb5322aacb8279fa3b57e92a84643。arXiv:2403.07295v2 (11 Apr 2024)。物理页 1, 2。
@@ -1513,6 +1713,10 @@
 - 复核记录。2026-12-01T09:34:22+08:00。existing。context。
 - 复核处置。2026-12-01T09:34:22+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@d683db641d905143a28d8234d21b7d555e487c3f336b91de26753c21ae543575。
 - 处置依据。Rehashed archived PDF. This source supplies context that a qualification-free error bound can be cone-specific. B04 does not apply the paper's one-dimensional log-determinant analysis outside that cone and keeps its own closed-cone and partial-polyhedral conditions explicit.。版本 Archived arXiv:2403.07295v2, dated 2024-04-11. The log-determinant-cone result is not a dependency of the current B04 workflow.。页码或卷页 32。 [主来源](https://arxiv.org/abs/2403.07295v2)
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-b04-qualification-facial-minimax@973d31f5a5a7dd0b77a4005a999f15751bf7baeefc0eea790f43f39cc32f9b92。
+- 处置依据。Rehashed context source. Its qualification-free error bounds are specific to the one-dimensional log-determinant cone analysis. B04 keeps closed-cone and partial-polyhedral assumptions explicit and does not transfer the conclusion outside that cone.。版本 Archived arXiv:2403.07295v2 (2024-04-11).。页码或卷页 32。 [主来源](https://arxiv.org/abs/2403.07295v2)
 
 ## An Alternative Perspective on Copositive and Convex Relaxations of Nonconvex Quadratic Programs
 
@@ -1544,6 +1748,10 @@
 - 适用范围。The stated tractability conditions are sufficient, not a claim that arbitrary copositive SOS relaxations have polynomial-time computability.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Read the computational-complexity scope on local pp. 1–2. Its polynomial-time results are conditional sufficient statements for specified SOS hierarchies and do not certify a general copositive program.。版本 Palomba and Schweighofer, arXiv:2501.03698v1, 7 January 2025.。页码或卷页 30。 [主来源](https://arxiv.org/abs/2501.03698v1)
+
 ## Cone-Copositive Lyapunov Functions for Complementarity Systems: Converse Result and Polynomial Approximation
 
 - 原件 4c51a1729938a60891218c376890f56c9581caed936ae4bf7984a54a305f9310。source manuscript, version identifier not present on inspected front matter。物理页 1, 2。
@@ -1551,6 +1759,10 @@
 - 引用核对。For exponentially stable cone-complementarity systems, the source states existence of continuously differentiable cone-copositive Lyapunov functions and polynomial/rational approximation under additional structure.。
 - 适用范围。This is a dynamical-systems converse theorem; it does not supply a general finite copositivity certificate.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Version and cone-complementarity Lyapunov theorem scope checked. Its converse and approximation statements require exponentially stable constrained dynamics and their specified cone structure.。版本 Souaiby–Tanwani–Henrion, IEEE Transactions on Automatic Control 67 (2022), 5476–5483. archived preprint arXiv:2104.06360. The archived PDF is 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2104.06360)
 
 ## Copositive geometry of Feynman integrals
 
@@ -1560,6 +1772,10 @@
 - 适用范围。The claim is tied to the indicated Feynman-graph polynomial setting and does not make copositivity generally decidable.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
+- 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Published version and cited scope checked. Copositivity is used for Symanzik polynomials of Feynman graphs and does not make general copositivity decidable.。版本 Sturmfels--Telek, Letters in Mathematical Physics 115 (2025), Article 74. DOI 10.1007/s11005-025-01961-w. archived arXiv:2504.01628v2. 24 physical pages.。页码或卷页 24。 [主来源](https://doi.org/10.1007/s11005-025-01961-w)
+
 ## Copositive matrices, sums of squares and the stability number of a graph
 
 - 原件 f61552319500d8361f2adf17c350644ff0e8ef243dfa9ff9f3eadf233f4bba1a。arXiv:2302.04690v4 (20 Mar 2023)。物理页 1, 2。
@@ -1567,6 +1783,10 @@
 - 已有技能。Surveys and analyzes SOS-based conic inner approximations to the copositive cone, emphasizing when graph stability-number bounds converge finitely.。
 - 适用范围。It concerns sufficient inner approximations and special finite-convergence regimes, not equality with the full copositive cone in general.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Re-read the copositive and SOS approximation discussion. It supplies the route's graph-stability SOS inner-approximation scope, without transferring finite convergence to arbitrary copositive instances.。版本 Vargas and Laurent, Polynomial Optimization, Moments, and Applications (2025), chapter 4, archive arXiv:2302.04690v4。页码或卷页 36。 [主来源](https://doi.org/10.1007/978-3-031-38659-6_4)
 
 ## Inexact Subgradient Algorithm with a Non-Asymptotic Convergence Guarantee for Copositive Programming Problems
 
@@ -1610,6 +1830,10 @@
 - 已有技能。Studies graphs for which every copositive matrix with that graph is a sum of a positive-semidefinite and entrywise-nonnegative matrix, giving block and forbidden-subgraph conditions.。
 - 适用范围。The graph criteria are not a complete classification in the source and do not identify copositivity for arbitrary matrices.。
 - 相关技能。[math-c02-completely-positive-copositive](../../../../math-c02-completely-positive-copositive/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。Context only: local PDF p. 1 was reread. Its SPN-graph sufficient/necessary conditions and explicitly remaining classification gap do not certify the route's completely-positive/copotitive decision procedure.。版本 arXiv:1604.02172v3 (23 Jul 2016). published Linear Algebra Appl. 509 (2016), 82–113。页码或卷页 27。 [主来源](https://doi.org/10.1016/j.laa.2016.07.018)
 
 ## The Cone of 5 × 5 Completely Positive Matrices
 
@@ -1773,6 +1997,10 @@
 - 适用范围。It has no checked SOS, moment, or semidefinite-certificate mechanism.。
 - 相关技能。[math-c03-moment-sos-certificates](../../../../math-c03-moment-sos-certificates/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
+- 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@ad85e6e3e03b0f942c84fc0839cbb2e0514fd56eeff3d9825537ffe019553bb0。
+- 处置依据。equilibrium characterization for the paper's additively separable two-player games through a pair of linear programs. It has no homogeneous polynomial positivity or moment-SOS certificate.。版本 arXiv:2507.19325 (2025)。页码或卷页 6。 [主来源](https://arxiv.org/abs/2507.19325)
+
 ## An Optimal Lower Bound for Smooth Convex Functions
 
 - 原件 1f64e6f0ed7b9f6af9d19711e2f4dde6b4f88549a27613b5b2e9744ec86e3f23。PDF supplied without a preprint identifier on inspected pages。物理页 1, 2。
@@ -1825,6 +2053,10 @@
 - 适用范围。Game-specific operator assumptions keep it outside generic convex lower-bound claims.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
 
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Published context: conditioning and lower bounds for differentiable games. its game-specific constructions are not the route's transferable lower-bound test-parameter workflow.。版本 Proceedings of ICML 2020, PMLR 119, 4583–4593。页码或卷页 25。 [主来源](https://proceedings.mlr.press/v119/ibrahim20a.html)
+
 ## Lower Bounds for Polynomials Using Geometric Programming
 
 - 原件 eb4cd45d41b828e9bcd94bf7a97b4dfe2f312dda2fe442afd8da73304b231506。arXiv:1106.1666v1 (8 Jun 2011)。物理页 1, 2。
@@ -1832,6 +2064,10 @@
 - 已有技能。The article derives sufficient SOS conditions and polynomial lower bounds through geometric programming.。
 - 适用范围。The degree parity and coefficient-form assumptions constrain applicability.。
 - 相关技能。[math-l01-lower-bound-test-parameters](../../../../math-l01-lower-bound-test-parameters/SKILL.md)。
+
+- 复核记录。2026-12-01T11:03:19+08:00。existing。context。
+- 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-l01-lower-bound-test-parameters@6e3b02241eae22c3a740791b17513d971583691acb3aaa16c6f580837a2d0d04。
+- 处置依据。Polynomial lower bounds via geometric programming were checked as a false route for L01: they do not construct a common-source maximal-operator test function or justify a discrete-to-continuous transfer.。版本 Ghasemi and Marshall, SIAM Journal on Optimization 22(2) (2012), 460–473, DOI 10.1137/110836869. archived arXiv:1106.1666 has 14 physical pages.。页码或卷页 14。 [主来源](https://doi.org/10.1137/110836869)
 
 ## Lower Bounds on the Global Minimum of a Polynomial
 
