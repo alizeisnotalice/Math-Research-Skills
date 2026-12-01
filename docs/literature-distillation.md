@@ -109,6 +109,8 @@
 
 ## 近期复核
 
+[调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。
+
 [逐素数幂清除、相邻 Todd 移位与跨尺度来源预算](project-priority-prime-powers-and-cluster-packing-2026-12-01.md)记录欧拉常数与中心欧式球的专项工具、证据和适用范围。
 
 [正积分、可变深度奇偶位与删点积支撑](project-priority-binary-and-deleted-support-2026-12-01.md)记录工具、旧项目版本及 Lean 构建。

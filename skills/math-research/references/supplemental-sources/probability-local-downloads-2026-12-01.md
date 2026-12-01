@@ -101,6 +101,10 @@
 - 复核记录。2026-12-01T14:37:38+08:00。adjacent。context。
 - 复核处置。2026-12-01T14:37:38+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## probability-brownian-potential-fractals
 
 ### A Critical Case for Brownian Slow Points
@@ -755,6 +759,10 @@
 - 复核记录。2026-12-01T14:37:38+08:00。citation。citation。
 - 复核处置。2026-12-01T14:37:38+08:00。citation-only。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### Multiple Channel Queues in Heavy Traffic. I
 
 - 原件。Donald L. Iglehart, Ward Whitt。Image-only author scan, 30 PDF pages. title/author page rendered and checked.。paper。SHA-256 10b19c2344405955d95c7b6198352c7b9742c48b4409a05ec90ced56b5cd4608。
@@ -764,6 +772,10 @@
 - 复核记录。2026-12-01T14:37:38+08:00。version-only。citation。
 - 复核处置。2026-12-01T14:37:38+08:00。version-relation-reviewed。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 
+- 复核记录。2026-12-01T17:55:33+08:00。version-only。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。version-relation-reviewed。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### Multiple Channel Queues in Heavy Traffic. II: Sequences, Networks, and Batches
 
 - 原件。Donald L. Iglehart, Ward Whitt。Advances in Applied Probability 2(2), Autumn 1970, 355–369. JSTOR scan, 16 PDF pages including the archive cover.。paper。SHA-256 392930cc18321f1431ea5bd7fb0a5549a65e9bcb12306e58e3b54d6832bfe0d5。
@@ -772,6 +784,10 @@
 - 当前用途。the installed skill already has the canonical W14 15-page article as PR-79052d9aa9db and accepts a scoped calibration use. Published queueing article. treat the JSTOR wrapper as a file-level alias, not a new source work. [probability-renewal-palm-coupling](../../../probability-renewal-palm-coupling/SKILL.md)
 - 复核记录。2026-12-01T14:37:38+08:00。version-only。citation。
 - 复核处置。2026-12-01T14:37:38+08:00。version-relation-reviewed。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
+
+- 复核记录。2026-12-01T17:55:33+08:00。version-only。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。version-relation-reviewed。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
 ## probability-self-avoiding-walks-and-sle
 

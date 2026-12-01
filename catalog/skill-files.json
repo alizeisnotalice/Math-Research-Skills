@@ -6063,8 +6063,8 @@
     },
     {
       "path": "skills/math-euclidean-ball-maximal/SKILL.md",
-      "sha256": "04d138654881eb624a77c39577adebb1e1a8d5c0c182a76bde34700572424839",
-      "bytes": 15935,
+      "sha256": "88bd2a144612117bfa208ea6fba7895a14f55bee6b205611e671f5ebb5abe8ea",
+      "bytes": 16100,
       "mode": 420
     },
     {
@@ -6365,6 +6365,24 @@
       "path": "skills/math-euclidean-ball-maximal/examples/axial-orbit-superlevel-volume-one-point.json",
       "sha256": "57c8fd45fad8be9aa89c23b2be35d1c29cf10d13641ad679c61f7721e1f7ded7",
       "bytes": 340,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-affine-packing-scale-positive.json",
+      "sha256": "764ba4350d70917a78573177597ef64af559c119b30b2090d77dd603a58c10bb",
+      "bytes": 60,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-affine-packing-scale-rank-positive.json",
+      "sha256": "580743723bc110a330354cf3d8f14c308d34b8cdf6cd8acec498d71078ab1dea",
+      "bytes": 744,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euclidean-ball-maximal/examples/ball-affine-packing-scale-rank-rejected.json",
+      "sha256": "f548b6ea34d8247846934b721410ad2d9135fef1504000ae84800c43ca32d7de",
+      "bytes": 744,
       "mode": 420
     },
     {
@@ -7142,6 +7160,12 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/references/affine-gaussian-scale-transport.md",
+      "sha256": "6956a7c02d42e85ec36ced042ab277a78b91eec6b7976362363c9bb5423f6f63",
+      "bytes": 5209,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/references/affine-plane-support.md",
       "sha256": "7db280ca6f4893598400a3ff484568cd45f17bc10960351029e4d55db736b116",
       "bytes": 4657,
@@ -7161,8 +7185,8 @@
     },
     {
       "path": "skills/math-euclidean-ball-maximal/references/atomic-affine-dimension-budget.md",
-      "sha256": "e5ec533da8ac117131059dcb838d3fe88816c5544dbe69364ce7126b6432bc8b",
-      "bytes": 2732,
+      "sha256": "2cfe14e2fb60c518d8ee0c810e8751083760a854b6eedcee3aa3ddf6c1c4865a",
+      "bytes": 2927,
       "mode": 420
     },
     {
@@ -7610,6 +7634,12 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euclidean-ball-maximal/scripts/check_ball_affine_packing_scale.py",
+      "sha256": "3e4680f4b3706f1aecf536521b7de8495df04124df795cccd8037336ebf60ec2",
+      "bytes": 12464,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euclidean-ball-maximal/scripts/check_ball_affine_union_budget.py",
       "sha256": "28a2ebe111311cd19c2b275549a1b2b4985557025eacc991882fcf97a2b0e818",
       "bytes": 13834,
@@ -7839,8 +7869,8 @@
     },
     {
       "path": "skills/math-euler-constant-irrationality/SKILL.md",
-      "sha256": "4cdc04e4b49ee3e52b663e8627ca789eccb03ec5225246a03d32aad97f0d4e10",
-      "bytes": 7797,
+      "sha256": "464072a5f24d3316af2bd453773b12891cb5785364ece7fd1eea0a976fee92d3",
+      "bytes": 8273,
       "mode": 420
     },
     {
@@ -8528,6 +8558,18 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euler-constant-irrationality/examples/sondow-harmonic-profile-r84.json",
+      "sha256": "cc90ed20532c2dcad6103c5f5ab52878da8275a850aac8fde3736e381f018671",
+      "bytes": 584,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/examples/sondow-harmonic-profile-rejected.json",
+      "sha256": "232e8a7530a4153acb39c0da301347e9b6d332c75addbdba0178cd83739dc62c",
+      "bytes": 92,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euler-constant-irrationality/examples/sondow-one-sided-rational.json",
       "sha256": "96e0e014675e7ce956320fd4e6a8671be05880b9e1faf62b7ddf4154d7e2a980",
       "bytes": 233,
@@ -9026,6 +9068,18 @@
       "mode": 420
     },
     {
+      "path": "skills/math-euler-constant-irrationality/references/sondow-harmonic-profile.md",
+      "sha256": "23f729facc288c9382ec9e4777a595acfe42482216df433188351c32c2070a2b",
+      "bytes": 3281,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/references/sondow-moving-midpoints.md",
+      "sha256": "ea8050941f5ef317837ee86edc8b29c8f77cf31d59aaa5929c237c8cd8e290e3",
+      "bytes": 6103,
+      "mode": 420
+    },
+    {
       "path": "skills/math-euler-constant-irrationality/references/sondow-one-sided-optimum.md",
       "sha256": "b93a11cf134c6da033dc3f0bf3419dc9481fce987e8bcf4d96117fc94cc599c9",
       "bytes": 4792,
@@ -9057,8 +9111,8 @@
     },
     {
       "path": "skills/math-euler-constant-irrationality/references/source-scope-gamma.md",
-      "sha256": "559cccb3b66266b90e5247c49e370e0a52c063d4fbb64384e429535da68d3d52",
-      "bytes": 138942,
+      "sha256": "06472f267221280d88d75f59ca34729657dc1bc0ea6cf0440442365ded36d028",
+      "bytes": 139788,
       "mode": 420
     },
     {
@@ -9287,6 +9341,12 @@
       "path": "skills/math-euler-constant-irrationality/scripts/check_sondow_gram_gap.py",
       "sha256": "f993121d8e070400d4f80f5de7d2065627bb93f0fcd2419122133b8e1c6667aa",
       "bytes": 4587,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-euler-constant-irrationality/scripts/check_sondow_harmonic_profile.py",
+      "sha256": "9342013f8f3ec27613e3b160fe6c72da2b7f9981cb10ca1d87e03e0f16995514",
+      "bytes": 13542,
       "mode": 420
     },
     {
@@ -18693,8 +18753,8 @@
     },
     {
       "path": "skills/math-l21-local-to-global-lattice-certificates/SKILL.md",
-      "sha256": "0a2384b00bbfd04a736aaefdc2e248532f7f5b7503cbaf17679c187757b3c6f1",
-      "bytes": 7537,
+      "sha256": "267c2bb1ff949b02f5efefc774ae6e6520d5981794517617567f6e95eba3f785",
+      "bytes": 7724,
       "mode": 420
     },
     {
@@ -18923,6 +18983,12 @@
       "path": "skills/math-l21-local-to-global-lattice-certificates/references/finite-primary-gluing-interface.md",
       "sha256": "a81abdb0d8a7a8b05ed2ef24cdfec20b1fd344f7ccf5f562fafb7ee3783907b6",
       "bytes": 1544,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-l21-local-to-global-lattice-certificates/references/finite-rational-quartic-workflow.md",
+      "sha256": "22510a5645e26fe6126862151a0b6de36ceecf362348e2b8d703ed1e94f0f060",
+      "bytes": 7323,
       "mode": 420
     },
     {
@@ -22977,8 +23043,8 @@
     },
     {
       "path": "skills/math-research/SKILL.md",
-      "sha256": "d6cc0b87acbdee9b2a8a2ebd9444aec3bd6c7566115639c597118846af54f9a4",
-      "bytes": 10819,
+      "sha256": "ac04af19f052e09d739ce29ad99b56fd2b087af877848badc0783acf44201a40",
+      "bytes": 10310,
       "mode": 420
     },
     {
@@ -23019,8 +23085,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/analysis.md",
-      "sha256": "f10b1e97dc7913726faed9c6290e1d8285814032a6050630e4a897483e7c4130",
-      "bytes": 112501,
+      "sha256": "a29ed824f260dd3508a94fa707f284db3271803d065ec906b1af71f532d9a69c",
+      "bytes": 112918,
       "mode": 420
     },
     {
@@ -23055,8 +23121,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/dependency-recheck/probability.md",
-      "sha256": "1f783486f4e8556b35112e9d250fbc466f845a0ddd5167933f55caa282e12d8c",
-      "bytes": 210144,
+      "sha256": "e13037f9eb992d45580db0a02cf916e04b7044c1b515d5f7ad0e0c845b708e47",
+      "bytes": 211840,
       "mode": 420
     },
     {
@@ -23073,14 +23139,14 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/probability.md",
-      "sha256": "05268749b3f8416015a4b52daac1f8a855e90f3698ecf2c8fa6023fc91397b9f",
-      "bytes": 314759,
+      "sha256": "864dcbaddf61250bcb0c90ff6489b7d553cca3627153282918d3223217e574dd",
+      "bytes": 317733,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/historical-sources/reconciled-legacy-routes.md",
-      "sha256": "0d908f2faa5ebd0a135a00714bd8fcc54b8a4fe9e96b40037265ebd48baa3a4b",
-      "bytes": 35129,
+      "sha256": "19550d290cd6f1be4f6abec40c4ed8f94df29338f3d179eb1a59d98fcbbcf9d4",
+      "bytes": 35546,
       "mode": 420
     },
     {
@@ -23181,8 +23247,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/wave-02/analysis.md",
-      "sha256": "ba430078b012baaa209e0f45ad8fcacba43dbc2d042afba4a203e2093e3fd286",
-      "bytes": 161647,
+      "sha256": "c201183bb993865c138e757c12e655ccbab7acc3ea9f33b06a5ae02187192dc5",
+      "bytes": 162078,
       "mode": 420
     },
     {
@@ -23193,8 +23259,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/wave-02/probability.md",
-      "sha256": "5ea96da5b41642aa93160883004e4f928f69a7f06d61aa9698f1b88b0d40ba07",
-      "bytes": 586177,
+      "sha256": "3bb21481e4275ce59f31b285086ccb58a024066913c3ca0bc80d0fc9b339d758",
+      "bytes": 593879,
       "mode": 420
     },
     {
@@ -23217,8 +23283,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/wave-03/probability.md",
-      "sha256": "0a9477a8031b861124dc271a097ab718680f9a3b45dce30f4d0106e8a4184005",
-      "bytes": 630662,
+      "sha256": "98985b3aedf4d14143fd097d0e65e214ca15e8d507d67178c508fa6eda4eb3ce",
+      "bytes": 631960,
       "mode": 420
     },
     {
@@ -23247,8 +23313,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/wave-04/probability.md",
-      "sha256": "48b928f5b03bda9b3ed6f4c3eda49c580ffd6db2ef64e0d1272ec5dbd1a85052",
-      "bytes": 948439,
+      "sha256": "12e7f7489cbcb903e7edfa066a9154ab91aa6e492fc6c823c2059daf9a7605d9",
+      "bytes": 952273,
       "mode": 420
     },
     {
@@ -23337,14 +23403,14 @@
     },
     {
       "path": "skills/math-research/references/recent-non-openai-sources.md",
-      "sha256": "9b1cb0a835b97be7897faf3003e1610f2986c8a971b330f51f340d4dfaa1095d",
-      "bytes": 312578,
+      "sha256": "2bf4a03acd96025c23b80648d1be64b5fe1fbb8ee9ef1b56d6b636665e3c7510",
+      "bytes": 312991,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/research-specialists.md",
-      "sha256": "498a5925afcd90b751747b729ccdde0f4e25964709667b9e1a8b0137d2b7c1ca",
-      "bytes": 37658,
+      "sha256": "b995141c54b311ae1006dae922a3ce0d69efa5222f3b7503139fdf5342a01097",
+      "bytes": 37718,
       "mode": 420
     },
     {
@@ -23373,8 +23439,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-04.md",
-      "sha256": "9614f1b26619893ebbaac764922e8a76042c3ce5d07bb21cb7a304d50291719b",
-      "bytes": 105325,
+      "sha256": "e6601ea7664ba7616e885c07385c7085edc6e5eddc476d50f508175f8a6b59e0",
+      "bytes": 108201,
       "mode": 420
     },
     {
@@ -23385,14 +23451,14 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-07.md",
-      "sha256": "b8a3ccaec94606f85e41e48f1557e7f8ed3448acfc2a1b80ef31306cbcc49da5",
-      "bytes": 1288900,
+      "sha256": "895b334aa468d000490d0580321bd9b0819d59bcbd7bb8dd1fb1be9a69ca7f31",
+      "bytes": 1296328,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-08.md",
-      "sha256": "109b56f7becb9dfaed77dccb4f62138e443b28dd94f4e3c6acf6a59eff121954",
-      "bytes": 238243,
+      "sha256": "037f557b551356ab9fee4dcd30d7da9c81d3acddc7907675986bd78cc073bc45",
+      "bytes": 242411,
       "mode": 420
     },
     {
@@ -23403,14 +23469,14 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/legacy-probability-versions-2026-12-01.md",
-      "sha256": "75e22416493f17169414623d564fad22c756b15b90629c679364ff7703d93347",
-      "bytes": 129709,
+      "sha256": "237bae0c67056473e18c1c1ce8f81dafb2f94f68e2f7b03cc808594bef9f8081",
+      "bytes": 129616,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/supplemental-sources/local-project-versions-2026-12-01.md",
-      "sha256": "f68591fa0105409c706961e5d9c3762697915dbcb8d18ccb4442f756e8e27044",
-      "bytes": 21471,
+      "sha256": "79fa1eb5e515a07f57dbdc97b3ea3e07651b91b91fb7162b4bd2efcdcbe7af5b",
+      "bytes": 21874,
       "mode": 420
     },
     {
@@ -23433,8 +23499,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/probability-local-downloads-2026-12-01.md",
-      "sha256": "882017b545faaa84b1f7d380689e065e954092c1d78be64276352668aceafb69",
-      "bytes": 122556,
+      "sha256": "c9e1626007ea4b44c8e4d68ce25b1e07ac03d50ba253b0c88e461f2ffd279cdd",
+      "bytes": 124280,
       "mode": 420
     },
     {
@@ -23445,8 +23511,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/project-literature-recovery-2026-12-01.md",
-      "sha256": "9c6f82311fe724d8483e54b079825cb97e4c8cbc943f06efb5209f64a2a91ab0",
-      "bytes": 81390,
+      "sha256": "65dad29ca5c8f603cccfac376204c92654304611304a26dd25415e50202c8470",
+      "bytes": 82650,
       "mode": 420
     },
     {
@@ -23457,8 +23523,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/recovered-compendium.md",
-      "sha256": "30668be32ed0b50ae0d0b34cf4eb114f538b4f372703dfe9f295cf83afcf2440",
-      "bytes": 124264,
+      "sha256": "6ea9befb0ccfd2ada0a2014b3a056c3ace495fbfc9c24e40f4688ddcd1994b80",
+      "bytes": 125093,
       "mode": 420
     },
     {
@@ -23931,8 +23997,8 @@
     },
     {
       "path": "skills/math-tool-router/SKILL.md",
-      "sha256": "3259cbce21079bcf35da629c597e5f5c89f195be993f9abd6df792301f97294c",
-      "bytes": 27112,
+      "sha256": "c05fadb3612ed553d894dbee820cc279abc35c558ef4884d207525bd7c18560a",
+      "bytes": 18386,
       "mode": 420
     },
     {
@@ -25371,8 +25437,8 @@
     },
     {
       "path": "skills/probability-boolean-fourier-invariance/SKILL.md",
-      "sha256": "1236b9d73c7ecb1a09b146ddff402a237327897bbabd9d322e778fed2c5a3287",
-      "bytes": 5801,
+      "sha256": "a0dacc75f3e524af3ec4a4c7a6890f45c8c8682d6b3c4b6d11239f9bac983af7",
+      "bytes": 6049,
       "mode": 420
     },
     {
@@ -25733,6 +25799,12 @@
       "path": "skills/probability-boolean-fourier-invariance/references/openai-family-119.md",
       "sha256": "dc99f563c19032d52bc50e729fa5db5a722d34fa8bc665656cfc313df0c2a1d6",
       "bytes": 3267,
+      "mode": 420
+    },
+    {
+      "path": "skills/probability-boolean-fourier-invariance/references/rademacher-szarek-stability.md",
+      "sha256": "5623b72a9cf9b5ff5825787e83a78ce36103d49c968b27b69a59dad443e0c83a",
+      "bytes": 5162,
       "mode": 420
     },
     {
@@ -33699,8 +33771,8 @@
     },
     {
       "path": "skills/probability-renewal-palm-coupling/SKILL.md",
-      "sha256": "91750829d1a61437fe692a2819058e53be3f750adfde2bf954f8ef2ba694323d",
-      "bytes": 2287,
+      "sha256": "a9e9e93a5fbdfe895fd1787f056747c3d1d99d7ea24c75f2d4f48d4c7e0322ac",
+      "bytes": 2358,
       "mode": 420
     },
     {
@@ -33713,6 +33785,12 @@
       "path": "skills/probability-renewal-palm-coupling/examples/positive.md",
       "sha256": "9168b43fcd2586ece32516d95dd8ee9da53012ac9b0dab538608ded4a9a65c70",
       "bytes": 3703,
+      "mode": 420
+    },
+    {
+      "path": "skills/probability-renewal-palm-coupling/references/alsmeyer-markov-renewal.md",
+      "sha256": "6036be785d5efb303ddc08bc056185f809bc0e051082c9992c795971bad82b6a",
+      "bytes": 6759,
       "mode": 420
     },
     {

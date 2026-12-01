@@ -34,10 +34,7 @@ and does not establish stability or an epoch conversion.  Use
 [positive examples](examples/positive.md) and [negative examples](examples/negative.md)
 to test a proposed transfer.
 
-The **G10.05** Markov-renewal-kernel and **G12.05** periodic-phase or
-singular-support routes have no accepted portable theorem interface.  Keep a
-claim on either route conditional or open; an adjacent coupling theorem does
-not fill the gap.  For **A006**, the G09 PGF/kernel route retains the
+For **G10.05**, use [Alsmeyer's Markov-renewal conditions](references/alsmeyer-markov-renewal.md) when the input is a Markov random walk with the required positive drift, Harris driver, arithmetic convention, and test function. **G12.05** periodic phases and singular support require their own theorem and scope.  For **A006**, the G09 PGF/kernel route retains the
 source-defined polling/server-arrival epoch, joint-steady-state assumption,
 phase-specific joint PGFs, and the `F_2(z_1,0)` boundary term.  It proves
 neither stability nor an epoch conversion.

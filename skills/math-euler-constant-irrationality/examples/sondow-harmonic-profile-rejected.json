@@ -1,0 +1,5 @@
+{
+  "mode": "sondow_harmonic_profile",
+  "scales": ["1/2", "1"],
+  "weights": ["3", "-2"]
+}

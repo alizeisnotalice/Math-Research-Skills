@@ -211,6 +211,10 @@
 - 复核处置。2026-12-01T17:34:30+08:00。citation-only。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
 - 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。math-euler-constant-irrationality@0a3fb9c78793284e3f29a69f1198e474d71c2bc888a3ff440127925bdf127c99。
+- 处置依据。补入跨尺度调和分母轮廓及已知零区间，保留既有整数形式的命题范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -598,6 +602,10 @@
 - 复核记录。2026-12-01T17:34:30+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T17:34:30+08:00。scoped-context-reviewed。math-euler-constant-irrationality@ee829708f675df13f931669ef2e27f8cdafd613c67e091a520058068dc7d7654。
 - 处置依据。补入相邻短移位及局部分母清除工具，保留既有无穷判据的量词。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T17:55:33+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T17:55:33+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0a3fb9c78793284e3f29a69f1198e474d71c2bc888a3ff440127925bdf127c99。
+- 处置依据。补入跨尺度调和分母轮廓及已知零区间，保留既有整数形式的命题范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

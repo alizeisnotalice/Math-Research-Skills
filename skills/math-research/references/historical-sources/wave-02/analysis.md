@@ -368,6 +368,10 @@
 - 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。dependency。版本 Chan, arXiv:2607.05418v1 (2026). local v1 PDF。页码或卷页 34。 [主来源](https://arxiv.org/abs/2607.05418v1)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## On the Hardy--Littlewood maximal function for the cube
 
 - 原件 3ba98fcad8583c4dfb1032eb634388492af962a32949401d99b109cb949239b6。arXiv:1212.2661v1 (11 Dec 2012)。物理页 1, 15。

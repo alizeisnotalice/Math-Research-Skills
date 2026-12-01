@@ -1,6 +1,6 @@
 ---
 name: math-euler-constant-irrationality
-description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、素数单元与 Farey 零输出，也处理相邻 Todd 短移位、局部素数幂清除、Padé、调和输出格、逆矩保持、奇数乘数和特殊函数取值转移。
+description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、素数单元与 Farey 零输出，也处理相邻 Todd 短移位、局部素数幂清除、混合尺度的调和分母轮廓、Padé、调和输出格、逆矩保持、奇数乘数和特殊函数取值转移。
 ---
 
 # 欧拉常数无理性
@@ -32,6 +32,8 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 已有同一 Todd 族的有理数，需检验二进位等价条件 | 用[可变深度奇偶位](references/sondow-binary-witness.md)计算 \(T_{L+1}/T_L\) 决定的深度及半开区间测试。有限证书另验正误差，原题需要无穷多次命中。 |
 | 给定 Todd 族的整数区间，需比较相邻次数的平移和误差 | 用[相邻短移位](references/sondow-adjacent-short-shifts.md)核对平移的模关系与对数级误差。保留同一族的归一化。 |
 | 要检验局部素数幂能否完全清除 | 用[素数幂清除](references/sondow-prime-power-clearing.md)核对分母的逐素数成本和严格误差。完整整数形式仍须处理剩余平方自由分母。 |
+| 给定多个不同尺度的调和插值与有理权重 | 用[调和分母轮廓](references/sondow-harmonic-profile.md)找出整段消去的素数和约分分母的主项。证明有符号实误差时需要另外使用原插值的余项。 |
+| 固定二次或超二次中心，允许各单位区间独立移位 | 用[逐格移动中点](references/sondow-moving-midpoints.md)比较正余项、可用中心比例与既约分母增长。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 

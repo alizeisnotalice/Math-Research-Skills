@@ -2898,6 +2898,10 @@
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Sanyal, ECCC TR14-088 revision 1 (2014)。页码或卷页 9。 [主来源](https://eccc.weizmann.ac.il/report/2014/088/)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## On parity decision trees for Fourier-sparse Boolean functions
 
 - 原件 2d97008998aa802838094a72afb2334d9467dd6cd40f92858c9d6f71ff9df7fa。arXiv:2008.00266v1 (1 Aug 2020)。物理页 1, 2。
@@ -2908,6 +2912,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。existing。context。
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Mande--Sanyal, arXiv:2008.00266v1 (2020)。页码或卷页 23。 [主来源](https://arxiv.org/abs/2008.00266v1)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## On the Fourier spectrum of functions on Boolean cubes
 
@@ -2921,6 +2929,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。adjacent context only. Boolean-cube Fourier spectrum bounds add no reusable component to the installed invariance contract。版本 arXiv:1706.03670v1。页码或卷页 25。 [主来源](https://arxiv.org/abs/1706.03670)
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## On the Fourier spectrum of symmetric Boolean functions
 
 - 原件 e893cf464a57efb7566e44853db78ecd37bbb8245c7dd1d5cabf6da18b747156。manuscript PDF; no archival identifier on inspected pages。物理页 1, 3。
@@ -2932,6 +2944,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread published proof supplies the symmetric-Boolean-function recurrence interface only: excluding constants and parity/complement, tau(k) <= 4k/log k for sufficiently large k in the source logarithm convention. It is not promoted to a lower bound for arbitrary Boolean Fourier support.。版本 Kolountzakis--Lipton--Markakis--Mehta--Vishnoi, published in Combinatorica 29 (2009), 363--387, DOI 10.1007/s00493-009-2310-z. archived 18-page author manuscript.。页码或卷页 18。 [主来源](https://doi.org/10.1007/s00493-009-2310-z)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## On the fourier tails of bounded functions over the discrete cube
 
@@ -2945,6 +2961,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。limited adjacent context only. not an operational dependency。版本 Israel Journal of Mathematics 160 (2007), 389-412。页码或卷页 25。 [主来源](https://doi.org/10.1007/s11856-007-0068-9)
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## On the minimal fourier degree of symmetric Boolean functions
 
 - 原件 1fd1b5e1964c45c82d21f835f0d7ca1291ecf0040441f8feada74123beab5a53。manuscript PDF; no archival identifier on inspected pages。物理页 1, 3。
@@ -2955,6 +2975,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。existing。context。
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Shpilka--Tal, author-hosted preprint, On the Minimal Fourier Degree of Symmetric Boolean Functions。页码或卷页 15。 [主来源](https://www.cs.tau.ac.il/~shpilka/publications/ShpilkaTal10.pdf)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Testing Fourier Dimensionality and Sparsity
 
@@ -2968,6 +2992,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread published-version copy supports only the existing sparse-Boolean rounding interface: sign-valued input, squared Fourier-tail control, and mu <= 1/(20 s^2). Theorem 3.3 is on physical pp. 7--8 and Theorem 3.4 on pp. 8--9. no general testing claim from the article is imported.。版本 Gopalan--O'Donnell--Servedio--Shpilka--Wimmer, published in SIAM Journal on Computing 40(4) (2011), 1075--1100, DOI 10.1137/100785429. archived 25-page author manuscript.。页码或卷页 25。 [主来源](https://doi.org/10.1137/100785429)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## The Fourier Entropy-Influence Conjecture for Certain Classes of Boolean Functions
 
 - 原件 fc23b34306d0d859089f68096a05a0645af8eb8e9d3c6f86d65d126f333890f0。conference/manuscript PDF; no archival identifier on inspected pages。物理页 1, 2。
@@ -2980,6 +3008,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。FEI only for named Boolean-function classes. does not prove the general conjecture.。版本 ICALP 2011 conference/manuscript copy。页码或卷页 13。 [主来源](https://dblp.org/rec/conf/icalp/ODonnellWZ11.html)
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## The List-Decoding Size of Fourier-Sparse Boolean Functions
 
 - 原件 5913c5536612ed9e8f1fe937cac2bc3113b4619cc4ddc2d7d6d9ecd1df7fa7bc。conference/manuscript PDF; no archival identifier on inspected pages。物理页 1, 3。
@@ -2990,6 +3022,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。existing。context。
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Haviv--Regev, arXiv:1504.01649v1 / CCC 2015 local paper。页码或卷页 14。 [主来源](https://arxiv.org/abs/1504.01649v1)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## The Dimension of the Planar Brownian Frontier is 4/3
 

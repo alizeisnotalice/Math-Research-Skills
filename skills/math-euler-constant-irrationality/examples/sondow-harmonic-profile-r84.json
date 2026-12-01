@@ -1,0 +1,24 @@
+{
+  "mode": "sondow_harmonic_profile",
+  "scales": ["1/2", "1"],
+  "weights": ["3", "-2"],
+  "epsilon": "1/8",
+  "small_t_sign_certificate": true,
+  "residue_check": {
+    "N": 240,
+    "prime_lower": 80,
+    "prime_upper": 239,
+    "local_blocks": [
+      {"first_offset": 1, "width": 29},
+      {"first_offset": 1, "width": 41}
+    ]
+  },
+  "expected": {
+    "resolved_nonzero_length": "17/24",
+    "residual_status": "certified_nonzero",
+    "total_nonzero_support_length": "5/6",
+    "admissible_count": 23,
+    "vanishing_residue_count": 6,
+    "nonzero_residue_count": 17
+  }
+}

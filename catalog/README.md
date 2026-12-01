@@ -163,8 +163,8 @@
 | [math-edge-deck-reconstruction-audit](../skills/math-edge-deck-reconstruction-audit/SKILL.md) | 审计有限简单图的无标号单边删除卡组，精确比较候选反例并核对边重构定理的图类和密度门槛。适用于小图枚举、边卡组断言和来源结论的适用范围检查。 |
 | [math-edge-disjoint-routing-certificates](../skills/math-edge-disjoint-routing-certificates/SKILL.md) | 给定无向简单图、分组端点需求和禁用内部顶点，核对或搜索有限的边不相交路径。也用于用保留边和供给路径将配对商图的环及单边提升回原图。 |
 | [math-elliptic-quasielliptic-function-independence](../skills/math-elliptic-quasielliptic-function-independence/SKILL.md) | 对已给定椭圆格、指数参数和 Serre 函数参数，依据经认证的线性无关条件调用函数层面的代数独立性；不从数值特殊值或“几乎处处”结论推断特定点独立性。 |
-| [math-euclidean-ball-maximal](../skills/math-euclidean-ball-maximal/SKILL.md) | 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及低方差、临界近邻或球面大质量见证的完整观察并集。对有限原子可核对原子数、仿射分支和正交盒支撑。给定有限来源球列表时，可复核分数刺穿、来源开球相交图、多尺度小团簇与来源质量预算。 |
-| [math-euler-constant-irrationality](../skills/math-euler-constant-irrationality/SKILL.md) | 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、素数单元与 Farey 零输出，也处理相邻 Todd 短移位、局部素数幂清除、Padé、调和输出格、逆矩保持、奇数乘数和特殊函数取值转移。 |
+| [math-euclidean-ball-maximal](../skills/math-euclidean-ball-maximal/SKILL.md) | 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及低方差、临界近邻或球面大质量见证的完整观察并集。对有限原子可核对原子数、固定正余维比例的仿射支撑和正交盒支撑。给定有限来源球列表时，可复核分数刺穿、来源开球相交图、多尺度小团簇与来源质量预算。 |
+| [math-euler-constant-irrationality](../skills/math-euler-constant-irrationality/SKILL.md) | 研究欧拉常数 γ 的无理性，或认证其严格有理区间。核对 Hasse 短平移、正 Laurent 矩区间、Gregory 余项、素数单元与 Farey 零输出，也处理相邻 Todd 短移位、局部素数幂清除、混合尺度的调和分母轮廓、Padé、调和输出格、逆矩保持、奇数乘数和特殊函数取值转移。 |
 | [math-euler-maclaurin-quadrature-certificates](../skills/math-euler-maclaurin-quadrature-certificates/SKILL.md) | 为满足端点消失条件的多项式 Euler--Maclaurin 求积构造精确余项与可复核误差包围；不用于未经认证的一般浮点积分。 |
 | [math-euler-series-continued-fraction](../skills/math-euler-series-continued-fraction/SKILL.md) | Convert a finite nondegenerate rational series segment to Euler generalized continued-fraction data exactly. Use for finite algebraic identity checks, not for convergence or irrationality claims. |
 | [math-exponent-pair-search](../skills/math-exponent-pair-search/SKILL.md) | 在给定有理种子的 A/BA 指数对轨道上，按严格或非严格仿射约束最小化有理线性分式的最大值。用于搜索可行指数对、认证全轨道下界和重放分支定界证书。 |

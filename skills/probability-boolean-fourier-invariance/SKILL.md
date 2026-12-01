@@ -22,6 +22,8 @@ Use the [Walsh multilinear bridge](references/walsh-multilinear-bridge.md) to co
 
 If the actual hypothesis is a Fourier \(\ell_1\) spectral-norm bound for a \(\{0,1\}\)-valued function on \(\mathbb F_2^n\), read [the Green--Sanders version and routing note](references/green-sanders-small-spectral-norm.md) before citing a subgroup decomposition. It is not an influence or invariance transfer.
 
+For independent symmetric Rademacher signs and real scalar coefficients, use [sharp Szarek stability](references/rademacher-szarek-stability.md) to estimate the first absolute moment by distance to the same-radius two-coordinate extremizer orbit.
+
 ## Source-use boundary
 
 Use the current, versioned source-use cards for any theorem-specific application. For a formally published result, verify the edition and the cited statement. For a claim supported only by a preprint, check the actual claim, relevant proof steps, assumptions and version before relying on it. Unavailable evidence and out-of-scope extensions remain research leads. Review and installation states in historical records refer to their own versions.

@@ -22,6 +22,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。Published version and finite elementary Abel-2-group spectral-norm citation scope checked.。版本 Green and Sanders, arXiv:math/0605524v2. GAFA 18 (2008), 144-162, 17 physical PDF pages.。页码或卷页 17。 [主来源](https://doi.org/10.1007/s00039-008-0654-y)
 
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Critical Exponents, Conformal Invariance and Planar Brownian Motion
 
 - 原件 f6350b184be8d7ab84abec6f3365a67a98654a1e65931d85f9f4971e2943a644。本机 arXiv:math/0007042v1；正式为 ECM 文集 (2001), 87–103。物理页 1。 [正式来源或版本](https://doi.org/10.1007/978-3-0348-8266-8_8)

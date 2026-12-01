@@ -1,6 +1,6 @@
 ---
 name: math-euclidean-ball-maximal
-description: 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及低方差、临界近邻或球面大质量见证的完整观察并集。对有限原子可核对原子数、仿射分支和正交盒支撑。给定有限来源球列表时，可复核分数刺穿、来源开球相交图、多尺度小团簇与来源质量预算。
+description: 研究 Lebesgue 测度上的中心欧式球（欧氏球）极大算子弱型端点。核对有限接收区域下界、全半径高度带、临界球嵌套、小直径质量核的锐阈值，以及低方差、临界近邻或球面大质量见证的完整观察并集。对有限原子可核对原子数、固定正余维比例的仿射支撑和正交盒支撑。给定有限来源球列表时，可复核分数刺穿、来源开球相交图、多尺度小团簇与来源质量预算。
 ---
 
 # 中心欧式球极大算子
@@ -29,7 +29,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 
 - [固定归属的分数分配求解](references/finite-fixed-assignment-search.md)接受已给的原子、归属、支撑与松弛，输出供原核验器重放的精确分配。最优性和不可行性各需对应的证书。
 - [自适应全半径体积夹逼](references/adaptive-height-band-volume.md)按有理接收盒细分，把无法判定的体积列为上下界之差。先核对全空间覆盖，再将计算体积用于弱型比。
-- [仿射平面支撑证书](references/affine-plane-support.md)核对精确仿射维数和投影。平面来源定理的常数依赖来源维数，厚层来源另需估计。
+- [仿射平面支撑证书](references/affine-plane-support.md)核对精确仿射维数和投影。需要按余维比例统一的界时，用下方高斯尺度运输。厚层来源另需估计。
 - [球平均的单尺度热核比较](references/ball-heat-domination.md)认证给定尺度或最小尺度处的显式比较系数。热极大函数的端点估计单独处理。
 
 在径向谱或径向观测问题中，用[Fourier–Bessel 单位频带抽样](../math-fourier-bessel-high-frequency-sampling/SKILL.md)精确核对周期观测区间的最小重叠。其用途是径向谱抽样。
@@ -70,7 +70,8 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 
 ## 仿射支撑、稀疏坐标与正交盒
 
-- 给出承载整个测度的仿射平面时，用[仿射维数与全层集上界](references/atomic-affine-dimension-budget.md)评估尺度窗、方向尾与重复次数。\(k/n\le 3/10\) 时得到指数趋近 1 的上界，\(k/n\) 一致低于 \(1/2\) 时得到按比例确定的统一上界。有理点可计算仿射秩；一般有限正 Borel 测度需要另证实际支撑条件。
+- 承载整个测度的仿射平面满足固定比例 \(k/n\le b<1\) 时，用[高斯尺度运输](references/affine-gaussian-scale-transport.md)核对解析的全半径一致界及跨尺度几何预算。一般正 Borel 测度须先证明实际集中于该平面。
+- 需要有限维显式界时，用[仿射维数与全层集上界](references/atomic-affine-dimension-budget.md)计算尺度窗、方向尾与重复次数。其范围为 \(k/n<1/2\)，其中 \(k/n\le3/10\) 对应指数趋近 1 的上界。
 - 多个可交叠、不同方位的低维仿射分支，或同一正交坐标系中的稀疏支撑，用[仿射分支及坐标稀疏门槛](references/affine-union-sparse-support.md)核对分支维数、分支数及逐源方向预算。
 - 支撑于正交长方体的顶点时，用[正交长方体顶点预算](references/orthogonal-box-vertex-budget.md)核对任意边长与权重的统一上界。条件按仿射秩给出的工具可同时比较。
 

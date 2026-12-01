@@ -1057,6 +1057,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread published survey remains the source boundary for the uniform-cube character/Parseval framework, Bonami--Beckner statement, and qualified Fourier-weight/influence consequences. Its parity-bias calculation has 1 <= k <= n and k <= 2 ln R. the survey's deferred one-bit hypercontractivity proof is not treated as supplied by this source.。版本 Ronald de Wolf, Theory of Computing Graduate Surveys 1 (2008), article 1. archived 18-page author copy.。页码或卷页 18。 [主来源](https://theoryofcomputing.org/articles/gs001/)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## A Resolution of Friedgut's Conjecture on Influential Coalitions
 
 - 原件 b11a4f3d2a44d93ad4eea4ce42085886cca20527c884ac0a2a07e268bc554b6d。Chattopadhyay–Gurumukhani, 18-page manuscript; formal publication/version was not established from the consulted pages.。物理页 1, 2, 8。
@@ -1069,6 +1073,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。Rehashed local manuscript. Its coalition statement assumes independent uniform residual coordinates and fixed error. It is neither an efficient coalition algorithm nor a Boolean Fourier invariance theorem used operationally by the skill.。版本 arXiv:2609.16401, 14 September 2026, local 18-page manuscript.。页码或卷页 18。 [主来源](https://arxiv.org/abs/2609.16401)
 
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Boolean Functions Whose Fourier Transform Is Concentrated on the First Two Levels
 
 - 原件 7c88ad69256ea8315b4695f0424f7c9279c675bbf7113275b497f14abf0731c9。Ehud Friedgut, Gil Kalai and Assaf Naor, 12-page paper scan。物理页 1, 2。
@@ -1080,6 +1088,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread published article supplies the retained near-level-1 stability interface: under small squared Fourier mass above level 1, a uniform Boolean function is close to a constant or dictator. The skill keeps its 0/1 coding, squared-L2/Hamming conversion, and explicit rounding gates. it does not adopt the paper's social-choice citation as a proved dependency.。版本 Friedgut--Kalai--Naor, published in Advances in Applied Mathematics 29(3) (2002), 427--437, DOI 10.1016/S0196-8858(02)00024-6. archived 12-page article copy.。页码或卷页 12。 [主来源](https://doi.org/10.1016/S0196-8858%2802%2900024-6)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Boolean Functions with small Spectral Norm
 
@@ -1100,6 +1112,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。adjacent context only. no linked skill claim is treated as operationally dependent on this source。版本 SIAM Journal on Discrete Mathematics 11(4) (1998), 624–632。页码或卷页 9。 [主来源](https://doi.org/10.1137/S0895480197318313)
+
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## A Constructive Brownian Limit Theorem
 
@@ -2419,6 +2435,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 - 处置依据。Rehashed and checked published identity and cited renewal-coupling scope. The direct proof assumes iid nonnegative non-lattice interarrivals with finite first and second moments, and supplies neither a stationary queue result nor a quantitative TV bound.。版本 T. Lindvall, Advances in Applied Probability 24(4) (1992), 1010–1011, DOI 10.2307/1427724. local PDF 2 physical pages.。页码或卷页 2。 [主来源](https://doi.org/10.2307/1427724)
 
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## Exact sampling for some multi-dimensional queueing models with renewal input
 
 - 原件 f2920f7e3eeabbf3c178769eb0bb2b559e22f48ff55678440bb1e8dcd91ad5e6。arXiv:1512.07284v3, 2019-06-05, local manuscript dated 2021-08-09, 32 pp.。物理页 1, 3, 5, 6。
@@ -2431,6 +2451,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 - 处置依据。Exact GI/GI/c sampling under stated CFTP/stability primitives. no generic queue sampler.。版本 arXiv:1512.07284v3。页码或卷页 32。 [主来源](https://arxiv.org/abs/1512.07284)
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## Extra heads and invariant allocations
 
 - 原件 9aabfa895d6944e7038b974bd2d5d93b646e6cca565b0518744954194758774a。Holroyd and Peres, Annals of Probability 33(1) (2005), 31–52; arXiv:math/0306402v4。物理页 1, 2。
@@ -2442,6 +2466,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。citation。citation。
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 - 处置依据。citation-only: published Palm-shift/allocation source identity and stated ergodic point-process setting only. no general renewal-coupling interface adopted。版本 Holroyd--Peres, Annals of Probability 33(1) (2005), 31--52, DOI 10.1214/009117904000000603。页码或卷页 22。 [主来源](https://doi.org/10.1214/009117904000000603)
+
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
 ## A general bridge theorem for self-avoiding walks
 

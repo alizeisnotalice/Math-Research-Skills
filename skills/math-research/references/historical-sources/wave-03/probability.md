@@ -2671,6 +2671,10 @@
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Ada--Fawzi--Hatami, arXiv:1205.5282v1 (2012)。页码或卷页 17。 [主来源](https://arxiv.org/abs/1205.5282v1)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Graph distance and percolation dimension of three-dimensional Brownian motion
 
 - 原件 762fc50c9bf592d76e3a028223bdaafe94668a16a99180de6279d040989047d2。manuscript PDF; no publication or arXiv identifier located on inspected first two pages。物理页 1, 2。
@@ -4453,6 +4457,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 - 处置依据。Scalar stationary-ergodic Lindley construction and eventual exact coupling, accepted as G11.05/G12.02 with G12.04 ledger entry. no heavy-traffic asymptotic rule。定位 Theorem 1, physical pp. 2-5. corollaries, pp. 5-6. Proposition 1, pp. 7-11。适用边界 Do not retain dual routing: the source proves an ergodic coupling construction, not a heavy-traffic result.。 物理页 12。 [主来源](https://arxiv.org/abs/0709.2330)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## Almost Global Synchronization of Symmetric Kuramoto Coupled Oscillators
 
 - 原件 efbf80c3a92afd1af83d45ddad56408c7c17e222cfa994795e707f75d96bf6a3。book-chapter extract; internal page 8 begins the chapter。物理页 1, 2。
@@ -5042,6 +5050,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 - 处置依据。Published identity and cited scope checked. Its discrete-time stationary/point-stationary marked-process, Palm and inversion framework is contextual. it does not remove the skill's separate G10.05/G12.05 Markov-renewal and periodic-phase gates.。版本 Archived 35-page author copy. published Queueing Systems 92 (2019), 47–81, DOI 10.1007/s11134-019-09612-3.。页码或卷页 35。 [主来源](https://doi.org/10.1007/s11134-019-09612-3)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
 ## Stationary coupling method for renewal process in continuous time: application to strong bounds for the convergence rate of the distribution of the regenerative process
 

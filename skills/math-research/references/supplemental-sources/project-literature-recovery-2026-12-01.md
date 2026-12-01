@@ -170,6 +170,10 @@
 - 复核记录。2026-12-01T15:08:36+08:00。adjacent。context。
 - 复核处置。2026-12-01T15:08:36+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ### Open Problems in Analysis of Boolean Functions
 
 - 原件。Compiled for the Simons Symposium (no named author on the PDF)。arXiv:1204.6447v1, 29 April 2012。open-problem compilation。SHA-256 30bbb925bf8e05f82d7653f97e110a49ca34e980227ad5a636ea84794bd702a7。
@@ -179,6 +183,10 @@
 - 复核记录。2026-12-01T15:08:36+08:00。adjacent。context。
 - 复核处置。2026-12-01T15:08:36+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ### When Majority Fails: Tight Bounds for Correlation Distillation Conjectures
 
 - 原件。Pritish Kamath. Ravi Kumar. Pasin Manurangsi。ECCC Report 63 (2026). local copy dated 2026。technical-report。SHA-256 329fe87d3fd604f1f2819927b7c0b962959eb2fed8147d0af7640a8b01c3859c。
@@ -187,6 +195,10 @@
 - 当前用途。not-active: a candidate Boolean-noise/NICD source only. it is not a current operative source in the skill. Unbiased LTFs on the discrete cube and DSBS/SBES correlation-distillation regimes. no generic invariance transfer follows. Dependency review is required if a future skill consumes the result. [文献版本](https://eccc.weizmann.ac.il/report/2026/063/) [probability-boolean-fourier-invariance](../../../probability-boolean-fourier-invariance/SKILL.md)
 - 复核记录。2026-12-01T15:08:36+08:00。adjacent。context。
 - 复核处置。2026-12-01T15:08:36+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
+
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## probability-brownian-potential-fractals
 

@@ -12,25 +12,13 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | Lean 4 形式化、证明修复或模块重放 | 用 [Lean 4 形式化证明](../lean-formal-proof/SKILL.md) 核对工具链、构建目标和证明。 |
 | 核对 Lean 定理声明与论文、限制传递公理 | 用 [Lean 定理审计](../lean-theorem-audit/SKILL.md) 检查已构建定理、独立目标命题、显式等价桥接及各自的公理名单。 |
 | 精确整数、有理数、有限枚举、数据处理 | `python-math`。优先使用项目已有解释器，能用标准库精确完成时直接运行。 |
-| 欧拉常数 γ 的无理性、严格区间或指定分母排除 | 由[欧拉常数工具](../math-euler-constant-irrationality/SKILL.md)按目标分流。有理区间之后用 Farey 证书。中点短窗用[望远镜与二进分母](../math-euler-constant-irrationality/references/sondow-centered-telescope.md)。用[Todd 区间](../math-euler-constant-irrationality/references/sondow-todd-scaled-interval.md)排除整除指定公分母的候选。整系数余项仍核对完整分母。 |
-| Hasse 正 Laurent 块的矩区间，或普通系数整数块的尾界 | 矩数据用[正矩区间](../math-euler-constant-irrationality/references/hasse-laurent-next-moment.md)；稀疏整数候选用[逆阶乘尾界](../math-euler-constant-irrationality/references/hasse-dyadic-integer-blocks.md)。 |
-| Hasse 稀疏 Laurent 块的原始或既约误差区间 | 用[Gregory 余项包围](../math-euler-constant-irrationality/references/hasse-dyadic-gregory-remainder.md)核对有理矩、正交权重、有限尾项和变号。 |
-| Hasse 整数块的端点素数整除 | 用[素数带证书](../math-euler-constant-irrationality/references/hasse-dyadic-prime-band.md)核对原整系数对和给定窗口内的非零剩余类。 |
-| Hasse 有界整数块的素数间隙与主阶轮廓 | 用[素数单元消去](../math-euler-constant-irrationality/references/hasse-prime-cell-cancellation.md)核对算术前提、尾和同余与高度间隙条件。固定有限尺度的整个 \(s=1,k=0\) 输入族可用[Farey 零输出](../math-euler-constant-irrationality/references/hasse-prime-cell-zero-output.md)筛除。 |
-| 普通调和整系数的二次权形式、有向清分母或指定输出 | 用[二次权调和符号](../math-euler-constant-irrationality/references/quadratic-harmonic-forms.md)核验有限非零性。用[调和输出格](../math-euler-constant-irrationality/references/harmonic-output-image.md)计算允许的输出及定向修正。 |
-| 远端调和窗口、保持逆矩的修正或奇数乘数优化 | 依次查[远端支撑](../math-euler-constant-irrationality/references/harmonic-bulk-output.md)、[逆矩修正格](../math-euler-constant-irrationality/references/harmonic-inverse-grid.md)和[精确奇数乘数](../math-euler-constant-irrationality/references/harmonic-odd-minimum.md)，保留余项与算术条件。 |
-| 标准几何调和滤子、实逆幂与二进正幂消去 | 用[标准几何滤子](../math-euler-constant-irrationality/references/harmonic-two-place-filters.md)核对余项和既约分母。另加整数修正时单独核对新的实位移。 |
-| Hasse–Jacobi 消对数短平移与非零余项 | 用[短平移证书](../math-euler-constant-irrationality/references/hasse-jacobi-finite-shift-block.md)核对全部素数、相邻调和方程及精确变号根数。 |
-| Sondow 有理输出逐素数消元或奇偶位检查 | [张量正修正](../math-euler-constant-irrationality/references/sondow-tensor-rounding.md)验算最小正步长及最后分母，另用[可变深度奇偶位](../math-euler-constant-irrationality/references/sondow-binary-witness.md)检验指定次数的整数条件。 |
-| 平方型 Sondow 核、带符号单元或最小正误差上界 | 分别用[平方核间隙](../math-euler-constant-irrationality/references/sondow-gram-gap.md)、[单元插值与 Todd 修正](../math-euler-constant-irrationality/references/sondow-cell-todd-corrections.md)及[单侧全局最优](../math-euler-constant-irrationality/references/sondow-one-sided-optimum.md)。 |
-| 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[局部到整体的格子证书](../math-l21-local-to-global-lattice-certificates/SKILL.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
-| 从整数多项式核查谐和项的素数幂分母 | 用[素数幂余数](../math-euler-constant-irrationality/references/harmonic-denominator-prime-power.md)筛查约分后的深度。最高层消去时逐步提升模数。 |
+| 欧拉常数 γ 的无理性、严格区间或指定分母排除 | 由[欧拉常数专题](../math-euler-constant-irrationality/SKILL.md)按输入选择逼近、同余或分母证书，有理数检查用 Python。 |
+| 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[有限有理四次证书](../math-l21-local-to-global-lattice-certificates/references/finite-rational-quartic-workflow.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
 | 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |
 | 有限二分匹配的 BK 不等式 | 用[精确匹配枚举](../probability-determinantal-dependence/references/bipartite-matching-bk.md)检查离散见证和指定范围内的概率比较。 |
 | 三缓冲再入生产线负荷 | 用 [Dai–Weiss 有理门槛](../probability-queueing-heavy-traffic/references/dai-weiss-three-buffer-load.md)核对站点分配、严格负荷与流体定理的输入。 |
 | 有理安全值、单色矩形分割树、边卡组反演、静态价格 LP、有限群关系与平方根见证 | 按 [Google Cogentic 构件索引](../math-research/references/google-cogentic-2026-11-25.md) 选择精确算术或枚举脚本。 |
-| Sondow 的相邻 Todd 短移位及逐素数幂清除 | 用[相邻短移位](../math-euler-constant-irrationality/references/sondow-adjacent-short-shifts.md)核对模关系和误差。用[素数幂清除](../math-euler-constant-irrationality/references/sondow-prime-power-clearing.md)核对实际剩余分母。 |
 | Diophantine 逼近的精确有限证书 | 目标为 γ 时先用欧拉常数入口隔离 γ 和核对真实分母。其他目标用 [整数线性形式](../math-integer-linear-form-rates/SKILL.md) 转换已证高度与余项界，用 [Hankel–Padé](../math-hankel-pade-certificates/SKILL.md) 审查有限系数和正矩投影下界，用 [交错倒数连分数](../math-alternating-reciprocal-criteria/SKILL.md) 核对分母增长与截断。 |
 | 单比值子模性、有限 Markov 桥、树度量输运 | 分别用 [单比值判据](../math-a01-fractional-normalization/references/han-2020-submodularity.md)、[终点桥](../math-h02-exponential-tilting-saddlepoint/references/aguilar-gatto-finite-bridge.md) 和 [树输运](../math-d01-kantorovich-duality/references/tree-metric-transport.md) 生成精确证书。 |
 | 有限原子后验树的停止证书 | 用 [后验树与停止见证](../math-e04-snell-envelope-optimal-stopping/references/finite-atomic-posterior-tree.md) 校验精确重心、停止后验和树内 Snell 值。 |
@@ -47,26 +35,9 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 有限边连通概率、符号约束的区间及算术幂级数 | 给定独立边和接线规则用[精确连通概率](../probability-percolation-renormalization/references/openai-wave3.md)。核验严格上界记录用[有理区间](../math-l03-rational-and-interval-certificates/references/openai-semidecidable-bracketing.md)。核验有限 Taylor 前缀用[Mahler 的有限 Hankel 阶](../math-hankel-pade-certificates/references/mahler-function-transcendence-admission.md)。 |
 | 两个实轴有限概率律的 Wasserstein–1 | 用[单调耦合与 1-Lipschitz 势函数证书](../math-d01-kantorovich-duality/references/finite-scalar-wasserstein.md)精确比较有理原子律。 |
 | Grover 振幅放大、有限量子检索或振幅估计 | 用[量子振幅检索](../math-quantum-amplitude-search/SKILL.md)复算有限迭代成功率，区分已知标记率、未知标记率及查询资源。 |
-| 中心欧式球（欧氏球）极大算子的弱型端点 | 从[欧式球工具](../math-euclidean-ball-maximal/SKILL.md)分流。有限下界用严格见证和接收体积；条件上界先核对支撑、局部覆盖或来源重叠的量词。 |
-| 任意位置的有限正原子，或低维仿射支撑 | 仅知维数和原子数用[近远搭档上界](../math-euclidean-ball-maximal/references/near-far-atomic-count-bound.md)，已知质量可比较[方向与熵](../math-euclidean-ball-maximal/references/far-direction-entropy-budget.md)，已证仿射支撑时用[仿射维数上界](../math-euclidean-ball-maximal/references/atomic-affine-dimension-budget.md)。 |
-| 欧式球的低维多分支、稀疏坐标、正交盒顶点或低方差新增行 | 根据支撑用[仿射分支与坐标稀疏](../math-euclidean-ball-maximal/references/affine-union-sparse-support.md)或[正交盒顶点](../math-euclidean-ball-maximal/references/orthogonal-box-vertex-budget.md)。已有完整新增区分区时用[近距质量对](../math-euclidean-ball-maximal/references/close-pair-new-volume-budget.md)。 |
-| 低方差或临界近点对见证的完整观察并集 | 严格局部统计用[完整并集界](../math-euclidean-ball-maximal/references/full-witness-union-budgets.md)。临界情形可另查[凸核心与方向质量](../math-euclidean-ball-maximal/references/critical-convex-core-and-direction.md)和[势函数有向环](../math-euclidean-ball-maximal/references/critical-neighbor-potential.md)。 |
-| 球面次高斯输入捕获较大质量的真实层集 | 用[球面大质量预算](../math-euclidean-ball-maximal/references/spherical-large-mass-budget.md)检查给定捕获比例和可选半径截断。 |
-| 独立乘积、给定小半径上限的原子、有限混合团簇 | 分别用[连续半径乘积界](../math-euclidean-ball-maximal/references/product-input-radius-bounds.md)、[小半径捕获](../math-euclidean-ball-maximal/references/small-radius-capture-bounds.md)或[团簇标签熵](../math-euclidean-ball-maximal/references/cluster-label-entropy-budget.md)。保留绝对半径窗口和质量抽样。 |
-| 欧式球的位移搬运、热近峰见证或平滑比较 | 用[运输半径带](../math-euclidean-ball-maximal/references/transport-radius-band.md)或[热近峰并集](../math-euclidean-ball-maximal/references/near-peak-all-scale-budget.md)。先核对同尺度的缺额与原始阈值。 |
-| 中心球见证中的小直径质量核 | 用[锐直径阈值](../math-euclidean-ball-maximal/references/diameter-threshold-weak-one.md)核对常数 1 的适用门槛。单团相对半径不超过 1/2 时，可直接接到局部覆盖预算。 |
-| 中心球见证的局部小团覆盖与全半径上界 | 用[局部覆盖预算](../math-euclidean-ball-maximal/references/all-scale-local-cover-budget.md)计算给定团数、相对半径及捕获比例下的弱型比上界。 |
-| 加权有限欧式格点支撑与间距收缩 | [加权格点门槛](../math-euclidean-ball-maximal/references/weighted-lattice-thresholds.md)用最大单原子临界半径归一化，并核对固定间距或临界常数 8 的渐近范围。 |
-| 中心欧式球的删点积支撑和任意正权重 | 用[加权分离积](../math-euclidean-ball-maximal/references/weighted-deleted-product-support.md)核对逐坐标分离、质量归一化及全半径界的渐近门槛。 |
-| 中心欧式球的等权格点临界间距 | [近邻窗口](../math-euclidean-ball-maximal/references/lattice-critical-window-budget.md)核对格点边数、主项符号和适用余量。固定等权输入及单原子单位球阈值。 |
-| 中心欧式球的小团簇树或跨尺度共享来源 | 有合格小团簇见证时用[小团簇树预算](../math-euclidean-ball-maximal/references/small-cluster-tree-budgets.md)。需要逐项去重时用[跨尺度来源打包](../math-euclidean-ball-maximal/references/cross-scale-source-packing.md)。 |
-| 欧式球列表的辅助测度刺穿或相交图的局部预算 | 全列表用[分数刺穿](../math-euclidean-ball-maximal/references/fractional-piercing-budget.md)，按开来源球相交做局部分组时用[图邻域预算](../math-euclidean-ball-maximal/references/graph-local-piercing.md)。 |
-| 严格嵌套的单原子临界球 | 用[临界球森林](../math-euclidean-ball-maximal/references/critical-ball-forest.md)重建祖先关系，精确计算交叠二阶矩、子球体积比例与密节点深度。 |
-| 一维原子严格超水平集、指定多维原子开球捕获 | 用[一维精确并集](../math-euclidean-ball-maximal/references/exact-line-atomic-superlevel.md)或[最小包围半径](../math-euclidean-ball-maximal/references/atomic-capture-radius.md)比较严格阈值。 |
+| 中心欧式球（欧氏球）极大算子的弱型端点 | 从[中心欧式球专题](../math-euclidean-ball-maximal/SKILL.md)按支撑结构、严格见证及半径范围选证书。有理几何用 Python 核算。 |
 | 指定阶数的多对数 Laurent–Padé 构造 | 用[Hankel–Padé 证书](../math-hankel-pade-certificates/SKILL.md)求正规化多项式及精确首项余量。 |
 | 分布型 OUQ 在给定支撑单元内合并原子 | 用[同分支原子合并](../math-l02-adversarial-input-search/references/ouq-supported-branch-merge.md)核对重心属于支撑及约束、目标变化。 |
-| 三维双原子的完整严格超水平集 | 用[双原子包围](../math-euclidean-ball-maximal/references/two-atom-strict-superlevel-volume-3d.md)计算开球透镜和归一化弱型比。 |
-| 优化三维等质量双原子间距 | 用[全间距最优化](../math-euclidean-ball-maximal/references/equal-two-atom-separation-optimizer-3d.md)得到唯一最优间距和严格弱型比区间。 |
 | 平面 Lipschitz 方向场的短 Hilbert 变换 | 用[短尺度方向场](../math-short-directional-hilbert/SKILL.md)检查冻结方向、单位向量、全局 Lipschitz 常数和外截断。 |
 | 周期径向观测域与单条 Fourier–Bessel 频带 | 用[精确单位窗密度](../math-fourier-bessel-high-frequency-sampling/SKILL.md)计算所有平移的最小重叠并核对抽样定理前提。 |
 | 有限滤过树上的矩阵权 Carleson 嵌入 | 用[矩阵 Carleson 证书](../math-matrix-carleson-embedding/SKILL.md)检查 Loewner 预算和全局块二次型。 |

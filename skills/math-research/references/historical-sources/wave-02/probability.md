@@ -4168,6 +4168,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The checked book edition is broad background for Boolean Fourier analysis. The installed route separately derives its normalization identities and points to narrower admitted theorem cards, so no particular book theorem, constant, or proof is consumed as an atomic dependency here.。版本 Ryan O'Donnell, Analysis of Boolean Functions, Cambridge University Press (2014), arXiv edition (2021). archived 419-page book PDF.。页码或卷页 419。 [主来源](https://doi.org/10.1017/CBO9781139814782)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Boolean Functions with Small Spectral Norm, Revisited
 
 - 原件 06f037b26d4c3681bc793f63f9d12bb3eb4485a650986e7d3eea06025c0c6212。arXiv:1804.04050v3 (5 Feb 2019); published 2019。物理页 1, 3。
@@ -4178,6 +4182,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。existing。context。
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Sanders, arXiv:1804.04050v3 (2019). local accepted manuscript。页码或卷页 11。 [主来源](https://arxiv.org/abs/1804.04050v3)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Bounded Independence Fools Degree-2 Threshold Functions
 
@@ -4191,6 +4199,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread proof supports the existing calibrated bounded-independence interface only for degree-2 PTFs on the uniform Boolean cube: sign(0)=+1, the event/sign factor 2, absolute influence, and the stated evenness/independence conditions remain explicit. The separate Gaussian-coordinate branch is not merged with it, and no generic-degree or optimality claim is used.。版本 Diakonikolas--Kane--Nelson, archived arXiv:0911.3389v2 (2009), 36-page preprint.。页码或卷页 36。 [主来源](https://arxiv.org/abs/0911.3389v2)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Bounded Independence Fools Halfspaces
 
 - 原件 46a01e50a63e5693e46c79ce11007cfcc8ba6ed93712c07e0887763e9c6cb6ba。supplied manuscript dated 27 May 2010。物理页 1, 2。
@@ -4201,6 +4213,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。existing。context。
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Diakonikolas--Gopalan--Jaiswal--Servedio--Viola, SIAM Journal on Computing (2010). local author manuscript。页码或卷页 27。 [主来源](https://doi.org/10.1137/100783030)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Bounding the Sensitivity of Polynomial Threshold Functions
 
@@ -4214,6 +4230,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。published PTF sensitivity context. no unrestricted invariance transfer。版本 arXiv:0909.5175. Theory of Computing 10 (2014), Article 1, DOI 10.4086/toc.2014.v010a001。页码或卷页 20。 [主来源](https://doi.org/10.4086/toc.2014.v010a001)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Induced Subgraphs of Hypercubes and a Proof of the Sensitivity Conjecture
 
 - 原件 e681931d5dd46ed5637825770e18bc53c0f6fdd0a0dea4f6ecc541f8669937a9。Annals of Mathematics 190 (2019), 949–955; DOI 10.4007/annals.2019.190.3.6。物理页 1, 2, 3。
@@ -4225,6 +4245,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。context。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread published proof supplies an induced-hypercube sensitivity/real-degree comparator only. The current Boolean-Fourier route has no atomic Fourier-support method or conclusion from it. the Gotsman--Linial link remains an imported dependency rather than a new Fourier-L0 theorem.。版本 Hao Huang, published in Annals of Mathematics 190(3) (2019), 949--955, DOI 10.4007/annals.2019.190.3.6. archived 7-page article copy.。页码或卷页 7。 [主来源](https://doi.org/10.4007/annals.2019.190.3.6)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Influential Coalitions for Boolean Functions
 
@@ -4238,6 +4262,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread preprint proof supports the current random-k-CNF coalition construction only under its stated k, delta, m, n, and xi hypotheses, with asymptotic selected density and coalition-completion probability. Its Eq. (16) has the recorded factor-4 Walsh-normalization mismatch but only an absolute threshold is used. It neither proves the projection headline nor an O(log n) coalition from small individual influence.。版本 Bourgain--Kahn--Kalai, archived arXiv:1409.3033v1 (2014), 21-page preprint.。页码或卷页 21。 [主来源](https://arxiv.org/abs/1409.3033v1)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## k-Independent Gaussians Fool Polynomial Threshold Functions
 
 - 原件 185a034b7cd99367f9d8c664676b14c207edfb12a8be196fe52b0186cab5a802。Kane 2011 conference PDF (publication metadata not shown on inspected page)。物理页 1, 2。
@@ -4248,6 +4276,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。existing。dependency。
 - 复核处置。2026-12-01T08:58:10+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。dependency。版本 Kane, arXiv:1012.1614v3 (2011)。页码或卷页 10。 [主来源](https://arxiv.org/abs/1012.1614v3)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Noise Sensitivity of Boolean Functions and Applications to Percolation
 
@@ -4261,6 +4293,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The published result is retained as the exact noise-sensitivity method: Theorem 1.9 uses only positive Fourier levels 1 <= |S| <= k and excludes the constant coefficient. fixed-noise transfer also needs high-level-tail control. The skill preserves forced-flip influence and distinguishes flip noise from resampling noise, and makes no finite-n rate claim.。版本 Benjamini--Kalai--Schramm, published in Publications Mathématiques de l'IHÉS 90 (1999), 5--43. archived PDF is arXiv:math/9811157v2 and has 46 physical pages.。页码或卷页 46。 [主来源](https://www.numdam.org/item/PMIHES_1999__90__5_0.pdf)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Noise sensitivity of Boolean functions and percolation
 
 - 原件 ef9a77be2b2ea9a0f5cf4529ec30f9e2fca2acc64f443caff481f69e5f9060da。local 2014 book/manuscript PDF; edition/publication record not checked。物理页 1, 2, 3。
@@ -4273,6 +4309,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。published Boolean-noise/percolation context. version and citation scope only。版本 published Benjamini-Kalai-Schramm article, Israel Journal of Mathematics 77 (1999), DOI 10.1007/BF02698830。页码或卷页 205。 [主来源](https://doi.org/10.1007/BF02698830)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Noise Stability of Functions with Low Influences: Invariance and Optimality
 
 - 原件 9921329b11b0343888adf35ad7a0257655340f27cc6f14775def083639cc2f2c。Annals of Mathematics, Second Series 171(1) (2010)。物理页 1, 2。
@@ -4284,6 +4324,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。Citation-level published low-influence noise-stability/invariance result. this audit records bibliographic scope only.。版本 Ann. of Math. 171 (2010), 295–341。页码或卷页 50。 [主来源](https://doi.org/10.4007/annals.2010.171.295)
+
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## On K-wise Independent Distributions and Boolean Functions
 
@@ -4304,6 +4348,10 @@
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Nisan--Szegedy, Computational Complexity 4 (1994), 301--313. local publisher PDF。页码或卷页 13。 [主来源](https://doi.org/10.1007/BF01263419)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## On the Structure of Boolean Functions with Small Spectral Norm
 
 - 原件 8d1df8814ffdde75a6d9cf34535248cf4833ab7c35c735c71d13f0792fd0038a。arXiv:1304.0371v2 (22 May 2013)。物理页 1, 2, 3。
@@ -4316,6 +4364,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread folding proof supports the existing safe tree-depth consequence O(A^2 log(2s)) only after recoding 0/1-valued f to F=1-2f and using F's actual spectral norm A and support size s. It does not certify the paper's other headline, algorithmic, or odd-prime claims for this route.。版本 Archived arXiv:1304.0371v2 (2013), 26-page preprint.。页码或卷页 26。 [主来源](https://arxiv.org/abs/1304.0371v2)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Polynomial Threshold Functions: Structure, Approximation and Pseudorandomness
 
 - 原件 646d2645b5929885ae7f74d56d62a92a1d586d3a5f8d8d094dbd005a591319e1。arXiv:0911.3473v3, 29 Nov 2009; supplied title page dated 9 Sep 2021。物理页 1, 2。
@@ -4327,6 +4379,10 @@
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Ben-Eliezer--Lovett--Yadin, arXiv:0911.3473v3 (2009). local PDF retains a later printed date。页码或卷页 30。 [主来源](https://arxiv.org/abs/0911.3473v3)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Pseudorandom Generators for Polynomial Threshold Functions
 
 - 原件 2546fc2c3c232371b31438c8c04cb2db96dd8821cb6f3403edaeb59c0c6bdf45。arXiv:0910.4122v5 (2011-11-15)。物理页 1, 2。
@@ -4337,6 +4393,10 @@
 - 复核记录。2026-12-01T08:58:10+08:00。existing。context。
 - 复核处置。2026-12-01T08:58:10+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。context。版本 Meka--Zuckerman, arXiv:0910.4122v5 (2011). journal-version revision。页码或卷页 28。 [主来源](https://arxiv.org/abs/0910.4122v5)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。context。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-context-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Real Analysis in Computer Science: A Collection of Open Problems
 
@@ -4350,6 +4410,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。This open-problem collection is background only. it establishes no Boolean-Fourier invariance theorem for the routed skill.。版本 Filmus et al., Theory of Computing 16 (2020), Article 10. archived 2014 manuscript.。页码或卷页 35。 [主来源](https://toc.cs.uchicago.edu/articles/v016a010/)
 
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Small Influential Coalitions in [0,1]^n via the Junta Theorem
 
 - 原件 c6a89aa8da5fd27b63a72c9f08560fd48b9a50ad95081275c59f6a89dd46381a。Revised 30 Sep 2026 local 6-page manuscript。物理页 1, 2, 3, 5。
@@ -4361,6 +4425,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread preprint supplies the retained continuous-cube interface for measurable monotone f:[0,1]^n -> {0,1}: its low-total-endpoint-influence junta lemma and biased-measure path under product/section-measurability gates. The target bit is existentially selected. this is not a discrete O(log n) small-individual-influence coalition theorem.。版本 Ehud Friedgut, archived arXiv:2610.03086v1 (2026), 6-page preprint.。页码或卷页 6。 [主来源](https://arxiv.org/abs/2610.03086v1)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## Percolation dimension of fractals
 
@@ -4724,6 +4792,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。probability-renewal-palm-coupling@5c3b90b97a78338bb9e16a6f95285595e8174028de0adfd36aca406626841360。
 - 处置依据。Heavy-tailed renewal large-time asymptotics are adjacent only. no renewal/Palm coupling component is imported into the routed skill.。版本 arXiv:2106.03182 (2021). archived 18-page manuscript.。页码或卷页 18。 [主来源](https://arxiv.org/abs/2106.03182)
+
+- 复核记录。2026-12-01T17:55:33+08:00。adjacent。context。
+- 复核处置。2026-12-01T17:55:33+08:00。adjacent-reviewed。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。补入已发表的马尔可夫更新定理接口，保留耦合、全变差及更新抽样各自的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
 ## Hausdorff Dimension of the Scaling Limit of Loop-Erased Random Walk in Three Dimensions
 

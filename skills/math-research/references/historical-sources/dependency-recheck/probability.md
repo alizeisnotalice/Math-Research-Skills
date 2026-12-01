@@ -546,6 +546,10 @@
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread preprint's moment proof supplies only the current even/fourth-moment inequalities for nonzero pseudo-Boolean functions on the uniform sign cube with bounded Fourier width. Bounded Fourier width is retained as a gate and is not replaced by Fourier L0, real degree, or a Fourier-sparsity conclusion.。版本 Gutin--Yeo, archived arXiv:1106.1049v3 (2012), 10-page manuscript corresponding to Discrete Applied Mathematics, DOI 10.1016/j.dam.2012.04.020.。页码或卷页 10。 [主来源](https://arxiv.org/abs/1106.1049v3)
 
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Jump Plus AM-FM Mode Decomposition
 
 - 原件 22840a4e585dc0b73465485039492af2f644ae10640c6dd5089bf7a90bf99501。arXiv:2407.07800v1 (submitted 10 July 2024; local 11-page “Submitted to IEEE TSP” copy, not byte-compared to the e-print)。物理页 1, 2, 4, 5。
@@ -609,6 +613,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The local manuscript was rehashed. Its scan text remains corrupted, while the primary record identifies the membership-query Fourier learner. The installed Boolean-Fourier skill records it as background and does not rely on it for the separate support lower-bound interfaces.。版本 Kushilevitz–Mansour, SIAM Journal on Computing 22(6) (1993), 1331–1348, DOI 10.1137/0222080. local reverse-ordered 22-page author manuscript.。页码或卷页 22。 [主来源](https://doi.org/10.1137/0222080)
 
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## Martingales and Path-Dependent PDEs via Evolutionary Semigroups
 
 - 原件 e801673de1568690c19b0372a8ed46ed04b1f25dca17bd1978e3147a76f209d7。arXiv:2507.01845v1 (2 Jul 2025), 36 physical pages; SHA-matched local PDF。物理页 1, 3, 4, 5, 19, 20, 21, 26, 27。
@@ -639,6 +647,10 @@
 - 复核记录。2026-12-01T09:58:09+08:00。existing。dependency。
 - 复核处置。2026-12-01T09:58:09+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The reread preprint proof supports the narrow bounded-independence cross-interface only: finite Boolean-cube k-wise marginals, Proposition 4's LP/pointwise-polynomial dual, the formal K2 class, and all mixed block moments in the reviewed lift. Theorem 16 proves only the two-level odd-majority estimate. Section 5 Question 4 leaves iterated majority of threes open.。版本 Archived arXiv:1201.3261v1 (2012), 20-page preprint.。页码或卷页 20。 [主来源](https://arxiv.org/abs/1201.3261v1)
+
+- 复核记录。2026-12-01T17:55:33+08:00。existing。dependency。
+- 复核处置。2026-12-01T17:55:33+08:00。existing-method-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## On Lower Bounds for the Capacity of Deletion Channels
 
@@ -1138,6 +1150,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。probability-boolean-fourier-invariance@41889f861556ba3fa7b761f118f30f1cb2e36ffeb8f6dec3020c59e41f39e3e8。
 - 处置依据。The source is retained as a bounded Boolean-cube influence citation. Existing separate dependency notes retain the primary theorem scope. this unreadable local file supplies no further operational proof evidence.。版本 Kahn, Kalai and Linial, FOCS 1988 extended abstract, DOI 10.1109/SFCS.1988.21923. The local 16-page file is font-encoded and its byte identity was not matched to the primary source.。页码或卷页 16。 [主来源](https://doi.org/10.1109/SFCS.1988.21923)
+
+- 复核记录。2026-12-01T17:55:33+08:00。citation。citation。
+- 复核处置。2026-12-01T17:55:33+08:00。citation-only。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。补入带明确范数与距离的 Rademacher 算子条件，保留原有独立性和多项式范围。此条沿用该来源既有版本、定位及数学用途。
 
 ## The solution infinite horizon noncooperative differential game with nonlinear dynamics without the Hamilton-Jacobi-Bellman equation
 
