@@ -28,5 +28,6 @@ The first bounds \(\tfrac12\int K\) by the Arb ball
 \(AK\) subcells with zero failures. The second tests 443754 \(AK\) leaves
 with zero failures and independently accepts the \(3.59123\) mass claim.
 The resulting application of Theorem 2.2 is for this plane, centering and
-basis. The authors also provide a separate Lean route.
+basis. The paper also reports a separate Lean route. See the
+[paper and software edition table](tomar-square-source-editions.md).
 [Fixed certificate repository](https://github.com/tejasvi/square-maximal-weak-type/tree/3af09fc359ce262f4a7f63d34b0d97e6d4d95d1a).

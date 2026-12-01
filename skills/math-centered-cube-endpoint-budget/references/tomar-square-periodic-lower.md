@@ -24,6 +24,8 @@ where CLAIM is the exact fraction printed by the first command. Both returned
 the same fraction, whose decimal value is about 1.7027237335963, and passed the
 claimed 1.7027237335 lower bound.
 
+See the [paper and software edition table](tomar-square-source-editions.md).
+
 ## Scope
 
 The two exact outputs equal the fraction

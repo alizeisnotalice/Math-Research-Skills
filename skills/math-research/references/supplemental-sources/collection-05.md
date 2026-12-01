@@ -21,6 +21,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
 - 处置依据。The high-dimensional centered-cube weak (1,1) lower-bound statement and its Donsker-based scope were checked. It remains a context source because the installed route audits supplied endpoint budgets instead of transferring the paper's asymptotic layer argument.。版本 Aubrun, Confluentes Mathematici 1(2) (2009), 169–179. archived 11-page PDF matches the version of record.。页码或卷页 11。 [主来源](https://doi.org/10.1142/S1793744209000067)
 
+- 复核记录。2026-12-01T15:08:36+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:08:36+08:00。scoped-context-reviewed。math-centered-cube-endpoint-budget@ba8d3ba3226664ecdb9ad6d2c2c4fa170f119b88a3ef5674d4c4c2b7d729a7a2。
+- 处置依据。固定二维正方形比较和下界证书的版本与出处，保留既有调用及参数。此条沿用该来源既有版本、定位及数学用途。
+
 ## Centered_Cube/Iakovlev_Stromberg_Maximal_Function_Cubes_High_Dimensions.pdf · Lower bounds for the weak type (1,1) estimate for the maximal function associated to cubes in high dimensions
 
 - 原件。Mathematical Research Letters 20 (2013), DOI 10.4310/MRL.2013.v20.n5.a7。PDF 物理页 1, 2, 3, 11, 12。SHA-256 76827e09e5d4ef0122945c35ba1c88881001900511aa858d44bec7306bfa02af。
@@ -31,6 +35,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
 - 处置依据。The paper proves the high-dimensional centered-cube weak-(1,1) lower bound A_d at least c d^(1/4). It is background for the centered-cube project and does not furnish an executable endpoint-budget certificate.。版本 Iakovlev--Strömberg, Mathematical Research Letters 20 (2013), 907--918, DOI 10.4310/MRL.2013.v20.n5.a7.。页码或卷页 12。 [主来源](https://doi.org/10.4310/MRL.2013.v20.n5.a7)
+
+- 复核记录。2026-12-01T15:08:36+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T15:08:36+08:00。scoped-context-reviewed。math-centered-cube-endpoint-budget@ba8d3ba3226664ecdb9ad6d2c2c4fa170f119b88a3ef5674d4c4c2b7d729a7a2。
+- 处置依据。固定二维正方形比较和下界证书的版本与出处，保留既有调用及参数。此条沿用该来源既有版本、定位及数学用途。
 
 ## Derrida_Retaux/Chen_Hu_Shi_Sustainability_Probability.pdf · The sustainability probability for the critical Derrida–Retaux model
 

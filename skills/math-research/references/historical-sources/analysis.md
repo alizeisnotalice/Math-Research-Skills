@@ -348,6 +348,10 @@
 - 复核处置。2026-11-30T23:31:48+08:00。adjacent-reviewed。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
 - 处置依据。Archive hash and page count were recomputed. The survey covers dimension-free L^p for p>1 for centered averages on symmetric convex bodies. Its index points to the centered-cube specialist, whose endpoint target needs different hypotheses. The survey remains background for both endpoint projects. The primary publication confirms the version and citation.。版本 arXiv:1602.02015v4 (15 Sep 2016). published as L. Deleaval, O. Guedon, B. Maurey, Ann. Fac. Sci. Toulouse 27(1) (2018), 1-198, DOI 10.5802/afst.1567。页码或卷页 176。 [主来源](https://arxiv.org/abs/1602.02015)
 
+- 复核记录。2026-12-01T15:08:36+08:00。adjacent。context。
+- 复核处置。2026-12-01T15:08:36+08:00。adjacent-reviewed。math-centered-cube-endpoint-budget@ba8d3ba3226664ecdb9ad6d2c2c4fa170f119b88a3ef5674d4c4c2b7d729a7a2。
+- 处置依据。固定二维正方形比较和下界证书的版本与出处，保留既有调用及参数。此条沿用该来源既有版本、定位及数学用途。
+
 ## Bilinear Bochner-Riesz means for convex domains and Kakeya maximal function
 
 - 原件 0de301ebb2a249992b75c2c6c6945425847776dccd5d34b0cec97ab5620fa99e。arXiv:2305.04077v1, local 35-page preprint。物理页 1, 2, 3。

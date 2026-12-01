@@ -30,3 +30,4 @@ description: "Audit or extend centered axis-parallel cube Hardy–Littlewood wea
 - [Square-maximal comparison premise from a nonlocal kernel](references/lin-square-comparison-premise.md)
 
 - [Tomar kernel zero-set C4 reduction](references/tomar-square-zero-set-c4.md)
+- [Planar square paper and certificate editions](references/tomar-square-source-editions.md)

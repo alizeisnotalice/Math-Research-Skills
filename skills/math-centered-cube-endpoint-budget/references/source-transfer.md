@@ -11,7 +11,7 @@
 
 ## 直接比较基线（非公司论文）
 
-- [Tomar, Hexagon 2611.00479v1](https://hexagonmath.org/pdf/2611.00479v1)，定理 1.1 与 Lin 的比较法，**同一二维中心轴平行正方形**对象。给出 $1.7027237335\le c_2\le3.59123$。二维旋转使正方形为菱形后，合适核非负、支配菱形指标，并满足相关非局部算子符号条件；不能仅优化核积分。先冻结版本，再核正文与实际常数，对照 [仓库课题表](https://github.com/alizeisnotalice/Math-Research-2/blob/main/PROJECTS.md) 第 82 轮给出的约 (1.702793754234565) 下界和 (3.590865312933) 旧一般上界。Tomar 两侧数值都未改进此仓库记录；这不等于对仓库证明的独立核验。对 $n\ge3$ 须证明新的比较定理，不能直接换坐标照搬。
+- Tomar 对二维中心轴平行正方形给出 $1.7027237335\le c_2\le3.59123$。两项分别见定理 1.3 和 1.2。比较法见定理 2.2，周期截断见引理 6.2。复算前在[版本与证书对照](tomar-square-source-editions.md)固定原文和输入。对照[仓库课题表](https://github.com/alizeisnotalice/Math-Research-2/blob/main/PROJECTS.md)第 82 轮的约 1.702793754234565 下界和 3.590865312933 上界时，沿用相同几何、归一化及输入范围。该比较只核对数值大小。$n\ge3$ 的上界仍需独立比较定理。 [Hexagon v1 正文](https://hexagonmath.org/pdf/2611.00479v1)
 - [Spector–Stockdale, arXiv:2609.05377](https://arxiv.org/abs/2609.05377) 是 Euclidean balls 的 $O(\sqrt n\log n)$，**不是轴平行立方体**。外接球的体积比为 $|B_2^n|n^{n/2}/2^n$（半边长单位化），不能当维数无关的桥；归一化比较核或局部引理仍需在新几何下验证。
 
 ## 使用时的审计模板

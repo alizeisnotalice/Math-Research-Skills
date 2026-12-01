@@ -23,3 +23,7 @@
 - 复核记录。2026-12-01T11:03:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。dependency-rechecked。math-centered-cube-endpoint-budget@03c76d6a2af53b3f1a7fa1cf3640b096b109e3fe4e26548a09652b5898e13e85。
 - 处置依据。Theorems 1.2–1.3, the conditional kernel comparison, and the stated external Lean and Arb certificate dependencies were checked. The installed route keeps the result conditional and does not transfer it beyond centred squares in dimension two.。版本 Tomar, Bounds for the weak type (1,1) constant of the centred maximal operator over squares, hexagon:2611.00479v1 (2026). archive copy has 12 physical pages.。页码或卷页 12。 [主来源](https://hexagonmath.org/pdf/2611.00479v1)
+
+- 复核记录。2026-12-01T15:08:36+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T15:08:36+08:00。dependency-rechecked。math-centered-cube-endpoint-budget@ba8d3ba3226664ecdb9ad6d2c2c4fa170f119b88a3ef5674d4c4c2b7d729a7a2。
+- 处置依据。固定二维正方形比较和下界证书的版本与出处，保留既有调用及参数。此条沿用该来源既有版本、定位及数学用途。

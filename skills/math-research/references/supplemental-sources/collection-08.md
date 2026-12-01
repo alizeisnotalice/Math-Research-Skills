@@ -319,6 +319,10 @@
 - 复核处置。2026-12-01T14:55:42+08:00。citation-only。math-research@2578dd6bc9eb599d824c76e1ef8dcd73bc75cd664589143c2760371c67405ec4。
 - 处置依据。更新两个专题研究路由，原引用保持既定版本与适用对象。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T15:08:36+08:00。citation。citation。
+- 复核处置。2026-12-01T15:08:36+08:00。citation-only。math-research@5fe004831f03759cea63691776302650ee43afb6c03dc74301fecdb38be5f3a9。
+- 处置依据。补入独立项目的散存来源索引，保留已核对工具的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## G39 · Transcendence of values of logarithms of E-functions
 
 - 原件。Mathematische Annalen 394 (2026), accepted 2025-11-12; local article PDF。PDF 物理页 1, 2。SHA-256 86669c0103d2a589c9a45970734a9ebac47c737382c015fa026b546960c0301d。

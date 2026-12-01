@@ -34,4 +34,5 @@ and a cubic-spline part with finitely many rational coefficients.  The script
 uses exact rational arithmetic only at a point outside the singular support.
 
 Source use. Physical p. 7, C1--C4 and the zero-set paragraph.  See also the
-[full kernel certificate route](tomar-square-kernel-upper.md).
+[full kernel certificate route](tomar-square-kernel-upper.md) and its
+[version binding](tomar-square-source-editions.md).

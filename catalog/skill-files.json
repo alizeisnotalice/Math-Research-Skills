@@ -3309,14 +3309,14 @@
     },
     {
       "path": "skills/math-centered-cube-endpoint-budget/SKILL.md",
-      "sha256": "3baa157587f9ad15b120858c59e85300a430218365e5c34eea0457e8a45eb48f",
-      "bytes": 4111,
+      "sha256": "b56bed1d6985382b4db51a1b4d5e5ca0953c642706931ab284640a8b65b61e5a",
+      "bytes": 4204,
       "mode": 420
     },
     {
       "path": "skills/math-centered-cube-endpoint-budget/references/lin-square-comparison-premise.md",
-      "sha256": "33ce1c6dd4689f8185bdf22eff9952ca9d8da8a2e7c32503f0aba368139c1729",
-      "bytes": 770,
+      "sha256": "0ada3f2c5c8607017e2382890d3ce841e1ac2163c08f8d44718b805c2e4eac1c",
+      "bytes": 1770,
       "mode": 420
     },
     {
@@ -3333,26 +3333,32 @@
     },
     {
       "path": "skills/math-centered-cube-endpoint-budget/references/source-transfer.md",
-      "sha256": "9a436ff673e2e7b7fc6d539e249172157206d6e833b10ea903c82ef18b1ba069",
-      "bytes": 3862,
+      "sha256": "f0753f7c0acf8b4f10ac17bde294dd773ffb9dcd77aa6f352356052a561a1cbd",
+      "bytes": 3731,
       "mode": 420
     },
     {
       "path": "skills/math-centered-cube-endpoint-budget/references/tomar-square-kernel-upper.md",
-      "sha256": "88ac6da3f753fbd53cd4d6e4c5c612480376f17b5ab9f8a675a1664ea4bfb10e",
-      "bytes": 1913,
+      "sha256": "275f1e3f3d93ab53f573bd8dbbaa64215225c79a0d3ad067b5fa1cea9f1e3eff",
+      "bytes": 1988,
       "mode": 420
     },
     {
       "path": "skills/math-centered-cube-endpoint-budget/references/tomar-square-periodic-lower.md",
-      "sha256": "aba4e10eed0c712d9452ebe1f05b3a9dc71031188d4ac954b5161b7ec75198bc",
-      "bytes": 1508,
+      "sha256": "cf3eb7b295f0f1f78ac396c265279744acacd4317f2ea69b97d7bc4f334d4122",
+      "bytes": 1586,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-centered-cube-endpoint-budget/references/tomar-square-source-editions.md",
+      "sha256": "466b835dba6520170020064d0edd76b848f3c47ad1a0bb093414bbcd735100de",
+      "bytes": 2753,
       "mode": 420
     },
     {
       "path": "skills/math-centered-cube-endpoint-budget/references/tomar-square-zero-set-c4.md",
-      "sha256": "c6e8adc290914ef76144faff08256c5397545e5c46b4bf3835635fc71e7cab19",
-      "bytes": 1718,
+      "sha256": "bf64e2c25bf086022efd8edac6f584872b77d1bf3fc48e234660d0862ee7cfee",
+      "bytes": 1777,
       "mode": 420
     },
     {
@@ -22305,8 +22311,8 @@
     },
     {
       "path": "skills/math-research/references/historical-sources/analysis.md",
-      "sha256": "09505d2fae5377cf47fea6e3a92337b4a176ed62635b5755fbea3a3c0678b46e",
-      "bytes": 109214,
+      "sha256": "5196a315e0b8ad326e4fe91a7edb94e966309a2aad3f22f9ea96ff7dcae7c6a6",
+      "bytes": 109621,
       "mode": 420
     },
     {
@@ -22653,8 +22659,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/README.md",
-      "sha256": "00627f5d939f2d23d22dde7de7fae86b2be068234576c77eca0bf054feb635f3",
-      "bytes": 1040,
+      "sha256": "1cb6887a51c6892a2e1ba9a55bda44254a2ff30fadc23fa19d19c13d00cb07ba",
+      "bytes": 1187,
       "mode": 420
     },
     {
@@ -22665,8 +22671,8 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-05.md",
-      "sha256": "0bd4e4b09616c73be2542814584de02599b9f4e330c1f9b14bddf9b60163591e",
-      "bytes": 16867,
+      "sha256": "dedb20fe9e846af7b7197e918a01216d46d2afc6e27e3d45510b509c8faa477c",
+      "bytes": 17709,
       "mode": 420
     },
     {
@@ -22677,14 +22683,14 @@
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-08.md",
-      "sha256": "20478a7aa041bce0b6db24ee37605ac7407595f6e78108819b4ecadd83cfeeb5",
-      "bytes": 212765,
+      "sha256": "91e542293ca2b7e3b4c87236e3d8f82d4f363675aad757f7cf7cd8271cf6c5c1",
+      "bytes": 213136,
       "mode": 420
     },
     {
       "path": "skills/math-research/references/supplemental-sources/collection-09.md",
-      "sha256": "d8cada5cee84904957e9a50825f53618e2af3ccd98a62ce184d3625986a341a6",
-      "bytes": 4703,
+      "sha256": "22867b5f8a99e6e8404b21931c5f8d42efdcea83f0642d7c75e7f17624746fe2",
+      "bytes": 5124,
       "mode": 420
     },
     {
@@ -22703,6 +22709,12 @@
       "path": "skills/math-research/references/supplemental-sources/probability-local-downloads-2026-12-01.md",
       "sha256": "ca4314e8e06f7211847ff96170e415ac79aa7aeb24053b84f19ce5f3efae4c12",
       "bytes": 121328,
+      "mode": 420
+    },
+    {
+      "path": "skills/math-research/references/supplemental-sources/project-literature-recovery-2026-12-01.md",
+      "sha256": "9c6f82311fe724d8483e54b079825cb97e4c8cbc943f06efb5209f64a2a91ab0",
+      "bytes": 81390,
       "mode": 420
     },
     {
