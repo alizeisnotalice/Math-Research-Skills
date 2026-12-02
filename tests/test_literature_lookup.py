@@ -23,6 +23,22 @@ def source(name, *lines, collection="historical"):
 
 
 class ReviewRecordsTests(unittest.TestCase):
+    def test_adopted_component_review_preserves_prior_adoption(self):
+        review = f"- 复核记录。{SECOND}。adopted-local。component。"
+        route = "math-gamma-multiple-laguerre-approximants"
+        disposition = f"- 复核处置。{SECOND}。adopted-component-rechecked。{route}@{SHA}。"
+        adopted = source("accepted.md", "- 已采用构件。精确算术。", review, disposition,
+                         collection="supplemental")
+        self.assertEqual(adopted.review_disposition, "adopted-component-rechecked")
+        self.assertTrue(adopted.adoption_recorded)
+        self.assertFalse(adopted.dependency_rechecked)
+        with self.assertRaisesRegex(ValueError, "prior recorded adoption"):
+            source("unadopted.md", review, disposition, collection="supplemental")
+        with self.assertRaisesRegex(ValueError, "requires an installed skill route"):
+            source("unrouted.md", "- 已采用构件。精确算术。", review,
+                   f"- 复核处置。{SECOND}。adopted-component-rechecked。-。",
+                   collection="supplemental")
+
     def test_latest_dated_review_controls_filter_and_keeps_old_location(self):
         old = source("old.md", "- 待核。依赖待提供。", "- 依赖复核。旧范围。")
         interim = source("interim.md", f"- 复核记录。{FIRST}。candidate。dependency。")

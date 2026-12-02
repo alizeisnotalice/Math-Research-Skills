@@ -910,6 +910,10 @@
 - 本次依据。The exact local author copy has matching statements and locators in the author's 22-page hosted copy. The journal reference is Markov Processes and Related Fields 3 (1997), 103–127.
 - 相关技能。[probability-renewal-palm-coupling](../../../probability-renewal-palm-coupling/SKILL.md)。
 
+- 复核记录。2026-12-02T15:30:32+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T15:30:32+08:00。adopted-statement-rechecked。probability-renewal-palm-coupling@46f750cbf2775e3a60ba1398f9a2d0d791cb4c7b957007b54808570497c5bdd6。
+- 处置依据。核对 Alsmeyer 的 22 页作者稿与期刊题录 MPRF 3 (1997), 103–127。引用定位为作者稿定理 1（页 3–5）与定理 2（页 7–8）。明确 Markov 随机游动核、Harris 驱动链、正漂移、调制非算术和测试函数可积条件，起点结论为 ξ-几乎处处。定理 2 只用于梯级结构，记录范围为陈述，不涉及程序运行。
+
 ### R019 · Two Queues with Alternating Service and Switching Times
 
 - 原件。O. J. Boxma and W. P. Groenendijk, in Queueing Theory and its Applications, North-Holland, 1988, pp. 216–282. 本机版本。CWI-hosted final chapter PDF, 22 physical pages. SHA-256 20b33cd7b463b745db9ff9aa97db6719898fda8d227569b2da2aff52f578fc48。 [主来源](https://ir.cwi.nl/pub/1715/)

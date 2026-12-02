@@ -125,6 +125,8 @@
 
 [两指标格、反向配对与逐份证据盘点](project-priority-two-index-lattice-and-review-evidence-2026-12-02.md)登记第 67 轮的计算工具与逐份复核证据覆盖。
 
+[共同舍入、径向搬运与采用构件复查](project-priority-common-rounding-and-adopted-components-2026-12-02.md)登记第 68 轮实际复算的构件、已采用文献的复查处置及其适用范围。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。

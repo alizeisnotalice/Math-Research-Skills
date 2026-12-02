@@ -247,6 +247,10 @@
 - 复核处置。2026-12-02T14:25:20+08:00。citation-only。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
 - 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T15:30:32+08:00。citation。citation。
+- 复核处置。2026-12-02T15:30:32+08:00。citation-only。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
+- 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -278,6 +282,10 @@
 - 复核记录。2026-11-26T18:35:59+08:00。adopted-local。component。
 - 本次依据。The inspected manuscript proves the finite Padé coefficient identity and signed Hurwitz integral. Exact finite validation keeps every auxiliary constant visible. Its (n,m,s)=(1,1,0) branch has no Hurwitz terms.。定位。Local solo-author manuscript physical pp.5–8 Theorem 2 and proof; compare related published Elsner–Prévost DOI 10.1016/j.jmaa.2012.08.065.。全卷 16 页。后续条件。Supply certified auxiliary Hurwitz or logarithmic inputs outside the constant-free branch. Integer scaling and irrationality applications require separate global data.。
 - 已采用构件。物理页 5, 6, 7, 8。Exact finite Pochhammer coefficient and signed remainder interface for the multi-constant gamma--Hurwitz identity. Excludes auxiliary-constant elimination, integer scaling/lcm asymptotics, and any gamma irrationality conclusion. [方法说明](../../../math-prevost-hurwitz-pade-remainder/references/prevost-hurwitz-pade-wave8.md)。
+
+- 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
+- 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-prevost-hurwitz-pade-remainder@863cb4e4e6ba5449a0849fbceb21efae109caf42aa182090f17b1dc817aa1e72。
+- 处置依据。核对单作者稿物理页 5–8 定理 2 与 (2.1)–(2.6) 的有限 Padé–Hurwitz 余项。m=n=1、s=0 时精确得到 (1,−1/2)、(1,1/2) 两个系数表，余项为正且上界为 1/4，给出严格区间 (1/2,3/4)。本次复算绑定实际 Padé–Hurwitz 入口，文献采用范围保留单作者稿。
 
 ## EXT-0534 · On a Sequence Transformation with Integral Coefficients for Euler’s Constant, II
 
@@ -670,6 +678,10 @@
 - 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
 - 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T15:30:32+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
+- 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

@@ -1,0 +1,8 @@
+{
+  "mode": "unbounded-transport-tail-r334",
+  "dimension": 100,
+  "kappa_squared": "2",
+  "normalized_displacement": "1",
+  "exp_lower_terms": 18,
+  "tail_budget": "1/1000000"
+}

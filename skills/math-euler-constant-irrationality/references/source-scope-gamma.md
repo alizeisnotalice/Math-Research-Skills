@@ -122,7 +122,11 @@
 - 本次依据。The local PDF is explicitly a one-page author-hosted abstract/comments sheet, not the 1980 article. It reports the Bessel algorithm and conditional denominator statement but contains no definitions, error theorem, or proof that could be replayed safely.。定位。local PDF p.1 only, abstract/comments and reference [2]。全卷 1 页。后续条件。Obtain and inspect the complete Brent--McMillan Math. Comp. 34 (1980), 305-312 primary article before extracting an algorithmic component; existing modern Brent--McMillan sources remain the usable route.。
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The local one-page abstract is now linked to the recovered eight-page published scan. Equations (2) and (5)--(10) give a distinct B1 recurrence with the one-sided infinite-sum error 0 < U(n)/V(n)-gamma < pi exp(-4n) for every integer n >= 1. The new exact finite-tail mode uses increasing harmonic weighted averages, a positive-series tail, exact atanh logarithm bounds, and a positive exponential partial sum. It produced a positive rational n=2 interval containing gamma in an independent 100-digit check. The numerical mode also passed n=1,2,3 crosschecks and rejects n=0. The author erratum corrects only B3 equation (17), leaving the B1 equations unchanged.。定位。local abstract physical p.1; recovered published scan physical pp. 306--307, equations (2), (5)--(10); author erratum page, correction after equation (17) on published p.310。全卷 1 页。后续条件。The finite B1 interval supports finite numerical and denominator statements. An irrationality argument still needs a separate infinite-index arithmetic condition or integer linear-form route.。
-- 已采用构件。物理页 1。Evaluate the B1 recurrence numerically for n >= 1 and retain its source error only for the infinite quotient. Use the B3 rational interval procedure for any certified finite enclosure or denominator conclusion. [方法说明](brent-mcmillan-b1-1980.md)。
+- 已采用构件。物理页 1。用 B1 严格模式的正级数尾界和有理对数包围认证有限区间。原文的一侧误差用于无限商，B3 是独立的区间路线。 [方法说明](brent-mcmillan-b1-1980.md) · [math-euler-constant-irrationality](../SKILL.md)。
+
+- 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
+- 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
+- 处置依据。台账身份为一页摘要，实际复查用已恢复的正式八页扫描和作者勘误。核对期刊页 306–307 的 B1 式 (2)、(5)–(10)；分开记录改正式 (17) 的 B3 勘误。n=2、尾项索引 12 的 B1 严格模式实际给出有理包围，包含正级数尾界及原式误差界。 [正式版](https://doi.org/10.1090/S0025-5718-1980-0551307-4)。
 
 ### 51 · The Euler constant: γ
 
@@ -143,6 +147,10 @@
 - 依赖与状态。Padé approximation to log(u)/(1-u) / positivity/total monotonicity of the integral remainder J_{n,m} / Rosser-Schoenfeld LCM bound d_n&lt;=exp(1.039n) preprint-scoped-conditional
 
 - 可调用工具。[Prévost 参数族的有限分母排除](../../math-sondow-log-fractional-certificate/references/prevost-legendre-fractional-gate.md)。对给定 `n,m` 计算严格有理余项界与对数分数部分。
+
+- 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
+- 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。实际依赖的 Prévost 作者稿为 arXiv:math/0507231v1，核对物理页 5–6 的命题与页 12 的论证。n=4、m=1 的有理复算得 dₙ=12、严格余项上界 81/17920，排除既约分母整除 12 的情形。引文保留 v1 与期刊版本的区别。 [作者稿](https://arxiv.org/abs/math/0507231v1)。
 
 ### 03 · A Hypergeometric Approach, Via Linear Forms Involving Logarithms, to Irrationality Criteria for Euler's Constant
 
@@ -204,6 +212,10 @@
 - 复核记录。2026-12-01T08:13:34+08:00。adopted-local。component。
 - 已采用构件。Use the finite integer coefficient formula to evaluate normalized valuation moments and the weight of a marked prime power on the actual support. Independently rechecked the coefficient formula. All moments and fits are for explicit finite inputs。 [math-sondow-log-fractional-certificate](../../math-sondow-log-fractional-certificate/references/finite-prime-moments.md)
 - 采用范围。arXiv:math/0209070v2 (2002-10-04), corresponding published article Proc. Amer. Math. Soc. 131 (2003), 3335–3344。物理页 2–3, definitions (2)–(3); 6, Theorem 1。 [主来源](https://arxiv.org/abs/math/0209070v2)
+
+- 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
+- 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+- 处置依据。核对 Sondow 2003 正式版、arXiv v2 与定义 (2)–(3) 和定理 1。重跑 prime-moments 正例，n=4 的总权重为 58800 且 Eν₂=13/21，n=6 的总权重为 25613280 且 Eν₃=69/88。复查范围为有限系数和素数矩。 [正式版](https://doi.org/10.1090/S0002-9939-03-07081-3)。
 
 ### 13 · Double Integrals for Euler's Constant and ln(4/Pi) and an Analog of Hadjicostas's Formula
 
@@ -439,6 +451,10 @@
 
 - 补充复用。R105 和 R108 使用已发表有限和，分别独立校验阶乘系数的模尾与原有有理逼近的四项组合。总既约分母和实余项仍须另证。 [有限阶乘系数](../../math-gamma-multiple-laguerre-approximants/references/wolfs-factorial-coefficient-r105.md) · [四项修正](../../math-gamma-multiple-laguerre-approximants/references/wolfs-reciprocal-correction-r108.md)
 
+- 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
+- 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
+- 处置依据。核对 arXiv:2404.09799v3 与正式发表，采用 Propositions 2.2、2.5、2.6 的有限归一化。在 x=1 用 SymPy 符号微分独立核验 n=1,2,3,4,5,6,8,10,12 的两项有限和及整数清分母。在 x=3/2、n=2 运行有理点检查得到原始整数对 (399,412)，公因子为 1。本次范围为有限算术和引文。 [原文范围](https://arxiv.org/html/2404.09799v3#S2.SS2) · [正式版](https://doi.org/10.2140/cnt.2025.14.141)。
+
 ### 39 · Rational approximation to Euler's constant at a geometric rate of convergence
 
 - 版本与身份。José A. Adell and Alberto Lekuona, Mathematics of Computation 89(325) (2020), 2553–2561, DOI:10.1090/MCOM/3528; local source has pre-publication placeholder front matter, hash-verified (287,905 bytes). SHA-256 为 `02e459a234ae8fbd961e4240142cc70886803e7d40f064e9fade148f81656d25`。
@@ -671,6 +687,10 @@
 - 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
 - 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T15:30:32+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
+- 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
@@ -955,3 +975,7 @@
 - 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T14:25:20+08:00。dependency-rechecked。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
 - 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T15:30:32+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T15:30:32+08:00。dependency-rechecked。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
+- 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。

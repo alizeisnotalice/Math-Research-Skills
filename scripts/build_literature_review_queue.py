@@ -156,7 +156,11 @@ def recorded_outcome(state, group, routes, fingerprint):
     typed = [item for item in group if item.review_disposition is not None]
     options = [item for item in typed if item.classification == state]
     for item in options:
-        if tuple(name for name, _ in item.reviewed_routes) != tuple(routes):
+        bound = tuple(name for name, _ in item.reviewed_routes)
+        if item.review_disposition in {"adopted-component-rechecked", "adopted-statement-rechecked"}:
+            if not bound or not set(bound).issubset(routes):
+                continue
+        elif bound != tuple(routes):
             continue
         if all(fingerprint(name) == digest for name, digest in item.reviewed_routes):
             return item.review_disposition, "route-bound-review", item

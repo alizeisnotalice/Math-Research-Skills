@@ -187,6 +187,10 @@
 - 复核处置。2026-12-02T14:44:09+08:00。adjacent-reviewed。math-euclidean-ball-maximal@5e0b12e84be233948fbeb11e3e9e1105f9698d9cf0e08e3e05c90777aecca9a8。
 - 处置依据。核验成功球内部的归属范围、反向配对积分与严格半径门槛，保留旧覆盖条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T15:30:32+08:00。adjacent。context。
+- 复核处置。2026-12-02T15:30:32+08:00。adjacent-reviewed。math-euclidean-ball-maximal@bb8015743fb9c54ecd28ebb82a20874a2c5f9716f962eab6aee302df37d44fcd。
+- 处置依据。核验无上截断的搬运误差和显式尾界，既有有限半径和成功球条件保持。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列

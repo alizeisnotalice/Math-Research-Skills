@@ -8,3 +8,7 @@
 - 复核记录。2026-11-30T23:29:22+08:00。adopted-local。component。
 - 已采用构件。The one-scale centered Euclidean-ball versus heat-kernel factor is bounded by exact rational arithmetic for the supplied dimension and scale. Scope stops before the heat-maximal endpoint theorem.。 [math-euclidean-ball-maximal](../../../math-euclidean-ball-maximal/references/ball-heat-domination.md)
 - 采用范围。Spector–Stockdale arXiv:2609.05377v1, archive original, 27 pages; actual proof rechecked in v2 (2026-11-17), 27 pages。物理页 v1 introduction; v2 proof of Theorem 1.1, heat kernel comparison。 [主来源](https://arxiv.org/abs/2609.05377v2)
+
+- 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
+- 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@bb8015743fb9c54ecd28ebb82a20874a2c5f9716f962eab6aee302df37d44fcd。
+- 处置依据。归档为 Spector–Stockdale arXiv:2609.05377v1，核对官方 v2 记录和热极大路线。实际重跑球核与热核的单尺度逐点支配，d=2、r=1、t=1/4 得 s=1、试验参数 11/4，e² 用有理区间包围。范围限定于已采用的单尺度核支配。 [官方版本](https://arxiv.org/abs/2609.05377v2)。

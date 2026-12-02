@@ -12,6 +12,18 @@ from build_literature_review_queue import promotion_gate, recorded_outcome, skil
 
 
 class ReviewQueueTests(unittest.TestCase):
+    def test_adopted_component_receipt_binds_only_the_checked_routes(self):
+        route = "math-gamma-multiple-laguerre-approximants"
+        other = "math-sondow-log-fractional-certificate"
+        item = SimpleNamespace(review_disposition="adopted-component-rechecked",
+                               classification="adopted-local",
+                               reviewed_routes=((route, "latest"),))
+        fingerprint = lambda name: "latest" if name == route else "different"
+        result = recorded_outcome("adopted-local", [item], [route, other], fingerprint)
+        self.assertEqual(result[:2], ("adopted-component-rechecked", "route-bound-review"))
+        self.assertIsNone(recorded_outcome("adopted-local", [item], [other], fingerprint))
+        self.assertIsNone(recorded_outcome("adopted-local", [item], [route, other], lambda _: "stale"))
+
     def test_route_fingerprint_invalidates_closed_review(self):
         with tempfile.TemporaryDirectory() as temp:
             repo = Path(temp)

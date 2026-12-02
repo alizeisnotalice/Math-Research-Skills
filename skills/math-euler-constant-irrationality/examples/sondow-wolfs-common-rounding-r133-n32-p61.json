@@ -1,0 +1,34 @@
+{
+  "mode": "sondow_wolfs_common_rounding",
+  "method": "r133_common_scale_nearest_integer_v1",
+  "max_degree": 32,
+  "log_bits": 384,
+  "gamma_power": 9,
+  "gamma_terms": 2048,
+  "gamma_log_terms": 1024,
+  "prime_square": 61,
+  "expected": {
+    "triple_rounding_agreements": 28,
+    "nonzero_sondow_defects": 30,
+    "selected_prime_square": {
+      "p": 61,
+      "n": 31,
+      "p_squared": 3721,
+      "scale_has_exact_p_adic_order_two": true,
+      "sondow_residue": 2975,
+      "wolfs_residue": 2975,
+      "gamma_rounding_residue": 2975,
+      "both_route_residues_nonzero": true
+    },
+    "last_adjacent_row": {
+      "left": 31,
+      "right": 32,
+      "u": "63",
+      "v": "8",
+      "sondow_defect": "5",
+      "wolfs_defect": "5",
+      "unrounded_log_gap_strictly_positive": true,
+      "same_right_integer": true
+    }
+  }
+}

@@ -33,6 +33,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 同一测度有多套厚团分解或直径见证时，用[共同底层质量的纤维并集](references/shared-thin-cluster-mass.md)核对每套分解的来源容量和共享覆盖。分解的几何条件及其误差费用另证。
 - 任意半径减半的闭球与成功球相交所捕获的质量均至多是成功球的一半时，用[远源对比例](references/far-source-pair-bound-r324.md)核对给定距离比例与有序源对下界，跨尺度积分另证。
 - 已给定观察点必须落入的捕获球和必须避开的排除球时，用[混合球包围证书](references/mixed-ball-envelope-r328.md)检查有理乘子、最优平方半径和低仿射维数下的锋利性。
+- 要控制所有大半径上的搬运尾项时，用[无上截断搬运](references/unbounded-transport-tail-r334.md)核对给定来源对的正间隙和误差上界。
 - 已有团窗族和质量加权度数上界时，用[团窗并集体积](references/clique-weighted-degree-budget.md)计算有理上界。由同尺度定向推导指数衰减时，核对该卡的严格指数门槛。
 - 已有跨组分离和染色上界时，用[跨团体积界](references/cross-component-ball-budget.md)复算小原子费用与局部阈值折减。已有近邻森林时，用[模层切边证书](references/forest-witness-cut.md)逐个偏移核对完整质量与团见证保留。
 
