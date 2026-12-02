@@ -28,3 +28,7 @@
 - 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
 - 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@d4d690713e416284186844d2c543858ce1ab522a660a3efc55798d59a7848ca6。
 - 处置依据。R72 reran certify_ball_heat_domination.py on the fixed d=2, r=1, t=1/4, cap=11/4 certificate successfully: analytic minimizer s=1 and claim_verified=true. Scope is one pointwise ball-to-heat kernel domination, not a weak-(1,1) conclusion.
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@08e4c4a9a2a6d3bc24f61f3440f48fe0fe661d57478f34ef704b65827dbc6bea。
+- 处置依据。R73 exact replay of certify_ball_heat_domination.py on d=2, r=1, t=1/4, cap=11/4 passed. The analytic minimizer is s=1 and claim_verified is true. Scope remains one pointwise ball to heat kernel domination only.

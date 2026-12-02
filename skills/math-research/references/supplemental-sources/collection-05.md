@@ -9,6 +9,11 @@
 - 构件候选。一般界由平移缩放后的二阶矩界；单峰界依赖 Vysochanskiĭ--Petunin 或 Khintchine 单峰表示及随后一维优化。 仅核对本地 v2 的陈述、极值构造和证明路线；正式版文本及附录长证明未逐项复核。若建工具，须把分布类别、标准化、阈值分段和端点等号条件作为强制输入，不能泛化为任意浓缩界。
 - 第五批定向筛选。adopt。The final published version is identified and the exact Theorem 2.2 statement and shifted-Chebyshev proof were checked in local arXiv v2; it yields a finite rational branch evaluator. 后续条件。Supply mean-zero/unit-variance normalization, 0<v<=u, and any extra shape assumption before using sharper branches.
 - 已采用方法。物理页 1, 3, 5, 11, 12, 13。Sharp standardized asymmetric second-moment bound, with shape constraints and branches kept explicit. [方法说明](../../../probability-analytic-endpoint-methods/references/sharp-asymmetric-moment-bounds-wave5-supp-attached02.md)。
+- 单峰分支入口。[probability-unimodal-tail-certificates](../../../probability-unimodal-tail-certificates/references/ion-klaassen-van-den-heuvel.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。probability-analytic-endpoint-methods@52aafb43ad18c2eff113f2614bf9c159e9a5175117b9aca0e91b6d93a14fa79d,probability-unimodal-tail-certificates@1794dadd3d16af8a4673afe052f636e791f7463a741361bc9bab4b24028ae553。
+- 处置依据。SHA-256 与 arXiv:2208.08813v2 原件一致；正式版为 Ion--Klaassen--van den Heuvel, TEST 32(2) (2023), 566--601, DOI 10.1007/s11749-022-00844-9。依正式发表文献规则仅核对版本与引文。
 
 ## Centered_Cube/Aubrun_Maximal_Inequality_High_Dimensional_Cubes.pdf · Maximal inequality for high-dimensional cubes
 
@@ -104,3 +109,7 @@
 - 构件候选。决定性步骤是几何子代 PGF 与 G(r,p) 的闭合、随后二维参数递推及离散渐近分析；随机几何子代与现有固定二叉 DR 不是同一模型。 正式论文作版本/结论级核对；尚未逐审 Thm.1.1 的闭合计算及 Thm.1.3 的完整渐近证明。若建新工具，必须限定几何子代和 G(r,p) 初值，不能外推到任意子代或任意初值。
 - 第五批定向筛选。adopt。Published version and DOI verified; Theorem 1.1's actual probability-generating-function and memoryless proof was checked locally, giving an exact two-parameter closure operation. 后续条件。Require geometric offspring and an exact G(r,p) initial law before invoking the recurrence.
 - 已采用方法。物理页 1, 3, 6, 7, 8, 9。Exact geometric-offspring and G(r,p)-initial-law closure only; it does not cover fixed-binary DR. [方法说明](../../../math-discrete-proof-transfer/references/geometric-offspring-dr-closure-wave5-supp-attached02.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。重算 19 页原件 SHA-256 一致。PDF 首页载明 Zenghu Li--Run Zhang, Journal of Statistical Physics 192:98 (2025), DOI 10.1007/s10955-025-03480-3。按本轮正式发表文献规则仅核对版本与引用；不把几何 offspring 的二维闭包或其渐近证明重新认定为本轮 component，也不转移到固定二叉 DR。

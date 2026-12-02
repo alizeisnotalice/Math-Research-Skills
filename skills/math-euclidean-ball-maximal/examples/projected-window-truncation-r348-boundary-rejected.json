@@ -1,0 +1,12 @@
+{
+  "mode": "projected-window-truncation-r348",
+  "dimension": 2,
+  "tau": "1",
+  "L": "2",
+  "dyadic_bits": 32,
+  "atoms": [
+    {"id": "boundary", "mass": "1", "squared_horizontal_distance": "1"}
+  ],
+  "require_nonempty_active": true,
+  "expect": {"active_prefix_count": 0, "retained_prefix_count": 0, "pruned_prefix_count": 0}
+}

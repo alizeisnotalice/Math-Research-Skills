@@ -11,6 +11,10 @@
 - 本次依据。Physical pp. 27--31 contain both the finite-dimensional dependence proof and an explicit q-expansion/valence-bound algorithm. The adopted interface retains all required modular-space and exact-expansion inputs.。定位。Proposition 5.1; proof of Theorem 1.2; Lemma 5.2; Section 5.2 algorithms, physical pp. 27--31。全卷 52 页。后续条件。For any application, supply and verify the group, divisors, modular-space bases, q-expansions, Bol/Riemann--Roch hypotheses, and an exact finite valence check; establish integrality and any arithmetic conclusion separately.。
 - 已采用构件。物理页 27, 28, 29, 30, 31。Given exact meromorphic-modular spaces, divisors, and q-expansions, construct and finite-valence-check a shift recurrence and certificate; parametrization, integrality, nonvanishing, and irrationality remain external obligations. [方法说明](../../../math-modular-holonomic-telescoping/references/ext0304-modular-holonomic-telescoping-wave8.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-statement-rechecked。math-modular-holonomic-telescoping@46723e88033114bf034ae9d54ba96c7b00ecbd85a8af622da0015934fabbbe9a。
+- 处置依据。已重算 SHA-256，与收录原件一致。实际阅读 arXiv:2610.17240v1 物理页 27--31：Proposition 5.1 将 D^{k-1}(t^n h)/t^n 化为 (D+na)^{k-1}h，Lemma 5.2 给 valence 截断，§5.2 的五步算法只在给定 Gamma、divisors、空间基与精确 q 展开后可解 C(n) 线性系统。技能保留这些输入并要求通过 B 阶逐系数复核；不由有限 q 前缀推出模空间完备性、整性、非零或无理性。
+
 ## EXT-0305 · Apéry’s Irrationality Proof, Beukers’s Modular Forms and Mirror Symmetry
 
 - 原件。arXiv:1911.02608v4 (24 Jan 2021)。PDF 物理页 1, 2。SHA-256 e4fb0ff2e98a2090032639c600b0d5a08bf7b127b39ee5b8c963919ec4626aa7。
@@ -106,6 +110,10 @@
 - 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
 - 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T19:04:19+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@ab50ad77c35b3b98c965f264d58e49146f8bca5ebdb967a11668787975a4a7b9。
+- 处置依据。登记相邻 Padé 系数系统、局部可解性及公分母边界。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0519 · Apéry-Type Series and Colored Multiple Zeta Values
 
@@ -279,6 +287,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。citation。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。citation-only。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -312,6 +324,10 @@
 - 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
 - 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T19:04:19+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@ab50ad77c35b3b98c965f264d58e49146f8bca5ebdb967a11668787975a4a7b9。
+- 处置依据。登记相邻 Padé 系数系统、局部可解性及公分母边界。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0531 · Expansion of Euler’s Constant in Terms of Zeta Numbers
 
@@ -396,6 +412,10 @@
 - 本次依据。The arXiv v4 manuscript proves a precise rational-pullback membership criterion for cyclotomic MZVs. Corollary 3.6 supplies a usable conditional interface once the rational-map fiber equality, endpoint conditions and convergence are provided. Its Galois-descent discussion is explicitly separate and partly conjectural。定位。physical pp. 2--5, Theorem 1.2 and Corollary 1.1; p. 14, Theorem 3.5 and Corollary 3.6; p. 35, Proposition 7.12。全卷 38 页。后续条件。Supply the exact level N, rational map, verified fiber equality, form word, endpoint regularization and convergence proof. This membership statement does not produce a gamma linear form or CMZV basis。
 - 已采用构件。物理页 2, 14, 35。Use only after an exact rational-pullback fiber equality, endpoint admissibility and convergence proof are supplied. The interface certifies cyclotomic-MZV membership and excludes Galois-descent conjectures and Euler-constant conclusions. [方法说明](../../../math-cmzv-rational-pullback/references/au-cmzv-rational-pullback.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-statement-rechecked。math-cmzv-rational-pullback@44b9f3e579a3d5dc000cafd6228fa61ba16b4db27ad55e405aaa826dc6ea48c4。
+- 处置依据。重算 961,500-byte 原件 SHA-256 一致。预印本 arXiv:2201.01676v4 物理页 2 的 Corollary 1.1 及页 14 的 Corollary 3.6 实际给出 R^{-1}(R(S_N))=S_N、{0,1,infinity} subset R(S_N) 与首末字母可积条件下的 CMZV_N 归属。未证明任意给定 R 的纤维条件、端点正则化或 CMZV 关系，故仅保留条件性 statement。
+
 ## EXT-0548 · Dynamics of Continued Fractions and Distribution of Modular Symbols
 
 - 原件。arXiv:1902.06277v3 (7 May 2025)。PDF 物理页 1, 2。SHA-256 c55e32d91f7d2bbf6ef3608adbd21824be8ffd4965cf585c70260fc7498d0c2a。
@@ -443,6 +463,10 @@
 - 本次依据。The published source adds a narrow modular-parametrization and interpolation route to the existing modular holonomic skill, with table-labelled sequences and explicit theorem separation.。定位。physical pp. 3--11 and 15--20, Theorems 2.1--2.3, tables and outlook。全卷 23 页。后续条件。Provide the exact source sequence label, binomial interpolation, modular parametrization, derivative identity, level exclusions and a proof of the relevant modular hypothesis.。
 - 已采用构件。物理页 3, 4, 5, 6, 7, 8, 9, 11, 15, 20。Scoped table-labelled interpolation and modular-parametrization route; it does not identify modular data for an arbitrary recurrence. [方法说明](../../../math-modular-holonomic-telescoping/references/osburn-straub-critical-l-values-ext0553.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。math-modular-holonomic-telescoping@46723e88033114bf034ae9d54ba96c7b00ecbd85a8af622da0015934fabbbe9a。
+- 处置依据。已重算 SHA-256，与固定 arXiv:1806.05207v2 原件一致。正式 Springer chapter 仅作版本与引文核对，DOI 10.1007/978-3-030-04480-0_14；不将其插值、模参数化或 L 值证明作为本轮已采用构件。
+
 ## EXT-0555 · A determinantal approach to irrationality
 
 - 原件。arXiv:1507.05697v2 (2 Feb 2016; 首页核对)。PDF 物理页 1, 2, 4, 5, 8。SHA-256 5b9ce0da2370473eff453a436dcf2901ed886e58fd9521db01e5c1818166788c。
@@ -450,6 +474,10 @@
 - 构件候选。每次使用必须实际构造整系数线性形式、非零性、行列式结构及指数型上界；π 的例子依赖所给积分、弧上最大模和 lcm 渐近 核对判别框架、π 例和障碍讨论；未对一般序列实现行列式检验，不能据此绕过 γ 所需的非零/增长证明
 - 已验收构件。正矩整化、支撑与容量门槛，以及精确对数算例。
 - 相关入口。[math-hankel-pade-certificates](../../../math-hankel-pade-certificates/SKILL.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。重算 168,823-byte 原件 SHA-256 一致。预印本 arXiv:1507.05697v2 物理页 2--3 的 Proposition 2 在正矩、整化和容量条件下要求严格 εΔ^(3/2)/4<1；页 4 给 log 2/log 3 的矩构造，页 5 给 π 例。现有正矩 Hankel 来源卡保留了无穷支撑、整除链及全局容量门槛。精确回放 log(3), order=2 输出行清分母 2、整系数多项式 [-32,16,12] 和 H_2 边界秩一为 0；这只验证有限整化，未验证无限支撑、lcm 渐近或任何 γ 的正矩表示。
 
 ## EXT-0556 · The zeta function for circular graphs
 
@@ -477,6 +505,10 @@
 - 复核记录。2026-11-26T18:35:59+08:00。adopted-local。component。
 - 本次依据。The source’s second-order recurrence identities yield an exact generic rational audit; the Delannoy fixture independently checks propagation and quotients, while a vanishing quotient denominator is reported explicitly.。定位。physical p. 9, equation (13) and Lemma 4; p. 10, Poincare--Perron scope。全卷 17 页。后续条件。For a limit, additionally certify coefficient convergence, distinct characteristic-root moduli and the relevant Poincare--Perron hypotheses; for irrationality separately prove integrality, nonzero remainders and rate.。
 - 已采用构件。物理页 9, 10。Exact propagation and quotient-increment certificate for supplied finite rational recurrence arrays. Target identification, normalization and infinite limit require separate proof. [方法说明](../../../math-order-two-casoratian-audit/references/chamberland-straub-casoratian.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。math-order-two-casoratian-audit@250568295d092f2c9f565218cd45eed02b49fda3910b30a5b8eb6b0084a893b3。
+- 处置依据。按正式发表文献规则，仅核对 arXiv:2011.03400v1 与 American Mathematical Monthly 128(9) (2021), 811--824、DOI 10.1080/00029890.2021.1962153 的版本/题录对应，以及本机预印本 SHA-256。此前读取的预印本页码不作为本收据的发表版本定理复核；任何 Casoratian 公式的使用仍须另行认证递推、分母非零和目标常数的识别。
 
 ## EXT-0559 · Irrationality measures for certain q-mathematical constants
 
@@ -558,6 +590,10 @@
 - 本次依据。The published Mahler theorem yields a reusable conditional parametrized-difference-Galois gate and explicit Baum--Sweet/Rudin--Shapiro examples.。定位。physical p. 3, main theorem; pp. 17 and 23--25, Theorems 4.3--4.6 and applications。全卷 26 页。后续条件。Give an exact Mahler system, a proof its classical difference-Galois group contains SL_n, a monomial end-coefficient quotient and a nonzero Laurent solution.。
 - 已采用构件。物理页 3, 17, 23, 24, 25。Conditional Mahler derivative-independence route with a certified ordinary difference-Galois premise. [方法说明](../../../math-linear-difference-hypertranscendence/references/mahler-parametrized-galois-ext0587.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-statement-rechecked。math-linear-difference-hypertranscendence@2a62f2bf5b833360244935ebf6d7052cac9ac02f2effd651cd615e87dcb17b03。
+- 处置依据。重算 424,706-byte 原件 SHA-256 一致。预印本 arXiv:1507.03361v3 物理页 3 的主定理要求 Mahler 方程的常规差分 Galois 群含 SL_n(C) 及首末系数商为 monomial，给出 f(z),f(z^p),...,f(z^{p^(n-1)} 及全部导数的代数独立；物理页 17、23--25 给出定理与应用位置。现有来源卡准确要求独立提供 Galois 群大群证明与 monomial 检查。未计算任何输入系统的 Galois 群、可积性或专化轨道，故不宣称函数值结论。
+
 ## EXT-0588 · Hypertranscendence and linear difference equations
 
 - 原件。arXiv:1910.01874v2 (9 Mar 2020; 首页核对)。PDF 物理页 1, 4, 5, 7, 20, 26, 30。SHA-256 7bc2e72501bb5ed3055edfde8958190a0c5c7d2f8f41e4f4771399273023ef01。
@@ -569,6 +605,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The source proves a general but tightly domain-qualified rational-or-hypertranscendental dichotomy for shift, q-difference and Mahler equations.。定位。physical pp. 3--7, Cases S0/S-infinity/Q/M and Theorems 1.2--1.5。全卷 30 页。后续条件。Fix one of Cases S0, S-infinity, Q or M with its exact K, F0, operator, derivation, Laurent or meromorphic membership and coefficient data.。
 - 已采用构件。物理页 3, 4, 5, 6, 7。Conditional dichotomy for a solution already in one of the paper's four exact difference-field settings. [方法说明](../../../math-linear-difference-hypertranscendence/references/linear-difference-dichotomy-ext0588.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。math-linear-difference-hypertranscendence@2a62f2bf5b833360244935ebf6d7052cac9ac02f2effd651cd615e87dcb17b03,math-research@9aef584ff24a87ecd5ebf8feb08741978e69f1c22214370c432d379e84e6e829。
+- 处置依据。按正式发表文献规则，仅核对 arXiv 固定版本、JAMS 34(2) 卷页、DOI 10.1090/jams/960 与本机 SHA-256。此前读取的预印本页码不作为本收据的发表版本定理复核；任何差分方程超越性调用仍须另行认证字段、算子、系数域和解所属函数域。
 
 ## EXT-0593 · Auxiliary functions in transcendental number theory
 
@@ -743,6 +783,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T19:04:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
@@ -763,6 +807,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The published source gives explicit Toda deformation equations for generic generalized-Jacobi weights and a checkable Freud-to-Painleve-IV specialization.。定位。physical pp. 6, 11--13 and 18--19, definitions, Theorems 1--2 and Freud example。全卷 29 页。后续条件。Specify the weight, arcs and branches, regularity, distinct singularities, nonintegral residues and source-defined Theta/Omega data; initial or boundary conditions select the solution.。
 - 已采用构件。物理页 6, 11, 12, 13, 18, 19。Toda/Painleve interface only for specified semiclassical weights, branches and recurrence normalizations. [方法说明](../../../math-semiclassical-orthogonal-deformations/references/magnus-semiclassical-toda-ext0612.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。math-semiclassical-orthogonal-deformations@17bf536ba0ed77e6af91f7885563d7263126997cc66ce99b021b26820b7010fb。
+- 处置依据。重算 29-page 本机 arXiv:math/9307218v1 原件 SHA-256 一致。正式版为 Magnus, Journal of Computational and Applied Mathematics 57 (1995), 215--237, DOI 10.1016/0377-0427(93)E0247-J。依正式发表文献规则仅核对版本与引文，不将 Toda 变形、Freud 关系或 Painleve IV 化简当作本轮重新审核的实现依赖。
 
 ## EXT-0613 · Unearthing the Visions of a Master: Harmonic Maass Forms and Number Theory
 
@@ -838,6 +886,10 @@
 - 本次依据。Theorem 1.7 supplies a self-contained exact r_16 divisor-convolution identity. It can be checked against the finite theta-power coefficients without using the source's general determinant machinery.。定位。Theorem 1.7, formulas (1.26)--(1.27), physical pp. 6--7。全卷 125 页。后续条件。The general 4n^2 and 4n(n+1) determinant families require separate normalization, convergence, and cusp-form audits.。
 - 已采用构件。物理页 6, 7。Exact finite verification of the stated r_16 divisor-convolution identity through a caller-supplied coefficient cutoff. [方法说明](../../../math-hankel-pade-certificates/references/milne-r16-divisor-convolution.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。已读来源采用的物理页6--7中 r_16 的带符号除子和及卷积恒等式。仅采用该固定 r_16 公式作为有限整数系数核验；没有从它推出源文的其他 theta/continued-fraction/determinant 系列、r_24 公式或含 cusp-form 项的高平方数公式。
+
 ## EXT-0620 · Paramodular abelian varieties of odd conductor
 
 - 原件。arXiv:1004.4699v4 (2018-04-09; amended conjecture)。PDF 物理页 1, 2, 46。SHA-256 e096d53aece87131d76799648a1144845c0fb82306f577be305b5832b5ace1d7。
@@ -902,6 +954,10 @@
 - 复核记录。2026-11-26T18:35:59+08:00。adopted-local。component。
 - 本次依据。The q-stuffle identity is an exact algebraic interface for Bradley's explicitly normalized multiple q-zeta series. It extends the live finite MZV relation tool without identifying q-relations with classical MZV relations.。定位。Definition 1 (p. 2), q-stuffle derivation and equation (2.2) (pp. 3--4), Theorem 1 proof (pp. 4--5)。全卷 35 页。后续条件。Preprint proof read: termwise equality splitting and the q-integer identity occur on pp. 3--4; caller must retain 0<q<1 and the source's convergent index conditions.。
 - 已采用构件。物理页 2, 3, 4, 5。Exact formal q-stuffle expansion for Bradley's 0<q<1 convergent multiple q-zeta normalization; it neither proves numerical q-zeta identities by truncation nor transfers relations to classical MZVs. [方法说明](../../../math-mzv-newton-harmonic-relations/references/wave8-candidate-10-q-stuffle.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-mzv-newton-harmonic-relations@a0c4b37a5c628f77341e59c3b224cc4a984a6cffb44c301a924a8c45fc828422。
+- 处置依据。已读页3--5的 Bradley 归一化、按首指标大小/相等拆分和页4的 q-整数恒等式。仅采用 0<q<1、首指标>1、其余指标≥1 的收敛条件下，相等首指标合并为 (a+b)+(1-q)(a+b-1) 的 q-stuffle 规则；不用于有限截断和、不同 q-zeta 归一化、MZV 独立性或欧拉常数。
 
 ## EXT-0634 · Notes on motivic periods
 

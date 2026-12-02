@@ -207,6 +207,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-euclidean-ball-maximal@d4d690713e416284186844d2c543858ce1ab522a660a3efc55798d59a7848ca6。
 - 处置依据。接入共享标记覆盖率的反例参数核验及现有原对偶入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T19:04:19+08:00。adjacent-reviewed。math-euclidean-ball-maximal@08e4c4a9a2a6d3bc24f61f3440f48fe0fe661d57478f34ef704b65827dbc6bea。
+- 处置依据。登记超平面原子的最后成功半径、投影窗与严格截断。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列
@@ -228,6 +232,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
 - 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T19:04:19+08:00。adjacent-reviewed。math-sondow-log-fractional-certificate@ab50ad77c35b3b98c965f264d58e49146f8bca5ebdb967a11668787975a4a7b9。
+- 处置依据。登记相邻 Padé 系数系统、局部可解性及公分母边界。此条沿用该来源既有版本、定位及数学用途。
+
 ### 欧拉常数项目稿 · 有限分母排除
 
 - 原件。本机研究稿。SHA-256 5d79beb3783a891d4a614608386a1d573a4f89e3eb2124e3a1688d6e946f7e15。
@@ -246,6 +254,10 @@
 - 复核记录。2026-12-02T18:08:08+08:00。version-only。citation。
 - 复核处置。2026-12-02T18:08:08+08:00。version-relation-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
 - 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T19:04:19+08:00。version-only。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。version-relation-reviewed。math-sondow-log-fractional-certificate@ab50ad77c35b3b98c965f264d58e49146f8bca5ebdb967a11668787975a4a7b9。
+- 处置依据。登记相邻 Padé 系数系统、局部可解性及公分母边界。此条沿用该来源既有版本、定位及数学用途。
 
 ## 版本、附材与原件追踪
 

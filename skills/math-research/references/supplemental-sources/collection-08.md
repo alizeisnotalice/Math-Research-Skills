@@ -105,6 +105,10 @@
 - 第五批定向筛选。adopt。The paper proves an elementary modular-rank-to-characteristic-zero transfer and specifies endpoint propagation; the full quintic/septic result relies on ancillary certificate files not present here, so adoption is restricted to the proved transfer interface. 后续条件。For full Hilbert-series claims, acquire and run the named quintic/septic verifier sources and certificate JSON, then verify their reported maximal minors.
 - 已采用方法。物理页 2, 3, 4, 5, 6, 7。A nonzero maximal minor after integral specialization modulo a prime certifies the corresponding characteristic-zero rank locus; endpoint injectivity/surjectivity propagates under the stated multiplication-map hypotheses. [方法说明](../../../math-l17-filtered-linear-algebra-certificates/references/wave5-c08-01-modular-rank-transfer.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-l17-filtered-linear-algebra-certificates@98e41a3427305f2b2aa464ac453acab0f2374281b3460167dc18f54aeac901a9。
+- 处置依据。本地 SHA-256 与索引一致；arXiv:2608.24797v4。实际读取物理 pp.2--5：Lemma 2.1 证明整系数专门化的非零模 p minor 推出 characteristic-zero 非空 rank locus；p.4--5 的 endpoint 表和 Proposition 3.1 列出具体模 2/101/1009 秩证书。组件仅采“给定精确形式、素数、minor 和基序”的有限 modular-rank-to-char-0 转移，未声称本地拥有或复跑论文 quintic/septic 附属证书。
+
 ## A28 · Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation
 
 - 原件。arXiv:2611.06962v1, work in progress。PDF 物理页 1, 2。SHA-256 23946706504bf7f0252e619a8f4fbee9d92746177c7775f3f4ea3ba126d0f13a。
@@ -270,6 +274,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T19:04:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -408,6 +416,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-tool-router@a0e29ba55d35753113d637d1eee519ef5f186801281b3c4754d526b579e74a90。
 - 处置依据。登记完整端点压缩及共享标记观察区覆盖门槛。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。citation。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。citation-only。math-tool-router@c3518c9cb06f31b6239c434ae56f5c75189528fed985e099bd45e31b4d4aa3c7。
+- 处置依据。接入局部 Padé 权重及超平面投影窗的精确核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
 - 原件。arXiv:2604.20741。PDF 物理页 1, 2。SHA-256 fcbcc22ee7504b9e057c534c0e5fae3f3812af8548d132cd2018ce4857a20bef。
@@ -423,6 +435,10 @@
 - 条件或证据待查。Newton 级数收敛、关键有限和对偶公式与关系推导未完整复核。 不能把相对关系空间的维数与全部 MZV 的线性独立维数混同。
 - 第五批定向筛选。adopt。The published Journal of Number Theory 129 (2009), 755-788 paper supplies an exact finite multiple-harmonic binomial-duality identity and a Newton-coefficient interface. The adopted Corollaries 3.9-3.10 were checked with their stated Theorem 3.8 generating-function induction, and do not assert MZV independence. 定位。physical pp. 2-3, 14-15; 36-page PDF 后续条件。For any infinite Newton-series or MZV conclusion, separately verify convergence and the relevant product/derivative hypotheses; finite identity checks are insufficient.
 - 已采用方法。物理页 2, 3, 14, 15。Exact finite multiple-harmonic binomial duality and Newton coefficients only; no claim of complete MZV relations or linear independence. [方法说明](../../../math-mzv-newton-harmonic-relations/references/kawashima-newton-harmonic-duality.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。math-mzv-newton-harmonic-relations@a0c4b37a5c628f77341e59c3b224cc4a984a6cffb44c301a924a8c45fc828422。
+- 处置依据。重算 36-page 本机 arXiv:math/0702824v3 原件 SHA-256 一致。正式版为 Kawashima, Journal of Number Theory 129(4) (2009), 755--788, DOI 10.1016/j.jnt.2008.11.002。依正式发表文献规则仅核对版本与引文，不将有限和、Newton 插值或 MZV 关系定理当作本轮重新审核的构件。
 
 ## G27 · A note on Kawashima functions
 
@@ -570,6 +586,10 @@
 - 复核记录。2026-12-02T18:08:08+08:00。citation。citation。
 - 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-research@94b0e67f44a66de7fcb0344fc85afb892edf2bcdcc3639d221ba2e01a851e950。
 - 处置依据。核对 Google 源索引的新旧稿身份和采用状态查询。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T19:04:19+08:00。citation。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。citation-only。math-research@9aef584ff24a87ecd5ebf8feb08741978e69f1c22214370c432d379e84e6e829。
+- 处置依据。核对本轮按固定版本恢复的原件及实际采用用途。此条沿用该来源既有版本、定位及数学用途。
 
 ## G39 · Transcendence of values of logarithms of E-functions
 
@@ -735,6 +755,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T19:04:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
 - 原件。preprint, local text cites arXiv:2611.00703 context。PDF 物理页 1, 2。SHA-256 d567cc1c0acea2b8f0962019e7253747825f14b772731384bd6c7ca78d68fdc2。
@@ -774,6 +798,10 @@
 - 本次依据。The v2 preprint has a precise asymptotic Dirichlet-L span theorem. Its local proof route was followed through the multiplicity condition, linear-independence criterion, and separate odd/even conductor reductions, yielding a useful conditional scope card with no claim of a finite threshold or individual irrationality。定位。Physical pp. 1--3 give the abstract and Theorem 1.0.5; pp. 29--31 prove the multiplicity condition; pp. 31--35 prove and apply the criterion and conductor reductions。全卷 36 页。后续条件。For a quantitative application, supply a specific primitive character/conductor, prove the required parity and coefficient-field identification, and establish an effective sufficiently-large threshold; journal status and independent proof audit remain open。
 - 已采用构件。物理页 1, 2, 3, 29, 30, 31, 32, 33, 34, 35。Asymptotic K-linear span lower bound only for opposite-parity values of one character; no individual irrationality, finite threshold, or same-parity claim. [方法说明](../../../math-dirichlet-l-value-span-scope/references/mistiaen-dirichlet-l-span.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-statement-rechecked。math-dirichlet-l-value-span-scope@66765248a8a42efd091578fde7ae36ff66b701df0c5b82e052b977b1dbcbf47b。
+- 处置依据。重算 580,239-byte 原件 SHA-256 一致。预印本 arXiv:2512.02612v2 物理页 2--3 的 Theorem 1.0.5 对导数 N 的 Dirichlet character、K=Q(exp(2πi/φ(N))) 及反宇称整数给渐近 L 值张成维数下界；物理页 29--35 的 Shidlovskii 重数与线性独立判据应用位置和现有来源卡相符。它只有 sufficiently-large 阈值，且并非单个 L 值无理性或 Q 上同宇称结论；未重审辅助 Padé 形式、常数估计或完整证明。
+
 ## G48 · Computing hypergeometric functions rigorously
 
 - 原件。arXiv:1606.06977v2 (2016-07-05)。PDF 物理页 1, 7。SHA-256 20467d7a2378c13f48b9e8ceb1e6fc330205c26b4a40cf4903a8b462e6764078。
@@ -784,6 +812,10 @@
 - 复核记录。2026-11-26T18:35:59+08:00。adopted-local。component。
 - 本次依据。Physical p. 7 states a self-contained ratio-majorant theorem, and its proof reduces the tail to a geometric series. The exact real-rational tail factor is independently replayed locally.。定位。Theorem 1 and proof, physical p. 7。全卷 27 页。后续条件。For a concrete evaluation, supply the exact hypergeometric summand, a certified value/enclosure for T(N), and directed complex arithmetic if parameters are not rational real.。
 - 已采用构件。物理页 7。For a supplied hypergeometric summand, the stated p<=q+1, Re(b_i+N)>0, and D<1 hypotheses certify the explicit geometric tail multiplier; no complex interval implementation is adopted. [方法说明](../../../math-l03-rational-and-interval-certificates/references/g48-hypergeometric-tail-bound-wave8.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。本地原件 SHA-256 与索引一致；arXiv:1606.06977v2。实际读取物理 p.7 Theorem 1：p≤q+1、Re(b_i+N)>0、D<1 时尾和≤|T(N)|/(1-D)，证明为逐项比值的几何级数上界，吻合窄接口。实际运行 `python3 -B skills/math-l03-rational-and-interval-certificates/scripts/hypergeometric_tail_bound_wave8.py --a 1 --b 2,3 --n 2 --z 1` 输出 D=1/4,C=4/3；边界 `--a 1 --b 1 --n 0 --z 1` 以 D=1 拒绝。
 
 ## G52 · Transcendence results for Γ^(n)(1) and related sequences of generalized constants
 
@@ -949,6 +981,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。citation。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。citation-only。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
 - 原件。arXiv:2610.09093v1 (2026-10-06), prepared for JHEP。PDF 物理页 1, 2, 3。SHA-256 45c8d3eaecb57f220a444192220464af64f00e3a15cab1d50c4719f62e934382。
@@ -989,6 +1025,10 @@
 - 构件候选。决定步骤是 U_j 的模一差分 V_j 仍为 i.i.d. Uniform 及由此的路径恒等式；最后调用 Sparre--Andersen。 可作为“排列路径到 i.i.d. 对称增量”的专用转移工具；尚未独立复核变换的测度保持细节和引用定理的适用条件。
 - 第五批定向筛选。adopt。The four-page source gives a complete pathwise reduction to i.i.d. continuous symmetric increments and states the final Sparre-Anderson dependency; the adopted scope ends at that reduction and law invocation. 后续条件。For any variant, prove the transformed increments are i.i.d., continuous, and symmetric before invoking Sparre-Anderson.
 - 已采用方法。物理页 1, 2, 3。Uniform-permutation ascent walks of even length reduce pathwise to occupation time of an iid continuous symmetric-increment walk. [方法说明](../../../probability-permutation-subset-sums/references/wave5-c08-01-permutation-walk-arcsine.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。probability-permutation-subset-sums@9043d7bc3e8b5950acc35960a8786d836e385c889f7a3ba48af14883e2d34c9f。
+- 处置依据。已重算 SHA-256，与收录原件一致。按 OpenAI 稿件默认正确规则，实际阅读库存标为 arXiv:2609.25102v1 的物理页 1--3：式 (0.3)--(0.7) 把均匀排列 ascent walk 的 N_{2n} 化为 i.i.d.、连续、对称增量 T 的正占据数，终点仅调用 Sparre--Andersen。精确枚举 n=1 的 6 个及 n=2 的 120 个排列，均满足路径恒等式 N_{2n}=2#\{k:S_{2k-1}>0\}；这不验证 V_j 变换的独立均匀性或 Sparre--Andersen 定理，变体仍须逐项证明三项增量性质。
 
 ## O29 · FrontierMath Erdős
 
@@ -1047,6 +1087,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。Physical pp. 4--5 define both clause models and print the no-repeated-underlying-variable conditioning transfer. Its exact finite probability is independently derived as ((n)_k/n^k)^m, and the conditional proper-clause law and both transfer inequalities were checked。定位。Physical pp. 4--5: model definitions, NC conditioning, and transfer; p. 3 identifies the separate technical threshold dependencies。全卷 19 页。后续条件。A caller that wants an actual threshold must separately supply the with-replacement zero--one limit with fixed k>=3 and the stated density regime; this component proves neither Proposition 3.7 nor Proposition 3.10。
 - 已采用构件。物理页 4, 5。Exact finite collision probability and conditional-law transfer only; any k-SAT threshold result remains a caller-provided premise. [方法说明](../../../math-l05-csp-sat-smt-encoding/references/with-replacement-k-sat-conditioning.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。已读页4--5的 with-replacement 抽样、无变量重复事件 NC 及条件化到 proper-clause 模型的推导。仅采用精确恒等式 Pr(NC)=((n)_k/n^k)^m 和由条件化得到的零一事件概率界；它只在固定 k、m=O(n) 的转移中保持适用，未把该展示稿或一次有限计算写成 k-SAT 阈值、超可加性或有限窗宽证明。
 
 ## O34 · A Note on OpenAI's Construction of Counterexamples to the Kaplansky Direct-Finiteness Conjecture
 
@@ -1319,6 +1363,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T19:04:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -1479,6 +1527,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。citation。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。citation-only。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1626,6 +1678,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T19:04:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1770,6 +1826,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T19:04:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。
+
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
 - 原件。arXiv:2609.15294v1 (2026-09-14)。PDF 物理页 1, 2, 3。SHA-256 8ababca8ca341314e929a25f4b89030bbafe8935356a6329349b4cbb014423f8。
@@ -1804,6 +1864,10 @@
 - 复核记录。2026-12-02T18:08:08+08:00。adopted-local。citation。
 - 复核处置。2026-12-02T18:08:08+08:00。adopted-citation-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b,math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
 - 处置依据。原件哈希与 13 个物理页一致。正式版本为 Chamchuri J. Math. 1 (2009) 1–13，arXiv:0912.4904v1；仅核对线性形式判据的版本与引文，不将其作为 γ 构造或已复核的维数结论。 原件哈希与 13 个物理页一致。正式版本为 Chamchuri J. Math. 1 (2009) 1–13，arXiv:0912.4904v1；仅核对线性形式判据的版本与引文，未把有限数值余项或有限秩误作其无穷序列假设。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-citation-rechecked。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6,math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
+- 处置依据。R73 rehashed the recovered 13-page PDF; its front page identifies arXiv:0912.4904v1 and Chamchuri Journal of Mathematics 1 (2009), 1--13. The current index records it only as a source for named integer-linear-form criteria, so the prior version/bibliographic citation remains citation-only and does not certify a gamma construction or a dimension conclusion.
 
 ## P28 · A geometric introduction to transcendence questions on values of modular forms
 
@@ -1867,6 +1931,10 @@
 - 构件候选。结论同时需要偏分式恒等式、积分/鞍点渐近、LCM 整性和判据的两侧尺度；该论文不涉及 γ。 尚未提取可执行的通用参数化或复核所有引理的渐近常数。
 - 第五批定向筛选。adopt。The four-page preprint contains the stated linear-form construction, integrality normalization, and the Nesterenko-criterion deduction. The adoption is limited to its displayed lower-dimension-bound parameter transfer. 后续条件。For reuse, independently provide the rational functions, integer normalization, asymptotic alpha/beta bounds, and a valid linear-independence criterion invocation.
 - 已采用方法。物理页 1, 2, 3, 4。The supplied normalized zeta linear forms and asymptotic alpha/beta estimates feed a Nesterenko-style lower bound for the rational span dimension. [方法说明](../../../math-integer-linear-form-rates/references/wave5-c08-01-rivoal-odd-zeta.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-statement-rechecked。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
+- 处置依据。重新计算 SHA-256 后一致。实际读取 arXiv:math/0008051v1 全 4 页：第 1 页为奇 ζ 值无穷多个无理的定理摘要，第 3 页给出偶 ζ 消去的对称性，第 4 页给出 d_n 幂次的整性推导。路线卡仅记录这一来源的规范化奇 ζ 线性形式、整数化、渐近参数与 Nesterenko 判据接口；不把形状本身视为任意新线性形式的结论。
 
 ## P32 · Irrationalité d’une infinité de valeurs de la fonction zêta aux entiers impairs
 
@@ -2100,3 +2168,7 @@
 - 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
 - 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T19:04:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@6b66c8df28bbc5743e93be31bbc512e9f5b6b706c1d309f8ec010a4cdcd845d6。
+- 处置依据。接入相邻 Padé 权重的局部像，核对权重分母与近似值分母。此条沿用该来源既有版本、定位及数学用途。

@@ -18,6 +18,10 @@
 - 已采用构件。采用单一整数阶多对数 Laurent 展开的有限 Padé 复算与原文正常性范围。主定理的特殊值线性无关与欧拉常数均须各自的前提。 [math-hankel-pade-certificates](../../../math-hankel-pade-certificates/references/kawashima-polylog-laurent-pade.md)。
 - [原来源](https://arxiv.org/abs/2511.10057v1)
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。重算 504,411-byte 原件 SHA-256 一致。预印本 arXiv:2511.10057v1 物理页 20--22 的 Definitions 6.1--6.4、Lemma 6.6 与 Proposition 6.7 将 Li_r(1/z), r>=1 的 Laurent--Padé 正常性归于非零 Hankel 行列式；现有来源卡限定正确。用 r=2,n=3 精确 Fraction 重放：H_(4,3)=10849/451584000000，H_3=647/4665600，前三个 Laurent 余项系数为零，首项 z^(-4) 为 878769/5072480000，等于行列式比。只采用单一多对数有限构件，不采纳主定理的高度、地点或特殊值线性无关。
+
 ## Convex Optimal Uncertainty Quantification
 
 - 原件。Han 等，arXiv:1311.7130v2，Lemma 3.1 与支撑扩展，物理页 8–10。正式版 SIAM J. Optim. 25(3), 1368–1387。本机 22 页。SHA-256 408d52b16125bf50fc22ba33550c3004de76988eff4420912a773961fda21d52。

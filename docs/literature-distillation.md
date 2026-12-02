@@ -135,6 +135,8 @@
 
 [完整端点、观察体积与原件恢复](project-priority-endpoint-coverage-and-source-recovery-2026-12-02.md)登记第 72 轮的重点工具、恢复文献和 Google 版本索引。
 
+[局部 Padé 权重、投影窗与固定原件](project-priority-local-pade-and-projected-windows-2026-12-02.md)登记第 73 轮的两个数学入口、恢复原件及其复核范围。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。

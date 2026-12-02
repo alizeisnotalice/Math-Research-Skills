@@ -1014,6 +1014,10 @@
 - 复核处置。2026-12-02T18:08:08+08:00。dependency-rechecked。math-euclidean-ball-maximal@d4d690713e416284186844d2c543858ce1ab522a660a3efc55798d59a7848ca6。
 - 处置依据。接入共享标记覆盖率的反例参数核验及现有原对偶入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T19:04:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T19:04:19+08:00。dependency-rechecked。math-euclidean-ball-maximal@08e4c4a9a2a6d3bc24f61f3440f48fe0fe661d57478f34ef704b65827dbc6bea。
+- 处置依据。登记超平面原子的最后成功半径、投影窗与严格截断。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

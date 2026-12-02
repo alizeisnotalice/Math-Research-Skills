@@ -43,14 +43,15 @@ numbers*, arXiv:1701.00391v2，原文 Lemma 2.1 与式 (2.3)--(2.11)，
 并以式 (2.12)--(2.15) 的前四阶公式交叉核验。完整出处、SHA-256 和
 适用范围见 [来源说明](references/xu-hyperharmonic-finite-coefficients.md)。
 
-可运行私有验收：
+可运行的最小精确验收：
 
 ```sh
-python3 -B checks/test_hyperharmonic_exact.py
+python3 -B scripts/hyperharmonic_exact.py 2 3 2
 ```
 
-该验收对 \(1\le m\le3\)、\(1\le n\le4\)、\(1\le k\le4\) 的有限
-网格逐项比对两种精确公式，并检查非法参数被拒绝。
+该命令应返回 `value` 与 `source_formula_contact` 都为 `[3, 2]`。它是一个
+有限精确接触点，不替代全网格验收。对新的有限输入，调用方应保存命令、整数
+参数与两项输出，并核对 `order=1,2,3,4` 时这两个字段相同。
 
 ## 有限 Dobiński/Gregory 系数
 

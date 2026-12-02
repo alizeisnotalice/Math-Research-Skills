@@ -25,6 +25,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - **按共享标记核算邻域。** 原子可按不同份额供各球使用时，用[来源邻域包络](references/source-neighbourhood-witness-budget-r343.md)核对严格开球见证、核外分量的最小包络和第一层代表预算。
 - **寻找同时严格越阈的分数标记。** 可用原子集合、半径和紧核已给定时，用[固定支持模式的原对偶](references/fixed-support-marking-lp-r344.md)核对标记余量与上界，区分一个模式的上界和全模式结论。
 - **核对共享标记能覆盖多少观察体积。** 在公共云和分离私人云的构造中，用[共享来源覆盖障碍](references/shared-source-coverage-barrier-r345.md)比较可触及的同体积观察片比例及其对总弱型比的贡献。
+- **按最后成功半径截断超平面投影窗。** 原子在同一超平面上且已给定底点时，用[投影窗截断](references/projected-window-truncation-r348.md)合并同距前缀并核对活跃窗、截断及切片高度。
 
 - **比较多尺度小团簇的预算。** 已有合格见证、小团簇及其包含关系时，查[小团簇树预算](references/small-cluster-tree-budgets.md)。共享来源跨尺度重复时，查[跨尺度来源打包](references/cross-scale-source-packing.md)，按每个来源的实际质量核对总费用。
 

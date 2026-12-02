@@ -1,0 +1,17 @@
+{
+  "mode": "sondow_local_sylvester_image",
+  "n": 3,
+  "H": [1, -2, 1],
+  "exact_lift": true,
+  "expected": {
+    "H_at_1": 0,
+    "forced_large_prime_part_of_weight_common_denominator": 1,
+    "exact_lift": {
+      "performed": true,
+      "weight_common_denominator": 72,
+      "weight_common_denominator_large_prime_part": 1,
+      "sylvester_resultant": "-10800",
+      "determinant_matches_resultant_formula": true
+    }
+  }
+}

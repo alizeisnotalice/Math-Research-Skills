@@ -30,6 +30,10 @@
 - 依赖。The numerical step counts and universal correctness claim depend on the exact Lean 4 implementation, evaluator and checked proof objects, rather than on a mathematical derivation recoverable from the PDF text alone.
 - 有限齐次整数位宽证明与 Python 精确回放已复核。Lean 性能主张留待独立重放。 [定宽打包的非负递推](../../math-l23-packed-nonnegative-recurrences/SKILL.md)
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-l23-packed-nonnegative-recurrences@aa51e14e604cb6f7712b760781c54b80913fdecb8366f0804eef91a4ae8e3056。
+- 处置依据。The recovered 16-page author PDF was SHA-256 rehashed exactly. Physical pp. 4–6 were read for equations (8)–(9), the no-carry condition, and Proposition 2/Corollary 3. Exact Python replay of the installed checker gave n=5: 7, n=36: 17977, n=100: 190569292, with 11,462 exact field comparisons; its insufficient-width fixture caused corruption as required. This is a finite arithmetic replay, not a Lean replay.
+
 ### Exact rational certificates and a Lean formalization of the eleven-variable Vasc inequality
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。11 页。SHA-256 为 `0f2724a10778fbb1472cd9633914297a841ffe96a290fd8c0892517841c3444a`。 [发布入口](https://mechmath.github.io/publication/vasc-n11/)
@@ -60,6 +64,10 @@
 - 本次依据。The manuscript gives precise rank-two freely reduced, ordered Andrews--Curtis move semantics. An exact finite trace checker now verifies every move and the reverse trace, with fixed positive traces and a swapped-target rejection replayed。定位。physical pp. 1--5 (ordered target, free reduction, move set, verification discipline, and bounded/priority distinction)。全卷 18 页。后续条件。The paper's pool measurements, records, state counts, and bounded non-existence statement still require a pinned pool snapshot, reference verifier, move trace/frontier data, and complete search log. The finite checker certifies none of those claims。
 - 已采用构件。物理页 1, 2, 3, 4, 5。Exact finite replay of a caller-supplied rank-two Andrews--Curtis trace using free reduction, right multiplication, and single-generator conjugation, including reverse replay and ordered target. It is not a pool search, a reference-verifier replacement, or a proof of any unbounded/non-existence claim. [方法说明](../../math-free-group-presentation-traces/references/thakur-ac-trace-contract.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-free-group-presentation-traces@24679a81a508c8688b22921bf66bcb23d5442203ab6d0d50cade39a8cfeeafcb。
+- 处置依据。The recovered 18-page author PDF was SHA-256 rehashed exactly and pp. 1–5 were read for the ordered move setting and bounded-search distinction. The installed exact trace checker certified the supplied right-multiplication trace from [x,xy] to [x,y] in 3 moves and rejected the swapped ordered target. The pool data, search measurements, verifier snapshots, and all bounded-search claims were not replayed.
+
 ### The Verdict Is Free: A Saturated Benchmark for Equational Implication, and What It Leaves to Prove
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。11 页。SHA-256 为 `fb6e073a70ca63d3a9feb5d13b6e841f2623465610d80ec0e9dc672a990d4fb7`。 [发布入口](https://github.com/Amey-Thakur/SAIR-FOUNDATION-FOR-SCIENCE-AND-AI-RESEARCH/blob/main/papers/IV-equational-distillation.pdf)
@@ -72,6 +80,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。Proposition 1 has a self-contained two-substitution proof. The finite checker first verifies the supplied universal magma identity and then verifies the resulting constancy for every assignment.。定位。Physical pp. 3--5 define accepted certificates and state and prove Proposition 1.。全卷 11 页。后续条件。The source's benchmark counts and Lean-certificate coverage still require the pinned ETP dataset, harness and judge.。
 - 已采用构件。物理页 4, 5。A finite magma checker for the constancy consequence of an already verified universally quantified identity. It does not prove Lean certificate acceptance or benchmark coverage. [方法说明](../../math-l05-csp-sat-smt-encoding/references/one-occurrence-constancy-rewrite.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。The recovered 11-page author PDF was SHA-256 rehashed exactly and physical pp. 3–5 were read for Proposition 1 and the certificate-stage boundary. The exact finite checker accepted its positive 2-element magma fixture with two fixed-other-variable assignments and rejected the invalid one-occurrence premise. No ETP dataset, custom harness, or Lean judge was run.
 
 ## 数论、特殊函数与丢番图逼近
 
@@ -205,6 +217,10 @@
 - 本次依据。The finite 3x-1 exact-word decoder is a printed elementary lemma with an exact integer recurrence replay. It is kept strictly separate from the paper's density and 3x+1 claims。定位。Physical p. 4 (S_- notation, A(w), B_w, affine identity) and p. 6 (Lemma 3.1 decoding proof)。全卷 15 页。后续条件。None for a supplied finite root and word; predecessor-density, Conjecture A, and growth-exponent assertions still require the imported weighted inverse-path and formalization chain。
 - 已采用构件。物理页 4, 6。Verify a supplied finite positive-odd 3x-1 word, not any density or 3x+1 theorem. [方法说明](../../math-syracuse-exact-words/references/syracuse-decoding.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-syracuse-exact-words@7427ce5b076b41fe8f5d888eb6d905e6bc5d35a4521fe23e5b079b4da5ef7b14。
+- 处置依据。The recovered 15-page author PDF was SHA-256 rehashed exactly and physical p. 4 plus Lemma 3.1 on p. 6 were read. Exact integer replay with root 1 and word [3,1] returned source 3, orbit [3,1,1], and affine offset 11 while checking each valuation. The manuscript's imported theorem, inverse-history bounds, density claim, Lean claim, and 3x+1 consequence remain outside this receipt.
+
 ### An irrationality measure for Catalan’s constant
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。64 页。SHA-256 为 `b283e8c7f3b5ca61695e40c8a0ca7862765959d25502c3d0ea4d1645de1df97a`。 [发布入口](https://github.com/slitsey/catalan-irrationality-measure/tree/main/paper)
@@ -226,6 +242,10 @@
 - 本次依据。Physical pp. 5–8 give a self-contained finite iid product-law calculation: exact supplied cycle-type laws determine the Hellinger affinity and two Bayes-error bounds. The adopted tool exposes that calculation only and never turns finite selected-prime factorizations into certified iid samples or Galois-group labels.。定位。Physical pp. 5–8, Definition 1, Definition 2, Proposition 1 and Corollary 2; p. 9 states the finite-prime iid/profile limitations.。全卷 16 页。后续条件。For a finite-prime Galois-group conclusion, independently provide exact profiles, a justified sampling model for the chosen primes, and a separate identification certificate.。
 - 已采用构件。物理页 5, 6, 7, 8, 9。Exact Hellinger affinity and Bayes-error bounds for two caller-supplied finite iid cycle-type laws. The tool does not certify finite-prime Chebotarev sampling, group profiles, or Galois-group identification. [方法说明](../../math-cycle-type-likelihood-bounds/references/chebotarev-cycle-likelihood-scope.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-cycle-type-likelihood-bounds@7494556bea6144fc6a7fc54a224cf6e20bcebc9791bfc72d7e19a35999118a4e。
+- 处置依据。The recovered 16-page author PDF was SHA-256 rehashed exactly and physical pp. 5–9 were read for Definitions 1–2, Proposition 1, Corollary 2, and the finite-prime caveat. The exact profile checker returned affinity 1 and both error bounds 1/2 for identical supplied laws, and affinity (sqrt(2)+sqrt(6))/4 with lower 1/2−sqrt(38−15sqrt(3))/16 and upper (sqrt(2)+sqrt(6))^3/128 for its different-law fixture. No factorization corpus, group profile, or selected-prime iid assertion was used.
+
 ### Exact Zero Detection and Compact Arithmetic Realizations for the Riemann Xi Function
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。208 页。SHA-256 为 `5c6d8d3e070a56576ef938c2dcfe47a7e2a8a1c6ed429612eac503b5a30ee04d`。 [发布入口](https://github.com/LeonardSEO/riemann-xi-zero-detection/blob/v1.0.0/paper/paper.pdf)
@@ -242,6 +262,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。The manuscript contains a self-contained finite mesh-to-polynomial gate (Theorem 12 and Corollary 13) for its theta defect, distinct from its unresolved global positivity claim. A nearby public primary degree-10 Arb certificate was pinned by commit and actually replayed; it passed its endpoint-moment, rational-comparison, and finite-radius assertions, while its scope was retained。定位。physical pp. 15--17 (Theorem 12, Corollary 13, and the explicitly missing global step); separate pinned public degree-10 certificate recorded in the adopted reference。全卷 208 页。后续条件。To certify a concrete Xi/theta rectangle beyond the replayed degree-10 radius, supply certified endpoint moment envelopes, A_0 lower bounds, tail and mesh constants, and exact cover data. Global strip positivity and RH remain unproved。
 - 已采用构件。物理页 15, 16, 17。Conditional finite positivity workflow for the source normalized theta defect only after supplied certified endpoint envelopes, A_0 lower bounds, tail/mesh errors, and exact cell cover. It proves neither global positivity nor RH. [方法说明](../../math-xi-theta-finite-certificates/references/van-hemert-theta-mesh-gate.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-xi-theta-finite-certificates@0c1734aabc06183d205e9b5c695460f4f77a12aae17515fb0ca606205f5c7be6。
+- 处置依据。已对固定 GitHub commit 03e54ac535f5419a05f82f9ff0a4c04856e41f2e 的本地 PDF 重算 SHA-256，完全一致。实际阅读 pp.15–17：Theorem 12 的 P_m,I 下界与误差门、Corollary 13 的正裕量穷尽，以及 §8 明说全局正性仍缺失。首页虽有更强作者声称，未将其采纳为已证明结论。
 
 ### Hanna's OEIS congruence conjectures: eleven proved, three more resolved
 
@@ -288,6 +312,10 @@
 - 复核记录。2026-11-26T20:37:23+08:00。adopted-local。component。
 - 本次依据。The addendum's Mellin-contour/Plancherel step is a distinct conditional transfer from a caller-supplied continuation and L2 boundary value to an endpoint energy bound. It is usable without accepting the external P(a) premise or the manuscript's RH attribution。定位。physical pp. 1--2 (Theorem 1, contour shift, and Hilbert-space Plancherel step)。全卷 3 页。后续条件。For a concrete source, independently establish the Mellin continuation, equality with the original projected source, and L2 boundary norm on Re z=b. The addendum's P(a), one-sided interval lemma, and imported FB identities remain external dependencies。
 - 已采用构件。物理页 1, 2。Conditional only: when the exact fixed-band source, a continuation to Re z=b, equality to the original source, and an L2 boundary value are supplied, transfer them to the source's endpoint energy O(Y^(2b)) bound. It neither proves P(a), a zero-free region, nor RH. [方法说明](../../math-zeta-arithmetic-estimates/references/van-hemert-fixed-band-mellin-transfer.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-zeta-arithmetic-estimates@62bc7a6afac976e7659a2b67a6eaa859353389b0f70203ac68944ad82cef556b。
+- 处置依据。已重算固定 GitHub PDF 的 SHA-256，完全一致。pp.1–2 明确把 P(a)、单侧区间引理和 FB1–FB4 等作为输入；因此只保留条件性 Mellin–Plancherel 步骤，不声称该文证明 P(a)、零自由半平面、任意源的界或 RH。未提供可独立运行的有限证书。
 
 ### On some positivity properties of the Riemann Xi function
 
@@ -353,6 +381,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。The source states an explicit exact rational finite-cell evaluation of its compact variational functional. A checker now verifies caller-supplied normalized even step data and returns only the resulting lower bound p(C)>=2-Q。定位。Physical p. 2, equation (1.3), and p. 43, Lemma 7.1 and Proposition 7.3 finite-cell formula。全卷 74 页。后续条件。None for the finite functional evaluation; the manuscript's family-zero proportions require its separate large-sieve, form-factor, and limiting arguments。
 - 已采用构件。物理页 2, 43。Exact evaluation for supplied rational normalized step data, not variational optimization or zero-density claims. [方法说明](../../math-l03-rational-and-interval-certificates/references/dirichlet-step-variational-certificate.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。已重算固定 GitHub PDF 的 SHA-256，完全一致。pp.2–3 将大筛/Toeplitz 与加权 Farey 路线分开陈述；p.43 给出 C 依赖的 Q_{F_C} 和有限步函数接口。故采纳范围限于精确有限求值；Lean、辅助程序、Toeplitz-majorant、大筛、form-factor 与极限论证均未重放。
 
 ### Some positivity properties of Riemann Xi under smoothing
 
@@ -454,6 +486,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The working draft explicitly disclaims a complete proof of its main inequality (M), but it supplies a self-contained proof of the narrow one-sided Mellin transfer from a smoothed prime-power upper bound on arbitrarily large full intervals to zero exclusion. That transfer is reusable and is kept independent of the unproved RH route.。定位。physical pp. 5--7 define G and F and state the one-sided criteria; pp. 30--31 give the differentiated-kernel proof on intervals; pp. 1--3 and 193--208 state that (M) and the hypotheses remain unproved in the draft。全卷 265 页。后续条件。For any use, provide the exact Mellin identity, pole accounting, and a rigorously uniform interval upper bound in the stated normalization. The broader RH claim still requires a pinned Lean build and verification of all thirteen hypotheses and their external sources.。
 - 已采用构件。物理页 5, 6, 7, 30, 31。Scoped reference only: transfer a supplied uniform upper bound for the stated smoothed prime-power remainder on arbitrarily large full intervals to a zeta zero-exclusion half-plane. It does not prove the draft's inequality (M), the thirteen hypotheses, or RH. [方法说明](../../math-openai-arithmetic-determinants/references/rubinstein-one-sided-mellin-interval.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-statement-rechecked。math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
+- 处置依据。The exact University of Waterloo version-2 working draft was rehashed and read at physical pp. 5–7 and 30–31. This is not a formally published source: its primary host labels it a working draft, and the separately indexed Hexagon v1 is not byte-identical to this v2 file. The stated one-sided Mellin/long-interval transfer was read, but no finite executable check was run in this recovery. The document explicitly leaves (M), thirteen hypotheses, and the broader RH route unproved.
 
 ## 图论、组合概率与离散结构
 
@@ -850,12 +886,20 @@
 - 本次依据。固定 v1 第 8 节的 Lemmas 8.1–8.2、Proposition 8.3 与 Theorem 8.4 说明应核对完整 Stern–Brocot 列表上的 presilting 证书。有限 A2 例重算两个 Hom 维数 1、0，以及唯一中介向量 (1,-1) 的自 Ext 障碍为零。一般 rank-two 结论的其他前提和外部依赖持续列在来源卡。 [调用条件与 A2 样例](../../math-l17-filtered-linear-algebra-certificates/references/enomoto-e-finite-rank-two.md)
 - 已采用构件。A2 例的有理路径代数与局部 presilting 核验。 [A2 样例](../../math-l17-filtered-linear-algebra-certificates/references/enomoto-e-finite-rank-two.md)
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-l17-filtered-linear-algebra-certificates@98e41a3427305f2b2aa464ac453acab0f2374281b3460167dc18f54aeac901a9。
+- 处置依据。Published Hexagon 2611.01059v1 PDF hash matched the indexed source. Actual exact replay: `python -B scripts/check_enomoto_a2_rank_two.py` returned Hom(P2,P1)=1, Hom(P1,P2)=0, the sole mediant (1,-1), boundary rank 1, e(Z,Z)=0, and finite fan upper bound 5. Scope is only this Q A2 witness, not the general rank-two conclusion.
+
 ### An extriangulated category with no triangulated embedding
 
 - 来源与本机版本。Haruhisa Enomoto。Hexagon 2611.00805v2。13 页。SHA-256 为 `8ea4a5986f14dd2be2a975c33ba6895149c8d08f85bc0a23ceed834cb437d153`。 [作者题录](https://haruhisa-enomoto.github.io/papers/extriangulated-no-triangulated-embedding/) · [固定版本](https://hexagonmath.org/2611.00805v2)
 - 复核记录。2026-11-30T16:44:00+08:00。adopted-local。component。
 - 本次依据。核对物理页 2–3 的 Theorem B，并对有限逆链投影独立给出逐项提升证明。核验器以有理消元检查给定有限链的转移秩、逆极限维数和投影秩。序数标记的无限系统及外三角嵌入的范畴论结论各有额外依赖。
 - 已采用构件。三项有理链的逆极限维数为 3，投影秩为 1、2、3。强制满射的模式拒绝反例。 [有限逆系统投影](../../math-cohomological-transfer/references/enomoto-inverse-system-projection.md)
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-cohomological-transfer@604c1f0293f5db998e7f8bb44972f33afa9d7a6e7c2cadc14942171addeb7f64。
+- 处置依据。Published Hexagon 2611.00805v2 PDF hash matched the indexed source. Actual exact replay: `python -B scripts/check_inverse_limit_projections.py examples/enomoto-finite-chain-positive.json` returned dimensions (1,2,3), map ranks (1,2), inverse-limit dimension 3, projection ranks (1,2,3), and all projections surjective. Scope is only this finite rational-chain computation, excluding ordinal/infinite and categorical embedding conclusions.
 
 ### A Koteljanskii inequality for permanents
 
@@ -1615,6 +1659,10 @@
 - 本次依据。Rehashed local v12 (82 physical pages). Adopt only the printed algebraic group-ring quotient as a caller-premise workflow: it makes the input ideal, count Q_k(m), and required full matching family explicit. The author’s public repository contains the cited Lean project, but this review did not pin or build it; no topological or integral-Hodge conclusion is adopted。定位。pp. 1–4, 45–50, 63–66, 70, 78–82。全卷 82 页。后续条件。For a proof-level use, pin and build the Lean project and independently discharge the external Degtyarev–Shimada/Pham bridge; otherwise require the exact quotient theorem as a caller-certified premise。
 - 已采用构件。物理页 1, 2, 3, 4, 45, 46, 47, 48, 49, 50, 63, 64, 65, 66, 70。Treat the source's theorem as a caller-certified algebraic quotient premise only after the supplied R, full matching family, generators psi_J, and Q_k(m) have been matched to its definitions. Deductions from those already supplied data are conditional; do not infer the topological bridge or any integral-Hodge conclusion. [方法说明](../../math-fermat-hodge-lattice-quotients/references/chaise-longue-algebraic-quotient.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-fermat-hodge-lattice-quotients@97b977e068c5afa11d2e1c42969440cd2c7f7a0579b03cb8aa07a4910c35c1a9。
+- 处置依据。已重算本地固定 GitHub PDF SHA-256，完全一致。pp.1–4 区分 Main Theorem′ 的代数商与依赖 Pham/Degtyarev–Shimada 的几何转移；p.63 仅报告作者自身审阅/验证叙述。尚未固定、构建或比对公开 Lean 项目，故不采纳任何机器验证或几何后果。
+
 ### The Coordinate Pythagorean Theorem from Planar Isotropy (distinct historical manuscript)
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。5 页。SHA-256 为 `686bb766e138173770a9dded1923efb369db3528bfd6e11751642485ff6c3de5`。 [发布入口](https://github.com/alexodas/pythagorean-isotropy-lean/blob/64c8ea3ef05d621814bc6460223f1f14d208f543/manuscript/pythagorean_isotropy_ai_disclosure.pdf)
@@ -1641,6 +1689,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。Rehashed local v2 (16 physical pages). Adopt its short lattice-to-group-ring discriminant-quotient derivation only under its displayed homology, character-ideal, unimodularity, primitivity, nondegeneracy, and standard-class hypotheses. The paper itself explicitly identifies the Pham/Looijenga, Hodge-character, Degtyarev–Shimada, and BRR dependencies; unrefereed global claims are excluded。定位。pp. 1–6, 10, 16。全卷 16 页。后续条件。For an unconditional Fermat statement, verify the cited Pham/Looijenga and Hodge-character inputs; for the all-prime equality in Theorem 3 also verify BRR Proposition 2.12。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6, 10, 16。Derive the displayed Hdg(X)^vee/Hdg(X) group-ring quotient only from caller-supplied and checked lattice and character-ideal premises. This conditional deduction does not adopt the source's unverified global hypotheses; optional prime-discriminant formulas retain their stated dependencies. [方法说明](../../math-fermat-hodge-lattice-quotients/references/watermark-lattice-quotient.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-fermat-hodge-lattice-quotients@97b977e068c5afa11d2e1c42969440cd2c7f7a0579b03cb8aa07a4910c35c1a9。
+- 处置依据。已重算本地固定 GitHub PDF SHA-256，完全一致。pp.1–3 给出群环/字符理想推导与假设；p.2 明列 Pham/Looijenga、Hodge-character、Degtyarev–Shimada、BRR 依赖；p.10 的说明不替代这些前提。作者稿未同行评审，未重放其 Lean/计算日志或 BRR 输入，故保留为条件接口。
 
 ### The discrete quantitative Helly number for five common lattice points
 
@@ -1694,6 +1746,10 @@
 - 本次依据。The stamped Hexagon copy agrees in extracted text after removing its exact stamp and normalizing whitespace. The same displayed three-bit identity was checked in 4096 MATLAB cases at the bound publication artifact。定位。Physical p. 9 (12), pp. 16–17 (28)–(31), Eight.Signs; Wave 13 text comparison。全卷 49 页。后续条件。Audit the general factorization, the recursion and cost model, and the paper-to-formal bridge. Check the exact Lean 4.33.1 proof and axioms before relying on larger results。
 - 已采用构件。物理页 9, 16, 17。Three-bit eight-square signs only. General factorization, recursion and all ETH/SAT complexity conclusions need separate verification. [方法说明](../../math-discrete-proof-transfer/references/eight-square-sign-rule.md)。
 
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。Published Hexagon 2610.00577v1 PDF hash matched the indexed source. Actual MATLAB replay of `scripts/check_eight_square_signs.m` enumerated 4096 settings: support 512, diagonal 64, cancellation 448, failures 0. Scope is only the displayed three-bit eight-square signs identity, excluding factorization, recursion, and ETH/SAT conclusions.
+
 ### VP is not equal to VNP
 
 - 来源与本机版本。Anthropic 官方。Anthropic research preprint; formalization reported by publisher。70 页。SHA-256 为 `e6de6806c7fd939ff536451951b0c44231b3ad1b6148bdb33fcc4e3143268b88`。 [发布入口](https://hexagonmath.org/2611.00954v1)
@@ -1716,6 +1772,10 @@
 - 复核记录。2026-11-26T21:34:47+08:00。adopted-local。component。
 - 本次依据。The distinct stamped PDF has the same extracted text on all 70 physical pages after whitespace normalization and deletion of its exact p. 1 stamp. PDFium independently found the same ordered body glyphs on all pages, with box differences below 0.46 points. The Ryser formula span on p. 60 matches exactly after whitespace normalization. The exposure is limited to that independently verified identity。定位。Physical pp. 4 and 60 (Corollary L.3); completed 70-page text and glyph comparisons。全卷 70 页。后续条件。For the main circuit theorem, audit its field and circuit quantifiers and replay the pinned formal project. Preserve the two distinct PDF byte identities。
 - 已采用构件。物理页 4, 60。Exact unweighted permanent identity and bounded coefficient replay, verified directly in this separate PDF. Main theorem and Lean replay have independent prerequisites. [方法说明](../../math-cycle-weighted-permanent/references/ryser-coefficient-cancellation.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-component-rechecked。math-cycle-weighted-permanent@81947422cdbd19feb5e5d9d8b176c0cda3b1827182435d13857a751df79d1735。
+- 处置依据。Published Hexagon 2611.00954v1 PDF hash matched the indexed source. Actual exact replay of `scripts/replay_ryser_coefficients.py` checked the unweighted Ryser expansion for n=1,2,3,4; at n=4, 24 permutation monomials survived from 256 row choices. Scope is only this bounded polynomial identity. It neither proves nor asserts VP is not equal to VNP, and it does not replay Lean.
 
 ### Place Value, Not Position: Length Generalisation Limits in Neural Modular Arithmetic
 
@@ -1759,3 +1819,7 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。Theorem 2 is a separately stated analytic certification transfer: a genuinely feasible g in the defined class A-bar yields a gap bound. This usable conditional interface does not rely on the missing interval-attainment implementation。定位。physical pp. 5, 9, 13--14 (definitions and Theorem 2); pp. 50--56 (separate computer-assisted attainment context); pp. 120--123 (unreplayed interval table)。全卷 131 页。后续条件。For a concrete CFT bound, independently certify c>=40, all source admissibility conditions, g in A-bar, the global half-line sign, and strict vacuum sign. Pin/replay appendix-H data before claiming the paper's explicit attaining functional or slope。
 - 已采用构件。物理页 5, 9, 13, 14, 50, 51, 52, 53, 54, 55, 56。If c>=40, g is in the paper's A-bar class, g(t)>=0 globally on [T,infinity), g_vac>0, and the spectrum has the source admissibility conditions, then conclude Delta_1<T+(c-1)/12. No explicit functional, slope, numerical constant, or grid-only sign test is adopted. [方法说明](../../math-modular-bootstrap-certification/references/anthropic-spinless-bootstrap-certification.md)。
+
+- 复核记录。2026-12-02T19:04:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T19:04:19+08:00。adopted-statement-rechecked。math-modular-bootstrap-certification@a89ad2350f66dae5e7af958ec60c27ca1d8cf4c9e97ba8fa13ebc27177e66142。
+- 处置依据。Published Hexagon 2611.00174v1 PDF hash matched the indexed source. No installed finite replay exists for the functional-class transfer. Actual source reading was limited to physical pp. 5, 9, 13--14 and 50--56: these state Theorem 2 conditionally for c>=40, g in A-bar, global g(t)>=0 for t>=T, g_vac>0, and an admissible spectrum. This is a source-statement record only; it does not certify an explicit functional, interval bounds, constants, or attainment claim.
