@@ -47,6 +47,26 @@ class InstallationTests(unittest.TestCase):
         self.assertFalse((self.repo/'.local').exists())
         self.assertFalse((self.target/'demo-math/references').exists())
 
+    def test_local_bytecode_is_outside_the_install_manifest(self):
+        relative = Path('scripts/__pycache__/generated.cpython-313.pyc')
+        source = self.repo / 'skills/demo-math' / relative
+        source.parent.mkdir(parents=True)
+        source.write_bytes(b'local bytecode')
+        self.assertEqual(self.call('--apply')['changed_files'], 2)
+        self.assertFalse((self.target / 'demo-math' / relative).exists())
+
+        manifest = self.repo / 'catalog/skill-files.json'
+        rows = json.loads(manifest.read_text())
+        rows['files'].append({
+            'path': str(source.relative_to(self.repo)),
+            'sha256': hashlib.sha256(source.read_bytes()).hexdigest(),
+            'bytes': source.stat().st_size,
+            'mode': 0o644,
+        })
+        manifest.write_text(json.dumps(rows))
+        error = self.call(expect=2)
+        self.assertIn('does not match the actual public files', error['error'])
+
     def test_backup_restore_and_preserve_evidence(self):
         result=self.call('--apply')
         journal=Path(result['journal'])

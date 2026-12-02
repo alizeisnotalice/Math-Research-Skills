@@ -373,6 +373,10 @@
 - 复核处置。2026-12-02T14:25:20+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3。
 - 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:44:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T14:44:09+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
+- 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
+
 ### 24 · Legendre modified moments for Euler's constant
 
 - 版本与身份。Local author manuscript dated 25 Jun 2007. Primary publication verified: Marc Prévost, Journal of Computational and Applied Mathematics 219(2) (1 Oct 2008), 484–492, DOI 10.1016/j.cam.2007.09.015. SHA-256 为 `daf112a9a9a8f9e6f25e9e9cb04fce8f2356c10644654b90ce411ca8c864af56`。
@@ -496,6 +500,10 @@
 - 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3。
 - 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T14:44:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:44:09+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
+- 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
 
 ### 42 · Rational approximations for values of the digamma function and a denominators conjecture
 

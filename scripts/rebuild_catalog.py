@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import re
 import yaml
-from skill_common import digest, write_json
+from skill_common import digest, public_skill_files, write_json
 
 ROOT = Path(__file__).resolve().parents[1]
 ALIASES = {'mathematica-research':'mathematica-math',
@@ -339,7 +339,7 @@ def main():
     (ROOT / 'skills/math-research/references/research-specialists.md').write_text('\n'.join(specialists) + '\n')
     files = [{'path':str(p.relative_to(ROOT)),'sha256':digest(p),'bytes':p.stat().st_size,
               'mode':0o755 if p.stat().st_mode & 0o111 else 0o644}
-             for p in sorted((ROOT/'skills').rglob('*')) if p.is_file()]
+             for p in sorted(public_skill_files(ROOT))]
     write_json(ROOT/'catalog/skill-files.json',{'schema_version':1,'files':files})
     print(json.dumps({'skills':len(skills),'files':len(files),'counts':counts},ensure_ascii=False))
 

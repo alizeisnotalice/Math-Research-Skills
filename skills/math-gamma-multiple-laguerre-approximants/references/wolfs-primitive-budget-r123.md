@@ -53,3 +53,32 @@ values a98d871092018086ffcaf37c0940e3bb6c83287e2a954759f64395e81eae3ead,
 4643edff3c364d67bbe29261eb4d129c68e36f6f1550963318d9eade015597e9,
 f203ffb33bee4be6d1cd20345a537ad67395e3ffcd850b833fb351502f4294b3,
 and 9fd70701eda48e8dcb2477658809b14bcbf05ae663c697b176a3d117641ad43e.
+
+## The least lift of a reduced slope
+
+Given a reduced \(p/q\), \(q>0\), set \(w=\gcd(G,q)\) and
+\(h=\gcd(H,(Gp-Sq)/w)\). Lifting the first coordinate forces
+\(k=(q/w)i\). The second coordinate requires \(H\mid i(Gp-Sq)/w\).
+Thus the least lift has
+\[
+k_{\min}=(q/w)(H/h),\qquad \ell=(Gp-Sq)/(wh).
+\]
+It is admitted exactly when \(k_{\min}<Z\). Equality is outside the
+strict budget. Use the three input fields `HNF`, `B` and
+`H_factorisation`. An existing candidate example also works as a budget
+input.
+
+~~~sh
+python3 -B scripts/check_wolfs_primitive_budget.py \
+  --input examples/wolfs-primitive-budget-n16.json --slope 127/220
+~~~
+
+For the \(n=16\) bounded-search winner, \(k_{\min}=218400\) and
+\(Z=2402400\). In this same lattice slope zero first lifts at \(k=Z\).
+For an admitted slope, there is an eligible prime dividing \(h\). At
+each such prime \(r\), its valuation in \(q\) equals its valuation in
+\(G\), since \(S\) is a local unit and \(p/q\) is reduced. Proving
+nonvanishing across indices requires a further argument.
+
+The local source is the R124 least-lift derivation, proof SHA-256
+`c0604ef347562bbe2f22fcea7f148726e577de0bfb8adee4ae9805833e6695df`.

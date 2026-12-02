@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Audit a finite primitive HNF prime-power budget for a Wolfs jet output."""
+"""Audit a primitive Wolfs jet lattice budget or find a slope’s least lift."""
 from __future__ import annotations
 import argparse
 from fractions import Fraction
@@ -39,8 +39,8 @@ def valuation(value: int, divisor: int) -> int:
     return result
 
 def factorisation(raw: Any, H: int) -> list[tuple[int, int]]:
-    if not isinstance(raw, list) or not raw:
-        raise ValueError("H_factorisation must be a nonempty list")
+    if not isinstance(raw, list):
+        raise ValueError("H_factorisation must be a list")
     result, product, previous = [], 1, 1
     for index, entry in enumerate(raw):
         if not isinstance(entry, dict) or set(entry) != {"p", "e"}:
@@ -56,11 +56,13 @@ def factorisation(raw: Any, H: int) -> list[tuple[int, int]]:
         raise ValueError("H_factorisation does not multiply to H")
     return result
 
-def parse(raw: Any):
-    allowed = {"HNF", "B", "H_factorisation", "candidate", "reference", "expected"}
-    required = {"HNF", "B", "H_factorisation", "candidate", "reference"}
-    if not isinstance(raw, dict) or not required <= raw.keys() <= allowed:
-        raise ValueError("input fields are HNF, B, H_factorisation, candidate, reference, and optional expected")
+BUDGET_FIELDS = {"HNF", "B", "H_factorisation"}
+CANDIDATE_FIELDS = BUDGET_FIELDS | {"candidate", "reference"}
+
+
+def parse_budget(raw: Any) -> tuple[int, int, int, int, list[tuple[int, int]]]:
+    if not isinstance(raw, dict) or not BUDGET_FIELDS <= raw.keys() <= CANDIDATE_FIELDS | {"expected"}:
+        raise ValueError("input needs HNF, B, H_factorisation and can include candidate, reference, expected")
     hnf = raw["HNF"]
     if not isinstance(hnf, dict) or set(hnf) != {"G", "H", "S"}:
         raise ValueError("HNF must contain exactly G, H, and S")
@@ -68,6 +70,23 @@ def parse(raw: Any):
     B = integer(raw["B"], "B", positive=True)
     if gcd(gcd(G, H), S) != 1:
         raise ValueError("HNF must be primitive: gcd(G,H,S)=1")
+    return G, H, S, B, factorisation(raw["H_factorisation"], H)
+
+
+def prime_power_budget(G: int, S: int, B: int, factors: list[tuple[int, int]]):
+    eligible = [(p, e) for p, e in factors if p ** valuation(G, p) > B]
+    if any(S % p == 0 for p, _ in eligible):
+        raise ValueError("primitive HNF has a non-unit S at an eligible prime")
+    Z = 1
+    for p, e in eligible:
+        Z *= p ** e
+    return eligible, Z
+
+
+def certificate(raw: Any) -> dict[str, Any]:
+    G, H, S, B, factors = parse_budget(raw)
+    if not CANDIDATE_FIELDS <= raw.keys():
+        raise ValueError("the candidate audit also needs candidate and reference")
     candidate = raw["candidate"]
     if not isinstance(candidate, dict) or set(candidate) != {"d", "k", "ell"}:
         raise ValueError("candidate must contain exactly d, k, and ell")
@@ -77,20 +96,11 @@ def parse(raw: Any):
     expected = raw.get("expected", {})
     if not isinstance(expected, dict):
         raise ValueError("expected must be an object")
-    return G, H, S, B, factorisation(raw["H_factorisation"], H), {"d": d, "k": k, "ell": ell}, rational(raw["reference"], "reference"), expected
-
-def certificate(raw: Any) -> dict[str, Any]:
-    G, H, S, B, factors, candidate, reference, expected = parse(raw)
-    eligible = [(p, e) for p, e in factors if p ** valuation(G, p) > B]
+    reference = rational(raw["reference"], "reference")
+    eligible, Z = prime_power_budget(G, S, B, factors)
     if not eligible:
         raise ValueError("no eligible full prime powers under this budget")
-    if any(S % p == 0 for p, _ in eligible):
-        raise ValueError("primitive HNF has a non-unit S at an eligible prime")
-    Z = 1
-    for p, e in eligible:
-        Z *= p ** e
     c = H // Z
-    d, k, ell = candidate["d"], candidate["k"], candidate["ell"]
     if Z % d or d == Z:
         raise ValueError("candidate.d must be a proper positive divisor of Z")
     if not 0 < k < Z or k % d:
@@ -122,12 +132,40 @@ def certificate(raw: Any) -> dict[str, Any]:
             raise ValueError(f"pinned field {name} did not reproduce")
     return result
 
+def slope_admission(raw: Any, slope: str) -> dict[str, Any]:
+    G, H, S, B, factors = parse_budget(raw)
+    eligible, Z = prime_power_budget(G, S, B, factors)
+    target = rational(slope, "slope")
+    p, q = target.numerator, target.denominator
+    w = gcd(G, q)
+    difference = (G * p - S * q) // w
+    h = gcd(H, difference)
+    k_min = (q // w) * (H // h)
+    ell_min = difference // h
+    scale = G * k_min // q
+    admitted = k_min < Z
+    return {
+        "status": "admitted-slope" if admitted else "outside-strict-window",
+        "reduced_slope": str(target),
+        "Z": str(Z),
+        "k_min": str(k_min),
+        "ell_at_minimal_lift": str(ell_min),
+        "minimal_pair_scale": str(scale),
+        "minimal_pair": {"Q": str(scale * q), "P": str(scale * p)},
+        "eligible_primes_dividing_local_gcd": [prime for prime, _ in eligible if h % prime == 0],
+        "strict_window": "1 <= k < Z",
+        "admitted": admitted,
+    }
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", type=Path, required=True)
+    parser.add_argument("--slope", metavar="P/Q", help="Find the least lift and test the strict k window.")
     arguments = parser.parse_args()
     try:
-        result = certificate(json.loads(arguments.input.read_text(encoding="utf-8")))
+        raw = json.loads(arguments.input.read_text(encoding="utf-8"))
+        result = certificate(raw) if arguments.slope is None else slope_admission(raw, arguments.slope)
     except (OSError, ValueError, json.JSONDecodeError) as error:
         print(json.dumps({"status": "rejected", "reason": str(error)}, ensure_ascii=False), file=sys.stderr)
         return 2

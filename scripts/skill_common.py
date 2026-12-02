@@ -40,6 +40,15 @@ def no_symlinks(root, relative):
     return candidate
 
 
+def public_skill_files(root):
+    skills = root / 'skills'
+    return (
+        path for path in skills.rglob('*')
+        if path.is_file() and path.suffix.lower() != '.pyc'
+        and '__pycache__' not in path.relative_to(skills).parts
+    )
+
+
 def load_repository(root):
     root = root.resolve()
     catalog = json.loads((root/'catalog/skills.json').read_text())
@@ -54,7 +63,7 @@ def load_repository(root):
         source = no_symlinks(root, str(relative))
         if not source.is_file() or digest(source) != item['sha256']:
             raise ValueError('source checksum mismatch: ' + str(relative))
-    actual = {str(p.relative_to(root)) for p in (root/'skills').rglob('*') if p.is_file()}
+    actual = {str(p.relative_to(root)) for p in public_skill_files(root)}
     if seen != actual:
         raise ValueError('skill-files.json does not match the actual public files; rebuild the catalog')
     return catalog, entries

@@ -356,6 +356,10 @@
 - 复核处置。2026-12-02T14:25:20+08:00。citation-only。math-tool-router@1eb4cce1ddc4c8e16bb61eefc188e3fd499b5870420e69b5e5dee293cd42b9b8。
 - 处置依据。合并 Laguerre 的重复选择入口，并为混合约束的几何证书登记独立入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:44:09+08:00。citation。citation。
+- 复核处置。2026-12-02T14:44:09+08:00。citation-only。math-tool-router@ae09ebf36d34216cf53059d730e48f6be908c2429c6137811555709bb94e52ac。
+- 处置依据。登记两指标 Laguerre 格和成功球内部的小团配对路线，保留既有计算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
 - 原件。arXiv:2604.20741。PDF 物理页 1, 2。SHA-256 fcbcc22ee7504b9e057c534c0e5fae3f3812af8548d132cd2018ce4857a20bef。
@@ -1664,6 +1668,10 @@
 - 复核处置。2026-12-02T14:25:20+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3。
 - 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:44:09+08:00。adjacent。context。
+- 复核处置。2026-12-02T14:44:09+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
+- 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
+
 ## P31 · La fonction zêta de Riemann prend une infinité de valeurs irrationnelles aux entiers impairs
 
 - 原件。arXiv:math/0008051v1 (2000)。PDF 物理页 1, 2, 3, 4。SHA-256 f9921534f4a2fc32b4579ed01e9791db3b8b2b8545f669385efd4957eaf927c6。
@@ -1753,6 +1761,10 @@
 - 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T14:25:20+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3,math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
 - 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T14:44:09+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T14:44:09+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22,math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
+- 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
 
 ## P44 · Arbeitsgemeinschaft: Arithmetic Holonomy Bounds and Applications to Irrationality
 

@@ -46,6 +46,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 多套欧式球厚团分解重用同一来源 | 用[共享纤维质量](../math-euclidean-ball-maximal/references/shared-thin-cluster-mass.md)核对每套分解占用的区间与跨分解的并集主项。 |
 | 欧式球中任意半径减半的闭球至多捕获一半质量 | 用[远源对比例](../math-euclidean-ball-maximal/references/far-source-pair-bound-r324.md)在明确的距离比例门槛下核对单球的有序源对下界。 |
 | 给定捕获球和排除球约束 | 用[混合球包围证书](../math-euclidean-ball-maximal/references/mixed-ball-envelope-r328.md)核对最优有限包络、空集判据和余维条件。 |
+| 每个成功欧式球内大部分质量由 \(H\ge2\) 个半径 \(hr\) 小球覆盖，且 \(h(2H)^{1/n}<1\) | 用[反向配对的球内覆盖](../math-euclidean-ball-maximal/references/opposite-pair-local-cover.md)取得 \(nb^2\) 型条件费用；输入未通过严格半径门槛时不要外推该界。 |
 | 指定阶数的多对数 Laurent–Padé 构造 | 用[Hankel–Padé 证书](../math-hankel-pade-certificates/SKILL.md)求正规化多项式及精确首项余量。 |
 | 分布型 OUQ 在给定支撑单元内合并原子 | 用[同分支原子合并](../math-l02-adversarial-input-search/references/ouq-supported-branch-merge.md)核对重心属于支撑及约束、目标变化。 |
 | 平面 Lipschitz 方向场的短 Hilbert 变换 | 用[短尺度方向场](../math-short-directional-hilbert/SKILL.md)检查冻结方向、单位向量、全局 Lipschitz 常数和外截断。 |

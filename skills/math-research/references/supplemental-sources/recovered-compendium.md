@@ -737,6 +737,10 @@
 - 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3。
 - 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:44:09+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:44:09+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
+- 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0615 · Quasi-periodic standing wave solutions of gravity-capillary water waves
 
 - 原件。arXiv:1602.02411v2 (2018-04-12)。PDF 物理页 1, 3, 6。SHA-256 0ababf911722327c3c45449fa7368badb7491301f29e244add9ad3b39c89c125。

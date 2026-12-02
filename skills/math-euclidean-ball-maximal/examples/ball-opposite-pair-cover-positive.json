@@ -1,0 +1,8 @@
+{
+  "dimension": 2,
+  "max_clusters": 2,
+  "relative_radius": "1/8",
+  "captured_fraction": 1,
+  "root_bits": 80,
+  "log_terms": 72
+}
