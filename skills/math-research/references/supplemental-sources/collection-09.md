@@ -41,6 +41,10 @@
 - 复核处置。2026-12-02T14:44:09+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
 - 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:30:27+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af。
+- 处置依据。从已提供的相邻和格计算双向嵌入与最近整数，核对已有有限和接口及假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## f07cf3d7f3f1 · Bounds for the weak type (1,1) constant of the centred maximal operator over squares
 
 - 原件。Tejasvi Singh Tomar，12页作者在线稿；首页标 hexagon:2611.00479v1，PDF 元数据 2026-11-15。本件哈希不同于现有索引副本；仅以本件正文核对。。PDF 物理页 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12。SHA-256 f07cf3d7f3f1980917c2bc6e7b426e900119f1cbc91c0f19e87dedaff2c4b998。

@@ -18,6 +18,10 @@
 - 已采用构件。Finite ordered dyadic intrablock maxima only: calculate exact Q_k from absolute Hermitian moments and certify the published (k+2)^2 and independently sharpened (k+1)^2 block sums. Excludes the printed complex bilinear formulation, 8L constant, covariance/Fourier corollaries, and infinite convergence.。 [math-f06-menshov-rademacher-maximal-partial-sums](../../../math-f06-menshov-rademacher-maximal-partial-sums/references/mukeru-hermitian-block-budget.md)
 - [主来源](https://doi.org/10.5802/crmath.225)
 
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。正式版 DOI 10.5802/crmath.225，359(7), 861–870，与存档 2103.09594v1 对照。重放有限 Hermitian 二进分块 Qk=1、13/36、1/16，直接界 33/4，细化界 433/144。
+
 ## Uniform Estimates for Oscillatory Integrals with Parameter-Dependent Phases
 
 - 原件 SHA-256 `34015312e4b564e013dfc5f2a4ffc6df46f2777a5d9b44a9e53b9322aa7fe167`。物理页 1, 3–5, 9–12。
@@ -33,3 +37,7 @@
 - 复核记录。2026-11-30T19:25:33+08:00。adopted-local。component。
 - 已采用构件。Exact finite FEC gate for an already solved robust-PMI moment-SOS relaxation: verifies k >= ceil(kx/2), d_G <= t <= k, exact PSD/rank equality rank(M_t)=rank(M_{t-d_G}), and source-hypothesis attestations; equal primal/dual values then invokes only Theorem 4.11's conditional optimality conclusion.。 [math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/references/robust-pmi-flat-extension.md)
 - [主来源](https://doi.org/10.1287/moor.2023.0361)
+
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。正式版 DOI 10.1287/moor.2023.0361，与 2304.12628v5 物理页 19–21 的定理 4.11 对照。重放 k=t=d_G=1、两矩阵秩均为 1、原对偶值均为 0 的给定平坦证书。

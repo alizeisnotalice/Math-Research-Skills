@@ -24,6 +24,7 @@ description: 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和�
 
 - 已有四导数输出格的 Hermite 标准形时，用[本原格的素数幂预算](references/wolfs-primitive-budget-r123.md)核对分母排除、斜率最小提升、连分数候选和实际约分。有限小形式与无穷子序列分别验收。
 - 已有两个指标的本原 HNF 时，用[两指标导数格](references/wolfs-two-index-lattice-r128.md)复算和格、连分数候选及约分后保留的素数，再检查无穷序列的非零性条件。
+- 已有相邻指标各自的和格 HNF 时，用[相邻和格的双向嵌入与舍入](references/wolfs-adjacent-lattice-embedding-r132.md)计算共同整数倍、精确最近整数及有限缺陷。
 
 - 用[共同素数筛](references/wolfs-simultaneous-sieve-r111.md)核对平方自由底数、莫比乌斯系数和各指定素数的模尾。大指标可仅用有证明的截断证书。
 - 两个精确幂次要比较实际有理逼近时，用[既约行列式](references/wolfs-power-determinants-r114.md)核对共同素数上的稳定条件，并单独记录所需的完整既约分母界。

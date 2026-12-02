@@ -1283,6 +1283,10 @@
 - 已采用构件。For a supplied finite two-row partition and one of the two specified incomparable cross-row orientations, evaluates the blocking-ideal sum and independently recounts the restricted linear extensions. It excludes higher-row shapes, arbitrary incomparable pairs, asymptotic limits, and sampling claims.。 [probability-poset-counting-sampling](../../probability-poset-counting-sampling/references/two-row-pair-order.md)
 - 采用范围。Albin Jaldevik and Jan Snellman, Poset Probability in Two-Row Partition Posets, arXiv:2501.11073v5。物理页 physical PDF pp. 14--15, Theorem 4.2。 [主来源](https://arxiv.org/abs/2501.11073)
 
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。probability-poset-counting-sampling@3564a4ef81fd65f89480c0aaf36c783f238973e9e4df184145a704ab7830b66c。
+- 处置依据。核对 arXiv:2501.11073v5 物理页 14–15 定理 4.2。对两行形状 (4,3) 用下理想动态规划独立复算合格数 4、总数 14、概率 2/7。错误的方向被拒绝。
+
 ## 2ebc46987d4f · On the Positivity of Fourier Transform of the Stretched Gaussian Function
 
 - 原件。arXiv:2403.12843v1 (19 Mar 2024)。PDF 物理页 1, 2。SHA-256 2ebc46987d4f4c8167539580ce6c8493361f7c7f089e1a16cbc258781ead7475。

@@ -251,6 +251,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。citation-only。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。citation。citation。
+- 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -683,6 +687,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
@@ -752,6 +760,10 @@
 - 复核记录。2026-12-02T14:44:09+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T14:44:09+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
 - 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af。
+- 处置依据。从已提供的相邻和格计算双向嵌入与最近整数，核对已有有限和接口及假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0615 · Quasi-periodic standing wave solutions of gravity-capillary water waves
 

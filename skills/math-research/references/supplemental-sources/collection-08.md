@@ -246,6 +246,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -367,6 +371,10 @@
 - 复核记录。2026-12-02T15:30:32+08:00。citation。citation。
 - 复核处置。2026-12-02T15:30:32+08:00。citation-only。math-tool-router@8679a640287f4a12ef1d06ccf54ae178ca55f5b4e75105f01745658e5f8d9da7。
 - 处置依据。登记共同舍入及无上截断搬运入口并保留其余方法。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。citation。citation。
+- 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-tool-router@eb3d18b55cb0e3941f88edbdb5d82b8476713b35ffe94601035c4165fe9b80ae。
+- 处置依据。核对相邻 Laguerre 和格、球伙伴环带的直接入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -671,6 +679,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
 - 原件。preprint, local text cites arXiv:2611.00703 context。PDF 物理页 1, 2。SHA-256 d567cc1c0acea2b8f0962019e7253747825f14b772731384bd6c7ca78d68fdc2。
@@ -868,6 +880,10 @@
 - 复核记录。2026-12-02T15:30:32+08:00。citation。citation。
 - 复核处置。2026-12-02T15:30:32+08:00。citation-only。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。citation。citation。
+- 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -1223,6 +1239,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -1367,6 +1387,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。citation-only。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。citation。citation。
+- 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1498,6 +1522,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。adjacent-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1626,6 +1654,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。adjacent-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
 - 原件。arXiv:2609.15294v1 (2026-09-14)。PDF 物理页 1, 2, 3。SHA-256 8ababca8ca341314e929a25f4b89030bbafe8935356a6329349b4cbb014423f8。
@@ -1707,6 +1739,10 @@
 - 复核记录。2026-12-02T14:44:09+08:00。adjacent。context。
 - 复核处置。2026-12-02T14:44:09+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
 - 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af。
+- 处置依据。从已提供的相邻和格计算双向嵌入与最近整数，核对已有有限和接口及假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## P31 · La fonction zêta de Riemann prend une infinité de valeurs irrationnelles aux entiers impairs
 
@@ -1801,6 +1837,10 @@
 - 复核记录。2026-12-02T14:44:09+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T14:44:09+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22,math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
 - 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:30:27+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af,math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
+- 处置依据。从已提供的相邻和格计算双向嵌入与最近整数，核对已有有限和接口及假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## P44 · Arbeitsgemeinschaft: Arithmetic Holonomy Bounds and Applications to Irrationality
 
@@ -1928,3 +1968,7 @@
 - 复核记录。2026-12-02T15:30:32+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。

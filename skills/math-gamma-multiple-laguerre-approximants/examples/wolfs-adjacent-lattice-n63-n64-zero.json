@@ -1,0 +1,12 @@
+{
+  "mode": "wolfs_adjacent_lattice_embedding",
+  "method": "r132_adjacent_sum_hnf_v1",
+  "left_degree": 63,
+  "left_sum_HNF": {"G": 75463843666137591543278400, "H": 1, "S": 0},
+  "right_sum_HNF": {"G": 150927687332275183086556800, "H": 1, "S": 0},
+  "common_multiplier": 1608140446483716660486484865745583196063483878615219328458504723398393856,
+  "expected": {
+    "rounding_defect_J": "0",
+    "reduced_scale_ratio": {"u_right_over_gcd": "4", "v_left_over_gcd": "1"}
+  }
+}

@@ -17,3 +17,7 @@
 - 复核记录。2026-11-30T20:41:16+08:00。adopted-local。component。
 - 已采用构件。Published primary rehashed locally; Proposition 1's directed-path congestion certificate was checked on physical PDF pp.3--4 (printed 37--38). The exact three-state birth--death replay attains kappa=2 and gap=1/2; the nonreversible directed-cycle input is explicitly rejected.。 [probability-spectral-perturbation-certificates](../../../probability-spectral-perturbation-certificates/references/diaconis-stroock-path-bound.md)
 - [主来源](https://doi.org/10.1214/aoap/1177005980)
+
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。probability-spectral-perturbation-certificates@9fe51e6b39536ad63560453b74c3c68643692f23853056cf80fe75a84d49fdc5。
+- 处置依据。正式版 DOI 10.1214/aoap/1177005980，物理页 3–4。三状态可逆生灭链重放路径拥塞与实际谱隙 1/2，有向三环不满足细致平衡。采用范围为 Poincaré 谱隙。

@@ -16,6 +16,10 @@
 - 已采用构件。Exact rational Walsh weighted-square checker: it verifies the directly supplied FSOS identity on (Z/2)^n. It intentionally excludes the paper's numerical SDP, residual/eigenvalue bound, and rounding workflow。 [math-c03-moment-sos-certificates](../../../math-c03-moment-sos-certificates/references/finite-walsh-fourier-sos.md)
 - 采用范围。arXiv:2302.02188v1 (4 February 2023); published COCOON 2023, LNCS 14465, pp. 157-170。物理页 local physical pp. 2-6; published volume pp. 157-170。 [主来源](https://doi.org/10.1007/978-3-031-49193-1_12)
 
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
+- 处置依据。核对 arXiv:2302.02188v1 的有限群 Fourier SOS 恒等式。登记会议版 DOI 10.1007/978-3-031-49193-1_12，157–170 页。重放有理 XOR 系数与全部四个群元素，最小值 1 在编码点 1、2 取得。
+
 ## Towards Universal Convergence of Backward Error in Linear System Solvers
 
 - 原件 SHA-256 `9b72dfbb79eaa866d61cc7665cfb30b114a568b61c7a31ea5861a272a0944d4c`。物理页 Definition 3.1 and Lemma 3.2, pp. 5--6; implementation reduction, pp. 13--16。

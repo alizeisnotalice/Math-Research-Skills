@@ -50,6 +50,10 @@
 - 已采用构件。For the independently checked family S~Bin(n,2/n), an even n gives an exact single-endpoint certificate against a proposed uniform E exp(W^2) bound. It records only the failure of Lemma 3.4's required bound and leaves the paper's local-limit statement on hold.。 [probability-bernoulli-extremal-orders](../../../probability-bernoulli-extremal-orders/references/standardized-bernoulli-exponential-moments.md)
 - [主来源](https://doi.org/10.1186/s13660-024-03087-4)
 
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。probability-bernoulli-extremal-orders@d9593c73d79e8a328f55855686c120d43f45dba3b6c18f22bf29bb28cd4404f3。
+- 处置依据。正式版 DOI 10.1186/s13660-024-03087-4。复算 Bin(16,1/8) 端点概率 2^-48 和标准化平方 112，概率与指数的乘积严格大于 2^64。该有限反例用于检验统一平方指数矩条件。
+
 ## The Fundamental Theorem of Weak Optimal Transport
 
 - 原件 SHA-256 `cf4106429915f4a29b6b5d433c53028694884c472785b9c70cb8c0c9cccb7553`。物理页 14–15。

@@ -17,6 +17,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 欧拉常数 γ 的无理性、严格区间或指定分母排除 | 由[欧拉常数专题](../math-euler-constant-irrationality/SKILL.md)按输入选择逼近、同余或分母证书，有理数检查用 Python。 |
 | 相邻 Bessel 中心的严格夹逼 | 用[连续中心区间](../math-euler-constant-irrationality/references/bessel-consecutive-brackets.md)验算端点、严格嵌套和区间中的最小分母。 |
 | Laguerre 既约分母、相位、稀疏幂次或导数输出格 | 用[多重 Laguerre 工作台](../math-gamma-multiple-laguerre-approximants/SKILL.md)选择有限和、模局部量、相位或本原格预算证书。 |
+| 相邻 Wolfs 指标的和格 HNF、共同倍数或最近整数缺陷 | 用[相邻和格与舍入](../math-gamma-multiple-laguerre-approximants/references/wolfs-adjacent-lattice-embedding-r132.md)精确核对两个格的包含和最近整数。 |
 | 在同一尺度比较 Euler 常数的两种取整 | 用[共同舍入](../math-euler-constant-irrationality/references/sondow-wolfs-common-rounding.md)逐项核对最近整数及模素数平方的结果。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[有限有理四次证书](../math-l21-local-to-global-lattice-certificates/references/finite-rational-quartic-workflow.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
@@ -48,6 +49,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 欧式球中任意半径减半的闭球至多捕获一半质量 | 用[远源对比例](../math-euclidean-ball-maximal/references/far-source-pair-bound-r324.md)在明确的距离比例门槛下核对单球的有序源对下界。 |
 | 给定捕获球和排除球约束 | 用[混合球包围证书](../math-euclidean-ball-maximal/references/mixed-ball-envelope-r328.md)核对最优有限包络、空集判据和余维条件。 |
 | 欧式球来源搬运且查询半径无上截断 | 用[无上截断搬运](../math-euclidean-ball-maximal/references/unbounded-transport-tail-r334.md)按精确间隙筛查并包围逐对径向尾项。 |
+| 欧式球例外观察点有单原子占临界质量超过给定比例 | 用[伙伴环带和球透镜](../math-euclidean-ball-maximal/references/atom-partner-annulus-r340.md)把给定环带质量变成单原子的外体积预算。 |
 | 每个成功欧式球内大部分质量由 \(H\ge2\) 个半径 \(hr\) 小球覆盖，且 \(h(2H)^{1/n}<1\) | 用[反向配对的球内覆盖](../math-euclidean-ball-maximal/references/opposite-pair-local-cover.md)取得 \(nb^2\) 型条件费用；输入未通过严格半径门槛时不要外推该界。 |
 | 指定阶数的多对数 Laurent–Padé 构造 | 用[Hankel–Padé 证书](../math-hankel-pade-certificates/SKILL.md)求正规化多项式及精确首项余量。 |
 | 分布型 OUQ 在给定支撑单元内合并原子 | 用[同分支原子合并](../math-l02-adversarial-input-search/references/ouq-supported-branch-merge.md)核对重心属于支撑及约束、目标变化。 |

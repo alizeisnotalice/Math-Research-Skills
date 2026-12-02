@@ -1,0 +1,8 @@
+{
+  "mode": "wolfs_adjacent_lattice_embedding",
+  "method": "r132_adjacent_sum_hnf_v1",
+  "left_degree": 15,
+  "left_sum_HNF": {"G": 2162160, "H": 3, "S": 1},
+  "right_sum_HNF": {"G": 4324320, "H": 3, "S": 2},
+  "common_multiplier": 1
+}

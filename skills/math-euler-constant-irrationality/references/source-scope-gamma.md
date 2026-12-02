@@ -128,6 +128,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。台账身份为一页摘要，实际复查用已恢复的正式八页扫描和作者勘误。核对期刊页 306–307 的 B1 式 (2)、(5)–(10)；分开记录改正式 (17) 的 B3 勘误。n=2、尾项索引 12 的 B1 严格模式实际给出有理包围，包含正级数尾界及原式误差界。 [正式版](https://doi.org/10.1090/S0025-5718-1980-0551307-4)。
 
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。沿用一页摘要与正式扫描的版本区分，重放 B1 正式版期刊页 306–307 的 n=2、尾项索引 12 有理包围。 [正式版](https://doi.org/10.1090/S0025-5718-1980-0551307-4)。
+
 ### 51 · The Euler constant: γ
 
 - 版本与身份。Local 8-page web essay, not a refereed research-paper version; PDF metadata title gamma.dvi and date 2004-04-14. No formal-paper citation claimed. SHA-256 为 `ea06221f4c4c4076a28d845aedb0713f26ddac681276d5361bd51f87d9896e3e`。
@@ -180,6 +184,10 @@
 - 依赖与状态。The preceding factorial-truncation proof and the fractional-part contradiction in physical PDF pp. 11--14, together with the stated Corollary 4.2 condition. adopted-local — exact finite rational residue generation only. It supplies neither the requisite global accumulation property nor an unconditional γ irrationality proof.
 - 已采用构件。有限阶乘截断以分治有理数加法求值。 [阶乘截断条件残数](hancl-kristensen-factorial-fractional-criterion.md)
 - 复核记录。2026-11-30T19:28:33+08:00。adopted-local。component。
+
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。核对 Hančl–Kristensen arXiv:1802.03946v1 推论 4.2。以有理数复算 n=1 和 n=2 的余数 0 与 1/35。累积点条件须另作无限序列证明。
 
 ### 06 · An Infinite Product for e^gamma via Hypergeometric Formulas for Euler's Constant, gamma
 
@@ -389,6 +397,10 @@
 - 复核处置。2026-12-02T14:44:09+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
 - 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:30:27+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af。
+- 处置依据。从已提供的相邻和格计算双向嵌入与最近整数，核对已有有限和接口及假设。此条沿用该来源既有版本、定位及数学用途。
+
 ### 24 · Legendre modified moments for Euler's constant
 
 - 版本与身份。Local author manuscript dated 25 Jun 2007. Primary publication verified: Marc Prévost, Journal of Computational and Applied Mathematics 219(2) (1 Oct 2008), 484–492, DOI 10.1016/j.cam.2007.09.015. SHA-256 为 `daf112a9a9a8f9e6f25e9e9cb04fce8f2356c10644654b90ce411ca8c864af56`。
@@ -435,6 +447,10 @@
 - 已采用构件。Exact Fraction implementation of the Bernoulli-corrected rational transform for gamma+log(a/b), with a deliberately coarse but explicit rational finite error certificate obtained from the published bounds using pi>3. It preserves gamma/log separation and makes no denominator, nonvanishing, or irrationality claim.。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/elsner-gamma-log-approximants.md)
 - 采用范围。Carsten Elsner, International Journal of Mathematics and Mathematical Sciences (2009), Article ID 626489, 22 pp., DOI 10.1155/2009/626489; local formal journal PDF。物理页 physical PDF pp. 2--3 and 6--10: Corollary 1.7, Theorem 2.4, equations (3.10)--(3.15)。 [主来源](https://doi.org/10.1155/2009/626489)
 
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。正式版 DOI 10.1155/2009/626489，推论 1.7、定理 2.4 与式 (3.10)–(3.15)。对 a=2、b=1、d=42、m=2 重放 γ+log 2 的有限逼近及严格上误差 1/144。
+
 ### 38 · Rational approximation of Euler's constant using multiple orthogonal polynomials
 
 - 版本与身份。Walter Van Assche and Thomas Wolfs, Combinatorics and Number Theory 14(2) (2025), 141–162, DOI:10.2140/cnt.2025.14.141; local source is arXiv:2404.09799v3, 2025-04-15, hash-verified (264,508 bytes). SHA-256 为 `d56423c36c73e318ae6850d1c8a36a309766db668041d9c3161500c54adf9459`。
@@ -454,6 +470,10 @@
 - 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
 - 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
 - 处置依据。核对 arXiv:2404.09799v3 与正式发表，采用 Propositions 2.2、2.5、2.6 的有限归一化。在 x=1 用 SymPy 符号微分独立核验 n=1,2,3,4,5,6,8,10,12 的两项有限和及整数清分母。在 x=3/2、n=2 运行有理点检查得到原始整数对 (399,412)，公因子为 1。本次范围为有限算术和引文。 [原文范围](https://arxiv.org/html/2404.09799v3#S2.SS2) · [正式版](https://doi.org/10.2140/cnt.2025.14.141)。
+
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af。
+- 处置依据。沿用 arXiv:2404.09799v3 的命题 2.2、2.5、2.6，重放 n=2、x=3/2 的有限整化，得原始整数对 (399,412)。 [正式版](https://doi.org/10.2140/cnt.2025.14.141)。
 
 ### 39 · Rational approximation to Euler's constant at a geometric rate of convergence
 
@@ -521,6 +541,10 @@
 - 复核处置。2026-12-02T14:44:09+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@03bc7ff9582829960602df4147260f2f87a98d1e51d74ca8fd79c20e1b975f22。
 - 处置依据。核对斜率最小提升和两指标的整数格求和，保留既有有理逼近与余项归一化。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af。
+- 处置依据。从已提供的相邻和格计算双向嵌入与最近整数，核对已有有限和接口及假设。此条沿用该来源既有版本、定位及数学用途。
+
 ### 42 · Rational approximations for values of the digamma function and a denominators conjecture
 
 - 版本与身份。Primary record checked: local file is arXiv:1004.0578v1. No formal-journal version was established in this audit. SHA-256 为 `225d48f305e7709c3b0a80c216f50ac8bdf18500c160aecfea213e57a112714b`。
@@ -530,6 +554,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。The a=0,b=1 specialization (5) supplies exact finite Aptekarev gamma coefficient pairs and is a genuine extension of the existing multiple-Laguerre workspace. The Theorem 1/Lemma 3 proof chain was read on pp. 3--4 and 8--10; its finite formula is replayed with SymPy.。定位。physical pp. 3--4, 8--10; Theorem 1, specialization (5), Lemmas 1--3; arXiv:1004.0578v1。全卷 19 页。后续条件。For general rational a,b, separately define and audit the arithmetic normalization. Any irrationality application must additionally prove denominator-cleared nonzero linear forms and smallness after the same scaling; the source's asymptotic approximation alone is insufficient.。
 - 已采用构件。物理页 3, 4, 8, 9, 10。Exact finite coefficient generation for the gamma specialization only. It does not evaluate gamma, certify an error or asymptotic, establish nonvanishing, or prove irrationality. [方法说明](../../math-gamma-multiple-laguerre-approximants/references/jacobi-laguerre-aptekarev-gamma-pairs.md)。
+
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-gamma-multiple-laguerre-approximants@c525871cf8b3563b5ed0065a2d7a93644925179c6a47090abe7ed5be5db1b9af。
+- 处置依据。核对 Hessami Pilehrood 两位作者的 arXiv:1004.0578v1 式 (5)。有限 Jacobi–Laguerre 递推在 n=0、1、2、4 的分子分母为 (0,1)、(2,3)、(31,50)、(87510,148824)，末项约分为 14585/24804。
 
 ## 相邻常数、digamma、有限类似物与 Gamma 商
 
@@ -550,6 +578,11 @@
 - 依赖与状态。The derivation of (19) uses Jensen–Franel's integral/formal series manipulations; the convergence bound is developed in local pp. 9–12. / The rational-coefficient expansion follows by a formal interchange of non-absolutely-convergent sums (p. 16), then is retained only as finite-N formula (46)–(47) with 0&lt;θ&lt;1 (p. 17). adopted-local — the m=0 finite Bernoulli endpoint pair only; its divergent formal series is never used as an infinite identity or an irrationality argument.
 - 复核记录。2026-11-30T19:47:57+08:00。adopted-local。component。
 - 已采用构件。物理页 16--17 的 \(m=0\) 有限包络：以 \(\theta_N=0,1\) 产生严格有理端点，精确回放见 [Bernoulli 包络区间](blagouchine-bernoulli-enveloping-interval.md)。
+- 调用入口。[math-euler-constant-irrationality](../SKILL.md)。
+
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。正式版 DOI 10.1016/j.jnt.2015.06.012 与勘误 10.1016/j.jnt.2016.11.002。核对存档 v4 物理页 16–17、式 (46)–(47) 有限包络，取两项重放严格区间 (23/40,1459/2520)。
 
 ### 28 · On finite analogues of Dobiński's formula and of Euler's constant via Gregory polynomials
 
@@ -691,6 +724,10 @@
 - 复核记录。2026-12-02T15:30:32+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T15:30:32+08:00。scoped-context-reviewed。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
@@ -897,6 +934,10 @@
 - 复核记录。2026-11-30T21:40:00+08:00。adopted-local。component。
 - 已采用构件。For \(r\ge0\), compute two consecutive exact partial sums as strict endpoints for \(\eta(r)\). [方法说明](gumbel-eta-alternating-interval.md)。
 
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。核对 Powers arXiv:2511.01849v7 式 (5)、(7)–(9)。一阶四项的下一项界为 1/600，重放 η(1)=γ+δ/e 的区间 (229/288,5737/7200)，排除 4/5。
+
 
 ## 素数间隙与有界整数块
 
@@ -979,3 +1020,7 @@
 - 复核记录。2026-12-02T15:30:32+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T15:30:32+08:00。dependency-rechecked。math-euler-constant-irrationality@3c1672797590d99713401d04542ba3f47848faa6d6e357ea19446a8140b693db。
 - 处置依据。登记 Sondow 与 Laguerre 的共同尺度舍入，既有局部整数和实余项条件保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:30:27+08:00。dependency-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
+- 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。

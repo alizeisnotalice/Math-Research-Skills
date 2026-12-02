@@ -998,6 +998,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。dependency-rechecked。math-euclidean-ball-maximal@bb8015743fb9c54ecd28ebb82a20874a2c5f9716f962eab6aee302df37d44fcd。
 - 处置依据。核验无上截断的搬运误差和显式尾界，既有有限半径和成功球条件保持。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:30:27+08:00。dependency-rechecked。math-euclidean-ball-maximal@85831a0185c05db782da2bda8b0c4b39a9e74a05bee189c2cf35177f1893792b。
+- 处置依据。加入单原子占优的定阈值伙伴环带条件，检查其与径向搬运的不同前提。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

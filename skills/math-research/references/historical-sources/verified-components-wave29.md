@@ -12,3 +12,7 @@
 - 复核记录。2026-12-02T15:30:32+08:00。adopted-local。component。
 - 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@bb8015743fb9c54ecd28ebb82a20874a2c5f9716f962eab6aee302df37d44fcd。
 - 处置依据。归档为 Spector–Stockdale arXiv:2609.05377v1，核对官方 v2 记录和热极大路线。实际重跑球核与热核的单尺度逐点支配，d=2、r=1、t=1/4 得 s=1、试验参数 11/4，e² 用有理区间包围。范围限定于已采用的单尺度核支配。 [官方版本](https://arxiv.org/abs/2609.05377v2)。
+
+- 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@85831a0185c05db782da2bda8b0c4b39a9e74a05bee189c2cf35177f1893792b。
+- 处置依据。沿用 arXiv:2609.05377v2 定理 1.1 的单尺度热核比较，重放 d=2、r=1、t=1/4、s=1 的帽值 11/4。 [核对版本](https://arxiv.org/abs/2609.05377v2)。

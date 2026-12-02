@@ -1,0 +1,14 @@
+{
+  "mode": "atom-partner-annulus-r340",
+  "dimension": 4,
+  "atom_mass": "100",
+  "theta": "1/16",
+  "theta_root_lower": "1/2",
+  "annulus_partner_mass_upper": "1",
+  "lambda_volume_upper": "30",
+  "proof_gates": {
+    "critical_ball_mass_identity": true,
+    "no_half_diameter_witness": true,
+    "annulus_mass_upper": true
+  }
+}
