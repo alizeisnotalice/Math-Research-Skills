@@ -303,8 +303,8 @@
     },
     {
       "path": "skills/local-hybrid-math/SKILL.md",
-      "sha256": "fc9ded6a3a597bfe2cb6fc5787762743abe086b2c9de314916e620755eaf423e",
-      "bytes": 4085,
+      "sha256": "3c36f784bcda1cff8152914abe38c6441c259eeb2f60a198b40cae647eada320",
+      "bytes": 4187,
       "mode": 420
     },
     {
@@ -321,8 +321,8 @@
     },
     {
       "path": "skills/local-hybrid-math/references/matlab.md",
-      "sha256": "b158ea54d694af11899ec1aa69d766edc07f387f9b8be45cfead5911b12ed420",
-      "bytes": 2467,
+      "sha256": "f2eee1d6d96b35b8d5f7a5c8de71e90b26327401f76ae86391365ee392294176",
+      "bytes": 2471,
       "mode": 420
     },
     {
@@ -25677,8 +25677,8 @@
     },
     {
       "path": "skills/matlab-plotting/SKILL.md",
-      "sha256": "0ab675c28cbfd0d56115dcbb8efeb2f508f6ee0987cb15d4c4cfe7957b749030",
-      "bytes": 7281,
+      "sha256": "1ac7acdcb183ba72dbce5e64d5148a4502c30c0180a70092362ed3b1da7101db",
+      "bytes": 7617,
       "mode": 420
     },
     {

@@ -15,7 +15,7 @@
 | [ipad-math-node](../skills/ipad-math-node/SKILL.md) | 通过 USB 数据线使用 iPad Math Node 应用执行支持的数学计算；核验设备和应用状态，提交有界任务并保存实际结果。适用于用户要求利用 iPad CPU 辅助研究。 |
 | [lean-formal-proof](../skills/lean-formal-proof/SKILL.md) | 使用 Lean 4、Lake 和项目已有的 Mathlib 形式化数学定理、补写或修复证明。适用于定理形式化、tactic 错误、模块构建和内核重放。 |
 | [lean-theorem-audit](../skills/lean-theorem-audit/SKILL.md) | 核对 Lean 4 已构建的定理声明与独立转写的目标命题，可用显式等价桥接命题，并按公理名单验收传递依赖。适用于论文 Lean 附件、补证后的交付验收和 CI 回归。 |
-| [local-hybrid-math](../skills/local-hybrid-math/SKILL.md) | 合理调度本机 CPU 与 GPU，实测并优化 MATLAB、Mathematica/Wolfram Language、Python 的矩阵、数组、FFT、批量模拟等数学计算。用于 Apple Silicon/Metal、PyTorch MPS、GPUArray/gpuArray、加速、线程数、内存与精度问题；按规模、精度和含传输的实测耗时选择后端，保存运行证据，MATLAB 用后及时关闭。 |
+| [local-hybrid-math](../skills/local-hybrid-math/SKILL.md) | 合理调度本机 CPU 与 GPU，实测并优化 MATLAB、Mathematica/Wolfram Language、Python 的矩阵、数组、FFT、批量模拟等数学计算。用于 Apple Silicon/Metal、PyTorch MPS、GPUArray/gpuArray、加速、线程数、内存与精度问题；按规模、精度和含传输的实测耗时选择后端，保存运行证据，MATLAB 保存结果后立即退出任务专用实例。 |
 | [math-tool-router](../skills/math-tool-router/SKILL.md) | 按任务、精度和实际可用性调用本机数学工具，执行或核验数学推导、符号计算、数值计算、优化及计算实验。适用于在 Python、MATLAB、Mathematica/Wolfram、本机 CPU/GPU 和已授权设备间选路，也支持直接指定工具，也可选择 Lean 4 形式化证明、附件复跑和定理审计。 |
 | [mathematica-math](../skills/mathematica-math/SKILL.md) | 用 Mathematica/Wolfram Language 进行可复现的数学符号推导、数值计算、优化与绘图，并核验结果；数学任务需要实际调用 Mathematica 时使用，不用于一般 Notebook 编辑。 |
 | [mathematica-research](../skills/mathematica-research/SKILL.md)（兼容 → mathematica-math） | 兼容旧版 Mathematica 研究调用名；指定该入口时使用 mathematica-math 的计算与核验流程。 |

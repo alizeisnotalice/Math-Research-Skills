@@ -1,6 +1,6 @@
 ---
 name: local-hybrid-math
-description: 合理调度本机 CPU 与 GPU，实测并优化 MATLAB、Mathematica/Wolfram Language、Python 的矩阵、数组、FFT、批量模拟等数学计算。用于 Apple Silicon/Metal、PyTorch MPS、GPUArray/gpuArray、加速、线程数、内存与精度问题；按规模、精度和含传输的实测耗时选择后端，保存运行证据，MATLAB 用后及时关闭。
+description: 合理调度本机 CPU 与 GPU，实测并优化 MATLAB、Mathematica/Wolfram Language、Python 的矩阵、数组、FFT、批量模拟等数学计算。用于 Apple Silicon/Metal、PyTorch MPS、GPUArray/gpuArray、加速、线程数、内存与精度问题；按规模、精度和含传输的实测耗时选择后端，保存运行证据，MATLAB 保存结果后立即退出任务专用实例。
 ---
 
 # 本机 CPU / GPU 协同数学计算
@@ -23,7 +23,7 @@ description: 合理调度本机 CPU 与 GPU，实测并优化 MATLAB、Mathemati
 4. 自动调度使用 [hybrid_math.py](scripts/hybrid_math.py)：相同实际尺寸上校准，比较含上传/下载的耗时；仅在收益足够时采用 GPU，缓存本机校准结果。float64 走 CPU。显式 GPU 不可用时失败；自动选择 CPU 要在报告中标明。
 5. 对大量重复作业保持同一解释器和 GPU 数组，合并小作业、分块大作业；CPU 做预处理、独立推导与结果校验。先测收益，再增加 CPU/GPU 重叠；统一内存争用和线程过量都可能降低性能。
 6. 保存代码、种子/输入、版本、选择依据、实际设备、精度误差及总耗时。计算证据与严格证明分开。
-7. MATLAB 保存后及时退出，优先用 [批处理启动器](scripts/run_matlab_batch.py) 的 `-batch` 与进程检查。不要只关闭图窗，也不要无差别终止用户已有会话。Wolfram 批处理保存后结束内核。
+7. MATLAB 完成计算并保存结果后，立即退出本次任务启动的独立实例，确认进程结束。一次性任务优先用 [批处理启动器](scripts/run_matlab_batch.py) 的 `-batch` 自动退出。已有或共享会话只清理本次创建的资源。Wolfram 批处理保存后结束内核。
 
 ## 精度与资源
 
