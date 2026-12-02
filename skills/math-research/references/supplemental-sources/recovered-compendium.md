@@ -103,6 +103,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0519 · Apéry-Type Series and Colored Multiple Zeta Values
 
 - 原件。arXiv:2111.10998v3 (12 Apr 2022)。PDF 物理页 1, 2。SHA-256 f1541133a87c04e911ca2d38d67246a8decb3035734c59317a0c25cf00c2bcab。
@@ -271,6 +275,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。citation。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -300,6 +308,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0531 · Expansion of Euler’s Constant in Terms of Zeta Numbers
 
@@ -405,6 +417,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The published zeta(2) construction supplies a rigorously scoped hypergeometric linear-form and denominator/rate route that fits the existing integer-linear-form gate.。定位。physical pp. 1, 6--8 and 14--15, Theorem 1, Proposition 1, parameter family and rate/denominator steps。全卷 17 页。后续条件。The caller must supply the source-specific integral, parameter family, denominator ledger, all-index asymptotics and nonzero remainder; finite hypergeometric evaluations remain finite evidence.。
 - 已采用构件。物理页 1, 6, 7, 8, 14, 15。Scoped source-specific hypergeometric linear-form route for zeta(2); it requires the full all-index arithmetic and asymptotic ledger. [方法说明](../../../math-integer-linear-form-rates/references/zudilin-zeta2-hypergeometric-ext0551.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-citation-rechecked。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
+- 处置依据。原件 arXiv:1310.1526v3（2014-05-05，17 页）哈希复算一致。正式发表仅核对版本与引文：W. Zudilin，Annales mathématiques du Québec 38 (2014), 101--117，DOI 10.1007/s40316-014-0016-0（arXiv 条目列明）。本回执不复核超几何恒等式、整化或 ζ(2) 无理度量。
 
 ## EXT-0552 · Group automorphisms with few and with many periodic points
 
@@ -722,6 +738,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

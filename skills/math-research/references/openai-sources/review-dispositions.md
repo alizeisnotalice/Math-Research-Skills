@@ -1327,6 +1327,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。dependency-rechecked。math-l19-coordinate-ring-certificates@5f7db5a57eec159177d129a1d1d7223e8842b45c306ae5361aa2fae43bfde632。
 - 处置依据。Physical pp. 23–25, Sections 8.1–8.3 and equation (10), were reread for the actual coordinate-ring interface: invariant closure, scalar twisting, root extension, and generic-fibre character quotient. The route preserves those prerequisites and does not infer the paper’s full potential-density theorem.。版本 OpenAI current unwithdrawn manuscript dated 2026-09-25, pinned OpenAI/math commit 3344da59991ed94f9ba711217b29c1d760badfa6.。页码或卷页 27。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Integral-points-on-character-varieties-of-curves-September-25-2026/paper.pdf)
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T18:08:08+08:00。dependency-rechecked。math-l19-coordinate-ring-certificates@a3e25dfd3376e799e37b7cbb31e25b908e9b467071f4483a6f87cce6cac4e119。
+- 处置依据。更正 V21 的 229 变量展开坐标，核对 222 变量家族与有限表引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Weak mixing of triangular billiards with an irrational angle
 
 - 原件。SHA-256 2d03664d20b89a527c73f2eb1fa746bee055ff436ae8e0a274131b8cdb153492。

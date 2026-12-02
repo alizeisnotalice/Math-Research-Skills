@@ -24,3 +24,7 @@
 - 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@9fca5b01dde360f9c6ec95dc0b577aec523182b9544c03f25b9bbc729dd1822d。
 - 处置依据。Spector–Stockdale, arXiv:2609.05377v2，Theorem 1.1；R71 实际复跑 d=2,r=1,t=1/4 成功，解析极小参数 s=1，严格核上界 cap=11/4，claim_verified=true。范围仅此尺度单球点态热核支配，不是 weak-(1,1) 结论。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@d4d690713e416284186844d2c543858ce1ab522a660a3efc55798d59a7848ca6。
+- 处置依据。R72 reran certify_ball_heat_domination.py on the fixed d=2, r=1, t=1/4, cap=11/4 certificate successfully: analytic minimizer s=1 and claim_verified=true. Scope is one pointwise ball-to-heat kernel domination, not a weak-(1,1) conclusion.

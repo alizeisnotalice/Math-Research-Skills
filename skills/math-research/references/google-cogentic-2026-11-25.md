@@ -120,7 +120,10 @@
 
 | 版本 | 页数 | SHA-256 | 论文 | 相关技能 | 处理状态 |
 | --- | ---: | --- | --- | --- | --- |
+| Google Research 首发稿（仅版本与引用） | 36 | `ccaae3a13b5307bd9999f57b5abe9840f36b96533bd72de2de44e4ff15fb3e8f` | Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions | [probability-prophet-online-selection](../../probability-prophet-online-selection/SKILL.md) | 版本与引用 |
 | Google Research 修订稿（独立论文） | 36 | `f49ea5630c1aaead322a0b7f87ac145181af4e86c574df5965cf9e30ba7b31aa` | Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions | [probability-prophet-online-selection](../../probability-prophet-online-selection/SKILL.md) | 已采用构件 |
+
+首发稿固定为 [Google Research commit `ee4298226f21649f45c0d0427f7c0f3f682d2a20`](https://github.com/google-research/google-research/blob/ee4298226f21649f45c0d0427f7c0f3f682d2a20/cogentic_research_papers/subadditive_prophet_inequalities/Subadditive_Prophet_Inequalities.pdf)。本条只登记下载件身份、页数和其与修订稿的版本关系；可调用的静态价格 LP 构件仍以修订稿条目和相应来源卡为准。
 
 ## 第 22 批构件复核
 
@@ -195,3 +198,24 @@
 - 复核记录。2026-12-01T11:03:19+08:00。existing。dependency。
 - 复核处置。2026-12-01T11:03:19+08:00。existing-method-rechecked。math-logrank-rectangle-rank-halving@edb5ed250f064eaff7fe56250330a5ac9d73adf8b090c18abea6ea72439255fb。
 - 处置依据。Active preprint dependency reread: Appendix Proposition A.3 (pp. 35–36) supplies the finite complementary-block rank split and conditional rank-halving recursion. Theorem 1.1's global high-rank structural claim remains outside the callable scope.。版本 Google Research Cogentic manuscript, fixed Git commit 3f540f420bfa (archived PDF identical to prior 4a7bc8ab0bc7 copy). archive PDF: 37 physical pages.。页码或卷页 37。 [主来源](https://github.com/google-research/google-research/tree/3f540f420bfa/cogentic_research_papers/logrank_conjecture)
+
+## Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions（首发稿）
+
+- 原件。SHA-256 ccaae3a13b5307bd9999f57b5abe9840f36b96533bd72de2de44e4ff15fb3e8f。
+- 复核记录。2026-12-02T17:48:30+08:00。citation。citation。
+- 复核处置。2026-12-02T17:48:30+08:00。citation-only。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。重新散列本机首发 36 页 PDF，身份与固定提交 `ee4298226f21649f45c0d0427f7c0f3f682d2a20` 一致。此条只记录首发稿与修订稿的版本关系及引用入口；静态价格 LP 的已安装调用范围以修订稿物理页 6--7 的 Section 2.1、Lemma 2.1 为准，未把首发稿提升为额外的有限构件或原文定理验证。[首发原稿](https://github.com/google-research/google-research/blob/ee4298226f21649f45c0d0427f7c0f3f682d2a20/cogentic_research_papers/subadditive_prophet_inequalities/Subadditive_Prophet_Inequalities.pdf)
+
+## Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions（修订稿）
+
+- 原件。SHA-256 f49ea5630c1aaead322a0b7f87ac145181af4e86c574df5965cf9e30ba7b31aa。
+- 复核记录。2026-12-02T17:48:30+08:00。existing。dependency。
+- 复核处置。2026-12-02T17:48:30+08:00。existing-method-rechecked。probability-prophet-online-selection@2931fe6dd8cfaaada8137a45ce525063e4c388a04f45b0078d2aa1d6bf194275。
+- 处置依据。重新散列本机修订 36 页 PDF；复读物理页 6--7 的 Section 2.1、Lemma 2.1，并实际回放已安装的静态价格 LP 有理证书：单物品例的两条子集不等式均等于 \(1/4\)，输出 `valid: true`。这只复核给定 \(v,q,\lambda,p,\gamma\) 的有限不等式接口；不求解 minimax LP，不证明 ghost-sample 步骤，也不认证 \(O(\log\log\log m)\) 结论。[修订原稿](https://github.com/google-research/google-research/blob/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers/subadditive_prophet_inequalities/Subadditive_Prophet_Inequalities.pdf)
+
+## An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games（修订稿）
+
+- 原件。SHA-256 32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337。
+- 复核记录。2026-12-02T17:48:30+08:00。existing。dependency。
+- 复核处置。2026-12-02T17:48:30+08:00。existing-method-rechecked。math-bimatrix-kite-mixing@21b175e97c25a3543fe18e777912d216ed3796d920c40d034a1848dc82ed8045。
+- 处置依据。重新散列 41 页 Bimatrix 修订 PDF；复读物理页 6--7 的 Lemma 2.2，并实际运行既有零和安全值证书的自检：精确枚举 256 对二元 \(2\times2\) 收益矩阵且拒绝无效见证。该回放仅认证给定有理 maximin/minimax 可行见证与对应 regret 上界；不运行 Step 3、Volterra 系统或证明全局 \(1/5\)-近似 Nash 结论。[修订原稿](https://github.com/google-research/google-research/blob/3f540f420bfae7e6ce48365a68d0ae003feb2f87/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf)

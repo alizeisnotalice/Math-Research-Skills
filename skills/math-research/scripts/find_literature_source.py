@@ -285,9 +285,13 @@ def table_occurrences(path: Path, lines: list[str], collection: str):
             title = linked[1]
         status = path.stem if collection == "openai" and path.stem in OPENAI_CLASSES else None
         adopted = status == "installed"
-        if collection == "cogentic" and len(cells) >= 6 and cells[5] in ADOPTION_LABELS:
-            status = "existing"
-            adopted = True
+        if collection == "cogentic" and len(cells) >= 6:
+            # Keep the book's established ``existing`` disposition for
+            # adopted Cogentic components.  ``adopted-local`` is an alias
+            # selector below, so callers can discover all callable local
+            # components without rewriting those historical receipts.
+            adopted = cells[5] in ADOPTION_LABELS
+            status = "existing" if adopted else SUPPLEMENTAL_CLASSES.get(cells[5])
         yield Occurrence(digest[0].lower(), title, path, number, collection, line,
                          classification=status, adoption_recorded=adopted)
 
@@ -347,9 +351,12 @@ def source_occurrences(selected: list[str]):
             if collection == "cogentic":
                 table = list(table_occurrences(path, lines, collection))
                 yield from table
-                by_identity = {(item.sha256, item.classification): item for item in table}
+                # A historical receipt has its own truthful classification;
+                # join it to the table by immutable PDF identity so it retains
+                # the adopted route even after such a status change.
+                by_identity = {item.sha256: item for item in table}
                 for item in section_occurrences(path, lines, collection, "- 原件"):
-                    base = by_identity.get((item.sha256, item.classification))
+                    base = by_identity.get(item.sha256)
                     if base and item.review_disposition:
                         yield replace(
                             item,
@@ -398,7 +405,10 @@ def search_occurrences(occurrences: list[Occurrence], sha_prefix: str, terms: li
             item.collection == "supplemental" and "existing" in filters
             and recorded in {"adopted-local", "scoped-reference"}
         )
-        matching_adoption = "adopted" in filters and key in adopted
+        # ``adopted-local`` is also an adoption selector.  It must find a
+        # callable local component even when a later receipt records it as an
+        # existing-method dependency rather than replacing that receipt.
+        matching_adoption = bool({"adopted", "adopted-local"} & filters) and key in adopted
         if filters and recorded not in filters and not (supplemental_existing or matching_adoption):
             continue
         if sha_prefix and not item.sha256.startswith(sha_prefix):

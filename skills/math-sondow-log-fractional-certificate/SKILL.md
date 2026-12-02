@@ -26,6 +26,7 @@ description: 从 Sondow 的双积分与对数线性形式构造可严格计算�
 
 - 给定奇素数及半素数幂附近的几个移位，用[共同调和极点](references/sondow-prime-tower-common-pole.md)核对同一核的局部余数，并检验固定权重能否整段消去调和极点。
 - 用[Andersen 半截和](references/sondow-andersen-half-prefix.md)通过独立的整数公式核对这个共同核。分母中的整除须在取模前完成，截断位置取半指标。
+- 指标为完整端点 \(p^k-1\) 时，用[完整端点压缩](references/sondow-full-endpoint-compression.md)计算高层调和系数的余数，并可增加一层短和交叉核对。
 
 - [精确赋值矩](references/finite-prime-moments.md)复用消对数工具的整数权重，报告每个指标的归一化平均、几何分布基准差和指定素数幂的权重。较大指标可省略逐点权重表。
 - [精确加权拟合](references/finite-prime-fit.md)在给定素数集上计算有限最小误差。跨指标拟合以各指标的归一化赋值均值作列，单窗口拟合以逐点赋值作列。保持输入目标、权重及特征中心化方式一致，再用正规方程核对结果。扩大素数集会改变优化问题，无穷指标的判据需要统一控制。

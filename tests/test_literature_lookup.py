@@ -185,12 +185,52 @@ class ReviewRecordsTests(unittest.TestCase):
             with patch.object(lookup, "SKILLS", Path(temp)):
                 result = lookup.search(["cogentic"], SHA, [], None)[SHA]
                 self.assertEqual(len(result), 2)
+                table_row = next(item for item in result if item.reviewed_at is None)
+                self.assertEqual(table_row.classification, "existing")
                 self.assertEqual(result[0].review_disposition, "existing-method-rechecked")
+                self.assertEqual(result[0].classification, "existing")
                 self.assertTrue(result[0].adoption_recorded)
                 self.assertTrue(result[0].dependency_rechecked)
                 self.assertIn(row.strip(), result[0].evidence)
+                self.assertIn(SHA, lookup.search(["cogentic"], SHA, [], None, "adopted-local"))
                 book.write_text(review)
                 self.assertFalse(lookup.search(["cogentic"], SHA, [], None))
+
+    def test_cogentic_version_only_original_is_searchable_without_adoption(self):
+        original = "c" * 64
+        current = "d" * 64
+        with tempfile.TemporaryDirectory() as temp:
+            directory = Path(temp) / "math-research/references"
+            directory.mkdir(parents=True)
+            book = directory / "google-cogentic-2026-11-25.md"
+            book.write_text(
+                "| 版本 | 页数 | SHA-256 | 论文 | 相关技能 | 处理状态 |\n"
+                "| --- | ---: | --- | --- | --- | --- |\n"
+                f"| first release | 36 | {original} | Prophet | probability-prophet-online-selection | 版本与引用 |\n"
+                f"| revision | 36 | {current} | Prophet | probability-prophet-online-selection | 已采用构件 |\n"
+            )
+            with patch.object(lookup, "SKILLS", Path(temp)):
+                records = lookup.search(["cogentic"], original, [], None)[original]
+                self.assertEqual(len(records), 1)
+                self.assertEqual(records[0].classification, "citation")
+                self.assertFalse(records[0].adoption_recorded)
+                self.assertFalse(lookup.search(["cogentic"], original, [], None, "adopted-local"))
+                self.assertIn(current, lookup.search(["cogentic"], current, [], None, "adopted-local"))
+
+    def test_cogentic_book_keeps_eight_callable_identities_and_one_original_version(self):
+        occurrences = list(lookup.source_occurrences(["cogentic"]))
+        all_records = lookup.search_occurrences(occurrences, "", [], None)
+        callable_records = lookup.search_occurrences(occurrences, "", [], None, "adopted-local")
+        first_release = "ccaae3a13b5307bd9999f57b5abe9840f36b96533bd72de2de44e4ff15fb3e8f"
+        self.assertEqual(lookup.summarize(all_records, occurrences)["cogentic"], {
+            "originals": 9,
+            "statuses": {"citation": 1, "existing": 8},
+            "recorded_adoptions": 8,
+        })
+        self.assertEqual(len(callable_records), 8)
+        self.assertNotIn(first_release, callable_records)
+        self.assertEqual(all_records[first_release][0].classification, "citation")
+        self.assertFalse(all_records[first_release][0].adoption_recorded)
 
     def test_version_relation_retains_version_class_and_no_adoption(self):
         reviewed = source("archive-version.md",

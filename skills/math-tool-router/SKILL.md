@@ -21,6 +21,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 在同一尺度比较 Euler 常数的两种取整 | 用[共同舍入](../math-euler-constant-irrationality/references/sondow-wolfs-common-rounding.md)逐项核对最近整数及模素数平方的结果。 |
 | 半素数幂中心的 Sondow 调和项与固定权重消极点 | 用[共同调和极点](../math-sondow-log-fractional-certificate/references/sondow-prime-tower-common-pole.md)核对指定高度的余数与组合整性。 |
 | 需要独立复算 Sondow 共同核或比较半截二项式和 | 用[Andersen 半截和](../math-sondow-log-fractional-certificate/references/sondow-andersen-half-prefix.md)比较两个精确公式和完整截断的区别。 |
+| 指标 \(p^k-1\) 上的 Sondow 高层调和余数 | 用[完整端点压缩](../math-sondow-log-fractional-certificate/references/sondow-full-endpoint-compression.md)核对短截断与层差校正。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[有限有理四次证书](../math-l21-local-to-global-lattice-certificates/references/finite-rational-quartic-workflow.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
 | 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |
@@ -50,6 +51,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 多套欧式球厚团分解重用同一来源 | 用[共享纤维质量](../math-euclidean-ball-maximal/references/shared-thin-cluster-mass.md)核对每套分解占用的区间与跨分解的并集主项。 |
 | 欧式球见证带有分数标记且共享原子来源 | 用[来源邻域包络](../math-euclidean-ball-maximal/references/source-neighbourhood-witness-budget-r343.md)按实际共享关系核对核外质量和第一层代表预算。 |
 | 已给定欧式球的可捕获原子和紧核，要判断分数标记能否同时严格越阈 | 用[固定支持模式的原对偶](../math-euclidean-ball-maximal/references/fixed-support-marking-lp-r344.md)核对严格余量和完整模式覆盖。 |
+| 共享来源标记的覆盖率及遗漏体积 | 用[共享来源覆盖障碍](../math-euclidean-ball-maximal/references/shared-source-coverage-barrier-r345.md)核对公共云反例中的观察片比例上界。 |
 | 欧式球中任意半径减半的闭球至多捕获一半质量 | 用[远源对比例](../math-euclidean-ball-maximal/references/far-source-pair-bound-r324.md)在明确的距离比例门槛下核对单球的有序源对下界。 |
 | 给定捕获球和排除球约束 | 用[混合球包围证书](../math-euclidean-ball-maximal/references/mixed-ball-envelope-r328.md)核对最优有限包络、空集判据和余维条件。 |
 | 欧式球来源搬运且查询半径无上截断 | 用[无上截断搬运](../math-euclidean-ball-maximal/references/unbounded-transport-tail-r334.md)按精确间隙筛查并包围逐对径向尾项。 |

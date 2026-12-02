@@ -1,0 +1,17 @@
+{
+  "mode": "shared-source-coverage-barrier-r345",
+  "dimension": 1024,
+  "eta": "3/4",
+  "t": "3/2",
+  "q": "15/16",
+  "h": "1/2",
+  "actual_delta": "1/10",
+  "delta_enclosure": "67/500",
+  "r_star_upper": "1025/1024",
+  "attestations": {
+    "whole_finite_atomic_construction": true,
+    "equal_disjoint_observation_pieces": true,
+    "one_marked_r343_row_for_every_touched_piece": true,
+    "r343_envelope_hypotheses_for_selected_rows": true
+  }
+}

@@ -22,6 +22,10 @@
 - 本次依据。The byte-bound formal-math PDF uses Ryser in the permanent construction. Independently proved the generating coefficient cancellation over a commutative ring and replayed exact expansions for sizes 1 through 4. The 4 by 4 case has 256 enumerated row choices and 24 surviving monomials。定位。Physical p. 4 and p. 60 (Corollary L.3); Paper/Ryser.lean at fixed revision。全卷 70 页。后续条件。For a circuit separation, independently audit the exact field, reduction, model and quantifiers and the full Lean source. The finite identity gives no complexity lower bound。
 - 已采用构件。物理页 4, 60。Exact unweighted permanent identity and bounded independent integer coefficient replay. Circuit separation and VNP complexity transfers need separate steps. [方法说明](../../../math-cycle-weighted-permanent/references/ryser-coefficient-cancellation.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-cycle-weighted-permanent@81947422cdbd19feb5e5d9d8b176c0cda3b1827182435d13857a751df79d1735。
+- 处置依据。已重算 SHA-256（1,023,554 bytes）一致；Claude 原稿物理页 4、60 实际读到 Ryser 的有限 permanent 展开及其 (−1)^m∏(1−2e_j) 写法。以独立整数系数消去重放 n=1..4；n=4 穷举 256 个行选择，恰存活 24 个置换项。未复核 VP≠VNP 主证明或 Lean 声称。
+
 ## A03 · A 2^o(n) Time Algorithm for 3-SAT
 
 - 原件。Claude manuscript dated 2026-10-26; Lean 4 formalization claim uninspected。PDF 物理页 1, 2。SHA-256 7af518b09342c967ea371c74b8989806684c5d02aabe5763ca08554aff5025a0。
@@ -41,6 +45,10 @@
 - 复核记录。2026-11-26T21:34:47+08:00。adopted-local。component。
 - 本次依据。The formal-math paper is byte-bound to this copy. The three-bit sign identity was independently replayed in MATLAB: 4096 cases, 512 same-XOR, 64 diagonal, 448 cancellations and no failure。定位。Physical p. 9 (12), pp. 16–17 (28)–(31), Eight.Signs。全卷 49 页。后续条件。Audit the general factorization, the recursion and cost model, and the paper-to-formal bridge. Check the exact Lean 4.33.1 proof and axioms before relying on larger results。
 - 已采用构件。物理页 9, 16, 17。Three-bit eight-square signs only. General factorization, recursion and all ETH/SAT complexity conclusions need separate verification. [方法说明](../../../math-discrete-proof-transfer/references/eight-square-sign-rule.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-discrete-proof-transfer@e12f9f0f438ea0f7891d4f624a1b6c7ced84891b0dea6c8ee38589f14a9b1a29。
+- 处置依据。已重算 SHA-256（900,337 bytes）一致；Claude 原稿物理页 16--17 实际读到三比特八平方符号 σ、R+C=2[x=v][y=u]。MATLAB 穷举 8^4=4096：support=512、diagonal=64、cancellation=448、failures=0。该回放仅证实有限符号恒等式，不复核 #3-SAT/ETH 主张或 Lean 项目。
 
 ## A09 · Discovering state-of-the-art quantum circuits with large language models
 
@@ -258,6 +266,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -391,6 +403,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
 - 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-tool-router@27f22e29b9ec4809e2af5022110930a81b8d7b9123398a338fd9d38a9b36000f。
 - 处置依据。登记半截核整数证书及分数标记严格可行性入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。citation。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-tool-router@a0e29ba55d35753113d637d1eee519ef5f186801281b3c4754d526b579e74a90。
+- 处置依据。登记完整端点压缩及共享标记观察区覆盖门槛。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -551,6 +567,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-research@61e7efd8474b6d24e573c3a98535ed31613e10431fd73de0882071d47db92da0。
 - 处置依据。核对旧本机来源登记与实际采用构件的范围。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。citation。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-research@94b0e67f44a66de7fcb0344fc85afb892edf2bcdcc3639d221ba2e01a851e950。
+- 处置依据。核对 Google 源索引的新旧稿身份和采用状态查询。此条沿用该来源既有版本、定位及数学用途。
+
 ## G39 · Transcendence of values of logarithms of E-functions
 
 - 原件。Mathematische Annalen 394 (2026), accepted 2025-11-12; local article PDF。PDF 物理页 1, 2。SHA-256 86669c0103d2a589c9a45970734a9ebac47c737382c015fa026b546960c0301d。
@@ -710,6 +730,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -920,6 +944,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
 - 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。citation。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -1287,6 +1315,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -1443,6 +1475,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。citation。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。citation-only。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1586,6 +1622,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adjacent。context。
+- 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1726,6 +1766,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adjacent。context。
+- 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
 - 原件。arXiv:2609.15294v1 (2026-09-14)。PDF 物理页 1, 2, 3。SHA-256 8ababca8ca341314e929a25f4b89030bbafe8935356a6329349b4cbb014423f8。
@@ -1756,6 +1800,10 @@
 - 相关入口。[math-euler-constant-irrationality](../../../math-euler-constant-irrationality/SKILL.md)。
 - 第五批定向筛选。adopt。Published article; its proof gives a concrete Minkowski convex-body bound on coefficient/linear-form parameters. The adopted interface records only this finite-dimensional criterion. 后续条件。For a new instance, provide integer coefficient forms, nonvanishing values, growth bounds A_n,B_n,Q_n, and the rank/number-of-forms parameters.
 - 已采用方法。物理页 1, 4, 5, 6, 7。Integer linear forms with the source's A_n, B_n, Q_n and rank hypotheses yield the stated quantitative coefficient lower bound via a Minkowski body. [方法说明](../../../math-integer-linear-form-rates/references/wave5-c08-01-nesterenko-fischler-zudilin.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-citation-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b,math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6。
+- 处置依据。原件哈希与 13 个物理页一致。正式版本为 Chamchuri J. Math. 1 (2009) 1–13，arXiv:0912.4904v1；仅核对线性形式判据的版本与引文，不将其作为 γ 构造或已复核的维数结论。 原件哈希与 13 个物理页一致。正式版本为 Chamchuri J. Math. 1 (2009) 1–13，arXiv:0912.4904v1；仅核对线性形式判据的版本与引文，未把有限数值余项或有限秩误作其无穷序列假设。
 
 ## P28 · A geometric introduction to transcendence questions on values of modular forms
 
@@ -2048,3 +2096,7 @@
 - 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。

@@ -50,7 +50,11 @@
 - 依赖与状态。hypergeometric/binomial transformation / adjoint differential operators and Fubini / positive integral kernel and maximization lemma for the bounds published-scoped-numeric-only
 - 复核记录。2026-11-30T19:20:00+08:00。adopted-local。component。
 - 本次依据。Published Corollary 3 was reread in the local arXiv copy on physical pp.3--4 and matched to the journal record. It gives the displayed finite transformed \(S_{k+4n}\) form and \(4n(2^4/3^{12})^n\) error. The installed tool retains every logarithm and combines a rational atanh enclosure with that explicit bound.。定位。physical pp.3--4, Theorem 2, Corollaries 2--3; journal pp.763--764。全卷 11 页。后续条件。The tool is a finite logarithmic-linear-form enclosure. An irrationality use needs a common denominator, nonzero scaled form, and a shrinking estimate after that scaling.
-- 已采用构件。物理页 3, 4。Exact transformed harmonic/logarithmic form and explicit geometric remainder, with rational logarithm interval arithmetic. [方法说明](transformed-harmonic-gamma-interval.md)。
+- 已采用构件。物理页 3, 4。Exact transformed harmonic/logarithmic form and explicit geometric remainder, with rational logarithm interval arithmetic. [方法说明](transformed-harmonic-gamma-interval.md)。 [math-euler-constant-irrationality](../SKILL.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。已重算 SHA-256 一致。使用 arXiv:0708.2771v1（2007-08-21，11 页）物理 pp.3–4 的 Theorem 2/Corollary 3；正式文献为 Kh. Hessami Pilehrood–T. Hessami Pilehrood, Mathematical Inequalities & Applications 13(4) (2010), 761–773。精确有理重放 n=1、64 项对数包围：published remainder=64/531441，候选 1/2 被排除；仅为有限变换调和/对数区间，非无理性证明。
 
 ### 11 · Collection of formulae for the Euler constant γ
 
@@ -101,6 +105,10 @@
 - 已采用构件。adopted-local; finite directed numerical enclosure only. SHA identity was rehashed against the author-hosted HAL v2 manuscript; preprint dependency is the same text, not a new irrationality criterion.。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/demailly-b3-directed-enclosure.md)
 - 采用范围。HAL hal-01377144v2 (submitted 2016-10-08); Moscow J. Combin. Number Theory 7(4) (2017), 271-306。物理页 article p.4 / PDF physical p.6, equations (0.18)-(0.20); normalization (0.1)-(0.6)。 [主来源](https://hal.science/hal-01377144v2)
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-citation-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。正式发表版本仅作版本/题录核对：Demailly, Moscow J. Combinatorics and Number Theory 7(4) (2017), 271--306；本机为 HAL hal-01377144v2（2016-10-08），663,032 bytes，重算 SHA-256 一致。PDF 物理页 6 标明 (0.18)--(0.20) 的截断误差；不把它作为 γ 无理性判据。
+
 ### 36 · Ramanujan and Euler's constant
 
 - 版本与身份。Richard P. Brent, CARMA Workshop presentation, 2010-07-08; local slide deck hash-verified (875,255 bytes); no journal article citation is present on the PDF. SHA-256 为 `ca538695d44f536b6309d5289177e8e834ae1942a201bbc537c8b601cbe2e74a`。
@@ -140,6 +148,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。Brent–McMillan, Mathematics of Computation 34 (1980) 305–312，DOI 10.1090/S0025-5718-1980-0551307-4；正式扫描第306–307页 B_1 的 (2),(5)–(10)。R71 实际复跑 n=2,N=12 成功，严格分数区间和正尾界 4586117/815872833450675000；范围仅 B_1 有限区间。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。R72 reran brent_mcmillan_b1.py 2 --rigorous --tail-index 12 --exp-terms 80 --log-digits 40 successfully, including positive-series tail upper bound 4586117/815872833450675000. Scope is the finite B1 interval only.
+
 ### 51 · The Euler constant: γ
 
 - 版本与身份。Local 8-page web essay, not a refereed research-paper version; PDF metadata title gamma.dvi and date 2004-04-14. No formal-paper citation claimed. SHA-256 为 `ea06221f4c4c4076a28d845aedb0713f26ddac681276d5361bd51f87d9896e3e`。
@@ -172,6 +184,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。Prévost, arXiv:math/0507231v1，本地 PDF 第5–6页 Theorems 1–3、 第12页证明；R71 实际复跑 n=4,m=1,terms=24 成功，d_n=12 且严格余项上界 81/17920，认证只排除约分分母整除12的 gamma 候选，不推出无理性。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。R72 reran prevost_pade_rational_interval.py 4 1 --log-terms 24 successfully: d_n=12, signed J enclosure [-27/71680,0], and a strict finite interval for gamma. This excludes only the stated finite denominator class; it does not prove irrationality.
+
 ### 03 · A Hypergeometric Approach, Via Linear Forms Involving Logarithms, to Irrationality Criteria for Euler's Constant
 
 - 版本与身份。local arXiv:math/0211075v4 (29 Apr 2009), 7 pp; formal version verified as Jonathan Sondow, with appendix by Sergey Zlobin, Math. Slovaca 59(3) (2009), 307-314. SHA-256 为 `a709a732b9101326b55fa927d265ccbb8232960ae74fa22fbd6626bcf51b1517`。
@@ -200,6 +216,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T18:08:08+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### 04 · Metrical irrationality results related to values of the Riemann zeta-function
 
 - 版本与身份。Jaroslav Hančl and Simon Kristensen, arXiv:1802.03946v1, 12 Feb 2018, 19 pp. The local file is a preprint and no formal publication is asserted here. SHA-256 为 `6f0ff21275b0c347c0b6dc9665860b13906b12ca766a3f12587301aac70b36d9`。
@@ -220,6 +240,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。Hančl–Kristensen, arXiv:1802.03946v1，第11–15页 Corollary 4.2。R71 实际复跑 exact max-n=2 成功：n=1 残量为0/1，n=2 残量为1/35；仅为这两个有限残量，未外推无限序列。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。R72 reran hancl_kristensen_gamma_residue.py --max-n 2 --exact successfully: N=1 residue 0/1 and N=2 residue 1/35. These are two finite residues only, with no infinite-sequence inference.
 
 ### 06 · An Infinite Product for e^gamma via Hypergeometric Formulas for Euler's Constant, gamma
 
@@ -265,6 +289,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。Sondow, Proc. AMS 131 (2003) 3335–3344，DOI 10.1090/S0002-9939-03-07081-3；本地 arXiv:math.NT/0209070v2 第1–3页定义、第6页 Theorem 1。R71 实际复跑有限 n=4,6 的精确整数权重与 p=2,3,5 赋值矩成功；输出明确无极限律、无无理性结论。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。R72 reran the finite Sondow prime-moment fixture for n=4,6 and p=2,3,5 successfully: total weights 58800 and 25613280, with E nu_2=13/21 at n=4 and E nu_3=69/88 at n=6. The output expressly makes no limiting-law or irrationality claim.
+
 ### 13 · Double Integrals for Euler's Constant and ln(4/Pi) and an Analog of Hadjicostas's Formula
 
 - 版本与身份。Published primary: Jonathan Sondow, Amer. Math. Monthly 112 (2005), no. 1, 61–65, doi:10.2307/30037385 (also doi:10.1080/00029890.2005.11920168); local copy is a 2004 manuscript. SHA-256 为 `377b57366d0d7706de81b7dff50d514ea8aaa7e6ab3903fdf90386489712a04f`。
@@ -304,6 +332,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T18:08:08+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### 21 · Generalizations of Guillera-Sondow's double integral formulas
 
 - 版本与身份。Local PDF header: arXiv:math/0606287v3 \[math.NT\], 19 Aug 2006; author’s page labels it a preprint (no journal version verified). SHA-256 为 `3a46cdd2f9c24953f866d0127385d40a7ef46b016de791945bac7f60c78d6e30`。
@@ -333,6 +365,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T18:08:08+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
 
 ### 22 · Integrals Over Polytopes, Multiple Zeta Values and Polylogarithms, and Euler's Constant
 
@@ -385,6 +421,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T18:08:08+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### 44 · Rebuttal of Kowalenko's paper as concerns the irrationality of Euler's constant
 
 - 版本与身份。Primary record checked: local file is arXiv:1202.3093v4. SHA-256 为 `6b0edd98b5d2337dfe5683e50626c61c189c75d51fb440b1cf68b9431bd2244e`。
@@ -399,11 +439,16 @@
 ### 56 · Vacca-type series for values of the generalized-Euler-constant function and its derivative
 
 - 版本与身份。Local source is arXiv:0808.0410v1 (2008-08-04); primary version verified: Kh. Hessami Pilehrood and T. Hessami Pilehrood, Journal of Integer Sequences 13 (2010), Article 10.7.3 (received 2009-10-19; revised 2010-06-27). SHA-256 为 `998c9e2d85231a69dc229337a837cd4ab0bf2d69237f9548792d00c2508c344f`。
+- 调用入口。[math-euler-constant-irrationality](../SKILL.md)。
 - 本机原文定位。07:EXT-0018 / 08:G25; local PDF pp. 4–10, Theorems 1–5; pp. 12–15, Corollaries 9–15
 - 核对范围。Gives base-B Vacca/Ramanujan/Addison series and analytic continuation for γ_{a,b}(z) and derivatives; specializes to exact series for log(4/π), log Somos constants, log Glaisher–Kinkelin A, G/π and ζ'(2)/π². These are representation/acceleration identities, not integer-form irrationality criteria for γ.
 - 依赖与状态。Proofs expand Catalan-type integrals through a base-B generating-function identity, use uniform convergence for termwise integration, and invoke Lerch-transcendent analytic continuation and prior Sondow–Hadjicostas γ_{a,b} identities. Published JIS equation (10), specialised to γ, was independently rewritten as a positive base-B rational finite sum with a blockwise rational tail certificate in `base-b-addison-gamma-enclosure.md`; the (B=2) specialisation was checked to be Addison rather than the already-installed Vacca summand. adopted-local — finite enclosure only; no conversion of convergence into an irrationality conclusion.
 - 复核记录。2026-11-30T18:50:21+08:00。adopted-local。component。
 - 已采用构件。正式出版版式 (10) 的 base-B Addison 级数及严格有理尾界，见 [有限区间](base-b-addison-gamma-enclosure.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-citation-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。正式发表版本按题录复核：Kh. Hessami Pilehrood、T. Hessami Pilehrood, Journal of Integer Sequences 13 (2010), Article 10.7.3；本机为 arXiv:0808.0410v1（2008-08-04），215,449 bytes，重算 SHA-256 一致。仅保留版本/引用；Vacca/Ramanujan/Addison 表示的收敛不构成 γ 无理性判据。
 
 ## Padé、多重正交与算术高度
 
@@ -500,6 +545,10 @@
 - 已采用构件。Generate only finite exact recurrence rows and certify a displayed three-shift determinant/rank over Q or an eligible finite field. Excludes equations (9)--(11), all delta/asymptotic claims, gcd survival, and any irrationality conclusion。 [math-euler-constant-irrationality](../../math-euler-constant-irrationality/references/aptekarev-three-shift-rank.md)
 - 采用范围。arXiv:0902.1768v2 (2009-02-28); no journal version verified in the canonical audit。物理页 arXiv physical p. 3, recurrence (8), with the printed p/q/r initial data。 [主来源](https://arxiv.org/abs/0902.1768)
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。arXiv:0902.1768v2（2009-02-28，6 页；arXiv 未列期刊版本）原件哈希复算一致。逐页核对 p.3 式 (8) 的 p/q/r 初值与递推；实际运行 certify_aptekarev_shift_rank.py，自检通过，n=(2,3,4) 的三指标行列式为 7056、Q 秩及 mod 13 秩均为 3。仅限有限未约分递推矩阵，不含文中 (9)--(11)、渐近、gcd、非零或 γ 无理性结论。
+
 ### 32 · On Rational Approximations to Euler's Constant and to γ + log(q)
 
 - 版本与身份。Carsten Elsner, International Journal of Mathematics and Mathematical Sciences (2009), Article ID 626489, 22 pp., DOI:10.1155/2009/626489; local file hash-verified (597,502 bytes). SHA-256 为 `c76817e3c589125a192bf291806fc55631a826eb2a972161defb3db59b12e679`。
@@ -522,6 +571,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。Elsner, IJMMS 2009, Article 626489，DOI 10.1155/2009/626489；本地第2–3页、第6–10页。R71 实际复跑 a=2,b=1,d=42,m=2 成功，gamma+log 2 近似值 1.270362845461478… 严格误差上界 1/144；仅有限有理近似。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。R72 reran elsner_gamma_log_approximant.py --a 2 --b 1 --d 42 --m 2 --emit-fraction successfully: approximation 1.270362845461478... for gamma+log 2 and strict error upper bound 1/144. This is a finite rational approximation only.
 
 ### 38 · Rational approximation of Euler's constant using multiple orthogonal polynomials
 
@@ -570,6 +623,10 @@
 - 采用范围。arXiv:1010.0429v2 (2010-12-09); Indagationes Mathematicae 20(4) (2009), 583-601。物理页 arXiv physical pp. 5, 14, Theorem 1, Theorem 2 and Corollary 4。 [主来源](https://arxiv.org/abs/1010.0429)
 
 - 有限归一化与约分定位。物理页 8 的 Corollary 4 写出显式和，物理页 14 给出其特化推导。复用该归档构件以精确核对有限阶乘归一化及素数进消去。 [阶乘归一化](aptekarev-factorial-normalized-pair.md) · [有限位诊断](aptekarev-padic-cancellation.md)
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-citation-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。正式发表版本按题录复核：Kh. Hessami Pilehrood、T. Hessami Pilehrood, Indagationes Mathematicae (N.S.) 20(4) (2009), 583--601, DOI 10.1016/S0019-3577(09)80027-X；本机为 arXiv:1010.0429v2（2010-12-09），189,901 bytes，重算 SHA-256 一致。仅保留版本/引用，不把 Gamma 商近似或其 γ 极限写成无理性结论。
 
 ### 41 · Rational approximations for values of derivatives of the Gamma function
 
@@ -664,16 +721,24 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。Blagouchine, JNT 158 (2016) 365–396，DOI 10.1016/j.jnt.2015.06.012（更正 DOI 10.1016/j.jnt.2016.11.002）；本地 arXiv:1501.00740v4 第16–17页 (46)–(47)。R71 实际复跑 terms=2 成功，严格区间 (23/40,1459/2520)，仅有限 Bernoulli 包络。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。R72 reran bernoulli_enveloping_gamma_interval.py --terms 2 --self-test successfully: strict interval (23/40,1459/2520) with next term 1/2520. This is a finite Bernoulli envelope only.
+
 ### 28 · On finite analogues of Dobiński's formula and of Euler's constant via Gregory polynomials
 
 - 版本与身份。Local PDF header: arXiv:2604.01578v1 \[math.NT\], 2 Apr 2026. Author publication list reports it accepted in International Journal of Number Theory; no final paginated version verified. SHA-256 为 `b8766f9be74d0a25c80b04e382449902c83a2c7f60641d746cb4974fd97fc6a4`。
-- 本机原文定位。04:P27; 08:G54; local pp. 1–2, Theorem 1.1; https://arxiv.org/abs/2604.01578
-- 核对范围。Actual local Theorem 1.1 is an identity in the quotient ring A for a finite analogue e_A; the paper extends finite analogues of gamma via Gregory polynomials. It explicitly notes that nonzero/irrationality-type questions in A remain unknown, and it does not concern the real Euler constant’s irrationality.
+- 本机原文定位。04:P27; 08:G54; local pp. 2–3, Theorem 1.2; https://arxiv.org/abs/2604.01578
+- 核对范围。Actual local Theorem 1.2 gives the finite Dobiński/Bessel coefficient recurrence for D_r; the following Theorem 1.3 gives its finite-ring A analogue. The paper explicitly notes that the relevant nonzero/irrationality-type questions remain unknown, and it does not concern the real Euler constant’s irrationality.
 - 依赖与状态。finite multiple zeta values in A / Kaneko–Matsusaka–Seki finite gamma analogues / Gregory-polynomial identities and Fermat-quotient finite logarithms candidate — retain only finite-ring identities with their ambient ring; no transfer to real gamma or irrationality is licensed.
 - 调用入口。[Gregory 有限类似物](finite-rational-series.md)
 - 复核记录。2026-11-30T23:29:22+08:00。adopted-local。component。
-- 已采用构件。Local hash, header, Theorem 1.2 and its finite-ring scope were rechecked. The source depends mathematically on finite multiple-zeta/finite-gamma frameworks, Gregory-polynomial identities and Fermat-quotient finite logarithms. The standard-library script adopts only the integer coefficient recurrence, never a real-gamma approximation or irrationality inference.。 [math-gamma-gregory-series-interval](../../math-gamma-gregory-series-interval/references/dobinski-gregory-finite-analogue.md)
-- 采用范围。arXiv:2604.01578v1, 2026-04-02。物理页 14; local pp. 1-3。 [主来源](https://arxiv.org/abs/2604.01578v1)
+- 已采用构件。Local hash, header, Theorem 1.2 and its coefficient-recurrence scope were rechecked. The source depends mathematically on finite multiple-zeta/finite-gamma frameworks, Gregory-polynomial identities and Fermat-quotient finite logarithms. The standard-library script adopts only the integer coefficient recurrence, never a real-gamma approximation or irrationality inference.。 [math-gamma-gregory-series-interval](../../math-gamma-gregory-series-interval/references/dobinski-gregory-finite-analogue.md)
+- 采用范围。arXiv:2604.01578v1, 2026-04-02。物理页 2–3。 [主来源](https://arxiv.org/abs/2604.01578v1)
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-gamma-gregory-series-interval@a507367540e06c3f33fcecb2180320e3f5514a82c3a0ea668a5d0289de8ab59d。
+- 处置依据。已重算 SHA-256 一致。arXiv:2604.01578v1（2026-04-02，14 页；仅见 accepted notice，未采用终版）物理 pp.2–3 的 Theorem 1.2 给出 b_{r,j} 递推，Theorem 1.3 才进入有限环 A。重放 r=2,n≤9 得 (1,0),(0,1),(1,0),(1,1),(2,2),(5,4),(13,10),(36,29),(109,90),(359,295)。仅采用整数递推；不转移为实 γ 逼近或无理性。现 gamma 索引将该回放写为 Theorem 1.1，和实际 Theorem 1.2 不符。
 
 ### 29 · On finite analogues of Euler's constant
 
@@ -817,6 +882,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T18:08:08+08:00。scoped-context-reviewed。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。
+
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
 - 版本与身份。Tanguy Rivoal, Michigan Mathematical Journal 61(2) (2012), 239–254, DOI:10.1307/mmj/1339011525; local prepublication dated 2011-03-05, hash-verified (234,498 bytes). SHA-256 为 `0bac95bf781ec79692bbcb52e2045b5bc3007b978344ea38d9b5503326812418`。
@@ -858,6 +927,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。SHA and 18 pages verified: arXiv:2210.06768v2. The local proof gives explicit P_n,Q_n recurrences, positive denominator lower bounds, and a convergent bracket for F(x)=e^x E_1(x); it is a reusable continued-fraction enclosure for delta=F(1), not Euler's gamma.。定位。physical pp.6--7, (3.2), (4.1)--(4.4), Theorem 4.1; pp.15--16, Theorems 7.1--7.2。全卷 18 页。后续条件。For an irrationality conclusion one must prove the source's separate nonvanishing delta B_i-A_i for every constructed difference; the paper does not establish it.。
 - 已采用构件。物理页 1, 6, 7, 15, 16。For x>0, construct the source's P_n(x),Q_n(x) continued-fraction convergents for F(x)=e^xE_1(x); delta=F(1) only. The irrationality implication requires independently proving every delta B_i-A_i is nonzero. [方法说明](../../math-gamma-continued-fraction-recurrence/references/euler-gompertz-cf-bracketing-ext0035.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-gamma-continued-fraction-recurrence@5de359aaa5790fcbe45241140ad738c992ea16bc485697be9928609fe531261d。
+- 处置依据。已重算 SHA-256（1,995,294 bytes）一致；arXiv:2210.06768v2（2024-09-22，未建立正式发表版本）。物理页 6--7 实读 (3.2)、(4.2)--(4.4) 与 Theorem 4.1 的 x>0 分母下界；页 15--16 明示 δ=F(1) 的无理性仅在每个 δB_i−A_i 非零时成立。仅保留 F(x)=e^xE_1(x) 的条件性 continued-fraction bracket，不转移到 Euler γ。
 
 ### 46 · Series and Product Representations of Gamma, Pseudogamma and Inverse Gamma Functions
 
@@ -946,6 +1019,10 @@
 - 本次依据。SHA and 16 pages verified: arXiv:2501.10090v3. Theorem 2.1 gives a specific shifted-Apery continued fraction and recurrence for (Gamma(1/4)/Gamma(3/4))^4, with two local derivations; p.4 supplies the exact common-denominator obstruction to an irrationality inference.。定位。physical pp.1--4, Theorem 2.1, recurrence (1), and denominator-growth warning。全卷 16 页。后续条件。Use a separate denominator-growth certificate before attempting any arithmetic conclusion; source explicitly says it provides no new irrationality results and it is not a result about Euler's gamma.。
 - 已采用构件。物理页 1, 2, 3, 4。Use the shifted-Apery recurrence/continued fraction only to approximate (Gamma(1/4)/Gamma(3/4))^4. The source proves no irrationality result and explicitly records inadequate common-denominator growth. [方法说明](../../math-gamma-continued-fraction-recurrence/references/apery-shifted-gamma-quotient-cf-ext039.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-gamma-continued-fraction-recurrence@5de359aaa5790fcbe45241140ad738c992ea16bc485697be9928609fe531261d。
+- 处置依据。arXiv:2501.10090v3（2025-11-03；16 页；未核得期刊版）与本机原件哈希一致。物理页 3 的 Theorem 2.1、页 4 的递推 (1) 确为 (Γ(1/4)/Γ(3/4))^4 的移位 Apéry 连分数；以两组有理初值精确回放至 n=5，递推恒等式均成立。页 4 明言公分母增长不足，未采用无理性结论或 Euler 常数结论。
+
 ## 算术 Gevrey、特殊函数与指数动机
 
 ### 17 · Euler’s constant and exponential motives
@@ -1033,6 +1110,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
 - 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。Powers, arXiv:2511.01849v7，第1–2页 (5),(7)–(9)。R71 实际复跑 eta(1),order=1,terms=4 成功，严格区间 (229/288,5737/7200)，下一项界 1/600，排除候选4/5；仅 eta(1)，不构成 gamma 单独包络或无理性结论。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。R72 reran gumbel_eta_interval.py --order 1 --terms 4 --candidate 4/5 --self-test successfully: strict eta(1) interval (229/288,5737/7200), next-term bound 1/600, and 4/5 excluded. It is not a gamma-only enclosure or irrationality result.
 
 
 ## 素数间隙与有界整数块
@@ -1128,3 +1209,7 @@
 - 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
 - 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T18:08:08+08:00。dependency-rechecked。math-euler-constant-irrationality@d725e6664fc4fef222b7ab72cafb2e5ca861004f692605bbbb4f56cc087e849b。
+- 处置依据。增加完整端点的短截断核验，核对半截与端点公式各自的指标。此条沿用该来源既有版本、定位及数学用途。

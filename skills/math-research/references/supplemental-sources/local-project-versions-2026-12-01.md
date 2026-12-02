@@ -203,6 +203,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-euclidean-ball-maximal@9fca5b01dde360f9c6ec95dc0b577aec523182b9544c03f25b9bbc729dd1822d。
 - 处置依据。增加固定支持模式的分数标记原对偶证书，核对其共享来源假设。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adjacent。context。
+- 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-euclidean-ball-maximal@d4d690713e416284186844d2c543858ce1ab522a660a3efc55798d59a7848ca6。
+- 处置依据。接入共享标记覆盖率的反例参数核验及现有原对偶入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列
@@ -220,6 +224,10 @@
 - 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adjacent。context。
+- 复核处置。2026-12-02T18:08:08+08:00。adjacent-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### 欧拉常数项目稿 · 有限分母排除
 
 - 原件。本机研究稿。SHA-256 5d79beb3783a891d4a614608386a1d573a4f89e3eb2124e3a1688d6e946f7e15。
@@ -234,6 +242,10 @@
 - 复核记录。2026-12-02T17:21:19+08:00。version-only。citation。
 - 复核处置。2026-12-02T17:21:19+08:00。version-relation-reviewed。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
 - 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T18:08:08+08:00。version-only。citation。
+- 复核处置。2026-12-02T18:08:08+08:00。version-relation-reviewed。math-sondow-log-fractional-certificate@e9fed760840c541ab0f4d6f865f2ed2bd78c5512a6271ca490f6781a18f84307。
+- 处置依据。核对完整端点的整除、层差及对数判据的各自条件。此条沿用该来源既有版本、定位及数学用途。
 
 ## 版本、附材与原件追踪
 

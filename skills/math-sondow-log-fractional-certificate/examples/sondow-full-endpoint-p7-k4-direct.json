@@ -1,0 +1,17 @@
+{
+  "mode": "sondow_full_endpoint_compression",
+  "endpoint": "p^k-1",
+  "p": 7,
+  "k": 4,
+  "resource_limit": 5000,
+  "verify_next_depth": true,
+  "direct_harmonic_check": true,
+  "expected": {
+    "modulus_p_to_k": 2401,
+    "compression_depth": 0,
+    "source_terms": 1,
+    "scaled_harmonic_center_p_to_k_A_p_to_k_minus_1_mod_p_to_k": 1371,
+    "crosscheck": {"requested": true, "passed": true, "terms": 7},
+    "direct_harmonic_check": {"requested": true, "passed": true, "value": 1371}
+  }
+}

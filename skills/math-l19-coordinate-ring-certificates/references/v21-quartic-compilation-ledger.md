@@ -12,8 +12,10 @@ construction separately. A sum of squares can cancel there.
 For the specific v21 manuscript, the local SHA-256
 `61410502c6d71bcbd7f699a697c8ea2e7a7d9ea294c61b31225f1e37754e9d47`
 matches the PDF at public commit
-`964d7dd71f253091dbc5eac793b78cc56d1fcc73`. Physical pp. 799–821 contain
-the displayed construction. The genuine source tables and 229-coordinate
+`964d7dd71f253091dbc5eac793b78cc56d1fcc73`. Physical p. 11 states the
+229-coordinate construction, and pp. 26–62 give its 207-row table and
+quartic expansion. Physical pp. 799–821 instead contain the separate
+222-variable A33–A34 family. The genuine source tables and 229-coordinate
 quartic were checked together using the pinned construction scripts.
 [Fixed v21 construction package](https://github.com/elliotglazer/diophantine-z-q/tree/964d7dd71f253091dbc5eac793b78cc56d1fcc73/research/version21/construction)
 

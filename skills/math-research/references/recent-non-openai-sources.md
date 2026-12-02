@@ -165,12 +165,20 @@
 - 本次依据。物理页 2–5 的 (1.1)–(1.4) 固定秩三归一化、复共轭、环面外零延拓及未归一化的正号 Fourier 变换。为小素数的指定参数实现分圆域精确系数回放。Theorem 1.1 的一致常数和异常集控制需要核实 Proposition 5.7 及 Lemmas 6.2、6.4 等证明依赖。
 - 已采用构件。对给定小素数和指定频点核对四环 Fourier 值的精确系数。 [有限分圆域回放](../../math-l16-prime-sieve-certified-transfers/scripts/replay_rank_three_kloosterman.py)
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l16-prime-sieve-certified-transfers@24beff985e5434704a0664bb047c228f83acc79f08b4257d8d902f16ed0352b3。
+- 处置依据。Zenodo v1（27 页；DOI 10.5281/zenodo.24430590）与索引固定来源一致。物理页 2--5 的 (1.1)--(1.4) 规定 Kl3 归一化、共轭、零延拓及正号 Fourier 和；实跑 p=5 指定参数精确系数并与 50 位直接复和交叉比对，误差 4.85e-50，且零延拓与共轭检查通过。未采用 Theorem 1.1、异常集或 Proposition 5.7/Lemmas 6.2、6.4。
+
 ### Infinitely Many Small Prime Gaps of 180 or Less
 
 - 来源与本机版本。Sahibzada Allahyar、Theodoros Yianni。Zenodo v1。34 页。SHA-256 为 `742dca88192aaf7d59506e8e2eb4e314074a14f7febcdeac420e35ae49837f7b`。 [登记版本](https://doi.org/10.5281/zenodo.24430219) · [固定源码 PDF](https://github.com/sahibzada-allahyar/math/blob/98dd9c9b95b22913916f6be0934da25e0c1773df/preprint/prime-gaps-180/prime_gaps_at_most_180.pdf)
 - 复核记录。2026-11-30T16:44:00+08:00。adopted-local。component。
 - 本次依据。物理页 4–5 的 Lemma 2.1 使用 39 个位移，阈值 180 下唯一超距对是两个跨度 182 的端点。逐点核对超距对与费用，并运行正余量、端点等号和额外超距对三个输入。主定理的结论还依赖 A1–A4 及数值条件。
 - 已采用构件。固定有限位移集合的唯一超距对与点态费用检测。 [有限端点费用](../../math-l16-prime-sieve-certified-transfers/references/allahyar-endpoint-cost-detection.md)
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l16-prime-sieve-certified-transfers@24beff985e5434704a0664bb047c228f83acc79f08b4257d8d902f16ed0352b3。
+- 处置依据。Zenodo v1（34 页；DOI 10.5281/zenodo.24430219）与索引固定来源一致。物理页 4--5 的 Lemma 2.1 给出 39 位移在阈值 180 下唯一超距端点对 {0,182}；实跑正例得到 N=3、端点费用 1、裕量 1 和见证 (0,6)，仅端点例裕量为 0，额外长对输入被拒绝。未采用 A1--A4、Numerical、Lean 或无穷 prime-gap 结论。
 
 ### Riemann Hypothesis and Dirichlet GRH: author’s note
 
@@ -250,6 +258,10 @@
 - 本次依据。Author manuscript v2 (7 Nov 2026; 11 physical pages; no journal/preprint identifier stated). Physical p. 4 prints Frobenius, x-adic uniqueness, and a characteristic-two fixed-point support lemma. The distilled finite checker verifies F=x+F(x^p) on an exact finite prefix; p=2,N=32 has support [1,2,4,8,16,32]。定位。physical p. 4: Frobenius, x-adic uniqueness, and characteristic-two fixed-point support。全卷 11 页。后续条件。The finite recurrence checker does not identify OEIS sequences, prove all thirteen named conclusions, or verify Lean claims. Any infinite statement still requires its defining equation and a separate x-adic uniqueness proof with hypotheses checked。
 - 已采用构件。物理页 4。Exact finite coefficient-window checks for the typed recurrence F=x+F(x^p) over a prime field; no OEIS identification or infinite named theorem. [方法说明](../../math-finite-field-formal-series-congruences/references/hanna-frobenius-xadic-congruence.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-field-formal-series-congruences@07317bf669cb38a937e197aced71f27ed39974eee5556029661839864eea0635。
+- 处置依据。已重算 SHA-256（496,229 bytes）一致；作者稿 v2（2026-11-07）物理页 4 实际读到 F_p[[x]] Frobenius、x-adic 唯一性与 F=x+F^2 的二幂支撑。有限精确回放 p=2,N=64 的 support=[1,2,4,8,16,32,64]、exact_window=True；未推广为 OEIS 无穷断言或 Lean 声称。
+
 ### Irrationality measures from Löwner determinants
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。73 页。SHA-256 为 `c53187157e4e46ac2f75d33e55566fa727cfc218533916337c200ffad3f19c34`。 [发布入口](https://github.com/slitsey/catalan-irrationality-measure/tree/main/paper-trigamma)
@@ -302,6 +314,10 @@
 - 复核记录。2026-11-30T17:30:00+08:00。adopted-local。component。
 - 本次依据。v3 和作者公开库固定提交 `cd53b549a7fd5a7a903e4b3147fef8f4d4b4e39e` 已再次核对。物理页 50、53 所述的高阶组件仍缺 270 个选定零点索引、二进尺度预条件、定向 Arb 输出和 683 块覆盖记录。已运行的严格有理数脚本仅验证一般的下三角合同变换如何保持各阶主子式符号，并不重放 v3 的输入。定位。Physical pp. 50, 53；本机 SHA-256 `d3cd19f47a11051eb024ca7f81e9f7c799c1e407ad076a3f3854975873fdcab4`；固定公开目录树。全卷 53 页。后续条件。发布选定索引、预条件、Arb 输入和定向输出以及覆盖组装记录，再逐项重放矩阵和区间不等式。有限 PF 阶数仍不能导出 RH。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-xi-theta-finite-certificates@0c1734aabc06183d205e9b5c695460f4f77a12aae17515fb0ca606205f5c7be6。
+- 处置依据。Sra v3/arXiv:2611.02944v1《On some positivity properties of the Riemann Xi function》物理页50的下三角合同构件；严格有理回放含正、负和零主子式，逐阶保持符号。原稿页50、53所需270个零点索引、预条件、定向 Arb 输出与683块覆盖记录未随 PDF 提供，故不重放其 PF 阶数。
+
 ### Sharp order-four sign regularity of a Jacobi theta kernel
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。11 页。SHA-256 为 `174241481c47fe7a7228ee173d9784e68f8b2f4223ee3b83e19cfc9553bf02a0`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/csordas/v1/csordas-v1.pdf)
@@ -318,6 +334,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。The source contains exact algebraic transfer lemmata from caller-certified Wronskian signs to Hankel-kernel reverse regularity, independently usable without accepting its unavailable compact interval sign computation。定位。physical pp. 2--5 (definitions, Lemmas 2.1--2.2, and interval-trust boundary)。全卷 11 页。后续条件。For the theta-kernel signs themselves, obtain and rerun the mpmath.iv/SymPy certificate with all tail and interval data; the adopted transfer does not establish any Wronskian premise。
 - 已采用构件。物理页 2, 3, 4, 5。For a caller-supplied C^(2q-2) function with independently certified strict signed Wronskians, transfer to strict reverse regularity of s(x+y). The source theta signs and fifth-order witness are not adopted. [方法说明](../../math-xi-theta-finite-certificates/references/sra-wronskian-hankel-transfer.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-xi-theta-finite-certificates@0c1734aabc06183d205e9b5c695460f4f77a12aae17515fb0ca606205f5c7be6。
+- 处置依据。Sra v1 作者预印本《Sharp order-four sign regularity of a Jacobi theta kernel》物理页2--5的 Lemmas 2.1--2.2 给出 Wronskian 到 Hankel 逆正则性的条件传递；实际抽取的是该代数/切比雪夫条件引理。其 θ 核四阶符号、区间算术及五阶失败仍无本地证书回放，不能推出 RH。
 
 ### Simple critical zeros in a weighted family of Dirichlet L-functions
 
@@ -347,6 +367,10 @@
 - 本次依据。The hyperbolic-secant shifted-density formula gives a bounded strip-smoothing interface. Its pointwise positive formula and the profile-to-Laplace transformation are explicitly stated, with convergence retained as a caller premise for a new infinite family.。定位。physical pp. 3--5, Proposition 2.2, Theorem 2.3, and Lemma 2.4。全卷 35 页。后续条件。Prime-based width improvements require the directed certificate inputs. A zero-family application needs its strip bound, pairing, and convergence justification.。
 - 已采用构件。物理页 3, 4, 5。Strip Poisson smoothing under caller-supplied pairing and convergence conditions, excluding narrower computational certificates. [方法说明](../../math-strip-poisson-smoothing/references/strip-poisson-smoothing.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-strip-poisson-smoothing@cefe07b45553f3033633b7a40f8ae8bd3228097081bbe5f1e7aadd0aeb88610e。
+- 处置依据。复算 SHA-256 一致。物理页 2--4 的 Proposition 2.2 与 Theorem 2.3 明确给出 p_K/P_K 的 CM 判别及仅用临界带时 a>=1/2 的 Poisson 基线（半方差 1/8）；页 5 的素数改进另依赖定向舍入计算。技能仅保留调用者提供带界、配对与收敛条件时的基线陈述，未重放零点或素数证书。
+
 ### The decomposition lengths of a numerical semigroup form an interval
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。9 页。SHA-256 为 `528fe7e19805ae7af8a83eb6c88d437e0413b0d764c439e942ca74b1dd4299c9`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/numerical-semigroup-lengths/note.pdf)
@@ -363,6 +387,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。Author manuscript dated 20 Nov 2026; no publication identifier was verified. Physical pp. 1--5 define irredundant intersections and the special-gap proof route. A direct finite gap-set enumerator independently validates all oversemigroups, irreducibility, and irredundant intersection lengths; on the source p. 6 example with gaps {1,2,3,5,6,7}, it obtains exactly lengths [2,3]。定位。physical pp. 1,3--5: decomposition definition, special-gap cover criterion, and exchange route; p. 6 printed example。全卷 9 页。后续条件。Adoption is an exact finite enumerator only. The universal interval theorem, special-gap cover characterization, normalizing exchange, claimed Lean proof, and every unbounded semigroup input remain separate proof dependencies。
 - 已采用构件。物理页 1, 3, 4, 5, 6。Exact finite enumeration of irreducible-oversemigroup irredundant decomposition lengths from a caller-supplied gap set; no universal interval theorem. [方法说明](../../math-two-generator-graded-semigroup-certificates/references/numerical-semigroup-special-gap-lengths.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-two-generator-graded-semigroup-certificates@ea23f5b091edd3cc1409f0576b4c6b4635135b4e5be0d6257f5699e23b7c6478。
+- 处置依据。Dong，2026-11-20 作者稿《The decomposition lengths of a numerical semigroup form an interval》物理页1--5给出不可约超半群交分解和 special-gap 路线；有限 gaps={1,2,3,5,6,7} 穷举得 15 个超半群、不可约长度集 {2,3}（连续）。不采纳全文任意数值半群的区间定理或其声称的 Lean 回放。
 
 ### The generalized Wilf conjecture for semigroups graded by a two-generated numerical semigroup
 
@@ -384,7 +412,7 @@
 ### Z is Diophantine in Q, version 21
 
 - 来源与本机版本。其他 GitHub 作者。v21 · 作者公开原稿。833 页。SHA-256 为 `61410502c6d71bcbd7f699a697c8ea2e7a7d9ea294c61b31225f1e37754e9d47`。 [发布入口](https://github.com/elliotglazer/diophantine-z-q/blob/main/manuscripts/quartic_v21.pdf)
-- 原文位置。p. 366, Theorem 1.1; p. 367, Theorem 1.2; pp. 799–821, Appendix A33–A34
+- 原文位置。p. 366, Theorem 1.1; p. 367, Theorem 1.2; p. 11 and pp. 26–62, Part I V21.1/V21.4–V21.5 (229-variable construction); pp. 799–821, Appendix A33–A34 (separate 222-variable family)
 - 局部构件。Explicit finite sum-of-weighted-squares/quadratic-equation compilation purportedly preserves rational projection while producing quartic Diophantine definitions.
 - 依赖。833-page v21 project manuscript. Theorem 1.1 depends on many external arithmetic/modularity/height inputs and author-specific supporting proofs; Theorem 1.2 has an explicitly ineffective N0, while N≥53 is only a coefficient threshold. This bounded review cannot certify the dependency chain.
 - 审阅状态。held
@@ -393,14 +421,18 @@
 - 复核记录。2026-11-26T19:04:42+08:00。held。dependency。
 - 本次依据。The local v21 original is an 833-page dependency-heavy project manuscript. The displayed global Diophantine conclusion and quartic constructions inherit many arithmetic, modularity, and height components outside this bounded source review.。定位。physical pp. 1--4, project claims and dependency table。全卷 833 页。后续条件。Build a dependency graph and isolate one fully specified polynomial transformation whose rational projection semantics can be independently checked before adopting a component.。
 - 复核记录。2026-11-26T19:33:26+08:00。held。dependency。
-- 本次依据。The local 833-page v21 PDF exactly matches the public repository copy at revision 964d7dd71f253091dbc5eac793b78cc56d1fcc73. The repository makes the manuscript and extensive project material available, but the displayed global conclusion still has a large arithmetic, modularity, height, and construction dependency graph that was not independently closed in this bounded review。定位。physical pp. 1-4, 366-367, 799-821; public manuscripts/quartic_v21.pdf and research/version21/。全卷 833 页。后续条件。Build and audit a dependency DAG, then isolate one fully specified polynomial transformation with independently checked rational-projection semantics before adopting any component。
+- 本次依据。The local 833-page v21 PDF exactly matches the public repository copy at revision 964d7dd71f253091dbc5eac793b78cc56d1fcc73. The repository makes the manuscript and extensive project material available, but the displayed global conclusion still has a large arithmetic, modularity, height, and construction dependency graph that was not independently closed in this bounded review。定位。physical pp. 1-4, 11, 26-62, 366-367 (229-variable construction and global claims), and 799-821 (separate 222-variable A33–A34 family); public manuscripts/quartic_v21.pdf and research/version21/。全卷 833 页。后续条件。Build and audit a dependency DAG, then isolate one fully specified polynomial transformation with independently checked rational-projection semantics before adopting any component。
 - 复核记录。2026-11-26T20:08:24+08:00。held。dependency。
-- 本次依据。The v21 PDF is pinned to public revision 964d7dd71f253091dbc5eac793b78cc56d1fcc73, but the recovered repository checkout is a very large dependency tree and did not yield a bounded, independently replayed rational-projection certificate. The global conclusion remains unsupported here。定位。Physical pp. 1--4 (project claims/dependency scope), pp. 366--367 (Theorems 1.1--1.2), and pp. 799--821 (quartic appendices)。全卷 833 页。后续条件。Complete a clean fixed-revision checkout/build, then isolate and independently check one fully specified polynomial transformation with rational-projection semantics before any Z-in-Q transfer。
+- 本次依据。The v21 PDF is pinned to public revision 964d7dd71f253091dbc5eac793b78cc56d1fcc73, but the recovered repository checkout is a very large dependency tree and did not yield a bounded, independently replayed rational-projection certificate. The global conclusion remains unsupported here。定位。Physical pp. 1--4 (project claims/dependency scope), p. 11 and pp. 26--62 (229-variable rows and quartic), pp. 366--367 (Theorems 1.1--1.2), and pp. 799--821 (separate 222-variable A33--A34 family)。全卷 833 页。后续条件。Complete a clean fixed-revision checkout/build, then isolate and independently check one fully specified polynomial transformation with rational-projection semantics before any Z-in-Q transfer。
 - 复核记录。2026-11-26T20:37:23+08:00。candidate。dependency。
-- 本次依据。The v21 PDF is byte-identical to public source commit 964d7dd71f253091dbc5eac793b78cc56d1fcc73. Its documented checker was actually replayed: it hash-verified 25 files, exactly regenerated the saved construction, recomputed syntactic bounds, and passed four finite suites. Its own report explicitly says arithmetic_theorem_proved=false and excludes rational-zero projection/global height/machine semantics, so this preserves only a source-pinned finite construction-integrity interface, not the global theorem。定位。physical pp. 1--4, 366--367, 799--821; public commit 964d7dd71f253091dbc5eac793b78cc56d1fcc73; construction/README.md and actual evidence/zq-v21-construction-checks.json。全卷 833 页。后续条件。For an adoption, independently prove or formally check one selected rational-projection transformation; do not infer it from the finite fixtures or construction hash。
+- 本次依据。The v21 PDF is byte-identical to public source commit 964d7dd71f253091dbc5eac793b78cc56d1fcc73. Its documented checker was actually replayed: it hash-verified 25 files, exactly regenerated the saved construction, recomputed syntactic bounds, and passed four finite suites. Its own report explicitly says arithmetic_theorem_proved=false and excludes rational-zero projection/global height/machine semantics, so this preserves only a source-pinned finite construction-integrity interface, not the global theorem。定位。physical pp. 1--4, 11, 26--62, 366--367 (229-variable construction and global claims), and 799--821 (separate 222-variable A33--A34 family); public commit 964d7dd71f253091dbc5eac793b78cc56d1fcc73; construction/README.md and actual evidence/zq-v21-construction-checks.json。全卷 833 页。后续条件。For an adoption, independently prove or formally check one selected rational-projection transformation; do not infer it from the finite fixtures or construction hash。
 - 复核记录。2026-11-26T21:06:57+08:00。adopted-local。component。
-- 本次依据。At the matching pinned v21 commit independently replayed the printed rows and coefficient expansion. All 207 normalized quadratic rows compile to the displayed 229-variable quartic with 3312 monomials. Exact check of printed TeX rejects all ten mutations. Over Q the sum of squares vanishes exactly on the common zero set of these rows。定位。Physical pp. 799–821, displayed quadratic system and quartic; pinned research/version21/construction package。全卷 833 页。后续条件。To identify its rational input projection with Z, separately certify the arithmetic soundness and completeness of the printed row system and the named global dependencies。
-- 已采用构件。物理页 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821。Rational zero-set equivalence for the checked displayed quadratic rows and their sum-of-squares quartic. Global input-projection completeness and soundness remain separate. [方法说明](../../math-l19-coordinate-ring-certificates/references/v21-quartic-compilation-ledger.md)。
+- 本次依据。At the matching pinned v21 commit independently replayed the printed rows and coefficient expansion. All 207 normalized quadratic rows compile to the displayed 229-variable quartic with 3312 monomials. Exact check of printed TeX rejects all ten mutations. Over Q the sum of squares vanishes exactly on the common zero set of these rows。定位。Physical p. 11 and pp. 26–62, displayed 229-variable quadratic system and quartic; pp. 799–821 are instead the separate 222-variable A33–A34 family; pinned research/version21/construction package。全卷 833 页。后续条件。To identify its rational input projection with Z, separately certify the arithmetic soundness and completeness of the printed row system and the named global dependencies。
+- 已采用构件。物理页 11, 26–62。Rational zero-set equivalence for the checked displayed 229-variable quadratic rows and their sum-of-squares quartic. Physical pp. 799–821 are retained only as the separate 222-variable A33–A34 family. Global input-projection completeness and soundness remain separate. [方法说明](../../math-l19-coordinate-ring-certificates/references/v21-quartic-compilation-ledger.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l19-coordinate-ring-certificates@a3e25dfd3376e799e37b7cbb31e25b908e9b467071f4483a6f87cce6cac4e119。
+- 处置依据。已重算 SHA-256 一致。v21 作者预印本实际物理 p.11 给出 229 变量、207 行、3312 单项式的有限构造；pp.26–62 列出行表和展开说明。固定源码回放 verify229/check_printed/verify_arithmetic：207 行、229 变量、3312 项，10 个篡改均被拒，N=15 的有理正余量为 196519/1365000。仅采用已打印行的有限编译/平方和零集接口；不采用 Z 在 Q 中的投影结论。索引现写的 pp.799–821 实为 222 变量 A33–A34，定位与 229 行构造不符。
 
 ### A roadmap of the claimed Lean proof of the Riemann hypothesis and GRH for Dirichlet L-functions
 
@@ -428,6 +460,7 @@
 ### The Aaronson–Ambainis conjecture on influences
 
 - 来源与本机版本。Anthropic 关联。PSI publication using a non-public Anthropic model; adjacent to A28, not an Anthropic publication。60 页。SHA-256 为 `7b411d8daf83c29a4a613e8c19f3d82810deff82f413f25b8cd52285ae9ea87d`。 [发布入口](https://psi.inc/research/aaronson-ambainis/index.html)
+- 调用入口。[probability-boolean-fourier-invariance](../../probability-boolean-fourier-invariance/references/walsh-multilinear-bridge.md)。
 - 原文位置。local PDF sha256=7b411d8daf83c29a4a613e8c19f3d82810deff82f413f25b8cd52285ae9ea87d; pp. 1–2, 5–14, 18
 - 局部构件。Related PSI paper (not Anthropic publication): claims a polynomial influence lower bound (Theorem 1.1/Corollary 1.2) and an AI-produced Lean formalization. The readable route runs bijection theorem → determinant/antipodal/all-pairs inequalities → row bound → averaging.
 - 依赖。The conclusion relies on the detailed combinatorial lemmas and the cited/linked PSI Lean repository; pp. 1–2 report kernel checking but this audit neither inspected the complete proof chain nor built the stated Lean revision.
@@ -454,6 +487,10 @@
 - 复核记录。2026-11-30T17:30:00+08:00。adopted-local。dependency。
 - 本次依据。固定 Lean 4.33.0 工作区实际加载四个顶层定理，并以 `PrintedConjecture`、`ExplicitBound`、`ExplicitBoundPM` 与 `FbsDegreeBound → ExplicitBoundImproved` 的精确类型试项通过。普通数学部分另由 Walsh 多线性桥接补齐，精确真值表检查 123 个函数，核对方差、强制翻转影响力和显式常数的有理下界。该接口检查没有重跑完整构建或 fresh 内核检查。后续独立转写 `ExplicitBoundPM` 的定义等价审计在五分钟资源界内未完成而停止，故没有新的语义或内核结论。定位。Physical pp. 1--2, 5--6；固定 `Conjecture.lean`、`Main.lean` 和本机 SHA-256 `7b411d8daf83c29a4a613e8c19f3d82810deff82f413f25b8cd52285ae9ea87d`。全卷 60 页。后续条件。若需额外的独立定理审计，为完整定义等价比较设定资源预算，并继续将其结果与既有 Main 构建、公理报告和 fresh 重放分开记录。 [接口和数学桥接](aa-formal-replay.md)
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。已重算 SHA-256（454,110 bytes）一致；2026-11 稿物理页 1--2、5--6 读得 Theorem 1.1 与 Corollary 1.2 的低度有界多项式影响力条件及显式下界。仅记录原稿陈述/版本，不把所称 Lean 形式化或完整证明链当作本轮复核。本轮重放已采用的二维 Walsh 归一化，次数 2，方差 1/8，逐坐标影响力 1/8、1/16。
+
 ### Critical bond percolation on the integer lattice
 
 - 来源与本机版本。Anthropic 官方。Anthropic release at pinned commit; technical guide accompanying Lean。15 页。SHA-256 为 `5540fee046a4dfff0247410630aec8d6b42c8f3c074c19e98a3b66f8f9410a75`。 [发布入口](https://github.com/anthropics/formal-math/blob/795efb86f191735c5481675763537cfb4ff37e55/percolation/README.md)
@@ -477,6 +514,10 @@
 - 本次依据。Verified the exact elementary implication AdditiveGluing to NearOneGluing at the pinned source by delta=epsilon/2 with strictness retained. The scalar regression covered 2592 rational admissible instances and the equality boundary。定位。Physical pp. 6–14 for the proof route; Statements.lean and AdditiveGluing/Suffices.lean at 795efb86。全卷 15 页。后续条件。The indispensable conditioned-slack hierarchy and its additive gluing conclusion still need full proof/replay, plus Kozma–Nitzan conditional and lattice bridges. This current transfer assumes the additive inequality。
 - 已采用构件。物理页 6, 7, 8, 9, 10, 11, 12, 13, 14。Elementary conditional implication and exact rational boundary guard. Requires the supplied additive inequality for the declared finite percolation model. [方法说明](../../probability-percolation-renormalization/references/additive-gluing-near-one.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。probability-percolation-renormalization@061569ff6c16f6ba1f16df4e79e309fcdec181d6a00b532882daed84bec29f05。
+- 处置依据。Leder《θ(pc)=0 for Bernoulli bond percolation on Z^d: a guide to the Lean formalization》物理页1--4及固定 formal-math 提交 795efb86；只复核 AdditiveGluing ⇒ NearOneGluing 的 δ=ε/2 严格/非严格量词桥，2592 个有理边界回归均通过且等号弱化被拒。未构建其主 Lean 开发，未采纳 θ(pc)=0 主结论。
+
 ### A negative answer to a question of Carenini on almost independent sets in regular graphs
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。20 页。SHA-256 为 `902d56412030f1fb983d1581e264bcb0c8ed4fe3f6fbcc7236e2a7bcb1f576c2`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/carenini-almost-independent/note.pdf)
@@ -492,6 +533,10 @@
 - 本次依据。Author-hosted manuscript (20 physical pages; publication identifier not verified here). Physical p. 1 states the finite triangular-prism versus K_{3,3} witness at (n,d,gamma)=(6,3,1/18). Exhaustive enumeration independently returns 28 and 24 subsets, respectively, with at most one induced edge。定位。physical p. 1: triangular-prism versus K_{3,3} finite counterexample。全卷 20 页。后续条件。The checker proves only counts for supplied finite simple graphs; it does not establish the paper's later structural or asymptotic claims。
 - 已采用构件。物理页 1。Exhaustive low-induced-edge subset counts and degree regularity for supplied small simple graphs; no extremal or asymptotic claim. [方法说明](../../math-regular-graph-low-induced-edge-count/references/carenini-triangular-prism-witness.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-regular-graph-low-induced-edge-count@23bada4dcf113067ff27fd6e99ab608c888822a96c9db7998d92681190075f92。
+- 处置依据。复算 SHA-256 一致。物理页 1 的 (n,d,gamma)=(6,3,1/18) 反例可直接枚举：三角柱在至多一条诱导边时计数 28，K_3,3 为 24，二者均 3-正则。未采纳后续结构或渐近结论。
+
 ### A product inequality for Walsh coefficients and two conditional Fourier entropy–influence bounds
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。10 页。SHA-256 为 `101196d99d383432ef15512bca0854863fa17f05a725798f85666758741ee822`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/fei-nonflat-spectra/note.pdf)
@@ -502,6 +547,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。Actual pp.2--4 give a nonduplicate signed-determinant proof and exact lower-mass/comparability conditional FEI interfaces; current Boolean-Fourier references fix normalization but do not contain this gate.。定位。Theorems 1--5, Lemmas 1--4 and proofs, physical pp.2--4.。全卷 10 页。后续条件。Caller must compute exact Fourier support/masses and certify the stated delta or L premise; Lean build remains unverified.。
 - 已采用构件。物理页 1, 2, 3, 4。Sign-valued Boolean cube with exact Fourier support and caller-certified lower-mass or inclusion-comparability premise; conditional FEI only. [方法说明](../../probability-boolean-fourier-invariance/references/walsh-product-conditional-fei.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。Dong 作者预印本《A product inequality for Walsh coefficients and two conditional Fourier entropy--influence bounds》物理页2--4以包含矩阵行列式和对数平均导出带 δ 或 L 前提的条件 FEI 界；仅保留调用者精确验证 Fourier 支持与质量前提后的条件门，不声称一般 FEI 或外部 Lean 构建已复现。
 
 ### Answers to three problems of Hak, Kozerenko and Oliynyk on the triameter of graphs
 
@@ -522,6 +571,10 @@
 - 本次依据。Author manuscript version 2 (September 2026; no publication identifier verified). Exact replay of both printed edge lists gives medianity, diameters 4, triameters 8 and 12, G1 peripheral vertices [3,7], G1 witness {1,5,6}, G2 unique triametral triple {1,4,7}, and distance-heredity of G2 by all connected induced subgraphs。定位。physical pp. 2,4--5: edge lists, grid realizations, and finite witness arguments。全卷 13 页。后续条件。Adoption is confined to the supplied eight-vertex witnesses. The minimality/uniqueness enumeration, the general distance-hereditary theorem, its Bandelt--Mulder premise, and the claimed Lean artifact are not certified。
 - 已采用构件。物理页 2, 4, 5。Exact checks for the two supplied eight-vertex graphs: metric, triameter, peripheral, median, and connected-induced-subgraph distance-heredity predicates; no minimality or general theorem. [方法说明](../../math-finite-graph-family-witnesses/references/hko-explicit-witnesses.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-graph-family-witnesses@adfcab6d04a3a7bad53469f7dfd4da3b6e92cc863c66d75588c311fc89f505d1。
+- 处置依据。作者稿 v2（2026-09，13 物理页；未见正式发表标识）哈希复算一致。核对 pp.2、4--5 的两张 8 顶点图与距离约定；实际运行 check_hko.py，G1 得直径 4、三直径 8、median=true、周边 [3,7]，G2 得直径 4、三直径 12、唯一三元组 [1,4,7]、distance_hereditary=true。仅限所列有限图，不含最小性、唯一性一般结论或外部四点定理。
+
 ### Arbitrarily large antichains of trees of equal order in the independence polynomial order
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。10 页。SHA-256 为 `090da46a2500847c9bb51995ad7e33c31f1aab1dd1f2633af519361e28a5c4aa`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/tree-antichains/note.pdf)
@@ -541,6 +594,10 @@
 - 本次依据。Author manuscript dated 22 Nov 2026; no publication identifier verified. Exact polynomial transfer for the printed A/B gadgets shows, for the finite m=2 family, strict decrease at -1/10 and strict increase at -1/6 when B is replaced by A; all arithmetic is rational。定位。physical pp. 2--5: gadget construction, polynomial identities, transfer recursion, and test points。全卷 10 页。后续条件。The finite sign check does not prove that either test point lies in the comparison interval, establish the independence-polynomial order, prove arbitrary antichains, or verify the claimed Lean artifact; these require the zero-free/root-interval argument and order premise。
 - 已采用构件。物理页 2, 3, 4, 5。Exact rational two-point polynomial-sign separation for an explicit finite A/B decorated-path family; no comparison-order or root-interval conclusion. [方法说明](../../math-finite-graph-family-witnesses/references/decorated-tree-sign-witnesses.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-graph-family-witnesses@adfcab6d04a3a7bad53469f7dfd4da3b6e92cc863c66d75588c311fc89f505d1。
+- 处置依据。作者稿（2026-11-22，10 物理页；未见正式发表标识）哈希复算一致。逐页核对 pp.2--5 的 A/B 构件、转移递推及 -1/10、-1/6；实际运行 check_decorated.py --family 2，以有理数得到两点严格单调分离。仅限该有限符号检查，不含根区间、比较序或任意反链结论。
+
 ### Connected cographs with distance eigenvalues just below −2
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。4 页。SHA-256 为 `6936a2a60b103c3ffad02d80b7a3ab5d0746abab5d943f2eb75a05af9aded699`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/cograph-distance/note.pdf)
@@ -551,6 +608,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。The explicit family, quotient cubic, rational endpoint signs, and quotient-eigenvector lift are all on pp.1--2 and give a small exact certificate distinct from current L03 references.。定位。Theorem 1, quotient polynomial p_m and eigenvector calculation, physical pp.1--2.。全卷 4 页。后续条件。For use beyond the explicit G_m family, separately supply a valid equitable partition and exact distance-matrix lift; Lean report unverified.。
 - 已采用构件。物理页 1, 2。Explicit family G_m only; exact cubic sign bracket and quotient lift, not arbitrary cograph spectral certification. [方法说明](../../math-l03-rational-and-interval-certificates/references/cograph-distance-cubic-bracket.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。作者公开预印本（4 页；无期刊/预印本编号）。物理页 1--2 定义 G_m、商矩阵和三次式；实跑 m=1,3,100 均复算 det 多项式，并在 (-2-1/(2m),-2) 两端得到严格异号。仅采用给定 G_m 的有限商矩阵括根与提升，未采用一般分类或 Lean 声称。
 
 ### Critical graphs with the fewest cycles of length 0 modulo k
 
@@ -573,6 +634,10 @@
 - 本次依据。Verified the successor-reachability and colour-shift argument independently and replayed both branches on exact graphs. Fixed published Kim–Picollelli Theorem 2.4 and Gao–Huo–Liu–Ma Theorem 3.1 and matched the Choi–Sieniawski v1 Lemmas 5–6 to the saturation inputs. Scope is the local recolouring/path implication。定位。Physical pp. 2–4 and 12–13, successor digraph and initial part of Lemma 4。全卷 13 页。后续条件。For the global equality classification, finish the saturation transfer and the case proof on physical pp. 4–10. This path result alone gives no exact cycle-length or equality classification。
 - 已采用构件。物理页 3。Exact graph and colouring input. Returns a proper recolouring or directed paths in both directions across the deleted edge. Partial lemma with the global critical-graph equality classification outside scope. [方法说明](../../math-finite-graph-family-witnesses/references/successor-colour-paths.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-graph-family-witnesses@adfcab6d04a3a7bad53469f7dfd4da3b6e92cc863c66d75588c311fc89f505d1。
+- 处置依据。作者稿（2026-11-18，13 物理页；未见正式发表标识）哈希复算一致。核对 p.3 successor-colour 段落；实际运行两份指定输入，K5 给出双向路径 [0,2,3,4,1]、[1,2,3,4,0]，单边输入给出合法重着色。仅限删边后的有限可达性/重着色接口，不含外部计数、构造或全局等号分类。
+
 ### Fourteen new weights of the Reed–Muller code RM(7,14)
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。13 页。SHA-256 为 `e6ff49669127853f9c7817f1131e05e5b3125f10845552e17e8b6e0e8aa0191e`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/rm714-weights/note.pdf)
@@ -585,6 +650,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。Physical p. 4 supplies an exact finite inclusion-exclusion formula and explicit degree-seven Boolean ANFs. The extracted checker reproduces the table's weight-354 witness by both formula and complete truth-table evaluation.。定位。physical p. 4, Lemma 2.1 and Table 1。全卷 13 页。后续条件。The full 14-new-weight spectrum, middle-interval assertions, and non-existence results still require the reported 7,901-witness corpus, Lean replay, and cited reductions.。
 - 已采用构件。物理页 4。Exact finite Boolean ANF Hamming weight by inclusion-exclusion and truth-table replay. [方法说明](../../probability-boolean-fourier-invariance/references/rm714-source.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。Dong，2026-10 v2 作者稿《Fourteen new weights of the Reed--Muller code RM(7,14)》物理页4的表中 ANF 354；精确容斥和完整 2^14 真值表均返回354、最高次数7。全体14个新权重、7901见证与中间区间结论不在本回放范围。
 
 ### Maximal energy of integral circulant graphs of order p^a q^b when one prime is 3 or one exponent is at most 2: the orders p^(2r)·3^(2s+1), pq^m and p²q^b; for exponents of equal parity, every order p^a q^b with min(a,b) ≤ 2, and every order in which one of the primes is 3
 
@@ -601,6 +670,10 @@
 - 本次依据。Author manuscript v3 (9 Nov 2026; 33 physical pages; no journal/preprint identifier stated). The independently reconstructed finite certificate constructs ICG_n(D), evaluates lambda_t=sum_{d in D} c_(n/d)(t) exactly, and directly matches trace(A^2), trace(A^4). For n=45,D={1,3,5}, energy=124, trace(A^2)=1710, trace(A^4)=2091690。定位。physical p. 5: weighted Ramanujan-transform energy setup; local finite replay uses explicit n,D only。全卷 33 页。后续条件。Adoption is finite-graph-only. It does not establish the Jiang--Yang matrix formula, a maximizing divisor set, any symbolic p,q family, the unavailable Lean artifact, or the source's global extremal theorem; those require separate transform, reduction, and potential-inequality audits。
 - 已采用构件。物理页 5。For an explicit finite n and proper-divisor set D, compute the Ramanujan eigenvalue list and energy and directly check trace(A^2), trace(A^4); no p,q family or maximizer statement. [方法说明](../../math-graph-spectral-moment-certificates/references/icg-ramanujan-finite-energy.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-graph-spectral-moment-certificates@e1406557464d0a08cd9288c894ad7663cc183dbcc461230174154e6a1be06884。
+- 处置依据。原件哈希与作者稿 v3、33 个物理页一致。物理页 5 的 Ramanujan 能量设定在 n=45,D={1,3,5} 上精确复算：能量 124，tr(A²)=1710，tr(A⁴)=2091690 且直接矩阵与特征值和一致；不采纳极值、p,q 参数族或 Jiang–Yang 归约。
+
 ### Multisets of bars that do not tile a 2 × n rectangle: the optimal growth order
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。10 页。SHA-256 为 `d7f50c9bd23a6b583397fc9a7b5f32fcbd4c33b15976c4860d6b2bf83507930b`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/bar-tiling-defect/note.pdf)
@@ -611,6 +684,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。The exact two-row row-split iff criterion has a complete local two-direction proof on pp.3--4 and specializes the generic finite-constraint skill without duplicating its general CSP contract.。定位。Definition 1 and Proposition 1, physical pp.3--4.。全卷 10 页。后续条件。Caller supplies exact count vector/nonnegative integer split; no asymptotic defect or Lean claim is adopted.。
 - 已采用构件。物理页 3, 4。Finite multisets of 1-by-ell bars for exactly a 2-by-n rectangle; test a supplied integer row split, not general tiling or asymptotic counting. [方法说明](../../math-l05-csp-sat-smt-encoding/references/two-row-bar-tiling-row-split.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l05-csp-sat-smt-encoding@e4169eb9be912a44cdf7433fbabc9eed1165731a790fd765ab3355f790c56578。
+- 处置依据。作者公开预印本（10 页；无期刊/预印本编号）。物理页 3--4 的 Definition 1、Proposition 1 给出且仅给出 2×n 条形多重集的行分割当且仅当可铺；复算页 4 图示 m=(1,3,3)、n=8，取横向 2-多米诺为 2、两行余面积均为 6，等式均成立。未采用渐近缺陷结论或 Lean 声称。
 
 ### Tensor products of Mycielskians of odd cycles with odd wheels and with extended Mycielskians of odd cycles are not word-representable
 
@@ -633,6 +710,10 @@
 - 本次依据。Independently audited the prefix-count implication from a representing word, exhaustively verified the F9/F11 state-colour inequalities, and checked the fold and exact five-edge overlap algebraically. Odd closure proves Theorem 3 for the two stated tensor families under the displayed definitions. Representative exact cases include the wrapped windows。定位。Physical pp. 3–6, Theorem 3, Lemmas 4.1–4.2 and the prefix-count identity。全卷 9 页。后续条件。This verifies Theorem 3 within its stated model. The separate wheel theorem and author-reported Lean builds have their own dependency chains。
 - 已采用构件。物理页 3, 4, 5, 6。Independent odd folded-window certificate for the two Theorem 3 tensor-product families with odd 3<=k<K and K>=5; excludes wheel products and all Lean-build claims. [方法说明](../../math-finite-graph-family-witnesses/references/odd-fold-window-certificate.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-graph-family-witnesses@adfcab6d04a3a7bad53469f7dfd4da3b6e92cc863c66d75588c311fc89f505d1。
+- 处置依据。作者稿 v2（2026-11-12，9 物理页；未见正式发表标识）哈希复算一致。核对 pp.3--6 的折叠与 F9/F11 窗口；实际穷举复放得到 F9=72、F11=44 个可接受定向，56 条约束二分且 colouring SHA-256 为 0b800be2dc876e8adfa6100a3a6b727507ce6374411c1b02f213e9ddf405d0a8，并复放 (mu,3,5)、(muext,5,7) 的奇窗口重叠。仅限明确折叠窗口证书，不含轮积定理或 Lean 声称。
+
 ### The Macdonald (q,t)-permanent II: Probability laws and their regions of validity
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。27 页。SHA-256 为 `88917e9bf6c910b3203b08a81c956d0fcd682ff6e969cfb1d152163f24d9dbe1`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/macperm2/v1/macperm2-v1.pdf)
@@ -646,6 +727,10 @@
 - 本次依据。Proposition 2.2 supplies exact scalar normalization, rank-one, block, and diagonal identities. They are directly testable finite arithmetic and share the cycle-weighted-permanent interface with Paper I.。定位。physical pp. 3--5, Propositions 2.1--2.3。全卷 27 页。后续条件。Matrix-law existence still requires the complete-monotonicity conditions in the stated dimension and is not inferred from finite evaluations.。
 - 已采用构件。物理页 3, 4, 5。Exact scalar normalization and finite rank-one or block identities; no matrix-law existence claim. [方法说明](../../math-cycle-weighted-permanent/references/macperm2-scalar-normalization.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-cycle-weighted-permanent@81947422cdbd19feb5e5d9d8b176c0cda3b1827182435d13857a751df79d1735。
+- 处置依据。已重算 SHA-256（614,949 bytes）一致；v1 原稿物理页 3--4 实际读到 Prop. 2.2：H_n=(t;q)_n/(q;q)_n、rank-one 公式及块/对角恒等式。只保留有限标量归一化，未采用概率律区域或猜想。rank-one 精确回放给 H_2=7/4、per=42。
+
 ### The equality case of Chen's bound for invariant parking with one special preference
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。11 页。SHA-256 为 `44988b0c7471819b7c884a320f0296b75c5a472684b4299ceccb59a3c87ab1c8`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/variable-length-parking/note.pdf)
@@ -658,6 +743,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The manuscript gives a finite parking definition, residual recurrence, subset-sum criterion, and two four-car examples. The extracted direct enumerator reproduces both examples and agrees with the stated criterion on 1,364 positive lists of length at most five with entries at most four.。定位。physical pp. 1--6, Theorem 1 and Lemmas 1--7。全卷 11 页。后续条件。The general equality theorem remains a source claim until the reported Lean repository is pinned and built. Each supplied finite instance is certified by direct enumeration.。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6。Direct finite enumeration of W(y) and separate evaluation of the source subset-sum criterion. [方法说明](../../math-one-special-parking-equality/references/one-special-parking-source.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-one-special-parking-equality@1dcfc064c7e433f255bc2c574f0438c88d1787cb922b979f9a1a1fd521d1cd62。
+- 处置依据。已重算 SHA-256 一致。作者稿物理 pp.1–6 定义 W(y)、剩余递推及子集和判据。直接枚举重放：y=(8,5,3,1) 得 |W|=8=2^3 且判据真；y=(7,5,3,1) 得 |W|=7 且判据假。仅采用调用者给定有限实例的直接枚举；一般等号分类和稿件所称 Lean 形式化未重放。
 
 ### The largest domination roots of friendship graphs and of joins with repeated petals
 
@@ -673,6 +762,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。Local manuscript (11 physical pages; publication status not verified here). Physical pp. 3--4 give the repeated-petal clique-join domination-polynomial reduction. The asset independently matches its coefficient identity to exhaustive enumeration; for K_1 join 2K_2 both lists are [0,1,8,10,5,1]。定位。physical pp. 3--4: domination-polynomial reduction for a clique joined to repeated petals。全卷 11 页。后续条件。The finite coefficient identity does not locate complex roots or prove limiting-radius/asymptotic conclusions; those require a separate root-analysis argument。
 - 已采用构件。物理页 3, 4。Exact finite coefficient identity D(K_a join mB,x); no complex-root location or asymptotic claim. [方法说明](../../math-petal-join-domination-polynomial/references/repeated-petal-domination-identity.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-petal-join-domination-polynomial@b191a933fe7c6d343b6b5a0c7d628e4c6f1c86a2fda9b0ebf6a01abae1e3b714。
+- 处置依据。复算 SHA-256 一致。物理页 3--4 给出重复花瓣 clique-join 的支配多项式分解；枚举 K_1 join 2K_2 得 direct=formula=[0,1,8,10,5,1]。仅核验有限系数恒等式，不采纳复根半径渐近。
 
 ### The maximum Manhattan length of a path through all lattice points of a box
 
@@ -691,6 +784,10 @@
 - 本次依据。Author manuscript dated 19 Nov 2026; no publication identifier was verified. Physical p. 1 defines the finite free-endpoint objective and p. 5 gives the centred-coordinate loss identity. An independent exhaustive checker for boxes of at most nine points verifies that identity on the computed maximizer; for 2x3 it returns the exact maximum 12。定位。physical pp. 1--2: objective and claimed formula; p. 5: centred-coordinate identity。全卷 10 页。后续条件。Adoption is restricted to explicit boxes with at most nine points. The all-box optimum formula, seed/inflation construction, claimed Lean result, and Yuan-dependent coordinatewise upper bound remain unverified。
 - 已采用构件。物理页 1, 5。Exact exhaustive maximum and centring-identity verification for explicit lattice boxes with at most nine points; no arbitrary-box formula. [方法说明](../../math-lattice-box-manhattan-ordering/references/lattice-box-centering.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-lattice-box-manhattan-ordering@44c3d319f15f9b86fbbee18fe8ffc2f87d6bf39b7d973e713ce94a42f79632e3。
+- 处置依据。已重算 SHA-256 一致。作者稿物理 p.1 定义自由端点格点盒排列长度，p.5 给出中心坐标损失恒等式。穷举重放 2×3：6 点最大长度 12，返回的一条排列满足中心恒等式。范围仅限至多 9 点的显式盒子穷举，不采用全维最优公式、Lean 声称或 Yuan 上界。
+
 ### The minimum order of a counterexample to a conjecture on integral generalized sun graphs
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。18 页。SHA-256 为 `40208497f595e0d75f36cebdf860f96958aacb99bf965c3b269f7a7cb9b85fe2`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/sun-graphs/note.pdf)
@@ -706,6 +803,10 @@
 - 本次依据。The source's trace identities for a supplied finite simple graph are proved by complete closed-walk counts and are separable from its externally formalized classification. They yield an exact fourth-moment and odd-girth screening interface。定位。Physical pp. 4--5, trace-moment identities and closed-walk proof; pp. 6--12, spectral reduction and classification dependencies。全卷 18 页。后续条件。An integral-spectrum conclusion still requires an exact characteristic-polynomial or eigenvalue certificate. The source's minimum-order theorem additionally needs its imported spectral reduction and finite classifications。
 - 已采用构件。物理页 4, 5。Compute exact finite trace moments and simple-cycle counts for a caller-supplied simple graph. Do not infer an integral-spectrum classification or the source minimum-order result. [方法说明](../../math-graph-spectral-moment-certificates/references/sun-graph-trace-moments.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-graph-spectral-moment-certificates@e1406557464d0a08cd9288c894ad7663cc183dbcc461230174154e6a1be06884。
+- 处置依据。原件哈希与 18 个物理页一致。物理页 4–5 的有限闭游走恒等式可独立检查；C5 复算 tr(A²)=10、tr(A⁴)=30、五圈数 1，未采纳最小阶分类、外部谱归约或 Lean 枚举。
+
 ### The switching conjecture for main eigenvalues holds for trees of diameter at most 4
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。17 页。SHA-256 为 `376072720e813cbb0ada3d9e20c9a6e5910a4de72049f77403f879b8774c2a54`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/switching-diam4/note.pdf)
@@ -716,6 +817,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。The exact finite-dimensional Lemmas 2.1--2.2 give a nonduplicate certificate: rank_Q[s,As,...,A^(d-1)s] equals the number of active distinct eigenvalues of a symmetric integer A. Its short orthogonal-projection/Vandermonde proof was independently checked and does not use the paper’s unreplayed tree enumeration.。定位。PDF pp. 3--4, Lemmas 2.1--2.2; distilled reference and tested helper in skills/math-krylov-main-eigenvalue-certificate/.。全卷 17 页。后续条件。Caller supplies a finite integer symmetric matrix and a +/-1 sign vector; use rational arithmetic only. This certifies a proposed switching but does not search for one or prove the diameter-four existence theorem.。
 - 已采用构件。物理页 3, 4。Exact rational certificate for a supplied symmetric integer matrix A and sign vector s in {+1,-1}^n; reports whether every distinct eigenvalue of diag(s) A diag(s) is main. [方法说明](../../math-l17-filtered-linear-algebra-certificates/references/recent-04-switching-krylov.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l17-filtered-linear-algebra-certificates@98e41a3427305f2b2aa464ac453acab0f2374281b3460167dc18f54aeac901a9。
+- 处置依据。作者公开预印本（17 页；无期刊/预印本编号）。物理页 3--4 的 Lemmas 2.1--2.2 将有限对称整数矩阵的有效谱数化为 Krylov 矩阵有理秩；实跑三点路径与全正符号得不同特征值数 3、Krylov 秩 2，正确拒绝“所有特征值均 main”。仅采用调用者给定矩阵/符号的精确证书，未采用直径四树存在性或 Lean 枚举。
 
 ### The unfair 0–1 polynomial conjecture for trinomial factors
 
@@ -767,6 +872,10 @@
 - 本次依据。The source theorem has a finite exact caller contract: nonnegative symmetrizable inverse M-matrix premises and log-supermodularity of all principal permanents; an exact rational checker now verifies individual instances。定位。physical pp. 1--4 (Theorem 1.1, Proposition 2.2, Lemma 2.3); pp. 5--6 (nonsymmetrizable counterexample)。全卷 9 页。后续条件。For the general theorem retain the Gaussian moment, Ginibre, Karlin--Rinott/FKG, and finite-moment dependencies. The finite checker does not discharge them and excludes the source's nonsymmetrizable counterexample class。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6。General source theorem only for positively diagonally symmetrizable inverse M-matrices. The supplied script exactly verifies the matrix-class premises and all subset-pair inequalities for a finite rational instance, not the general Gaussian/FKG theorem. [方法说明](../../math-permanent-inequality-contracts/references/sra-koteljanskii-inverse-m.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-permanent-inequality-contracts@f2ee712d6ccaf260a79a8e65e8404707d8147e0b5d1cd760aa91e6a0adbad375。
+- 处置依据。重算 perm-m-matrix-v1.pdf 哈希一致；物理页1–4限定正对角相似可对称的逆M矩阵，并给出MTP2/倾斜论证，页5–6列出非对称反例。Fraction 检查器对正2×2夹具认证16个子集对且最小松弛为0，并按预期拒绝非对称相似夹具；不替代Gaussian、Ginibre或FKG输入。
+
 ### A Proof of McLeod's 1959 Conjecture on Complete Homogeneous Symmetric Ratios
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。11 页。SHA-256 为 `797790ddf9082e835141137c1fbeb6d3f7b977066a9c64cb1208afe5bf83de75`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/mcleod-hk/v1/mcleod-hk-v1.pdf)
@@ -779,6 +888,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The formula h_(ell+r)/h_ell is a self-contained finite rational expression. Its exact evaluation can be separated from the draft's global queueing and tensorization proof.。定位。physical pp. 1--6, Theorem 1.1 and complete-homogeneous ratio definition。全卷 11 页。后续条件。Global convexity and subadditivity still require the source theorem or an independent proof of the closed-queue and tensorization steps.。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6。Exact finite evaluation of h_(ell+r)/h_ell for a supplied nonnegative rational vector. The global convexity and subadditivity claim is excluded. [方法说明](../../math-symmetric-polynomial-ratio-certificates/references/wave9-mcleod-finite-ratio.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-symmetric-polynomial-ratio-certificates@bb0c808c22c510d970fcf3083d554af50d7c2973f863d6c56e95cf0992ae8b9b。
+- 处置依据。复算 SHA-256 一致。物理页 1--6 给出 G_(ell,r)^r=h_(ell+r)/h_ell 及队列/张量化证明框架；随附有理输入重放 ell=2、r=3、h_ell=7、G^r=9。该有限值不认证全域凸性或次可加性。
 
 ### A new proof of van der Waerden's inequality, and beyond
 
@@ -795,6 +908,10 @@
 - 本次依据。The v1 source gives a reusable entropy/correlation route for the van der Waerden lower bound, with matrix normalization and the cofactor inequality made explicit。定位。physical pp. 3--6 (entropy averaging and proof); pp. 9--11 (separate Lorentzian extension)。全卷 31 页。后续条件。For a new application, certify positivity/doubly-stochastic normalization, the cofactor Alexandrov--Fenchel input, and any boundary continuation; the Lorentzian extension additionally needs its stated M-convex and inertia hypotheses。
 - 已采用构件。物理页 3, 4, 5, 6, 9, 10, 11。Source-preserving route for a positive doubly stochastic square matrix after the cofactor correlation inequality and boundary continuation are supplied. The pp. 9--11 extension additionally requires the source's M-convex-support and contraction-inertia premises. [方法说明](../../math-permanent-inequality-contracts/references/sra-entropy-averaging-vdw.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-permanent-inequality-contracts@f2ee712d6ccaf260a79a8e65e8404707d8147e0b5d1cd760aa91e6a0adbad375。
+- 处置依据。重算 gurvits-lower-v1.pdf 哈希一致；物理页3–6给出正双随机矩阵的熵/成对平均与二次 Alexandrov–Fenchel 前提，页9–11明确Lorentzian推广另需M凸支撑和惯性条件。索引未把数值永久式计算当作一般证明，范围与原件一致。
+
 ### A sharp Brégman–Minc bound for permanents
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。12 页。SHA-256 为 `1610d9f183733a5c3b37c6b29622b38dcf7ea9e933819b3b917f52da2fee57b1`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/gurvits/v1/gurvits-v1.pdf)
@@ -810,6 +927,10 @@
 - 本次依据。The v1 source states a sharply scoped Gamma-normalized permanent bound for nonnegative row-stochastic square matrices and records its simplex/induction proof route。定位。physical p. 1 (Theorem 1.1); pp. 3--8 (scalar reduction and induction)。全卷 12 页。后续条件。For symbolic use, preserve square row-stochastic normalization and phi(0)=0, then check the scalar-simplex, Gamma, Tonelli, and induction dependencies for the intended argument。
 - 已采用构件。物理页 1, 3, 4, 5, 6, 7, 8。For a nonnegative row-stochastic square A, preserve phi(x)=Gamma(1+1/x)^(-x) with phi(0)=0 and the source's scalar-simplex, Gamma, Tonelli, and induction dependencies. [方法说明](../../math-permanent-inequality-contracts/references/sra-bregman-minc-gamma.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-permanent-inequality-contracts@f2ee712d6ccaf260a79a8e65e8404707d8147e0b5d1cd760aa91e6a0adbad375。
+- 处置依据。重算 gurvits-v1.pdf 哈希一致；物理页1陈述非负行随机方阵的 per(φ[A])≤1 与φ(0)=0，页3给出Gamma/Tonelli积分表示，页7–8完成边界与归纳。索引保留标量单纯形、Tonelli及归纳依赖，未把它推广为任意逐项变换。
+
 ### A simple primitive axial algebra with a disconnected non-annihilation graph, and a decomposable axial block
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。11 页。SHA-256 为 `6e02d61590ee5b2efe3a3325f0bae35c3a6b5f4c86ec24232028be96a518f304`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/axial-nonannihilation/note.pdf)
@@ -820,6 +941,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。The author manuscript supplies a closed four-dimensional rational multiplication table and the finite eigenvector, rank, and reconstruction identities used in the simplicity argument; all replayed identities are exact and self-contained.。定位。Theorem A (p. 2); Definitions 2.1--2.4 and section 3 proof (pp. 4--5)。全卷 11 页。后续条件。None for the bounded table replay; a general axial-algebra classification would require separate definitions and hypotheses.。
 - 已采用构件。物理页 2, 4, 5。Exact rational replay of the supplied four-dimensional multiplication table, its displayed eigenspace/fusion witnesses, and its finite simplicity certificate only. [方法说明](../../math-finite-nonassociative-algebra-audits/references/recent-05-axial-nonannihilation.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-nonassociative-algebra-audits@e27aa23197702d80aa3cd217b7c17e96b60e53bfa8dfbb111758eb9a60c061a1。
+- 处置依据。作者稿（2026-09，11 物理页；未见正式发表标识）哈希复算一致。核对 pp.2、4--5 的 Q 上四维乘法表和函数行；实际以精确 Fraction 重放，幂等元、特征向量、fusion square、P_c、重构及 xc 非零均通过，函数矩阵秩 4，扰动负例被拒绝。仅限给定乘法表，不作轴代数分类或 fusion-law 转移。
 
 ### A terrace for the alternating group `A_7`
 
@@ -836,6 +961,10 @@
 - 本次依据。The local 9-page author manuscript was hash-checked. Public revision 6334a95f2e0c2396f492f3476c1d4ce80e4106ab supplies the packed A7 data; an independent standard-library decoder checked all 2,520 distinct even rows and all 2,519 stated quotient conditions. Lean itself was unavailable, so only the finite data certificate is adopted。定位。physical pp. 2, 4-5; public lean/Research/TaskR/A7/Data.lean。全卷 9 页。后续条件。A matching Lean toolchain is still needed only to replay the repository's kernel proof and any consequences beyond this finite terrace。
 - 已采用构件。物理页 2, 4, 5。Verifies an explicit ordering of all even permutations and the directed-terrace quotient counts; the A7 replay reads the documented packed public Data.lean format. It does not replay Lean or assert broader consequences. [方法说明](../../math-finite-permutation-terrace-certificates/references/a7-packed-witness.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-permutation-terrace-certificates@9c1d92bf20d3a4387b7dab3d1094369548d3f3ab1ccf676ff60a74009f58e4f5。
+- 处置依据。原件哈希与 9 个物理页一致。物理页 2、4–5 的压缩 A7 证书已用同一作者源树的 Data.lean（SHA-256 a00e8ea10e48bc11fd4fbd473defe9c025b487b88acc8f98d82f5ce952289ab7）独立解码：2520 个互异偶排列、2519 个相邻商条件均通过，basic terrace 且 directed=false。CheckA7.lean 哈希 f0109deca01ed29c02bcc8a6bb7a4b5ba9484890e5c9ac9f0e27f25827637ef1；未重放 Lean 内核或更广后果。
+
 ### An axial algebra whose automorphism group does not preserve its Frobenius form: an answer to a question of Shpectorov
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。6 页。SHA-256 为 `fb6d86171badb285190f775523cbcc00424f8e87b17e2c54ab95917382516329`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/axial-frobenius/note.pdf)
@@ -848,6 +977,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The displayed F_11 multiplication table, diagonal form and basis swap yield a closed finite calculation. Exact modular replay verifies the Frobenius identities, one-dimensional associative-form space, swap automorphism, sign change and invertibility of the four axis multiplications.。定位。Physical pp. 2--4 displayed product, form, eigenvector computation and proof of Theorem 1.。全卷 6 页。后续条件。The bounded replay needs no external dependency. Fusion-law conventions and any claim about the external Lean build remain outside the checker.。
 - 已采用构件。物理页 2, 3, 4。Exact replay of the supplied four-dimensional F_11 multiplication table and form identities only. [方法说明](../../math-finite-nonassociative-algebra-audits/references/recent-01-axial-f11-frobenius.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-nonassociative-algebra-audits@e27aa23197702d80aa3cd217b7c17e96b60e53bfa8dfbb111758eb9a60c061a1。
+- 处置依据。作者稿（2026-11-13，6 物理页；未见正式发表标识）哈希复算一致。核对 pp.2--4 的 F_11 乘法表、对角型与交换；实际模 11 重放给出幂等/交换、Frobenius 恒等式、交换自同构和变号均为真，结合双线性型空间维数为 1，四个左乘均可逆。仅限该有限表恒等式，不含 fusion-law 文献约定或 Lean 构建。
 
 ### Complete mappings of the Brauer and partial Brauer monoids
 
@@ -865,6 +998,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。Local manuscript; publication status was not verified. Physical pp. 4--7 define Rees 0-matrix multiplication and give the explicit even-index Z/2Z quotient construction. An independent implementation verifies, for supplied finite sandwich matrices with identity diagonal, that both the displayed map and x -> x f(x) are bijections; positive and sparse 2-index cases pass。定位。physical pp. 4--7: Rees coordinates and Lemma 4.3 even-index quotient construction。全卷 16 页。后续条件。The adoption does not construct Brauer or partial-Brauer diagrams, prove the alternating-group lift, apply Hall--Paige, or establish any principal-factor or monoid classification。
 - 已采用构件。物理页 4, 6, 7。Exact finite verification of the even-index quotient complete map for a supplied Rees sandwich matrix; no diagram-monoid or classification conclusion. [方法说明](../../math-rees-zero-complete-mappings/references/rees-even-index-complete-map.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-rees-zero-complete-mappings@11091cbd4cb906260abb5bd9d10fa3ee6487c0cb112997dcf3224df90471c0bc。
+- 处置依据。复算 SHA-256 一致。物理页 4、6--7 定义 Rees 0-matrix 并给出偶数指标的 Z/2Z 完全映射公式；2x2 对角零实例重放 map_bijective=true 且 product_map_bijective=true。未采纳提升引理、图单子或分类结论。
 
 ### Inverse Problem in Difference Galois Theory
 
@@ -909,6 +1046,10 @@
 - 本次依据。The source gives an explicit finite affine operation on Z/pZ and the exact identities needed for a bounded exhaustive table replay. The extracted checker validates concrete witnesses without importing the classification claim.。定位。Theorem 7 (p. 1); affine construction and proof (pp. 4--6)。全卷 10 页。后续条件。None for supplied affine witnesses; arbitrary-rack classification remains outside this component.。
 - 已采用构件。物理页 1, 4, 5, 6。Exhaustive finite validation of a supplied prime-order affine medial rack only; not an arbitrary-rack classifier. [方法说明](../../math-finite-nonassociative-algebra-audits/references/recent-05-medial-racks.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-finite-nonassociative-algebra-audits@e27aa23197702d80aa3cd217b7c17e96b60e53bfa8dfbb111758eb9a60c061a1。
+- 处置依据。作者稿（2026-11-22，10 物理页；未见正式发表标识）哈希复算一致。核对 p.1、pp.4--6 的仿射素阶构造；实际枚举 p=5、lambda=2 的运算表，idempotent、左平移双射、左自分配和 medial 全部通过，且非 2-reductive，lambda=1 负例被拒绝。仅限给定有限仿射见证，不是任意 rack 分类器。
+
 ### Monotonicity of Turán-ratios of symmetric polynomials
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。10 页。SHA-256 为 `9726933164c82aabc3a86746ef776517e25622b0ef450d0d1adfd4930ae771ed`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/sym-turan/v1/sym-turan-v1.pdf)
@@ -921,6 +1062,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。For rational specializations the Schur Turan ratio has an exact Jacobi--Trudi determinant evaluation, independent of the draft's maximum-principle proof.。定位。physical pp. 1--4, Theorem 1.1, Turan-ratio definition and Toda proof setup。全卷 10 页。后续条件。The all-x monotonicity theorem still requires the bialternant/Toda maximum-principle proof. The manuscript's Macdonald conclusion remains conjectural.。
 - 已采用构件。物理页 1, 2, 3, 4。Exact finite comparison of two rational Schur Turan-ratio specializations. Whole-interval monotonicity and the conjectural Macdonald extension are excluded. [方法说明](../../math-symmetric-polynomial-ratio-certificates/references/wave9-schur-turan-finite-ratio.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-symmetric-polynomial-ratio-certificates@bb0c808c22c510d970fcf3083d554af50d7c2973f863d6c56e95cf0992ae8b9b。
+- 处置依据。Sra v1 作者预印本《Monotonicity of Turán-ratios of symmetric polynomials》物理页1--4定义 T_{λ,i} 与定理1.1；已重算有限 Jacobi--Trudi 例 λ=(2,1), n=3, i=1: T(2)=9/8<T(3)=4/3。只确认该有理输入比较，不代替全区间单调性或文末 Macdonald 猜想。
 
 ### On a Rank Nullstellensatz Conjecture for Noncommutative Polynomials
 
@@ -949,6 +1094,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。The preprint supplies a narrowly stated Jack majorization route and clearly separates its restricted finite-q Macdonald claims。定位。physical pp. 1--6 (Theorems 1.1--1.2 and Jack setup); pp. 7--9 (restricted Macdonald route)。全卷 20 页。后续条件。Fix the normalization, alpha>0, positive variables, equal partition size, and dominance direction; independently validate the imported Gelfand--Tsetlin integral and Dixon--Anderson/Okounkov--Olshanski recursion before a new implementation。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6, 7, 8, 9。Source contract only: normalized Jack majorization under alpha>0, positive variables, equal-size partitions, and the stated dominance order. Keep restricted finite-q Macdonald assertions separate and do not infer an evaluator from the parent Schur helper. [方法说明](../../math-symmetric-polynomial-ratio-certificates/references/sra-jack-majorization.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-symmetric-polynomial-ratio-certificates@bb0c808c22c510d970fcf3083d554af50d7c2973f863d6c56e95cf0992ae8b9b。
+- 处置依据。复算 SHA-256 一致。物理页 1--6 的 Theorem 1.1--2.3 指明 Jack 比值在 alpha>0、x>0、等大小分拆与支配序下的路线；页 7--9 的 Macdonald 结果只涵盖 n=2、t<=q 的指定 covers 或 n=3、|lambda|<=8。现有路由仅是来源契约，未有可重放的 Jack/Macdonald 通用求值器，不能升级为 component。
 
 ### On the asymptotic Makar-Limanov rank conjecture
 
@@ -992,6 +1141,10 @@
 - 本次依据。Lemma B.4 gives an exact finite q-integer expansion for C_{r,m}; both sides and coefficientwise nonnegativity were independently replayed. Its representation-theoretic interpretation is deliberately excluded。定位。Physical pp. 17–18, Lemma B.4 and its displayed positive formula for C_{r,m}。全卷 20 页。后续条件。To use C_{r,m} as a fusion-defect coefficient, verify the Macdonald evaluation, Garsia–Haiman, and fusion-product identifications in the stated normalization。
 - 已采用构件。物理页 17, 18。Exactly expands and checks the finite q-integer identity used for a standard-character defect coefficient. It does not certify Macdonald, fusion, Schur-positivity, or q-Foulkes claims. [方法说明](../../math-graded-character-order/references/q-integer-defect-source.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-graded-character-order@638d069a389760b9089f78c5f256993f1375ead2766c2b21ca38b3b2fc0f49f4。
+- 处置依据。原件哈希与 v1、20 个物理页一致。物理页 17–18 的 Lemma B.4 只给有限 q-整数恒等式；r=2,m=3 精确复算得系数 [0,1,2,2,1] 且非负，不采纳 Macdonald、fusion 或 q-Foulkes 全局结论。
+
 ### The q-Foulkes problem II: Schur positivity with high probability
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。32 页。SHA-256 为 `c737854d2233d148aa35c8f8de8bfd9ac32d73bc05744b814db432775aee20af`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/qfoulkes2/v1/qfoulkes2-v1.pdf)
@@ -1004,6 +1157,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The conditional degree-law identity and exact ordered-matching deficiency are finite statements with a proof from cumulative sums and nested neighborhoods. They yield a reusable checker for caller-supplied multiplicity arrays.。定位。physical pp. 3--6, Propositions 2.2--2.3 and Theorem 3.4。全卷 32 页。后续条件。The high-probability q-Foulkes conclusion still needs the paper's wreath-induction and character-ratio/concentration argument.。
 - 已采用构件。物理页 3, 4, 5, 6。Exact order and matching check for caller-supplied finite nonnegative equal-mass multiplicity arrays. [方法说明](../../math-graded-character-order/references/q-foulkes-graded-order.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-graded-character-order@638d069a389760b9089f78c5f256993f1375ead2766c2b21ca38b3b2fc0f49f4。
+- 处置依据。原件哈希与 v1、32 个物理页一致。物理页 3–6 的累计系数差和有序匹配缺额可作为给定等总质量数组的有限检查；正例复算总质量 3、缺额 0，不采纳表示论归约或高概率结论。
 
 ### The q-Foulkes problem III: On Foulkes' conjecture with a graded inner factor
 
@@ -1030,6 +1187,10 @@
 - 本次依据。The defining finite cycle-weighted permutation sum and its hook-content decomposition are explicit. A rational enumerator provides a nonduplicative finite specialization interface while leaving the all-size kernel sign theorem outside its scope.。定位。physical pp. 1--6, definition and finite immanant expansion。全卷 28 页。后续条件。For PSD or all-size positivity, establish the paper's rank and parameter hypotheses and the needed immanant sign premise.。
 - 已采用构件。物理页 1, 3, 4, 5, 6。Exact finite permutation sums for supplied rational q, t, and matrix entries; no global PSD positivity claim. [方法说明](../../math-cycle-weighted-permanent/references/macperm1-finite-cycle-sum.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-cycle-weighted-permanent@81947422cdbd19feb5e5d9d8b176c0cda3b1827182435d13857a751df79d1735。
+- 处置依据。已重算 SHA-256（645,774 bytes）一致；v1 原稿物理页 1 给出 cycle-weighted finite permutation sum 及 w_k=(1-t^k)/(1-q^k)，页 4 给出 polarization。仅采用调用者给定有理参数的有限和；未采用 PSD/kernel 区域。有限精确回放 rank-one 输入输出 permanent=42、H_2=7/4。
+
 ### The integer group determinants of the Heisenberg group of order 125
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。13 页。SHA-256 为 `69dabd5c8da57f112c9f5e712f00a3cc2765a18f0a1b628c3964310f663b8396`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/heisenberg-125-determinants/note.pdf)
@@ -1044,6 +1205,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。The local 13-page author manuscript was hash-checked. Its displayed H5 witness was independently rebuilt as the literal 125 by 125 integer matrix f(g h^-1), and fraction-free elimination returned 11*5^28 exactly. This adopts only that finite identity, not the spectrum theorem。定位。physical pp. 2-3, 6-7; public source revision 6334a95f2e0c2396f492f3476c1d4ce80e4106ab。全卷 13 页。后续条件。The claimed full spectrum, least-value statement, and Lean formalization still need the cyclotomic/5-adic proof chain and a runnable matching Lean toolchain。
 - 已采用构件。物理页 2, 3, 6, 7。Builds the literal order-125 group-determinant matrix and exactly verifies the one displayed witness value. It does not establish the H5 spectrum classification or minimality. [方法说明](../../math-heisenberg-group-determinant-certificates/references/h5-witness.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-heisenberg-group-determinant-certificates@3550dea3e89c1ff7b50d58c5d4275c6025c422a5e00add8a1aeb3f2d1fd7bcc4。
+- 处置依据。原件哈希与 13 个物理页一致。物理页 2–3、6–7 的显式 H5 见证用 125×125 整数矩阵复算，det=409781932830810546875=11·5^28；不采纳 5-adic 分类、最小值或 Lean 形式化。
 
 ## 矩阵不等式、算子与分析
 
@@ -1079,6 +1244,10 @@
 - 本次依据。The v1 source gives a conditional positive-cone Stieltjes-to-concavity interface for Dittmann's function and identifies the nonlocal analytic steps and the external curvature reduction。定位。physical pp. 1--3 (theorems and reduction), pp. 5--12 (normal form and Stieltjes route), pp. 13--17 (boundary signs)。全卷 17 页。后续条件。Verify the slit-plane/keyhole reconstruction and boundary-sign chain for any proof use; verify Dittmann's Theorem 3 separately before claiming Petz's scalar-curvature corollary。
 - 已采用构件。物理页 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17。Conditional positive-cone interface for the preprint's Stieltjes-to-concavity route. The scalar-curvature corollary remains conditional on the separately cited Dittmann reduction and complete sign/continuation verification. [方法说明](../../math-operator-algebra-certificates/references/sra-kubo-mori-concavity.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。已重算 SHA-256 一致。v1 作者预印本物理 pp.1–2 陈述 Dittmann 函数严格凹性及经 Dittmann Theorem 3 推出的 Petz 推论；pp.7–12 是 Stieltjes/钥匙孔重建，pp.13–17 为边界符号计算。未发现对应的有限可执行证书；仅记录正锥上的预印本方法陈述，未认证解析延拓、符号链或外部 Dittmann 归约。
+
 ### A Spectral Blakley–Roy Inequality for Nonnegative Matrices
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。10 页。SHA-256 为 `2421188766a358079a059dc7aa1a57fe5b4e539a32c4d7f2d3e8d04451be823a`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/pourya-rho/v1/pourya-rho-v1.pdf)
@@ -1089,6 +1258,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。The finite odd-path inequality has a precise bounded interface and a source-read proof chain: Gibbs variational identity, reversible Markov gluing, entropy identity, KL remainder, and epsilon limit. It is distinct from the installed PSD trace-energy skill and supports exact rational instance replay.。定位。physical pp. 2--4 (Theorem 1.2 and KL proof), pp. 4--5 (odd-product and parity limits)。全卷 10 页。后续条件。Treat the source as a v1 preprint; independently review it before relying on its general proof beyond the exact finite instances recorded here.。
 - 已采用构件。物理页 2, 3, 4, 5。Finite exact certification of the odd path inequality for entrywise-nonnegative symmetric rational matrices and nonnegative rational endpoints; excludes general proof certification and spectral-radius limits. [方法说明](../../math-nonnegative-matrix-path-certificates/references/sra-spectral-blakley-roy-v1-wave7.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-nonnegative-matrix-path-certificates@641b2d4667f3490c7f46378a6429e1cff7a09c740ccbe94d5de4fa6ce02b0cd6。
+- 处置依据。已重算 SHA-256 一致。v1 预印本物理 pp.2–5 的 Theorem 1.2/式(1.3) 是非负对称矩阵的奇幂路径不等式，pp.3–4 给 Gibbs/KL 推导及极限范围。精确分数重放：正例 205379≤323250，零边界 0=0，并复现 p.5 三因子偶幂 Frobenius 平方 1 对 0 的失效。仅为有限输入证书，不认证熵证明或谱半径极限。
 
 ### A Uniform Commutator Bound in Finite Von Neumann Algebras
 
@@ -1153,6 +1326,10 @@
 - 本次依据。The tensor-product anticommuting involution family and its finite series-square identity on physical pp. 4–5 were independently verified over exact integers. The determinant inequality is not adopted。定位。Physical pp. 4–5, Section 3.1 anticommuting coefficient construction。全卷 30 页。后续条件。The universal 13/5 conclusion still requires the matrix-weighted Poincare criterion, localization, and stated scalar interval calculations。
 - 已采用构件。物理页 4, 5。Exact finite Clifford relations and the derived series-square identity only. It supplies stress instances, not an expectation, small-ball, or determinant-inequality certificate. [方法说明](../../probability-random-matrix-tensor/references/clifford-series-source.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。probability-random-matrix-tensor@0b6c3230b2ac1df5c9bf996e3a5be7ca50545f42b9d74bafdac6249699b55217。
+- 处置依据。Sra v1 作者预印本《Beyond Small Balls: A Determinant Inequality for Functions of Matrix Gaussian Series》物理页4--5的反对易 involution 构造；3生成元整数回放给出8维、两两反对易且特化级数平方=14I。κ=13/5 行列式不等式仍依赖矩阵加权 Poincaré、局部化及附录区间计算，未被该有限检查认证。
+
 ### Lower bounds for the quantum permanent
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。30 页。SHA-256 为 `40b6a12ec9ad207cd9ca753a46c81a768ed87ca72cd7ccb5ffc7047eb65e308a`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/qperm-lower/v1/qperm-lower-v1.pdf)
@@ -1166,6 +1343,10 @@
 - 本次依据。Proposition 2.1 isolates a finite rational score calculation from a supplied partition profile and square-free floor. The resulting lower bound is independently reproduced by exact fraction arithmetic.。定位。physical pp. 2--4, orbital profile and Proposition 2.1。全卷 30 页。后续条件。Establish that a profile is produced by a positive bistochastic map and independently supply the square-free floor before transferring the numerical lower bound to a map.。
 - 已采用构件。物理页 3, 4。Exact partition-profile score arithmetic conditional on a supplied nonnegative profile and square-free floor. [方法说明](../../math-quantum-permanent-score/references/quantum-permanent-score.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-quantum-permanent-score@2886c71e29939796f35fae5757a248cc19736acc10c4cf303dd0d912e77cb1e2。
+- 处置依据。复算 SHA-256 一致。物理页 3--4 的 Proposition 2.1 将 Phi_n 写成 partition 权重的 score，并给出 w_(1^n)>=n!/n^n；n=3 随附 profile 精确重放 score=-1/27、floor=2/9、下界=-1/27。正双随机映射的可实现性及全局主定理未由此有限算例认证。
+
 ### On Lin's Arithmetic–Geometric Means Conjecture for Singular Values
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。5 页。SHA-256 为 `4793f062c241e6e2d0125ef52607c744609e02d39203524f98707fd79b0e3c68`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/linconj/v1/linconj-v1.pdf)
@@ -1176,6 +1357,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。A nonduplicate, self-contained finite-rank inertia identity is proved by two Schur complements and has a useful operator-algebra certificate interface. The broader claimed Lin-conjecture resolution is not adopted.。定位。Lemma 2.1 and proof (physical p. 3)。全卷 5 页。后续条件。For the adopted identity verify Hermitian invertibility of H, isometric J, and W positive definite; singular limiting arguments are caller-provided.。
 - 已采用构件。物理页 1, 3。Adopts only the explicitly proved Hermitian finite-dimensional inertia identity under invertible H, isometric J, and W positive definite; it does not adopt the source's unreviewed Lin-conjecture theorem. [方法说明](../../math-operator-algebra-certificates/references/recent07-inertia-count.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。重算本机 linconj-v1.pdf 哈希一致；物理页3的 Lemma 2.1 给出有限维 Schur 补惯性恒等式。以 Fraction 重放三份有效夹具，左右计数依次为3=3、2=2、1=1，并按预期拒绝非等距 J 夹具。
 
 ### Positive definite functions of noncommuting contractions, Hua-Bellman matrices, and a new distance metric
 
@@ -1195,6 +1380,10 @@
 - 复核记录。2026-11-26T20:37:23+08:00。adopted-local。component。
 - 本次依据。The six explicit real 2x2 matrices were normalized and evaluated in Arb ball arithmetic; the Hua–Bellman Gram matrix has a strictly negative least-eigenvalue enclosure. This rigorously certifies the displayed counterexample only。定位。Physical p. 3, six matrices, normalization, and Hua–Bellman counterexample。全卷 12 页。后续条件。Any exponent-range conclusion still requires separate alpha-permanent and Gindikin/Wallach theorem audits; no such range is adopted here。
 - 已采用构件。物理页 3。Directed interval certificate that this specified six-point real nonsymmetric contraction kernel is indefinite. It does not certify any general exponent range. [方法说明](../../math-operator-algebra-certificates/references/hua-counterexample-source.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。重算 hua-v1.pdf 哈希一致；物理页3实际列出六个2×2整数矩阵、缩放及最小特征值约−1.2066e−3。以数据盘缓存的 python-flint 0.9.0 在256位 Arb 定向重放，最小实特征值区间为−0.0012065843326792777172169966599522167872651715413326164278589656620089173±3.92e−74，严格小于零；仅为该六矩阵反例证书。
 
 ### The p-Bures-Wasserstein distance via 3x3 block matrices (with application to p-Bures-Wasserstein barycenters)
 
@@ -1225,6 +1414,10 @@
 - 本次依据。The local 31-page v1 PDF exactly matches public revision cd53b549a7fd5a7a903e4b3147fef8f4d4b4e39e. Its rank-one bordering identity was isolated as a caller-supplied finite rational interface and independently replayed with exact Fraction arithmetic. The generalized-Lax conclusion is not adopted。定位。physical pp. 4-6, Lemma 2.3。全卷 31 页。后续条件。The cone theorem still requires the Borcea--Branden real-rootedness/interlacing input, the exit-threshold lemma, and the full pencil induction。
 - 已采用构件。物理页 4, 5, 6。For caller-supplied rational symmetric matrices, exactly evaluates the finite mixed determinant and verifies the affine bordering identity. It does not prove hyperbolicity, a cone equality, or a spectrahedral pencil. [方法说明](../../math-mixed-determinant-border-certificates/references/mixed-determinant-border.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-mixed-determinant-border-certificates@327effb15011a1abb87cbaa6cf69ed6dea893226e12021fa0a518dd8c72600d5。
+- 处置依据。已重算 SHA-256 一致。v1 预印本物理 pp.5–6 的 Lemma 2.3 写出秩一方向仿射式及加边行列式恒等式。精确分数重放 d=1,m=2 正例得 base=5、导数 1/4,4/9、lhs=rhs=845/36。仅采用给定有理对称矩阵的有限恒等式；不采用双曲锥谱表示归纳或外部实根性输入。
+
 ### Tsallis Metrics on Density Matrices via the S-Divergence
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。14 页。SHA-256 为 `af9de7547106524c4e3bb1b878cd5b3a3784a37d15ab46dcb07f0e3add7f03ca`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/tsallis/v1/tsallis-v1.pdf)
@@ -1240,6 +1433,10 @@
 - 本次依据。The v1 source provides a bounded-density-matrix/alpha-range contract for its Tsallis S-divergence metric route, including its four-point kernel and excluded range。定位。physical pp. 1--2 (main theorem and range); pp. 3--8 (four-point and trace-power route)。全卷 14 页。后续条件。For use beyond source citation, verify the log-determinant four-point argument, trace-power integral representation, and endpoint/tensoring transfer for the exact positive-definite input and 1/2<=alpha<1 range。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 6, 7, 8。Source contract for positive-definite density matrices and 1/2<=alpha<1 only. It retains the trace-power, four-point-kernel, and Schatten-geometry dependencies and does not extend to the excluded p>2 range. [方法说明](../../math-operator-algebra-certificates/references/sra-tsallis-s-divergence.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。重算 tsallis-v1.pdf 哈希一致；物理页1–2给出正定密度矩阵与1/2≤α<1的指标范围，页3–5给出四点负型，页6–8给出trace-power转移与p>2反例。来源卡未误扩展到奇异输入或p>2。
+
 ### Weak positivity of Schur forms under decomposable curvature
 
 - 来源与本机版本。其他 GitHub 作者。v1 · 作者公开原稿。37 页。SHA-256 为 `25eb3c90d1d5d56ef9e46e27761a82369e027bad5425e410e40621cee64ccf52`。 [发布入口](https://github.com/suvrit/preprints/blob/main/preprints/qperm/v1/qperm-v1.pdf)
@@ -1254,6 +1451,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。The v1 source supplies a conditionally reusable decomposable-curvature interface and explicitly marks the obstruction beyond that cone。定位。physical pp. 1--5 (scope, decomposability, Gaussian determinant); pp. 19--21 (Chern and Schur-form transfer)。全卷 37 页。后续条件。A caller must provide and verify its Kraus decomposition and dimensions; then independently check the Gaussian determinant identity and Finski quotient/incidence inputs before concluding weak Schur-form nonnegativity。
 - 已采用构件。物理页 1, 2, 3, 4, 5, 19, 20, 21。Conditional source interface for a supplied decomposable curvature map. It requires the Kraus decomposition, the Gaussian determinant identity, and Finski quotient/incidence inputs; it does not cover unrestricted positive maps. [方法说明](../../math-operator-algebra-certificates/references/sra-decomposable-schur-forms.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-statement-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。已重算 SHA-256 一致。v1 作者预印本物理 pp.1、5–10 陈述分解正映射的四元数高斯行列式路线与 Γ_n 非负性；pp.19–21 给压缩不变量/Chern 形式应用。未发现对应的有限可执行证书；仅记录带明确 Kraus 分解时的预印本陈述，不认证高斯恒等式、Finski 输入或一般 Schur 形式正性。
 
 ### Wigner–Yanase–Dyson Metrics Have Monotone Curvature
 
@@ -1273,6 +1474,10 @@
 - 复核记录。2026-11-26T20:37:23+08:00。adopted-local。component。
 - 本次依据。The p=2/3 boundary computation was replayed exactly from the three-term kernel decomposition, obtaining H=-271/1456-(11/182)i. It is a finite obstruction to this boundary-sign route, not a curvature result。定位。Physical pp. 4–5, Proposition 2.2; physical p. 15, Remark 3.13。全卷 20 页。后续条件。The non-explicit neighborhood-of-one theorem still depends on Dittmann’s formula and the companion p=1 boundary theorem; explicit epsilon remains unavailable。
 - 已采用构件。物理页 4, 5, 15。Exact finite counterexample to the boundary-imaginary-part sign used by the source Stieltjes route at p=2/3; no conclusion about WYD curvature monotonicity. [方法说明](../../math-operator-algebra-certificates/references/wyd-boundary-obstruction-source.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-operator-algebra-certificates@9d5977a32c376cc87301baa18f96e7f0932bc35912ed56b92a84d794fe1a7906。
+- 处置依据。重算 wyd-v1.pdf 哈希一致；物理页4–5的三项分解及页15 Remark 3.13均在原件中。Fraction 精确重放得到 H=−271/1456−(11/182)i，虚部严格为负；仅证实该 Stieltjes 边界符号路线在p=2/3受阻，不推出曲率结论。
 
 ## 几何、覆盖与极大算子
 
@@ -1302,6 +1507,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The 1296-residue Lemma 3 is an explicit finite statement with a printed exhaustive Python formulation. Its use as a full radius/equality-list result has separate affine and structural dependencies.。定位。Physical p. 4, Lemma 3 and the residue step of Proposition 1.。全卷 10 页。后续条件。Use the finite checker only after fixing modulus, weights, and score threshold. Covering-radius and equality-list conclusions require their separate geometric arguments.。
 - 已采用构件。物理页 4。Exact finite residue minimax check for supplied integer modulus, weights, threshold, and optional witness. [方法说明](../../math-l03-rational-and-interval-certificates/references/css-covering-residue-certificate.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。作者公开预印本（10 页；无期刊/预印本编号）。物理页 4 的 Lemma 3 是 m=6、u=(2,1,1,1) 的有限剩余最小极大值；实跑穷尽 1296 个剩余，最大最小分数为 8，给定见证六分数为 8,13,12,11,10,9。未采用覆盖半径、内部格点、等号分类或 Lean 声称。
 
 ### Bounds for the weak type (1,1) constant of the centred maximal operator over squares
 
@@ -1356,6 +1565,10 @@
 - 本次依据。Physical 13-page author manuscript verified. Lemma 5 is fully written on pp.4--5 and yields a finite jump-phase set for rational inputs. Exact Fraction code independently checks this bounded component, excluding later covering conclusions and Lean claims.。定位。Hermite identity and Lemma 5 proof (pp.4--5); downstream geometric applications (pp.5--7).。全卷 13 页。后续条件。Checker requires only rational phases, positive integer q_j, and positive rational weights. Theorem 1/2 applications need the source's kernel-rounding, determinant, barycentric, and lattice hypotheses.。
 - 已采用构件。物理页 4, 5。Exact rational finite-instance certificate for the sawtooth phase inequality only; it does not certify the source's lattice covering theorems or Lean claims. [方法说明](../../math-l03-rational-and-interval-certificates/references/sawtooth-hermite-phase-certificate.md)。
 
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。作者公开预印本（13 页；无期刊/预印本编号）。物理页 4--5 的 Hermite 恒等式与 Lemma 5 给出有理输入的有限跳点相位构件；实跑正例得到 5 个候选相位、见证 t=-1/21，左端 5/21 不超过界 5/8。未采用后续覆盖定理或 Lean 声称。
+
 ### Illumination numbers of convex bodies between a triangular prism and a cube
 
 - 来源与本机版本。其他 GitHub 作者。作者公开稿。8 页。SHA-256 为 `061348a08d4a94960d52d25383f4f9230df7f0e5209fa0751159dca57f8273a7`。 [发布入口](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/illumination-prism-sandwich/note.pdf)
@@ -1382,6 +1595,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。Lemma 1 gives a complete elementary equivalence between a translated sum of integer segments and its finitely many corners. Exact barycentric containment supplies a reusable lower-bound certificate.。定位。Physical p. 3, Lemma 1 and the lower-bound construction in Proposition 1.。全卷 11 页。后续条件。Exact Minkowski lengths, the upper packing bound, lattice diameter, and the quasi-linearity counterexample require their separately stated arguments.。
 - 已采用构件。物理页 3。Exact rational barycentric check that all segment-sum corners lie in a supplied integer simplex, proving only the associated lower bound. [方法说明](../../math-l02-adversarial-input-search/references/minkowski-length-corner-certificate.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。原件哈希与 11 个物理页一致。物理页 3 的 Lemma 1 仅支持单纯形中线段和的角点有理重心检查；源四面体样例 4 个角均在内，故只得到长度至少 2，不采纳精确 Minkowski 长度、格直径或准线性反例。
 
 ### The Chaise Longue Theorem
 
@@ -1437,6 +1654,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The parity midpoint and triple-recovery formulas prove a finite injection independently of the claimed low-dimensional tables or the Helly transfer. They admit exact integer replay on supplied residue classes.。定位。Physical pp. 4--5, Lemmas 1--2 and Proposition 2.。全卷 12 页。后续条件。The sharp n=2 and n=3 constants need the capacity tables, and quantitative Helly conclusions additionally need the cited polytope characterization.。
 - 已采用构件。物理页 4, 5。Exact midpoint-triple injection for a supplied finite mod-two residue class, excluding global capacity and Helly conclusions. [方法说明](../../math-l03-rational-and-interval-certificates/references/quantitative-helly-parity-midpoints.md)。
+
+- 复核记录。2026-12-02T18:08:08+08:00。adopted-local。component。
+- 复核处置。2026-12-02T18:08:08+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。作者公开预印本（12 页；无期刊/预印本编号）。物理页 4--5 的 Lemmas 1--2、Proposition 2 仅支持同奇偶类三点的中点注入；实跑二维四点类检验 4 个三元组且注入成立。未采用低维容量表、Helly 转换或 Lean 声称。
 
 ## 算法复杂性与机器学习
 

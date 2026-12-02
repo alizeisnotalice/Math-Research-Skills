@@ -1,0 +1,7 @@
+{
+  "mode": "sondow_full_endpoint_compression",
+  "endpoint": "p^k-1",
+  "p": 2,
+  "k": 4,
+  "resource_limit": 100
+}
