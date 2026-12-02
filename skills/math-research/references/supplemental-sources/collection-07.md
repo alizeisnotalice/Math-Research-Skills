@@ -152,6 +152,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0013 · Irrationality Measures, Irrationality Bases, and a Theorem of Jarnik
 
 - 原件。arXiv:math/0406300v1。PDF 物理页 1, 4, 5, 6, 8, 9, 10。SHA-256 537c120ed1ce44e5bf5fd65e7bbc4084707198970dbf95773e229ec920adaf3c。
@@ -432,6 +436,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0041 · Essential singularities of Euler products
 
 - 原件。arXiv:1001.1891v1。PDF 物理页 1, 2。SHA-256 01e8bae92eebff52809ac5f6a2486317fd66310e9553a0facc5f7ed0e7587eb3。
@@ -474,6 +482,10 @@
 - 复核记录。2026-11-26T18:35:59+08:00。adopted-local。component。
 - 本次依据。The local and published displays reverse the sign of the Dirichlet-character expansion in §2. The q=1 case detects the discrepancy. A corrected sign and independently derived rational truncation tail give an exact callable interval.。定位。Local pp. 2,4–5; Theorem 2, Corollary 3 and §2 equation (9), published DOI 10.7169/facm/1853.。全卷 10 页。后续条件。Supply exact directed enclosures for the finite Dirichlet-character main sum. The rational-function extension needs separate root certificates.。
 - 已采用构件。物理页 2, 4, 5。Exact log-sign correction and rational tail for integer s>=2, using a supplied certified finite main-sum interval. [方法说明](../../../math-l16-prime-sieve-certified-transfers/references/euler-products-ap-explicit-tail-ext0045.md)。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-l16-prime-sieve-certified-transfers@24beff985e5434704a0664bb047c228f83acc79f08b4257d8d902f16ed0352b3。
+- 处置依据。Ramaré，arXiv:1911.10991v1，物理页 2、4--5 的对数截断与误差界。正式版为 Functiones et Approximatio 65(1) (2021) 33--45，DOI 10.7169/facm/1853。运行 ap_euler_log_tail.py start=2,through=4,exponent=2 得对数区间 [-2519/5022,-122639/251100] 与截断误差 4/2511。范围需调用者另给有限 Dirichlet-L 主和的定向包围，不推出一般素数密度。
 
 ## EXT-0046 · Explicit formulas for Euler's totient function and the number of divisors
 
@@ -2147,6 +2159,10 @@
 - 复核处置。2026-12-01T15:37:44+08:00。scoped-context-reviewed。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6,math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-integer-linear-form-rates@c180d8768d13fb8115d9bdedf1a1f43d40b2781aacf78cebbc1ded39438552f6,math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0208 · Irrationality of ζ_q(1) and ζ_q(2)
 
 - 原件。arXiv:math/0604312v1 (title page)。PDF 物理页 1, 2, 3。SHA-256 1687777a636088e1065fd7de469b8cc163f3cb146198419388d9a72eab785df9。
@@ -2350,6 +2366,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0218 · On the singularities of differential equations satisfied by E-functions
 
@@ -2636,6 +2656,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0234 · Zilber-Pink in a product of modular curves assuming multiplicative degeneration
 
 - 原件。arXiv:2208.06338v4（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 954b5f34892e9e0fdafe908ef1212468c3b3718fd66720329a6056b0632072ce。
@@ -2823,6 +2847,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0239 · Second moment of incomplete Eisenstein series revisited
 
 - 原件。arXiv:2611.05764v1（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 5eb4e5867a357ecfb0e363b0c4682dea2ab4e8d70006d7182a3964dc57434cdb。
@@ -2969,6 +2997,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0242 · Algebraic Independence Measures for Values of E-functions and M-functions
 
 - 原件。arXiv:2502.09999v1（首页核对）。PDF 物理页 1, 2, 3。SHA-256 59c9967c273716b07928c3143ae25b19b865dc49ad3e531c786ec4b1dc5c7449。
@@ -3114,6 +3146,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0244 · On the Algebraic Independence of $E$- and $G$-Functions, II: An Effective Version
 
 - 原件。arXiv:2507.20429v2（目录记录；首页无版本行）。PDF 物理页 1, 2, 3, 4, 8。SHA-256 6bbef87c06d100893eb616f335499852ff5e27233e60bb79da99e5a9eb51c37c。
@@ -3250,6 +3286,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adjacent。context。
 - 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0245 · New approximations for the higher order coefficients in an asymptotic expansion for the Barnes $G$-function
 
@@ -3460,6 +3500,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0252 · Some new cases of Zilber-Pink in $Y(1)^3$
 
 - 原件。arXiv:2510.09603v2（首页核对）。PDF 物理页 1, 4, 5。SHA-256 1f3c9ede599dfb35d95ce192df68e88b60feb020e2b5b435db35fbe1d443e90e。
@@ -3621,6 +3665,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adjacent。context。
 - 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0255 · Multiplicative convolution and double shuffle relations
 
@@ -3882,6 +3930,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adjacent。context。
 - 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0267 · On the linear independence of values of $G$-functions
 
@@ -4344,6 +4396,10 @@
 - 本次依据。The local arXiv:math/0506086v1 directly proves a finite q-polynomial coefficient denominator inclusion and gives explicit scaled finite A_n,B_n formulas. Those identities are independently replayable with exact rational arithmetic without importing the asymptotic irrationality argument.。定位。Equations (3)--(10), with the q-binomial formula on physical p. 5 (physical pp. 2--5)。全卷 5 页。后续条件。The source's irrationality conclusion additionally needs its strict logarithmic threshold and nonzero/asymptotic remainder proof; these are intentionally outside the adopted finite scope.。
 - 已采用构件。物理页 2, 3, 4, 5。Exact finite construction and integrality replay for the supplied rational q,z,n; no nonzero-remainder or irrationality conclusion. [方法说明](../../../math-q-series-rational-approximants/references/candidate-04-tschakaloff-polynomial.md)。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-q-series-rational-approximants@85313eceaa1ade3d734048ed8f3573e030698595c897afebd03e159f6c1932db。
+- 处置依据。Zudilin，arXiv:math/0506086v1，物理页 2--4 的有限 q-多项式构造。正式版为 J. Math. Sci. 146(2) (2007) 5669--5673，DOI 10.1007/s10958-007-0382-0。运行 tschakaloff_finite_certificate.py n=4,q=2,z=3 得 degree_bound=10、A=412225955、B=30760274 且分母清除成立，self-test 也拒绝收敛边界外输入。范围只认证有限整数化，不认证余项非零、渐近或无理性。
+
 ## EXT-0312 · Thue’s Fundamentaltheorem, I: The General Case
 
 - 原件。arXiv:0805.3176v3 (7 Jan 2010)。PDF 物理页 1, 4, 6, 39, 40。SHA-256 429b07e0ba92e93132c36ab446411ec2b2f8a57ddbaefdbe8d59ffa7ee5aeb3c。
@@ -4685,6 +4741,10 @@
 - 本次依据。Lemma 2.1 gives a checkable equivalence between a supplied first-order right factor and the rational Riccati residual. Exact symbolic reduction supplies a bounded, reusable certificate without claiming the paper's complete factor-search algorithms.。定位。physical p. 10, Lemma 2.1 and its right-Euclidean-division proof。全卷 81 页。后续条件。For exhaustive factorization, supply the coefficient-field, difference-ring or generalized-series backend required by the paper's algorithms.。
 - 已采用构件。物理页 10。Exact rational Riccati-residual certificate for a supplied first-order right factor only. [方法说明](../../../math-hankel-pade-certificates/references/ext0344-mahler-right-factor.md)。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。Chyzak、Dreyfus、Dumas、Mezzarobba，arXiv:2403.11545v3，物理页 10 Lemma 2.1。正式版为 Journal of Symbolic Computation 130 (2025) 102424，DOI 10.1016/j.jsc.2025.102424。运行 check_mahler_right_factor.py 的 thue-morse 因子残差为 0，not-a-factor 残差为 2*x。范围仅为给定一阶右因子的精确有理残差，不包含论文的全因子搜索。
+
 ## EXT-0345 · On the automaticity of sequences defined by continued fractions
 
 - 原件。arXiv:1908.02384v2 (PDF front page)。PDF 物理页 1, 3, 4。SHA-256 78eb7259086b54411d863d454d63822b68833c54c0e783138f4a678eb0805cea。
@@ -4724,6 +4784,10 @@
 - 版本与引用。Uses the Padé-approximant/Hankel-determinant link and a Mahler-functional-equation method; the theorem is specific to its functions and integer b≥2. No reusable general criterion was verified beyond this special family.
 - 第五批定向筛选。adopt。The verified Fermat/Golomb functional-equation lift gives a concrete family-specific addition to the existing Hankel--Padé admission gate. 定位。physical pp. 1--2, 19--21, Theorem 1 and Lemmas 10--13 后续条件。Global Hankel nonvanishing and two-sided rate bounds remain source-dependent.
 - 已采用方法。物理页 1, 2, 19, 20, 21。Fermat/Golomb two-sign Mahler series with b>=2; finite prefix replay excludes global Hankel and rate claims. [方法说明](../../../math-hankel-pade-certificates/references/fermat-mahler-pade-wave5-c07-09.md)。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。Coons，arXiv:1112.5072v1，物理页 19--21 的双符号 Fermat/Golomb 函数方程提升。正式版为 The Ramanujan Journal 30(1) (2013) 39--65，DOI 10.1007/s11139-012-9410-x。运行 fermat_mahler_prefix_wave5_c07_09.py 认证 epsilon=1、m=3、degree=48 的精确函数方程前缀。范围不包含全阶 Hankel 非零、双侧误差界或无理度指数。
 
 ## EXT-0348 · Transcendental Series of Reciprocals of Fibonacci and Lucas Numbers
 
@@ -5371,6 +5435,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。Lemma 2.2 supplies a narrow three-branch exact-divisibility reduction. The delivered checker verifies its finite premise and stated conclusion while explicitly excluding the preprint's unverified global classification。定位。Lemma 2.2 and inequality (2.1), physical p. 2。全卷 8 页。后续条件。A global equation solver still needs audited nonvanishing, Matveev, continued-fraction, and complete finite-search certificates。
 - 已采用构件。物理页 2。Exact finite checker for the cited three-branch Fibonacci valuation reduction, conditional on F_l^k exactly dividing F_n; not the full preprint classification. [方法说明](../../../math-fibonacci-valuation-reductions/references/ibrahimov-mahmudov-fibonacci-valuation.md)。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-fibonacci-valuation-reductions@25572c14cc66ff1a860d3cf1fd5ce1c946f6e18f71ff5ad36101d1a6fbb06e83。
+- 处置依据。Ibrahimov、Mahmudov，arXiv:2409.02047v4，物理页 2 Lemma 2.2。运行 check_fibonacci_valuation_reduction.py 6 3 3 认证 F_3^3||F_6，并走 l≡3 mod 6 的第三分支，原文分支在 n/l=2 得 F_3^1||2，输入 (5,3,3) 拒绝前提。范围是有精确幂整除前提时的有限赋值约化，不采用 Matveev、连分数约化或全局唯一解。本轮复读固定 v4 的物理页 2，第三分支针对 n/l。 [固定原稿](https://arxiv.org/pdf/2409.02047v4)。
 
 ## EXT-0409 · Repdigits in Narayana's Cows Sequence and their Consequences
 
@@ -6570,6 +6638,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0530 · On the Extremal Theory of Continued Fractions
 
 - 原件。Journal of Mathematical Sciences 194 (2014), DOI 10.1007/s10959-014-0577-5。PDF 物理页 1, 3, 11。SHA-256 9a75d67705fd43d8513b9f72a76ea65e6a61212ab97664796cd4f1e505a04117。
@@ -6805,6 +6877,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0580 · Report on some recent advances in Diophantine approximation
 
 - 原件。HAL hal-00407199v1, 24 Jul 2009。PDF 物理页 1, 2, 6, 7, 20。SHA-256 a8e5c6a7c4b6c4b886e7ce81c6695d22c27b6a8052ec50befb02167513b14b11。
@@ -7006,6 +7082,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0598 · New Problems in the Theory of Transcendental Polyadic Numbers
 
 - 原件。Doklady Mathematics 106(1) (2022), 265–267, DOI 10.1134/S106456242204007X。PDF 物理页 1, 2, 3。SHA-256 cb9d33c7ca7d89fd222248c5f96ed4f0c7f79a0c84537e8fa08ced784dea0c96。
@@ -7148,6 +7228,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0605 · Arithmetic properties of the values of some hypergeometric F-series
 
 - 原件。Chebyshevskii Sbornik 22(2) (2021), DOI 10.22405/2226-8383-2021-22-2-519-527。PDF 物理页 1, 2, 8。SHA-256 ccfdcaf5e2b535e8f407f63bbe18a9af882945fef99d8aed228ab6908130e1ba。
@@ -7283,6 +7367,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0609 · Les E-fonctions et G-fonctions de Siegel
 
 - 原件。HAL hal-03807479v1 (2022); cited X-UPS/Éditions de l’École Polytechnique edition (2024)。PDF 物理页 1, 9, 20, 40, 69。SHA-256 e072003ca2ea2ab6a42bd1fe802d48806fb5662e8954bf11933c80f9e0457c35。
@@ -7417,6 +7505,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。citation。citation。
 - 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0613 · Unearthing the Visions of a Master: Harmonic Maass Forms and Number Theory
 
@@ -7693,3 +7785,7 @@
 - 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。

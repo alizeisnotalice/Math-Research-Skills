@@ -9,6 +9,10 @@
 - 已采用构件。For only the canonical R^2 Young datum with maps x, y, x-y and equal weights 2/3, the gate proves common-alpha metric perceptivity from 5 alpha^2 < 1 using exact rational arithmetic and returns the paper's sufficient upper bound 3 alpha^-2. It neither solves general continuous BL data nor transfers any conclusion to the finite/discrete HBL-presentation checker。 [math-hbl-finite-presentation](../../../math-hbl-finite-presentation/references/effective-young-r2-gate.md)
 - 采用范围。Bénard--He, Effective Brascamp--Lieb inequalities, arXiv:2511.11091v2 (9 Apr 2026); no published version identified in the primary arXiv record checked 2026-12-01。物理页 Definition of essential rank and metric perceptivity, physical pp. 3--4; Theorem 1.1, physical p. 4; proof via Theorem 1.4 and limits, physical p. 19, §5.2。 [主来源](https://arxiv.org/abs/2511.11091v2)
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-hbl-finite-presentation@741734efca388581ea7a6f41c6183c681716f6b95944c676cf9f7479c4afe0af。
+- 处置依据。Bénard–He，arXiv:2511.11091v2 物理页 3–4、19。对 R^2 的 x、y、x-y 三映射与权重 2/3，alpha=1/3 时重放 5alpha^2=5/9<1、metric perceptivity 及 BL(D)<=27。alpha=1/2 的严格阈值等号拒绝。范围限这一连续 Young datum，不处理一般 BL 数据或离散 HBL 表示。
+
 ## Lower Bounds of Functions on Finite Abelian Groups
 
 - 原件 SHA-256 `296ad388648fff6fb9ff43fc458e315ce5c8e6f17e3d32b3850e5bda737ed941`。物理页 local physical pp. 2-6; published volume pp. 157-170。

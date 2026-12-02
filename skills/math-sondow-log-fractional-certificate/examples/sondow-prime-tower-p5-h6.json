@@ -1,0 +1,9 @@
+{
+  "mode": "sondow_prime_tower_common_pole",
+  "p": 5,
+  "h": 6,
+  "shifts": [1, 2],
+  "resource_limit": 8000,
+  "coefficients": {"1": "869", "2": "-320"},
+  "expected": {"common_kernel_K_p_h": 7416}
+}

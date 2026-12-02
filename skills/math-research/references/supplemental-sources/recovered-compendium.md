@@ -95,6 +95,10 @@
 - 复核处置。2026-12-01T15:37:44+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0519 · Apéry-Type Series and Colored Multiple Zeta Values
 
 - 原件。arXiv:2111.10998v3 (12 Apr 2022)。PDF 物理页 1, 2。SHA-256 f1541133a87c04e911ca2d38d67246a8decb3035734c59317a0c25cf00c2bcab。
@@ -255,6 +259,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。citation-only。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -276,6 +284,10 @@
 - 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T15:37:44+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0531 · Expansion of Euler’s Constant in Terms of Zeta Numbers
 
@@ -690,6 +702,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 

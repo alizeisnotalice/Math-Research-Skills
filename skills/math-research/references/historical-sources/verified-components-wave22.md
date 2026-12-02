@@ -30,6 +30,10 @@
 - 已采用构件。For an already-given local map gamma with phi(gamma(y))=y^T A y and A=H phi(0) invertible, D=Dgamma(0) obeys D^T A D=2A and hence (det D)^2=2^d. The certificate checks finite rational A,D exactly; it does not prove existence of gamma, a quantitative Morse lemma, a stationary-phase remainder, or Bessel/Fourier inputs.。 [math-n03-oscillation-and-geometric-remainder](../../../math-n03-oscillation-and-geometric-remainder/references/morse-rescaling-jacobian-wave22.md)
 - [主来源](https://arxiv.org/abs/2402.08391)
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-n03-oscillation-and-geometric-remainder@cdb83cfe67a0d774f9eeea02214ea910f47f7aa7a3dfdace4a7d1be10dda3941。
+- 处置依据。Guo，arXiv:2402.08391v1 物理页 9–10。对 A=[[0,1],[1,0]] 与 D=diag(2,1) 精确重放 D^TAD=2A 及 (det D)^2=4，错误矩阵拒绝。范围限已给 Morse 换元的有限 Jacobian 恒等式，未采用量化 Morse 引理、驻相余项或 Bessel 应用。
+
 ## A Moment-SOS Hierarchy for Robust Polynomial Matrix Inequality Optimization with SOS-Convexity
 
 - 原件 SHA-256 `c5f8382a8abdf2fd9f3860040cb8e2fd24c0997ecda894bf90475a72c4718a98`。物理页 19–21。

@@ -377,6 +377,10 @@
 - 本次依据。For supplied coprime a<b and dimension d, the paper gives explicit total-degree layer formulas for c, n and e. Exact integer arithmetic reproduces the parameter certificate d*c<=e*n, including the formerly uncovered example (a,b,d)=(3,4,3).。定位。Physical pp. 2--5 Theorem 1, Proposition 1 and the finite binomial inequalities in Propositions 2--3.。全卷 9 页。后续条件。The adopted command is limited to the stated two-generator total-degree-graded family. General GNS classification and the external Lean formalization are not used as runtime evidence.。
 - 已采用构件。物理页 2, 3, 4, 5。Exact parameter certificate for coprime two-generator total-degree-graded semigroups only. [方法说明](../../math-two-generator-graded-semigroup-certificates/references/recent-01-graded-wilf.md)。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-two-generator-graded-semigroup-certificates@ea23f5b091edd3cc1409f0576b4c6b4635135b4e5be0d6257f5699e23b7c6478。
+- 处置依据。作者公开稿 The generalized Wilf conjecture for semigroups graded by a two-generated numerical semigroup，本机记录物理页 2--5。运行 check_two_generator_graded_wilf.py 3 4 3 得 F=5、c=56、n=26、e=25 与 3c=168<=650=en，非互素输入 (2,4,3) 被拒绝。范围仅限互素双生成、总度分层的有限参数证书，不推广为一般 GNS 分类。本轮取得作者 PDF，核对字节哈希及物理页 2–5 的 Theorem 1 与 Propositions 1–3。 [原稿](https://github.com/Horace-Maxwell/ai4math-results/blob/main/papers/graded-wilf/note.pdf)。
+
 ### Z is Diophantine in Q, version 21
 
 - 来源与本机版本。其他 GitHub 作者。v21 · 作者公开原稿。833 页。SHA-256 为 `61410502c6d71bcbd7f699a697c8ea2e7a7d9ea294c61b31225f1e37754e9d47`。 [发布入口](https://github.com/elliotglazer/diophantine-z-q/blob/main/manuscripts/quartic_v21.pdf)

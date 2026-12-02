@@ -19,6 +19,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | Laguerre 既约分母、相位、稀疏幂次或导数输出格 | 用[多重 Laguerre 工作台](../math-gamma-multiple-laguerre-approximants/SKILL.md)选择有限和、模局部量、相位或本原格预算证书。 |
 | 相邻 Wolfs 指标的和格 HNF、共同倍数或最近整数缺陷 | 用[相邻和格与舍入](../math-gamma-multiple-laguerre-approximants/references/wolfs-adjacent-lattice-embedding-r132.md)精确核对两个格的包含和最近整数。 |
 | 在同一尺度比较 Euler 常数的两种取整 | 用[共同舍入](../math-euler-constant-irrationality/references/sondow-wolfs-common-rounding.md)逐项核对最近整数及模素数平方的结果。 |
+| 半素数幂中心的 Sondow 调和项与固定权重消极点 | 用[共同调和极点](../math-sondow-log-fractional-certificate/references/sondow-prime-tower-common-pole.md)核对指定高度的余数与组合整性。 |
 | 丢番图系统的二元下降、局部点换元或稀疏四次平方和 | 用[有限有理四次证书](../math-l21-local-to-global-lattice-certificates/references/finite-rational-quartic-workflow.md)核对给定曲线点、局部方程或发布的多项式系数。比较余项与具体高度前提可读 [V22 依赖复核](../math-l21-local-to-global-lattice-certificates/references/zq-v22-dependency-audit.md)。 |
 | 单纯形齐次多项式的正系数证书 | 用 [Pólya 乘子](../math-c03-moment-sos-certificates/references/polya-simplex-coefficients.md)核对有理展开与定量门槛的正下界。 |
 | 独立部件单调系统的可靠度 | 用[精确分支定界](../math-c04-branch-and-bound/references/coherent-system-reliability.md)核对最小路集及已分类和未判定的概率质量。 |
@@ -46,6 +47,7 @@ description: 按任务、精度和实际可用性调用本机数学工具，执�
 | 非等权原子的近邻关系和森林分块 | 先用[临界半径近邻图](../math-euclidean-ball-maximal/references/weighted-near-neighbour-graph.md)核对点对和图条件，再给定根与周期，用[模层切边](../math-euclidean-ball-maximal/references/forest-witness-cut.md)核对团见证保留率。 |
 | 近邻图有环或需要多个尺度的稠密核心 | 用[退化度和核心质量](../math-euclidean-ball-maximal/references/near-neighbour-core-r317.md)剥离原图与同尺度子图，再用[团窗体积界](../math-euclidean-ball-maximal/references/clique-weighted-degree-budget.md)核算条件费用。 |
 | 多套欧式球厚团分解重用同一来源 | 用[共享纤维质量](../math-euclidean-ball-maximal/references/shared-thin-cluster-mass.md)核对每套分解占用的区间与跨分解的并集主项。 |
+| 欧式球见证带有分数标记且共享原子来源 | 用[来源邻域包络](../math-euclidean-ball-maximal/references/source-neighbourhood-witness-budget-r343.md)按实际共享关系核对核外质量和第一层代表预算。 |
 | 欧式球中任意半径减半的闭球至多捕获一半质量 | 用[远源对比例](../math-euclidean-ball-maximal/references/far-source-pair-bound-r324.md)在明确的距离比例门槛下核对单球的有序源对下界。 |
 | 给定捕获球和排除球约束 | 用[混合球包围证书](../math-euclidean-ball-maximal/references/mixed-ball-envelope-r328.md)核对最优有限包络、空集判据和余维条件。 |
 | 欧式球来源搬运且查询半径无上截断 | 用[无上截断搬运](../math-euclidean-ball-maximal/references/unbounded-transport-tail-r334.md)按精确间隙筛查并包围逐对径向尾项。 |

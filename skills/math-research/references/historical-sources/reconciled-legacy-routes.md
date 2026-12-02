@@ -100,6 +100,10 @@
 - 依赖复核。式 (3.1) 与 Proposition 3.1 实际用到的有限终端失配权重归一化已逐步核对，输出由有理算术复算。 [方法或引用说明](../../../math-f06-menshov-rademacher-maximal-partial-sums/references/tang-wu-cantor-terminal-mismatch.md)
 - 已采用构件。使用上述范围与复跑说明。 [工具](../../../math-f06-menshov-rademacher-maximal-partial-sums/SKILL.md)
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-f06-menshov-rademacher-maximal-partial-sums@41d0c44daa4cb396bc183fab24104b507987830cc2d96e21b1da3cb45a7d3aa4。
+- 处置依据。Tang–Wu，arXiv:2607.27796v2 物理页 4–8，已核对本机与 arXiv PDF 哈希一致。n=5、r=3、b=2/3 的终端失配子集权重精确求和为 1，两种标量归一化均为 25/864，错误 r 拒绝。范围限有限系数归一化，不采用 Dirichlet 核估计、极大不等式或几乎处处收敛。
+
 ## Total Lagrange duality for DC infinite optimization problems
 
 - 原件 0dd86900e7f8eec7b58b7a49d25a6579b880b50e5cce6efc2049da5a45e2bf12。Fixed Point Theory Appl. 2013:269，期刊版。物理页 1, 6–7, 12–14。 [正式来源或版本](https://doi.org/10.1186/1687-1812-2013-269)
@@ -143,6 +147,10 @@
 - 复核记录。2026-11-30T18:12:28+08:00。adopted-local。component。
 - 已有技能。Theorem 2.2 的证明提供 Markov 维数所用的谱半径方向。新增矩阵区间闭包验算，保留度量、导数包围和不变密度前提。 [方法或引用说明](../../../math-conformal-dimension-perron-brackets/references/mcmullen-perron-dimension-brackets.md)
 - 已采用构件。使用上述范围与复跑说明。 [工具](../../../math-conformal-dimension-perron-brackets/SKILL.md)
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-conformal-dimension-perron-brackets@ce3c5ccf9415c90a67976f71048f264b525206623326e9669c9326cc2fc1885b。
+- 处置依据。McMullen，作者稿物理页 7–10，正式版 American Journal of Mathematics 120(4) (1998), 691–721，DOI 10.1353/ajm.1998.0031。区间矩阵重放得到 5/4<=rho(A)<=3/2，从而认证 rho(A)>1，零测试向量拒绝。范围限有理 Perron 比值界，仍需调用者给出 Markov 分割、膨胀度量及导数区间。
 
 ## On Convex Bodies and Log-Concave Probability Measures with Unconditional Basis
 

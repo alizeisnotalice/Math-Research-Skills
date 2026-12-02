@@ -1,0 +1,12 @@
+{
+  "mode": "source-neighbourhood-budget-r343",
+  "dimension": 1,
+  "tau": "1",
+  "h": "0",
+  "atoms": [
+    {"id": "a", "mass": "2", "point": ["0"]}
+  ],
+  "tasks": [
+    {"id": "zero", "center": ["0"], "radius": "1", "mark": {}, "core_atoms": ["a"], "core_width_over_radius_upper": "0"}
+  ]
+}

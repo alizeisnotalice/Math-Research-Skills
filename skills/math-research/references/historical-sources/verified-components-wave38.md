@@ -22,3 +22,7 @@
 - 复核记录。2026-12-01T11:03:18+08:00。adopted-local。component。
 - 已采用构件。For a finite positive law and deterministic map, take the maximum similarity over each pair of fibres, verify typicality domination with exact rationals, and return a rational logarithm certificate for the entropy loss。 [probability-similarity-kernel-entropy](../../../probability-similarity-kernel-entropy/references/finite-deterministic-coarse-graining.md)
 - 采用范围。Miller, Similarity-Sensitive Entropy under Representation Change and Inference, arXiv:2601.03064v2, 27 May 2026。物理页 physical pp. 5–9, Definition 3.1 and Theorem 4.1 with finite specialization (4.1)。 [主来源](https://arxiv.org/abs/2601.03064)
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。probability-similarity-kernel-entropy@b65e7d01c0e6431ab9137e91f51f4c255a38f27de92bc23aed14096149bcbc13。
+- 处置依据。实际依赖 arXiv:2601.03064v2 pp.5–9 的 Definition 3.1、Theorem 4.1 与有限特化。三态确定性粗粒化重放给出 3(H_K-H_KY)=log(605/252)，零质量输入拒绝。官方记录现有 v3，当前采用明确固定为 v2，未据此声称 v3 已复核。范围仅为正有限质量与确定映射。 [v2](https://arxiv.org/abs/2601.03064v2)

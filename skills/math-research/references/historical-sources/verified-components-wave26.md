@@ -17,3 +17,7 @@
 - 复核记录。2026-11-30T21:04:34+08:00。adopted-local。component。
 - 已采用构件。Finite rational rank-matrix even-moment certificate from Theorem 1/Lemma 5/Proposition 6(b); local preprint is the actual proof dependency, while the journal identity is citation-checked only.。 [probability-moment-polynomial-duality](../../../probability-moment-polynomial-duality/references/hadamard-rank-moment-certificate.md)
 - [主来源](https://doi.org/10.1016/j.aim.2020.107414)
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。probability-moment-polynomial-duality@1eddbe1e910c2a4e6d6f9c4a266d3e2543168994a5a61e0ae0c40a526dba5391。
+- 处置依据。正式版 Adv. Math. 375 (2020), 107414, DOI 10.1016/j.aim.2020.107414。实际依赖 arXiv:1907.09812v1 pp.2–4 的 Lemma 5 与 Proposition 6(b)。有理矩阵重放得 rank=2、二阶左端=4、右端=4，rank_cap=1 拒绝。范围仅为有限偶阶秩矩不等式。

@@ -195,6 +195,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。adjacent-reviewed。math-euclidean-ball-maximal@85831a0185c05db782da2bda8b0c4b39a9e74a05bee189c2cf35177f1893792b。
 - 处置依据。加入单原子占优的定阈值伙伴环带条件，检查其与径向搬运的不同前提。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euclidean-ball-maximal@8ad67db41f15ad476f4b39f7c7979a7c11aada52f4acc9370c8b3c6068f7099c。
+- 处置依据。接入互有来源的指定见证及核外包络，核对既有来源预算条件。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列
@@ -204,12 +208,20 @@
 - 复核记录。2026-12-01T15:37:44+08:00。adjacent。context。
 - 复核处置。2026-12-01T15:37:44+08:00。adjacent-reviewed。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
+- 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
+
 ### 欧拉常数项目稿 · 有限分母排除
 
 - 原件。本机研究稿。SHA-256 5d79beb3783a891d4a614608386a1d573a4f89e3eb2124e3a1688d6e946f7e15。
 - 当前用途。实跑 12 项有限证书。排除范围是各单独整化分母的因子集合之并。 [math-sondow-log-fractional-certificate](../../../math-sondow-log-fractional-certificate/SKILL.md)
 - 复核记录。2026-12-01T15:37:44+08:00。version-only。citation。
 - 复核处置。2026-12-01T15:37:44+08:00。version-relation-reviewed。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
+
+- 复核记录。2026-12-02T16:54:29+08:00。version-only。citation。
+- 复核处置。2026-12-02T16:54:29+08:00。version-relation-reviewed。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
 
 ## 版本、附材与原件追踪
 

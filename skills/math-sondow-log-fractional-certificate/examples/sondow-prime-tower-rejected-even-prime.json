@@ -1,0 +1,7 @@
+{
+  "mode": "sondow_prime_tower_common_pole",
+  "p": 2,
+  "h": 2,
+  "shifts": [1],
+  "resource_limit": 10
+}

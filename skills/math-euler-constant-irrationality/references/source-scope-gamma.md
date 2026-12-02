@@ -132,6 +132,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。沿用一页摘要与正式扫描的版本区分，重放 B1 正式版期刊页 306–307 的 n=2、尾项索引 12 有理包围。 [正式版](https://doi.org/10.1090/S0025-5718-1980-0551307-4)。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。Brent–McMillan, Mathematics of Computation 34 (1980) 305–312，DOI 10.1090/S0025-5718-1980-0551307-4；正式扫描第306–307页 B_1 的 (2),(5)–(10)。复跑 n=2,N=12 的严格分数区间和正尾界 4586117/815872833450675000；范围仅 B_1 有限区间。
+
 ### 51 · The Euler constant: γ
 
 - 版本与身份。Local 8-page web essay, not a refereed research-paper version; PDF metadata title gamma.dvi and date 2004-04-14. No formal-paper citation claimed. SHA-256 为 `ea06221f4c4c4076a28d845aedb0713f26ddac681276d5361bd51f87d9896e3e`。
@@ -156,6 +160,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。实际依赖的 Prévost 作者稿为 arXiv:math/0507231v1，核对物理页 5–6 的命题与页 12 的论证。n=4、m=1 的有理复算得 dₙ=12、严格余项上界 81/17920，排除既约分母整除 12 的情形。引文保留 v1 与期刊版本的区别。 [作者稿](https://arxiv.org/abs/math/0507231v1)。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。Prévost, arXiv:math/0507231v1，本地 PDF 第5–6页 Theorems 1–3、 第12页证明；复跑 n=4,m=1,terms=24，d_n=12 且严格余项上界 81/17920，认证只排除约分分母整除12的 gamma 候选，不推出无理性。
+
 ### 03 · A Hypergeometric Approach, Via Linear Forms Involving Logarithms, to Irrationality Criteria for Euler's Constant
 
 - 版本与身份。local arXiv:math/0211075v4 (29 Apr 2009), 7 pp; formal version verified as Jonathan Sondow, with appendix by Sergey Zlobin, Math. Slovaca 59(3) (2009), 307-314. SHA-256 为 `a709a732b9101326b55fa927d265ccbb8232960ae74fa22fbd6626bcf51b1517`。
@@ -176,6 +184,10 @@
 - 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
+
 ### 04 · Metrical irrationality results related to values of the Riemann zeta-function
 
 - 版本与身份。Jaroslav Hančl and Simon Kristensen, arXiv:1802.03946v1, 12 Feb 2018, 19 pp. The local file is a preprint and no formal publication is asserted here. SHA-256 为 `6f0ff21275b0c347c0b6dc9665860b13906b12ca766a3f12587301aac70b36d9`。
@@ -188,6 +200,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。核对 Hančl–Kristensen arXiv:1802.03946v1 推论 4.2。以有理数复算 n=1 和 n=2 的余数 0 与 1/35。累积点条件须另作无限序列证明。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。Hančl–Kristensen, arXiv:1802.03946v1，第11–15页 Corollary 4.2。复跑 exact max-n=2：n=1 残量为0/1，n=2 残量为1/35；仅为这两个有限残量，未外推无限序列。
 
 ### 06 · An Infinite Product for e^gamma via Hypergeometric Formulas for Euler's Constant, gamma
 
@@ -225,6 +241,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。核对 Sondow 2003 正式版、arXiv v2 与定义 (2)–(3) 和定理 1。重跑 prime-moments 正例，n=4 的总权重为 58800 且 Eν₂=13/21，n=6 的总权重为 25613280 且 Eν₃=69/88。复查范围为有限系数和素数矩。 [正式版](https://doi.org/10.1090/S0002-9939-03-07081-3)。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。Sondow, Proc. AMS 131 (2003) 3335–3344，DOI 10.1090/S0002-9939-03-07081-3；本地 arXiv:math.NT/0209070v2 第1–3页定义、第6页 Theorem 1。复跑有限 n=4,6 的精确整数权重与 p=2,3,5 赋值矩；输出明确无极限律、无无理性结论。
+
 ### 13 · Double Integrals for Euler's Constant and ln(4/Pi) and an Analog of Hadjicostas's Formula
 
 - 版本与身份。Published primary: Jonathan Sondow, Amer. Math. Monthly 112 (2005), no. 1, 61–65, doi:10.2307/30037385 (also doi:10.1080/00029890.2005.11920168); local copy is a 2004 manuscript. SHA-256 为 `377b57366d0d7706de81b7dff50d514ea8aaa7e6ab3903fdf90386489712a04f`。
@@ -256,6 +276,10 @@
 - 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
+
 ### 21 · Generalizations of Guillera-Sondow's double integral formulas
 
 - 版本与身份。Local PDF header: arXiv:math/0606287v3 \[math.NT\], 19 Aug 2006; author’s page labels it a preprint (no journal version verified). SHA-256 为 `3a46cdd2f9c24953f866d0127385d40a7ef46b016de791945bac7f60c78d6e30`。
@@ -277,6 +301,10 @@
 - 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
 
 ### 22 · Integrals Over Polytopes, Multiple Zeta Values and Polylogarithms, and Euler's Constant
 
@@ -320,6 +348,10 @@
 - 复核记录。2026-12-01T15:37:44+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T15:37:44+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@45d5dc95e60947efc4bdf67c6261adccadad9bc73cc8ac7cdf584d4db19d4910。
 - 处置依据。补入孤立首列的有限必要整除，沿用原有 Sondow 余项及盒约束。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
+- 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
 
 ### 44 · Rebuttal of Kowalenko's paper as concerns the irrationality of Euler's constant
 
@@ -450,6 +482,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。正式版 DOI 10.1155/2009/626489，推论 1.7、定理 2.4 与式 (3.10)–(3.15)。对 a=2、b=1、d=42、m=2 重放 γ+log 2 的有限逼近及严格上误差 1/144。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。Elsner, IJMMS 2009, Article 626489，DOI 10.1155/2009/626489；本地第2–3页、第6–10页。复跑 a=2,b=1,d=42,m=2，gamma+log 2 近似值 1.270362845461478… 严格误差上界 1/144；仅有限有理近似。
 
 ### 38 · Rational approximation of Euler's constant using multiple orthogonal polynomials
 
@@ -583,6 +619,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。正式版 DOI 10.1016/j.jnt.2015.06.012 与勘误 10.1016/j.jnt.2016.11.002。核对存档 v4 物理页 16–17、式 (46)–(47) 有限包络，取两项重放严格区间 (23/40,1459/2520)。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。Blagouchine, JNT 158 (2016) 365–396，DOI 10.1016/j.jnt.2015.06.012（更正 DOI 10.1016/j.jnt.2016.11.002）；本地 arXiv:1501.00740v4 第16–17页 (46)–(47)。复跑 terms=2 得严格区间 (23/40,1459/2520)，仅有限 Bernoulli 包络。
 
 ### 28 · On finite analogues of Dobiński's formula and of Euler's constant via Gregory polynomials
 
@@ -728,6 +768,10 @@
 - 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T16:30:27+08:00。scoped-context-reviewed。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
@@ -938,6 +982,10 @@
 - 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。核对 Powers arXiv:2511.01849v7 式 (5)、(7)–(9)。一阶四项的下一项界为 1/600，重放 η(1)=γ+δ/e 的区间 (229/288,5737/7200)，排除 4/5。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。Powers, arXiv:2511.01849v7，第1–2页 (5),(7)–(9)。复跑 eta(1),order=1,terms=4 的严格区间 (229/288,5737/7200)，下一项界 1/600，排除候选4/5；仅 eta(1)，不构成 gamma 单独包络或无理性结论。
+
 
 ## 素数间隙与有界整数块
 
@@ -1024,3 +1072,7 @@
 - 复核记录。2026-12-02T16:30:27+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T16:30:27+08:00。dependency-rechecked。math-euler-constant-irrationality@63330b73cd134a142a2e4eab73013ffea58adf769b57d88252d4ba3ef86b814e。
 - 处置依据。补充相邻 Laguerre 和格的有限非零性检查入口，核对其与共同舍入的各自尺度。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
+- 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。

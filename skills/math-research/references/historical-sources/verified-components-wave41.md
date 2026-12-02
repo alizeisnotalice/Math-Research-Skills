@@ -7,6 +7,10 @@
 - 已采用构件。采用周期有理观测集的精确相对密度核验，保留单频带与 Fourier–Bessel 支撑前提。球平均的弱型端点仍是独立问题。 [math-fourier-bessel-high-frequency-sampling](../../../math-fourier-bessel-high-frequency-sampling/references/jaye-sethi-high-frequency-sampling.md)。
 - [原来源](https://doi.org/10.1007/s00041-026-10252-4)
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-fourier-bessel-high-frequency-sampling@3e1731d47bcf38405c802eded6694db7ee4923d3ed27877c70e8678f42ea234b。
+- 处置依据。Jaye–Sethi，arXiv:2509.25500v2 物理页 2–5、9–16，正式版 JFAA 32, Article 48 (2026)，DOI 10.1007/s00041-026-10252-4。精确重放周期区间 [0,1/3]、周期 1 的单位窗最小长度 1/3，得到正加权密度下界。周期 2 的 [0,1] 反例给最小长度 0 并拒绝。范围限单频带相对密度，阈值和常数未计算。
+
 ## Padé approximations for products of functions
 
 - 原件。Makoto Kawashima，arXiv:2511.10057v1，附录 §6，物理页 20–22。本机 24 页。SHA-256 a1e94fb46a0c2f6c43dd3ccc673a1c6f7a1927c4fd27c52edf77cceaff90ebf7。

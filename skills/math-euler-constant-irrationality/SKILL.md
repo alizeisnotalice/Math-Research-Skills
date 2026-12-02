@@ -27,6 +27,7 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 要在中点的短窗中构造消对数有理数，并核对二进分母 | 用[中点望远镜与完整二进因子](references/sondow-centered-telescope.md)生成整数权重和正误差区间。分开记录 \(D_2(A_L)\) 与实际奇分母，推进无理性时核对两部分的总整化成本。 |
 | 要在平移网格上一次清多个小素数的完整幂 | 用[平移网格与小素数分母](references/sondow-translated-prime-parts.md)比较部分清除和完整分母的误差，定位首次破坏小误差的新增素数。 |
 | 混用附近不同起点或插值次数，需判断完整分母会否增长 | [共同调和前缀](references/sondow-harmonic-prefix-obstruction.md)核对每个保留素数的实际既约分母，比较窄起点窗口与总权重零的修正。 |
+| 半素数幂中心附近的 Sondow 调和项 | 用[共同调和极点](../math-sondow-log-fractional-certificate/references/sondow-prime-tower-common-pole.md)核对跨移位的共用核与固定权重的局部整性。 |
 | 完整清掉 Gregory 公分母后，检查能否排除指定分母 | 用[纯有理 Todd 区间](references/sondow-todd-scaled-interval.md)认证区间中的整数个数，比较相邻次数整数差。要推出无理性需无穷多个空区间。 |
 | 需要用正积分逐次清素数幂，或精确实现最小有理修正 | 用[正积分消元与最小步长](references/sondow-tensor-rounding.md)复算 \(\mathrm{lcm}(1,\ldots,m)\) 的倒数积分、实际截断和最后素数的分子余数。 |
 | 已有同一 Todd 族的有理数，需检验二进位等价条件 | 用[可变深度奇偶位](references/sondow-binary-witness.md)计算 \(T_{L+1}/T_L\) 决定的深度及半开区间测试。有限证书另验正误差，原题需要无穷多次命中。 |

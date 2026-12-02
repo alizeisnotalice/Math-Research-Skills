@@ -181,6 +181,10 @@
 - 本次依据。The assigned 7-page arXiv:2610.00938v1 matches its SHA. The official v2 (7 pages, checked against the primary record) resolves the prior WSF gap: p.5 gives the projected-star codimension-one quotient, treats disconnected deletion by independent WSF components and a block-diagonal kernel, and retains finite-condition preservation. Together with the source's imported projection-determinantal representation/coupling, this supports the narrow FSF/WSF swap-invariant conditional equality and reveal-martingale zero-one workflow。定位。Local v1 physical pp.3-5; compared official arXiv:2610.00938v2 physical pp.4-5 (Lemma 2.5, Remark 2.6, Corollary 2.7, Remark 2.8)。全卷 7 页。后续条件。For use, verify the FSF/WSF projection representation and nested codimension-one coupling for the selected boundary condition, positive conductances, local finiteness, event-level swap invariance, and any finite conditioning。
 - 已采用构件。物理页 3, 4, 5, 6。For FSF or WSF on a connected locally finite positive-conductance network, gives the conditional one-edge swap equality and, with finite-condition preservation plus reveal martingale convergence, the zero-one law for a globally swap-invariant event. The caller must verify the imported projection-determinantal representation and codimension-one coupling premises. [方法说明](../../../../probability-forests-electrical-networks/references/swap-invariant-forest-zero-one.md)。
 
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-statement-rechecked。probability-forests-electrical-networks@c9d3c5b9f58f7eac0dcbf41ecde441fc16aa71551fdd4d63d5a65349a90d9170。
+- 处置依据。实际复核 arXiv:2610.00938v2，官方 HTML 2026-11-12，Lemma 2.5、Remark 2.6、Corollary 2.7 与 Remark 2.8。正式结论需连接、局部有限、正导纳网络及投影行列式表示与余维一耦合前提。三角形精确枚举仅作有限佐证，三棵树、每边概率 2/3、协方差行绝对和 4/9，断开图拒绝。 [v2](https://arxiv.org/abs/2610.00938v2)
+
 ## AI's Solution of Conjecture 9.1
 
 - 原件 1f5865b792fd628dac4e3d5f357bec6b21b55ef8e0917142d116caf1e09e31bd。arXiv:2609.33644v1, submitted 27 Sep 2026。物理页 1, 2, 4。

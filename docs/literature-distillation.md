@@ -129,6 +129,8 @@
 
 [相邻和格、伙伴环带与采用构件复算](project-priority-adjacent-grids-and-partner-annuli-2026-12-02.md)登记第 69 轮的两个研究入口和 13 项采用构件复查。
 
+[调和极点和共享来源见证](project-priority-harmonic-towers-and-source-neighbourhoods-2026-12-02.md)登记第 70 轮的两项工具、已采用文献复查及旧 T 文献的实时哈希对账。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。

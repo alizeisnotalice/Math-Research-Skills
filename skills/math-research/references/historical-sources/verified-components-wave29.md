@@ -16,3 +16,7 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@85831a0185c05db782da2bda8b0c4b39a9e74a05bee189c2cf35177f1893792b。
 - 处置依据。沿用 arXiv:2609.05377v2 定理 1.1 的单尺度热核比较，重放 d=2、r=1、t=1/4、s=1 的帽值 11/4。 [核对版本](https://arxiv.org/abs/2609.05377v2)。
+
+- 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
+- 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euclidean-ball-maximal@8ad67db41f15ad476f4b39f7c7979a7c11aada52f4acc9370c8b3c6068f7099c。
+- 处置依据。Spector–Stockdale, arXiv:2609.05377v2，Theorem 1.1；复跑 d=2,r=1,t=1/4，解析极小参数 s=1，严格核上界 cap=11/4，claim_verified=true。范围仅此尺度单球点态热核支配，不是 weak-(1,1) 结论。
