@@ -23,6 +23,8 @@ description: 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和�
 ## 余项和进展判据
 
 - 用[共同素数筛](references/wolfs-simultaneous-sieve-r111.md)核对平方自由底数、莫比乌斯系数和各指定素数的模尾。大指标可仅用有证明的截断证书。
+- 两个精确幂次要比较实际有理逼近时，用[既约行列式](references/wolfs-power-determinants-r114.md)核对共同素数上的稳定条件，并单独记录所需的完整既约分母界。
+- 要在第四幂指标上避开余项的相位零点时，用[相位差分](references/wolfs-power-phase-r115.md)消去未知相位，认证三指标的有限距离下界。用它选择真实余项时须有非零振荡主项。
 
 - 用[阶乘系数的 \(p\)-进尾界](references/wolfs-factorial-coefficient-r105.md)计算指定素数的局部二阶系数留数与有理截断分母。
 - 用[四项倒数修正](references/wolfs-reciprocal-correction-r108.md)从原发表归一化的四个 \(R_n\) 重算修正，输出给定素数及高度的实际约分结果。

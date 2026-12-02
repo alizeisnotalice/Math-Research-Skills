@@ -1,0 +1,10 @@
+{
+  "M": 3,
+  "h": 2,
+  "k": 3,
+  "expected": {
+    "status": "accepted-pre-asymptotic",
+    "determinant_absolute_bits": 976,
+    "finite_formula_match": false
+  }
+}
