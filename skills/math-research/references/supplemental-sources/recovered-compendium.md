@@ -243,6 +243,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。citation-only。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。citation。citation。
+- 复核处置。2026-12-02T14:25:20+08:00。citation-only。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -663,6 +667,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
@@ -724,6 +732,10 @@
 - 复核记录。2026-12-02T14:07:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T14:07:19+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@c6269e01792e94f88956f2493b42a8b104c41116247a4bb76e5cdaf2856897f7。
 - 处置依据。实际复算两高度行列式和相位块，保留在用的已发表 Laguerre 归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3。
+- 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0615 · Quasi-periodic standing wave solutions of gravity-capillary water waves
 

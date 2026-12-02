@@ -179,6 +179,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。adjacent-reviewed。math-euclidean-ball-maximal@78180ab874ea014725da43061a2442cb326026a1ebf90e9bffedd60a08c02d11。
 - 处置依据。加入单球的远源对比例门槛，原见证球和跨尺度条件保持适用。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。adjacent。context。
+- 复核处置。2026-12-02T14:25:20+08:00。adjacent-reviewed。math-euclidean-ball-maximal@cd5fca53105d28f813fa256d325e6598c787f0ea7d022de13e1df9421fb2dd90。
+- 处置依据。核验捕获球与排除球的两类平方距离和包围半径，各旧模型保留自己的假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## math-sondow-log-fractional-certificate
 
 ### 欧拉常数项目稿 · Sondow 孤立首列

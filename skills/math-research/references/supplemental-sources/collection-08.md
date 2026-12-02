@@ -238,6 +238,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -347,6 +351,10 @@
 - 复核记录。2026-12-02T14:07:19+08:00。citation。citation。
 - 复核处置。2026-12-02T14:07:19+08:00。citation-only。math-tool-router@2396886f38dd5924f9c8db206abcf92c6faea61d4e191cacd9a9780b650edc7f。
 - 处置依据。登记两套重点研究的决策入口并保留既有数学方法条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T14:25:20+08:00。citation。citation。
+- 复核处置。2026-12-02T14:25:20+08:00。citation-only。math-tool-router@1eb4cce1ddc4c8e16bb61eefc188e3fd499b5870420e69b5e5dee293cd42b9b8。
+- 处置依据。合并 Laguerre 的重复选择入口，并为混合约束的几何证书登记独立入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -639,6 +647,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
 - 原件。preprint, local text cites arXiv:2611.00703 context。PDF 物理页 1, 2。SHA-256 d567cc1c0acea2b8f0962019e7253747825f14b772731384bd6c7ca78d68fdc2。
@@ -828,6 +840,10 @@
 - 复核记录。2026-12-02T14:07:19+08:00。citation。citation。
 - 复核处置。2026-12-02T14:07:19+08:00。citation-only。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T14:25:20+08:00。citation。citation。
+- 复核处置。2026-12-02T14:25:20+08:00。citation-only。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -1175,6 +1191,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -1311,6 +1331,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。citation-only。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。citation。citation。
+- 复核处置。2026-12-02T14:25:20+08:00。citation-only。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1434,6 +1458,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。adjacent。context。
+- 复核处置。2026-12-02T14:25:20+08:00。adjacent-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1554,6 +1582,10 @@
 - 复核处置。2026-12-02T14:07:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T14:25:20+08:00。adjacent。context。
+- 复核处置。2026-12-02T14:25:20+08:00。adjacent-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。
+
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
 - 原件。arXiv:2609.15294v1 (2026-09-14)。PDF 物理页 1, 2, 3。SHA-256 8ababca8ca341314e929a25f4b89030bbafe8935356a6329349b4cbb014423f8。
@@ -1627,6 +1659,10 @@
 - 复核记录。2026-12-02T14:07:19+08:00。adjacent。context。
 - 复核处置。2026-12-02T14:07:19+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@c6269e01792e94f88956f2493b42a8b104c41116247a4bb76e5cdaf2856897f7。
 - 处置依据。实际复算两高度行列式和相位块，保留在用的已发表 Laguerre 归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T14:25:20+08:00。adjacent。context。
+- 复核处置。2026-12-02T14:25:20+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3。
+- 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## P31 · La fonction zêta de Riemann prend une infinité de valeurs irrationnelles aux entiers impairs
 
@@ -1713,6 +1749,10 @@
 - 复核记录。2026-12-02T14:07:19+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T14:07:19+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@c6269e01792e94f88956f2493b42a8b104c41116247a4bb76e5cdaf2856897f7,math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
 - 处置依据。Zeilberger–Zudilin，Moscow Journal of Combinatorics and Number Theory 9 (2020), 407–419, DOI 10.2140/moscow.2020.9.407。作者稿 v2 对应正式版。只用已发表的 \(\mu(\pi)<8\)，核对换元、缩放与指数 9 的矛盾，未重做原论文的复积分。 [正式版](https://doi.org/10.2140/moscow.2020.9.407)
+
+- 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T14:25:20+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@1424cb96f88ddac376ece9b922de0f5d65353ab423eee81a4032fde798e95ec3,math-openai-arithmetic-determinants@d3b3870aeaf4a7841a0dbc842b0a6f9ace2f8e99448dfdc0401f33a1de993eef。
+- 处置依据。复算导数格的本原化、完整素数幂预算与有限整数形式，原逼近归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## P44 · Arbeitsgemeinschaft: Arithmetic Holonomy Bounds and Applications to Irrationality
 
@@ -1832,3 +1872,7 @@
 - 复核记录。2026-12-02T14:07:19+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T14:07:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@f5c8f454532284dc7a133a8391218c4931a8a1595f49ebcea99b2edc0a5d9a50。
 - 处置依据。补入稀疏幂次的实余项相位选择和既约行列式门槛，沿用早先余项和分母条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T14:25:20+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T14:25:20+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1b79f79b4b93568325e8b24d25ac7c8371b18aa63d89c73a92a55951599ccce1。
+- 处置依据。将 Laguerre 细分路线集中在工作台，同时保留 Gamma 的其他推导和非零性门槛。此条沿用该来源既有版本、定位及数学用途。

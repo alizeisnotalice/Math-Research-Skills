@@ -1,0 +1,10 @@
+{
+  "dimension": 1,
+  "captures": [{"id": "pin", "center": ["0"], "radius_squared": "0"}],
+  "exclusions": [{"id": "out", "center": ["0"], "radius_squared": "1"}],
+  "dual": {
+    "capture_multipliers": ["2"],
+    "exclusion_multipliers": ["1"]
+  },
+  "claim": "empty"
+}

@@ -1,0 +1,16 @@
+{
+  "dimension": 2,
+  "captures": [
+    {"id": "p0", "center": ["0", "0"], "radius_squared": "1"},
+    {"id": "p1", "center": ["2", "0"], "radius_squared": "3"}
+  ],
+  "exclusions": [
+    {"id": "h0", "center": ["0", "1"], "radius_squared": "3"}
+  ],
+  "dual": {
+    "capture_multipliers": ["5/4", "1/4"],
+    "exclusion_multipliers": ["1/2"]
+  },
+  "claim": "envelope",
+  "primal": {"u": ["1/2", "-1/2"], "z": "1"}
+}

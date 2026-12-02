@@ -36,15 +36,31 @@ def parse_arguments() -> argparse.Namespace:
     parser.add_argument(
         "--inventory",
         type=Path,
+        action="append",
         required=True,
-        help="Local JSON archive inventory of SHA-256 and relative PDF paths.",
+        help="Local JSON archive inventory of SHA-256 and PDF paths. Repeat to combine inventories.",
     )
     return parser.parse_args()
 
 
-def inventory_label(inventory: Path) -> str:
-    """Return a stable diagnostic label without publishing a local pathname."""
-    return inventory.name
+def read_archives(inventories: list[Path]) -> dict[str, dict[str, str]]:
+    """Combine path occurrences by SHA, letting a paper sighting widen its role."""
+    by_hash: dict[str, dict[str, str]] = defaultdict(dict)
+    path_hashes: dict[str, str] = {}
+    for inventory in inventories:
+        rows = json.loads(inventory.read_text())
+        if not isinstance(rows, list):
+            raise ValueError(f"inventory must contain a list of entries: {inventory.name}")
+        for row in rows:
+            path, digest = row["path"], row["sha256"]
+            kind = row.get("kind", "paper")
+            if kind not in {"paper", "project-artifact"}:
+                raise ValueError(f"unknown inventory kind for {path}: {kind}")
+            if path_hashes.setdefault(path, digest) != digest:
+                raise ValueError(f"conflicting identities for archive path {path}; use distinct namespaces")
+            if by_hash[digest].get(path) != "paper":
+                by_hash[digest][path] = kind
+    return by_hash
 
 
 def source_policy(group) -> str:
@@ -181,16 +197,11 @@ def main() -> None:
     arguments = parse_arguments()
     repository = arguments.repository.resolve()
     output = arguments.output.resolve()
-    inventory = arguments.inventory.resolve()
-    if not inventory.is_file():
-        raise ValueError(f"inventory is not a file: {inventory}")
+    inventories = [path.resolve() for path in arguments.inventory]
+    archive = read_archives(inventories)
 
     sys.path.insert(0, str(repository / "skills/math-research/scripts"))
     from find_literature_source import COLLECTIONS, current_records, source_occurrences
-
-    archive = defaultdict(list)
-    for row in json.loads(inventory.read_text()):
-        archive[row["sha256"]].append(row["path"])
 
     optional_assets = defaultdict(list)
     manifest = json.loads((repository / "provenance/optional-assets.json").read_text())
@@ -210,6 +221,7 @@ def main() -> None:
     openai_scope = 0
     follow_up_items = []
     local_only_assets = []
+    project_artifacts = []
     resolved_items = []
     resolved_counts = Counter()
     fingerprints = {}
@@ -222,7 +234,10 @@ def main() -> None:
     for sha256, files in sorted(archive.items()):
         group = records[sha256]
         if not group:
-            if sha256 in optional_assets:
+            if all(kind == "project-artifact" for kind in files.values()):
+                by_status["registered-project-artifact"] += 1
+                project_artifacts.append({"sha256": sha256, "archive_paths": sorted(files)})
+            elif sha256 in optional_assets:
                 by_status["registered-local-asset"] += 1
                 local_only_assets.append(
                     {
@@ -303,10 +318,12 @@ def main() -> None:
             }
         )
 
+    labels = [path.name for path in inventories]
+    sources = {"inventory_source": labels[0]} if len(labels) == 1 else {"inventory_sources": labels}
     payload = {
-        "inventory_source": inventory_label(inventory),
+        **sources,
         "archive_distinct": len(archive),
-        "indexed_archive_identities": len(archive) - len(local_only_assets) - by_status["unmatched"],
+        "indexed_archive_identities": len(archive) - len(local_only_assets) - len(project_artifacts) - by_status["unmatched"],
         "classified_archive_identities": len(archive) - by_status["unmatched"],
         "best_status_counts": dict(sorted(by_status.items())),
         "scoped_openai_archive_identities": openai_scope,
@@ -316,11 +333,14 @@ def main() -> None:
         "reviewed_role_items": resolved_items,
         "registered_local_assets": local_only_assets,
     }
+    if project_artifacts:
+        payload["registered_project_artifacts"] = project_artifacts
     output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     print(
         json.dumps(
             {key: value for key, value in payload.items()
-             if key not in {"follow_up_items", "reviewed_role_items", "registered_local_assets"}},
+             if key not in {"follow_up_items", "reviewed_role_items", "registered_local_assets",
+                            "registered_project_artifacts"}},
             ensure_ascii=False,
         )
     )

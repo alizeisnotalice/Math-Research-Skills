@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import file_digest
 import json
 import os
+import re
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
@@ -52,13 +53,20 @@ def main() -> None:
     parser.add_argument("archive", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--workers", type=int, default=4)
+    parser.add_argument("--namespace", help="Stable label to prefix to each relative path.")
     arguments = parser.parse_args()
     if arguments.workers < 1:
         parser.error("--workers must be positive")
     if arguments.output.suffix.lower() != ".json":
         parser.error("output must have a .json extension")
 
+    namespace = arguments.namespace
+    if namespace is not None and not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", namespace):
+        parser.error("--namespace requires one label of ASCII letters, digits, dots, underscores or hyphens")
     inventory = build_inventory(arguments.archive, arguments.workers)
+    if namespace is not None:
+        for row in inventory:
+            row["path"] = f"{namespace}/{row['path']}"
     destination = arguments.output
     with NamedTemporaryFile(mode="w", encoding="utf-8", dir=destination.parent,
                             prefix=f".{destination.name}.", delete=False) as temporary:

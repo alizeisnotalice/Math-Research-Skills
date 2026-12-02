@@ -121,6 +121,8 @@
 
 [稀疏幂次与远源对比例](project-priority-sparse-power-phases-and-far-pairs-2026-12-02.md)记录第 65 轮复核的相位、两高度行列式和单球远源对工具。
 
+[本原格预算、混合球与多根盘点](project-priority-primitive-budgets-and-mixed-balls-2026-12-02.md)登记第 66 轮的两个数学构件、合并后的 Laguerre 入口及项目文献盘点。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。

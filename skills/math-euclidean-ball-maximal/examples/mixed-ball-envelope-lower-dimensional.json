@@ -1,0 +1,11 @@
+{
+  "dimension": 2,
+  "captures": [{"id": "unit", "center": ["0", "0"], "radius_squared": "1"}],
+  "exclusions": [],
+  "dual": {
+    "capture_multipliers": ["1"],
+    "exclusion_multipliers": []
+  },
+  "claim": "envelope",
+  "primal": {"u": ["0", "0"], "z": "1"}
+}

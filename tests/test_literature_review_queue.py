@@ -121,6 +121,56 @@ class ReviewQueueTests(unittest.TestCase):
             self.assertEqual(item["current_state"], "unmatched")
             self.assertEqual(item["index_records"], [])
 
+    def test_namespaced_inventories_distinguish_project_artifacts_from_papers(self):
+        repository = Path(__file__).resolve().parents[1]
+        inv_script = repository / "scripts/build_literature_archive_inventory.py"
+        review = repository / "scripts/build_literature_review_queue.py"
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            main = root / "papers"
+            project = root / "project"
+            main.mkdir()
+            project.mkdir()
+            paper = b"%PDF-1.7 new external paper"
+            artifact = b"%PDF-1.7 generated project draft"
+            (main / "paper.pdf").write_bytes(paper)
+            (project / "paper.pdf").write_bytes(artifact)
+            (project / "reference.pdf").write_bytes(paper)
+            main_inventory = root / "main.json"
+            project_inventory = root / "project.json"
+            for source, inventory in ((main, main_inventory), (project, project_inventory)):
+                subprocess.run(
+                    [sys.executable, "-B", inv_script, source, inventory, "--namespace", source.name],
+                    check=True, capture_output=True, text=True,
+                )
+            project_rows = json.loads(project_inventory.read_text())
+            for row in project_rows:
+                row["kind"] = "project-artifact"
+            project_inventory.write_text(json.dumps(project_rows))
+            report = root / "report.json"
+            command = [
+                sys.executable, "-B", review, repository, report,
+                "--inventory", project_inventory, "--inventory", main_inventory,
+            ]
+            subprocess.run(command, check=True, capture_output=True, text=True)
+            summary = json.loads(report.read_text())
+            self.assertEqual(summary["inventory_sources"], ["project.json", "main.json"])
+            self.assertEqual(summary["archive_distinct"], 2)
+            self.assertEqual(summary["indexed_archive_identities"], 0)
+            self.assertEqual(summary["classified_archive_identities"], 1)
+            pending, = summary["follow_up_items"]
+            self.assertEqual(pending["archive_paths"], ["papers/paper.pdf", "project/reference.pdf"])
+            self.assertEqual(pending["follow_up"]["action"], "identify-unindexed-source")
+            self.assertEqual(summary["registered_project_artifacts"], [
+                {"sha256": sha256(artifact).hexdigest(), "archive_paths": ["project/paper.pdf"]},
+            ])
+            project_rows[0]["path"] = "papers/paper.pdf"
+            project_inventory.write_text(json.dumps(project_rows))
+            conflict = subprocess.run(command, capture_output=True, text=True)
+            self.assertNotEqual(conflict.returncode, 0)
+            self.assertIn("conflicting identities for archive path", conflict.stderr)
+            self.assertEqual(json.loads(report.read_text()), summary)
+
 
 if __name__ == "__main__":
     unittest.main()

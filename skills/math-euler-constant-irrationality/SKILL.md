@@ -40,13 +40,7 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 用同一 Bessel 构造严格夹住 \(\gamma\) 或算区间最小分母 | 用[最小项有理双侧区间](references/bessel-minimal-term-brackets.md)，先核对端点方向，再接 Farey 分母证书。 |
 | 固定 Bessel 中心寻找分母增长的量化条件 | 用[固定中心的有理分离](references/bessel-fixed-centre-separation.md)核对八维系统、取值定理和常数的参数依赖。 |
 | 比较相邻整数 Bessel 中心、检查严格嵌套或分母增长 | 用[连续中心区间检查](references/bessel-consecutive-brackets.md)重算端点、远场对数消去及最小分母，再用[分母指数转移](references/least-denominator-exponent-transfer.md)匹配渐近量词。 |
-| 比较 Wolfs–Van Assche 既约分母的素因子 | 用[素数位数与约分赋值](../math-gamma-multiple-laguerre-approximants/references/wolfs-prime-digit-denominators.md)区分非零单位、首位进位和退化留数。 |
-| 要定位 Wolfs–Van Assche 相邻余项的线性插值零点 | 用[未缩放余项检查](../math-gamma-multiple-laguerre-approximants/references/wolfs-crossing-locations-r103.md)核对两端严格符号和有理零点区间。 |
-| 给定 Wolfs–Van Assche 素数幂平移并遇到位数退化 | 用[固定平移的实际赋值](../math-gamma-multiple-laguerre-approximants/references/wolfs-local-translate-r104.md)核对有限头尾项、约分和小高度例外。 |
-| 要计算 Laguerre 局部二阶系数或在指定素数幂上消去倒数主部 | 用[阶乘系数](../math-gamma-multiple-laguerre-approximants/references/wolfs-factorial-coefficient-r105.md)或[四项倒数修正](../math-gamma-multiple-laguerre-approximants/references/wolfs-reciprocal-correction-r108.md)，分别核对尾部赋值与实际约分。 |
-| 给定平方自由底数并要在同一指标核对多个素数 | 用[共同素数筛](../math-gamma-multiple-laguerre-approximants/references/wolfs-simultaneous-sieve-r111.md)检查莫比乌斯组合、各素数的有限误差门槛及实际可认证的赋值。 |
-| 两个精确幂次的局部消去是否已给出非零性 | 用[稀疏幂次行列式](../math-gamma-multiple-laguerre-approximants/references/wolfs-power-determinants-r114.md)比较两个高度及其既约分母的乘积。 |
-| 第四幂指标要避开实余项的相位零点 | 用[相位差分](../math-gamma-multiple-laguerre-approximants/references/wolfs-power-phase-r115.md)选择指数区间的见证三元组，应用到实余项时匹配振荡主项的误差。 |
+| Wolfs–Van Assche 有理逼近、Möbius 混合或四导数格 | 用[多重 Laguerre 工作台](../math-gamma-multiple-laguerre-approximants/SKILL.md)按素数赋值、相位与余项、既约行列式或素数幂预算选证书。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 
