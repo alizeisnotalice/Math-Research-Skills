@@ -10,6 +10,10 @@
 - 已采用构件。Finite-support supercritical offspring-law gate for the Lotka--Nagaev conditional centering, unit-variance normalization, and Theorem 2.1 moment assumption (2.2). It preserves every asymptotic n and x condition and does not certify a finite-n tail estimate.。 [math-h01-uniform-cramer-moderate-deviations](../../../math-h01-uniform-cramer-moderate-deviations/references/lotka-nagaev-gw-moderate-deviation.md)
 - [主来源](https://doi.org/10.1016/j.spl.2022.109711)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-h01-uniform-cramer-moderate-deviations@b686a190a5c93adb640ae2ba10be0b4d3f3648f509d992599d2bd74378091b33。
+- 处置依据。本机 arXiv:2109.12374v3（12 页）重算 SHA-256 一致；正式发表版本核对为 Statistics & Probability Letters 192 (2023), 109711, DOI 10.1016/j.spl.2022.109711。预印本物理页 2--3 定义 R_n，页 3 的 Theorem 2.1 写出 (2.2)。实际有限支正例精确输出 conditional mean=4、variance=2、R/H 增量条件均值 0/方差 1、B=c=1，并接受 (2.2)。实际核对范围为有限支超临界 Galton--Watson 模型的条件中心化、单位方差和 (2.2) 矩条件守卫；不产生有限 n 的 Cramér 尾界或渐近定理证书。。
+
 ## Central limit theorem and Cramér-type moderate deviations for Milstein scheme
 
 - 原件 SHA-256 `ef812ffba651b09a17ac5fcfff35516760394e058b567354a48a5542c118167a`。物理页 2--8 (36 physical PDF pages)。

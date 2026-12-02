@@ -2344,6 +2344,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。Context only: local PDF pp. 1 and 21 were reread. Its bootstrapping comparison theorem has its own unbounded-control, growth, and equicontinuity assumptions and is not the route's nonlocal HJB supersolution proof source.。版本 arXiv:1912.06579v3 (20 Nov 2020). published NoDEA 28 (2021), article 22。页码或卷页 44。 [主来源](https://doi.org/10.1007/s00030-021-00680-0)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## Dynamic Programming Principle for One Kind of Stochastic Recursive Optimal Control Problem and Hamilton-Jacobi-Bellman Equations
 
 - 原件 f753b206f4fe5fc650494ff767c3a41d97b4ad0b94f1057d653a39eb7924c324。arXiv:0704.3775v1 (2007-04-28)。物理页 1, 3, 5, 20。
@@ -2356,6 +2360,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。Read the reflected-BSDE control assumptions and obstacle-HJB conclusion on local pp. 1, 3, 5 and 20. Reflection, recursive BSDE cost and the Lipschitz and compact-control assumptions remain indispensable.。版本 Wu and Yu, arXiv:0704.3775v1, 28 April 2007.。页码或卷页 31。 [主来源](https://arxiv.org/abs/0704.3775v1)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## Recursive stochastic differential games with non-Lipschitzian generators and viscosity solutions of Hamilton-Jacobi-Bellman-Isaacs equations
 
 - 原件 52c559c636f61c9d2f57e2d8fa1a45ee9836c5c4f22cb9d217f8f4ce75fd2061。arXiv:2404.12129v1 (18 Apr 2024)。物理页 1, 2。
@@ -2367,6 +2375,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。existing。context。
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。The recursive stochastic differential game treats a non-Lipschitz BSDE and HJBI viscosity solutions. It is context, not a proof of the route's nonlocal HJB supersolution interface.。版本 arXiv:2404.12129v1 (2024)。页码或卷页 33。 [主来源](https://arxiv.org/abs/2404.12129)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
 
 ## Remarks on Viscosity Super-Solutions of Quasi-Variational Inequalities
 
@@ -2387,6 +2399,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。existing。context。
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。E02 index marks this stochastic-Perron paper as an existing contextual source. current nonlocal-HJB supersolution instructions contain no invoked proof portion from it.。版本 arXiv:1212.2170v4。页码或卷页 21。 [主来源](https://arxiv.org/abs/1212.2170v4)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
 
 ## Central limit theorem and Self-normalized Cramér-type moderate deviation for Euler-Maruyama Scheme
 

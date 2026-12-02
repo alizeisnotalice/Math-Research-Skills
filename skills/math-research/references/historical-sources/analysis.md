@@ -1006,6 +1006,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-euclidean-ball-maximal@8ad67db41f15ad476f4b39f7c7979a7c11aada52f4acc9370c8b3c6068f7099c。
 - 处置依据。接入互有来源的指定见证及核外包络，核对既有来源预算条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-euclidean-ball-maximal@9fca5b01dde360f9c6ec95dc0b577aec523182b9544c03f25b9bbc729dd1822d。
+- 处置依据。增加固定支持模式的分数标记原对偶证书，核对其共享来源假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

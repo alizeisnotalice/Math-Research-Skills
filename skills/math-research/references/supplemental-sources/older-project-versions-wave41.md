@@ -21,6 +21,10 @@
 - 已采用构件。采用有限滤过树的 Loewner 条件及独立块二次型核验。预印本局部转录问题与全原子过滤定理的适用范围分别记录。 [math-matrix-carleson-embedding](../../../math-matrix-carleson-embedding/references/finite-matrix-carleson-embedding.md)。
 - [正式发表版本](https://doi.org/10.1093/imrn/rnx222) · [本机预印本版序](https://arxiv.org/abs/1508.01716v2)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-matrix-carleson-embedding@f6c75edc8fc7583fd05bf5597aa761efa959f331cf88f105458cb72457585d59。
+- 处置依据。实物 arXiv:1508.01716v2（24 Aug 2017，9 页）SHA-256 重算一致；正式发表版本仅核对 IMRN 2019(11) 3301--3312、DOI 10.1093/imrn/rnx222。预印本重读 pp.2--4 的原子滤过、Theorem 1.2 矩阵 Carleson 条件与 Bellman setup。精确重放 singular two-leaf fixture：三处 Loewner Carleson tests 通过、独立 4×4 block embedding 通过，A=B=1。仅采纳有限有理树代数，不转移为解析矩阵 Carleson 定理。
+
 ## Rigidity of the Extremal Crouzeix Ratio
 
 - 原件。题名与同仓稿有差异，文内未署名。作者仓库固定提交 c6e0b91a7f1e9f47b34ed1b0551215bd0622a740。物理页 14。SHA-256 a09ce74d6138dc0020bb93b324fe70c9980f46fca131bd1e883426dd68fbabd8。

@@ -2103,6 +2103,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Counterexample boundary only: the degree-four 272-variable convex non-SOS form does not provide a C03 construction or a general convex-to-SOS implication.。版本 Archived arXiv:2105.08432v2 (2021-06-11).。页码或卷页 19。 [主来源](https://arxiv.org/abs/2105.08432v2)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Best ℓ1-Approximation of Nonnegative Polynomials by Sums of Squares
 
 - 原件 916bf62c1502285e52c80d07e9e8d59faa7b23167a7da4bf0abc1965ab856040。arXiv:1012.3271v1 (15 Dec 2010)。物理页 1, 2。
@@ -2122,6 +2126,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。dependency。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Re-read Theorem 2.1 and its proof on physical pp. 3-4. For f in R[x] and 2d at least deg f, the best coefficient-l1 approximation by an SOS polynomial of degree at most 2d has the stated nonnegative constant and pure-power correction. The proof uses the finite-degree SDP, compact dual feasible set and strict Gaussian moment sequence to establish Slater duality. C03 invokes exactly this theorem only as a boundary on coefficient-l1 approximation and retains its degree and norm conditions. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 uses this only for its stated finite-degree coefficient-l1 SOS approximation boundary, retaining degree and norm conditions.。版本 Archived arXiv:1012.3271v1 (2010-12-15), 4 physical pages.。页码或卷页 4。 [主来源](https://arxiv.org/abs/1012.3271v1)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Second Order Conditions to Decompose Smooth Functions as Sum of Squares
 
@@ -2143,6 +2151,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 25-page extent were recomputed. The result is for smooth nonnegative functions under local quadratic growth transverse to the zero set. C03's polynomial Gram and truncated-moment interface does not apply it.。版本 Archived arXiv:2202.13729v1 (2022-02-28), 25 physical pages.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2202.13729v1)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Simplification Methods for Sum-of-Squares Programs
 
 - 原件 74199b6aa25ecff5de556a30b3f0ad7fc0dae7fc2cb0152ab8925c0f4355e013。arXiv:1303.0714v2 (6 Mar 2013)。物理页 1, 2。
@@ -2163,6 +2175,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 7-page extent were recomputed. The source prunes monomials from a selected SOS formulation via Newton-polytope and zero-diagonal tests. C03 does not treat that preprocessing as a positivity proof.。版本 Archived arXiv:1303.0714v2 (2013-03-06), 7 physical pages.。页码或卷页 7。 [主来源](https://arxiv.org/abs/1303.0714v2)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups
 
 - 原件 2b3c6a1335269acdbe9ec9f6d23493693b84e358adbcb21ad8ddbd95acddcca7。PDF supplied without a preprint identifier on inspected pages。物理页 1, 2。
@@ -2181,6 +2197,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Context only. Re-read local pp. 1-2: the sparse SOHS hierarchy and closed-form relaxation live in the finite group algebra C[G], with its involution and representation-theoretic nonnegativity. C03 supplies commutative polynomial/moment workflows only and invokes no finite-group-algebra result from this paper. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 exposes commutative polynomial/moment certificates only. it imports no finite-group-algebra SOHS result.。版本 Local arXiv:2207.08076v4 (2026-08-21. 25 physical pages), Jianting Yang, Ke Ye, Lihong Zhi, Sparse Sum of Hermitian Squares in Group Algebras of Finite Groups. the checked manuscript is marked to appear in Foundations of Computational Mathematics.。页码或卷页 25。 [主来源](https://arxiv.org/abs/2207.08076)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Strong Nonnegativity and Sums of Squares on Real Varieties
 
@@ -2202,6 +2222,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Re-read pp. 1-3. Strong nonnegativity is a scheme-theoretic condition that agrees locally with nonnegativity on nonsingular real varieties and yields obstructions for singular theta-body hierarchies. C03 has no real-variety or theta-body interface and does not invoke this result. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no real-variety or theta-body interface and imports no strong-nonnegativity result.。版本 Archived arXiv:1101.0826v2 (2011-10-16), 11 physical pages.。页码或卷页 11。 [主来源](https://arxiv.org/abs/1101.0826v2)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sums of Hermitian Squares and the BMV Conjecture
 
 - 原件 e4d2a984707159349d116511f72ca2b71fd3da5205961af799c6f971b220f55e。arXiv:0710.1074v4 (8 Aug 2008)。物理页 1, 2。
@@ -2222,6 +2246,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Context only: noncommutative Hermitian-SOS trace arguments establish selected BMV coefficient cases (m<=13), not a general Hermitian or commutative SOS certificate. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 does not import noncommutative BMV trace arguments as a general SOS certificate.。版本 arXiv:0710.1074v4 (2008-08-08)。页码或卷页 21。 [主来源](https://arxiv.org/abs/0710.1074)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sums of Squares over Totally Real Fields are Rational Sums of Squares
 
 - 原件 29d9cc78afbc0a9065d9008734e848ea57d2d1532605e49cb1ceb4b7b78345da。arXiv:0704.2824v4 (29 Aug 2008)。物理页 1, 2。
@@ -2240,6 +2268,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 10-page extent were recomputed. The published rational-descent statement is conditional on a totally real coefficient field and its stated square-count bound. C03 does not invoke it as a general rational Gram-matrix rule.。版本 Archived arXiv:0704.2824v4 (2008-08-29). Published as C. J. Hillar, Proceedings of the American Mathematical Society 137(3) (2009), 921-930, DOI 10.1090/S0002-9939-08-09641-X.。页码或卷页 10。 [主来源](https://doi.org/10.1090/S0002-9939-08-09641-X)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Symmetry in Turán Sums of Squares Polynomials from Flag Algebras
 
@@ -2261,6 +2293,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Context only: symmetry-adapted flag-algebra SOS certificates are for Turan graph/hypergraph density problems and do not reduce to C03's general polynomial Gram workflow. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no Turán flag-algebra symmetry certificate interface.。版本 arXiv:1507.03059v3 (2017-08-28)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1507.03059)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Two-Person Additively-Separable Sum Games
 
 - 原件 7187cf38cad4e13f56416ecdf1bbb2745edbfb8841e3964f505f5a4ec3a35dcd。manuscript version dated 27 Sep 2025。物理页 1, 2。
@@ -2276,6 +2312,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。equilibrium characterization for the paper's additively separable two-player games through a pair of linear programs. It has no homogeneous polynomial positivity or moment-SOS certificate. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 contains no two-player-game or LP-equilibrium component.。版本 arXiv:2507.19325 (2025)。页码或卷页 6。 [主来源](https://arxiv.org/abs/2507.19325)
+
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## An Optimal Lower Bound for Smooth Convex Functions
 
@@ -2453,6 +2493,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the finite-horizon continuous LP statement with measure or bounded-variation decision variables. A finite exact standard-form certificate does not provide a discretization or continuous-LP algorithm.。版本 Archived 40-page manuscript dated 2018-11-15. arXiv:1705.04959 identifies the same continuous-LP model.。页码或卷页 40。 [主来源](https://arxiv.org/abs/1705.04959)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Binary Optimization via Mathematical Programming with Equilibrium Constraints
 
 - 原件 e80af77c1fd807176497c389e412688e265f125f89e67db5ea086ce0b4fe64d9。2016 manuscript; verified 16-page PDF.。物理页 1, 2。
@@ -2469,6 +2513,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Context-only binary MPEC reformulation record. It retains the source nonconvexity and does not certify global optimality of an arbitrary numerical solution.。版本 arXiv:1608.04425v4 [math.OC], 6 Dec 2017。页码或卷页 16。 [主来源](https://arxiv.org/abs/1608.04425)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## CCOpt: an Open-Source Solver for Large-Scale Mathematical Programs with Complementarity Constraints
 
 - 原件 aa39aabc6e3794e52d9850d9837c388949d21284810f45f8ff2f6fe73c7de5d7。2026 manuscript; verified 51-page PDF.。物理页 1, 2。
@@ -2484,6 +2532,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Context-only CCOpt and complementarity-constrained solver record. The generic exact primal-dual LP verifier does not derive any L04 rule from this model- and tolerance-dependent solver paper.。版本 arXiv:2604.18726v2 [math.OC], 22 Apr 2026。页码或卷页 51。 [主来源](https://arxiv.org/abs/2604.18726)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## A Mining-Based Compression Approach for Constraint Satisfaction Problems
 

@@ -39,6 +39,19 @@ class ReviewRecordsTests(unittest.TestCase):
                    f"- 复核处置。{SECOND}。adopted-component-rechecked。-。",
                    collection="supplemental")
 
+    def test_adopted_citation_keeps_adoption_separate_from_dependency_review(self):
+        review = f"- 复核记录。{SECOND}。adopted-local。citation。"
+        route = f"probability-variational-limits@{SHA}"
+        disposition = f"- 复核处置。{SECOND}。adopted-citation-rechecked。{route}。"
+        row = source("version.md", "- 已采用构件。已登记使用范围。", review, disposition,
+                     collection="supplemental")
+        self.assertEqual(row.review_scope, "citation")
+        self.assertEqual(row.review_disposition, "adopted-citation-rechecked")
+        self.assertTrue(row.adoption_recorded)
+        self.assertFalse(row.dependency_rechecked)
+        with self.assertRaisesRegex(ValueError, "prior recorded adoption"):
+            source("only-citation.md", review, disposition, collection="supplemental")
+
     def test_latest_dated_review_controls_filter_and_keeps_old_location(self):
         old = source("old.md", "- 待核。依赖待提供。", "- 依赖复核。旧范围。")
         interim = source("interim.md", f"- 复核记录。{FIRST}。candidate。dependency。")

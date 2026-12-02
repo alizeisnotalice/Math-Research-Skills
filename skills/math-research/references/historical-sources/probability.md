@@ -217,6 +217,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。risk-sensitive asset management via a two-person stochastic differential game and the Follmer-Schweizer measure. Its portfolio, martingale-measure, and short-selling assumptions do not construct a nonlocal HJB supersolution.。版本 Journal of Applied Probability 52(3) (2015), 703-717, DOI 10.1239/jap/1445543841. archived preprint arXiv:1407.6649v2.。页码或卷页 15。 [主来源](https://doi.org/10.1239/jap/1445543841)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## Stochastic Fokker-Planck PIDE for conditional McKean-Vlasov jump diffusions and applications to optimal control
 
 - 原件 77a57a121def005a8ca4ed68e1f10e0211e7a4beba2be89f36c74ebac690cd8a。arXiv:2110.02193v4 (2023-01-08)。物理页 1, 2, 7, 11, 13。

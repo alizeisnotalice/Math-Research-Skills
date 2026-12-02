@@ -157,7 +157,7 @@ def recorded_outcome(state, group, routes, fingerprint):
     options = [item for item in typed if item.classification == state]
     for item in options:
         bound = tuple(name for name, _ in item.reviewed_routes)
-        if item.review_disposition in {"adopted-component-rechecked", "adopted-statement-rechecked"}:
+        if item.review_disposition in {"adopted-component-rechecked", "adopted-statement-rechecked", "adopted-citation-rechecked"}:
             if not bound or not set(bound).issubset(routes):
                 continue
         elif bound != tuple(routes):

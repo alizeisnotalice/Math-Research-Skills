@@ -15,6 +15,10 @@
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 4 页 PDF SHA-256 重算一致。作为正式发表版，仅核对题名、作者、期刊版式、卷 79 期 2（1997-07-14）、页 325--328 与 DOI 10.1103/PhysRevLett.79.325；首页的一标记无序表问题及 O(sqrt(N)) 查询表述与来源卡一致。未重审正式论文的完整证明，也不外推为门数或状态制备成本结论。
+
 ### Q02 · Tight Bounds on Quantum Searching
 
 - 原件。Michel Boyer, Gilles Brassard, Peter Høyer, Alain Tapp, “Tight Bounds on Quantum Searching,” *Fortschritte der Physik* 46 (1998), 493–505, [DOI](https://doi.org/10.1002/(SICI)1521-3978(199806)46:4/5%3C493::AID-PROP493%3E3.0.CO;2-P). Local file is `quant-ph/9605034v1`. SHA-256 `badd64e3db8079ee2428fc9f869e202d584412b0a003be64464437019d252fde`。
@@ -24,6 +28,10 @@
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 8 页 PDF SHA-256 重算一致，实际依赖的预印本为 quant-ph/9605034v1（首页 23 May 1996）。重读物理页 2--4 的二维迭代、t=N/4 单步成功和随机 j<m 的未知 t 调度（Theorem 3），页 7--8 的黑箱下界 Theorems 7--8；正式刊版只按 Fortschritte der Physik 46 (1998), 493--505、DOI 10.1002/(SICI)1521-3978(199806)46:4/5<493::AID-PROP493>3.0.CO;2-P 核对题录。实际运行现有精确脚本：p=1/4、j=1 得成功率 1，预算 [0,4] 的最早最优 j=1。仅适用于 Boolean 黑箱且搜索分支有解。
+
 ### Q03 · Quantum Amplitude Amplification and Estimation
 
 - 原件。Gilles Brassard, Peter Høyer, Michele Mosca, Alain Tapp, “Quantum Amplitude Amplification and Estimation,” *Contemporary Mathematics* 305 (2002), 53–74, [DOI](https://doi.org/10.1090/conm/305/05215). Local file is `quant-ph/0005055v1`. SHA-256 `badedce80b0fe53e6cd93f915ce79c9680e375bb6565f83d2f572bc4114b0278`。
@@ -32,6 +40,10 @@
 - 已采用方法。保留该来源的指定模型、误差和调用条件。 [调用说明](../../../math-quantum-amplitude-search/references/search-models.md#振幅估计与最小值)
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 32 页 PDF SHA-256 重算一致，实际依赖的预印本为 quant-ph/0005055v1（首页 15 May 2000）。重读物理页 7--9 的 Q^j 二维旋转、Theorems 2--3 的无测量 A 与 A^{-1} 条件，及物理页 19--20 的 Theorem 12：M 次评估下的振幅估计误差界和 k=1 时至少 8/pi^2 的成功率；正式刊版仅按 Contemporary Mathematics 305 (2002), 53--74、DOI 10.1090/conm/305/05215 核对题录。有限 p=1/4,j=1 的精确成功率脚本输出为 1；不把该理想相干访问结果替代有限 shots 或噪声误差模型。
 
 ### Q04 · Grover’s Quantum Searching Algorithm Is Optimal
 
@@ -69,6 +81,10 @@
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 5 页 PDF SHA-256 重算一致。作为正式发表 PRL 版，仅核对 Yoder--Low--Chuang、Physical Review Letters 113, 210501（2014-11-18）、DOI 10.1103/PhysRevLett.113.210501；首页摘要及式 (1)--(3) 的固定点、可调失败界和给定下界 lambda 的查询宽度叙述与来源卡一致。未重审全文证明。现有路由仍须输入可信 p 下界和完整配对相位序列，不能把它解释成每一前缀均单调成功。
+
 ### Q08 · A Quantum Algorithm for Finding the Minimum
 
 - 原件。Christoph Dürr, Peter Høyer, “A Quantum Algorithm for Finding the Minimum,” `quant-ph/9607014v2`, [arXiv record](https://arxiv.org/abs/quant-ph/9607014). No final journal version was identified from the local source. SHA-256 `ff5c2ff71415e22f0ddf799b31e9b82d1990db9c1fc9d62ea2aabea5907e06cf`。
@@ -77,6 +93,10 @@
 - 已采用方法。保留该来源的指定模型、误差和调用条件。 [调用说明](../../../math-quantum-amplitude-search/references/search-models.md#振幅估计与最小值)
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 2 页 PDF SHA-256 重算一致，实际依赖的预印本为 quant-ph/9607014v2（首页 7 Jan 1999）。重读物理页 1 的严格较小阈值更新与 Theorem 1，和页 2 的 Lemmas 1--2：秩 r 的访问概率 1/r 及 O(sqrt(N)) 总期望查询。仅采用不同有序值、可逆比较及有解子搜索的 oracle-query 结论；并列、寄存器宽度、比较器、验证和截止重试必须由调用方另列。
 
 ### Q17 · Quantum speedup of Monte Carlo methods
 
@@ -87,6 +107,10 @@
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 20 页 PDF SHA-256 重算一致。作为正式发表版，仅核对 Montanaro、Proceedings of the Royal Society A 471 (2015), 20150301、DOI 10.1098/rspa.2015.0301 与首页刊物信息和标题；不以本机 PDF 的后改元数据代替版本证据。来源卡所保留的振幅估计后端仍严格要求可逆相干制备及其逆、方差/值域及截断条件，不能直接推广为任意经典 Monte Carlo 的端到端加速。
+
 ### Q18 · Grover Adaptive Search for Constrained Polynomial Binary Optimization
 
 - 原件。Gilliam, Woerner and Gonciulea, “Grover Adaptive Search for Constrained Polynomial Binary Optimization”, *Quantum* 5, 428 (2021), DOI [10.22331/q-2021-04-08-428](https://doi.org/10.22331/q-2021-04-08-428), published form of arXiv `1912.04088v3`. SHA-256 `2f2713786dfe7d5490333b3cf6f8987dcb241684ef6628a4c983144de06fa129`。
@@ -96,6 +120,10 @@
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 11 页 PDF SHA-256 重算一致。作为正式发表的 Quantum 排版版，仅核对 Gilliam--Woerner--Gonciulea、Quantum 5, 428 (2021)、DOI 10.22331/q-2021-04-08-428；PDF metadata 的 quantumarticle 类与 2021-04-07 生成时间相符，来源卡关联的 arXiv:1912.04088v3 只作版本来源标识。未重审论文证明。路由仅保留有限二进制多项式的可逆值寄存器、严格阈值比较、反计算和资源账本接口，绝不把相对暴力枚举的查询二次优势写成无条件门级优势。
+
 ### G04 · Error tolerance in an NMR implementation of Grover’s fixed-point quantum search algorithm
 
 - 原件。Li Xiao and Jonathan A. Jones, *Error tolerance in an NMR implementation of Grover’s fixed-point quantum search algorithm*, Phys. Rev. A 72, 032326 (2005), DOI [10.1103/PhysRevA.72.032326](https://doi.org/10.1103/PhysRevA.72.032326). SHA-256 `6b0924664ae76d31e6720226ad00baea7d4435594a00ee2f1cad4e3245c4ce06`。
@@ -104,6 +132,10 @@
 - 已采用方法。保留该来源的指定模型、误差和调用条件。 [调用说明](../../../math-quantum-amplitude-search/references/search-models.md#未知标记率与定点放大)
 - 复核记录。2026-12-01T16:27:47+08:00。adopted-local。component。
 - 本次依据。已绑定上列实际原文页。采用范围限于调用说明列出的理想模型和符号或算法接口。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。math-quantum-amplitude-search@8a88ad2295487f5833b77fd652e45b3520d26f8883662b62b5910db0a9eed2c8。
+- 处置依据。实物 5 页 PDF SHA-256 重算一致。它是实际采用的预印本 quant-ph/0504054v2（首页明确 22 Jul 2005），已重读物理页 1--2：四项数据库的 π/3 递归定点算子、失败率的三次递推及查询数 Q_r=(3^r-1)/2。精确有限代数重算给出 p=1/4,r=1 时失败率 27/64、成功率 37/64、Q_r=1，p=1/2,r=2 时失败率 1/512、Q_r=4。范围仅为该递归构造和两量子比特 NMR 实验，不把它写成已知标记数时的最优 Grover 搜索。
 
 ## 门、工作比特与资源条件
 

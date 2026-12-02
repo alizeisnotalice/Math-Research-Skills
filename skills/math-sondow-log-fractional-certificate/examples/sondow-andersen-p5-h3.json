@@ -1,0 +1,14 @@
+{
+  "mode": "sondow_andersen_half_prefix",
+  "p": 5,
+  "h": 3,
+  "resource_limit": 100,
+  "convolution_max_n": 12,
+  "expected": {
+    "modulus": 125,
+    "half_index_N": 62,
+    "kernel_from_cubic_half_prefix": 41,
+    "kernel_from_andersen_sum": 41,
+    "kernel_times_C_N_squared_minus_1_mod_p_h": 25
+  }
+}

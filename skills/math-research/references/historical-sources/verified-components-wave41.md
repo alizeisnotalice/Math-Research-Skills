@@ -24,3 +24,7 @@
 - 复核记录。2026-12-01T12:19:17+08:00。adopted-local。component。
 - 已采用构件。采用给定分支与支撑单元下二原子的有理合并，并直接验证重心归属。全局有限约化仍依赖覆盖、支撑、可实现性和原问题假设。 [math-l02-adversarial-input-search](../../../math-l02-adversarial-input-search/references/ouq-supported-branch-merge.md)。
 - [原来源](https://doi.org/10.1137/13094712X)
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。已重算本机 22 页 PDF 哈希一致。正式发表版本仅核对 Han--Tao--Topcu--Owhadi--Murray, SIAM J. Optim. 25(3), 1368–1387，DOI 10.1137/13094712X；本机为 arXiv:1311.7130v2，未作版本字节比对。阅读实际采用的物理页 8–10：Lemma 3.1/其多约束推广只在指定活跃 f/g 分支和支撑单元下合并原子。精确回放一对一维原子：重心 1、合并前后 affine equality 均为 0、目标增量/约束改变量均为 0。仅证一个给定闭有理支撑胞中的二原子合并，不宣称全文有限约化、对偶或全局 OUQ。

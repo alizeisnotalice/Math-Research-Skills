@@ -3089,6 +3089,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。Theorems 2.1--2.2 and equations (2.6), (2.8), (4.48), and (4.49) support the recorded extended-control distinction and proof-endpoint rate warning. Stable-noise, dissipativity, and terminal-layer transfer conditions are retained as source-specific gates.。版本 arXiv:2410.22141v3, 27 physical PDF pages.。页码或卷页 27。 [主来源](https://arxiv.org/abs/2410.22141)
 
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## 99ae9d43bc63 · Fixed Points of a Generalized Smoothing Transformation and Applications to Branching Processes
 
 - 原件。1995 Rennes/NUMDAM archival PDF (55 physical pages: cover plus 54-page article)。PDF 物理页 1, 6, 7, 8, 9, 10。SHA-256 99ae9d43bc6303ec09d3d15912b63242f72e3e5f5656a5bca2a9ca5916ae48dd。

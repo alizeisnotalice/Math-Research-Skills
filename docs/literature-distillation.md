@@ -131,6 +131,8 @@
 
 [调和极点和共享来源见证](project-priority-harmonic-towers-and-source-neighbourhoods-2026-12-02.md)登记第 70 轮的两项工具、已采用文献复查及旧 T 文献的实时哈希对账。
 
+[Andersen 半截和、分数标记与本机原件](project-priority-andersen-marking-and-local-originals-2026-12-02.md)登记第 71 轮的计算工具、可读取文献和重新核对的采用记录。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。

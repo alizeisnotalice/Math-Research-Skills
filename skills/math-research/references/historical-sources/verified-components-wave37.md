@@ -15,3 +15,7 @@
 - 复核记录。2026-12-01T10:40:03+08:00。adopted-local。component。
 - 已采用构件。采用独立 Bernoulli 有限单调系统的划分、已决分类与精确概率质量加总。保留未决质量给出认证区间。 [math-c04-branch-and-bound](../../../math-c04-branch-and-bound/references/coherent-system-reliability.md)
 - 采用范围。Byun–Ryu–Straub, Structural Safety 118 (2026), 102653；馆藏原件 arXiv:2410.22363。物理页 正式版第 4–6 页，离散分支分类。 [主来源](https://doi.org/10.1016/j.strusafe.2025.102653)
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c04-branch-and-bound@c1a9e4f7fc388221d7a282859dc78c04b39a23268f8590234bf24014915a46b3。
+- 处置依据。实物 39 页 PDF SHA-256 重算一致；正式发表版本仅核对索引所列 Byun--Ryu--Straub, Structural Safety 118 (2026) 102653、DOI 10.1016/j.strusafe.2025.102653 与本机 arXiv:2410.22363 对应关系，不重审其证明。独立重放有限 Bernoulli 单调系统：exact fixture 给 [1/2,1/2]，bracket fixture 给 [1/4,1] 且未决质量 3/4；只采纳该有限分割/质量加总证书。

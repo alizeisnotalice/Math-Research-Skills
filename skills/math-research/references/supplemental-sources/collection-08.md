@@ -254,6 +254,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -383,6 +387,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
 - 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-tool-router@3914385f25cf46424f3aff01888318c0ca4ef3781474d15ce08ebc297822b05f。
 - 处置依据。登记共同调和极点及带标记见证的包络核验入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-tool-router@27f22e29b9ec4809e2af5022110930a81b8d7b9123398a338fd9d38a9b36000f。
+- 处置依据。登记半截核整数证书及分数标记严格可行性入口。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
 
@@ -539,6 +547,10 @@
 - 复核处置。2026-12-02T15:30:32+08:00。citation-only。math-research@808bee85b97408ee9bffcbf6cfd33c193aefa2b5247ac809bc35c7c0d0e19f38。
 - 处置依据。加入已采用构件的复查记录类型，并通过现存来源分类与队列检查。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-research@61e7efd8474b6d24e573c3a98535ed31613e10431fd73de0882071d47db92da0。
+- 处置依据。核对旧本机来源登记与实际采用构件的范围。此条沿用该来源既有版本、定位及数学用途。
+
 ## G39 · Transcendence of values of logarithms of E-functions
 
 - 原件。Mathematische Annalen 394 (2026), accepted 2025-11-12; local article PDF。PDF 物理页 1, 2。SHA-256 86669c0103d2a589c9a45970734a9ebac47c737382c015fa026b546960c0301d。
@@ -694,6 +706,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -900,6 +916,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。citation。citation。
 - 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -1263,6 +1283,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -1415,6 +1439,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。citation-only。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1554,6 +1582,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1689,6 +1721,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。adjacent。context。
 - 复核处置。2026-12-02T16:54:29+08:00。adjacent-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
@@ -2008,3 +2044,7 @@
 - 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。

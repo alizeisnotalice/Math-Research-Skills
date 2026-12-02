@@ -44,7 +44,9 @@ REVIEW_OUTCOMES = {
     "existing-context-reviewed": ("existing", "context"),
     "adopted-component-rechecked": ("adopted-local", "component"),
     "adopted-statement-rechecked": ("adopted-local", "statement"),
+    "adopted-citation-rechecked": ("adopted-local", "citation"),
 }
+ADOPTED_REVIEW_OUTCOMES = {outcome for outcome, (state, _) in REVIEW_OUTCOMES.items() if state == "adopted-local"}
 ROUTE_FINGERPRINT = re.compile(r"([a-z0-9]+(?:-[a-z0-9]+)*)@([a-f0-9]{64})")
 
 ADOPTION_LABELS = {"已采用方法", "已采用构件", "已验收构件", "可调用工具"}
@@ -253,7 +255,7 @@ def read_review_disposition(entries, review, location):
                 if pair is None:
                     raise ValueError(f"invalid route fingerprint at {location}")
                 routes.append(pair.groups())
-        if outcome in {"existing-method-rechecked", "adopted-component-rechecked", "adopted-statement-rechecked"} and not routes:
+        if outcome in ({"existing-method-rechecked"} | ADOPTED_REVIEW_OUTCOMES) and not routes:
             raise ValueError(f"{outcome} requires an installed skill route at {location}")
         if len({name for name, _ in routes}) != len(routes):
             raise ValueError(f"duplicate reviewed route at {location}")
@@ -309,7 +311,7 @@ def section_occurrences(path: Path, lines: list[str], collection: str, identity_
         if review:
             reviewed_at, classification, review_scope = review
         disposition, routes = read_review_disposition(entries, review, f"{path}:{index + 1}")
-        if disposition in {"adopted-component-rechecked", "adopted-statement-rechecked"} and not adopted:
+        if disposition in ADOPTED_REVIEW_OUTCOMES and not adopted:
             raise ValueError(f"component review requires prior recorded adoption at {path}:{index + 1}")
         if disposition is not None:
             rechecked = disposition in {"dependency-rechecked", "existing-method-rechecked"}

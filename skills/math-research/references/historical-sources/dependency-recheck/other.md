@@ -251,6 +251,10 @@
 - 本次依据。The local source precisely reduces smooth well-distributed strips to finite tri-tiles and states the restricted bilinear estimate with its positive cardinality loss, while expressly isolating the external localization premise。定位。physical pp. 3--7 and 14--17; Theorem 1.1, Proposition 2.1, Theorems 2.5--2.6 and 6.2。全卷 18 页。后续条件。Provide the Benea--Bernicot localization/row-column energy premise before treating the stated estimate as a standalone certified bound; do not transfer to scalar, nonsmooth, or cardinality-uniform Rubio estimates。
 - 已采用构件。物理页 3, 4, 5, 6, 7, 14, 15, 16, 17。Conditional smooth bilinear finite-model scope gate; external localization remains caller-provided. [方法说明](../../../../math-g04-rubio-de-francia-square-function-scope-check/references/bilinear-smooth-strip-finite-model.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。实物 SHA-256 重算一致，18 页。Bernicot, arXiv:2606.22134v1（本机 2026-06-20）：实读物理页3--7的平滑双线性条带与有限 tri-tile 约化，及页14--15的正基数损失和明确转交的 localization。仅复核现有‘条件性平滑双线性有限模型范围门’，不转成标量、非平滑或 N 一致 Rubio 界。
+
 ## Operational Interpretations of the Chernoff Inequality
 
 - 原件 2abafab110592d8104fbfbb22d4af63f291cbd7c088433eb63366377303858c1。Local manuscript dated 10 Nov 2019; local 12-page PDF SHA-256 verified。物理页 1, 5, 6, 7, 8, 10, 11, 12。
@@ -357,6 +361,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。Theorem 6.3 yields a reusable finite exact core: overflow domination between equal-mass densities implies every finite piecewise-linear convex divergence inequality. The checker verifies that core with rational arithmetic。定位。physical pp. 31--33; Theorem 6.3 and overflow/hinge proof。全卷 75 页。后续条件。The full measurable-refinement theorem still requires Assumption 2.3, disintegration, truncation/augmentation, singular-mass conventions and a current-version audit; local source used here is v1 while public arXiv now lists v2。
 - 已采用构件。物理页 31, 32, 33。Finite rational equal-mass overflow certificate implies finite piecewise-linear convex divergence order only. [方法说明](../../../../math-d01-kantorovich-duality/references/finite-overflow-convex-order.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-d01-kantorovich-duality@8eea577e4abb4808be0f22f1b3467666c610a12c20d35ca67c286052f110e71f。
+- 处置依据。实物 SHA-256 重算一致，75 页。Chan, arXiv:2604.10274v1：实读页31--33，Theorem 6.3 由等总质量与截断质量比较得到 overflow domination。精确重放 equal/strict fixtures：均 equal_mass=2，后一例 selected hinge=0 < competitor=1。仅复核有限有理、分段线性凸散度的 overflow 核，不含 v1 完整可测细化定理（后续 v2 未用于本构件）。
 
 ## Well-posedness, Regularity, and Strong Approximations of Superlinear Stochastic Reaction-Diffusion Equation
 

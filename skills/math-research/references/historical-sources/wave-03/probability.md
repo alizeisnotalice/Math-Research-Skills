@@ -1410,6 +1410,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。Read the infinite-delay second-order elliptic HJB setup and stated viscosity result on local pp. 1–2. The path-state space and uniqueness assumptions are required and are not a generic nonlocal supersolution rule.。版本 Zhou, arXiv:2112.13363v1, 26 December 2021.。页码或卷页 39。 [主来源](https://arxiv.org/abs/2112.13363v1)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## Bellman function for Hardy’s inequality over dyadic trees
 
 - 原件 68ad42d6f1af9ea86f84ea66f58a285cabb6c6371d6f714e0f7b2f1bdfef0939。arXiv:2002.07532v3 (16 Oct 2023)。物理页 1, 2。

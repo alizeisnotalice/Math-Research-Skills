@@ -37,6 +37,10 @@
 - 本次依据。The checked local 27-page v3 has a fully explicit conditioned Euclidean-transfer proof: exact cuts plus uniform mI<=M_k<=MI give convergence and its stated rate. The public arXiv landing page presently advertises incompatible older claims, so no online-version or empirical claim is transferred。定位。physical pp. 14--18; Lemmas 11 and 13, Theorems 12 and 14, and epsilon_0 regularization。全卷 27 页。后续条件。Caller must certify compact slice, exact scalarizations, valid dual supporting cuts, farthest-vertex selection and uniform spectral bounds; compare official bytes before citing a current-version result。
 - 已采用构件。物理页 14, 15, 16, 17, 18。Local-v3 conditioned adaptive-metric transfer only; exact oracles and uniform spectral bounds are required. [方法说明](../../../../math-a02-outer-relaxation-budget/references/adaptive-metric-conditioned-transfer.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。本机 27 页 PDF 已重哈希。另从 https://arxiv.org/pdf/2605.14320v3 下载官方 v3（559K，<10MiB），SHA-256 亦为 67390e…，故无版本字节冲突，官网 abstract 的 dispersion/iteration-count 文字漂移不构成版本身份不一致。官方 PDF 物理页15 Theorem 12 要求精确 scalarization、有效 cut、统一 mI≼M_k≼MI；页17 Theorem 14 在同门槛下给 O(k^(2/(1-q)))；页18 Remark 6 指 ε0 regularization 提供 m=ε0、M=ε0+1 并且不需 dispersion。未见正式刊版，仅 arXiv:2605.14320v3（arXiv-issued DOI 10.48550/arXiv.2605.14320）。实际核对范围为有紧致 slice、精确 scalarization、有效支撑 cut、最远顶点选择及统一谱界 mI≼M_k≼MI 的自适应度量外逼近；不导入 abstract 的 dispersion/迭代次数宣传，也不认证数值后端。。
+
 ## Algebraic Farkas Lemma and Strong Duality for Perturbed Conic Linear Programming
 
 - 原件 c348494de4b520eb8d61f5f2d7e9f2063c22468f512883d259d70eac2a1ffe14。Local PDF is dated 2026-01-16; SHA-256 and 26 physical pages were verified. It has no embedded arXiv version line, but its title, authors, date, and content agree with checked arXiv:2601.10390v1; byte equality was not tested。物理页 1, 7, 8, 10, 13, 14, 15, 16, 17。
@@ -74,6 +78,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。The finite test-set statements require the fixed integer matrix, basis-path, universal MIP-Graver, feasibility, and improving-objective hypotheses. The generic standard-form LP certificate does not supply those inputs.。版本 arXiv:2507.08525v2 [math.OC], 29 Sep 2025。页码或卷页 25。 [主来源](https://arxiv.org/abs/2507.08525)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Benders Decomposition with Partial Non-Anticipativity Relaxation for Multi-Stage Stochastic Clean Energy Transition Planning
 
@@ -152,6 +160,10 @@
 - 本次依据。The published SOS/Liouville construction supplies a sharply scoped outer-containment and volume-convergence rule。定位。physical pp. 8--9 and 15--16; Theorems 2, 5 and 6。全卷 22 页。后续条件。Use exact polynomial/SOS certificates, compact Archimedean data and symbolic checks; no floating SDP output or Hausdorff claim。
 - 已采用构件。物理页 8, 9, 15, 16。Exact SOS/Liouville outer containment and source-stated volume convergence. [方法说明](../../../../math-a02-outer-relaxation-budget/references/attractor-sos-outer-containment.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。实物 22 页本机 arXiv:2005.03346v3 SHA-256 重算一致；正式发表版本仅核对 Schlosser--Korda, Automatica 134 (2021) 109900, DOI 10.1016/j.automatica.2021.109900。重读预印本 p.8 Theorem 2 的 dual feasibility 导出 A⊆w^{-1}([1,∞))，p.15 Theorem 5 的多项式/SOS hierarchy 条件。只记录该条件化 containment：需紧基本半代数集、polynomial dynamics、Archimedean/Putinar 与精确 SOS 可行证书；未运行 SDP，浮点 Gram 矩阵不构成采纳结论。
+
 ## Convex Optimal Uncertainty Quantification
 
 - 原件 408d52b16125bf50fc22ba33550c3004de76988eff4420912a773961fda21d52。arXiv:1311.7130v2 [math.OC], 27 April 2015; published as SIAM Journal on Optimization 25(3) (2015), 1368--1387, DOI 10.1137/13094712X。物理页 1, 3, 8, 9, 12, 13。
@@ -184,6 +196,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。Lemma 3.1 proves the exact conditional Jordan-frame restriction COP(K) intersect V=f(COP_r) from self-duality and orthogonality; it is independent of the paper's imported non-spectrahedral conclusion。定位。physical p. 11; definition (3.1) and Lemma 3.1。全卷 39 页。后续条件。Caller must supply exact self-dual-cone data, pairwise orthogonal extreme-ray generators and inner products; no general COP decision or spectrahedral-shadow conclusion follows。
 - 已采用构件。物理页 11。Exact conditional Jordan-frame restriction of a self-dual symmetric cone to COP_r. [方法说明](../../../../math-c02-completely-positive-copositive/references/symmetric-cone-jordan-frame-restriction.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。实物 SHA-256 重算一致，39 页。Nishijima, arXiv:2602.23725v3（2026-07-20）：实读页11--12的 Jordan-frame restriction、页30的 Horn 暴露性和页31--32的 I_0 非精确性。以整数 Horn 矩阵精确复算 char=(lambda-1)(lambda^2-2lambda-4)^2 且 (e1+e2)^T H(e1+e2)=0。仅采用给定自对偶锥、正交极射线帧下的 restriction/I_0 排除，外部 COP_r 非 spectrahedral-shadow 与 Horn 非 SOS 定理仍为显式前提。
 
 ## Copositive Matrices with Ordered Off-Diagonal Entries
 
@@ -276,6 +292,10 @@
 - 本次依据。The published source gives a proof-backed fixed-kernel noiseless EI non-density construction; the posterior identity f=-G(x-x1) removes any reliance on a numerical EI trajectory。定位。Physical pp. 6--7, Theorems 2--3 and Gaussian corollary; pp. 16--19, posterior/EI identity and convergence proof。全卷 21 页。后续条件。Fix a kernel meeting Theorem 2, exact posterior and globally maximizing EI rule with deterministic ties, then retain a proof certificate for each claimed maximizer。
 - 已采用构件。物理页 6, 7, 16, 17, 18, 19。Fixed stationary kernel, exact noiseless EI, domain [-1,1], x1=0 and f=-G. It is a non-density counterexample template, not a claim about general Bayesian optimization. [方法说明](../../../../math-l02-adversarial-input-search/references/yarotsky-fixed-kernel-ei-nondensity.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-l02-adversarial-input-search@b33ea91d0af3d98c81da6a576cf3949980429a1538455678a07f219b0596a5c1。
+- 处置依据。本机 arXiv:1109.1320v2（21 页）重算 SHA-256 一致；正式发表版本核对为 Journal of Global Optimization 56(4) (2013), 1773--1790, DOI 10.1007/s10898-012-9936-x。物理页 7 的 Theorem 3，页 16--17 的 (36) 及其方差界被逐页复读。实际用 q=2/3 重放 2×2 精确核插值，K^{-1}[-1,-q]^T=(-1,0)，两个代回残差均为 0；这只核对后验均值代数，不把有限数值轨道当成非稠密证明。实际核对范围为固定平稳核、无噪声、区间 [-1,1]、x_1=0、f=-G 的非稠密反例模板；不适用于含噪、拟合超参数、近似 EI 极大化或未指定并列规则。。
+
 ## Exploiting Ideal-sparsity in the Generalized Moment Problem with Application to Matrix Factorization Ranks
 
 - 原件 d2ee235cf7790ae962261d9030372694b43f3f51e6a310c6739341d431e39bc8。Local preprint dated 11 Jul 2023, 37 physical pages; SHA verified。物理页 1, 2, 4, 11, 12, 13, 28, 31。
@@ -311,6 +331,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。The paper provides a source-scoped Lorentz-cone facial case split, explicitly dependent on the special COP(L_n) representation and H(V) witnesses。定位。physical pp. 5--16; Lemmas 2.2--2.8, Theorems 3.1 and 3.9, Proposition 3.10。全卷 40 页。后续条件。Caller must supply Lorentz representation and exact witness data; do not generalize to arbitrary CP/COP cones。
 - 已采用构件。物理页 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16。Lorentz-cone source-scoped facial cases requiring representation and witnesses. [方法说明](../../../../math-c02-completely-positive-copositive/references/lorentz-copositive-facial-guard.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。实物 SHA-256 重算一致，40 页。Nishijima--Lourenço, arXiv:2502.04006v2（本机 2026-04-17）：实读页10的内部 Lorentz 情形、页15的边界 R_+J_n 分支、页20的非暴露射线分类。另以 P=diag(0,1,4), a=e1 精确核对 Pa=0（谱 0,1,4）。仅复核 Lorentz 情形守卫；不独立导入 COP(L_n)=S_+^n+R_+J_n 或作一般 C02 分类器。
 
 ## Free Energy and Phase Transition for 2D Directed Polymers with Critical Spatial Correlations
 
@@ -357,6 +381,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。Proposition 5 contains a self-contained finite-sum lower-semicontinuity/continuity gate once compatible lifts, stability, bounded sizes, and pairwise continuity are supplied. It is a nonduplicate compactness handoff, with its geometric core construction explicitly left to the caller.。定位。Proposition 2 (pp. 7--9); Definition 4 and Proposition 5 with Remarks 6--7 (pp. 10--11)。全卷 30 页。后续条件。Caller must independently establish the exact extremal core and compatible/stable exposed-pair lifts for the target geometric family.。
 - 已采用构件。物理页 7, 8, 9, 10, 11。A finite paired-cost limit gate conditional on caller-provided exact core, compatible lifts, stability, and bounded pair sizes; it is not a general geometric compactness theorem. [方法说明](../../../../math-a03-compactness-concentration/references/wave7-historical-01-paired-functional-collapse.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-a03-compactness-concentration@42ebe4222675bc198a56929c69c1cf0225a30534601f762fe9d0fc1dbf733739。
+- 处置依据。已重算本机 30 页 arXiv:2608.26395v1 哈希一致；PDF 元数据/p.1 标识 v1，未找到正式版。实际采用物理页 7–11：Proposition 2 的 exact core、Definition 4 的 compatible/stable exposed-pair lifts、Proposition 5 的 matched-term 极限与 unmatched 非负项 liminf；连续性另需 F(s,0)=F(0,s)=0。有限有理检查 q=(1/n,1)：F=st 在 n=10 为 1/10 并趋 0，而 F=s+t 为 11/10 并趋 1，确认 axis-vanishing 是实质门槛。范围仅调用者已给 exact core、兼容稳定 lifts、有限对数和 axis-vanishing 的 paired-cost limit gate，不是一般几何紧性或 Blaschke--Lebesgue 结论。
 
 ## Learning-enabled Acceleration of Scenario-based Model Predictive Control
 
@@ -461,6 +489,10 @@
 - 本次依据。The preprint's feasible and infeasible nonsmooth MINLP cuts are reusable only under its explicit global KKT/subgradient certificates。定位。physical pp. 6--14; Propositions 3.1--3.3 and Theorem 3.2。全卷 25 页。后续条件。Certify global subproblem solutions, normal-cone and multiplier relations, and finite-integer master assumptions。
 - 已采用构件。物理页 6, 7, 8, 9, 10, 11, 12, 13, 14。KKT-gated nonsmooth convex MINLP cuts and finite-integer termination only. [方法说明](../../../../math-a02-outer-relaxation-budget/references/nonsmooth-minlp-kkt-outer-cuts.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-a02-outer-relaxation-budget@86fe15f12fd6eb21f1eaecb360d885c74b7d56687e9a11029d92f805d4bd6657。
+- 处置依据。已重算本机 25 页 arXiv:2602.04122v1 哈希一致；PDF p.1 元数据标识 v1，未找到正式版。实际采用物理页 6–14：A1/命题 3.1、(3.19) 可行性子问题、命题 3.3 的 KKT 门控 infeasible cut、定理 3.2 的有限整数终止条件。以 X=[0,1], y∈{0,1}, g=x+y 重放：min_X g(.,0)=0、min_X g(.,1)=1；(x_l,y_l)=(0,1)、lambda=1、(xi,eta)=(1,1) 给 cut x+y<=0，排除 y=1 且保留 (0,0)。只保留调用者提供的全局子问题/KKT/法锥/乘子证书下的 cut；不认证求解器梯度、rho 或一般全局算法。
+
 ## On Computing the Copositive Minimum and its Representatives
 
 - 原件 673f26accc0cd74ed08fceae15ee0ad05f6381cbc8eb573dab336f6878d1a732。arXiv:2509.23696v1 (28 Sep 2025), byte-matched local 19-page PDF。物理页 1, 2, 3, 4, 7, 8, 12, 13, 15。
@@ -518,6 +550,10 @@
 - 本次依据。Lemma 3.9 gives a finite layer-window reduction for the precisely normalized transitive-symmetry integer-program setting。定位。physical p. 12; Lemma 3.9。全卷 31 页。后续条件。Require global LP optimality, transitivity/invariance and exact layer-feasibility certificates。
 - 已采用构件。物理页 12。Transitive-symmetry sum-objective ILP layer-window reduction only. [方法说明](../../../../math-l04-mathematical-programming-workflow/references/transitive-ilp-layer-window.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。本机 31 页 PDF 的 SHA-256 已复算为 3971b19f…；物理页 12 的 Lemma 3.9 与页 14 的 Algorithm 1 已重读。错误来源卡已改为 Shahverdi--Banihashemi--Bremner, Fields Institute Communications 91 (2026), 175--207, DOI 10.1007/978-3-032-03844-9_8，所用本机文本对应 arXiv:2007.10863v7；本机标题页拼作 Seyyedemahsa、主 arXiv 记录拼作 Seyyedmahsa，已如实保留该书写差异；未改数学接口。实际精确有限例重放：R=[0,1/2]^3 的 LP 值 3/2、ell=1、窗口 {-1,0,1}，唯一整数可行点为 (0,0,0)，层为 0。实际核对范围为有界、目标为坐标和、传递置换对称整数规划的层窗口约化；仍须单独证实全局 LP、对称性和每层精确可行性。。
+
 ## Piecewise SOS-Convex Moment Optimization and Applications via Exact Semi-Definite Programs
 
 - 原件 ec78cd78268be31b62458211841946b2fa513fdf2974656b371fc86340e71fee。Local arXiv:2402.07064v6 PDF dated 2 Jul 2024; independently SHA-256 matched and counted 30 physical pages.。物理页 9, 10, 11, 12, 13, 14。
@@ -536,6 +572,10 @@
 - 复核记录。2026-11-26T19:33:26+08:00。adopted-local。component。
 - 本次依据。The published source proves an exact SDP equality for its precisely conditioned compact projected-spectrahedron, piecewise SOS-convex moment schema, separating it from the stronger later recovery claim。定位。Physical pp. 5--8, Definition 2.2 and Theorem 2.4; pp. 9--10, Assumptions 3.2--3.3 and Theorem 3.4。全卷 30 页。后续条件。For a target, certify the support Slater witness, moment interior condition, SOS-convexity, primal attainment, exact SOS/PSD identities and all additional recovery conditions if an optimal measure is claimed。
 - 已采用构件。物理页 5, 6, 7, 8, 9, 10。Caller-certified compact strictly feasible projected spectrahedron and piecewise SOS-convex moment problem. It gives the source exact primal-dual SDP equality, not unconditional measure recovery. [方法说明](../../../../math-c03-moment-sos-certificates/references/piecewise-sos-convex-moment-sdp.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。本机 30 页 arXiv:2402.07064v6 PDF 的 SHA-256 已复算为 ec78cd78…；物理页 9--10 Assumptions 3.2--3.3 和 Theorem 3.4、页 12--14 Theorem 3.6 已重读。来源卡作者由错误的 Huang--Li--Robinson 更正为 Q. Y. Huang、V. Jeyakumar、G. Li，正式版仍为 EURO J. Comput. Optim. 12 (2024), 100094, DOI 10.1016/j.ejco.2024.100094；数学接口未变。实际精确微例复核 F(v)=[[1,v],[v,1]]、g=v^2、v=0：F(0)=I，Gram=diag(0,1)，y=(1,0,0)，原/对偶/Dirac 值均为 0；不将其当作一般恢复证明。实际核对范围为调用方提供紧投影谱体、严格可行提升、SOS-凸性、矩内点与原问题取到条件时的源文 primal--dual SDP 等值；不无条件恢复最优测度。。
 
 ## Polyhedral Outer-Approximations for MISOCP: Geometry and Cutting Planes
 
@@ -570,6 +610,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。For a supplied rational split of the sole full-cross coefficient, two exact 2 by 2 PSD Gram matrices provide a direct SOS certificate. This independently checks a usable subcase from the source's 2 by 2 discussion without claiming its general PSD-to-SOS reduction.。定位。physical pp. 13--14, Lemma 4.4 and Theorem 4.5。全卷 24 页。后续条件。Caller supplies the rational coefficient split and uses a different route for general 2 by 2 PSD, automatic split construction, or a square-factor list.。
 - 已采用构件。物理页 13, 14。Exact SOS certificate for a supplied rational split of the full-cross coefficient into two 2 by 2 PSD Gram matrices. [方法说明](../../../../math-c03-moment-sos-certificates/references/split-full-cross-biquadratic.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。本机 24 页 PDF 重哈希相符。arXiv 2506.17260 主记录当前为 v4（2025-07-17，未见正式刊版）；物理页4–5 为 Theorems 2.1–2.2，页13–14 明示仅处理若干构造情形。C03 的 split-full-cross 复算正例，重构交叉系数 -3 且两个有理 Gram 块 PSD；坏分裂正确拒绝。实际核对范围为给定有理分裂的 2×2 Gram-SOS 证书；不把论文的存在性结论扩展成一般 PSD/SOS 判定或自动构造器。。
 
 ## Refined Outer-Approximation Algorithms for Monotonic Optimisation
 
@@ -624,6 +668,10 @@
 - 复核记录。2026-11-26T19:04:42+08:00。adopted-local。component。
 - 本次依据。The fixed-parameter inner/boundary-box mass accounting is reusable when containment, disjointness, masses, and tail mass are supplied. The source upper display omits a tail term despite domain truncation, so the adopted interface requires an explicit outside-mass bound.。定位。physical pp. 5--7, Assumptions 1--2, Definition 1, and equations (7)--(10)。全卷 30 页。后续条件。Caller supplies directed interval containment, disjoint classification, valid box masses, a satisfaction-tail bound, and a feasible parameter.。
 - 已采用构件。物理页 5, 6, 7。Exact bookkeeping for caller-certified disjoint inner and boundary box masses with an explicit outside-mass term. [方法说明](../../../../math-l03-rational-and-interval-certificates/references/stochastic-box-mass-enclosure.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。本机 30 页 PDF 重哈希相符。arXiv 主记录为 2604.17275v1（2026-04-19，未见正式刊版）；物理页5 的紧域/可计算盒质量假设、页6 Definition 1/Theorem 1、页7 (8)–(10) 明确区分 B(x)<=V_phi(x) 与仅局部的上界。用 L03 的 exact-Fraction 检查器复跑正例，得 global/local lower=1/4、local upper=1/2；超概率反例正确拒绝。实际核对范围为固定参数的内盒概率下界及边界盒局部上界；调用者仍须给出可靠区间分类、互不相交、盒质量和截断尾界，不能推出全局优化或 oracle-SGD 收敛。。
 
 ## Sparsity Constrained Nonlinear Optimization: Optimality Conditions and Algorithms
 
@@ -690,6 +738,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Active narrow constructor: for monic x-symmetric biquadratic forms, Theorems 2.3/2.5/2.7 give Q,R PSD gates, the Kronecker Gram certificate, factor extraction, and rank(R)+(m-1)rank(Q) bound. reread local pp. 10-14 and 26-27. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 retains the narrow monic x-symmetric biquadratic constructor with its Q,R PSD gates and stated rank bound.。版本 local arXiv:2601.04965v3 (2026-01-21). version of record Mathematics 14(4), 635 (2026), DOI 10.3390/math14040635。页码或卷页 32。 [主来源](https://doi.org/10.3390/math14040635)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sum of Squares Decompositions for Structured Biquadratic Forms
 
 - 原件 0866821532b1970e753a4228b30402966ff9a495bb954c2fbecf01d728c1c1ab。arXiv:2512.02734v2, 13 physical pages; local bytes and page count rechecked.。物理页 3, 4, 5。
@@ -714,6 +766,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Active finite SOS dependency: Theorem 2.1 and its proof on archived pp. 3–4 give the symmetric diagonally-dominant Gram-to-bilinear-SOS construction. p. 5 marks the M- and B0-biquadratic extensions as conjectures.。版本 Archived arXiv:2512.02734v2 (2025-12-11). version of record Commun. Appl. Math. Comput. (2026), DOI 10.1007/s42967-026-00586-7.。页码或卷页 13。 [主来源](https://doi.org/10.1007/s42967-026-00586-7)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-method-rechecked。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sum of Squares Submodularity
 
 - 原件 22ee0c0eb9f8ca40979a7eee88dbb7d655bda13c4952d974f0946eb29b66439f。Local 49-page PDF marked arXiv:2510.24550v2 (26 Jun 2026); independently SHA-matched.。物理页 6, 7, 10, 30, 31, 32。
@@ -728,6 +784,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。A narrow proof component is closed: Definition 6 makes every negative mixed MLE derivative a t-SOS modulo the Boolean ideal. Physical pp.31–32 derive the telescoping identity and use (y_j-x_j)^2 congruent to y_j-x_j to turn those witnesses into nonnegative discrete cross-differences, hence submodularity. This is a source-gated Boolean-ideal implication, not a numerical SDP conclusion. An exact two-variable check gave -partial_12(x1+x2-2x1x2)=2=1^2+1^2 and discrete slack 2.。定位。Physical pp.6–7: Boolean ideal and Definition 6; pp.31–32: Lemma 5 and proof of Theorem 1.。全卷 49 页。后续条件。A caller must provide the set function's multilinear extension and exact SOS-mod-I2 witnesses for every ordered pair; floating PSD output requires rational or directed-interval Gram certification. Do not use the imported finite-order Lasserre completeness claim without its separate dependencies.。
 - 已采用构件。物理页 6, 7, 31, 32。Given exact t-SOS-mod-Boolean-ideal witnesses for every negative mixed derivative of a set function's multilinear extension, derive discrete submodularity. This is not an SDP solver, finite-order completeness assertion, or floating Gram certificate. [方法说明](../../../../math-c03-moment-sos-certificates/references/historical-03-boolean-sos-submodularity.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。实物 SHA-256 重算一致，49 页。Deza--Hall, arXiv:2510.24550v2（2026-06-26）：实读页6--7的 Boolean ideal 与 t-SOS 定义、页31--32的 telescoping/平方转化；重放二点 cut F=x1+x2-2x1x2，离散 slack=2 且 -partial_12 F=2=1^2+1^2。仅采用给定精确 Gram/SOS 证书推出子模性的门，不采用数值 SDP 或有限阶完备性。
 
 ## The Effective Countable Generalized Moment Problem
 

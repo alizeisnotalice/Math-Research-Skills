@@ -136,6 +136,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。Brent–McMillan, Mathematics of Computation 34 (1980) 305–312，DOI 10.1090/S0025-5718-1980-0551307-4；正式扫描第306–307页 B_1 的 (2),(5)–(10)。复跑 n=2,N=12 的严格分数区间和正尾界 4586117/815872833450675000；范围仅 B_1 有限区间。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。Brent–McMillan, Mathematics of Computation 34 (1980) 305–312，DOI 10.1090/S0025-5718-1980-0551307-4；正式扫描第306–307页 B_1 的 (2),(5)–(10)。R71 实际复跑 n=2,N=12 成功，严格分数区间和正尾界 4586117/815872833450675000；范围仅 B_1 有限区间。
+
 ### 51 · The Euler constant: γ
 
 - 版本与身份。Local 8-page web essay, not a refereed research-paper version; PDF metadata title gamma.dvi and date 2004-04-14. No formal-paper citation claimed. SHA-256 为 `ea06221f4c4c4076a28d845aedb0713f26ddac681276d5361bd51f87d9896e3e`。
@@ -164,6 +168,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
 - 处置依据。Prévost, arXiv:math/0507231v1，本地 PDF 第5–6页 Theorems 1–3、 第12页证明；复跑 n=4,m=1,terms=24，d_n=12 且严格余项上界 81/17920，认证只排除约分分母整除12的 gamma 候选，不推出无理性。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
+- 处置依据。Prévost, arXiv:math/0507231v1，本地 PDF 第5–6页 Theorems 1–3、 第12页证明；R71 实际复跑 n=4,m=1,terms=24 成功，d_n=12 且严格余项上界 81/17920，认证只排除约分分母整除12的 gamma 候选，不推出无理性。
+
 ### 03 · A Hypergeometric Approach, Via Linear Forms Involving Logarithms, to Irrationality Criteria for Euler's Constant
 
 - 版本与身份。local arXiv:math/0211075v4 (29 Apr 2009), 7 pp; formal version verified as Jonathan Sondow, with appendix by Sergey Zlobin, Math. Slovaca 59(3) (2009), 307-314. SHA-256 为 `a709a732b9101326b55fa927d265ccbb8232960ae74fa22fbd6626bcf51b1517`。
@@ -188,6 +196,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
 - 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
+- 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### 04 · Metrical irrationality results related to values of the Riemann zeta-function
 
 - 版本与身份。Jaroslav Hančl and Simon Kristensen, arXiv:1802.03946v1, 12 Feb 2018, 19 pp. The local file is a preprint and no formal publication is asserted here. SHA-256 为 `6f0ff21275b0c347c0b6dc9665860b13906b12ca766a3f12587301aac70b36d9`。
@@ -204,6 +216,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。Hančl–Kristensen, arXiv:1802.03946v1，第11–15页 Corollary 4.2。复跑 exact max-n=2：n=1 残量为0/1，n=2 残量为1/35；仅为这两个有限残量，未外推无限序列。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。Hančl–Kristensen, arXiv:1802.03946v1，第11–15页 Corollary 4.2。R71 实际复跑 exact max-n=2 成功：n=1 残量为0/1，n=2 残量为1/35；仅为这两个有限残量，未外推无限序列。
 
 ### 06 · An Infinite Product for e^gamma via Hypergeometric Formulas for Euler's Constant, gamma
 
@@ -245,6 +261,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
 - 处置依据。Sondow, Proc. AMS 131 (2003) 3335–3344，DOI 10.1090/S0002-9939-03-07081-3；本地 arXiv:math.NT/0209070v2 第1–3页定义、第6页 Theorem 1。复跑有限 n=4,6 的精确整数权重与 p=2,3,5 赋值矩；输出明确无极限律、无无理性结论。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
+- 处置依据。Sondow, Proc. AMS 131 (2003) 3335–3344，DOI 10.1090/S0002-9939-03-07081-3；本地 arXiv:math.NT/0209070v2 第1–3页定义、第6页 Theorem 1。R71 实际复跑有限 n=4,6 的精确整数权重与 p=2,3,5 赋值矩成功；输出明确无极限律、无无理性结论。
+
 ### 13 · Double Integrals for Euler's Constant and ln(4/Pi) and an Analog of Hadjicostas's Formula
 
 - 版本与身份。Published primary: Jonathan Sondow, Amer. Math. Monthly 112 (2005), no. 1, 61–65, doi:10.2307/30037385 (also doi:10.1080/00029890.2005.11920168); local copy is a 2004 manuscript. SHA-256 为 `377b57366d0d7706de81b7dff50d514ea8aaa7e6ab3903fdf90386489712a04f`。
@@ -280,6 +300,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
 - 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
+- 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
+
 ### 21 · Generalizations of Guillera-Sondow's double integral formulas
 
 - 版本与身份。Local PDF header: arXiv:math/0606287v3 \[math.NT\], 19 Aug 2006; author’s page labels it a preprint (no journal version verified). SHA-256 为 `3a46cdd2f9c24953f866d0127385d40a7ef46b016de791945bac7f60c78d6e30`。
@@ -305,6 +329,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
 - 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
+- 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
 ### 22 · Integrals Over Polytopes, Multiple Zeta Values and Polylogarithms, and Euler's Constant
 
@@ -352,6 +380,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@b01fb87e208c3657f37351d7c880ac75dea07ef55325c53719ff60fe940cce26。
 - 处置依据。核对局部调和极点抵消与原分数部条件各自所需输入。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-sondow-log-fractional-certificate@44cad3a659dbe0d4c7812e6e282d30ca8f1f48cd64ad9c120fd43fb2e977115a。
+- 处置依据。核对半截核的整除、取模及原分数部判据的适用条件。此条沿用该来源既有版本、定位及数学用途。
 
 ### 44 · Rebuttal of Kowalenko's paper as concerns the irrationality of Euler's constant
 
@@ -486,6 +518,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。Elsner, IJMMS 2009, Article 626489，DOI 10.1155/2009/626489；本地第2–3页、第6–10页。复跑 a=2,b=1,d=42,m=2，gamma+log 2 近似值 1.270362845461478… 严格误差上界 1/144；仅有限有理近似。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。Elsner, IJMMS 2009, Article 626489，DOI 10.1155/2009/626489；本地第2–3页、第6–10页。R71 实际复跑 a=2,b=1,d=42,m=2 成功，gamma+log 2 近似值 1.270362845461478… 严格误差上界 1/144；仅有限有理近似。
 
 ### 38 · Rational approximation of Euler's constant using multiple orthogonal polynomials
 
@@ -623,6 +659,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。Blagouchine, JNT 158 (2016) 365–396，DOI 10.1016/j.jnt.2015.06.012（更正 DOI 10.1016/j.jnt.2016.11.002）；本地 arXiv:1501.00740v4 第16–17页 (46)–(47)。复跑 terms=2 得严格区间 (23/40,1459/2520)，仅有限 Bernoulli 包络。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。Blagouchine, JNT 158 (2016) 365–396，DOI 10.1016/j.jnt.2015.06.012（更正 DOI 10.1016/j.jnt.2016.11.002）；本地 arXiv:1501.00740v4 第16–17页 (46)–(47)。R71 实际复跑 terms=2 成功，严格区间 (23/40,1459/2520)，仅有限 Bernoulli 包络。
 
 ### 28 · On finite analogues of Dobiński's formula and of Euler's constant via Gregory polynomials
 
@@ -772,6 +812,10 @@
 - 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。context。
 - 复核处置。2026-12-02T16:54:29+08:00。scoped-context-reviewed。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
@@ -986,6 +1030,10 @@
 - 复核处置。2026-12-02T16:54:29+08:00。adopted-component-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。Powers, arXiv:2511.01849v7，第1–2页 (5),(7)–(9)。复跑 eta(1),order=1,terms=4 的严格区间 (229/288,5737/7200)，下一项界 1/600，排除候选4/5；仅 eta(1)，不构成 gamma 单独包络或无理性结论。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。Powers, arXiv:2511.01849v7，第1–2页 (5),(7)–(9)。R71 实际复跑 eta(1),order=1,terms=4 成功，严格区间 (229/288,5737/7200)，下一项界 1/600，排除候选4/5；仅 eta(1)，不构成 gamma 单独包络或无理性结论。
+
 
 ## 素数间隙与有界整数块
 
@@ -1076,3 +1124,7 @@
 - 复核记录。2026-12-02T16:54:29+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-02T16:54:29+08:00。dependency-rechecked。math-euler-constant-irrationality@2bd1d0442390d5a0eb8b082cb0f75ec72a042ab536660f275d3f29902fd35397。
 - 处置依据。登记 Sondow 调和系数的共同素数幂极点及其有限验算入口。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。dependency-rechecked。math-euler-constant-irrationality@565f8a0837a59a9e4cefa6f96acbf727f2e82a71ca3f73a5ddcf1a95d0fe6f49。
+- 处置依据。登记 Andersen 半截项的共同调和核交叉核验。此条沿用该来源既有版本、定位及数学用途。

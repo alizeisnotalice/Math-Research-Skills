@@ -176,6 +176,10 @@
 - 本次依据。The local byte digest matches the official v1. The proof slices and the consumed Fang–Wang arXiv:2608.27908v1 Theorem 1 interface were checked. The verified statement is the scope of the installed reference.
 - 相关技能。[probability-boolean-fourier-invariance](../../../probability-boolean-fourier-invariance/SKILL.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。probability-boolean-fourier-invariance@29cb2edcf724c2239be90621c306301dc8090834e534d94d800c828035776bae。
+- 处置依据。实物 arXiv:2610.07526v1（2026-10-05，8 页）SHA-256 重算一致；无正式发表件，重读 p.1--4 的 Theorem 1、Theorem 2 及 a1+a2 的两区间证明接口，包含对 Fang--Wang Theorem 1 的 high-sum 依赖。以 SymPy 穷举四个符号精确核对等号向量 (1,1,1,1)/2：E|sum a_j eps_j|=3/4，且 1/sqrt(2)+((2-sqrt(2))^(3/2)/8)*sqrt(2-sqrt(2))=3/4。只记录该单位、降序、非负实标量 Rademacher 定理及 same-radius 两坐标轨道；并未独立认证全体 n 的预印本证明，也不转移为 Boolean/Fourier 不变性结论。
+
 ### R053 · Local Characteristics, Entropy and Limit Theorems for Spanning Trees and Domino Tilings Via Transfer-Impedances
 
 - 原件。Robert Burton and Robin Pemantle, Annals of Probability 21(3) (1993), 1329–1371, DOI 10.1214/aop/1176989120. 本机版本。44-page JSTOR journal scan; its front matter identifies the 1993 Annals publication. SHA-256 650dd997fb187adfaf5ed0363f0b90b2f80258ded950904ba739ab045b37bdfe。 [主来源](https://doi.org/10.1214/aop/1176989120)
@@ -281,6 +285,10 @@
 - 本次依据。The exact local v2 and the consumed proof were checked. The threshold check uses the internal Lemma 2.1, the finite progression decomposition and the source's direct converse. The implementation verifies the count and the primitive integer total independently. The separate Theorem 1.2 gives an existential structure statement.
 - 相关技能。[math-additive-structure-certificates](../../../math-additive-structure-certificates/SKILL.md)。
 - 复核记录。2026-12-01T18:29:42+08:00。adopted-local。component。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-additive-structure-certificates@b7fe4d0381ed467f9bbd97513d3ec9a703563fed0b79f5b746974c69a983847e。
+- 处置依据。实物 arXiv:2605.05498v2（24 页）SHA-256 重算一致；重读 p.2 Theorem 1.1 与 pp.4--6 Lemma 2.1/其使用：n>=4、0<=M<=n-4、正且互异的集合与空和约定是必要条件。精确重放正例 [1/6,1/3,1/2,2/3]：primitive weights=(1,2,3,4)，total=10，support=11、exceptions=0，M=0 的支持阈值和 primitive total 阈值均通过。只采纳有限正有理输入的枚举/near-minimum gate；不以该程序代替定理的一般逆向证明或 Theorem 1.2 的存在性结构结论。
 
 ### R105 · A Natural Extension of the BK Inequality
 
@@ -485,6 +493,10 @@
 - 本次依据。The exact v1 hash and proof locator were checked. The finite certificate rederives the boundary-copy and contact idea with reciprocal conductance and an outward upper bound. That convention requires a minimum, whereas the proof on PDF p. 13 prints a maximum. Theorem 4.4's geometry and full-edge sign remain outside the adopted derivation.
 - 相关技能。[probability-planar-isoperimetry](../../../probability-planar-isoperimetry/SKILL.md)。 [本地检验方法](../../../probability-planar-isoperimetry/references/discrete-neumann-boundary-gluing.md)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。probability-planar-isoperimetry@f34a508b9bd62d38ba26f337afec80e91d4cd8fd6957a4301f1b9c51405e863f。
+- 处置依据。实物 arXiv:2012.11039v1（20 Dec 2020，35 页）SHA-256 重算一致；未确认正式刊本。重读 pp.12--13 的 component flux condition (2.7)、外部接触 (2.9) 与 Lemma 2.5 的 glued-value 段落；原 p.13 写 max，而采用的正向外差/上界约定要求 min。精确重放 shared-exterior：component source=boundary flux=2，internal Laplacian=(-1,1)，glued y=0，唯一 contact 为 x2--y。仅采纳这一定义明确的有限有理 Neumann splitting/gluing；Theorem 4.4 的几何与全边符号问题仍未采用。
+
 ### R093 · Seed Thresholds and Degree Variance in Heterogeneous Bootstrap Percolation with Growing Degrees
 
 - 原件。Preprint; no journal publication identified. 本机版本。arXiv:2610.04420v2, revised 17 Oct 2026; 27 pages. SHA-256 c25a308a16b1dee712a323b27065c06ecfb3f8bceddd597ea862e9eb303f80d9。 [主来源](https://arxiv.org/abs/2610.04420)
@@ -630,6 +642,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-00ae0a2d6b34a69f。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，21 页；PDF 首页明确为 Keehan--Royset, Journal of Convex Analysis 33 (2026) no.1&2, 393--413，接收日期 2025-06-09，DOI 10.68381/jca33024。按正式发表文献策略仅核对版本与引用，未将本次作为 Bellman 定理重证。
+
 ### R014 · Stability analysis for stochastic programs
 
 - 原件。Werner Romisch and Rudiger Schultz, Annals of Operations Research 30 (1991), 241-266, DOI 10.1007/BF02204819. 本机版本。Author-hosted complete 26-page article copy matching the printed journal pagination; local SHA-256 was recomputed and matches. SHA-256 134af3ee81a8f99a3821c009c0f07190d9540d30f55668d91af018418ace9479。 [主来源](https://doi.org/10.1007/BF02204819)
@@ -639,6 +655,10 @@
 - 本次依据。The installed source card records a complete 26-page read, independent R03 acceptance, and a scoped current use of Theorem 2.7. It also records the separately held flaw in the weak-law interface.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-134af3ee81a8f99a。上述复核范围以本机实际版本和现行入口为准。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算 author-hosted 26 页原件哈希一致；首页给出 Römisch--Schultz, Annals of Operations Research 30 (1991), 241–266，DOI 10.1007/BF02204819。按正式发表文献策略，本次仅核对版本/引文，不将 author copy 与任何别版逐字节等同，也不重做 Theorem 2.7 的证明。现行路由仍应只在完整 recourse、dual feasibility、凸二次/多面体、局部强凸及有界解集条件下使用其局部 W1 的对称 Hausdorff 构件；Remark 3.11 的 weak-neighborhood 转移不在本收据范围。
 
 ### R016 · On the Rate of Convergence of Optimal Solutions of Monte Carlo Approximations of Stochastic Programs
 
@@ -650,6 +670,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-1871fd51f2883c5a。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，17 页。实际采用的是 Shapiro--Homem-de-Mello 1999 institutional e-print；正式引用为 SIAM J. Optim. 11(1) (2000), 70--86, DOI 10.1137/S1052623498349541，未主张两版本逐字等同。实读页5--6 Theorem 2.1（线性 sharpness 下最终精确识别）及页9--12 Theorem 3.1 的 LDP/log-rate 证明；范围限固定 iid、凸损失、全局线性 sharpness 和给定方向导数界，不写成有限 N 指数界或非唯一扩张。
+
 ### R018 · Epi-Convergence of Expectation Functions under Varying Measures and Integrands
 
 - 原件。Eugene A. Feinberg, Pavlo O. Kasyanov, and Johannes O. Royset, Journal of Convex Analysis 30(3) (2023), 917–936, doi:10.68381/jca30043. 本机版本。Journal layout, 20 physical pages. SHA-256 1e85c444f5892b5430909014496673020a000d158fd25891af07dd79da5bf910。 [主来源](https://doi.org/10.68381/jca30043)
@@ -659,6 +683,10 @@
 - 本次依据。The SHA matches the read-only T PDF and the installed source-use ledger binds this exact journal file. The accepted route restricts use to the reviewed Theorems 3.3/3.7 interface; it excludes fixed-x replacement and any automatic equicoercivity, attainment, or optimizer-law conclusion.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-1e85c444f5892b54。上述复核范围以本机实际版本和现行入口为准。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算期刊版 20 页 PDF 哈希一致；首页确认 Feinberg--Kasyanov--Royset, Journal of Convex Analysis 30(3) (2023), 917–936，DOI 10.68381/jca30043。正式发表版本本次仅核对引文/版本，不复核定理证明。既有路由的实际边界不变：Theorems 3.3/3.7 仍需 joint lower/upper semiconvergence 与正负尾条件；不能把 Theorem 3.2 的 dense-set recovery 或 p.8 fixed-x shortcut 重新启用。
 
 ### R021 · Variational Analysis
 
@@ -670,6 +698,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-24fb23c38a92f34b。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，743 页；首页标明 Rockafellar--Wets《Variational Analysis》1997、第二印 2004、第三印 2009。规范书目为 Springer 1998，DOI 10.1007/978-3-642-02431-3；按正式专著策略仅核对本机印次及引用，不将本次扩张为全书定理审核。
+
 ### R027 · Epiconvergence of Relaxed Stochastic Optimization Problems
 
 - 原件。Vincent Leclère, Operations Research Letters 47(6) (2019), 553–559, doi:10.1016/j.orl.2019.09.014. 本机版本。Journal-layout PDF, 7 physical pages. SHA-256 316e081a715ea4279dde4b2afb98edc869f681e39130d74c246a48496dd8393e。 [主来源](https://doi.org/10.1016/j.orl.2019.09.014)
@@ -679,6 +711,10 @@
 - 本次依据。SHA matches the T PDF and the installed ledger binds the exact seven-page journal layout. The reviewed callable route requires actual strong-Lp continuity, Kudo convergence to the full field, and a CE-stable constraint (the recorded C={0} case); it excludes changing laws, automatic compactness/selection, and the rejected risk/Holder branches.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-316e081a715ea427。上述复核范围以本机实际版本和现行入口为准。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算 7 页期刊排版原件哈希一致；首页确认 Vincent Leclère, Operations Research Letters 47 (2019), 553–559，DOI 10.1016/j.orl.2019.09.014。按正式发表文献策略仅作版本/引文复核。现行有限使用仍限固定概率空间、Kudo 收敛到全 sigma-field、J/Theta 的实际强 Lp 连续性和 C={0}；Corollary 4 还需给定收敛的 vanishing-error approximate minimizer 子列，不能推入紧性或自动最优解收敛。
 
 ### R037 · Convergence of values in optimal stopping and convergence of optimal stopping times
 
@@ -690,6 +726,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-439fa43e82d84ab0。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，22 页；首页明确 Coquet--Toldo, Electronic Journal of Probability 12 (2007), Paper 8, 207--228，DOI 10.1214/EJP.v12-288。按正式发表文献策略仅复核版本/引文，不重新认证停止时间闭包或其既有排除项。
+
 ### R047 · Geometry of distribution-constrained optimal stopping problems
 
 - 原件。Mathias Beiglböck, Manu Eder, Christiane Elgert, and Uwe Schmock, Probability Theory and Related Fields 172 (2018), 71–101, DOI 10.1007/s00440-017-0805-x. 本机版本。31-page published journal-layout PDF; online publication 18 January 2018. SHA-256 571add94ea6a99cdf005e456d7351a203446101921882908d601c51704676d84。 [主来源](https://doi.org/10.1007/s00440-017-0805-x)
@@ -699,6 +739,10 @@
 - 本次依据。Rehashed exact T PDF; installed accepted-source record EXSRC-571add94ea6a99cd identifies this same hash as a complete-paper read and limits the callable claims to G07.03/G07.05.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-571add94ea6a99cd。上述复核范围以本机实际版本和现行入口为准。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算 31 页出版 PDF 哈希一致；首页确认 Beiglböck--Eder--Elgert--Schmock, Probability Theory and Related Fields 172 (2018), 71–101，DOI 10.1007/s00440-017-0805-x，online 2018-01-18。正式版本次只核对引文/版本，不重做随机停止论证。现行路由只保留固定 target law 下的 RST 紧性/闭性与 lsc 存在性，以及另行推导的 changing-target liminf；不由此导出 varying-law recovery 或 value continuity。
 
 ### R050 · Scenario Reduction in Stochastic Programming: An Approach Using Probability Metrics
 
@@ -710,6 +754,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-61c11563b130a5f2。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，19 页；首页明确 Dupačová--Gröwe-Kuska--Römisch, Mathematical Programming 95 (2003), 493--511，DOI 10.1007/s10107-002-0331-0，线上发表 2003-02-14。按正式发表文献策略仅复核版本/引文，不重证场景缩减界。
+
 ### R056 · Consistency of Minimizers and the SLLN for Stochastic Programs
 
 - 原件。Zvi Artstein and Roger J-B Wets, Journal of Convex Analysis 2(1/2) (1995), 1–17, DOI 10.68381/jca02001. 本机版本。18 physical pages: printed article pp. 1–17 plus final blank publisher placeholder. SHA-256 6ddbfe0d3069a8cc2a27c514d2fe635a655ebc019b0c787559eabf7aa0756e47。 [主来源](https://doi.org/10.68381/jca02001)
@@ -719,6 +767,10 @@
 - 本次依据。Exact T hash matches accepted source EXSRC-6ddbfe0d3069a8cc, a complete-paper read limited to G07.01.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-6ddbfe0d3069a8cc。上述复核范围以本机实际版本和现行入口为准。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算 18 页原件哈希一致；首页确认 Artstein--Wets, Journal of Convex Analysis 2(1/2) (1995), 1–17，DOI 10.68381/jca02001。按正式发表文献策略，本次只核对版本/引文。固定-law iid epi-SLLN 与 compact-X 的单个 finite-cost population epsilon-minimizer 缺口仍是既有的狭窄接口；不重新认证全局 benchmark、非紧 X 或被排除的 Theorem 4.3/Proposition 4.4 分支。
 
 ### R058 · Epi-convergence of Sample Averages of a Random Lower Semi-continuous Functional Generated by a Markov Chain and Application to Stochastic Optimization
 
@@ -730,6 +782,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-74af39d4fa222630。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，20 页。Sur--Birge Optimization Online MOR-2020-092 (2020)，无正式版/DOI 断言。实读页12--14：Theorem 3.2、Corollary 3.1 及最小化应用；本路由仅取固定 positive-Harris 链、紧 X、全状态共同确定 Lipschitz 损失和 L1(pi) 基准截面的加强有限网格专门化。明确不核准原文宽泛随机 l.s.c.、CLT、速率或约束恢复分支。
+
 ### R064 · The Sample Average Approximation Method for Stochastic Discrete Optimization
 
 - 原件。Anton J. Kleywegt, Alexander Shapiro, and Tito Homem-de-Mello, SIAM Journal on Optimization 12(2) (2002), 479–502, DOI 10.1137/S1052623499363220. 本机版本。24-page author-hosted preprint revised October 2000; the publisher text was not compared. SHA-256 85f146086206c9fb6341f1042b06affe6425fcfa449d450e1858b91b68641203。 [主来源](https://doi.org/10.1137/S1052623499363220)
@@ -739,6 +795,10 @@
 - 本次依据。SHA-256 recomputed. The installed source card records a complete source read and a reviewed, theorem-located finite-set SAA route; broad asymptotic and post-selection extensions are expressly excluded.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-85f146086206c9fb。上述复核范围以本机实际版本和现行入口为准。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算 24 页 2000-10 修订 preprint 哈希一致；本机不是 SIAM J. Optim. 12(2) (2002), 479–502, DOI 10.1137/S1052623499363220 的逐字节核对版本。实际读取物理 p.3 Proposition 2.1 与 pp.5–6 (2.9)–(2.16)/Proposition 2.2：固定有限 S、同一样本 paired difference、0<=delta<=epsilon 的 Chernoff 加有限并集界。SymPy 1.14.0 精确重放两行动作 Bernoulli 例，t*=log(3)/2、MGF minimum=sqrt(3)/2，并对 N=1,…,30 全部验证 exact failure <= (sqrt(3)/2)^N。范围只及固定 iid law/有限决策集/正的 paired Cramer rate；不扩展到增长集合、变 law、shrinking gaps、post-selection 或 adaptive stopping。
 
 ### R066 · Stochastic Optimization Problems with Nonlinear Dependence on a Probability Measure via the Wasserstein Metric
 
@@ -750,6 +810,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-8b7a65e79eca8584。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，25 页；首页明确 Kaňková, Journal of Global Optimization 90 (2024), 593--617，DOI 10.1007/s10898-024-01380-6，线上发表 2024-06-20。按正式发表文献策略仅复核版本/引文；不重审已排除的多维边际约化和 p.14 的非有效线性化。
+
 ### R067 · Generic Consistency for Approximate Stochastic Programming and Statistical Problems
 
 - 原件。Christian Hess and Raffaello Seri, SIAM Journal on Optimization 29(1) (2019), 290–317, DOI 10.1137/17M1156769. 本机版本。28-page journal PDF; title page identifies Christian Hess (not the erroneous legacy grant name). SHA-256 8bcdb99e05545919b3a7351a84508b732cc6c104bfa82860f3d2efa02093d94d。 [主来源](https://doi.org/10.1137/17M1156769)
@@ -760,6 +824,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-8bcdb99e05545919。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算 28 页期刊 PDF 哈希一致；首页确认 Christian Hess--Raffaello Seri, SIAM Journal on Optimization 29(1) (2019), 290–317，DOI 10.1137/17M1156769。正式版只作版本/引文复核。当前可用的是派生的 strengthened target-epi-dense recovery：保留 normal-integrand/kernel/A4 条件，却把原文 arbitrary dense A3 加强到 target-epi-dense countable tests（或所有 fixed decisions）；不得恢复原文 literal dense-set recovery 或 Theorem 3.2(b,c) true-objective equalities。
+
 ### R069 · On Quantitative Stability in Infinite-Dimensional Optimization under Uncertainty
 
 - 原件。M. Hoffhues, W. Römisch, and T. M. Surowiec, Optimization Letters 15 (2021), 2733–2756, DOI 10.1007/s11590-021-01707-2. 本机版本。24-page published open-access article, online 28 February 2021. SHA-256 8d0f364ae2b63783082bf68dc352a51f12d40d3f5b58603607aa1f1e7689e683。 [主来源](https://doi.org/10.1007/s11590-021-01707-2)
@@ -769,6 +837,10 @@
 - 本次依据。SHA-256 recomputed. A complete-read source card and accepted bounded method interface exist; it retains the model assumptions and corrects/holds the documented source-local constant issue.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-8d0f364ae2b63783。上述复核范围以本机实际版本和现行入口为准。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-citation-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，24 页；首页明确 Hoffhues--Römisch--Surowiec, Optimization Letters 15 (2021), 2733--2756，DOI 10.1007/s11590-021-01707-2，线上发表 2021-02-28。按正式发表文献策略仅核对版本/引文，不将本次视作无限维稳定性常数重证。
 
 ### R072 · Quantitative Stability in Stochastic Programming: The Method of Probability Metrics
 
@@ -813,6 +885,10 @@
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
 - 旧验收定位。相同 SHA-256 的历史用途收据为 EXSRC-a3818f5c592dbd0c。上述复核范围以本机实际版本和现行入口为准。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。已重算 17 页 2004-02-16 author preprint 哈希一致；其对应 Mathematics of Operations Research 30(1) (2005), 245–256, DOI 10.1287/moor.1040.0114，但未声称版本等同。旧字体无法可靠文本提取，已渲染直接核对物理 pp.7–9：Theorem 2 的 value/argmin 子列门槛，Assumption 1 的 A1 filtration compatibility、A2 s^nu->I in probability、A3 psi^nu->1 in L-infinity，以及 Theorem 5 的 lower compactness/recovery 两侧。精确符号重放 p.14 的局部修正：D/mu+delta 在 delta=1/mu 时为 (D+1)/mu，极限 0。范围限固定 baseline X(P)=L-infinity(P) 的 scenario-tree 嵌入、完整 Assumption 1、first moment、lower compactness 与有界 nonanticipative a.s.-continuous recovery；epi-convergence 本身不提供 compactness、rate 或未给定近似最优子列的 value/optimizer 收敛。
+
 ### R077 · Epi-Consistency of Convex Stochastic Programs
 
 - 原件。Alan J. King and Roger J.-B. Wets, Stochastics and Stochastic Reports 34(1–2) (1991), 83–92, DOI 10.1080/17442509108833676. 本机版本。19-page IIASA Working Paper WP-88-57, July 1988; it predates the 1991 journal article and equivalence has not been established. SHA-256 a4715933d51dfebc8c4b0685ce99ae461ead1dd65e87476502fa6fb2966bfb81。 [主来源](https://pure.iiasa.ac.at/id/eprint/3148/1/WP-88-057.pdf)
@@ -851,6 +927,10 @@
 - 复核记录。2026-12-01T17:08:58+08:00。adopted-local。component。
 - 本次依据。The actual local glyph encoding was bypassed by rendering. Theorem 9 lower proof uses bounded Lipschitz truncations and lower closure, and its recovery invokes Theorem 8's shared-set/tail clipping. Theorem 7's exact optimizer premise matches current use #21.
 - 相关技能。[probability-variational-limits](../../../probability-variational-limits/SKILL.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。probability-variational-limits@e603d63c1d7456146ef968635c57e5c268d01cbbf4fc56806f3c4c431e219f73。
+- 处置依据。实物 SHA-256 重算一致，16 页。实际采用 Pennanen--Koivu 2003-07-25 Stochastic Programming E-Print（DOI 10.18452/8298）；正式引用 Numerische Mathematik 100 (2005), 141--163, DOI 10.1007/s00211-004-0571-4，未主张字节等同。因字体编码损坏，已逐页渲染实读物理页6--8：Theorem 7 的最小值转移、Theorem 8 的共同 K_e/b_e 尾部条件和 Theorem 9 的 e-liminf/recovery 条件。范围限弱收敛期望目标的这些显式条件，不推出等强制、速率或一般变域 Gamma 收敛。
 
 ## 随机过程、更新和排队
 

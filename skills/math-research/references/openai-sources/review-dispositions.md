@@ -819,6 +819,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。scoped-context-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。Rehashed the current manuscript and checked Lemma 2.1, Corollary 2.2, and Proposition 3.1 on physical pp.3-9. The route retains only a finite affine-minimum trapping plateau for a supplied weakly reversible mass-action stoichiometric class. Uniform permanence is not certified by the finite HJB interface.。版本 OpenAI manuscript dated 5 October 2026, 13 physical PDF pages.。页码或卷页 13。 [主来源](https://raw.githubusercontent.com/openai/math/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Uniform-Permanence-in-Weakly-Reversible-Mass-Action-Systems-October-5-2026/permanence.pdf)
 
+- 复核记录。2026-12-02T17:21:19+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T17:21:19+08:00。scoped-context-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## The Margulis–Platonov conjecture over number fields
 
 - 原件。SHA-256 545dc0b02e847a4cc226ba5959a13396f2aa3be2e4f710ca07004a9c1a1a4600。

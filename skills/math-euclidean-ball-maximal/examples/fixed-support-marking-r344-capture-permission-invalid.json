@@ -1,0 +1,7 @@
+{
+  "mode": "fixed-support-marking-lp-r344",
+  "h": "1/2",
+  "atoms": [{"id": "a", "mass": "1"}],
+  "rows": [{"id": "only", "demand": "1", "radius": "1", "captured_atoms": [], "core_atoms": []}],
+  "closed_permissions": {"a": ["only"]}
+}

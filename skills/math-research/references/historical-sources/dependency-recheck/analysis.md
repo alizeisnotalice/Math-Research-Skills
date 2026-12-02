@@ -286,6 +286,10 @@
 - 本次依据。The regular-simplex reduction yields an exact zero-sum l1 extremizer with an explicit equality orbit. The component is finite dimensional and uses exact rational coordinate squares.。定位。Physical pp. 11--12 Cauchy--Minkowski/simplex reduction and p. 13 Proposition 1.4.。全卷 16 页。后续条件。For projection-volume use, provide the simplex normalization and Cauchy--Minkowski factor. A quantitative deficit-to-distance statement remains a separate stability task.。
 - 已采用构件。物理页 11, 12, 13。For a normalized zero-sum coordinate vector, computes the sign-split equality data for the l1 extremizer. It needs a separately supplied projection normalization and gives no quantitative stability estimate. [方法说明](../../../../math-m03-near-extremizer-stability/references/simplex-zero-sum-projection-extremizers.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-m03-near-extremizer-stability@f4b7b06ba62aef582220dade292806766f908c18abce04c5ecc95d7057058400。
+- 处置依据。本机 16 页 PDF 重算 SHA-256 一致；arXiv:2601.18436v1（Christos Pandis，2026-01-26）版本一致。物理页 11--12 给出 Cauchy--Minkowski 化归，页 13 的 Proposition 1.4 给出零和 ℓ¹ 极值。实际运行 d=5,k=2，得到正坐标平方 3/10、负坐标平方 2/15、||a||_1^2=24/5=全局最大值，且 zero_sum=true、||a||_2^2=1。实际核对范围为正则单纯形归一化零和向量的有限维 ℓ¹ 极值和等号轨道；不提供投影体积归一化，也不提供 deficit-to-distance 稳定性估计。。
+
 ## On the Fourier transform of the symmetric decreasing rearrangements
 
 - 原件 7d16bea48a9dfecacffd27f78d08f39a1a8bc3d844c92f0f20c974e13ed665dd。arXiv:0809.0604v1 (3 Sep 2008); the local 20-page PDF hash matches the assigned copy. Its text layer is corrupted, so physical p. 1 was rendered and visually inspected。物理页 1, 2。
@@ -404,6 +408,10 @@
 - 复核记录。2026-11-26T18:11:16+08:00。adopted-local。component。
 - 本次依据。The p=infinity branch is an exact, finite-dimensional deficit certificate conditional only on the projection-volume identity. Its variance proof is fully source-local and adds a narrowly scoped M03 example rather than a generic stability assertion.。定位。Theorem 1(b) (p. 2), projection formula (4) (p. 3), and variance proof (p. 4)。全卷 15 页。后续条件。Caller must supply the central-projection normalization and the p=infinity Cauchy projection identity; the finite-p branches are not adopted.。
 - 已采用构件。物理页 2, 3, 4。An exact p=infinity central-hyperplane-projection deficit conditional on the stated projection-volume identity and normalized ordered nonnegative normal; it is not a general M03 stability theorem. [方法说明](../../../../math-m03-near-extremizer-stability/references/wave7-historical-01-linf-projection-deficit.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-m03-near-extremizer-stability@f4b7b06ba62aef582220dade292806766f908c18abce04c5ecc95d7057058400。
+- 处置依据。实物 SHA-256 重算一致，15 页。Jakimiuk, arXiv:2608.21787v1（2026-08-22）：实读 Theorem 1(b) 页2、Cauchy 投影公式(4)页3及方差证明页4。精确重放 a=(4/5,3/5) 得 pair_sum=2/25、下界=1/100（另均匀四维例为0）。仅在调用方已给中心投影归一化时采用 p=infinity deficit，不称为一般 M03 稳定性结论。
 
 ## Sunrise strategy for the continuity of maximal operators
 

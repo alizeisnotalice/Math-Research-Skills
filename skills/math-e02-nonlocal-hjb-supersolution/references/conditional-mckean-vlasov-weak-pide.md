@@ -35,5 +35,5 @@ Do not infer a density equation, absolute continuity, a viscosity comparison the
 
 ## Provenance
 
-- N. Agram, B. Øksendal and A. Proske, *Stochastic Fokker--Planck PIDE for conditional McKean--Vlasov jump diffusions and applications to optimal control*, arXiv:2110.02193v4 (2023), Theorem 3.3 and proof, physical pp. 7--11; uniqueness discussion p. 12.
+- N. Agram and B. Øksendal, *Stochastic Fokker--Planck PIDE for conditional McKean--Vlasov jump diffusions and applications to optimal control*, arXiv:2110.02193v4 (2023), Theorem 3.3 and proof, physical pp. 7--11; uniqueness discussion p. 12.
 - Primary record: <https://arxiv.org/abs/2110.02193>.

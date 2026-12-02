@@ -16,12 +16,20 @@
 - 已采用构件。Source claim is recorded only: Borel-space extreme finite occupation measures/deterministic stationary strategies and a constrained J+1 result have broader hypotheses. This component independently derives and checks only finite exact-rational supplied-policy flow/transience certificates; no global theorem is adopted。 [math-e01-occupation-measure-flow-lp](../../../math-e01-occupation-measure-flow-lp/references/finite-cemetery-occupation.md)
 - 采用范围。arXiv:2307.03158v1。物理页 arXiv v1 HTML §§1–5 and §7 appendix; read model, Theorems 1–2, Lemma 2 balance equation (10), proof of Theorem 1, and opening reduction of proof of Theorem 2。 [主来源](https://arxiv.org/abs/2307.03158v1)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。实物 arXiv:2307.03158v1（25 页）SHA-256 重算一致；重读 p.4--7 的 cemetery MDP、occupation measure 与平衡式 (6)，p.11--13 的 Lemma 2 平衡式 (10) 证明，均是 Borel/有限占用测度语境。精确重放 finite-cemetery-proper：每个可达态有正概率至 cemetery 路径、流残差为空、吸收质量 1、start/middle 访问数为 2/1。仅采纳给定有限有理策略的流与暂留证书，不采纳极点、确定平稳表示或 J+1 结论。
+
 ## Approximations of Countably-Infinite Linear Programs over Bounded Measure Spaces
 
 - 原件 SHA-256 `92b542665234ed99a83af24bd903a18980895207ca6d1f3e26fc09c10e6dae13`。物理页 direct local SHA-256 and PDFKit read: 353166 bytes, 22 pages; Assumption 2.2 p.4, L_r pp.8--9, Theorem 3.5 p.10, Theorem 4.1 p.12。
 - 复核记录。2026-12-01T11:59:34+08:00。adopted-local。component。
 - 已采用构件。adopted only as a conditional outer-truncation lower certificate; it neither verifies omitted-state assumptions nor produces an infinite feasible point, global upper bound, or Theorem 4.1 minimal-point certificate。 [math-e01-occupation-measure-flow-lp](../../../math-e01-occupation-measure-flow-lp/references/cilp-outer-truncation.md)
 - 采用范围。arXiv:1810.03658v3 (2020-12-01); SIAM Journal on Optimization 31 (2021), 604--625, DOI 10.1137/19M1268847。物理页 direct local SHA-256 and PDFKit read: 353166 bytes, 22 pages; Assumption 2.2 p.4, L_r pp.8--9, Theorem 3.5 p.10, Theorem 4.1 p.12。 [主来源](https://arxiv.org/abs/1810.03658v3)
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-e01-occupation-measure-flow-lp@c3a968643a92985be8e465c10f6e7622a5e677827810c2242c5041b62f0eb6ec。
+- 处置依据。实物 arXiv:1810.03658v3（2020-12-01，22 页）SHA-256 重算一致；正式发表版本仅核对 SIAM J. Optim. 31 (2021) 604--625、DOI 10.1137/19M1268847。重读 p.4 Assumption 2.2，pp.8--10 的 L_r 外截断及尾界，p.12 的 minimal-point 额外条件。精确重放 accepted outer-truncation 得 finite dual lower bound=1、tail error=1、global lower bound=0；仅在显式声明全局 Assumption 2.2/尾界时采纳下界，不给无限可行点、上界或 Theorem 4.1 结论。
 
 ## Exact solutions to linear programming problems
 

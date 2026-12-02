@@ -1,0 +1,19 @@
+{
+  "mode": "fixed-support-marking-lp-r344",
+  "h": "1/2",
+  "atoms": [
+    {"id": "common", "mass": "1"},
+    {"id": "left-private", "mass": "1/2"},
+    {"id": "right-private", "mass": "1/2"}
+  ],
+  "rows": [
+    {"id": "left", "demand": "5/4", "radius": "1", "captured_atoms": ["common", "left-private"], "core_atoms": ["common"]},
+    {"id": "right", "demand": "5/4", "radius": "1", "captured_atoms": ["common", "right-private"], "core_atoms": ["common"]}
+  ],
+  "closed_permissions": {"common": ["left", "right"], "left-private": ["left"], "right-private": ["right"]},
+  "primal_mark": {
+    "left": {"common": "1", "left-private": "2/3", "right-private": "0"},
+    "right": {"common": "1", "left-private": "0", "right-private": "2/3"}
+  },
+  "enumerate_all_closed_submodes": true
+}

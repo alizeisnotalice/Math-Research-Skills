@@ -162,6 +162,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。The reread work gives a common-noise measure-valued stochastic HJB viscosity framework with Brownian generators and a special test class. It cannot be identified with E02's finite-dimensional nonlocal Lévy HJB contract.。版本 Cheung–Possamaï–Tan, arXiv:2310.14446v1 (2023).。页码或卷页 41。 [主来源](https://arxiv.org/abs/2310.14446)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## A zero-one law for swap-invariant events in uniform spanning forests
 
 - 原件 9a743a44e1ee84a5adb0a50edf45ec38484a4f410aef1c112e170e3b0eecfa8c。arXiv:2610.00938v1, local PDF dated 2 October 2026。物理页 1, 3, 4, 5, 6, 7。
@@ -787,6 +791,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。The active preprint's stated deterministic stationary discounted semi-discrete policy iteration was reread at the fixed-policy contraction and vanishing-viscosity results. It requires positive discount, bounded Lipschitz data, artificial viscosity and exact policy evaluation, and does not validate E02's stochastic nonlocal supersolution interface.。版本 Archived arXiv:2604.10191v2 (2026).。页码或卷页 32。 [主来源](https://arxiv.org/abs/2604.10191)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## Probability Distributions on Cladograms
 
 - 原件 e100126d88b6abadd23d3060ef4ba6a2adbddadfc14aa0d8813436115fc94272。local 20-page PDF has encoding-corrupted extraction; its physical p. 1 was inspected but is not legible as theorem evidence。物理页 1。
@@ -851,6 +859,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。adjacent。context。
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。The source concerns the intervention obstacle and comparison definition for first-order impulse-control QVIs. It does not supply the nonlocal Levy-HJB transfer required by E02.。版本 Zhou--Feng--Yong, arXiv:2010.12738v2. no formal version found in the checked primary record.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2010.12738)
+
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
 
 ## Saddlepoint Approximation to the Distribution of the Absorption Time of the Diffusion under Resetting and Reflection
 
@@ -1002,6 +1014,10 @@
 - 本次依据。The 32-page local arXiv:2110.02193v4 matches its SHA. Theorem 3.3 derives a conditional weak PIDE by jump Itô calculus, conditioning, and Fourier uniqueness (pp.7-11). The p.7 assertion that every translated measure is absolutely continuous with respect to the original one is false (a translated point mass is singular), but it is unnecessary once the shift is retained only as a pushforward. The source assumes jump-PIDE uniqueness on p.12, so the adopted component excludes uniqueness, density, and general HJB transfer。定位。Physical pp.7-11, (3.3), Theorem 3.3 and proof; p.12 uniqueness discussion; pp.14-15 smooth-feedback HJB boundary。全卷 32 页。后续条件。For a concrete use, supply the SDE, common-noise independence, jump-Itô domain/integrability, conditional stochastic-integral projection, and any required uniqueness or viscosity/comparison theorem。
 - 已采用构件。物理页 7, 8, 9, 10, 11, 12。A conditional weak Fokker--Planck PIDE for caller-supplied jump SDEs with common Brownian noise, bounded C2 test functions, and independently checked Itô/projection/integrability hypotheses. It excludes density, automatic absolute continuity, uniqueness, nonsmooth viscosity, and general HJB transfers. [方法说明](../../../../math-e02-nonlocal-hjb-supersolution/references/conditional-mckean-vlasov-weak-pide.md)。
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。本机 32 页 arXiv:2110.02193v4 PDF 的 SHA-256 已复算为 77a57a12…；物理页 7--11 Theorem 3.3 及页 12 的唯一性说明已重读。来源卡作者由错误的 Agram--Øksendal--Proske 更正为原件与 arXiv 主记录一致的 Nacira Agram、Bernt Øksendal；版本和数学假设未变。实际边界复核：delta_0 经非零平移为 delta_1，与 delta_0 互相奇异，故不采纳原文 p.7 的自动绝对连续性断言。实际核对范围为指定 common-noise 条件 McKean--Vlasov 跳扩散在有界 C2 测试函数下的弱 PIDE；不推出密度、绝对连续性、唯一性或一般 HJB/黏性结论。。
+
 ## Stochastic Optimal Transport and Hamilton-Jacobi-Bellman Equations on the Set of Probability Measures
 
 - 原件 75ba2f40aae19f93af6c626b5f66d361d02fc0c9aafef10da598e22a000c3f00。arXiv:2306.04283v2 (21 May 2024; local PDF creation date 21 May 2024)。物理页 1, 2, 17, 18, 19, 20, 21, 47, 48。
@@ -1017,6 +1033,10 @@
 - 复核记录。2026-12-01T11:03:19+08:00。citation。citation。
 - 复核处置。2026-12-01T11:03:19+08:00。citation-only。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。Published measure-valued stochastic transport/HJB comparison result on its torus model. the live E02 route does not rely on it as a general nonlocal-HJB theorem.。版本 arXiv:2306.04283v2 (21 May 2024). Ann. Inst. H. Poincaré Anal. Non Linéaire 42 (2025), no. 6, 1543–1600。页码或卷页 52。 [主来源](https://doi.org/10.4171/AIHPC/138)
+
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
 
 ## T-product Tensor Expander Chernoff Bound
 
@@ -1054,6 +1074,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。The checked preprint proves a narrowly reusable post-Zvonkin error ledger: it separates the compensated jump-martingale freezing term W8 from the deterministic nonlocal compensator freezing term W9 and derives their distinct conditional rates。定位。Physical pp. 62--64, Lemmas 8.4--8.5; pp. 65--66, Proposition 8.6; pp. 67--69, Proposition 8.7 and closure setup。全卷 83 页。后续条件。A caller must certify all H_gsigma, cH_gsigma and H_b conditions, the compensated-Poisson maximal inequality, nonlocal increment and Euler Krylov/increment estimates, plus the stochastic-Gronwall integrability gate。
 - 已采用构件。物理页 62, 63, 64, 65, 66, 67, 68, 69。For a caller-certified source-style tamed Lévy Euler model, keep compensated martingale freezing W8 and nonlocal compensator freezing W9 as separate error-budget entries. This is not a general SDE convergence theorem. [方法说明](../../../../math-j04-jump-compensation-fubini-exit-settlement/references/tamed-levy-euler-freezing-ledger.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。math-j04-jump-compensation-fubini-exit-settlement@c670d48aec336313799f659b000a155de2838aa001a6c68a5df99cff7d9ffde5。
+- 处置依据。本机 83 页 PDF 重哈希相符，metadata 为 arXiv:2607.18862v1（2026-07-21，未见正式刊版）。实际阅读页62–69：Lemma 8.4 是预测被积量的 compensated-Poisson 界，pp.65–66 Proposition 8.6 定义 W8/W9，p.67 Proposition 8.7 在 H_gsigma、cH_gsigma、H_b 和显示的 Γ 可积条件下分别给 W8/W9 的不同幂率，pp.68–69 分别使用 martingale 与 nonlocal/Krylov 输入，p.69 的 Gronwall closure 还要求额外指数可积性。J04 的已采用 ledger 与此一致。J04 无 scripts 目录且仅有 Markdown 正/负案例，故不存在可复跑的有限 layout；未伪造数值复算。
 
 ## The Accessibility of Convex Bodies and Derandomization of the Hit and Run Algorithm
 
@@ -1175,6 +1199,10 @@
 - 复核处置。2026-12-01T11:03:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@bb5609b9fe5b6da961c2c61d44def8b2e296c9b6142d4f6b9dae1a7bfd41ee8d。
 - 处置依据。The deterministic differential-game proposal avoids HJB equations and imports its large-deviation assertion from another reference. It supplies neither the nonlocal HJB comparison step nor a checked proof of that external claim.。版本 arXiv:0901.1383v2, 31 Jan 2009. archive copy 65 pages.。页码或卷页 65。 [主来源](https://arxiv.org/abs/0901.1383)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。更正条件弱 PIDE 来源的作者，保留条件测度项与正则性输入。此条沿用该来源既有版本、定位及数学用途。
+
 ## The Unfair 0-1 Polynomial Problem and High-Degree Trinomials
 
 - 原件 7390a9720609c1263ed89b01c2e392d4e7e3f33b7f6a940455723e92cf23a268。local arXiv:2608.19173v2 (1 Sep 2026), 53 physical pages。物理页 1, 3, 5, 6, 7, 46, 47, 48, 49, 50, 51, 52, 53。
@@ -1262,6 +1290,10 @@
 - 复核记录。2026-11-26T20:08:24+08:00。adopted-local。component。
 - 本次依据。Although the source's global uniqueness proof has an unresolved L2-to-L-infinity gap, its Appendix-B polynomial Lyapunov generator estimate is an independent conditional calculation and can be used without that invalid upgrade。定位。Physical pp. 4--5, finite-intensity jump model and Assumption 2.1; p. 29, Lemma 5.13 and its Taylor-remainder proof。全卷 31 页。后续条件。For use, certify the compensated-generator convention, coefficient/control growth bounds and integral of rho^2+rho^p. A comparison or uniqueness application additionally needs an independent valid approximation and comparison argument。
 - 已采用构件。物理页 4, 5, 29。A finite-intensity compensated jump generator with caller-certified growth and rho polynomial moments admits the stated polynomial Lyapunov upper bound. No comparison or uniqueness conclusion is adopted. [方法说明](../../../../math-e02-nonlocal-hjb-supersolution/references/polynomial-jump-lyapunov-weight.md)。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。statement。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-statement-rechecked。math-e02-nonlocal-hjb-supersolution@1668edb92279a03c012d28afaecbfc914a2f5f951a82e8c631db7e28a1bfa06a。
+- 处置依据。已重算本机 31 页 arXiv:2605.20593v1 哈希一致；PDF 元数据和物理页 1 识别 Liang--Meng、v1，未找到正式版。实际采用的是物理页 4–5 的线性增长/exp(rho) 前提与页 29 附录 B 的 Lemma 5.13：Taylor 余项以 (rho^2+rho^p)(1+|x|^p) 控制，从而只保留 caller 认证的多项式 Lyapunov 上界。该构件不采用比较或唯一性：页 25 与页 29 的 Borel--Cantelli 论证不能把 L2 控制提升为确定性的 L-infinity 本质上确界。
 
 ## Weighted Chernoff Information and Optimal Loss Exponent in Context-Sensitive Hypothesis Testing
 

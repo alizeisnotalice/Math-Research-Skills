@@ -1381,6 +1381,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 36-page extent were recomputed. This applications survey leaves each Lyapunov and moment example with its own hypotheses and provides no generic C03 hierarchy-convergence or extraction rule.。版本 Archived arXiv:1906.07961 (2019). Published in Proceedings of Symposia in Applied Mathematics 77 (2020).。页码或卷页 36。 [主来源](https://arxiv.org/abs/1906.07961)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Explicit Separators for Consecutive Levels of Parrilo’s Sum-of-Squares Hierarchy over the Copositive Cone
 
 - 原件 6ba111b9bb7f139b45c97c39c54ea980007bfbdfdac439f8d48aa18959507d3b。author manuscript, version not displayed on inspected first page。物理页 1, 2。
@@ -1401,6 +1405,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 42-page extent were recomputed. Its explicit rational separators concern consecutive levels of Parrilo's hierarchy in the copositive cone. C03 neither encodes copositive membership nor that witness-matrix hierarchy.。版本 Archived arXiv:2608.27743v1 (2026-08-27), 42 physical pages.。页码或卷页 42。 [主来源](https://arxiv.org/abs/2608.27743v1)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Facial reduction for exact polynomial sum of squares decompositions
 
 - 原件 16abe5892e4a956822689a45d60bd821b7d2f91a17521c12542ea2ac9ab2e5ac。arXiv:1810.04215v1 (2018-10-09)。物理页 1, 2, 4, 6。
@@ -1419,6 +1427,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Published facial-reduction context only: exact reconstruction requires symbolic real-zero and kernel data, which the routed finite C03 interface does not invoke.。版本 Archived arXiv:1810.04215v1 (2018-10-09). published Mathematics of Computation 89(322) (2020), 859–877, DOI 10.1090/mcom/3476.。页码或卷页 19。 [主来源](https://doi.org/10.1090/mcom/3476)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Hermitian Sums of Squares Modulo Hermitian Ideals
 
@@ -1440,6 +1452,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 17-page extent were recomputed. Hermitian SOS modulo the quotient and block-Toeplitz positivity are outside C03's real-polynomial Gram interface.。版本 Archived arXiv:2012.03450v1 (2020-12-07), 17 physical pages.。页码或卷页 17。 [主来源](https://arxiv.org/abs/2012.03450)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Moments, Sums of Squares, and Tropicalization
 
 - 原件 c69301c3bf0d071de396b80a02cabc4fad6420d74a3bd42f1397542c237334b5。2022 article PDF; no arXiv version marker on consulted pages。物理页 1, 2。
@@ -1459,6 +1475,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 38-page extent were recomputed. Tropical moment and pseudomoment cones concern specialized binomial-inequality and Hadamard-closure assumptions not invoked by C03.。版本 Archived arXiv:2203.06291. Published in Journal of the London Mathematical Society 112(4) (2025), e70311, DOI 10.1112/jlms.70311.。页码或卷页 38。 [主来源](https://doi.org/10.1112/jlms.70311)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## On Sum of Squares Representation of Convex Forms and Generalized Cauchy-Schwarz Inequalities
 
@@ -1480,6 +1500,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 24-page extent were recomputed. The SOS result for convex quaternary quartics is fixed-degree and fixed-dimension, with a conditional ternary-sextic extension. it supplies no general C03 rule.。版本 Archived arXiv:1909.07546v1 (2019-09-17), 24 physical pages.。页码或卷页 24。 [主来源](https://arxiv.org/abs/1909.07546)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## On Sums of Squares of k-nomials
 
 - 原件 d3b85a5b315d704a59a7d7f951ed1fbb7314d9f91f74ce744f875dbe2e24b715。arXiv:1912.01371v2 (12 Jan 2021)。物理页 1, 2。
@@ -1500,6 +1524,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Context only: k-nomial/factor-width and SDSOS restrictions are tractable inner approximations, not a general C03 SOS feasibility or moment-recovery procedure. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 does not substitute k-nomial/factor-width or SDSOS inner approximations for its general SOS/moment workflow.。版本 arXiv:1912.01371v2 (2021-01-12)。页码或卷页 28。 [主来源](https://arxiv.org/abs/1912.01371)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Study of the Cone of Sums of Squares Plus Sums of Nonnegative Circuit Forms
 
 - 原件 fdc47fbb31d2f06d82e781cf92b228512f90a9e45e8322bb8cd588250f5f8793。arXiv:2305.14848v2 (2024-12-16)。物理页 1, 2。
@@ -1519,6 +1547,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Context only: SOS+SONC cone geometry concerns a distinct nonnegativity cone. its nonclosure properties cannot replace C03's SOS/moment hierarchy assumptions. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 does not replace its SOS/moment conditions with the distinct SOS+SONC cone geometry.。版本 arXiv:2305.14848v2 (2024-12-16)。页码或卷页 25。 [主来源](https://arxiv.org/abs/2305.14848)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sum of Squares Decompositions and Rank Bounds for Biquadratic Forms
 
@@ -1548,6 +1580,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 19-page extent recomputed. The prior existing-context classification remains sound: the conic-set SOS generalization is cited scope only, with no new skill claim adopted.。版本 Kapelevich, Coey and Vielma, arXiv:2103.11499v3 (2022-06-11). published version DOI 10.1007/s10107-022-01831-6.。页码或卷页 19。 [主来源](https://arxiv.org/abs/2103.11499)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sums of Squares and Quadratic Persistence on Real Projective Varieties
 
 - 原件 39f6f3c9f81684a08011e86a927dffcc36e9de0c2f8f5591ae9752ac9f51ac37。2019 article PDF; no arXiv version marker on the consulted pages。物理页 1, 2。
@@ -1566,6 +1602,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Context only. Re-read local pp. 1-2: its Pythagoras-number bounds and quadratic-persistence conclusions require the stated real-projective/totally-real/nondegeneracy hypotheses. C03 has no projective-variety component and no operational claim based on this source. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no real-projective-variety/Pythagoras-number operation and imports no conclusion from this source.。版本 Local arXiv:1902.02754v2 (2020-04-14. 33 physical pages), G. Blekherman, R. Sinn, G. G. Smith, M. Velasco, Sums of squares and quadratic persistence on real projective varieties, Journal of the European Mathematical Society 24 (2022), 925-965, doi:10.4171/JEMS/1108.。页码或卷页 33。 [主来源](https://doi.org/10.4171/JEMS/1108)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sums of Squares in Macaulay2
 
@@ -1587,6 +1627,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 8-page extent were recomputed. The published package paper concerns Macaulay2, SDP-backed Gram matrices and rationalization workflow. C03 has no Macaulay2 or package-specific dependency.。版本 Archived arXiv:1812.05475v2 (2020-01-12). Published in Journal of Software for Algebra and Geometry 10 (2020), 17-24, DOI 10.2140/jsag.2020.10.17.。页码或卷页 8。 [主来源](https://doi.org/10.2140/jsag.2020.10.17)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sums of Squares in Polynomial Time
 
 - 原件 3ed63c5366958e6869a801012d374988572684ce6ab14dc3ffe94d8ef0602348。arXiv:2606.25118v1 (23 Jun 2026)。物理页 1, 2, 10, 11, 12。
@@ -1606,6 +1650,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 15-page extent recomputed. The prior existing-context classification remains sound: weak SOS-cone membership is cited scope, with no new route or implementation adopted.。版本 Gärtner, Magron and Vallentin, arXiv:2606.25118v1 (2026-06-23).。页码或卷页 15。 [主来源](https://arxiv.org/abs/2606.25118)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sums of Squares on the Hypercube
 
@@ -1627,6 +1675,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 13-page extent recomputed. The prior existing-context classification remains sound: hypercube rational-SOS degree bounds provide cited contextual scope, without a changed skill route.。版本 Blekherman, Gouveia and Pfeiffer, arXiv:1402.4199v1 (2014-02-18).。页码或卷页 13。 [主来源](https://arxiv.org/abs/1402.4199)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sums of Squares: A Real Projective Story
 
 - 原件 c094abf5ecebdbb2b6cc682be22cc12a60a0a1101b59fe5c00129e53aeec7ffd。2021 expository article PDF; no arXiv version marker on consulted pages。物理页 1, 2。
@@ -1647,6 +1699,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 13-page extent recomputed. The prior existing-context classification remains sound: the real-projective SOS exposition is cited contextual material, not an adopted proof or algorithm.。版本 Blekherman, Sinn, Smith and Velasco, arXiv:2101.05773v1 (2021).。页码或卷页 13。 [主来源](https://arxiv.org/abs/2101.05773)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## The structure of Gram matrices of sum of squares polynomials with restricted harmonic support
 
 - 原件 6af7fb337b2164fc5e0252f5c3b4294474733a77e58d6d8d40cac554f6d84068。arXiv:2407.20200v1 (2024-07-29)。物理页 1, 2, 3。
@@ -1666,6 +1722,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。SO(2)-invariant harmonic-support/SL(2) Gram-structure context only. C03 has no corresponding representation-theoretic input.。版本 Archived arXiv:2407.20200v1 (2024-07-29).。页码或卷页 11。 [主来源](https://arxiv.org/abs/2407.20200v1)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Adapting Branching and Queuing for Multi-objective Branch and Bound
 
@@ -2267,6 +2327,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as DOT and SOCP implementation context. The finite rational LP certificate does not derive a workflow rule from this source.。版本 arXiv:2505.05424v3 [math.OC], 20 May 2026. Published as Mathematical Programming Computation (2026), DOI 10.1007/s12532-026-00329-y.。页码或卷页 28。 [主来源](https://arxiv.org/abs/2505.05424)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Fix and Bound: An Efficient Approach for Solving Large-scale Quadratic Programming Problems with Box Constraints
 
 - 原件 d0be0641c39ba52fbb7e8416d35a9fed453cbc15bbd7a351e476e575221bae5b。2022 manuscript。物理页 1, 2。
@@ -2282,6 +2346,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Context-only BoxQP branch-and-bound record. Its SDP bounds, cuts, and variable fixing remain specific to box-constrained quadratic programs.。版本 arXiv:2211.08911v2 [math.OC], 2 Oct 2024。页码或卷页 31。 [主来源](https://arxiv.org/abs/2211.08911)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Learning to Configure Mathematical Programming Solvers by Mathematical Programming
 
@@ -2299,6 +2367,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as learned solver-configuration context. The exact LP basis certificate verifies supplied primal and dual data. It does not use learned performance relations to establish feasibility or optimality.。版本 Archived 10-page manuscript dated 2024-01-08 matches arXiv:2401.05041v1. Its bibliographic record identifies the 2020 LION proceedings DOI 10.1007/978-3-030-53552-0_34.。页码或卷页 10。 [主来源](https://arxiv.org/abs/2401.05041)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Linear Programming using Limited-Precision Oracles
 
 - 原件 0af5d66d0492bded6b084b47beb059fda53e46ea0241c73c7531aa618e49c154。ZIB Report 19-57; arXiv:1912.12820v1 (30 Dec 2019); title page cites Mathematical Programming DOI 10.1007/s10107-019-01444-6。物理页 1, 2。
@@ -2314,6 +2386,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。citation。citation。
 - 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rehashed local report and reread its bibliographic cover and limited-precision LP-oracle scope. The new exact standard-form certificate neither imports this report's algorithmic guarantee nor changes its citation role.。版本 Gleixner–Steffy, Mathematical Programming 188 (2021), 91–124, DOI 10.1007/s10107-019-01444-6. Local ZIB Report 19-57 and arXiv:1912.12820v1.。页码或卷页 27。 [主来源](https://doi.org/10.1007/s10107-019-01444-6)
+
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Mathematical Program Networks
 
@@ -2331,6 +2407,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Networked multilevel and equilibrium-program modeling is adjacent context. It does not provide a solver-validation workflow or alter the exact LP certificate scope.。版本 arXiv:2404.03767v2, 23 Apr 2024。页码或卷页 33。 [主来源](https://arxiv.org/abs/2404.03767)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## MPAX: Mathematical Programming in JAX
 
 - 原件 9d31fec0cb0a9cea73e3f26bf1c8a29d7e39adceb6a10234b52f182504a7659d。2024 manuscript。物理页 1, 2。
@@ -2346,6 +2426,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as MPAX software context. The finite rational LP certificate does not rely on this preprint.。版本 arXiv:2412.09734v3 [math.OC], 18 Jan 2026.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2412.09734)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## On the Solution Existence and Stability of Polynomial Optimization Problems
 
@@ -2363,6 +2447,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked the previous context scope against the generic rational LP certificate. The source's polynomial-optimization existence and stability results require its stated asymptotic regularity setting. The new standard-form finite LP checker neither implements nor invokes the source's Frank-Wolfe or Eaves-type results.。版本 Archived 16-page preprint is arXiv:1808.06100v6, dated 2021-08-09 on the local PDF.。页码或卷页 16。 [主来源](https://arxiv.org/abs/1808.06100)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Optimal Binning: Mathematical Programming Formulation
 
 - 原件 0b915405d5306c64af4900ba0fe201992d8c051ae0d1f557f40163f0f80e55bf。2022-12-12 manuscript。物理页 1, 2。
@@ -2378,6 +2466,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the supervised-binning convex MIP context. The new exact standard-form LP certificate has no formulation or correctness claim derived from this source.。版本 Archived 22-page manuscript dated 2022-12-12. arXiv:2001.08025 identifies the same title and author.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2001.08025)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Polynomial Mathematical Programs with Equilibrium Constraints and Semidefinite Programming Relaxations
 
@@ -2395,6 +2487,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as polynomial-MPEC SDP-relaxation context. The generic finite standard-form LP verifier contains no MPEC relaxation and adopts no convergence theorem from this source.。版本 Archived 22-page preprint is arXiv:1903.09534v1, dated 2019-03-22 on the local PDF.。页码或卷页 22。 [主来源](https://arxiv.org/abs/1903.09534)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Relaxation Schemes for Mathematical Programs with Switching Constraints
 
 - 原件 d73d3432ebf500e2fcaa9cdfab71573064d04d4df2e65f69df74f377652a5a80。preprint dated 10 Sep 2018。物理页 1, 2。
@@ -2410,6 +2506,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
 - 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Switching-constraint relaxation and its stationarity theory remain a distinct model-specific workflow. The standard-form LP certificate has no transfer to its constraint qualifications.。版本 arXiv:1809.02388v1, 10 Sep 2018。页码或卷页 33。 [主来源](https://arxiv.org/abs/1809.02388)
+
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## SDPNAL+: A Matlab software for semidefinite programming with bound constraints
 
@@ -2427,6 +2527,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the SDP solver and stopping-condition context. The finite exact LP certificate does not validate SDP solver tolerances, residuals, or optimality claims.。版本 Archived 31-page SDPNAL+ version 1.0 manual dated 2018-12-28. arXiv:1710.10604 identifies the same solver manual.。页码或卷页 31。 [主来源](https://arxiv.org/abs/1710.10604)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Software for cut-generating functions in the Gomory--Johnson model and beyond
 
 - 原件 b217c75f12a1659f44aaa8add2330a775b82f81fc204dc74ee2a2e696ac356be。conference-style software paper; no date visible on consulted pp. 1--2。物理页 1, 2。
@@ -2443,6 +2547,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Context-only SageMath cut-generating-function software record for the one-row Gomory--Johnson model. It is not a general LP or MIP proof-certificate dependency.。版本 arXiv:1605.00197v1 [math.OC], 1 May 2016。页码或卷页 8。 [主来源](https://arxiv.org/abs/1605.00197)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## ZERO: Playing Mathematical Programming Games
 
 - 原件 0f95813d22f09fa2300561e7ad5a0b445710e299698d3313ab0789c368e4f996。2021 software paper (PDF title page)。物理页 1, 2。
@@ -2458,6 +2566,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the ZERO toolkit description for reciprocally bilinear games. The generic exact LP certificate does not invoke ZERO, its equilibrium algorithms, or its integer extensions.。版本 Archived 12-page paper matching arXiv:2111.07932 on title and authors.。页码或卷页 12。 [主来源](https://arxiv.org/abs/2111.07932)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## A SAT Encoding to Compute Aperiodic Tiling Rhythmic Canons
 

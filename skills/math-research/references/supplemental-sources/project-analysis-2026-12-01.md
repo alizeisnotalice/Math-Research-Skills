@@ -33,3 +33,7 @@
 - 已采用方法。物理页 1–2 式 (1.1)。给定整区间一致范数上界、代数多项式次数和导数阶数，使用 Chebyshev 极值常数。一般采样点不提供整段范数。 [Markov 兄弟多项式导数界](../../../math-l03-rational-and-interval-certificates/references/polynomial-markov-derivative-bound.md)
 - 复核记录。2026-12-01T16:38:00+08:00。adopted-local。component。
 - 本次依据。核对章节身份、明示常数及使用条件。精确回放了 \(T_3\) 的等号和仿射区间例。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-l03-rational-and-interval-certificates@b11dfaed632590e4c71d49a73d59a3f56c6c7e455faa5d244909f4eca4fd59c0。
+- 处置依据。实物 63 页 PDF SHA-256 重算一致；作为已发表书章，仅核对 Shadrin, Twelve Proofs of the Markov Inequality, Approximation Theory (Marin Drinov, 2004), pp.233--298 的版本/题录与 p.1--2 的式 (1.1)，不重审其十二条证明。精确重放 T3：[-1,1] 上 k=1 上界=9 且 T3'(1)=9；仿射 [2,6] 例上界=9/2 且端点取等。证书仍以外部全区间 uniform-norm premise 为条件，不能由采样点代替。

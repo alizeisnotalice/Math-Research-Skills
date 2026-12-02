@@ -23,6 +23,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - **核对嵌套临界球的重叠。** 用[临界球森林](references/critical-ball-forest.md)验证相交球严格包含、半径间隔和临界质量，再计算二阶重数、填充率与密节点链深。对给定有限原子族可直接定位哪条重叠门槛需要额外证明。
 - **比较不同任务的共享来源。** 保存每个观察任务原来的见证球、实际捕获质量、拟分配的固定来源及其坐标级总负载。扩大后的邻域即使分别来自不交小球，仍可能重复覆盖同一来源。在体积求和前核对[固定来源预算流程](references/source-budget-workflow.md)和[精确原子分配](references/fixed-source-budget.md)。
 - **按共享标记核算邻域。** 原子可按不同份额供各球使用时，用[来源邻域包络](references/source-neighbourhood-witness-budget-r343.md)核对严格开球见证、核外分量的最小包络和第一层代表预算。
+- **寻找同时严格越阈的分数标记。** 可用原子集合、半径和紧核已给定时，用[固定支持模式的原对偶](references/fixed-support-marking-lp-r344.md)核对标记余量与上界，区分一个模式的上界和全模式结论。
 
 - **比较多尺度小团簇的预算。** 已有合格见证、小团簇及其包含关系时，查[小团簇树预算](references/small-cluster-tree-budgets.md)。共享来源跨尺度重复时，查[跨尺度来源打包](references/cross-scale-source-packing.md)，按每个来源的实际质量核对总费用。
 

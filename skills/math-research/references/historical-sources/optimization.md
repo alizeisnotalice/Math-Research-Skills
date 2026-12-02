@@ -696,6 +696,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 30-page extent were recomputed. The formal perfect-graph characterization concerns specified graph polynomials and induced-subgraph quantifiers, not generic moment/SOS feasibility or optimization certificates.。版本 Ahmadi and Dibek, local arXiv:2110.08950v5. Published in SIAM Journal on Applied Algebra and Geometry 7 (2023), 685-715, DOI 10.1137/22M1530410.。页码或卷页 30。 [主来源](https://doi.org/10.1137/22M1530410)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Computation of Sum of Squares Polynomials from Data Points
 
 - 原件 6dda9eb6ba37d6c6547995ca4829dfcd78be9fa586722cf04751e32e4a68c5cb。local manuscript, 2018。物理页 3, 4。
@@ -715,6 +719,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Data-interpolation SOS reconstruction context only. its qualified numerical conclusions are not an installed C03 solver dependency.。版本 Archived arXiv:1812.02444v5 (2020-03-16). published SIAM Journal on Numerical Analysis, DOI 10.1137/19M1273955.。页码或卷页 23。 [主来源](https://doi.org/10.1137/19M1273955)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Disjunctive Sum of Squares
 
@@ -744,6 +752,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Re-read pp. 1-3 and the stated minimal-degree theorem. Its low-rank conclusion assumes a nondegenerate irreducible real projective variety of minimal degree with dense real points. C03 has no projective-variety or minimal-degree route and does not use this theorem. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no projective-minimal-degree interface and imports no low-rank theorem.。版本 Archived arXiv:1606.04387v2 (2017-03-04), 16 physical pages. Published as Blekherman, Plaumann, Sinn and Vinzant, International Mathematics Research Notices 2019(1), 33-54, doi:10.1093/imrn/rnx113.。页码或卷页 16。 [主来源](https://doi.org/10.1093/imrn/rnx113)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Positive Semidefinite and Sum of Squares Biquadratic Polynomials
 
 - 原件 2c37bb1f76571f695475ea033c8f65691b4f6a14b098267e664597df3952a91e。18 July 2025 manuscript, 24 physical pages。物理页 1, 2。
@@ -768,6 +780,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。SOS energy-function approximation application adjacent to C03, not a generic moment/SOS finite certificate.。版本 Adjerid–Borggaard, American Control Conference 2024, DOI 10.23919/ACC60939.2024.10644198.。页码或卷页 8。 [主来源](https://doi.org/10.23919/ACC60939.2024.10644198)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Sum of Squares Basis Pursuit with Linear and Second Order Cone Programming
 
 - 原件 2bb44ceed682d9f2f1db2288fd707f749b91773789bcdb6513fcc6f31311fb57。2015 preprint, 26 physical pages。物理页 1, 2, 7, 8。
@@ -786,6 +802,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 26-page extent recomputed. The prior existing-context classification remains sound: the LP/SOCP DSOS/SDSOS basis-pursuit method is cited SOS context, not a new adopted certificate.。版本 Ahmadi and Hall, arXiv:1510.01597v2 (2015).。页码或卷页 26。 [主来源](https://arxiv.org/abs/1510.01597)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sum of squares certificates for stability of planar, homogeneous, and switched systems
 
@@ -806,6 +826,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 12-page extent were recomputed. The cited SOS Lyapunov converses retain their homogeneous, planar, or switched-system hypotheses and do not give C03 a generic positivity certificate.。版本 Archived local 2017 manuscript. Published in IEEE Transactions on Automatic Control 62(10) (2017), 5269-5274, DOI 10.1109/TAC.2016.2647253.。页码或卷页 12。 [主来源](https://doi.org/10.1109/TAC.2016.2647253)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Sum of Squares Submodularity
 
@@ -831,6 +855,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。citation-only。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Pedagogical SOS overview. retained as bibliographic background, not a primary finite-certificate dependency.。版本 Bach, Cornacchia, Pesce and Piccioli, arXiv:2306.16255 (2023).。页码或卷页 19。 [主来源](https://arxiv.org/abs/2306.16255)
 
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## A new semidefinite programming hierarchy for cycles in binary matroids and cuts in graphs
 
 - 原件 1610c4a501d1f46d910a615f1f590a24b5bdf0667ea95b7ed8d50b43a688c302。arXiv:0907.4518v2, 2010-10-15。物理页 4, 5, 6。
@@ -849,6 +877,10 @@
 - 复核记录。2026-12-01T11:36:25+08:00。existing。context。
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 23-page extent recomputed. The prior existing-context classification is retained: the cited theta-body SDP hierarchy is relevant context only and supplies no new adopted skill theorem.。版本 Gouveia, Laurent, Parrilo and Thomas, arXiv:0907.4518v2 (2010-10-15).。页码或卷页 23。 [主来源](https://arxiv.org/abs/0907.4518)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## A Branch and Bound Algorithm for Multiobjective Optimization Problems Using General Ordering Cones
 
@@ -1278,6 +1310,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the graph-specific sandpile ILP formulation. The finite exact LP certificate does not create a sandpile model, establish recurrence, or transfer its duality result.。版本 Archived 8-page preprint, arXiv:2008.13672v1.。页码或卷页 8。 [主来源](https://arxiv.org/abs/2008.13672)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Enhancing Presolve in Mixed Integer Programming by Combining Probing and Dual Fixing
 
 - 原件 3bf4856c846a0a634e0a356a50ffb92aa94e0e71f80b3ae99f34b1071a2a7b09。Undated manuscript, 15 physical pages; PDF says received/accepted dates will be inserted。物理页 1, 5, 8, 9。
@@ -1302,6 +1338,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as a floating-point SDP solver and benchmark citation. The added finite rational primal-dual-basis verifier does not supply a floating-point stopping guarantee.。版本 arXiv:2207.13862v2, manuscript dated 10 November 2023.。页码或卷页 22。 [主来源](https://arxiv.org/abs/2207.13862)
 
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## L1 penalization of volumetric dose objectives in optimal control
 
 - 原件 ef30187b2b7fea40bc5b8ae8fedc1c8e4224cd7e647b7309eb2e65c77d8bcebc。Local 19-page 2018 manuscript。物理页 1, 2。
@@ -1317,6 +1357,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。adjacent。context。
 - 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。The PDE dose-control formulation and L1 surrogate are adjacent context. The exact finite LP verifier has no PDE state-to-control or threshold transfer.。版本 arXiv:1607.01655, local 19-page manuscript。页码或卷页 19。 [主来源](https://arxiv.org/abs/1607.01655)
+
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Lower Bound for a Polynomial on a Product of Hyperellipsoids Using Geometric Programming
 
@@ -1342,6 +1386,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。citation-only。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as learned MILP branch-and-bound survey and benchmark context. The generic exact LP verifier adds no solver-specific performance or optimality guarantee.。版本 Scavuzzo, Aardal, Lodi and Yorke-Smith, Mathematical Programming 217 (2026), 123–166, DOI 10.1007/s10107-024-02130-y. Local copy is the 32-page preprint.。页码或卷页 32。 [主来源](https://doi.org/10.1007/s10107-024-02130-y)
 
+- 复核记录。2026-12-02T17:21:19+08:00。citation。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。citation-only。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Outer Approximations of Core Points for Integer Programming
 
 - 原件 3971b19fd8672edb6d104fa7c15ac24261e14e965991a717c0c36a6217d96570。2020 research manuscript, 31 physical pages; inspected PDF does not show a publication marker。物理页 1, 3, 12, 18, 21, 22, 24。
@@ -1365,6 +1413,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。dependency。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-method-rechecked。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Actual source of the existing Graver-augmentation interface. The reread retains conformal decomposition, greedy feasible line search, fixed-bimatrix restriction, exact integer data, and separable convex oracle requirements.。版本 arXiv:0911.4191v2 [math.OC], 3 Dec 2009. Mixed Integer Nonlinear Programming (2012), pp. 559--593。页码或卷页 36。 [主来源](https://arxiv.org/abs/0911.4191v2)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。dependency。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-method-rechecked。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## A Predictive Modular Approach to Constraint Satisfaction under Uncertainty, with Application to Glycosylation in Continuous Monoclonal Antibody Biosimilar Production
 

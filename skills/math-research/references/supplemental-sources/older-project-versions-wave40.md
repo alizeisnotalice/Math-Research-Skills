@@ -148,6 +148,10 @@
 - 复核处置。2026-12-01T12:00:24+08:00。version-relation-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Author-format version of the published flat-truncation work. theorem use remains bounded by its actual hypotheses and no fresh proof transfer is certified here.。 [主来源](https://arxiv.org/abs/1106.2384v2)
 
+- 复核记录。2026-12-02T17:21:19+08:00。version-only。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。version-relation-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Certifying Convergence of Lasserre’s Hierarchy via Flat Truncation
 
 - 原件。Jiawang Nie。arXiv:1106.2384v2 ［math.OC］, 6 Aug 2012. 21 physical PDF pages (not arXiv metadata’s 18-page comment)。物理页 21。SHA-256 `fcda904405613e6c018e2d36724c1f2816e618cf45d1a2eaf6e56301070229b2`。
@@ -410,6 +414,10 @@
 - 复核记录。2026-12-01T12:00:24+08:00。version-only。citation。
 - 复核处置。2026-12-01T12:00:24+08:00。version-relation-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Scoped scholarly reference only. extraction/identity does not certify its SOS asymptotics or create a new transfer route.。 [主来源](https://arxiv.org/abs/0901.3786v2)
+
+- 复核记录。2026-12-02T17:21:19+08:00。version-only。citation。
+- 复核处置。2026-12-02T17:21:19+08:00。version-relation-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
 
 ## Relative-Entropy Variational Principle for Semiclassical Gravity with Finite-Resolution Boundaries
 

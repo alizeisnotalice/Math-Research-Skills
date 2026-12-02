@@ -10,6 +10,10 @@
 - 已采用构件。Exact rational M_n-order guard only. With a separately supplied copositivity certificate, Theorem 3.5 gives SPN membership; the guard does not decide COP or construct an SPN decomposition.。 [math-c02-completely-positive-copositive](../../../math-c02-completely-positive-copositive/references/ordered-offdiagonal-copositive-spn.md)
 - [主来源](https://arxiv.org/abs/2605.15970)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c02-completely-positive-copositive@69f1b40c8431010242b28161af38cdae3c37dab6370034364f71188d7678b973。
+- 处置依据。本机 17 页 PDF 重算 SHA-256 一致；arXiv:2605.15970v1（2026-05-15，4 位作者）与索引一致。物理页 5--6 的 Definition/M_n、Lemma 3.6 和 Theorem 3.5 给出 A∈M_n 且 A∈COP_n⇒A∈SPN_n。实际运行 5 维正例，130 次精确比较均通过，输出 verified-M_n-ordering。实际核对范围为精确有限 M_n 非对角元偏序守卫；须另附 copositivity 证书，既不判定 COP，也不构造 SPN 分解。。
+
 ## Some applications of the Menshov–Rademacher theorem
 
 - 原件 SHA-256 `5ed5e46e2f4a6cd3150d3ca8d6915c2f6fd2363b6eae40b01fe2240878cdcde4`。物理页 local preprint 1–10; official download cover + article pp. 861–870。
@@ -45,3 +49,7 @@
 - 复核记录。2026-12-02T16:30:27+08:00。adopted-local。component。
 - 复核处置。2026-12-02T16:30:27+08:00。adopted-component-rechecked。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。正式版 DOI 10.1287/moor.2023.0361，与 2304.12628v5 物理页 19–21 的定理 4.11 对照。重放 k=t=d_G=1、两矩阵秩均为 1、原对偶值均为 0 的给定平坦证书。
+
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。沿用 arXiv:2304.12628v5 定理 4.11 的给定平坦性输入。实际重放 k=t=d_G=1、两矩阵秩均为 1、原对偶值均为 0。

@@ -32,7 +32,7 @@ OpenAI Math 采用现行、未撤回原稿的陈述和显式假设作为默认�
 
 OpenAI 的生成表记录归档分类与版本。[逐篇复核记录](../skills/math-research/references/openai-sources/review-dispositions.md)补充实际用途。来源查找只把与当前表格分类一致的记录作为现行复核。 版本关系已核实的条目保留原有版本分类，并登记版本复核处置。路由哈希覆盖可调用资源。复核记录所在的欧拉常数来源台账和 OpenAI 逐篇台账不进入该哈希，避免登记结果使其自身失效。
 
-已采用构件完成一次可重放复查后，可登记 `adopted-component-rechecked`。保留现有采用分类，写明本次实际核对的命题、构件路径、输入与结果。只给本次运行的技能入口绑定指纹。只有定理论述、版本及适用条件完成复查时，用 `adopted-statement-rechecked` 记录该范围。其他入口沿用各自的复核证据。逐份证据报告以原路由仍在且指纹匹配为当前记录。
+已采用构件完成一次可重放复查后，可登记 `adopted-component-rechecked`。保留现有采用分类，写明本次实际核对的命题、构件路径、输入与结果。只给本次运行的技能入口绑定指纹。只有定理论述、版本及适用条件完成复查时，用 `adopted-statement-rechecked` 记录该范围。对已采用来源只核对了正式版本及引文时，登记 `adopted-citation-rechecked`，原采用记录继续提供历史范围。其他入口沿用各自的复核证据。逐份证据报告以原路由仍在且指纹匹配为当前记录。
 
 ### 核对每份文献的复核证据
 
@@ -43,6 +43,18 @@ python3 -B scripts/audit_literature_evidence.py . --inventory INVENTORY
 ~~~
 
 工具包括已安装、已采用、归档和正常待办状态。按文件身份分别统计源索引、日期、明确处置、采用标记和当前路由绑定。按需给出多个 `--inventory`。追加 `--output PRIVATE_JSON` 可在本机保留逐份证据。盘点报告用于定位现有记录缺口，实际复核仍按来源状态和已用命题进行。现行未撤回的 OpenAI 稿件继续采用原陈述及显式假设，验收实际使用的构件。
+
+### 从本机副本定位实际可读的 PDF
+
+先生成上节的逐份证据 JSON。对已知本机来源目录生成路径及哈希清单，不带 `--namespace`。复核目录与其清单成对传入，可重复使用 `--local-inventory`。
+
+~~~sh
+python3 -B scripts/build_local_literature_worklist.py EVIDENCE PRIVATE_OUTPUT \
+  --local-inventory LOCAL_ROOT LOCAL_INVENTORY \
+  --classification adopted-local --without-current-disposition
+~~~
+
+逐项重算候选 PDF 的完整 SHA-256。首选副本失效时尝试其余匹配的记录，结果保留验证通过的路径与失败原因。`--classification` 可重复，省略则覆盖证据中的索引类别。输出含本机路径，留在私有目录。原件的字节验证提供读取入口，发表版本、预印本依赖和工具计算仍在实际复核时登记。
 
 ## 安装与恢复
 

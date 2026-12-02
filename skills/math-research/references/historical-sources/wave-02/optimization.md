@@ -1450,6 +1450,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Archive SHA-256 and 23-page extent recomputed. The prior existing-context classification remains sound: spectral sparsification of nonnegative-polynomial approximations is cited contextual scope only.。版本 Ergür, arXiv:1612.06245v5 (2017-12-25).。页码或卷页 23。 [主来源](https://arxiv.org/abs/1612.06245)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Converging outer approximations to global attractors using semidefinite programming
 
 - 原件 6b26fbd168b3aff091ff344da20a7881f3c036333e11c43d4cd57ffbd05d78a0。author manuscript, 2020 (no identifier on reviewed cover)。物理页 1, 4, 8, 11, 15。
@@ -1477,6 +1481,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Nonconvex SOS filter-line-search SQP context only. its algorithmic/numerical scope is not a global certificate and is not invoked by C03.。版本 Archived arXiv:2602.02394v2 (2026-04-13). author record describes submission to Mathematical Programming Computation.。页码或卷页 31。 [主来源](https://arxiv.org/abs/2602.02394)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## Semidefinite Relaxations for Best Rank-1 Tensor Approximations
 
 - 原件 430da7e9916c90b16f500ea1ef84d31b4a8fc1428fec44096da09dd3ab806f69。arXiv:1308.6562v2 (28 May 2014), 25 pages.。物理页 1, 6。
@@ -1497,6 +1505,10 @@
 - 复核处置。2026-12-01T11:36:25+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@24b74098083dc87710b56a5fff3a8415002dbac033feb5f98ae5316dec2a05fa。
 - 处置依据。Re-read pp. 1-3 and the rank-one extraction discussion. Its SOS moment SDP is specialized to homogeneous optimization on one or several unit spheres for best rank-one tensor approximation. C03 has no tensor or sphere input schema and does not invoke its recovery result. Wave 39 refresh independently rehashed the archive file and checked the current exact skill scope: Current C03 has no tensor or sphere input schema and imports no rank-one recovery theorem.。版本 Archived arXiv:1308.6562v2 (2014-05-28), 25 physical pages. Published as Nie and Wang, SIAM Journal on Matrix Analysis and Applications 35(3) (2014), 1155-1179, doi:10.1137/130935112.。页码或卷页 25。 [主来源](https://doi.org/10.1137/130935112)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-c03-moment-sos-certificates@c09169da68f02d378a84f91a697fc3d54cacff00e7af221c3a9604a32b5b8037。
+- 处置依据。更正分片 SOS 凸性的作者，保留既有证书变量和所用定理假设。此条沿用该来源既有版本、定位及数学用途。
+
 ## A Unified Successive Pseudo-Convex Approximation Framework
 
 - 原件 29a3edddfaab886b74dea1538655f5770570ef1f3944c6f46457602fc0483812。author manuscript, 2015 (no identifier on reviewed cover)。物理页 1, 4, 6, 7, 9。
@@ -1512,6 +1524,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the pseudo-convex surrogate and line-search assumptions. The finite exact LP certificate supplies no stationarity or global-optimality statement for this nonconvex framework.。版本 Archived 17-page author manuscript matching arXiv:1506.04972v2.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1506.04972)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Accelerated First-Order Methods for Hyperbolic Programming
 
@@ -1529,6 +1545,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the hyperbolic-programming transformation and its strict-feasibility, spectral, and accuracy assumptions. The finite exact LP certificate does not transfer its first-order complexity guarantee.。版本 Archived 27-page preprint, arXiv:1512.07569v3 dated 2017-05-26.。页码或卷页 27。 [主来源](https://arxiv.org/abs/1512.07569)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convex mixed integer nonlinear programming problems and an outer approximation algorithm
 
 - 原件 6fae7d4cfddc3abfe7b0cd2a4582eaf7e2d6d013e0df308c6b46d8f6d47bb08c。arXiv:1502.06315v1 (23 Feb 2015)。物理页 1, 4, 8, 10, 12。
@@ -1544,6 +1564,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked the prior outer-approximation context. The paper's MILP master requires convexity, discrete-domain and KKT-subgradient hypotheses. The new exact standard-form certificate supplies no such cuts and does not invoke finite convergence.。版本 Archived 17-page preprint is arXiv:1502.06315v1, dated 2015-02-23 on the local PDF.。页码或卷页 17。 [主来源](https://arxiv.org/abs/1502.06315)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Global Optimization of Mixed-Integer Nonlinear Programs with SCIP 8
 
@@ -1561,6 +1585,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as a solver-feature and benchmarking context for convex and nonconvex MINLP. The generic finite rational LP checker does not invoke SCIP or turn reported solver behavior into a certificate for another model.。版本 Archived 62-page manuscript dated 2023-01-03 matches arXiv:2301.00587 on title, authors, and SCIP 8 scope.。页码或卷页 62。 [主来源](https://arxiv.org/abs/2301.00587)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## LCQPow – A Solver for Linear Complementarity Quadratic Programs
 
 - 原件 26133e7baeb4e290d8b58d88238060ba7f26fd00d904e6d13f71027c0dda162d。arXiv:2211.16341v1 (29 Nov 2022)。物理页 1, 2, 7, 14, 16。
@@ -1576,6 +1604,10 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the nonconvex LCQP penalty and sequential-convex-programming context. The finite exact LP certificate does not establish LCQP local convergence or global correctness.。版本 Archived 26-page manuscript matching arXiv:2211.16341v1.。页码或卷页 26。 [主来源](https://arxiv.org/abs/2211.16341)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
 
 ## Maximum Independent Set (Stable Set) Problem: Computational Testing with Binary Search and Convex Programming Using a Bin Packing Approach
 
@@ -1593,6 +1625,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Rechecked as computational stable-set experiments using bin packing. The generic exact finite LP checker does not yield a certified general stable-set or bin-packing workflow.。版本 Manyem, arXiv:2206.12531v11, 2023.。页码或卷页 40。 [主来源](https://arxiv.org/abs/2206.12531)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adjacent。context。
+- 复核处置。2026-12-02T17:21:19+08:00。adjacent-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Shrink-Wrapping trajectories for Linear Programming
 
 - 原件 30419b83bb1d60e649dbb6f387e3fbff473851ec34d1a9301c1e0f902438fecb。arXiv:1005.5522v1 (30 May 2010; PDF dated 14 Nov 2021)。物理页 1, 4, 5, 6, 9, 15, 20, 27, 39。
@@ -1609,6 +1645,10 @@
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Reread the hyperbolic-relaxation Shrink-Wrapping trajectory setting. The finite exact LP certificate contains no trajectory construction or convergence claim from this paper.。版本 Archived 47-page preprint, arXiv:1005.5522v1, with manuscript body dated 2021-11-14.。页码或卷页 47。 [主来源](https://arxiv.org/abs/1005.5522)
 
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。
+
 ## Warm-starting outer approximation for parameterized convex MINLP
 
 - 原件 ac451d7e2e07784e50ef6249754f0bde7fa42ab61c6432c6596e3faf485fc8f7。author manuscript, 2025 (no identifier on reviewed cover)。物理页 1, 7, 10, 12, 15。
@@ -1624,3 +1664,7 @@
 - 复核记录。2026-12-01T12:01:01+08:00。existing。context。
 - 复核处置。2026-12-01T12:01:01+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@7fcd9c6be1187687afa71bb03eb9b406f6df639b03143e17d83199b6e1bb3cbe。
 - 处置依据。Context-only parameterized convex-MINLP outer-approximation record. Its one-iteration guarantee retains the stated parameter, integer-assignment, and globally solved MILP/NLP hypotheses.。版本 arXiv:2507.08595v3 [math.OC], 25 Jun 2026. EURO Journal on Computational Optimization 14 (2026), Article 100130。页码或卷页 31。 [主来源](https://arxiv.org/abs/2507.08595)
+
+- 复核记录。2026-12-02T17:21:19+08:00。existing。context。
+- 复核处置。2026-12-02T17:21:19+08:00。existing-context-reviewed。math-l04-mathematical-programming-workflow@29770ffaa4b5d8f53595f650cdc570a6a0c1ecc6848364c98eebd5419d9bd45f。
+- 处置依据。定位正式章节及 arXiv 版本，修正层窗口方案的作者与引用。此条沿用该来源既有版本、定位及数学用途。

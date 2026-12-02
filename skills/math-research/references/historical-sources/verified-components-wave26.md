@@ -10,6 +10,10 @@
 - 已采用构件。finite Walsh/Vilenkin-prefix p=2 block-energy gate; normalized Haar measure, finite bounded-Vilenkin prefix, pairwise-disjoint contiguous integer-frequency intervals. Adopted only the independently checked finite p=2 orthogonality component. The script rejects overlap and non-interval input; it does not import the paper's p>2 bound, Hardy extension, arbitrary orders, or a spatial-tree transfer.。 [math-g04-rubio-de-francia-square-function-scope-check](../../../math-g04-rubio-de-francia-square-function-scope-check/references/tselishchev-bounded-vilenkin-2021.md)
 - [主来源](https://doi.org/10.1070/SM9482)
 
+- 复核记录。2026-12-02T17:21:19+08:00。adopted-local。component。
+- 复核处置。2026-12-02T17:21:19+08:00。adopted-component-rechecked。math-g04-rubio-de-francia-square-function-scope-check@53eb014e4cef699fa1ccea178ff71ac3d9f8f31bf2021905587263b33d23f53a。
+- 处置依据。本机 12 页 arXiv:2106.00071v2 PDF 重哈希相符。正式版书目信息核对为 Anton S. Tselishchev, Sbornik: Mathematics 212(10) (2021), 1491–1502, DOI 10.1070/SM9482；本机预印本物理页1–2、6–7、10定位其模型和证明架构。独立有限字符表复跑正例 input²=block²=20；overlap 与 noninterval 两例均正确拒绝。实际核对范围为有限二元 Walsh 前缀、归一化 Haar 计数测度和互不相交整频区间下的 p=2 block-energy 恒等式；不引用 p>2、Hardy、一般 Vilenkin 阶或空间树结论。。
+
 ## Hadamard products and moments of random vectors
 
 - 原件 SHA-256 `bfb344c8b93adeb3a9522fdf4bf6fa43e9a1ec5a9d75ee9b10a29c3f93285e3c`。物理页 2-4。

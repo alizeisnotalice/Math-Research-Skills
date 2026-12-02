@@ -2,7 +2,7 @@
 
 ## Source and scope
 
-X. Huang, S. Li, and S. M. Robinson, *Piecewise SOS-Convex Moment
+Q. Y. Huang, V. Jeyakumar, and G. Li, *Piecewise SOS-Convex Moment
 Optimization and Applications via Exact Semi-Definite Programs*, EURO Journal
 on Computational Optimization 12 (2024), article 100094,
 DOI 10.1016/j.ejco.2024.100094. The checked e-print is arXiv:2402.07064v6.

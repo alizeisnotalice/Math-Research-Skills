@@ -1,0 +1,7 @@
+{
+  "mode": "sondow_andersen_half_prefix",
+  "p": 5,
+  "h": 3,
+  "resource_limit": 100,
+  "full_cutoff_substitution": true
+}
