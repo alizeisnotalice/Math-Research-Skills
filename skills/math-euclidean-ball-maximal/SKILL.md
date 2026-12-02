@@ -30,6 +30,7 @@ M_B^c\mu(x)=\sup_{r>0}\frac{\mu(B(x,r))}{\omega_d r^d}.
 - 给定多处半径窗并要用同一个 Lipschitz 场选择时，用[半径窗兼容与最大权反链](references/radius-window-lipschitz-antichain.md)核对严格边界和有限覆盖最优值。要将单场预算推及完整水平集，先查[两源透镜损失](references/single-field-lens-obstruction.md)。
 - 给定有限非等权点云和阈值时，用[临界半径近邻图](references/weighted-near-neighbour-graph.md)核对分离、连通分量和森林条件。半径包围不足时保留未判定点对。
 - 已有完整近邻图时，用[同尺度退化度与核心质量](references/near-neighbour-core-r317.md)核算同尺度子图和原图 K-core，保留原图的染色上界。
+- 同一测度有多套厚团分解或直径见证时，用[共同底层质量的纤维并集](references/shared-thin-cluster-mass.md)核对每套分解的来源容量和共享覆盖。分解的几何条件及其误差费用另证。
 - 已有团窗族和质量加权度数上界时，用[团窗并集体积](references/clique-weighted-degree-budget.md)计算有理上界。由同尺度定向推导指数衰减时，核对该卡的严格指数门槛。
 - 已有跨组分离和染色上界时，用[跨团体积界](references/cross-component-ball-budget.md)复算小原子费用与局部阈值折减。已有近邻森林时，用[模层切边证书](references/forest-witness-cut.md)逐个偏移核对完整质量与团见证保留。
 

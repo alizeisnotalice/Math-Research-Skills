@@ -1,0 +1,13 @@
+{
+  "sources": [{"id": "a", "mass": "1"}],
+  "families": [
+    {
+      "id": "overloaded",
+      "clusters": [
+        {"id": "one", "masses": {"a": "2/3"}},
+        {"id": "two", "masses": {"a": "2/3"}}
+      ]
+    }
+  ],
+  "selected": [{"id": "line", "kind": "cluster", "family": "overloaded", "cluster": "one"}]
+}

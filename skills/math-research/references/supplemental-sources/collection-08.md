@@ -230,6 +230,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## G20 · Automatic Discovery of Irrationality Proofs and Irrationality Measures
 
 - 原件。arXiv:1912.10381v1 (2019-12-22)。PDF 物理页 1, 2。SHA-256 7f21845a06486d86b662bb7c6df5c234380b14c8af69290028e2448615db12b4。
@@ -330,6 +334,10 @@
 
 - 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
 - 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-tool-router@b9e2898160907eab9b6d8a56ef400e800547a10497ade95b5b11c0a120608fe3。
+- 处置依据。接入有限离散 Neumann 数值证书，其他专题的调用条件一致。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。citation。citation。
+- 复核处置。2026-12-02T13:53:41+08:00。citation-only。math-tool-router@d32eaf638a9d8a19b21121f70c8284f13c8843e79ad55748f8a3ec2ad4d4dbd2。
 - 处置依据。接入有限离散 Neumann 数值证书，其他专题的调用条件一致。此条沿用该来源既有版本、定位及数学用途。
 
 ## G21 · Mellin transforms, transfinite diameter and rational approximations of integrals
@@ -475,6 +483,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-research@a706a34007a3b457c9ee2193f251c1b2514a777f2e5781cf2051ad0bc13d2af3。
 - 处置依据。给现有预印本增加有限分歧审阅，保留 V22 的全局候选前提。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。citation。citation。
+- 复核处置。2026-12-02T13:53:41+08:00。citation-only。math-research@b0d08e6fee6680d65289d5c7bcde954fd4ec8c1c289c3e2687b9715d689b3f6b。
+- 处置依据。补充 763 份公开台账的可移植对照和六次曲线的有理升降接口。此条沿用该来源既有版本、定位及数学用途。
+
 ## G39 · Transcendence of values of logarithms of E-functions
 
 - 原件。Mathematische Annalen 394 (2026), accepted 2025-11-12; local article PDF。PDF 物理页 1, 2。SHA-256 86669c0103d2a589c9a45970734a9ebac47c737382c015fa026b546960c0301d。
@@ -606,6 +618,10 @@
 - 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## G41 · Products of two logarithms and arithmetic holonomy bounds
 
@@ -788,6 +804,10 @@
 - 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
 - 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。citation。citation。
+- 复核处置。2026-12-02T13:53:41+08:00。citation-only。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## O22 · A gauge-invariant measure for lattice chiral fermions
 
@@ -1127,6 +1147,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89,math-hankel-pade-certificates@0ada0eb8600347edb0747befd7262e824309ddb3d8aea165cb88db0e41521943。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## P14 · Open Diophantine Problems
 
 - 原件。arXiv:math/0312440v2 (24 Jan 2004)。PDF 物理页 1, 2, 17。SHA-256 2d3283afda1f3997c1a7a190a7b6a41ace5ca86ad02ab83575ee47c5d363729c。
@@ -1255,6 +1279,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。citation。citation。
+- 复核处置。2026-12-02T13:53:41+08:00。citation-only。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## P18 · Transcendence and linear relations of 1-Periods
 
 - 原件。arXiv:1805.10104v8 (2022)。PDF 物理页 1, 2, 17。SHA-256 9a77cbc0c31b4e32f920f7f6dc432e50b89393fa1b4081ef73643f94623f46cd。
@@ -1370,6 +1398,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。adjacent。context。
+- 复核处置。2026-12-02T13:53:41+08:00。adjacent-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## P19 · Exponential periods and o-minimality
 
 - 原件。arXiv:2007.08280v4 (2025)。PDF 物理页 1, 2, 6。SHA-256 c482d3abac6921cb919c27b626a95dbe0ddd03e55a3874ef13ccf5ec27ee998f。
@@ -1482,6 +1514,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。adjacent。context。
+- 复核处置。2026-12-02T13:53:41+08:00。adjacent-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## P21 · Algebraic independence of the exponential and Weierstrass ℘-functions
 
 - 原件。arXiv:2609.15294v1 (2026-09-14)。PDF 物理页 1, 2, 3。SHA-256 8ababca8ca341314e929a25f4b89030bbafe8935356a6329349b4cbb014423f8。
@@ -1547,6 +1583,10 @@
 - 复核记录。2026-12-01T20:02:50+08:00。adjacent。context。
 - 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@42306431a44bfef716f12ff68607d66d5bf5b3ccf44b7c33351d36ab19518a21。
 - 处置依据。补入可验尾的阶乘系数和四项倒数修正，保持有限 type-I 对的已发表归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。adjacent。context。
+- 复核处置。2026-12-02T13:53:41+08:00。adjacent-reviewed。math-gamma-multiple-laguerre-approximants@8f427d874ef47944c2db84739b75ddcabf2b975236009f6839ae5f8854917c5e。
+- 处置依据。验证共同素数筛的实际模证书及高高度尾项，已发表有限和归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## P31 · La fonction zêta de Riemann prend une infinité de valeurs irrationnelles aux entiers impairs
 
@@ -1739,3 +1779,7 @@
 - 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。

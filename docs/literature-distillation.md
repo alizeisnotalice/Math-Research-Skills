@@ -117,6 +117,8 @@
 
 [阶乘系数、稠密核心与六次曲线分歧](project-priority-factorial-coefficients-and-dense-cores-2026-12-01.md)记录本轮精确工具、指数门槛与来源条件。
 
+[多素数筛、共享质量与文献清单校验](project-priority-simultaneous-sieves-and-shared-mass-2026-12-02.md)记录第 64 轮的有限证书、公开分类对账和条件高度入口。
+
 [Bessel 尾段、高斯来源与有限子集和](project-priority-bessel-tails-gaussians-and-subset-sums-2026-12-01.md)记录本轮专题、实际检验和来源范围。
 
 [调和分母轮廓、仿射尺度运输与有限证书](project-priority-harmonic-profiles-and-affine-transport-2026-12-01.md)记录两项专题的改进、四次证书的入口和文献使用范围。
@@ -222,6 +224,12 @@
 现行稿件默认按原文陈述和适用条件直接蒸馏。逐篇索引登记构件整理及安装进度。此前复核结果属于历史记录。[补充文献复核与分析、概率技能整合](source-distillation-wave-8-2026-11-26.md)。[来源复核与数学证书整合](source-distillation-wave-7-2026-11-26.md)。[全库哈希复核与补充分册蒸馏](source-distillation-wave-6-2026-11-26.md)。[本轮 Google、OpenAI 与补充文献交付](source-distillation-wave-5-2026-11-26.md)。[OpenAI 余下批次与补充文献](openai-direct-wave-4-2026-11-26.md)。[上一批文献与技能交付](openai-direct-wave-3-2026-11-26.md)。[原稿直接蒸馏与方法整合](openai-direct-wave-2-2026-11-26.md)。[上一轮工具与来源进度](source-routing-and-finite-tools-2026-11-26.md)。
 
 [本机研究入口的逐篇索引](../skills/math-research/references/openai-sources/README.md)覆盖 763 份 PDF 和 17 个主题。731 份现行文稿均有构件、范围或版本记录。32 份历史稿按撤回、替换或身份待查保留，每份附原文定位。
+
+公开索引的源身份和分类可用[机器清单](../provenance/openai-source-manifest-v1.json)及[复核程序](../scripts/verify_openai_source_manifest.py)逐条对照。在仓库根目录运行以下命令。
+
+~~~sh
+python3 -B scripts/verify_openai_source_manifest.py
+~~~
 
 候选与保留记录可用于选路和追查依赖。采用具体结论前，从条目所列的物理页和固定版本回到原文。早期工作抽核了 34 条候选记录，修订了 4 条的页码定位或适用边界。
 

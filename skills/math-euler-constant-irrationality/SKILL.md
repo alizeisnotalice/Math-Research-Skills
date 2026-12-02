@@ -44,6 +44,7 @@ description: 研究欧拉常数 γ 的无理性，或认证其严格有理区间
 | 要定位 Wolfs–Van Assche 相邻余项的线性插值零点 | 用[未缩放余项检查](../math-gamma-multiple-laguerre-approximants/references/wolfs-crossing-locations-r103.md)核对两端严格符号和有理零点区间。 |
 | 给定 Wolfs–Van Assche 素数幂平移并遇到位数退化 | 用[固定平移的实际赋值](../math-gamma-multiple-laguerre-approximants/references/wolfs-local-translate-r104.md)核对有限头尾项、约分和小高度例外。 |
 | 要计算 Laguerre 局部二阶系数或在指定素数幂上消去倒数主部 | 用[阶乘系数](../math-gamma-multiple-laguerre-approximants/references/wolfs-factorial-coefficient-r105.md)或[四项倒数修正](../math-gamma-multiple-laguerre-approximants/references/wolfs-reciprocal-correction-r108.md)，分别核对尾部赋值与实际约分。 |
+| 给定平方自由底数并要在同一指标核对多个素数 | 用[共同素数筛](../math-gamma-multiple-laguerre-approximants/references/wolfs-simultaneous-sieve-r111.md)检查莫比乌斯组合、各素数的有限误差门槛及实际可认证的赋值。 |
 | 给定 Aptekarev 递推、连分数、Padé 或多重正交系数 | [整核与递推路线](references/gamma-arithmetic-workflows.md)列出有限证书和常用失败条件，包括约分前后赋值。 |
 | 拟用 E/G 函数、算术 Gevrey、Stokes 常数或其他超越性结果 | [函数取值准入](references/gamma-value-transfer.md)逐项匹配对象类、取值点、奇点、扇区和归一化。 |
 

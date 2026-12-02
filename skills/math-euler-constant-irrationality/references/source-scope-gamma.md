@@ -361,6 +361,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@42306431a44bfef716f12ff68607d66d5bf5b3ccf44b7c33351d36ab19518a21。
 - 处置依据。补入可验尾的阶乘系数和四项倒数修正，保持有限 type-I 对的已发表归一化。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T13:53:41+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@8f427d874ef47944c2db84739b75ddcabf2b975236009f6839ae5f8854917c5e。
+- 处置依据。验证共同素数筛的实际模证书及高高度尾项，已发表有限和归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ### 24 · Legendre modified moments for Euler's constant
 
 - 版本与身份。Local author manuscript dated 25 Jun 2007. Primary publication verified: Marc Prévost, Journal of Computational and Applied Mathematics 219(2) (1 Oct 2008), 484–492, DOI 10.1016/j.cam.2007.09.015. SHA-256 为 `daf112a9a9a8f9e6f25e9e9cb04fce8f2356c10644654b90ce411ca8c864af56`。
@@ -472,6 +476,10 @@
 - 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@42306431a44bfef716f12ff68607d66d5bf5b3ccf44b7c33351d36ab19518a21。
 - 处置依据。补入可验尾的阶乘系数和四项倒数修正，保持有限 type-I 对的已发表归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@8f427d874ef47944c2db84739b75ddcabf2b975236009f6839ae5f8854917c5e。
+- 处置依据。验证共同素数筛的实际模证书及高高度尾项，已发表有限和归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ### 42 · Rational approximations for values of the digamma function and a denominators conjecture
 
@@ -627,6 +635,10 @@
 - 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
 
 ### 33 · On the Arithmetic Nature of the Values of the Gamma Function, Euler's Constant, and Gompertz's Constant
 
@@ -899,3 +911,7 @@
 - 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T20:02:50+08:00。dependency-rechecked。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T13:53:41+08:00。dependency-rechecked。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。

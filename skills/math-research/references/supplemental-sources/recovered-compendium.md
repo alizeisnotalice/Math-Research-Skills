@@ -235,6 +235,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。citation。citation。
+- 复核处置。2026-12-02T13:53:41+08:00。citation-only。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0526 · Some Series and Integrals Involving the Riemann Zeta Function, Binomial Coefficients and the Harmonic Numbers, Volume III
 
 - 原件。author manuscript (18 Feb 2008)。PDF 物理页 1, 2。SHA-256 7a0b09d9e76a7096d3c365d256d2d359da7b3dcbd4183589d55fd64d5592c52c。
@@ -647,6 +651,10 @@
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
 - 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-euler-constant-irrationality@1a755cc88dbcd1285825d29c3ea5be34d2748b0366a4c1b86c768289edd4bc89。
+- 处置依据。补入同一指标的多素数模尾和关联适用范围，既有路径保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0611 · Almost Periodic Schrodinger Operators: A Review
 
 - 原件。Advances in Applied Mathematics 3 (1982), 463--490（首页核对）。PDF 物理页 1, 6, 8, 10, 13, 14, 19, 24。SHA-256 51a81fdc43cfbac6fdaf98e5dbbcaf5bc4f0292b58688f977f122d835a23ce1a。
@@ -700,6 +708,10 @@
 - 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@42306431a44bfef716f12ff68607d66d5bf5b3ccf44b7c33351d36ab19518a21。
 - 处置依据。补入可验尾的阶乘系数和四项倒数修正，保持有限 type-I 对的已发表归一化。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。context。
+- 复核处置。2026-12-02T13:53:41+08:00。scoped-context-reviewed。math-gamma-multiple-laguerre-approximants@8f427d874ef47944c2db84739b75ddcabf2b975236009f6839ae5f8854917c5e。
+- 处置依据。验证共同素数筛的实际模证书及高高度尾项，已发表有限和归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0615 · Quasi-periodic standing wave solutions of gravity-capillary water waves
 

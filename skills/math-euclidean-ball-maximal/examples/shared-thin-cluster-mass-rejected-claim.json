@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {"id": "a", "mass": "1"},
+    {"id": "b", "mass": "2"},
+    {"id": "c", "mass": "3"}
+  ],
+  "families": [
+    {
+      "id": "first",
+      "clusters": [
+        {"id": "left", "masses": {"a": "1/2", "b": "1"}},
+        {"id": "right", "masses": {"a": "1/2", "c": "3"}}
+      ]
+    },
+    {
+      "id": "second",
+      "clusters": [
+        {"id": "middle", "masses": {"a": "1", "b": "1/2"}},
+        {"id": "tail", "masses": {"b": "1/2", "c": "3"}}
+      ]
+    }
+  ],
+  "selected": [
+    {"id": "first-left", "kind": "cluster", "family": "first", "cluster": "left"},
+    {"id": "second-middle", "kind": "cluster", "family": "second", "cluster": "middle"},
+    {"id": "diameter-J", "kind": "diameter", "sources": ["b"]}
+  ],
+  "claimed_selected_union_mass": "11/2"
+}

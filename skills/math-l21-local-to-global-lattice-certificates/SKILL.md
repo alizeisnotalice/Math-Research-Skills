@@ -20,6 +20,7 @@ description: 用有限商模的主分解拼接指定局部整格，并核对乘�
 - 给定两星构造中的素数分组，用[两星 Rédei 有限核验](references/two-star-redei-genus.md)重算核与 genus 和奇偶性。使用曲线点结论时另核原稿的算术桥接。
 - 给定 genus 因子分组和曲线点，用[V22 模 8 与二次扭曲](references/v22-genus-twist-bridge.md)核对第二括号条件、反不变子群和有理往返换元。
 - 核对 Bhargava–Burungale 的独立六次曲线方法时，用[分歧与有限 étale 对照](references/bhargava-burungale-ramification-crosswalk.md)核对显式映射和规范化纤维积消去分歧的局部条件。
+- 已给定六次曲线点的提升数据时，用[判别式素数支持](references/bhargava-burungale-lift-radical.md)核对平方类、提升次数和判别式根基，并匹配高度定理的 GL2 条件。
 - 用[稀疏四次平方和](references/sparse-quartic-sum-of-squares.md)独立展开二次残差，逐项核对给定四次式。指定 V22 原件的发布、定理使用和 Lean 范围见[发布证据](references/zq-v22-release-evidence.md)。
 
 - 用[投影接触点](references/zq-v22-projective-contact-transfer.md)核对原始齐次形式、镜像和例外素数。

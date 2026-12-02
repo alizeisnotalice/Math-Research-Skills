@@ -22,6 +22,8 @@ description: 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和�
 
 ## 余项和进展判据
 
+- 用[共同素数筛](references/wolfs-simultaneous-sieve-r111.md)核对平方自由底数、莫比乌斯系数和各指定素数的模尾。大指标可仅用有证明的截断证书。
+
 - 用[阶乘系数的 \(p\)-进尾界](references/wolfs-factorial-coefficient-r105.md)计算指定素数的局部二阶系数留数与有理截断分母。
 - 用[四项倒数修正](references/wolfs-reciprocal-correction-r108.md)从原发表归一化的四个 \(R_n\) 重算修正，输出给定素数及高度的实际约分结果。
 

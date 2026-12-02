@@ -97,6 +97,7 @@
 - 两星输入。v2 第 6–8 页的固定两星构造可用[精确组合证书](../../math-l21-local-to-global-lattice-certificates/references/two-star-redei-genus.md)验算。式 (2.4) 及 Gross–Zagier–Kolyvagin 的曲线点供应是另外的输入。
 - 点供应接口。定位了式 (2.4) 实际调用的已发表定理 3.5(2) 的第二括号及逆否方向，独立检查负判别式扭曲的等式与两个输入点。保留 genus 点非挠条件、同源及全局存在论证的各自前提。 [模 8 与换元](../../math-l21-local-to-global-lattice-certificates/references/v22-genus-twist-bridge.md)
 - 独立六次曲线。v2 第 3 节的显式分歧交叉检查已登记，保留 fine-level 曲线的分歧、良约化和高度比较条件。 [分歧对照](../../math-l21-local-to-global-lattice-certificates/references/bhargava-burungale-ramification-crosswalk.md)
+- 提升与高度入口。v2 §3 使用二次基域、有限 étale 纤维和判别式传递获得素数支持。已单独匹配 von Känel–Kret v1 定理 7.1(i) 的平方自由根基、GL2 特征和维数二的指数 24。原稿的整数模型与 theta 高度比较保留独立条件。 [有限算术工具](../../math-l21-local-to-global-lattice-certificates/references/bhargava-burungale-lift-radical.md)
 - 复核记录。2026-12-01T12:45:10+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T12:45:10+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@803d599e18e73eecfaf97afbd8b81523d7f70a13d8c757bf41c0cbe26fa76f46。
 - 处置依据。读物理页 5–8 的 Theorem 2.3、Lemma 2.4、双星图及 genus parity 论证，核对 V22 的实际输入和用到的点结论。已复算原文的两个给定有理点与四个有限双星图扭曲。Tian–Yuan–Zhang 的已发表输入保留版本和引用范围。全篇丢番图定义与高度估计另有论证。 [主来源](https://arxiv.org/abs/2611.16130v2)
@@ -152,6 +153,10 @@
 - 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。dependency。
 - 复核处置。2026-12-01T20:02:50+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@b5547b1bd4911002e82c2b02d7087068956c7a1f3d999cdca545f122c4e47d6c。
 - 处置依据。加入预印本独立六次曲线的有限分歧接口，保留 V22 私有依赖与原有局部工具。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-02T13:53:41+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-02T13:53:41+08:00。dependency-rechecked。math-l21-local-to-global-lattice-certificates@ca6165cbda31498b44e718e4be6a00c95d2d511b480523ebe981a9ab96e8a3aa。
+- 处置依据。补充六次曲线判别式素数支持和高度定理调用，V22 的私有输入保留候选。此条沿用该来源既有版本、定位及数学用途。
 
 ### A Finite-Exceptional Fourier Bound for Four-Cycles of Rank-Three Kloosterman Correlations
 
