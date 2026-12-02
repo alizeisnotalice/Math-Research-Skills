@@ -22,6 +22,9 @@ description: 用 Wolfs–Van Assche 的混合型多重 Laguerre 显式有限和�
 
 ## 余项和进展判据
 
+- 用[阶乘系数的 \(p\)-进尾界](references/wolfs-factorial-coefficient-r105.md)计算指定素数的局部二阶系数留数与有理截断分母。
+- 用[四项倒数修正](references/wolfs-reciprocal-correction-r108.md)从原发表归一化的四个 \(R_n\) 重算修正，输出给定素数及高度的实际约分结果。
+
 - 用[未缩放余项的相邻插值](references/wolfs-crossing-locations-r103.md)对给定指标重算两个余项及插值零点的有理包围。普通整数形式与原稿余项采用不同缩放。
 - 用[固定素数幂平移的实际赋值](references/wolfs-local-translate-r104.md)逐项核对头尾分拆、既约分母指数和给定高度的退化。
 在 \(x=1\) 研究实际既约分母时，先用[素数位数与约分赋值](references/wolfs-prime-digit-denominators.md)比对模 \(p\) 的位数分解和直接约分。分子留数为零时，该判据保留退化状态。

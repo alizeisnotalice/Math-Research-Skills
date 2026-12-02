@@ -974,6 +974,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。dependency-rechecked。math-euclidean-ball-maximal@9873ead951c94e70ca48b1b198e65cd363db8b71c6a969e1fbdd80091bb604ff。
 - 处置依据。补入指定阈值下的临界半径近邻图、跨团费用与森林切边，保留已有球见证及阈值范围。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T20:02:50+08:00。dependency-rechecked。math-euclidean-ball-maximal@1be2fd92bba6f805cf7b6475d6d21b4093ce13835219c59be5a8afe3855871f5。
+- 处置依据。核对同尺度退化度、核心质量、团窗口体积和指数门槛，保留已有严格球见证要求。此条沿用该来源既有版本、定位及数学用途。
+
 ## Convergence exponent of Pierce expansion digit sequences
 
 - 原件 d811dcce3c3eee61d37a3a702d6a91ed74271fa7f539b49602f45973ada97df9。arXiv:2309.01722v3, 4 Jul 2025。物理页 1, 3。

@@ -128,6 +128,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。citation-only。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
+- 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0013 · Irrationality Measures, Irrationality Bases, and a Theorem of Jarnik
 
 - 原件。arXiv:math/0406300v1。PDF 物理页 1, 4, 5, 6, 8, 9, 10。SHA-256 537c120ed1ce44e5bf5fd65e7bbc4084707198970dbf95773e229ec920adaf3c。
@@ -383,6 +387,10 @@
 - 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0041 · Essential singularities of Euler products
 
@@ -2279,6 +2287,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0218 · On the singularities of differential equations satisfied by E-functions
 
 - 原件。arXiv:2604.20332v1 (title page)。PDF 物理页 1, 2, 3。SHA-256 6bc1905029fddd975004f55ca88ac31c05f5532defb4d1f392978252ea1b9728。
@@ -2540,6 +2552,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0234 · Zilber-Pink in a product of modular curves assuming multiplicative degeneration
 
 - 原件。arXiv:2208.06338v4（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 954b5f34892e9e0fdafe908ef1212468c3b3718fd66720329a6056b0632072ce。
@@ -2703,6 +2719,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。adjacent。context。
+- 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0239 · Second moment of incomplete Eisenstein series revisited
 
 - 原件。arXiv:2611.05764v1（目录记录；首页无版本行）。PDF 物理页 1, 2, 3。SHA-256 5eb4e5867a357ecfb0e363b0c4682dea2ab4e8d70006d7182a3964dc57434cdb。
@@ -2825,6 +2845,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。citation-only。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
+- 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0242 · Algebraic Independence Measures for Values of E-functions and M-functions
 
 - 原件。arXiv:2502.09999v1（首页核对）。PDF 物理页 1, 2, 3。SHA-256 59c9967c273716b07928c3143ae25b19b865dc49ad3e531c786ec4b1dc5c7449。
@@ -2946,6 +2970,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。adjacent。context。
+- 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0244 · On the Algebraic Independence of $E$- and $G$-Functions, II: An Effective Version
 
 - 原件。arXiv:2507.20429v2（目录记录；首页无版本行）。PDF 物理页 1, 2, 3, 4, 8。SHA-256 6bbef87c06d100893eb616f335499852ff5e27233e60bb79da99e5a9eb51c37c。
@@ -3058,6 +3086,10 @@
 - 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
 - 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T20:02:50+08:00。adjacent。context。
+- 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0245 · New approximations for the higher order coefficients in an asymptotic expansion for the Barnes $G$-function
 
@@ -3244,6 +3276,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。adjacent。context。
+- 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0252 · Some new cases of Zilber-Pink in $Y(1)^3$
 
 - 原件。arXiv:2510.09603v2（首页核对）。PDF 物理页 1, 4, 5。SHA-256 1f3c9ede599dfb35d95ce192df68e88b60feb020e2b5b435db35fbe1d443e90e。
@@ -3381,6 +3417,10 @@
 - 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
 - 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T20:02:50+08:00。adjacent。context。
+- 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0255 · Multiplicative convolution and double shuffle relations
 
@@ -3618,6 +3658,10 @@
 - 复核记录。2026-12-01T19:45:39+08:00。adjacent。context。
 - 复核处置。2026-12-01T19:45:39+08:00。adjacent-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T20:02:50+08:00。adjacent。context。
+- 复核处置。2026-12-01T20:02:50+08:00。adjacent-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0267 · On the linear independence of values of $G$-functions
 
@@ -6282,6 +6326,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。citation-only。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
+- 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0530 · On the Extremal Theory of Continued Fractions
 
 - 原件。Journal of Mathematical Sciences 194 (2014), DOI 10.1007/s10959-014-0577-5。PDF 物理页 1, 3, 11。SHA-256 9a75d67705fd43d8513b9f72a76ea65e6a61212ab97664796cd4f1e505a04117。
@@ -6493,6 +6541,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。citation-only。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
+- 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0580 · Report on some recent advances in Diophantine approximation
 
 - 原件。HAL hal-00407199v1, 24 Jul 2009。PDF 物理页 1, 2, 6, 7, 20。SHA-256 a8e5c6a7c4b6c4b886e7ce81c6695d22c27b6a8052ec50befb02167513b14b11。
@@ -6670,6 +6722,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0598 · New Problems in the Theory of Transcendental Polyadic Numbers
 
 - 原件。Doklady Mathematics 106(1) (2022), 265–267, DOI 10.1134/S106456242204007X。PDF 物理页 1, 2, 3。SHA-256 cb9d33c7ca7d89fd222248c5f96ed4f0c7f79a0c84537e8fa08ced784dea0c96。
@@ -6788,6 +6844,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0605 · Arithmetic properties of the values of some hypergeometric F-series
 
 - 原件。Chebyshevskii Sbornik 22(2) (2021), DOI 10.22405/2226-8383-2021-22-2-519-527。PDF 物理页 1, 2, 8。SHA-256 ccfdcaf5e2b535e8f407f63bbe18a9af882945fef99d8aed228ab6908130e1ba。
@@ -6899,6 +6959,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。citation-only。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
+- 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
+
 ## EXT-0609 · Les E-fonctions et G-fonctions de Siegel
 
 - 原件。HAL hal-03807479v1 (2022); cited X-UPS/Éditions de l’École Polytechnique edition (2024)。PDF 物理页 1, 9, 20, 40, 69。SHA-256 e072003ca2ea2ab6a42bd1fe802d48806fb5662e8954bf11933c80f9e0457c35。
@@ -7009,6 +7073,10 @@
 - 复核记录。2026-12-01T19:45:39+08:00。citation。citation。
 - 复核处置。2026-12-01T19:45:39+08:00。citation-only。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T20:02:50+08:00。citation。citation。
+- 复核处置。2026-12-01T20:02:50+08:00。citation-only。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。
 
 ## EXT-0613 · Unearthing the Visions of a Master: Harmonic Maass Forms and Number Theory
 
@@ -7261,3 +7329,7 @@
 - 复核记录。2026-12-01T19:45:39+08:00。scoped-reference。context。
 - 复核处置。2026-12-01T19:45:39+08:00。scoped-context-reviewed。math-euler-constant-irrationality@0c8ca74287b4f41cce57b77c6e247ad82bbf3bfa5251004dc79f34348efd2dc1。
 - 处置依据。共享精确 Euler–Maclaurin 包围并保持 Bessel 已认证端点、严格性及原算法条件。此条沿用该来源既有版本、定位及数学用途。
+
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。context。
+- 复核处置。2026-12-01T20:02:50+08:00。scoped-context-reviewed。math-euler-constant-irrationality@feb898b450326cb7666d8ba8d4e25a650f6ec4da424503938ec1fbb4cb51eb0e。
+- 处置依据。补入阶乘局部系数和四项有理修正，既有 Bessel 条件及 Laguerre 归一化保留。此条沿用该来源既有版本、定位及数学用途。

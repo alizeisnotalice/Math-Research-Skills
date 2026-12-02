@@ -1,0 +1,13 @@
+{
+  "p": 11,
+  "h": 2,
+  "expected": {
+    "T": 121,
+    "J_minus_reciprocal_order": 0,
+    "corrected_denominator_valuation": 0,
+    "T_times_J_mod_p_cubed": 243,
+    "J_numerator_digits": 1574,
+    "J_denominator_digits": 1630,
+    "irrationality_claim": false
+  }
+}

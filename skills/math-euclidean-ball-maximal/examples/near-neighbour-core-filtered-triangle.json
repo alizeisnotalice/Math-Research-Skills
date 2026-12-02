@@ -1,0 +1,13 @@
+{
+  "ambient_dimension": 2,
+  "threshold_normalization": "1",
+  "same_scale_multiplier": "3/2",
+  "original_fractional_chromatic_upper": "3",
+  "core_threshold": 2,
+  "atoms": [
+    {"id": "a", "mass": "1", "radius_n_power": "1"},
+    {"id": "b", "mass": "2", "radius_n_power": "2"},
+    {"id": "c", "mass": "4", "radius_n_power": "4"}
+  ],
+  "G_edges": [["a", "b"], ["a", "c"], ["b", "c"]]
+}

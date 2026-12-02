@@ -28,6 +28,11 @@ The one-sided height transfer used immediately after the degree bound is the sta
 
 Given H0–H3, \(H_J\le kd\ell\), \(s/r\le4\), and the radical estimates give \(H_J/r\le X=4kC_NR^2E(R)\ell\). H4.1 at lines 20206–20225 follows by bounding \(\log d'<2\ell\), \(\log X<8\ell\) and \(h_F(A_a)<X+108\ell\), then applying H0.1. The conductor support, \(\mathrm{GL}_4(\mathbb F_{11})\) degree valuations and rational log margins were independently recomputed. Full acceptance of the H4 supplier still needs the retained geometry/conductor applications from private sources 8 and 9, the modular-Jacobian height input from the specified Brox version and the normalized modular/trace realization. The pinned source-path map exposes selected public excerpts for sources 8 and 9. The two exact private originals and their frozen commit were unavailable in the reviewed checkout. Brox v17, Corollary 4.3, uses a subgroup containing \(-1\) and a modular curve of positive genus; those conditions must be supplied at the V22 H1/H2 step for the actual normalized realization. The fixed Lean contract and the finite row checks cover their own stated objects.
 
+The exact private H4 sources 8 and 9 remain unavailable in the checked
+locations. The [Bhargava–Burungale sextic ramification crosswalk](bhargava-burungale-ramification-crosswalk.md)
+concerns that preprint's independent height construction. V22 still
+requires the conductor and normalized modular realization specified above.
+
 ## Public H0.1 geometry and support crosswalk
 
 The V15 D210 geometry used for the metric estimate is publicly readable in the fixed repository under the v15-222-004 snapshot. The metric and CM slices were independently located at lines 7737–8152 and 8618–8753. For the metric calculation, the integral multiplier is \(J=2765952000\), and \(C_{\rm met}=12540153541944538512\). Exact integer calculation gives

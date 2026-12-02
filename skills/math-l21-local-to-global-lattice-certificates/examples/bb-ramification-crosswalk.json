@@ -1,0 +1,8 @@
+{
+  "branch_y": [-2, -1, 0, 1, 2, 3],
+  "extra_branch_y": 3,
+  "extra_branch_t": "243/2048",
+  "extra_branch_t_minus_one_prime_support": [5, 19],
+  "orbifold_local_degrees": {"0": 4, "1": 2, "infinity": 6},
+  "candidate_exceptional_primes": [2, 3, 5]
+}

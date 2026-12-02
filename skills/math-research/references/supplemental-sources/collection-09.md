@@ -21,6 +21,10 @@
 - 复核处置。2026-12-01T19:45:39+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@fe685736aac5c5078efb9aef119ae2ebb8356babea2f1d2ac4b410c142e59104。
 - 处置依据。补入未乘阶乘的余项插值及固定素数幂平移的实际赋值，保留发表版有限和归一化。此条沿用该来源既有版本、定位及数学用途。
 
+- 复核记录。2026-12-01T20:02:50+08:00。scoped-reference。dependency。
+- 复核处置。2026-12-01T20:02:50+08:00。dependency-rechecked。math-gamma-multiple-laguerre-approximants@42306431a44bfef716f12ff68607d66d5bf5b3ccf44b7c33351d36ab19518a21。
+- 处置依据。补入可验尾的阶乘系数和四项倒数修正，保持有限 type-I 对的已发表归一化。此条沿用该来源既有版本、定位及数学用途。
+
 ## f07cf3d7f3f1 · Bounds for the weak type (1,1) constant of the centred maximal operator over squares
 
 - 原件。Tejasvi Singh Tomar，12页作者在线稿；首页标 hexagon:2611.00479v1，PDF 元数据 2026-11-15。本件哈希不同于现有索引副本；仅以本件正文核对。。PDF 物理页 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12。SHA-256 f07cf3d7f3f1980917c2bc6e7b426e900119f1cbc91c0f19e87dedaff2c4b998。

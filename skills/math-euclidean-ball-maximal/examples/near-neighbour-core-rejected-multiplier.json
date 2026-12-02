@@ -1,0 +1,9 @@
+{
+  "ambient_dimension": 2,
+  "threshold_normalization": "1",
+  "same_scale_multiplier": "1",
+  "original_fractional_chromatic_upper": "1",
+  "core_threshold": 1,
+  "atoms": [{"id": "a", "mass": "1", "radius_n_power": "1"}],
+  "G_edges": []
+}
